@@ -1,89 +1,353 @@
 {
  "1": {
   "voices": [
+   "John Chrysostom",
+   "Matthew Poole",
    "John Gill",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
    "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "John Chrysostom"
+   "Charles Ellicott",
+   "John Wesley",
+   "John Calvin"
   ],
   "range": "1-2",
   "pericope_label": "Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints which are in all Achaia: Grace be to you and peace from God our Father, and from the Lord Jesus Christ.",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Paul writes again because he had not come and because the first letter had worked: the fornicator was cut off."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole gives the false teachers' charges against Paul; Scofield sees the weak and burdened apostle; Henry reads Timothy as second witness and the Achaian saints as all alike in Christ."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Do the prosopography and the geography: Timothy replaces Sosthenes and is no co-author, perhaps an amanuensis, and Achaia means the whole Roman province, wide enough to take in Cenchreae; give three motives for naming him, that he was lately among them, that his authority needed building as a probable successor, and that his testimony could rebut the charge of insincerity about the changed visit."
+    "prevalence": "majority",
+    "summary": "JFB lists four reasons for the letter; Vincent, Robertson and Ellicott treat Timothy as joint sender and Achaia as the whole Roman province."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "State the rule that makes the title mean anything: authority requires both a call and fidelity in executing the office, and since the false apostles usurp the title too, he who gives himself out as an apostle must show himself such by his work; then press what the address concedes, that a church existed at Corinth amid such a conflux of evils, since the faults of individuals do not unmake a society that has genuine marks of religion."
+    "summary": "Gill: the letter excuses the delayed visit and the censure of the offender; Calvin: an apostle needs a call and fidelity, and a Church remains a Church amid evils."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: son in writing to Timothy, brother in writing of him."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "apostle by the will of God",
+   "Timothy",
+   "Achaia",
+   "occasion of the letter",
+   "grace and peace"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Tertullian",
+   "Marvin Vincent",
+   "John Wesley",
+   "Adam Clarke",
+   "John Chrysostom"
+  ],
+  "range": "3-4",
+  "pericope_label": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort; Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God.",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson and Vincent read a doxology for a deliverance, with Father of mercies as source of mercies; Robertson takes the single article as the deity of Christ."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: Christ is God's natural Son; Calvin: no blessing without Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: God is Father of Christ in divine, human and covenant senses; Poole: Father by eternal generation and fountain of mercies."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Turn the question of occasion into a chronology, dating the letter a year after the former from the notice that Achaia was ready a year ago, and rehearsing Whitby's four arguments for a date after the second entry into Macedonia; then report Titus's news, that the first epistle had overwhelmed them with distress and moved them to excommunicate the offender."
+    "summary": "Wesley: mercies are the fountain of comfort; Clarke: three grounds of praise; comfort is given to be shared."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Tertullian: the Father of mercies is the Creator, as the prophets show."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Ask first why a second letter exists at all, and answer twice over: the promised visit was delayed by the Spirit's detaining him in matters of greater necessity, and the Corinthians had amended under the first letter, so that praise was now owing where rebuke had been &mdash; which is why the severity is confined to a few places near the end."
+    "summary": "Chrysostom: the purpose clause is Paul's apology for delay."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "blessed be God",
+   "Father of mercies",
+   "God of all comfort",
+   "comforting others"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "John Calvin",
+   "John Chrysostom"
+  ],
+  "range": "5-7",
+  "pericope_label": "For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ. And whether we be afflicted, it is for your consolation and salvation, which is effectual in the enduring of the same sufferings which we also suffer: or whether we be comforted, it is for your consolation and salvation. And our hope of you is stedfast, knowing, that as ye are partakers of the sufferings, so shall ye be also of the consolation.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the sufferings Christ bears in his members, not his atoning sufferings; Calvin: God multiplies consolations in proportion to tribulations, and the afflictions of believers are conformity to Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Vincent and Robertson read the sufferings of Christ as Christ's own sufferings shared by his body; Ellicott distinguishes consolation from salvation."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Take the epistle as a whole before glossing the parts: a year between the letters, many showing marks of repentance while others still follow the false teachers, and the delayed visit &mdash; undertaken out of unwillingness to be severe &mdash; turned against him as levity and change of conduct."
+    "summary": "Poole: sufferings for Christ and of his members; Christ is the efficient, meritorious and applying cause of comfort."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: one comfort overbalances many sufferings; Clarke: strength is proportioned to the load."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: their salvation depended on the apostles' preaching in danger; so affliction is the Corinthians' comfort."
    }
   ],
   "debates": [
    {
-    "question": "Why was a second letter written?",
+    "question": "What are the sufferings of Christ?",
     "sides": [
      {
-      "position": "Because the promised visit was delayed by the Spirit, and because the Corinthians had amended under the first letter and now deserved commendation",
+      "position": "Christ's own sufferings shared by his body",
       "holders": [
-       "Chrysostom"
+       "Vincent",
+       "Ellicott",
+       "Robertson",
+       "JFB"
       ]
      },
      {
-      "position": "Because Titus reported that the first letter had produced distress, self-examination and the excommunication of the offender",
+      "position": "Sufferings endured on his account and in his cause",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Because many had repented while others still followed the false teachers, and the delayed visit had been turned into a charge of levity",
-      "holders": [
-       "Henry"
+       "Barnes",
+       "Clarke",
+       "Wesley",
+       "Gill",
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone dates the epistle by argument, rehearsing Whitby’s four grounds for placing it after the second entry into Macedonia and appealing to the postscript that puts the writing at Philippi."
-   },
-   {
-    "voice": "John Wesley",
-    "note": "Alone notes the usage by which Paul, writing to Timothy, calls him his son, but writing of him calls him his brother."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "apostle by the will of God",
-   "Timothy and Achaia",
-   "why a second letter"
+   "sufferings of Christ",
+   "consolation abounds",
+   "salvation of the hearers",
+   "steadfast hope"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Gill",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Chrysostom",
+   "Albert Barnes"
+  ],
+  "range": "8-9",
+  "pericope_label": "For we would not, brethren, have you ignorant of our trouble which came to us in Asia, that we were pressed out of measure, above strength, insomuch that we despaired even of life: But we had the sentence of death in ourselves, that we should not trust in ourselves, but in God which raiseth the dead:",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the Ephesus tumult and the lesson of laying aside self-trust; Calvin disagrees with Chrysostom that Paul needed no such remedy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, JFB, Barnes and Robertson weigh riot, plot or illness and the sense of apokrima as answer or sentence; JFB reads raiseth the dead of the resurrection."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the troubles are unknown; the lesson is to look above the creature, as Abraham, Job and Paul did."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: probably the Ephesus riot, beyond the ordinary strength of an apostle; Clarke lists the possibilities."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the verdict of death stayed in his expectation, and Paul spoke modestly, as an example to others."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was the trouble in Asia?",
+    "sides": [
+     {
+      "position": "The Ephesus riot",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Illness or inward distress, or a wider trial",
+      "holders": [
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Unknown, with several possibilities",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "trouble in Asia",
+   "pressed above strength",
+   "sentence of death",
+   "trust in God who raises the dead"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -104,217 +368,64 @@
     "checked_by": "self",
     "expansion": 0.09
    }
-  },
-  "excluded_voices": [
-   "Tertullian"
-  ]
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "range": "3-4",
-  "pericope_label": "Blessed be God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort; Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Mark that this is a benediction and not a thanksgiving, an utterance of more exulting joy than the openings of other letters and grounded in God rather than in the readers; weigh whether the second title is a Hebraism for an adjective or means literally that God originates all mercies; and supply the philology of the third, a noun built on a verb meaning to call to one's side, the very word used of the Spirit as Comforter, counted twelve times in this epistle."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Give the opening three purposes at once &mdash; to extol God's goodness, to animate the readers by example, and to glory piously against the slanders of the false apostles, since the world derides martyrdoms it ought to admire; add the condition governing every title, that where Christ is not, the beneficence of God is not; and make the comfort a trust to be passed on, chiefly by ministers of the Word."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Say in a line what others take a paragraph to say &mdash; the source whence all mercy flows, whether of body or soul, time or eternity; state the relation between mercy and comfort exactly, the one being the fountain and the other its outward expression; and turn the doctrine into an indictment of the preacher who has all his divinity by study and nothing by experience."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Distinguish the senses in which God is Father of Christ &mdash; of his divine nature by eternal generation, of his human by the conception in the virgin, and of Christ as God-man and Redeemer by covenant-relation &mdash; and set that bond beside the God of Abraham, Isaac and Jacob."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is “Father of mercies” a Hebraism or a statement of origin?",
-    "sides": [
-     {
-      "position": "Possibly a Hebraism standing for an adjective, as in the merciful Father of Jewish prayers, but better taken literally: God originates all mercies",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The source whence all mercy flows, whether of body or soul, time or eternity",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone brings in the recurring formula of the Koran beside the Jewish prayers as a parallel to “the merciful Father”, and alone quotes Sophocles and Virgil on comforting others out of one’s own sorrow before marking where the pagan poets stop short."
-   },
-   {
-    "voice": "Cyril of Jerusalem",
-    "note": "The catena carries a catechetical section here arguing about the blinding of unbelievers’ thoughts, which belongs to the fourth chapter of this epistle and never touches this verse; it is set aside. It cannot be declared under excluded_voices because the validator matches the label “Cyril:” while the source writes “Cyril of Jerusalem:”."
-   }
-  ],
-  "themes": [
-   "Father of mercies",
-   "God of all comfort",
-   "comfort passed on"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
-   }
   }
  },
- "5": {
+ "10": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "Matthew Poole",
    "A.T. Robertson",
-   "John Chrysostom"
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Marvin Vincent",
+   "John Wesley"
   ],
-  "range": "5-7",
-  "pericope_label": "For as the sufferings of Christ abound in us, so our consolation also aboundeth by Christ. And whether we be afflicted, it is for your consolation and salvation, which is effectual in the enduring of the same sufferings which we also suffer: or whether we be comforted, it is for your consolation and salvation. And our hope of you is stedfast, knowing, that as ye are partakers of the sufferings, so shall ye be also of the consolation.",
+  "range": "10-11",
+  "pericope_label": "Who delivered us from so great a death, and doth deliver: in whom we trust that he will yet deliver us; Ye also helping together by prayer for us, that for the gift bestowed upon us by the means of many persons thanks may be given by many on our behalf.",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Parse the genitive as subjective and let the sufferings overflow, so that partnership in suffering brings partnership in glory; press the union until the sufferings are Christ's own, passing from him to every member of his body that they too may drink his cup; and distinguish the inward and outward sides of the result, since deliverance is seen not in escaping sufferings but in enduring them."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Distinguish the miseries common to good and bad alike &mdash; in the wicked tokens of the curse, showing only anger and participation with Adam &mdash; from the afflictions in which believers are conformed to Christ; read the clause passively, that God multiplied consolations by the measure of tribulations, as David acknowledged; and report the ancient copies that move the clause about hope into the middle."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Argue the proportion and then illustrate it: because consolation was always matched to the trial they stood as firmly in the heaviest as in the lightest, so a man upheld in a slight trial need not fear a great one &mdash; is it not as easy for a man to lift a hundred pounds as for an infant to lift a few ounces? Note also the strange variation in the manuscripts, and point the reader to Griesbach."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson and Vincent read so great a death, the textual variants of the verbs, and prosopon as face or person; Barnes calls deliverance a kind of resurrection."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Turn the affliction into the readers' comfort without softening it: had we not been afflicted, this had been the ruin of you all; and then, so as not to bring the encomium round to Paul alone, observe that men falling so far short of him are raised to the same dignity of endurance."
+    "summary": "Chrysostom: deaths, not dangers, and each such rescue is a resurrection every day."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Keep to the upshot for the readers, that their faith should not be weakened by what they see in their teachers but their consolations increased."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Whose sufferings are “the sufferings of Christ”?",
-    "sides": [
-     {
-      "position": "Not what Christ endured in his own person in the room and stead of his people, but what he suffers in his members",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "Sufferings substantially the same in nature as his, arising from opposition, contempt, persecution and want",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "His own sufferings on earth, passing from him to every member of his body in his mysterious union with the Church",
-      "holders": [
-       "Ellicott",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The afflictions in which believers are conformed to Christ, as distinct from the miseries common to good and bad alike",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
+    "summary": "Poole: former deliverances increase faith; prayers of the meanest saint help the greatest; give thanks for those we prayed for."
    },
    {
-    "question": "What is the true order of the clauses in these verses?",
-    "sides": [
-     {
-      "position": "The manuscripts vary strangely; the transposed order is to be preferred, on the evidence collected by Griesbach",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Some of the most ancient copies place the clause about hope in the middle, and the evidence for it is exceedingly strong",
-      "holders": [
-       "Bloomfield (as reported by Calvin)"
-      ]
-     },
-     {
-      "position": "The variation hardly affects the sense in any appreciable degree",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the three tenses animate faith; Calvin: each favour is a pledge of the rest; many pray, many give thanks."
+   },
    {
-    "voice": "Adam Clarke",
-    "note": "Alone turns the proportion of comfort to suffering into a physical illustration: is it not as easy for a man to lift a hundred pounds’ weight as for an infant to lift a few ounces?"
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: even an apostle needed the church's prayers; the gift is his deliverance."
    }
   ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the sufferings of Christ",
-   "comfort proportioned",
-   "affliction for your sakes"
+   "so great a death",
+   "will deliver",
+   "prayer of many",
+   "thanksgiving of many",
+   "resurrection"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -333,107 +444,135 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.06
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
- "8": {
+ "12": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Wesley",
    "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Calvin",
+   "C.I. Scofield"
   ],
-  "range": "8-9",
-  "pericope_label": "For we would not, brethren, have you ignorant of our trouble which came to us in Asia, that we were pressed out of measure, above strength, insomuch that we despaired even of life: But we had the sentence of death in ourselves, that we should not trust in ourselves, but in God which raiseth the dead:",
+  "range": "12-14",
+  "pericope_label": "For our rejoicing is this, the testimony of our conscience, that in simplicity and godly sincerity, not with fleshly wisdom, but by the grace of God, we have had our conversation in the world, and more abundantly to you-ward. For we write none other things unto you, than what ye read or acknowledge; and I trust ye shall acknowledge even to the end; As also ye have acknowledged us in part, that we are your rejoicing, even as ye also are ours in the day of the Lord Jesus.",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: another ground of comfort, their own pure conscience."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lay out the candidates for the trouble in Asia with their objections and decline to settle it, since we do not know whether it was sickness or peril; dissent from the whole enterprise by arguing that the unlocalised phrase points to bodily illness rather than a riot; and take the rare word for sentence as a decision rendered, or, more boldly, as the medical opinion formed on a diagnosis, which would make recovery a veritable resurrection."
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Robertson relate the boast to the request for prayer and to the charge of fickleness; Robertson takes sincerity of God as a God-kind of sincerity."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Rule out both a decree of heaven and a magistrate's sentence, making it an opinion in their own breasts so that they looked on themselves as dead men; take the metaphor from porters overloaded and from ships so overladen they may be lost; and refuse Chrysostom's view that Paul needed no such remedy, insisting he was a man of like passions, liable to misdirected confidence and rashness."
+    "summary": "Gill: the testimony answers the charge of broken promise; Calvin: citing conscience is citing God, and is consistent with glorying only in the Lord."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Henry: conscience is God's deputy in the soul; Poole: simplicity and sincerity from God against fleshly wisdom; Scofield: grace imparted."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Call the original exceedingly emphatic &mdash; weighed down beyond what is credible and beyond what natural strength could support &mdash; and admit that no part of the recorded history quite justifies the words, so that the event may be a persecution nowhere on record, of which the Corinthians had been told."
+    "summary": "Wesley and Clarke: one end in view, without disguise, by divine not natural wisdom."
    }
   ],
-  "debates": [
-   {
-    "question": "What was the trouble in Asia?",
-    "sides": [
-     {
-      "position": "The riot of Demetrius at Ephesus, which most commentators take",
-      "holders": [
-       "Wesley",
-       "Calvin",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Not that, since Paul did not enter the theatre and so ran no risk justifying these words: rather the fighting with beasts",
-      "holders": [
-       "Whitby (as reported by Barnes)",
-       "Macknight (as reported by Barnes)"
-      ]
-     },
-     {
-      "position": "The Jews lying in wait as he was about to go to Macedonia",
-      "holders": [
-       "Semler (as reported by Barnes)"
-      ]
-     },
-     {
-      "position": "Some terrible persecution recorded nowhere, of which the Corinthians had been told",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Not a peril at all but bodily illness, since the phrase is unlocalised and the language describes collapse rather than danger",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Unknown: we cannot tell whether it was sickness or peril",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone argues from the unlocalised phrase and from the language of collapse that the trouble in Asia was bodily illness rather than any of the perils the others propose."
-   },
-   {
-    "voice": "John Calvin",
-    "note": "Alone refuses Chrysostom’s reading that Paul needed no such remedy and set himself forth as a pattern only in appearance, insisting he was a man of like passions, liable to misdirected confidence and rashness."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the trouble in Asia",
-   "pressed above strength",
-   "the sentence of death"
+   "testimony of conscience",
+   "simplicity and godly sincerity",
+   "fleshly wisdom",
+   "grace of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Chrysostom",
+   "John Calvin"
+  ],
+  "range": "15-16",
+  "pericope_label": "And in this confidence I was minded to come unto you before, that ye might have a second benefit; And to pass by you into Macedonia, and to come again out of Macedonia unto you, and of you to be brought on my way toward Judea.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill gives three readings of second benefit; Calvin: the first benefit was his stay, the second their confirmation, which they forfeited."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Barnes reconstruct the two plans; Robertson: critics seized on the change; Ellicott: his trust in them led to the change."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: Paul planned to sail up the Aegean past Corinth, and a second blessing is the seed watered."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: I was minded, not I wrote; a double benefit, by letter and presence."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "confidence",
+   "second benefit",
+   "itinerary",
+   "charges of fickleness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -456,418 +595,84 @@
    }
   }
  },
- "10": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "range": "10-11",
-  "pericope_label": "Who delivered us from so great a death, and doth deliver: in whom we trust that he will yet deliver us; Ye also helping together by prayer for us, that for the gift bestowed upon us by the means of many persons thanks may be given by many on our behalf.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Take the adjective as one of quality rather than quantity, so that the sense is a terrible rather than a great death, and read rescue from it as a kind of resurrection; press the perfect tense of the hoping, which implies that the danger of relapse was not past and that life was for Paul a perpetual series of deliverances; and confess frankly that the sentence about many persons is difficult to understand."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Ascribe the deliverance solely to God as its author while allowing the prayers of the saints as helping causes; and make the sequence a rule about assurance, since the Lord, by accomplishing in part what he promised, bids us hope well for what remains, confirming his promises by as many pledges as we have received favours."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "State the ground of confidence in a line, that the circumstances were such that no human power could avail and the interposition was signal enough to be relied on hereafter; and set out the exchange in the prayers, that the prayers of many obtain the gift while the thanksgiving of many acknowledges the mercy, since even an apostle felt the prayers of the Church necessary."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the rare word rendered “sentence” mean?",
-    "sides": [
-     {
-      "position": "A judicial verdict, perhaps an actual condemnation to the wild beasts",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "A decision rendered, as always in Josephus, Polybius and the papyri",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "An opinion formed in their own breasts, neither a decree of heaven nor a magistrate's sentence",
-      "holders": [
-       "Gill",
-       "Calvin"
-      ]
-     },
-     {
-      "position": "A half-technical medical term for the opinion formed on a diagnosis, or possibly, from a cognate word in Hippocrates, the symptoms of a fatal disease",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone reads the word for “sentence” as a medical term and offers, from a cognate word frequent in Hippocrates, the alternative that the sense is “we had the symptoms of a fatal disease in us”."
-   },
-   {
-    "voice": "A.T. Robertson",
-    "note": "Alone concedes outright that the clause about thanks given by many persons is a difficult sentence to understand, after setting out the options."
-   }
-  ],
-  "themes": [
-   "so great a death",
-   "trust for the future",
-   "helping by prayer"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.18
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Chrysostom"
-  ],
-  "range": "12-14",
-  "pericope_label": "For our rejoicing is this, the testimony of our conscience, that in simplicity and godly sincerity, not with fleshly wisdom, but by the grace of God, we have had our conversation in the world, and more abundantly to you-ward. For we write none other things unto you, than what ye read or acknowledge; and I trust ye shall acknowledge even to the end; As also ye have acknowledged us in part, that we are your rejoicing, even as ye also are ours in the day of the Lord Jesus.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Admit the connexion is not obvious, report how others have joined it to the request for prayer, and prefer the wider context, that a man lately without hope of life found his confidence in having lived holily; note the manuscripts reading holiness for simplicity; and catch the play between reading and knowing fully, asking whether the added preposition means reading between the lines."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Enter the limitation that the glorying is before men and not before God; insist that the compound verb of knowing means more than the simple one, since a man may be silently convinced a thing is true and still not own it; and make the boasting mutual, since it was pious glorying in Paul to have brought them under Christ's obedience and in them to have been trained by such an apostle."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Do the etymology for everyone: simplicity is the not-compounded, having one end in view and no sinister purpose, while sincerity comes from the bright shining of the sun and means such purity as can stand God's light without the discovery of a blemish; then take the verb for conversation as a continual coming back to the point one set out from, acting toward God as the planets toward the sun."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "See why the boast stands exactly here: having ascribed all to God's mercies and their prayers, Paul might make the hearer supine, so he shows them something properly their own, a conscience pure and without guile, which avails not merely to comfort but to glorying."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Give the witness its standing &mdash; conscience is instead of a thousand witnesses, God's deputy in the soul, and its voice is the voice of God &mdash; and let it testify to the constant tenour of a life rather than to this or that single act."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does “in part” mean partly, or some of them?",
-    "sides": [
-     {
-      "position": "Some of them: a part conceded his uprightness while a faction denied it",
-      "holders": [
-       "Barnes",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The measure of the justice done him, which was real but not adequate",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Either may be intended, of the thing known or of the persons knowing",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone derives the verb rendered “had our conversation” from turning back again and expands it into a figure of circulation, acting toward God as the planets toward the sun, deriving all their light and heat and motion from him."
-   },
-   {
-    "voice": "Cyril of Jerusalem",
-    "note": "The catena carries a catechetical section here on the name Ecclesia and the first scriptural use of the word “assemble”, which never touches this verse; it is set aside for the same reason and, like the block at the third verse, cannot be declared under excluded_voices because of the label mismatch."
-   }
-  ],
-  "themes": [
-   "the testimony of conscience",
-   "simplicity and sincerity",
-   "reading and acknowledging"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.08
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "A.T. Robertson"
-  ],
-  "range": "15-16",
-  "pericope_label": "And in this confidence I was minded to come unto you before, that ye might have a second benefit; And to pass by you into Macedonia, and to come again out of Macedonia unto you, and of you to be brought on my way toward Judea.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Reconstruct the original itinerary in full, a voyage from Ephesus to Corinth, then Macedonia, then Corinth again, then Jerusalem, so that the Corinthians were to have two visits and not one; then ask whether the change really showed them less regard, and make much of the verb in the last clause, which expects them to escort him solemnly to the ship and perhaps into Asia."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Make the two benefits the eighteen months of first labour and the confirming visit that was to follow, then turn the disappointment into an accusation, since by their own ingratitude the Corinthians hindered his coming and deprived themselves of the second, paying the penalty of their own fault; and allow, with Chrysostom, that the word may mean joy, while preferring the simpler sense."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Reverse the order others give and put Macedonia first with Corinth on the return, reading the phrase to mean that he would sail up the Aegean leaving Corinth to the west; report the manuscripts that read joy for grace while judging grace the better sense; and make the two benefits the sowing of the seed of life and its watering."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Draw the moral rather than the itinerary: good men should be careful to preserve the reputation of sincerity and constancy, should not resolve except upon mature deliberation, and should not change what they have resolved but for weighty reasons."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Which leg of the journey came first in the original plan?",
-    "sides": [
-     {
-      "position": "Corinth first, then Macedonia, then Corinth again, then Jerusalem",
-      "holders": [
-       "Ellicott",
-       "Barnes",
-       "Gill",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Macedonia first and Corinth on the return, the phrase meaning that he would sail up the Aegean leaving Corinth to the west",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is the word “benefit” or “joy”?",
-    "sides": [
-     {
-      "position": "Benefit or grace, which expresses the meaning best",
-      "holders": [
-       "Clarke",
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Joy, on the reading of Westcott and Hort",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Joy, as Chrysostom took it",
-      "holders": [
-       "Chrysostom (as reported by Calvin)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "Alone turns the disappointed visit against the readers, arguing that by their own ingratitude they hindered his coming and so deprived themselves of the second benefit, paying the penalty of their own fault."
-   }
-  ],
-  "themes": [
-   "the promised visit",
-   "a second benefit",
-   "brought on my way"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  }
- },
  "17": {
   "voices": [
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
-   "A.T. Robertson"
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "17-18",
   "pericope_label": "When I therefore was thus minded, did I use lightness? or the things that I purpose, do I purpose according to the flesh, that with me there should be yea yea, and nay nay? But as God is true, our word toward you was not yea and nay.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Weigh the word for levity as lightness of weight applied to the mind, and read the interrogative as a sharp denial; define purposing after the flesh as forming plans for one's own ease and abandoning them when they prove inconvenient; and ask when the Corinthians can have heard of the plan at all, allowing that either a lost letter or Timothy's commission is possible and no evidence decides."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Ask whether the promise was ever made absolutely, without the condition attached; supply the insinuation being answered, that a man who broke his word about coming was not to be trusted in his ministry either; and observe Paul deliberately transferring the calumny from his person to his doctrine, while admitting it does not follow that a man faithful in doctrine is truthful in everything else."
+    "summary": "Gill: not selfish ends nor confidence in his own strength; the false apostles argued from the broken promise to the unreliable doctrine; Calvin: neither fickle nor rash, the flesh being men's presumption against providence."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Robertson, Ellicott and JFB weigh lightness and the double yea; JFB: the doctrine is not changeable like his purposes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the world seizes on small things against ministers; the word of verse 18 is his promise, ordered otherwise by providence."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the Spirit's servant is not lord of his own purpose; the preaching is of God and cannot lie."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Put the accusation as two plain questions, whether the purpose was formed without due consideration and whether it was abandoned through fickleness; name the two faults that keep men's purposes from being performed, changing them hourly and forming them rashly, which God punishes by defeating the plans of those who determine as though not subject to his will; and give the reason for the delay, uncertainty about their state."
+    "summary": "Clarke: his postponement came from uncertainty about their state; Wesley: the whole tenor of doctrine."
    }
   ],
   "debates": [
    {
-    "question": "When had the Corinthians heard of the plan Paul defends?",
+    "question": "What is our word in verse 18?",
     "sides": [
      {
-      "position": "Either from a lost letter or from Timothy's commission; no evidence decides between them",
+      "position": "The doctrine he preached",
       "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Where does the yea-yea and nay-nay formula come from?",
-    "sides": [
-     {
-      "position": "From the rule of the Sermon on the Mount and of James, quoted against Paul with a sneer by a teacher of the circumcision party",
-      "holders": [
-       "Ellicott"
+       "JFB",
+       "Calvin",
+       "Wesley",
+       "Chrysostom",
+       "Gill"
       ]
      },
      {
-      "position": "From the same two passages, on the evidence of the wording alone",
+      "position": "His promise to come",
       "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "From the ordinary conduct of carnal men who change their purposes as their interest dictates",
-      "holders": [
-       "Clarke",
-       "Wesley"
+       "Poole",
+       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone asks when the Corinthians can have heard of the abandoned plan at all, and alone suggests that the yea-yea formula was quoted against Paul from the Sermon on the Mount by a teacher of the circumcision party — making the passage indirect evidence that the words of the Lord Jesus were cited as rules of life."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the charge of levity",
+   "lightness",
+   "according to the flesh",
    "yea and nay",
-   "as God is true"
+   "faithful word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -886,81 +691,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.11
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "19": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "Matthew Poole",
    "Albert Barnes",
-   "A.T. Robertson"
+   "John Calvin",
+   "Charles Ellicott",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Wesley"
   ],
   "range": "19-20",
   "pericope_label": "For the Son of God, Jesus Christ, who was preached among you by us, even by me and Silvanus and Timotheus, was not yea and nay, but in him was yea. For all the promises of God in him are yea, and in him Amen, unto the glory of God by us.",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Set out the two reasons for the obligation to veracity, that Christ always showed it and God is always true to his promises, and report the agreement that the doctrine rather than the person is meant; then concede with candour that forensically this is hardly an adequate defence, being an argument of ethical congruity, and report the better manuscripts that read in him is the Yea, wherefore also by him is the Amen."
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott, Vincent and Robertson read the Son of God as proof of unchangeable doctrine; Vincent and Robertson take in him yea has come to pass as Christ's life proving true."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Ask why Apollos goes unnamed while Silvanus and Timothy are named, and answer that the more a man was assailed by calumniators the more careful Paul was to defend him; insist that the preaching contained nothing but Christ, held forth pure and undisguised rather than presented in a new shape after the manner of Proteus; and rest all the promises on Christ alone, since in no other is the Father propitious to us."
+    "summary": "Gill: eternal Son and anointed Christ; Calvin: Paul preached Christ alone, pure of human inventions, and every promise rests on Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Son of God by eternal generation; promises through Christ, applied by the Spirit and by ministers."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Paul names his fellow-teachers for credibility, and the promises of resurrection and incorruption are always true."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Turn the doctrine back into the argument &mdash; had he been a worldly man he must have had the same secular interest in view when he first preached to them &mdash; and distribute the two words of the verse, the promise coming originally by Christ and so yea, having its fulfilment through him and so amen, or four ways at once between God promising and men believing, apostles and hearers."
+    "summary": "Wesley: yea with God promising, amen with men believing; Clarke argues from the fulfilment of promises by their ministry."
    }
   ],
-  "debates": [
-   {
-    "question": "Is the appeal to Christ's truthfulness an adequate defence?",
-    "sides": [
-     {
-      "position": "Not forensically: it is an argument of ethical congruity, resting on the improbability that one who preached the absolutely true Christ should palter with a double sense",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "It is sufficient, since Paul was bound to veracity both by Christ's example and by God's fidelity to his promises",
-      "holders": [
-       "Barnes",
-       "Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "Alone asks why Apollos goes unmentioned while Silvanus and Timothy are named, and alone uses Proteus for the changeable Christ that Paul refused to preach."
-   },
-   {
-    "voice": "John Wesley",
-    "note": "Alone distributes the yea and the amen four ways at once, between God promising and men believing, and between the apostles and their hearers."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the Son of God preached",
-   "Silvanus and Timothy",
-   "yea and amen"
+   "Son of God",
+   "yea and amen",
+   "promises of God",
+   "Silvanus and Timothy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -979,19 +768,23 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.1
    }
   }
  },
  "21": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
+   "Matthew Poole",
    "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Cyril of Jerusalem"
   ],
   "range": "21-22",
@@ -999,70 +792,47 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Trace the whole defence back to God so that nothing looks like boasting, noting who each pronoun covers; render the phrase into Christ rather than in him, as an actual incorporation, and date the anointing to baptism or the laying on of hands; then give the seal its legal weight from the papyri, and trace the word for earnest from Hebrew through Phoenician traders into Greek, Latin, Italian, French and even popular Scotch."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Vincent, Robertson and JFB take anointing, sealing and earnest as gifts of the Spirit; Ellicott links the anointing and seal with baptism or the laying on of hands."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Turn the ratification inward: God always has his Amen, but such is our vanity that we do not utter ours in return except when he testifies surely in our hearts by his Spirit, since to keep pace with God in steadfastness is not in man's power; and catalogue the uses of seals before choosing the certifying sense, the assurance God gives his people of their interest in his love."
+    "summary": "Gill: the Spirit himself is the seal, not any ordinance, and the saints shall not finally fall; Calvin: the Spirit confirms the Amen of faith within us."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: believers anointed as kings and priests; the sealing both confirms God's love and renews the soul; grace alone makes us stand."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Read the anointing of the ministry rather than of believers at large, the miraculous gifts attesting an extraordinary calling and preserving them from dissimulation of every kind; identify the earnest with the pledge Judah gave Tamar and conclude that without it there can be no glory; and mark the distinction English blurs, that a pledge is restored when the debt is paid while an earnest is not taken away but completed."
+    "summary": "Wesley: oil of gladness; an earnest is completed, not taken back; Clarke: unction for ministry, with miraculous gifts."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Put the verse to a use none of the others attempt, citing it among the proofs that Paul and his fellow apostles were full of the Holy Ghost."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who is glorified by the fulfilment of the promises?",
-    "sides": [
-     {
-      "position": "Christians generally, in whom and through whom the promises are fulfilled",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "The preacher rather than the hearer, as the context determines",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The ministry, by whose instrumentality the promises were fulfilled to them",
-      "holders": [
-       "Gill",
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone writes the history of the word for “earnest”, from a Hebrew verb through Phoenician traders to Greece, Carthage and Rome, its shortening in Roman law because the full form was felt vulgar, and its survival into Italian, modern French and popular Scotch."
+    "summary": "Chrysostom: he who gave the root and earnest will give the rest."
    },
    {
-    "voice": "John Wesley",
-    "note": "Alone marks the distinction the English blurs, that a pledge is restored when the debt is paid while an earnest is not taken away but completed."
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Jerusalem cites the earnest of the Spirit to show the apostles were full of the Holy Ghost."
    }
   ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "establishing and anointing",
-   "the seal",
-   "the earnest of the Spirit"
+   "anointed",
+   "sealed",
+   "earnest of the Spirit",
+   "established in Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1081,121 +851,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.07
    }
   }
  },
  "23": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Chrysostom"
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "range": "23-24",
   "pericope_label": "Moreover I call God for a record upon my soul, that to spare you I came not as yet unto Corinth. Not for that we have dominion over your faith, but are helpers of your joy: for by faith ye stand.",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Note that the chapter division falls in the wrong place and set out the reconstruction by which the change of purpose was made before the first epistle, Paul choosing to try a letter and let the church discipline the offender itself; correct the rendering to a calling of God to witness against his own soul, and deny that the adverb can mean not yet; then name the closing retraction as a delicate correction of a misapprehension."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson and Vincent: the oath calls God as witness; the Greek is \"no more\", not \"as yet\"; Paul denies lording it over faith. Barnes applies the verse to synods, councils and the pope."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Read the oath as an indirect reproach, since it would be unfair that Paul be grieved through their fault and worse that they assent to a calumny putting an innocent man in the place of the guilty; treat the words as a full oath sworn by the living God, the searcher of hearts; and frame the last verse as an objection anticipated &mdash; do you then act so tyrannically?"
+    "summary": "Gill and Calvin: the oath is lawful; ministers cannot give or command faith, which is subject to God's word alone."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: a perfect form of oath, lawful in weighty matters; spared their purses or persons."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Assemble from the letters themselves the state of Paul's reputation at Corinth, his doctrine opposed and his apostleship questioned; draw from the oath the conclusion that Christ cannot have designed to forbid all swearing, and notice that Paul says elegantly to Corinth rather than to you at the moment he intimates his power to punish; then turn the denial of dominion into a charge against those who claimed the right without the warrant, in a time of thick darkness that might be felt."
+    "summary": "Wesley: dominion over faith is God's alone, and the oath shows Christ did not forbid all swearing; Clarke: apostles had a sense of dominion in doctrine, others do not."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Refuse to smooth over the contradiction &mdash; above he says he is led everywhere by the Spirit, here that staying away was his own act &mdash; and canvass three ways out, preferring the one in which the Spirit forbade at first and Paul afterwards concurred on his own conviction."
+    "summary": "Chrysostom: \"your faith\", not \"you\", is gentler; no one can compel belief; the letter is gentler than the first."
    }
   ],
-  "debates": [
-   {
-    "question": "Did Paul stay away by the Spirit's direction or by his own choice?",
-    "sides": [
-     {
-      "position": "A contradiction stands here and must be faced: three solutions are possible, and the likeliest is that the Spirit forbade at first and Paul afterwards concurred on his own conviction",
-      "holders": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "By his own choice, made before the first epistle was written, in order to try the effect of a letter first",
-      "holders": [
-       "Paley (as reported by Barnes)",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "By his own choice, to give them space to amend before he should be obliged to excommunicate",
-      "holders": [
-       "Clarke",
-       "Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How far may an apostle claim dominion over faith?",
-    "sides": [
-     {
-      "position": "So far as prescribing articles of belief and forbidding contrary doctrine, which was essential to the office, but never in a lordly manner",
-      "holders": [
-       "Clarke",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Not at all in appearance: the word is a half-apology, since the readers have a standing-ground in their faith independently of him",
-      "holders": [
-       "Ellicott",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "The disclaimer is entered lest the ministers be thought to assume tyrannical power over the churches",
-      "holders": [
-       "Gill",
-       "Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Chrysostom",
-    "note": "Alone states the contradiction outright — that Paul has just said he is led everywhere by the Spirit and now says the staying away was his own act — and canvasses three solutions rather than choosing the easiest."
-   },
-   {
-    "voice": "John Wesley",
-    "note": "Alone uses the oath as an argument that Christ cannot have designed to forbid all swearing, and alone notices that Paul says “to Corinth” rather than “to you” at the moment he intimates his power to punish."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone extends the denial of dominion over faith into a polemic against those who claimed the right without apostolic warrant, threatening perdition for doctrines opposed to the letter of Scripture, in a time of thick darkness that might be felt."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "I call God to record",
-   "to spare you",
-   "not lords over your faith"
+   "oath",
+   "spared you",
+   "dominion over faith",
+   "helpers of joy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1216,9 +930,6 @@
     "checked_by": "self",
     "expansion": 0.06
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  }
 }
