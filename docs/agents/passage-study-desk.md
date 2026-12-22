@@ -27,8 +27,12 @@ older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
 - **Built 2026-12-22:** key words ranked by how unusual they are in the passage (keyness against the
   whole Testament), so John 3 leads with "born" and "believe". Each card shows "×8 of 97": 8 times here,
   97 in the Testament.
-- **Not built yet** (the plan's improvements 3–4): ready-made Desk layouts by purpose, and spelled-out
-  side labels.
+- **Built 2026-12-22:** ready-made Desk layouts. "Start with" in the Desk's toolbar offers Read (Bible +
+  Passage Study), Word study (Bible + Word Dossier + Original Language), Sermon or lesson (Bible + Passage
+  Study + My Notes) and Compare versions (Bible + Compare). They are also in the Layouts menu. Each
+  opens at the last passage read with the passage panels linked; saved and shared layouts now keep
+  which panels are linked.
+- **Not built yet** (the plan's improvement 4): spelled-out side labels.
 
 **Roles.**
 - **N - Bible Study** owns these pages.
@@ -44,7 +48,7 @@ older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
 | `assets/js/reader-rail.js`, `assets/js/reader.js` | "Study this chapter" (button; on a phone, the first chip above the chapter) |
 | `scripts/build-word-counts.py` | Writes `data/strongs/counts-greek.json` and `counts-hebrew.json` (each word's count across the Testament, and the Aramaic total) from data/interlinear; `--check` says if they are stale |
 | `assets/js/notebook.js`, `assets/js/notes-db.js` | Passage notes are the My Study note `n_ch_<book>_<ch>` (old `bsw_study_notes_*` moved in) |
-| `assets/js/desk.js`, `assets/js/desk-frame.js`, `src/pages/desk/` | The Desk: panels in iframes, linking, named and shared layouts (`bsw_desk_layouts_v1`) |
+| `assets/js/desk.js`, `assets/js/desk-frame.js`, `src/pages/desk/` | The Desk: panels in iframes, linking, ready-made layouts (`READY`), named and shared layouts (`bsw_desk_layouts_v1`) |
 | `src/pages/study/passage/` | The stand-alone Passage Study page, also used as a Desk panel |
 
 ## How to make one change, start to finish
@@ -76,5 +80,7 @@ older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
   `python scripts/build-word-counts.py`, then `scripts/build-offline-manifest.py`.
 - **The study path's questions are about method only.** "Hear the church" asks where commentators
   differ and why; it never gives an answer. N - theology reads any change to their wording.
+- **The Bible version is one setting for the whole site**, not per panel, so "Compare versions" pairs a
+  Bible panel with the Compare page rather than two Bibles in different versions.
 - **The Desk's panels are iframes.** Test linking through the real Desk, not by opening a panel's
   page alone.

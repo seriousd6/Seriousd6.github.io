@@ -1088,6 +1088,33 @@ async function checkStudyPath() {
   return bad;
 }
 
+// Step 4, improvement 3: the four layouts in the Desk's toolbar
+async function checkReadyLayouts() {
+  const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + (ok ? ': ' + JSON.stringify(ok).slice(0, 300) : '')); };
+  const wait = async (until, n = 75) => { for (let i = 0; i < n; i++) { await sleep(200); if (await run(`(() => { try { return ${until}; } catch (e) { return false; } })()`) === true) return true; }
+    return String(await run(`(() => { try { return JSON.stringify(${until}); } catch (e) { return e.message; } })()`)); };
+  const paths = "[...document.querySelectorAll('.desk-panel iframe')].map(f => { try { return f.contentWindow.location.pathname; } catch (e) { return '?'; } }).sort().join(' ')";
+  const linked = "[...document.querySelectorAll('.desk-panel')].filter(p => !p.querySelector('.desk-panel__btn--link').hidden).every(p => p.querySelector('.desk-panel__btn--link').getAttribute('aria-pressed') === 'true')";
+  await send('Emulation.setDeviceMetricsOverride', { width: 1360, height: 900, deviceScaleFactor: 1, mobile: false });
+  await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1500); await run(clearAll);
+  await run(`localStorage.setItem('bsw_history', JSON.stringify(['Romans 8', 'John 3']))`);
+  await send('Page.navigate', { url: SITE + '/desk/' });
+  need(await wait("document.querySelectorAll('.desk-ready__btn').length === 4"), 'the Desk does not offer four ready-made layouts');
+  await run("document.querySelector('.desk-ready__btn[data-ready=\"word\"]').click()");
+  need(await wait(`${paths} === '/ol/verse/ /ol/word/ /read/'`), 'Word study is not the Bible, the Word Dossier and the Original Language');
+  need(await wait(linked), 'Word study: its panels are not linked');
+  const bible = "[...document.querySelectorAll('.desk-panel iframe')].find(f => f.contentWindow.location.pathname === '/read/').contentWindow";
+  need(await wait(`${bible}._readerNavState && ${bible}._readerNavState.bookId === 'romans' && ${bible}._readerNavState.ch === 8`), 'Word study: the Bible does not open at the last passage read');
+  await run("document.getElementById('desk-layouts-btn').click()");
+  need(await wait("document.querySelectorAll('.desk-lay-ready').length === 4"), 'the Layouts menu does not list the ready-made layouts');
+  await run("document.querySelector('.desk-lay-ready[data-ready=\"sermon\"]').click()");
+  need(await wait(`${paths} === '/notes/ /read/ /study/passage/'`), 'Sermon or lesson is not the Bible, Passage Study and My Notes');
+  need(await wait("/Romans 8/.test([...document.querySelectorAll('.desk-panel iframe')].find(f => f.contentWindow.location.pathname.startsWith('/study/')).contentWindow.document.querySelector('.study-desk__ref')?.textContent || '')"), 'Sermon or lesson: Passage Study is not at the last passage read');
+  await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1200); await run(clearAll);
+  await send('Emulation.clearDeviceMetricsOverride', {});
+  return bad;
+}
+
 async function checkDesk() {
   const bad = [], need = (ok, what) => { if (ok !== true) bad.push(what + (ok ? ': ' + JSON.stringify(ok).slice(0, 300) : '')); };
   const P = (url, link) => ({ t: 'p', id: 'x', url, title: '', link });
@@ -1179,7 +1206,8 @@ async function reportNotes() {
   let n = 0;
   const only = process.argv.includes('--study');
   for (const [name, check] of [['Notes are never lost: loading, cleared and full storage, backup, restore, sync folder, no database', checkNotes], ['Marking words in the Bible and in a Library work, and My Study', checkMarks],
-    ['From reading John 3 to a note in My Study, on a computer and a phone', checkStudyPath], ['The Desk: linked Bible panels, Passage Study, map and Word Dossier follow; an unlinked one does not', checkDesk]].slice(only ? 2 : 0)) {
+    ['From reading John 3 to a note in My Study, on a computer and a phone', checkStudyPath], ['The Desk: linked Bible panels, Passage Study, map and Word Dossier follow; an unlinked one does not', checkDesk],
+    ['The Desk: ready-made layouts open at the last passage read, their panels linked', checkReadyLayouts]].slice(only ? 2 : 0)) {
     errors = []; const bad = await check(); if (errors.length) bad.push('script errors: ' + [...new Set(errors)].slice(0, 3).join(' | '));
     console.log((bad.length ? 'FAIL  ' : 'ok    ') + name); bad.forEach((b) => console.log('        ' + b)); n += bad.length ? 1 : 0;
   }

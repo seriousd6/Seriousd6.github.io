@@ -21,6 +21,15 @@
 }
 .desk-toolbar__title { font-weight: 800; letter-spacing: -0.01em; font-size: 0.95rem; }
 .desk-toolbar__hint { font-size: 0.76rem; color: var(--color-muted); }
+/* Ready-made layouts (desk.js READY): the way in for a reader who has not built a layout */
+.desk-ready { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
+.desk-ready__label { font-size: 0.78rem; color: var(--color-muted); }
+.desk-ready__btn {
+  font-family: var(--font-ui); font-size: 0.8rem; font-weight: 650; min-height: 28px; padding: 0.25rem 0.7rem; cursor: pointer;
+  border: 1px solid var(--color-primary); border-radius: 999px; background: none; color: var(--color-text);
+}
+.desk-ready__btn:hover { background: color-mix(in srgb, var(--color-primary) 10%, transparent); }
+.desk-ready__btn:focus-visible { outline: 2px solid var(--color-accent, var(--color-primary)); outline-offset: 2px; }
 .desk-toolbar__spacer { flex: 1; }
 .desk-toolbar__btn {
   font-family: var(--font-ui);
@@ -275,6 +284,7 @@
 
 @media (max-width: 900px) {
   .desk-toolbar__hint { display: none; }
+  .desk-toolbar { flex-wrap: wrap; }
   .desk-panel { border-radius: 0; border-left: none; border-right: none; }
 }
 
@@ -347,6 +357,15 @@
 }
 .desk-lay-savebtn:hover, .desk-lay-share:hover { border-color: var(--color-primary); }
 .desk-lay-share { display: block; width: 100%; margin-top: 0.45rem; }
+.desk-lay-head { margin: 0.15rem 0.2rem 0.3rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted); }
+.desk-lay-head:not(:first-child) { margin-top: 0.6rem; padding-top: 0.5rem; border-top: 1px solid var(--color-border); }
+.desk-lay-ready {
+  display: block; width: 100%; text-align: left; font-family: var(--font-ui); font-size: 0.85rem; padding: 0.35rem 0.5rem;
+  border: none; border-radius: 6px; background: none; color: var(--color-text); cursor: pointer;
+}
+.desk-lay-ready span { display: block; font-size: 0.78rem; color: var(--color-muted); }
+.desk-lay-ready:hover { background: color-mix(in srgb, var(--color-primary) 10%, transparent); }
+.desk-lay-keys { margin: 0.55rem 0.2rem 0; font-size: 0.76rem; line-height: 1.45; color: var(--color-muted); }
 
 /* P12: keyboard-focusable dividers */
 .desk-divider:focus-visible {

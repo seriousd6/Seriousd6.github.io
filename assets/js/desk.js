@@ -85,7 +85,9 @@ function _load() {
 // absolute paths.
 function _stripTree(n) {
   if (n.t === 's') return { t: 's', d: n.d, r: n.r, a: _stripTree(n.a), b: _stripTree(n.b) };
-  return { t: 'p', url: n.url, title: n.title };
+  var p = { t: 'p', url: n.url, title: n.title };
+  if (n.link) p.link = true;   // a saved or shared layout keeps which panels follow each other
+  return p;
 }
 function _reviveTree(n) {
   if (!n || (n.t !== 's' && n.t !== 'p')) throw new Error('bad node');
@@ -95,7 +97,7 @@ function _reviveTree(n) {
              a: _reviveTree(n.a), b: _reviveTree(n.b) };
   }
   var url = (typeof n.url === 'string' && n.url.charAt(0) === '/' && n.url.charAt(1) !== '/') ? n.url : null;
-  return { t: 'p', id: _nid(), url: url, title: String(n.title || '') };
+  return { t: 'p', id: _nid(), url: url, title: String(n.title || ''), link: !!n.link };
 }
 function _namedLayouts() {
   try { return JSON.parse(localStorage.getItem(NAMES_KEY) || '{}'); } catch (e) { return {}; }
@@ -112,6 +114,38 @@ function _applyTree(tree) {
   _layout();
   _save();
 }
+// ── Ready-made layouts (plan Step 4, improvement 3) ─────────────────────────
+// INTENT: a reader should not have to build a layout to use the Desk. Four layouts by purpose, each opening at the
+//   last passage read (bsw_history; John 1 the first time) with the panels that follow a passage linked, so moving the
+//   Bible moves the rest. They are ordinary trees: once applied, the reader can split, close, save or share them.
+// CHANGE? Add one = an entry in READY (k is the toolbar button's data-ready; build(ref) returns a stripped tree).
+// VERIFY: /desk/ → "Word study" → Bible beside Word Dossier over Original Language, all three linked; tap a Greek word
+//   in the Bible → the Dossier shows it.
+function _lastRef() {
+  try { var h = JSON.parse(localStorage.getItem('bsw_history') || '[]'); if (typeof h[0] === 'string' && h[0]) return h[0]; } catch (e) {}
+  return 'John 1';
+}
+function _P(url, title, link) { return { t: 'p', url: url, title: title, link: !!link }; }
+function _S(d, r, a, b) { return { t: 's', d: d, r: r, a: a, b: b }; }
+var READY = [
+  { k: 'read', label: 'Read', does: 'The Bible beside Passage Study',
+    build: function (q) { return _S('row', 0.6, _P('/read/?ref=' + q, 'Bible', true), _P('/study/passage/?ref=' + q, 'Passage Study', true)); } },
+  { k: 'word', label: 'Word study', does: 'The Bible, a word\u2019s dossier, and the verse in Hebrew or Greek',
+    build: function (q) { return _S('row', 0.5, _P('/read/?ref=' + q, 'Bible', true),
+      _S('col', 0.55, _P('/ol/word/', 'Word Dossier', true), _P('/ol/verse/', 'Original Language', true))); } },
+  { k: 'sermon', label: 'Sermon or lesson', does: 'The Bible, Passage Study and your notes',
+    build: function (q) { return _S('row', 0.38, _P('/read/?ref=' + q, 'Bible', true),
+      _S('row', 0.5, _P('/study/passage/?ref=' + q, 'Passage Study', true), _P('/notes/', 'My Notes', false))); } },
+  { k: 'compare', label: 'Compare versions', does: 'The Bible beside every version, verse by verse',
+    build: function (q) { return _S('row', 0.45, _P('/read/?ref=' + q, 'Bible', true), _P('/compare/?ref=' + q, 'Compare', true)); } }
+];
+function _applyReady(k) {
+  var r = READY.filter(function (x) { return x.k === k; })[0];
+  if (!r) return;
+  _applyTree(_reviveTree(r.build(encodeURIComponent(_lastRef()).replace(/%20/g, '+'))));
+  try { localStorage.setItem(HINT_KEY, '1'); } catch (e) {}   // these layouts are linked already: no linking tip
+}
+
 function _shareLink() {
   var json = JSON.stringify(_stripTree(_root));
   var b64  = btoa(unescape(encodeURIComponent(json)))
@@ -920,6 +954,11 @@ function _renderLayoutsMenu() {
   var saved = _namedLayouts();
   var names = Object.keys(saved).sort();
   _layMenuEl.innerHTML =
+    '<p class="desk-lay-head">Ready-made</p>' +
+    READY.map(function (r) {
+      return '<button type="button" class="desk-lay-ready" data-ready="' + r.k + '"><b>' + _esc(r.label) + '</b><span>' + _esc(r.does) + '</span></button>';
+    }).join('') +
+    '<p class="desk-lay-head">Saved</p>' +
     (names.length
       ? names.map(function (n) {
           return '<div class="desk-lay-row">' +
@@ -932,8 +971,12 @@ function _renderLayoutsMenu() {
       '<input type="text" class="desk-lay-name" placeholder="Layout name" maxlength="40" aria-label="Layout name">' +
       '<button type="button" class="desk-lay-savebtn">Save</button>' +
     '</div>' +
-    '<button type="button" class="desk-lay-share">Copy share link</button>';
+    '<button type="button" class="desk-lay-share">Copy share link</button>' +
+    '<p class="desk-lay-keys">Ctrl+Shift+→ or ↓ splits a panel, Ctrl+Shift+Enter enlarges it, Ctrl+Shift+Backspace closes it. Drag a panel\u2019s bar to move it.</p>';
 
+  _layMenuEl.querySelectorAll('.desk-lay-ready').forEach(function (btn) {
+    btn.addEventListener('click', function () { _applyReady(btn.getAttribute('data-ready')); _closeLayoutsMenu(); });
+  });
   _layMenuEl.querySelectorAll('.desk-lay-load').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var tree = _namedLayouts()[btn.getAttribute('data-n')];
@@ -1024,6 +1067,9 @@ export function initDesk() {
 
   var addBtn = document.getElementById('desk-add-btn');
   if (addBtn) addBtn.addEventListener('click', _addPanelToRoot);
+  document.querySelectorAll('.desk-ready__btn').forEach(function (b) {
+    b.addEventListener('click', function () { _applyReady(b.getAttribute('data-ready')); });
+  });
   var layBtn = document.getElementById('desk-layouts-btn');
   if (layBtn) layBtn.addEventListener('click', function () { _toggleLayoutsMenu(layBtn); });
 
