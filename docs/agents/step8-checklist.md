@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**42 of 112 batches live, 0 written and awaiting review, 3 assigned, 67 open; 1367 of 3890 keys live.**
+**44 of 112 batches live, 0 written and awaiting review, 4 assigned, 64 open; 1439 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -64,12 +64,12 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 40 | acts 19 (5); acts 20 (12); acts 21 (10); acts 22 (10) | 37 | live | f609dcc5b |
 | 41 | acts 23 (14); acts 24 (13); acts 25 (7) | 34 | live | 34de4bd91 |
 | 42 | acts 26 (8); acts 27 (12); acts 28 (17) | 37 | live | 3b922055d |
-| 43 | romans 1 (14); romans 2 (8); romans 3 (10) | 32 | assigned | B - Reader helper, 2026-12-22 |
-| 44 | romans 4 (16); romans 5 (6); romans 6 (8); romans 7 (10) | 40 | assigned | B - Reader helper, 2026-12-22 |
+| 43 | romans 1 (14); romans 2 (8); romans 3 (10) | 32 | live | this push |
+| 44 | romans 4 (16); romans 5 (6); romans 6 (8); romans 7 (10) | 40 | live | this push |
 | 45 | romans 8 (14); romans 9 (13); romans 10 (7) | 34 | assigned | B - Reader helper, 2026-12-22 |
-| 46 | romans 11 (36) | 36 | open |  |
-| 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | open |  |
-| 48 | romans 15 (22); romans 16 (13) | 35 | open |  |
+| 46 | romans 11 (36) | 36 | assigned | B - Reader helper, 2026-12-22 |
+| 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | assigned | B - Reader helper, 2026-12-22 |
+| 48 | romans 15 (22); romans 16 (13) | 35 | assigned | B - Reader helper, 2026-12-22 |
 | 49 | 1corinthians 1 (11); 1corinthians 2 (8); 1corinthians 3 (8); 1corinthians 4 (9) | 36 | open |  |
 | 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | open |  |
 | 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | open |  |

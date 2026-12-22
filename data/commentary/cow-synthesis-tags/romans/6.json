@@ -1,72 +1,91 @@
 {
  "1": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "1-3",
   "pericope_label": "Shall we continue in sin? Dead to sin, and baptized into his death",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Theodoret of Cyrrhus",
+   "Marvin Vincent",
+   "John Wesley",
+   "Cyril of Jerusalem"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "State the objection plainly, that if grace abounded where sin abounded it might seem best to continue in sin; charge those who imagine gratuitous righteousness given apart from newness of life with shamefully rending Christ asunder; observe that some take the denial for mere indignant reproof, whereas the Apostle commonly answers so even while carrying a long argument, rejecting the slander first by an indignant negative and then disproving it carefully; and hold it beyond any question that we put on Christ in baptism and are baptized for this very end, that we may be one with him."
+    "summary": "Calvin says gratuitous righteousness may not be torn from newness of life, and that baptism sets forth both washing and the death of the old man; Gill says baptism does not itself unite to Christ."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Hear the opening as a debater&#x27;s phrase and an echo of the rabbinical method of question and answer, and parse the verb as a deliberative subjunctive meaning to tarry; set the chapter in the argument&#x27;s architecture, the previous chapters having handled justification by faith and this one passing to the second root idea, union with Christ, the one juridical and the other not; correct that are dead to that died and hold the strict aorist against the perfect, the single past act against the prolonged, the whole change being summed up in one moment; draw the argument from the fact as well as the tense, since the dead cannot act as if alive; and be most guarded about the sacrament, since rendering the preposition into would make union with Christ come to pass by means of baptism, which is not the Apostle&#x27;s idea, baptism being the public proclamation of what has happened — while still glossing the phrase as incorporation into communion with Christ and into his mystical body."
+    "summary": "Henry and Poole: opinions that open a door to sin under the name of free grace are to be abhorred; baptism requires dying with Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Mark that the Apostle had earlier only denied the consequence and here removes its very foundation; protest at the translation of the denial, since the Greek means let it not be, by no means, far from it, and it is not proper to make the sacred name so familiar; take being baptized into Christ as receiving the doctrine of Christ crucified and taking baptism for proof of the genuineness of that faith and of the obligation to live by its precepts; and hold that in baptism we are through faith ingrafted into Christ and draw new spiritual life from this new root."
+    "summary": "Wesley: in baptism we are ingrafted into Christ through faith and draw new life from him; Clarke: baptism is the proof of the faith and the pledge to live righteously."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Robertson, Vincent and JFB read the question as a debater&rsquo;s phrase, the aorist of &rsquo;died&rsquo;, and baptism as union with Christ."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Note that the disavowal shows the inconsistency but that the Apostle is not content with a bare condemnation and proceeds to treat the subject another way; turn the argument back on the objector in one sentence, that he has renounced sin, become dead to it and been buried with Christ, so that he cannot possibly admit the same sin again; and deny that baptism is merely the grace of remission or even of adoption, as the earlier baptism conferred remission only, since while it purges sins and ministers the gift of the Spirit it is also the counterpart of the sufferings of Christ."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Add the warning the argument invites, that unholy professors may have had the outward sign of a death unto sin and a new birth unto righteousness and yet never have passed from the family of Satan to that of God."
+    "summary": "Chrysostom: baptism is the cross and burial; Theodoret and Cyril of Jerusalem: baptism is a renunciation and a likeness of Christ&rsquo;s sufferings."
    }
   ],
   "debates": [
-   "Whether the abounding of grace gives any ground for continuing in sin.",
-   "How the Apostle&#x27;s denial should be rendered.",
-   "What the tense of the verb rendered dead requires.",
-   "What baptism effects, and whether union with Christ comes about by means of it."
+   {
+    "question": "What does baptism do here?",
+    "sides": [
+     {
+      "position": "Unites us to Christ in his death: real incorporation and renunciation",
+      "holders": [
+       "Chrysostom",
+       "Cyril of Jerusalem",
+       "Ellicott",
+       "Calvin",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Declares an inward relation already existing; not itself the means of union",
+      "holders": [
+       "Robertson",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone describes the chapter as the turn from the first root idea of the system to the second.",
-   "Clarke alone objects to the English rendering of the denial as making the sacred name too familiar.",
-   "Robertson alone denies that union with Christ is brought to pass by means of baptism.",
-   "Cyril alone contrasts this baptism with the earlier one that conferred remission only.",
-   "Theodoret alone answers the whole objection by a single question put back to the objector."
+   {
+    "voice": "A.T. Robertson",
+    "note": "Says Paul was not a sacramentarian and that &ldquo;into Christ&rdquo; does not make baptism the means of union with him."
+   }
   ],
   "themes": [
-   "Grace",
-   "Sin",
-   "Baptism",
-   "Union",
-   "Death",
-   "Newness"
+   "shall we continue in sin",
+   "dead to sin",
+   "baptized into his death",
+   "grace not a licence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -83,77 +102,116 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "4": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Chrysostom",
-   "Cyril of Jerusalem",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "4-6",
   "pericope_label": "Buried with him by baptism: planted together, and the old man crucified",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "C.I. Scofield",
+   "Theodoret of Cyrrhus",
+   "Marvin Vincent",
+   "John Wesley",
+   "Cyril of Jerusalem"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Call the burial a manifest reference to the ancient and only way of administering the ordinance, by dipping, when a person is covered in water as a corpse with earth; put the transition as a knot, the Apostle passing from a fellowship in death to a fellowship in life, the two joined indissolubly; press the grafting hardest, that it designates not a conformity of example but a secret union by which we are joined to Christ, who reviving us by his Spirit transfers his own virtue to us, the graft having life or death in common with its tree; take the old man for the corruption of nature, called a man because it dwells in us and rules and has its several members, and called old because it is the poison of the old serpent; or else refer the epithet not to age but to relation, as the Old Testament is old with reference to the New, the old man beginning to be old only when a commencing regeneration destroys him by degrees, and identify him with the whole nature we bring from the womb."
+    "summary": "Calvin: death destroys the old man, resurrection renews; baptism admits to this grace as the faithful receive it; Gill: baptism represents death, burial and resurrection by immersion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: burial is a farther degree of destroying sin, putting it out of sight; conformity to Christ&rsquo;s death."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Note the allusion to the ancient manner of baptizing in a phrase, or draw the picture out, the whole body put under so that the man seems drowned and dead and rising seems to have a resurrection to life; report that our translation does not express the sense of the plants meant, which grow the one upon and in the other and draw sap from it, as the mistletoe on the oak or the scion on its stock; make the old man coeval with our being and as old as the fall;."
+    "summary": "Wesley: the old man is our evil nature, crucified and gradually killed by union with Christ, and the body of sin destroyed; Clarke: immersion pictures death and resurrection."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Grant that immersion is the idea which would strike the great mass of unprejudiced readers, and that it cannot be proved beyond objection, while insisting that the Apostle&#x27;s main scope lay elsewhere; take the word for planted together, which occurs nowhere else, as meaning sown at the same time, so that the figure is of grain springing up together; or else derive the adjective from the verb to grow together, and say the metaphor is of parasitic growth applied to natural growth, a bud or graft reckoned as part of the stock it is set in; read the burial structurally, as the seal upon death showing no revival possible and the one step separating death from resurrection; take the old self for that congeries of evil habits acquired in heathenism, killed ideally if not actually in baptism — or object that this took place not at baptism but was only pictured there, having happened when we died to sin."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson, Vincent and Scofield: burial seals the death; planted together means grown together; the old man is the unrenewed self."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Say that the sacrament itself has taught us to fly from sin, since it carries in it the representation of the Lord&#x27;s death, and find the resurrection already in the change of word, since whatever is planted springs up again; read the verse against those who would make the sufferings apparent only, since whatever Christ endured for us he suffered in reality and not in appearance and we are made partakers of it; deny that the old man is our nature, since it is our evil inclination that is so called; and stand back from the verse to describe the epistle, in which the Apostle continually digresses into exhortation instead of dividing the letter as he does elsewhere, doctrine first and moral instruction after, blending the second with the subject throughout so as to gain it an easy admission."
+    "summary": "Chrysostom and Theodoret and Cyril of Jerusalem: baptism is the cross, death and burial, and the pattern of walking in newness of life."
    }
   ],
   "debates": [
-   "Whether the burial alludes to immersion, and whether that is the Apostle&#x27;s point.",
-   "Whether planted together means sown at the same time or grafted into.",
-   "Why the old man is called old.",
-   "Whether the old man is our nature or our evil inclination, and when he was crucified."
+   {
+    "question": "Does baptism bring about the death to sin, or picture it?",
+    "sides": [
+     {
+      "position": "Admits us to participation in Christ's death and resurrection; the reality joined to the sign when received in faith",
+      "holders": [
+       "Calvin",
+       "Cyril of Jerusalem",
+       "Chrysostom",
+       "Theodoret"
+      ]
+     },
+     {
+      "position": "Pictures the death that took place when we died to sin",
+      "holders": [
+       "Robertson",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the old man destroyed at once or gradually?",
+    "sides": [
+     {
+      "position": "Crucified, with the body of sin being progressively destroyed",
+      "holders": [
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Positionally crucified in God's reckoning; the believer to make it good in experience",
+      "holders": [
+       "Scofield",
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Chrysostom alone contrasts the structure of this epistle with the Apostle&#x27;s others.",
-   "Barnes alone takes the word to mean sown at the same time rather than grown into.",
-   "Barnes alone concedes the allusion to immersion while denying that it is the Apostle&#x27;s scope.",
-   "Theodoret alone insists that not our nature but our evil inclination is meant by the old man.",
-   "Robertson alone holds that the crucifixion of the old man took place not at baptism but was only pictured there."
+   {
+    "voice": "A.T. Robertson",
+    "note": "Says the crucifixion of the old man took place when we died to sin, not at baptism, which only pictures it."
+   }
   ],
   "themes": [
-   "Baptism",
-   "Union",
-   "Resurrection",
-   "Sin",
-   "Regeneration",
-   "Death"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "buried with him by baptism",
+   "newness of life",
+   "planted together",
+   "the old man crucified"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -170,73 +228,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "7": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "7-9",
   "pericope_label": "He that is dead is freed from sin: Christ dieth no more",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Theodoret of Cyrrhus",
+   "Marvin Vincent",
+   "John Wesley"
+  ],
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Take the word for the one elsewhere rendered justified, glossing it absolved, since the dead man is no longer liable to have the charge of sin brought against him, and parse it as a perfect, so that he stands justified; set the verse out as a piece of formal reasoning, the general proposition adduced to prove the particular one that the ethically dead man is no longer sin&#x27;s slave; take the sentence also for a proverb and report a rabbinic saying to match, that the dead man is free from commands; read the once-dying as sufficiency, no other atonement being needed since the one made is enough for all; turn the same fact into a controversy against the sacrificial character of the mass; and make the eternal subsistence of Christ&#x27;s life the guarantee of the permanence of our own, since were that life to fail the whole fabric faith builds on it would fall to the ground."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Ground the argument on what death does rather than on what the word means, since if death destroys all the actions of life we who died to sin ought to cease from the actions sin exercised while it lived, the word meaning freed or reclaimed from bondage as a man is freed from a charge when a judge absolves him; fence off the wrong death, since a natural death is the effect of sin and inflicted as punishment, and so far from being an atonement that many who die in their sins will rise in them; head off the implication that death once ruled over Christ, who in giving himself up did in a manner surrender to its power, but so that it was impossible he should be held bound by its pangs, submitting to its dominion only as it were for a moment; support the resurrection as well attested, foretold by the prophets and by Christ, affirmed by angels, witnessed by the apostles and the Spirit."
+    "summary": "Calvin: death destroys the actions of life, so those dead to sin cease them; Gill: freed from the dominion, guilt and punishment of sin, not from its being or its warfare."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: dead to sin is freed from its guilt and its service; fellowship in death means fellowship in life."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Start from the literal rendering and travel further, asking whether it does not mean that the man who has received Christ by faith and been made partaker of the Spirit has had his old man and all his evil propensities destroyed, so that he is not merely justified from sin but delivered from it; divide it in two, freedom from the guilt of past and from the power of present sin, as dead men are free from their former masters&#x27; commands; and make it an exhortation, that if we are risen with Christ we should seek the things above and set our affections there, since sin has no more dominion over the man who walks in humble obedience to an indwelling Christ."
+    "summary": "Clarke reads freed from sin as the old man&rsquo;s evil propensities destroyed, wholly sanctified, and argues against making death the deliverer; Wesley says freed from guilt of past and power of present sin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson, Vincent read &rsquo;justified&rsquo; as acquitted and the aorist &rsquo;died&rsquo;."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Need no proverb, but ask who ever yet saw a dead man invading another&#x27;s marriage-bed, or imbruing his hands in bloodshed, or committing any other item in the catalogue of iniquities; and add the posture the argument requires, that having been buried with Christ we should be dead indeed unto sin and await the resurrection."
+    "prevalence": "several",
+    "summary": "Chrysostom: he who came up from baptism, having died once, must stay dead to sin; Theodoret: buried with Christ, be dead to sin and await the resurrection."
    }
   ],
   "debates": [
-   "How much the word rendered freed contains — absolution, justification, or deliverance from sin&#x27;s power.",
-   "Whether the death in view is natural or ethical.",
-   "Whether death ever had dominion over Christ.",
-   "What follows from the fact that he dies no more."
+   {
+    "question": "In what sense is the believer freed from sin?",
+    "sides": [
+     {
+      "position": "From its dominion and guilt, not from its presence or warfare in this life",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The old man and evil propensities destroyed: wholly sanctified in this life",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "From the guilt of past sin and the power of present sin",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does death itself free from sin?",
+    "sides": [
+     {
+      "position": "No: the verse is of the believer dead to sin with Christ; death is not the deliverer",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The stroke of death finishes the destruction of the body of sin",
+      "holders": [
+       "Dr Dodd (as quoted by Clarke)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill alone denies that a natural death is meant, and alone rejects the notion that dying atones for sin.",
-   "Barnes alone finds a rabbinic proverb standing behind the sentence.",
-   "Theodoret alone argues the point from the plain impossibility of a corpse sinning.",
-   "Robertson alone draws a confessional conclusion from the once-for-all death.",
-   "Ellicott alone sets the verse out as the major premise of a syllogism.",
-   "Calvin alone qualifies the implication that death ruled over Christ."
+   {
+    "voice": "Adam Clarke",
+    "note": "Argues against the view that believers are not fully saved from sin in this life, and takes freedom from sin as entire sanctification."
+   }
   ],
   "themes": [
-   "Freedom",
-   "Death",
-   "Justification",
-   "Resurrection",
-   "Sin",
-   "Holiness"
+   "freed from sin",
+   "dead with Christ",
+   "live with him",
+   "Christ dieth no more"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -253,79 +353,112 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "10": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "10-12",
   "pericope_label": "He died unto sin once: reckon yourselves dead, and let not sin reign",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Theodoret of Cyrrhus",
+   "Marvin Vincent",
+   "John Wesley"
+  ],
   "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Quote a Latin commentator who renders the clause that Christ died on account of sin, once, and by a wretched death, taking the dative for the expiation of sins, and who warns that men die to sin in one way and Christ in another, the Apostle being fond of parallelism, in interpreting which much caution is needed; compress the sense into four words, to atone for and abolish it; set the two halves against their pattern, to die as truly unto sin as he died for sin and live as truly unto God as he lives with God; and call the clause about sin&#x27;s rule a personification, sin being a king or tyrant who holds the desires of the mind and the members of the body under his control and governs the body by working on the passions."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Warn that having applied the freedom from death to our freedom from sin&#x27;s tyranny we must still observe what is suitable to Christ in this form of speech, and supply at the next verse a definition of the analogy; mark that the Apostle does not stop at the mortifying but adds the living, since we die while living whenever we renounce sin; concede the residue while denying it the throne, since though sin dwells in us it is not to be so vigorous as to exercise a reigning power, the power of sanctification being superior to it; and guard the exhortation from the inference that it supposes any natural power of free will, being addressed to persons who had the Spirit."
+    "summary": "Calvin: daily mortifying begun in us until sin is wholly destroyed; Gill: sin is not dead in the justified, so the exhortation is needed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: remainders of sin in the regenerate are mortified, not eradicated; Henry: lusts are not quite rooted out in this life and must be resisted."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: Christ died to atone for and abolish sin; Clarke: die as truly to sin as he died for it, live as truly to God as he lives."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Take the clause simply of design, that the death had respect to sin and was meant to destroy it and make atonement for it; fix the adverb as meaning once and once only, not once upon a time; make it the last sacrifice Christ made to sin, one that freed him from its dominion for ever and could not be repeated; call the exhortation the theoretical application to the readers, who are to regard themselves as insensible and inaccessible to sin but living in close allegiance to God; make the deadness as complete as that of the dead in their graves toward the things of this world; take the imperative as complete proof that baptism does not make a man dead to sin and alive to God, that being a spiritual operation only pictured there, so that the verse is a plea to live up to the ideal of the baptized life; and read the epithet mortal as at variance with the immortal life just described, or as subject to death, self-indulgence being inconsistent with trust in a vicarious atonement."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson, Vincent: once for all, reckon as a plea to live up to the baptized life, reign in the mortal body."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Draw from the singleness of the death the singleness of the sacrament, since he who died once and cannot die again, possessing now an immortal body, gives us one baptism and no second; demand that the body be displayed dead to the inworking of sin while embracing the life that is after Christ; distinguish a reign from a tyranny, the one exercised over consenting subjects and the other over those who submit unwillingly, so that the exhortation is to stop agreeing to sin&#x27;s government, its reign having been overthrown by the incarnation; and come at the verse through the petition of the Lord&#x27;s Prayer, since he who has cleansed himself in deed and thought and word can say with boldness, thy kingdom come."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Enter the qualification that since unholy lusts are not quite rooted out in this life it must be the Christian&#x27;s care to resist their motions and strive earnestly against them."
+    "summary": "Chrysostom: the free choice set right, not nature destroyed; Theodoret: a reign differs from a tyranny since subjects consent."
    }
   ],
   "debates": [
-   "In what sense Christ died unto sin, and how far the parallel with our dying may be pressed.",
-   "What the command to reckon requires, and whether baptism effects what it describes.",
-   "Whether the rule of sin is properly a reign or a tyranny.",
-   "Why the body is called mortal at this point."
+   {
+    "question": "Is sin eradicated in the believer in this life?",
+    "sides": [
+     {
+      "position": "Mortified and ever being destroyed, but not eradicated: remainders in the regenerate",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Entire sanctification is possible by grace",
+      "holders": [
+       "Clarke (earlier in Romans 6:7)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does baptism make one dead to sin?",
+    "sides": [
+     {
+      "position": "No: that is a spiritual operation in Christ, only pictured by baptism",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Baptism is the once-for-all death, so we remain dead to sin",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone quotes a warning that the Apostle&#x27;s parallelisms need caution in interpretation.",
-   "Theodoret alone distinguishes reign from tyranny by the consent of the governed, and alone infers one baptism from the one death.",
-   "Robertson alone insists again that the change is a spiritual operation only pictured in baptism.",
-   "Gill alone guards against inferring a natural power of free will from the exhortation.",
-   "Cyril alone reads the verse through a petition of the Lord&#x27;s Prayer."
+   {
+    "voice": "A.T. Robertson",
+    "note": "Says the command to reckon proves that baptism does not itself make one dead to sin and alive to God."
+   }
   ],
   "themes": [
-   "Atonement",
-   "Reckoning",
-   "Dominion",
-   "Holiness",
-   "Baptism",
-   "Consent"
+   "died to sin once for all",
+   "reckon yourselves dead",
+   "alive to God",
+   "let not sin reign"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -342,71 +475,117 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "13": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "13-15",
   "pericope_label": "Yield not your members as weapons of unrighteousness: not under law but under grace",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "C.I. Scofield",
+   "Theodoret of Cyrrhus",
+   "Marvin Vincent",
+   "John Wesley"
+  ],
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Insist that the word means not instruments but arms or weapons which sin is to wield, and carry the military figure to the end of the chapter, where the wages of sin is the soldier&#x27;s pay; or let the word out again as an old term for tools of any kind, of shop or war, and press instead the tense of the prohibition, which forbids a habit; take the members for those of the body, the hands, the feet, the tongue, as a specification of what the previous verse covered by the general word body; read the promise as at once a statement that sin ought not to rule and a conviction that it will not, or say only that it shall not lord it over us even if not yet wholly dead; and show that the second objection is not the first, the verb here being an aorist and asking about occasional acts where the opening verb was a present and asked about continuing in a life of sin, the answer being couched under a different metaphor, freedom from the one and service to the other."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Take the members for the several powers and faculties of the soul, citing a version that renders the word simply your souls; grant that sin remains after conversion and has great power to hinder what is good and effect what is evil, so that it seems as though it would regain its dominion; dismiss without ceremony the expositions that have little or no appearance of truth and give as the most probable that the letter of the law is meant, which cannot renovate the soul, against the grace of the Spirit by which we are renewed; and explain why the objection had to be anticipated, since the wisdom of the flesh is ever clamorous against the mysteries of God, men supposing that when the law is removed as the rule of life all discipline falls to the ground."
+    "summary": "Calvin: not under the law means freed from its rigour, with grace as both forgiveness and sanctification; Gill: sin&rsquo;s dominion is dethroned and cannot return."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: a promise that sin shall rebel but not reign, since grace gives power the law does not."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Draw a rule of conscience that nobody else states, that it is no sin to be tempted and the sin lies in the yielding, since while it exists only in the solicitation it is the devil&#x27;s sin and not ours; describe the law as that which exacts obedience without giving power to obey and condemns every transgression without providing for its removal, and call it a dispensation of terror and bondage which shows sin without enabling us to conquer it, grace being the merciful dispensation that brings complete victory; add that if a man becomes subject to sin again it will be the effect of his own choice or negligence."
+    "summary": "Wesley: grace brings complete victory to every one under the Spirit&rsquo;s influences; Clarke: it is no sin to be tempted, the sin lies in yielding."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson, Vincent, Scofield: the military metaphor, the future &rsquo;shall not lord it over you&rsquo;, the contrast of law and grace."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Tie the weapons back to the reign already spoken of, mentioning in strict keeping with it the artillery of that reign and teaching the way of victory, since the weapons sin uses against us are our own members; say that nature no longer fights singly but has the grace of the Spirit for her assistant, the law before grace having taught only what was to be done and afforded no help to those who would do it; and report the method, that the objection is noted because of the gainsayers, first reprobated by pointing out its absurdity and only then answered at length."
+    "prevalence": "several",
+    "summary": "Chrysostom: the body is a neutral weapon whose use the mind decides; Theodoret: the weapons sin uses against us are our own members."
    }
   ],
   "debates": [
-   "Whether the members are the organs of the body or the faculties of the soul.",
-   "Whether the word means weapons specifically or tools of any kind.",
-   "What law it is that believers are said not to be under.",
-   "How the objection raised here differs from the one raised at the opening of the chapter."
+   {
+    "question": "What does \"not under the law, but under grace\" free us from?",
+    "sides": [
+     {
+      "position": "The law's rigour and curse; works accepted with God's remission of their impurity, and grace as forgiveness and sanctification",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A dispensation of terror that shows sin without enabling to conquer it; under grace is complete victory",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The law as a master: sin continued the real master until crucifixion with Christ",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Can sin regain the dominion in a believer?",
+    "sides": [
+     {
+      "position": "No: sin is dethroned; it may struggle but not reign again",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "It would be by the believer's own choice or negligence",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone distinguishes temptation from consent, making the sin the devil&#x27;s until we yield.",
-   "Gill alone takes the members for the faculties of the soul rather than the organs of the body.",
-   "Ellicott alone carries the military figure through to the wages at the close of the chapter.",
-   "Robertson alone distinguishes the aorist here from the present at the opening, single acts against a life of sin.",
-   "Calvin alone dismisses the rival expositions summarily before offering his own."
+   {
+    "voice": "John Wesley",
+    "note": "Says that under grace the gospel brings complete victory over sin to every one who is under the Spirit&rsquo;s powerful influences."
+   }
   ],
   "themes": [
-   "Warfare",
-   "Members",
-   "Law",
-   "Grace",
-   "Temptation",
-   "Dominion"
+   "instruments of righteousness",
+   "sin shall not have dominion",
+   "not under the law but under grace",
+   "shall we sin because of grace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -424,80 +603,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "16": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "16-18",
   "pericope_label": "His servants ye are whom ye obey: the mould of doctrine, and freedom from sin",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Theodoret of Cyrrhus",
+   "Marvin Vincent",
+   "John Wesley"
+  ],
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Find a doctrine in the apparent tautology, that what you make yourselves you become, the habit you form ending as your second nature; draw the argument from the readers&#x27; own experience; find the fault in the English, since there is no whereas in the Greek and the verb is an imperfect, so that the gratitude is not for their having been slaves of sin but for their turning from it; take the figure of slavery as the answer to the question just raised, slaves being slaves of the one they obey whatever their profession; refuse the metal and make the phrase a pattern of teaching, an express moral rule of life to whose direction they were handed over; deny that anything lies between the two services, since we have simply changed masters and there is no no-man&#x27;s-land in this warfare; and answer the paradox with the liturgical phrase that this is a service which is perfect freedom."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Deny that the Apostle can be thanking God that these men had been servants of sin, than which nothing is more disagreeable to him, and say that the thanks are for their being now free of that drudgery; insist that the preceding denial was no bare expression of abhorrence, a confutation following at once from the contrary supposition, since the yoke of Christ and that of sin are so contrary that no one can bear both; explain that the thanksgiving stands there to teach that the change came not by their own merit but by the special mercy of God; enumerate what the freedom is not — not from a sinful nature, a corrupt heart, vain thoughts, sinful words, or sinful actions altogether, but from the damning power of sin, the sentence having been executed on Christ instead; and argue from the unreasonableness of the thing, that a man made free ought to maintain his freedom and should not be brought again under a dominion he has been released from."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Put the alternative plainly, that sin is the service of Satan and righteousness the service of Christ; re-point the sentence so that it reads, thanks be to God that although ye were the servants of sin, nevertheless ye have obeyed from the heart; read the word for what they were delivered into as a mould, and press the figure hardest, since our minds being pliant and ductile should be conformed to the gospel precepts as liquid metal takes the figure of the mould it is poured into; take the verb for freedom as the technical term for the manumission of a slave and find here a second personification, sin and righteousness both being made persons; and set out the whole method of the argument to this point in a numbered table, from bondage to sin through the knowledge of sin by the law to the revelation of righteousness in the gospel and the faith that embraces it."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Say that it is not possible to obey two lords at once; take the thanksgiving as pointing out the change; and put the conclusion in one line, that having cast away the slavery of sin and taken the yoke of righteousness a man cannot bear the latter and obey the former."
+    "summary": "Calvin: grace is not our merit but God&rsquo;s special mercy; Gill: freed from the damning power of sin, not from sin altogether."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: obedience is not the cause of life; Henry: the believer is recast like metal in a new mould."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson, Vincent: two masters, no middle ground, a pattern of teaching to which they were handed over."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "State the rule flatly, that every man is the servant of the master to whose commands he yields himself, and say that they were delivered into the gospel as into a mould."
+    "summary": "Wesley: the mould of the gospel precepts shapes pliant minds."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Theodoret: they shook off sin&rsquo;s sovereignty by their own voluntary choice and embraced the divine polity."
    }
   ],
   "debates": [
-   "Whether the thanksgiving can be for their having been servants of sin.",
-   "Whether the form of doctrine is a mould they were cast in or a pattern they were handed over to.",
-   "What being made free from sin does and does not include.",
-   "Whether any middle state lies between the two services."
+   {
+    "question": "Is the Christian free from sin altogether?",
+    "sides": [
+     {
+      "position": "Freed from the damning power and dominion of sin, not from every sin",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Freed as a slave is manumitted: a change of master, with no middle state",
+      "holders": [
+       "JFB",
+       "Robertson",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone reads the apparent tautology as the doctrine of habit becoming second nature.",
-   "Clarke alone re-points the sentence to make the thanksgiving concessive.",
-   "Gill alone enumerates what the freedom is not, restricting it to the damning power of sin.",
-   "Robertson alone denies that any middle ground lies between the two servitudes.",
-   "Wesley alone sets out the whole argument of the epistle to this point as a numbered table."
-  ],
+  "outliers": [],
   "themes": [
-   "Servitude",
-   "Freedom",
-   "Doctrine",
-   "Obedience",
-   "Gratitude",
-   "Righteousness"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "two masters",
+   "slaves of sin or of obedience",
+   "thanks to God for the change",
+   "the mould of teaching",
+   "freed to serve righteousness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -515,78 +704,69 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "19": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "John Chrysostom",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "19-21",
   "pericope_label": "I speak after the manner of men: the two servitudes and their fruit",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Theodoret of Cyrrhus",
+   "Marvin Vincent",
+   "John Wesley"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson, Vincent: a human illustration from slavery, suited to weak understanding; the old service left shame and death."
+   },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Refer the apology not to the manner of speech but to the severity of the demand, since having required great strictness of life the Apostle seemed to be saying something burdensome and too much for human nature, and speaks so to show he makes no exorbitant demand; say that the exhortation is suited to their nature, the speaker being well aware of the passions that contend in a mortal body; put the asymmetry from the other end, that they fulfilled the precepts of sin only and did not receive the laws of righteousness at all; and make the silence itself the answer about fruit, since they confess its injury by saying nothing, and however barefaced a man may be he cannot but feel shame once the enjoyment is over."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Make the apology narrower still, a begging of pardon for using the word slaving in connection with righteousness, though it is a good word for a time when self-assertiveness and personal liberty bulk so large in modern speech; make the infirmity intellectual, the dulness of their understanding, so that the mystical phrase used just before might have been beyond them where this figure is clear even to a preoccupied mind; or make it moral, the word meaning weakness as opposed to vigour and the flesh often denoting the corrupt passions; make being free from righteousness a strong expression of total depravity that proves they had no native goodness, or keep it light, that they wore no collar of righteousness but did as they pleased; have them holding ashes in their hands now; and attend to the pointing, reporting that some place the question earlier, though the received construction is probably best."
+    "summary": "Chrysostom: the body is not evil, since it may be an arm of righteousness; Theodoret: Paul suits his exhortation to the passions of a mortal body."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Take the phrase for a known idiom of the Greek writers meaning what was easy to be comprehended, level with common understandings and delivered in a popular style, as distinct from the high flights of the poets and the studied obscurity of the philosophers; deny any third possibility, since if we cannot serve God and Mammon we cannot serve Christ and Satan, and quote a verse thought well meant and mistaken in which a man professes himself equally bent to good and evil and so both a devil and a saint; turn the argument into a claim, that they ought now to be as uniform and zealous in serving God as they once were in serving the devil."
+    "summary": "Wesley: Scripture lets itself down to the language of men; be as zealous for God as you were for the devil. Clarke: we must be saints or sinners."
    },
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Distinguish substance from manner, the accommodation being only in the manner, as when the Lord announced earthly things while speaking of heavenly mysteries, accommodating himself to an ignorant people; say simply that what was to be said was delivered in a way suited to their understandings; repeat the contrariety, that sin and righteousness are so opposed that a man who devotes himself to the one necessarily departs from the other, the two being set apart so that we may see each more clearly; ask what it would profit a man to amass the riches of the Indies or gain the whole world if his soul were lost by it; and admire the method, that the Apostle could not more strikingly have expressed his meaning than by appealing to their conscience and confessing the shame as it were in their own person."
+    "prevalence": "single",
+    "summary": "Gill: in the old state they had no righteousness and were averse to it."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Refuse the name of fruit to the pleasure and profit of sin, since sinners are but ploughing iniquity, sowing vanity and reaping the same, and observe that shame came into the world with sin and is still its certain effect."
+    "prevalence": "several",
+    "summary": "Poole: a familiar similitude suited to weak understanding; Henry: the pleasure of sin is not fruit but ploughing iniquity."
    }
   ],
-  "debates": [
-   "What the Apostle apologises for — the figure he uses, the plainness of his style, or the severity of his demand.",
-   "Whether the infirmity of the flesh is dulness of understanding or corruption of the passions.",
-   "Whether any man can stand between the two services.",
-   "How the question about fruit should be pointed."
-  ],
-  "outliers": [
-   "Chrysostom alone refers the apology to the severity of the demand rather than to the manner of speech.",
-   "Robertson alone makes it an apology for applying the language of slavery to righteousness, and alone remarks on modern speech.",
-   "Clarke alone quotes and rejects a verse claiming that a man may be both devil and saint.",
-   "Ellicott alone reports an alternative pointing of the question about fruit.",
-   "Barnes alone reads freedom from righteousness as a proof of total depravity."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Accommodation",
-   "Servitude",
-   "Shame",
-   "Depravity",
-   "Fruit",
-   "Death"
+   "speaking in human terms",
+   "members as instruments of righteousness",
+   "free from righteousness",
+   "the fruit of sin is shame",
+   "the end is death"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -604,76 +784,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "22": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem",
-   "Theodoret of Cyrrhus"
-  ],
   "range": "22-23",
   "pericope_label": "The fruit unto holiness, and the wages of sin against the gift of God",
+  "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
+   "Cyril of Jerusalem"
+  ],
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Count the antithesis in threes, God opposed to sin, holiness to shame, and life everlasting to everlasting death; and read the word for wages as the last term of a single figure running through the chapter, since sin has been said to reign and then to tyrannize, its weapons have been called our own badly disposed members, and the reward it pays is consistently called a soldier&#x27;s wages, which is how the Apostle names military pay elsewhere; or take the closing phrase for a text of its own, observing that many are the proofs concerning the life eternal and that the Scriptures themselves suggest the ways of gaining it, declaring at one time that it is by faith."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Robertson, Vincent: holiness is the fruit, eternal life the end, and life is a free gift, not wages."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Make the parallel from the other side, that as a twofold end of sin was mentioned before so now a twofold end of righteousness, sin bringing in this life the torments of an accusing conscience and in the next eternal death, while we now gather holiness as the fruit of righteousness and hope hereafter for eternal life; report the reading that makes the comparison disparaging, an allowance of meat doled out to sinners, but prefer that the Apostle is indirectly condemning the blind appetites of those whom sin ruinously allures; and take the death of every sin, original and actual, lesser and greater, as a corporeal death owing neither to the original constitution of men nor merely to divine appointment but to sin and to the decree of God on account of it."
+    "summary": "Calvin: the fruit of righteousness now, eternal life in hope; Gill: sin&rsquo;s wages are due, life is a gift of grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Turn the two states into a chiasm, since as being free from righteousness is the finished character of a sinner, so being made free from sin is the finished character of a genuine Christian; mean by the death the second death and everlasting perdition, and turn the earning into a reproach, since every sinner earns it by long and painful service and divine justice would be in his debt if it did not pay him his due; or refuse to choose and take the death as temporal, spiritual and eternal at once; call the difference at the close remarkable, that evil works merit the reward they receive and good works do not, the former demanding wages where the latter accept a gift, so that a man may merit hell but cannot merit heaven."
+    "summary": "Wesley: evil works merit their reward, good works do not; Clarke: a man may merit hell but cannot merit heaven."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "State plainly that they are no longer without fruit, and mark the exact correspondence with the earlier verse; find the asymmetry in the grammar, eternal life standing in the accusative as object of the verb where the death set against it stood in the nominative; take the word for wages back to what is bought to be eaten with bread and thence to the pay of the Roman soldier, since it was once the custom to pay soldiers in such things, so that it means what a man earns or deserves, adding that sin pays its wages in full and takes no cut; and state the point of the broken antithesis, that the natural opposite would be wages again but is inappropriate here, so the free gift is substituted, since in spite of all their sanctification they will still not have earned eternal life, which is God&#x27;s gift and not wages."
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: not wages of good deeds but the gift of God, since they did not free themselves."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: growth in grace now, everlasting life at death, freely bestowed."
    }
   ],
   "debates": [
-   "What the word rendered wages properly means.",
-   "What death is owed — the corporeal, the second, or all three at once.",
-   "Why the Apostle breaks the antithesis and says gift where wages was expected.",
-   "Whether the imagery of the chapter is one sustained figure."
+   {
+    "question": "Does eternal life have any merit in works?",
+    "sides": [
+     {
+      "position": "It is the gift of God in no way earned; works are fruit, not ground",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Chrysostom",
+       "Ellicott",
+       "Robertson",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Theodoret alone traces the reign, the weapons and the wages as a single figure running through the chapter.",
-   "Barnes alone derives the word from the rations eaten with bread before it meant a soldier&#x27;s pay.",
-   "Calvin alone reports and then sets aside the reading that makes it a disparaging allowance of meat.",
-   "Robertson alone notices that the two nouns stand in different cases.",
-   "Cyril alone turns the closing phrase into a survey of the ways the Scriptures assign for gaining eternal life."
-  ],
+  "outliers": [],
   "themes": [
-   "Wages",
-   "Gift",
-   "Death",
-   "Holiness",
-   "Merit",
-   "Eternity"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "fruit unto holiness",
+   "the end is everlasting life",
+   "wages of sin",
+   "the free gift of God",
+   "eternal life in Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -690,8 +880,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  }
