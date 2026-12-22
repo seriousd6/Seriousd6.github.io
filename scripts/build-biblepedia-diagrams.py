@@ -3035,7 +3035,7 @@ synoptics = {
     "views": [
         {"title": "Mark first, and a second source",
          "text": "Most scholars today hold that Mark was written first and that Matthew and Luke each used it, along with a collection of Jesus' sayings, "
-                 "now lost, that they call Q (from the German Quelle, \"source\"). Luke says plainly that he used earlier accounts handed down \"by the initial "
+                 "now lost, that scholars call Q (from the German Quelle, \"source\"). Luke says plainly that he used earlier accounts handed down \"by the initial "
                  "eyewitnesses and servants of the word\" (Luke 1:1-3)."},
         {"title": "Other answers",
          "text": "Some hold Mark came first but that Luke used Matthew, with no Q (the Farrer view). The early church put Matthew first: Augustine thought Mark "
@@ -3043,7 +3043,7 @@ synoptics = {
                  "(the Griesbach view). Papias, about AD 120, says Mark wrote down Peter's preaching (Eusebius, Church History 3.39)."},
         {"title": "Why it matters",
          "text": "However the three are related, the church has received each as Scripture in its own right. Their agreement shows a shared witness to the same "
-                 "events; their differences show four writers, each with his own purpose, choosing and ordering what they tell."},
+                 "events; their differences show three writers, each with his own purpose, choosing and ordering what they tell."},
     ],
     "refs": ["Luke 1:1-4", "Matthew 1-28", "Mark 1-16", "Luke 1-24"],
     "articles": ["synoptic-gospels", "gospels", "matthew", "mark", "luke", "luke-gospel-of"],
