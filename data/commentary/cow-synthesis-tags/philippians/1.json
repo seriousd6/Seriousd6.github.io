@@ -1,79 +1,95 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "John Chrysostom",
    "John Calvin",
    "John Wesley",
-   "John Chrysostom"
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Marvin Vincent",
+   "C.I. Scofield"
   ],
-  "range": "1-2",
-  "pericope_label": "Servants of Christ to the saints at Philippi, with the bishops and deacons",
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": [
-     "Chrysostom"
-    ]
+    "summary": "Chrysostom reads 'saints in Christ Jesus' against Jewish claims and explains bishops and deacons as presbyters under the older interchange of titles, and the greeting to the clergy as thanks for their gift."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Calvin, Poole and Gill take bishop and presbyter as one office and deacons as stewards of the poor."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Clarke take bishops as presbyters; Wesley divides inward and outward care."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent and JFB work from the words and from Acts 20 and the Pastoral Letters."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sees two orders only, and the apostle's humility in the title 'servants'."
    }
   ],
   "debates": [
-   "What the greeting to bishops and deacons proves: Henry, Clarke, Robertson and Wesley all take bishop and presbyter as one office in the New Testament, Calvin adds that the later restriction of the name rests on no Scripture authority and let one man usurp dominion over his colleagues, while Ellicott grants the indifferent use of the titles but insists it in no way weakens the second-century development of the Episcopate",
-   "Why Paul omits the title of apostle: Chrysostom says he writes to equals and has no injunctions to lay on them, while Clarke holds that his authority was simply not in question at Philippi"
+   {
+    "question": "Who are the 'bishops' of Philippi?",
+    "sides": [
+     {
+      "position": "Presbyters or elders, the same office under another name",
+      "holders": [
+       "Chrysostom",
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Wesley",
+       "Robertson",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Diocesan bishops of a metropolitan see (the view Poole reports and answers)",
+      "holders": [
+       "Poole (reporting an opponent)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes's refusal to let the battle of Philippi be the reason the town is remembered, since it was the first place in Europe where the gospel was preached",
-   "Barnes's report that two American missionaries visited the ruins in May 1834, saw what may have been the market-place where Paul and Silas were beaten, and found the road from Neapolis still paved throughout",
-   "Henry's observation that this is the only one of Paul's epistles in which no censure is implied or expressed"
+   {
+    "voice": "Adam Clarke",
+    "note": "States flatly that no such officer as the later bishop is meant here."
+   },
+   {
+    "voice": "John Chrysostom",
+    "note": "Explains Paul's writing to the clergy by their having sent Epaphroditus with the gift."
+   }
   ],
   "themes": [
-   "servant and apostle",
-   "the founding of the church at Philippi",
+   "servants of Christ",
+   "the saints in Christ Jesus",
    "bishops and presbyters",
-   "church order",
-   "the tone of the epistle"
+   "deacons",
+   "grace and peace"
   ],
+  "range": "1-2",
+  "pericope_label": "Servants of Christ to the saints at Philippi, with the bishops and deacons",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -91,82 +107,135 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "John Chrysostom",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "C.I. Scofield"
   ],
-  "range": "3-6",
-  "pericope_label": "Thanksgiving, fellowship in the gospel, and the work God will finish",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom gives God the work yet keeps their part: God looks to our purpose when he aids."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Calvin, Gill and Barnes rest the certainty of completion wholly on God, who does not forsake the work he began."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley reads the work as sanctification following justification, carried on to glory."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott and Vincent work from the Greek words and add the Philippians' co-operation."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Poole and Henry hold charitable hope of perseverance resting on God and remember Philippi with joy."
    }
   ],
   "debates": [
-   "What the fellowship in the gospel is: Barnes canvasses three views and decides for their liberality in supporting it, with Gill agreeing, while Henry argues from Paul's thanksgivings for other churches that it is more generally the fellowship of faith, hope and love",
-   "How far the confidence of verse six reaches: Barnes rests it wholly on God having begun the work and denies that man could give any such security, while Robertson insists God will not consummate it without their partnership and Ellicott places man's co-operation in the process between grace at the beginning and grace at the end",
-   "When the work is completed: Calvin prefers to carry it past death to the resurrection, since the departed have not yet reached what they aspire to, while Barnes takes the day of Christ as the judgment"
+   {
+    "question": "What is 'fellowship in the gospel' (v.5)?",
+    "sides": [
+     {
+      "position": "Their contribution to the work of the gospel",
+      "holders": [
+       "Gill",
+       "Robertson",
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Their sharing in the gospel and its blessings by faith",
+      "holders": [
+       "Calvin",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Both communion and bounty",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Sharing in Paul's labours",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'good work' that God will complete (v.6)?",
+    "sides": [
+     {
+      "position": "God's grace in the heart, not the preaching or their giving",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Sanctification following justification",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "God's work with their co-operation",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry's observation that Paul remembers with joy the very town where he was scourged and put in the stocks, counting his sufferings there his credit and his crown",
-   "Wesley's summary of the whole epistle in four words, I rejoice, rejoice ye, and his remark that this letter follows Ephesians as joy follows love",
-   "Calvin's distinction between assurance of one's own salvation, which is the inward witness of the Spirit and remains shut up, and the judgment we form of another, which rests only on the outward efficacy of the Spirit"
+   {
+    "voice": "John Gill",
+    "note": "Denies that the good work is the preaching, the church or their giving, taking it of grace in the heart."
+   }
   ],
   "themes": [
-   "joy in bonds",
-   "remembrance and prayer",
-   "fellowship and liberality",
-   "perseverance of the saints",
+   "thanksgiving",
+   "joy",
+   "fellowship in the gospel",
+   "he who began a good work",
    "the day of Christ"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "3-6",
+  "pericope_label": "Thanksgiving, fellowship in the gospel, and the work God will finish",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -184,87 +253,118 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "John Chrysostom"
+   "John Wesley"
   ],
-  "range": "7-8",
-  "pericope_label": "Held in the heart: partakers of grace, and the oath of affection",
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": [
-     "Chrysostom"
-    ]
+    "summary": "Chrysostom: Paul's longing is 'according to Christ', for their own sake, and he remembered them even in chains."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Calvin and Poole defend Paul's good hope and his oath as lawful and fitting for the church's good."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Clarke ground Paul's hope in their love and sharing in his sufferings and bounty, not a decree."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent and JFB weigh the Greek of 'in my heart' and 'bowels'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sees their sharing in the grace of his ministry as why he holds them in his heart."
    }
   ],
   "debates": [
-   "Who holds whom in the heart: Barnes and Ellicott take it that Paul holds the Philippians, Ellicott calling the order and context decisive, while Robertson holds that the Greek cannot decide it and Henry gives both readings",
-   "What the shared grace is: Ellicott prefers the marginal reading and identifies it with the grace given to Paul to preach to the Gentiles, while Barnes takes it of the divine favour attending his labours, in which they would share for having stood by him"
+   {
+    "question": "Who holds whom in the heart (v.7)?",
+    "sides": [
+     {
+      "position": "Paul holds the Philippians",
+      "holders": [
+       "JFB",
+       "Clarke",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Either; the Greek allows both",
+      "holders": [
+       "Robertson",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'grace' they shared?",
+    "sides": [
+     {
+      "position": "Sufferings and the gospel's defence, as a gift",
+      "holders": [
+       "Wesley",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The benefit of his ministry",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "Their practical help",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin's argument that the confirmation of the gospel cannot rest on the steadfastness of men, since though all men were liars God remains true, but that weak consciences are confirmed by such helps, the martyrs being so many seals by which the gospel is sealed in our hearts",
-   "Calvin quoting the saying that the blood of the martyrs is the seed of the Church, and adding that he had imitated it himself in a Latin poem",
-   "Chrysostom's observation that a flatterer would not have called God to witness, since that cannot be done without peril",
-   "Ellicott's remark that the parallel adjurations show in what sense the apostle understood the command to swear not at all"
+   {
+    "voice": "John Wesley",
+    "note": "Notes that Paul does not ground his confidence on a decree or on the perseverance of saints, but on his love for them and their sharing of grace."
+   }
   ],
   "themes": [
-   "mutual affection",
-   "fellowship in bonds",
-   "the defence of the gospel",
-   "martyrdom",
-   "the heart of Christ"
+   "right to think well of them",
+   "in my heart",
+   "partakers of grace",
+   "God is my witness",
+   "the bowels of Christ"
   ],
+  "range": "7-8",
+  "pericope_label": "Held in the heart: partakers of grace, and the oath of affection",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -282,15 +382,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "9": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
@@ -298,67 +401,71 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "9-11",
-  "pericope_label": "The prayer: love abounding in knowledge, and the fruits of righteousness",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: love that abounds with judgment and discrimination, and a righteousness through Christ, not merely moral."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "majority",
+    "summary": "Calvin, Gill, Poole and Barnes: fruits flow from grace and from the Spirit; knowledge guides love."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Clarke: spiritual sense, inward sincerity, all holy tempers and words filled in."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Robertson, Ellicott, Vincent and JFB work from 'discernment', 'try the things that differ', 'fruit' singular."
    }
   ],
   "debates": [
-   "Whether to render approve things that are excellent or try things that differ: Barnes says the margin gives the sense better and Gill follows it, while Ellicott defends the received rendering as carrying the idea of distinctive and relative excellence",
-   "What without offence means: Ellicott prefers the sense of giving no offence to others, while Calvin, though allowing the older exposition, prefers the passive sense of not stumbling ourselves as we go forward in our calling",
-   "Whether the fruit is righteousness or its product: Ellicott argues from the tense of the participle for the former, while Calvin is chiefly concerned to deny that the presence of such fruits proves righteousness before God"
+   {
+    "question": "What does 'approve the things that are excellent' mean (v.10)?",
+    "sides": [
+     {
+      "position": "Test the things that differ and choose the best",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Robertson",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Know what is profitable, not waste the mind on empty speculation",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke's figure of love as a river fed by rain and fresh streams until it floods the adjacent plains, set against Robertson's insistence that the perpetual flood still has banks",
-   "Calvin's dismissal of a reading that would make your love a title of address for the Philippians, like your reverence or your paternity, on the ground that no such expression occurs in Paul and such fooleries had not then come into use",
-   "Barnes's two derivations for sincerity, what is judged of in sunshine and what is without wax, like honey that is pure and transparent",
-   "Wesley's remark that the fire which burned in the apostle never says, it is enough"
+   {
+    "voice": "John Calvin",
+    "note": "Defines Christian wisdom as knowing what is advantageous, against fruitless speculation."
+   }
   ],
   "themes": [
-   "love and knowledge",
-   "spiritual discernment",
-   "sincerity",
-   "stumbling and offence",
-   "fruitfulness"
+   "love abounding",
+   "knowledge and discernment",
+   "approving the best",
+   "sincere and without offence",
+   "fruits of righteousness"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "9-11",
+  "pericope_label": "The prayer: love abounding in knowledge, and the fruits of righteousness",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -376,79 +483,120 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "12": {
   "voices": [
    "John Gill",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "C.I. Scofield"
   ],
-  "range": "12-14",
-  "pericope_label": "The bonds turned to furtherance: the praetorium and the emboldened brethren",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Paul answers their anxiety; God ordered that his bonds were known, and boldness grew."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Calvin, Gill, Poole and Barnes: the cross offends the flesh; his chains were for Christ and strengthened others."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Clarke: the sufferings furthered the gospel; his defence spread his doctrine."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and JFB weigh 'praetorium' and join 'in the Lord' to 'confident'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Paul cares lest sufferings offend believers."
    }
   ],
   "debates": [
-   "What the praetorium is: Barnes, Clarke and Calvin take it of the emperor's palace, Calvin naming it that of Nero, while Ellicott follows a modern scholar in making it the praetorian guard, a body of men rather than a place, and Robertson agrees while reporting that others argue for the judicial authorities of the imperial court",
-   "Why the brethren grew bolder: Barnes canvasses four explanations, including the unflattering one that some seized the chance to set themselves up as preachers, while Henry and Calvin take it wholly as the encouragement drawn from his constancy"
+   {
+    "question": "What is the 'praetorium' (v.13)?",
+    "sides": [
+     {
+      "position": "The whole praetorian guard",
+      "holders": [
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The barracks attached to Nero's palace",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The imperial court or palace",
+      "holders": [
+       "Clarke",
+       "Scofield",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'in the Lord' go with 'brethren' or 'confident' (v.14)?",
+    "sides": [
+     {
+      "position": "With being confident",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "With brethren, marking them from brethren after the flesh",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry's description of the case as a strange chemistry of Providence, extracting so great a good as the enlargement of the gospel out of so great an evil as the confinement of the apostle",
-   "Calvin's charge that we allow Christ crucified to be preached, but when he appears in connection with his cross we are thunderstruck at the novelty and avoid him, and that in the persons of those who bring us the gospel as well as in our own",
-   "Barnes on the chain: who would wish to be bound night and day to a living witness of all he did, to a spy on all his movements, never at liberty to be alone",
-   "Gill's observation that the bonds were not for debt, which the apostle took care never to run into, nor for any capital crime"
+   {
+    "voice": "Marvin Vincent",
+    "note": "Notes the Greek 'the more' implies a few held back from boldness."
+   }
   ],
   "themes": [
-   "providence and persecution",
-   "the offence of the cross",
+   "bonds and the furtherance of the gospel",
    "the praetorian guard",
-   "Caesar's household",
-   "courage from another's constancy"
+   "bold brethren",
+   "the offence of the cross"
   ],
+  "range": "12-14",
+  "pericope_label": "The bonds turned to furtherance: the praetorium and the emboldened brethren",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -466,83 +614,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "15": {
   "voices": [
    "John Gill",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "John Chrysostom"
+   "John Wesley"
   ],
-  "range": "15-18",
-  "pericope_label": "Preached of envy and of good will, and why either is cause for joy",
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": [
-     "Chrysostom"
-    ]
+    "summary": "Chrysostom: unbelievers preached Christ to inflame the emperor against Paul; Paul names only the result."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin, Poole and Gill: God works through wicked instruments; the true brethren helped Paul."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Clarke: contention and envy of Paul's success; Clarke names the Judaizers."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Robertson, Ellicott, Vincent and JFB read 'faction' and 'not purely' and name the Judaizing party."
    }
   ],
   "debates": [
-   "Who preached of envy: Barnes, Clarke, Ellicott and Robertson all identify them as Judaizing teachers and rivals within the church, while Gill insists they were true brethren and members of the church, since Paul owns them as brethren in the ministry and rejoices in their preaching",
-   "What not sincerely means: Ellicott says the rendering misleads, the word being not purely, and that no hypocrisy is charged but an admixture of partisanship, and Calvin argues from the context that the fault lay in the mind and not in the doctrine taught",
-   "How they added affliction to his bonds: Barnes calls the question unanswerable and conjecture useless, while Ellicott adopts the ancient view that they worked on his keepers to increase his confinement"
+   {
+    "question": "Who preached Christ 'of envy and strife'?",
+    "sides": [
+     {
+      "position": "Judaizing teachers",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Robertson",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Unbelievers wishing to inflame the emperor",
+      "holders": [
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "Brethren in profession, a party jealous of Paul",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin's answer to why men would persecute a doctrine they themselves approve, that ambition is blind, nay, it is a furious beast, with his admission that he had seen men in his own day preach the gospel only to gratify the rage of the wicked against pious pastors",
-   "Calvin's limit on the rejoicing: God may accomplish an admirable work by depraved instruments, but had the matter been in Paul's hand he would never have ordained such persons, and they are not on that account to be reckoned Christ's lawful ministers",
-   "Barnes's rule that even where others preach what we count error we may rejoice, since the most stammering announcement that man has a Saviour may save a soul, whereas ignorance could save none",
-   "Chrysostom's image of the lofty soul as a fortress on which nothing in this present life can fix its fangs, neither enmity nor slander nor plots"
+   {
+    "voice": "John Chrysostom",
+    "note": "Alone reads the envious preachers as unbelievers stirring up the emperor's wrath."
+   }
   ],
   "themes": [
-   "rivalry among preachers",
-   "the Judaizing party",
-   "motive and substance",
-   "joy in another's success",
-   "God using bad instruments"
+   "preaching from envy",
+   "preaching from love",
+   "added affliction",
+   "Christ is proclaimed",
+   "God's use of wicked instruments"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "15-18",
+  "pericope_label": "Preached of envy and of good will, and why either is cause for joy",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -560,171 +720,126 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "19": {
   "voices": [
    "John Gill",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
    "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "19-21",
-  "pericope_label": "Salvation through their prayers, and to live is Christ",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
-   }
-  ],
-  "debates": [
-   "What the salvation of verse nineteen is: Clarke takes it of temporal safety and release, Barnes names him among those he rejects and takes the trials themselves as means of salvation, Ellicott makes it a safety shown either in life or in death, Calvin denies it is bodily safety at all, Wesley reads a higher degree of glory, and Robertson reports both views and asks whether Paul held them together",
-   "How to construe to me to live is Christ: Barnes, Ellicott and Robertson all take Christ as the substance or scope of the life, while Calvin says interpreters have hitherto rendered it wrongly and makes Christ the subject of both clauses, gain in life and in death alike, with Clarke reading it the same way and Henry reporting it"
-  ],
-  "outliers": [
-   "Ellicott's observation that the apostle uses the first person for the chance of failure, I shall be ashamed, but says Christ shall be magnified for the triumph, since failure could only be his own fault and triumph his Master's strength",
-   "Calvin's caution that prayer and the supply of the Spirit, though joined in one clause, are not alike, the supply being the efficient cause and prayer a subordinate help",
-   "Barnes's comparison of the singleness with which Paul pursued this aim to that of a miser pursuing gold, with the remark that no believer regrets at death having lived so, though many regret that they did not"
-  ],
-  "themes": [
-   "the meaning of salvation",
-   "prayer and the Spirit",
-   "shame and boldness",
-   "life and death indifferent",
-   "Christ as gain"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
    "John Wesley",
-   "John Chrysostom"
+   "Cyril of Jerusalem",
+   "Matthew Poole"
   ],
-  "range": "22-26",
-  "pericope_label": "The strait betwixt two, and the confidence that he would abide",
   "schools": [
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": [
-     "Chrysostom"
-    ]
+    "prevalence": "several",
+    "summary": "Chrysostom: Paul has been delivered before; dying he does not die since Christ is his life. Cyril of Jerusalem names the Spirit's titles."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin and Gill: all things work together for good; Christ is gain in both life and death."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Clarke: a higher glory and larger supply of the Spirit; temporal safety, and heaven at death."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB weigh 'salvation' as safety or spiritual good, and 'earnest expectation'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Christ is the end, principle and rule of the Christian life."
    }
   ],
   "debates": [
-   "Whether the confidence that he would abide was fulfilled, and what kind of knowledge it was: Clarke states as fact that he was released after two years and Wesley calls it a prophetic notice, while Gill denies there is sufficient proof of the release and makes it conjectural knowledge, Barnes warns that know is not to be pressed, and Ellicott infers a limit to apostolic inspiration itself",
-   "How to construe the broken sentence about living in the flesh: Ellicott calls the received rendering inaccurate and perhaps a softening gloss, Robertson notes there is no if in the Greek and suggests I do not declare what I shall choose, and Barnes doubts whether the older rendering can be got out of the Greek at all"
+   {
+    "question": "What is the 'salvation' in v.19?",
+    "sides": [
+     {
+      "position": "Release or safety from prison",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Robertson (inclined)"
+      ]
+     },
+     {
+      "position": "Spiritual good and Christ's glory, whether by life or death",
+      "holders": [
+       "Barnes",
+       "Vincent",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Greater glory and Spirit's supply",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is Christ the subject of both clauses of v.21?",
+    "sides": [
+     {
+      "position": "Yes: Christ is gain in both life and death",
+      "holders": [
+       "Calvin",
+       "Poole (mentions it)"
+      ]
+     },
+     {
+      "position": "To live is Christ; to die is gain",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Ellicott",
+       "Henry",
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes taking the words for being in a strait from a ship at anchor when violent winds blow that would drive it to sea, his affection for them holding like the moorings while a heavenly influence bore upon him like the gale",
-   "Chrysostom's admission that we all shudder at death, some by reason of many sins, of whom he counts himself one, before he presses the apostle with the trader who might run into port, the wrestler who might be crowned, and the general who might refresh himself in the palace",
-   "Ellicott's conclusion that the apostolic inspiration, like the apostolic power of miracle, was a gift relative to the apostolic work and did not necessarily extend beyond it",
-   "Calvin's rule that the saints hold a sure persuasion only where they have a sure token from God, and expect everything else conditionally"
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the usual division of the two clauses and makes Christ the gain in both life and death."
+   }
   ],
   "themes": [
-   "the desire to depart",
-   "the strait between two goods",
-   "labour as fruit",
-   "apostolic inspiration",
-   "providence and expectation"
+   "turn to my salvation",
+   "prayer and the supply of the Spirit",
+   "earnest expectation",
+   "Christ magnified",
+   "to live is Christ",
+   "to die is gain"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "19-21",
+  "pericope_label": "Salvation through their prayers, and to live is Christ",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -742,15 +857,142 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "John Chrysostom",
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Marvin Vincent"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: life used for fruit is no reproach; death is no evil but punishment after it; prayers and alms for the faithful departed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "majority",
+    "summary": "Calvin, Gill, Poole and Barnes: with Christ at once; soul-sleep rejected; Paul's choice shows love of the brethren."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: labour is glorious fruit; Paul could not choose; a prophetic knowledge that he would remain."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson, Vincent and JFB parse the broken Greek of v.22 and the metaphor of departure."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is Paul's state after death (v.23)?",
+    "sides": [
+     {
+      "position": "With Christ at once, conscious, not sleeping",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A separation of soul and body until the resurrection",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How did Paul 'know' he would remain (v.25)?",
+    "sides": [
+     {
+      "position": "By the Spirit's prophetic notice",
+      "holders": [
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "By firm persuasion, not to be pressed",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Only conditionally, within God's providence",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Chrysostom",
+    "note": "Alone urges alms, prayers and the Offering for those who have departed in faith."
+   }
+  ],
+  "themes": [
+   "in a strait betwixt two",
+   "depart and be with Christ",
+   "far better",
+   "state of the departed",
+   "more needful for you"
+  ],
+  "range": "22-26",
+  "pericope_label": "The strait betwixt two, and the confidence that he would abide",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "27": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Marvin Vincent",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
@@ -758,63 +1000,86 @@
    "John Calvin",
    "John Wesley"
   ],
-  "range": "27-30",
-  "pericope_label": "Citizens worthy of the gospel, and the gift of suffering",
   "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: 'only' means seek nothing else; unity of spirit; suffering is a free gift of grace."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Calvin, Gill and Poole: suffering and faith are unmerited gifts; the wicked's rage is a token of their ruin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Clarke: unity and union of strength; suffering a privilege to the faithful."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Vincent, Robertson, Ellicott and JFB work from the citizenship, startled-horse and athletic metaphors."
    }
   ],
   "debates": [
-   "What the evident token is a token by: Ellicott refers it to their fearlessness, Clarke reports critics who refer it to the faith of the gospel itself, and Barnes to the persecution together with the constancy shown under it",
-   "Whether affliction can be called a ground of salvation: Calvin insists the word means a proof and not a cause, since Scripture nowhere teaches that the sufferings of the saints cause their salvation, and Henry guards the same point by denying that salvation is to be ascribed to bodily afflictions"
+   {
+    "question": "What is the 'conversation' worthy of the gospel (v.27)?",
+    "sides": [
+     {
+      "position": "The conduct of citizens of a heavenly kingdom",
+      "holders": [
+       "Ellicott",
+       "Vincent",
+       "Clarke",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Their life together in the church",
+      "holders": [
+       "Gill",
+       "Chrysostom",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is faith itself a gift (v.29)?",
+    "sides": [
+     {
+      "position": "Yes, an unmerited gift, with suffering",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Poole",
+       "Gill",
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's evidence that Christian fearlessness told even on its despisers, since the Stoics spoke of it with affected contempt as a kind of madness, a morbid habit, a sheer obstinacy",
-   "Robertson's borrowed line that the Christian gladiator does not anxiously await the signal of life or death from the fickle crowd",
-   "Calvin's claim that persecutions are in a manner seals of adoption and that in them God arrays us in his livery, followed at once by his complaint that more will be found to bid God retire with such gifts than to embrace them",
-   "Henry's rule that it is not simply the suffering, but the cause, and not only the cause but the spirit, which makes the martyr"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that fearlessness is a sign of divine strength but not an infallible one, since fanatical delusion has shown it."
+   }
   ],
   "themes": [
-   "citizenship of the gospel",
-   "unity and striving",
-   "fearlessness under persecution",
-   "suffering as a gift",
-   "faith as a gift"
+   "manner of life worthy of the gospel",
+   "citizens",
+   "one spirit",
+   "not terrified",
+   "suffering as a gift"
   ],
+  "range": "27-30",
+  "pericope_label": "Citizens worthy of the gospel, and the gift of suffering",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -832,8 +1097,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  }

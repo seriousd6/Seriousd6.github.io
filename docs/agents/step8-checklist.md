@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**59 of 112 batches live, 0 written and awaiting review, 4 assigned, 49 open; 1963 of 3890 keys live.**
+**60 of 112 batches live, 0 written and awaiting review, 3 assigned, 49 open; 1993 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -78,10 +78,10 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 54 | 2corinthians 2 (6); 2corinthians 3 (6); 2corinthians 4 (6); 2corinthians 5 (12); 2corinthians 6 (8) | 38 | live | e8874bba6 |
 | 55 | 2corinthians 7 (7); 2corinthians 8 (12); 2corinthians 9 (6); 2corinthians 10 (6); 2corinthians 11 (8) | 39 | live | ea6bdee31 |
 | 56 | 2corinthians 12 (6); 2corinthians 13 (8); galatians 1 (9); galatians 2 (11) | 34 | live | ea6bdee31 |
-| 57 | galatians 3 (7); galatians 4 (13); galatians 5 (10); galatians 6 (9) | 39 | live | this push |
-| 58 | ephesians 1 (18); ephesians 2 (6); ephesians 3 (12) | 36 | live | this push |
-| 59 | ephesians 4 (11); ephesians 5 (13); ephesians 6 (8) | 32 | live | this push |
-| 60 | philippians 1 (9); philippians 2 (9); philippians 3 (6); philippians 4 (6) | 30 | assigned | B - Reader helper, 2026-12-22 |
+| 57 | galatians 3 (7); galatians 4 (13); galatians 5 (10); galatians 6 (9) | 39 | live | 691c9672a |
+| 58 | ephesians 1 (18); ephesians 2 (6); ephesians 3 (12) | 36 | live | 691c9672a |
+| 59 | ephesians 4 (11); ephesians 5 (13); ephesians 6 (8) | 32 | live | 691c9672a |
+| 60 | philippians 1 (9); philippians 2 (9); philippians 3 (6); philippians 4 (6) | 30 | live | this push |
 | 61 | colossians 1 (11); colossians 2 (13); colossians 3 (8); colossians 4 (6) | 38 | assigned | B - Reader helper, 2026-12-22 |
 | 62 | 1thessalonians 1 (3); 1thessalonians 2 (7); 1thessalonians 3 (4); 1thessalonians 4 (7); 1thessalonians 5 (7); 2thessalonians 1 (8) | 36 | assigned | B - Reader helper, 2026-12-22 |
 | 63 | 2thessalonians 2 (8); 2thessalonians 3 (4); 1timothy 1 (6); 1timothy 2 (6); 1timothy 3 (5); 1timothy 4 (8) | 37 | assigned | B - Reader helper, 2026-12-22 |
