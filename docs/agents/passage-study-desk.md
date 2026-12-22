@@ -32,7 +32,9 @@ older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
   Study + My Notes) and Compare versions (Bible + Compare). They are also in the Layouts menu. Each
   opens at the last passage read with the passage panels linked; saved and shared layouts now keep
   which panels are linked.
-- **Not built yet** (the plan's improvement 4): spelled-out side labels.
+- **Built 2026-12-22:** the side tabs in whole words (Summary, Commentary, Versions, Biblepedia, which
+  were Synth, Comm., Vers., Pedia), with the rail widened from 52 to 70 px to hold them.
+- **All four of the plan's improvements are built.** Anything further in this lane needs David's go.
 
 **Roles.**
 - **N - Bible Study** owns these pages.

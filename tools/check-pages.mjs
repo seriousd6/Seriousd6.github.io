@@ -1055,6 +1055,8 @@ async function checkStudyPath() {
   need(await wait("document.activeElement && document.activeElement.id === 'sd-notes-ta'"), '"your notes" does not take the reader to the notes box');
   await run("(() => { const t = document.getElementById('sd-notes-ta'); t.value += '\\nBorn from above.'; t.dispatchEvent(new Event('input')); })()");
   need(await wait("/Saved in/.test(document.getElementById('sd-notes-said').textContent)"), 'writing a note does not say it was saved');
+  // the side tabs name their tools in whole words, each inside its tab
+  need(await wait("[...document.querySelectorAll('.study-rail__tab')].every(t => { const l = t.querySelector('.study-rail__label'), a = l.getBoundingClientRect(), b = t.getBoundingClientRect(); return a.left >= b.left && a.right <= b.right + 0.5 && a.height > 0; }) && /Commentary/.test(document.querySelector('.study-rail').textContent) && /Biblepedia/.test(document.querySelector('.study-rail').textContent) || [...document.querySelectorAll('.study-rail__label')].map(l => l.textContent)"), 'the side tabs are not whole words that fit their tabs');
   // key words lead with what this chapter is about, not the words every chapter uses
   need(await wait("(() => { const l = [...document.querySelectorAll('#sd-keywords .study-kw__lemma')].slice(0, 3).map(e => e.textContent); return l.includes('γεννάω') && l.includes('πιστεύω') && !l.includes('θεός') || l; })()"), 'John 3: the key words do not lead with born and believe');
   // the study path: seven stops; Observe asks its questions, puts them in the notes and is remembered for John 3
@@ -1081,6 +1083,7 @@ async function checkStudyPath() {
   need(await run(`(() => { const b = ${CHIP}, r = b.getBoundingClientRect(); return r.width > 0 && r.height >= 24 && r.right <= innerWidth && r.top < innerHeight || [r.width, r.height, r.right, r.top]; })()`), 'phone: the study chip is not in sight');
   await run(`${CHIP}.click()`); await sleep(400);
   need(await run(`${BTN}.getAttribute('aria-pressed') === 'true'`), 'phone: the study chip did not open Passage Study');
+  need(await wait("[...document.querySelectorAll('.study-rail__tab')].every(t => { const l = t.querySelector('.study-rail__label'), a = l.getBoundingClientRect(), b = t.getBoundingClientRect(); return a.left >= b.left && a.right <= b.right + 0.5 && a.height > 0; }) && /Commentary/.test(document.querySelector('.study-rail').textContent) && /Biblepedia/.test(document.querySelector('.study-rail').textContent)"), 'phone: the side tabs do not fit');
   await run("document.getElementById('sd-to-notes')?.click()");
   need(await wait("(() => { const t = document.getElementById('sd-notes-ta'), r = t && t.getBoundingClientRect(); return !!r && r.width > 200 && r.top >= 0 && r.bottom <= innerHeight; })()"), 'phone: the notes box cannot be reached');
   await send('Emulation.clearDeviceMetricsOverride', {});

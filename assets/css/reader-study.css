@@ -8,7 +8,7 @@
 /* Base / mobile: off-canvas drawer (slides in; no display toggle so it animates) */
 .reader-study-desk {
   display: flex;   /* overrides reader.css's display:none pre-load guard */
-  --sd-rail-w: 52px;
+  --sd-rail-w: 70px;   /* whole-word labels: "Commentary", "Biblepedia" */
   position: fixed;
   top: var(--header-h, 0); right: 0; bottom: 0;
   width: 92%; max-width: 440px; z-index: 950;
@@ -73,7 +73,7 @@
 .study-rail {
   flex: 0 0 var(--sd-rail-w); align-self: stretch;
   display: flex; flex-direction: column; gap: 1px;
-  padding: 0.25rem 0; overflow: hidden;   /* no scroll: every tool fits via short, single-line labels */
+  padding: 0.25rem 0; overflow: hidden;   /* no scroll: every tool fits, one line each */
   background: var(--color-surface-subtle, color-mix(in srgb, var(--color-accent) 6%, transparent));
   border-right: 1px solid var(--color-border);
 }

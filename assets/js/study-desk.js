@@ -1527,13 +1527,15 @@ var _BLADES = Object.create(null);
 //   built from the current passage + _bladeCtx. The first entry ('passage') is special — it
 //   closes blades back to the section list. Rail markup/wiring is in _buildDesk; active state
 //   is synced from _renderTopBlade / _closeBlades via _syncActiveTool.
-// VERIFY: Open the desk → a left rail lists Passage · Synthesis · Word · Encyc. · Book; click
+// Labels are whole words (plan Step 4, improvement 4, 2026-12-22): Summary, Commentary, Versions, Biblepedia, not
+//   Synth, Comm., Vers., Pedia; the rail is wide enough for them (--sd-rail-w in reader-study.css). `full` is the tooltip.
+// VERIFY: Open the desk → a left rail lists Passage · Summary · Commentary · Voices · Word · Versions · Places · Biblepedia · Book; click
 //   each to open its blade; arrow keys move between tabs; the active tab is highlighted.
 var _bladeCtx = { word: null, section: null };   // {code,lang} · {startV,range,label}
 
 var _TOOLS = [
   { type: 'passage', label: 'Passage', icon: '📋' },   // returns to the section list
-  { type: 'section-synthesis', label: 'Synth', full: 'Synthesis', icon: '✦', scope: 'section',
+  { type: 'section-synthesis', label: 'Summary', full: 'Summary of the voices', icon: '✦', scope: 'section',
     from: 'the Outline section',
     defaultParams: function () {
       var nav = window._readerNavState; if (!nav || !nav.bookId) return null;
@@ -1541,33 +1543,33 @@ var _TOOLS = [
       return { bookId: nav.bookId, bookName: nav.bookName || nav.bookId, ch: nav.ch,
                startV: sec.startV, range: sec.range, label: sec.label || sec.text };
     } },
-  { type: 'commentary', label: 'Comm.', full: 'Commentary', icon: '🗒️', scope: 'section',
+  { type: 'commentary', label: 'Commentary', icon: '🗒️', scope: 'section',
     from: 'the Outline section',
     defaultParams: function () { return _sectionToolParams({ source: _commDefaultSource() }); } },
-  { type: 'witnesses', label: 'Voices', icon: '☁️', scope: 'section',
+  { type: 'witnesses', label: 'Voices', full: 'The voices: what each commentator said', icon: '☁️', scope: 'section',
     from: 'the Outline section',
     defaultParams: function () { return _sectionToolParams({ source: 'cow' }); } },   // locked to Cloud of Witnesses
-  { type: 'word-study', label: 'Word', icon: '🔤', scope: 'word',
+  { type: 'word-study', label: 'Word', full: 'Word study', icon: '🔤', scope: 'word',
     from: 'the Key words section (or tap a word in the passage)',
     defaultParams: function () {
       var w = _bladeCtx.word || _lastData.keywords[0];
       if (!w || !w.code) return null;
       return { code: w.code, lang: w.lang };
     } },
-  { type: 'crossversion', label: 'Vers.', full: 'Versions', icon: '⇄', scope: 'word',
+  { type: 'crossversion', label: 'Versions', full: 'A word across the versions', icon: '⇄', scope: 'word',
     from: 'the Key words section (or tap a word in the passage)',
     defaultParams: function () {
       var w = _bladeCtx.word || _lastData.keywords[0];
       if (!w || !w.code) return null;
       return { code: w.code, lang: w.lang };
     } },
-  { type: 'placetime', label: 'Places', icon: '🗺️', scope: 'passage',
+  { type: 'placetime', label: 'Places', full: 'Places and time', icon: '🗺️', scope: 'passage',
     from: 'the Where & when section',
     defaultParams: function () { return { ref: _lastData.ref }; } },
-  { type: 'biblepedia', label: 'Pedia', full: 'Biblepedia', icon: '📚', scope: 'passage',
+  { type: 'biblepedia', label: 'Biblepedia', icon: '📚', scope: 'passage',
     from: 'the Biblepedia section',
     defaultParams: function () { return { articles: _lastData.biblepedia || [], ref: _lastData.ref }; } },
-  { type: 'book-details', label: 'Book', icon: '📖', scope: 'book',
+  { type: 'book-details', label: 'Book', full: 'About the book', icon: '📖', scope: 'book',
     from: 'the “About book” button',
     defaultParams: function () {
       var nav = window._readerNavState; if (!nav || !nav.bookId) return null;
