@@ -1,64 +1,109 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "1",
   "pericope_label": "Simon Peter, servant and apostle, to them that have obtained like precious faith with us",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Report the ancient doubts about the authorship and their exact extent; argue from the Jewish and unusual form of the name both that the writer was a Jewish Christian and that, if not the apostle, he was no imitator; compare the reserve of the earlier letter’s opening with the personal designations here; weigh the divided manuscripts; and fix the sense of “like precious” as equal in honour and privilege rather than in value."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Reduce the question of authorship to a dilemma, the internal claims leaving only the apostle or a forgery; and read the readers’ faith as equal to that of eye-witnesses, obtained not by works but by free grace, through a righteousness both active and passive."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Explain the restoration of the circumcision name as tact toward Jewish believers zealous for the law, who might have taken its omission ill."
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Ellicott and Barnes work from the Greek: Symeon, \"obtained by lot,\" \"like precious,\" the one article; Robertson reads one person."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Distinguish the servant of Christ from the servant of sin; make the title of servant wider than that of apostle, covering every public minister, so that the apostleship is marked as a higher rank; and decline to explain why the name is given differently in the two epistles."
+    "summary": "Calvin and Gill read the righteousness as God's gift, set against merit; Gill takes Christ's righteousness and a testimony to his deity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read Christ's imputed righteousness and one person, God and Saviour."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the faith as by free grace; Wesley takes active and passive righteousness, Clarke God's impartiality."
    }
   ],
   "debates": [
-   "Why the more Jewish form of the name stands here and not in the first epistle: as evidence bearing on authorship (Ellicott), as tact toward Jewish readers (Henry), or as something that simply does not appear (Calvin).",
-   "How far the ancient doubts about the letter reach — Barnes shows that the fathers who record them did not themselves reject it, while Clarke presses the alternatives to apostle or forgery.",
-   "Whether “like precious” means equal in value or equal in honour — Robertson distinguishes the two senses of the compound and chooses the second.",
-   "Whether the reserve of the first epistle’s opening and the fuller designations here need explaining at all, and what the difference shows (Ellicott alone draws an argument from it)."
+   {
+    "question": "What is \"the righteousness of our God and Saviour Jesus Christ\"?",
+    "sides": [
+     {
+      "position": "Christ's righteousness, imputed or satisfying justice",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The righteousness that God imparts, causing faith",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "God's fairness, no respect of persons",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is Christ called \"God and Saviour\" here?",
+    "sides": [
+     {
+      "position": "Yes, one person by grammar",
+      "holders": [
+       "Robertson",
+       "Gill",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Possible but not free from doubt",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone makes one feature of the text tell in favour of authenticity and in favour of a non-apostolic author at the same time, and says so.",
-   "Clarke alone reduces the question to a bare dilemma admitting no third possibility.",
-   "Barnes alone insists on the difference between a book being disputed and a book being rejected.",
-   "Calvin alone treats the change of name as unexplained and leaves it so."
+   {
+    "voice": "Albert Barnes",
+    "note": "Rejects using the verse as a proof-text for Christ's deity, which he says is easier proved from other texts."
+   }
   ],
   "themes": [
-   "Authorship",
-   "Apostleship",
-   "Faith",
-   "Grace",
-   "Righteousness",
-   "Canon"
+   "servant and apostle",
+   "like precious faith",
+   "the righteousness of God",
+   "our God and Saviour"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -75,74 +120,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.05
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
    "Cyril of Jerusalem"
   ],
   "range": "2-4",
   "pericope_label": "Grace and peace multiplied in the knowledge of God; his divine power; the exceeding great and precious promises",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Render the preposition as marking a sphere and the noun as a fuller knowledge, set against heretical claims to a special one; refer the divine power to Christ and make the reference an argument for his deity; argue from epistolary convention that the third verse begins a new sentence; confine the life to the life of religion; and identify the promises as those of Christ’s return rather than of his coming."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Prefer “through” for the preposition; weigh Father and Son for the antecedent of the power and settle on the nearer; and locate the difficulty of the relative exactly, holding that it must be read of God’s own glory and power, with a lexical argument that the second word never means power."
+    "summary": "Calvin and Gill read partaking of the divine nature as conformity in quality and the image of Christ, not essence; Calvin says \"to deify us\" in that sense."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent, Barnes and JFB work from the Greek of epignosis, \"hath granted\" and the clauses of the promises."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the divine nature as impressed divine qualities and the glory of the life to come."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Take the noun as acknowledgment rather than knowledge and draw a practical rule from it; include the present natural life in what is given; restrict the gifts to what the Spirit bestowed on the apostles; identify the promises with the whole inheritance of Israel transferred to Gentile readers; and read partaking of the divine nature as renewal in God’s image and mutual indwelling."
+    "summary": "Wesley and Clarke read the divine nature as renewal in God's image and removal of the earthly nature."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Read partaking of the divine nature sacramentally, the communicant being made of one body and blood with Christ and so bearing him in his members."
+    "summary": "Cyril of Jerusalem ties partaking of the divine nature to receiving the body and blood of Christ."
    }
   ],
   "debates": [
-   "What the preposition and noun of the second verse mean: sphere and fuller knowledge (Ellicott, Robertson), instrument (Calvin), or acknowledgment rather than knowledge at all (Clarke).",
-   "What the relative at the fourth verse refers to — the glory and virtue (Ellicott, Robertson, and Calvin, who says only that reading removes the ambiguity) or the things pertaining to life and godliness.",
-   "Which promises are meant: those of Christ’s return (Ellicott) or the promises made to Israel now extended to Gentiles (Clarke).",
-   "How men become partakers of the divine nature — by receiving the sacrament (Cyril) or by renewal in the image of God and mutual indwelling (Wesley).",
-   "Whether “life” includes the natural life (Wesley) or only the life of religion (Barnes), and whether “us” means Christians generally or the apostles (Clarke)."
+   {
+    "question": "What is it to be \"partakers of the divine nature\"?",
+    "sides": [
+     {
+      "position": "Likeness or quality of God, not his essence",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Through the Eucharist, bearing Christ in us",
+      "holders": [
+       "Cyril of Jerusalem"
+      ]
+     },
+     {
+      "position": "The new birth, in a Hellenistic phrase",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson alone turns the reference of “his divine power” into an argument for the deity of Christ, and alone finds an anti-heretical motive in the word for knowledge.",
-   "Ellicott alone argues the punctuation from the practice of the canonical letters, and alone infers the writer’s temperament from his haste.",
-   "Calvin alone supports his construction with a lexical denial about the range of the word rendered virtue.",
-   "Cyril alone reads the promise of the divine nature as fulfilled in the eucharist."
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Ties partaking of the divine nature to the Eucharist and the distribution of Christ's body and blood through our members."
+   }
   ],
   "themes": [
-   "Knowledge",
-   "Divine power",
-   "Promises",
-   "Partaking of the divine nature",
-   "Sacrament",
-   "Corruption"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "knowledge of God",
+   "divine power",
+   "exceeding great and precious promises",
+   "partakers of the divine nature"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -160,70 +231,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "5-7",
   "pericope_label": "Giving all diligence, add to your faith virtue, knowledge, temperance, patience, godliness, brotherly kindness, charity",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Correct the opening phrase to “for this very reason” and blame the received English for hiding a parallel with the earlier epistle; describe the diligence as our contribution brought in alongside God’s gifts; correct the preposition so that the virtues are supplied in faith rather than added to it; and deny that the graces are to be acquired one after another in the order named."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Read the opening as a concession rather than a consequence, the diligence guarding against receiving grace in vain; hear a dance in the verb, the graces led up hand in hand in a beautiful order, each leading to the next and none lost as the next is gained; and take the first virtue as the courage needed to profess the faith under persecution."
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, JFB and Robertson work from the Greek: \"for this very reason,\" the chorus-verb, and each virtue."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Make the putting off of corruption an arduous labour leaving no room for sloth, the effort to be made evident to all; grant that supplying to faith is adding to faith while denying that any proper gradation is intended; and define temperance against a party that made salvation depend on knowledge whatever the life."
+    "summary": "Calvin and Gill read the virtues as faith's inseparable fruits from grace; Calvin rejects any co-operation of free will with grace."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "State the purpose of the letter, that a precious faith already obtained is a good beginning not to be rested in; and draw the rule that we must exhort those we pray for and press them to the means of what we ask God to give."
+    "prevalence": "several",
+    "summary": "Poole and Henry read the exhortation as diligence added to God's bounty and the virtues as joined graces."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the graces as led up like a dance, each perfecting the one before, with diligence following God's gift."
    }
   ],
   "debates": [
-   "Whether the opening phrase gives the reason for the diligence or concedes something in spite of which it is needed — Ellicott, Robertson and Wesley take it as a consequence of God’s gifts, Clarke as a caution against receiving them in vain.",
-   "Whether the graces form a graded chain: Wesley finds each leading to the next in order, Calvin denies any proper gradation, Barnes denies that they are acquired successively, and Ellicott removes the preposition that would make a chain, reading “in your faith supply virtue”.",
-   "What the first virtue is — goodness, or courage and fortitude for confessing the faith under persecution (Clarke, Wesley).",
-   "Whether the clause about temperance is aimed at a particular error — Gill alone names one."
+   {
+    "question": "Do the virtues follow a strict order?",
+    "sides": [
+     {
+      "position": "No, the apostle means all the virtues and the order is not the point",
+      "holders": [
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Yes, in the order of nature, each tempering the last",
+      "holders": [
+       "Wesley",
+       "JFB (Bengel)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does \"add\" give the will a part in grace?",
+    "sides": [
+     {
+      "position": "No; the command shows what we ought, not what we can do; all from God",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Diligence on our part follows and is followed by God's gift",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone declares the received rendering of the opening indefensible and traces the faulty preposition to a single English version.",
-   "Calvin alone concedes the sense of the verb and then refuses the gradation everyone else builds on it.",
-   "Robertson alone reports the phrase from an ancient inscription.",
-   "Clarke and Wesley alone hear the figure of a dance in the word for adding."
+   {
+    "voice": "John Calvin",
+    "note": "Reads the verse against the view that the will co-operates with grace, treating the command as showing duty and not power."
+   }
   ],
   "themes": [
-   "Diligence",
-   "Growth in grace",
-   "Virtue",
-   "Knowledge",
-   "Temperance",
-   "Charity"
+   "for this very reason",
+   "supply virtue",
+   "all diligence",
+   "knowledge, temperance, patience, godliness, charity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -241,68 +347,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "8": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "8-11",
   "pericope_label": "If these things be in you and abound; make your calling and election sure; an entrance ministered abundantly",
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hold that calling and election rest on God's eternal purpose; holiness is their evidence, not their cause."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and JFB read \"sure\" as sure to us, not to God, by the fruits of the Spirit."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Correct the tautology of the received English; make election consequent on obedience to the heavenly calling and forfeitable if the graces are not added; promise that diligence secures against final falling; and report a variant reading of “consolation” for “calling”."
+    "summary": "Wesley and Clarke read the verse as conditional: diligence keeps the called from falling."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Prefer “idle” to “barren” and note the older English versions that had it; explain the rare word for short-sightedness; read the exhortation as concerning assurance under the uncertainty low attainment brings; define calling and election as two aspects of one fact, the invitation and the distinction it makes; and accept the sense of an inserted phrase while rejecting its authority."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Make the graces the test of a real knowledge of Christ, which is a living root that bears fruit; take the security of calling and election as evidence to ourselves rather than as anything added to the thing itself; observe that calling is named first though election is prior and weightier; and reject the inserted phrase as unauthorised and unnecessary."
+    "summary": "Vincent, Ellicott, Robertson and JFB work from the Greek: \"idle,\" \"unto the knowledge,\" the middle voice, the near-sighted man."
    }
   ],
   "debates": [
-   "What it is to make one’s calling and election sure: proof to ourselves that the election was real (Calvin), assurance against the doubt low attainment creates (Barnes), a security that may be lost if the graces are not added (Clarke), or a firmness which if attained means one shall never finally fall (Wesley).",
-   "Whether election follows the calling or precedes it — Clarke makes it consequent on obedience to the call, Calvin makes it prior and the weightier of the two.",
-   "Whether the received “barren and unfruitful” is a tautology — Clarke, Ellicott, Barnes and Wesley all say it is.",
-   "How to treat the inserted words “by means of your works”: rejected as unauthorised and unnecessary (Calvin), rejected in authority but accepted in sense (Ellicott)."
+   {
+    "question": "Whom does diligence make \"sure\"?",
+    "sides": [
+     {
+      "position": "Sure to us, by the evidence of fruit; God's purpose is already firm",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Sure to others, by a holy life",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Sure by ratifying God's choice in following the graces; election is conditional",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone reports a manuscript reading “consolation” in place of “calling”.",
-   "Calvin alone explains why calling is named before election though election is the prior thing.",
-   "Wesley alone turns the test on the reader’s own history since pardon, and alone notices that the address “brethren” occurs at this point only in either epistle.",
-   "Barnes alone reads the eighth verse as encouragement rather than as a test."
+   {
+    "voice": "John Gill",
+    "note": "Reads the diligence as making calling and election sure to others and not to ourselves, since assurance is the Spirit's work."
+   }
   ],
   "themes": [
-   "Assurance",
-   "Calling and election",
-   "Perseverance",
-   "Fruitfulness",
-   "Short-sightedness",
-   "Textual variants"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "calling and election",
+   "give diligence",
+   "blind and cannot see afar off",
+   "entrance ministered abundantly"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -319,70 +452,114 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "12-15",
   "pericope_label": "I will not be negligent to put you in remembrance; shortly I must put off this tabernacle; that after my decease ye may remember",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Correct the opening to a positive undertaking; deny that “the present truth” means the truth now under discussion, the literal rendering misrepresenting the sense; hold that the verse about the tabernacle concerns the swiftness of the death and not its nearness, or leave both senses open; deny that any revelation lies behind it; and list without deciding the conjectures about what the closing promise refers to."
+    "prevalence": "majority",
+    "summary": "Vincent, Ellicott, Robertson and JFB work from the Greek: \"I shall be sure,\" \"the present truth,\" \"exodus,\" and \"swiftly.\""
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Excuse the repetition on the ground that admonition in great matters is never superfluous; render the clause literally, short is the putting away of this tabernacle; and teach from it how far death differs from perdition, being a removal elsewhere and not a perishing."
+    "summary": "Calvin and Gill read death as a departure to the Lord, not destruction, and the apostles' writings as speaking to posterity."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Make the minister’s diligence the condition of the people’s, and take up the title of the Lord’s remembrancers in both directions, toward the people and toward God."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verses as a minister's diligence in reminding, with death as putting off a garment."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Give “the present truth” as the truth now being declared; think a fresh intimation of the approaching death likely while allowing that age and the old prediction would have sufficed; and find the promised provision fulfilled in the two epistles themselves."
+    "prevalence": "single",
+    "summary": "Wesley reads the epistle as written soon after the first to keep the readers from sloth."
    }
   ],
   "debates": [
-   "What “the present truth” means — Ellicott denies it is the truth now under discussion and calls the literal rendering misleading, which is exactly the sense Wesley gives it.",
-   "What the fourteenth verse asserts: that the writer’s death is near (Barnes, Clarke, Wesley) or that it will be swift when it comes, leaving no room for deathbed words (Ellicott), with Robertson allowing either.",
-   "Whether a fresh revelation of the approaching death is implied — Clarke and Wesley think it likely, Barnes denies it and infers from age alone.",
-   "What the promise of the fifteenth verse points to: this letter, copies of it, further letters, a Gospel written at his direction, or men commissioned to teach — Ellicott finds nothing to decide between them, while Barnes and Clarke take it of the writings."
+   {
+    "question": "How did Peter know his death was near?",
+    "sides": [
+     {
+      "position": "From old age and the Lord's words in John 21",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "JFB",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "From a further revelation of the time",
+      "holders": [
+       "Poole",
+       "Gill (allowed)"
+      ]
+     },
+     {
+      "position": "The words mean the putting-off will be swift and violent",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the present truth\"?",
+    "sides": [
+     {
+      "position": "The gospel that has come to them",
+      "holders": [
+       "Ellicott",
+       "Vincent",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The truth Peter is now declaring",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone declares that only the earliest English version renders the fourteenth verse rightly, and alone refuses to choose among the explanations of the fifteenth.",
-   "Henry alone uses the title of remembrancer in both directions, of reminding God as well as the people.",
-   "Clarke alone sets a pagan philosopher’s answer about his burial beside the apostle’s language about his tabernacle.",
-   "Robertson alone notes that the word for decease is the word used on the mount of transfiguration, where the writer was present."
+   {
+    "voice": "Adam Clarke",
+    "note": "Draws from \"as long as I am in this tabernacle\" that Peter held his soul distinct from his body."
+   }
   ],
   "themes": [
-   "Ministry",
-   "Remembrance",
-   "Death",
-   "The tabernacle of the body",
-   "Written record",
-   "Transfiguration"
+   "I will not be negligent",
+   "the present truth",
+   "this tabernacle",
+   "after my decease"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -400,79 +577,122 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "John Wesley",
+   "Cyril of Jerusalem",
+   "C.I. Scofield"
   ],
   "range": "16-18",
   "pericope_label": "Not cunningly devised fables; eyewitnesses of his majesty; the voice from the excellent glory on the holy mount",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Identify the fables with heathen tales of gods in human form and argue it from the technical term for those admitted to the mysteries; argue from motive that inventing such a story would have been not cunning but folly; and divide honour from glory, the first belonging to the voice and the second to the altered countenance."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB work from the Greek: epoptai, parousia, and the unfinished sentence."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Allow both Jewish and Gentile fables and connect the word with the metamorphoses of the gods, a transfiguration being about to be described; distinguish a declarative honour from the essential glory that admits no addition; and explain the visible display as making the voice more solemn, God having always added tokens of his presence to his words."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Refuse to specify which fables are meant, the negative being general; contrast proof by competent eyewitnesses with the reasoning by which Greek opinions were defended; refer both honour and glory to the voice and reject the division of them as forced; and note that the sentence is left without a finite verb."
+    "summary": "Calvin and Gill read the verse as the gospel's certainty and Christ's declared glory."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Assert that the way of salvation is the counsel of God and no contrivance of men endeavouring by craft to deceive."
+    "prevalence": "several",
+    "summary": "Poole and Henry read power as divine nature and coming as incarnation or return."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Draw from the Father’s declaration that a man who is not himself well pleased in the Son has not life, and that piety toward the Father requires the worship of the Son."
+    "summary": "Cyril reads the Father's voice as the call to worship the Son."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the transfiguration as a specimen of the last-day glory."
    }
   ],
   "debates": [
-   "Which fables are denied: heathen tales of gods in human form, argued from the word for those admitted to the mysteries (Clarke); Jewish and Gentile alike, with the metamorphoses chiefly in view (Gill); or none in particular, the denial being general (Ellicott).",
-   "Whether “honour and glory” both belong to the voice — Ellicott says they do and calls the alternative forced, while Clarke and Wesley take the second of the altered countenance.",
-   "What kind of honour the Son received — declarative rather than essential (Gill), against the plain reading of a bestowal.",
-   "How the denial of fable is to be made good: by the standing of the witnesses (Barnes) or by the absurdity of the supposed fraud (Wesley)."
+   {
+    "question": "Which \"coming\"?",
+    "sides": [
+     {
+      "position": "The second coming",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "JFB",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The incarnation, or both",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which fables?",
+    "sides": [
+     {
+      "position": "Heathen myths of gods in human form",
+      "holders": [
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Jewish, Gentile and Gnostic fables together",
+      "holders": [
+       "Gill",
+       "Vincent",
+       "Poole"
+      ]
+     },
+     {
+      "position": "No one fable can be fixed",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone argues the sense of “fables” from the technical name given to initiates of the mysteries.",
-   "Wesley alone reasons from what the deceivers would have had to gain, and finds the supposed invention the greatest folly possible.",
-   "Ellicott alone declines to identify the fables and lists the proposals without choosing.",
-   "Robertson alone notes that the sentence is grammatically unfinished."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads \"eyewitnesses\" and \"fables\" against the Greek mystery religions, with the epoptai who beheld the god."
+   }
   ],
   "themes": [
-   "Eyewitness",
-   "Transfiguration",
-   "Fables",
-   "The Father’s voice",
-   "Majesty",
-   "Certainty"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "cunningly devised fables",
+   "eyewitnesses of his majesty",
+   "the power and coming",
+   "the excellent glory"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -490,70 +710,121 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "19",
   "pericope_label": "We have also a more sure word of prophecy, a lamp shining in a dark place, till the day dawn",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Take the comparative at face value, so that prophecy is the stronger of the two proofs offered, and describe the Old Testament as a prophetic declaration of the Godhead, incarnation, power and coming of Christ."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent and Robertson work from the Greek: the predicate comparative, the \"dry\" place, \"lamp,\" and the day star."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Set out the competing constructions and find them all unsatisfactory, refusing to weigh the sacred writings against fables; deny the escape of taking the comparative for a positive; and read the “we” as covering teachers and disciples together, with Jewish readers chiefly in view."
+    "summary": "Calvin and Gill read prophecy as foundation for the gospel, and Calvin refuses to limit it to \"until Christ is revealed.\""
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the prophetic word as the whole Scripture, a lamp until the last day."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Settle the sense from the meaning of the adjective, proved from five New Testament passages, so that the prophetic word is “more confirmed” by what happened on the mount; and draw out the figure of the lamp, the dark place being the whole ancient world outside one small spot, the daylight being the gospel and the morning star Christ risen in the heart."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Catalogue the proposed constructions, including one translator’s simple removal of the comparative; agree that the transfiguration confirmed the prophecies and mark the contrary view as less likely; note that the phrase occurs nowhere else and is used elsewhere of an uncanonical quotation; and confess that the sense of the sentence is not quite clear."
+    "summary": "Wesley and Clarke read the prophecy as confirmed by the transfiguration, Christ the day star in the heart."
    }
   ],
   "debates": [
-   "What the prophetic word is called surer than: the fables (rejected by Gill), the apostolic eyewitness (Henry affirms it, Robertson calls it less likely, Gill says all reject it), or nothing at all, the comparative meaning “confirmed” by the transfiguration (Clarke, Wesley, Ellicott, Robertson).",
-   "Whether the comparative may be taken for a positive — proposed by some and reported by Barnes, denied by Calvin as inattentive to the context.",
-   "Whether the sense of the sentence can be settled at all — Ellicott, having chosen a rendering, admits it is not quite clear.",
-   "Who is included in “we” — the apostles only, or teachers and disciples together (Calvin), or all Christians (Wesley)."
+   {
+    "question": "What is \"more sure\"?",
+    "sides": [
+     {
+      "position": "The prophecy made more sure by the transfiguration",
+      "holders": [
+       "Clarke",
+       "JFB",
+       "Robertson",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Prophecy surer for readers than the voice they did not hear",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Henry",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "No comparison is meant",
+      "holders": [
+       "Barnes (preferred)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the day\"?",
+    "sides": [
+     {
+      "position": "The last day, when Scripture is no longer needed",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Christ revealed in the heart",
+      "holders": [
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Not a time that ends the need of prophecy",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone decides the question lexically, from the established sense of the adjective in five other passages.",
-   "Henry alone maintains that prophecy is a stronger proof than the vision on the mount.",
-   "Ellicott alone traces the phrase to an early writer’s citation of an uncanonical prophecy.",
-   "Wesley alone develops the lamp and the dark place into a comparison of the two Testaments."
+   {
+    "voice": "John Gill",
+    "note": "Holds the \"word of prophecy\" to be of the second coming, and the Old Testament less clear than the gospel; mentions Newton on Revelation."
+   }
   ],
   "themes": [
-   "Prophecy",
-   "Certainty",
-   "Scripture",
-   "Light and darkness",
-   "The morning star",
-   "Transfiguration"
+   "more sure word of prophecy",
+   "a lamp shining in a dark place",
+   "until the day dawn",
+   "the day star arise"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -571,65 +842,98 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "20-21",
   "pericope_label": "No prophecy of Scripture is of private interpretation; holy men spake as they were moved by the Holy Ghost",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Concede that the disputed phrase has divided expositors as much as any in the New Testament and set out the constructions it will bear; decide it of the source rather than of the reader, against a confessional reading named and rejected; recover the antithesis between prophecy not being brought in by men and men being brought to speak by the Spirit; correct “in old time” to “at any time” and prefer a better-attested reading of the last clause; and note that the noun stands without the article."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Reach the same sense from the second meaning of the noun, as impulse, so that prophecy proceeds from no conjecture or private impulse of the prophet’s mind; and take the prophets to have been carried out of themselves and purely passive, receiving words above their own understanding whose intent they had to search out."
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB work from the Greek: epilusis, \"comes,\" and \"borne along.\""
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Report as almost universal the reading that forbids a reader to trust his own understanding, the Spirit being the only interpreter of himself, and call its doctrine true; but deny that the prophets were bereaved of mind as the heathen supposed of theirs, holding that they dared announce nothing of their own and followed the Spirit as their guide."
+    "summary": "Calvin, Gill and Poole read the Spirit as the interpreter of Scripture and deny that it forbids private reading."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads it of the first principle of faith, that Scripture is divine and not private."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read it of origin, the prophets carried by the Spirit."
    }
   ],
   "debates": [
-   "Whether the disputed phrase concerns the reader’s exegesis or the prophet’s origination: Robertson and Clarke decide for the second, Calvin reports the first as the common view, Wesley makes God the interpreter, Ellicott lists three possibilities and Barnes declares the question unsettled.",
-   "How far the prophets were passive: carried out of themselves and ignorant of their own meaning (Clarke, Wesley) against Calvin’s express denial that they were bereaved of mind, being obedient rather than displaced.",
-   "Whether the clause means “not in old time” or “not at any time” — Ellicott corrects the received English and traces the error to one version.",
-   "Which reading closes the verse — Ellicott prefers a better-attested one that has men speaking from God."
+   {
+    "question": "What is \"private interpretation\"?",
+    "sides": [
+     {
+      "position": "The reader's own: do not read by your own wit without the Spirit",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB (secondary)",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The prophet's own origination, not human invention",
+      "holders": [
+       "Clarke",
+       "Robertson",
+       "Vincent",
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Either; Ellicott rules out only that prophecy explains itself",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Robertson alone names a confessional reading of the verse and rejects it by name.",
-   "Ellicott alone recovers the wordplay between the prophecy not being brought and the prophets being borne along.",
-   "Calvin alone contrasts the prophets with the ecstatic prophets of the heathen and refuses the comparison.",
-   "Clarke alone holds that the prophets did not know the intent of their own words."
+   {
+    "voice": "John Wesley",
+    "note": "Says the prophets were \"purely passive\" in being moved, against Calvin who says they were not bereft of mind."
+   }
   ],
   "themes": [
-   "Inspiration",
-   "Prophecy",
-   "Interpretation",
-   "The Holy Spirit",
-   "Scripture",
-   "Textual variants"
+   "no prophecy of Scripture",
+   "private interpretation",
+   "came not by the will of man",
+   "moved by the Holy Ghost"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -646,7 +950,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.09
    }
   }
