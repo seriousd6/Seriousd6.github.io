@@ -443,23 +443,41 @@ function _fillSpeakers(breaks, maxV, bookId) {
 }
 
 // ── Key-word usage (interlinear + Strong's aggregation) ────────────────────
-// INTENT: Only VERBS, NOUNS, and CONCEPTS are surfaced — grammatical function words (articles,
+// INTENT: The words this passage leans on come first: ranked by how much more often the passage uses a word than
+//   the rest of the Bible does (keyness: n × ln((n / P) / ((C + 5) / T)), n and P the word's and all words' count in
+//   the range, C and T the same across the Testament's language, from data/strongs/counts-*.json, made by
+//   scripts/build-word-counts.py). So John 3 leads with "born" and "believe", not "God", "come" and "say"; the +5
+//   keeps a word used twice in the whole Bible from outranking the chapter's theme. Without the counts file the list
+//   falls back to plain counts.
+//   Only VERBS, NOUNS, and CONCEPTS are surfaced — grammatical function words (articles,
 //   particles, prepositions, conjunctions, pronouns, the Hebrew object marker, etc.) are
 //   dropped. The Strong's `deriv`/`def` text reliably self-describes function words ("the
 //   definite article", "a primary particle/preposition", "relative pronoun"); _KW_EXCLUDE
 //   catches the high-frequency ones whose deriv carries no such marker (e.g. G3756 οὐ, H3588 כִּי).
 // CHANGE? If new function words slip through, add their codes to _KW_EXCLUDE or a phrase to
 //   _KW_FN_RX. "To be" (εἰμί/הָיָה) is left out: it heads every list and says little.
-// VERIFY: John 1 key words → λόγος/word, φῶς/light, etc. — no "the/and/in".
+// VERIFY: John 1 key words → λόγος/word, φῶς/light, etc. — no "the/and/in". John 3 → γεννάω (born) and πιστεύω
+//   (believe) first; 1 Corinthians 13 → ἀγάπη (love); Hebrews 11 → πίστις (faith).
+var _COUNTS_URL = { greek: _resolve('../../data/strongs/counts-greek.json'), hebrew: _resolve('../../data/strongs/counts-hebrew.json') };
+var _countsCache = {};
+function _loadCounts(lang) {
+  if (!_countsCache[lang]) _countsCache[lang] = fetch(_COUNTS_URL[lang]).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+  return _countsCache[lang];
+}
 var _KW_EXCLUDE = new Set([
   // Greek articles, particles, conjunctions, prepositions, pronouns, negatives
   'G3588', 'G2532', 'G1161', 'G1063', 'G3756', 'G3361', 'G1722', 'G1519', 'G1537', 'G1909',
   'G4314', 'G2596', 'G3326', 'G575', 'G1223', 'G3767', 'G3754', 'G5613', 'G235', 'G3739',
   'G846', 'G3778', 'G1565', 'G2228', 'G3303', 'G5037', 'G4771', 'G1473', 'G2249', 'G5210',
   'G2443', 'G1510', 'G5100', 'G5101', 'G1487', 'G1437', 'G302', 'G1438', 'G3588',
+  'G3777', 'G3761', 'G1535', 'G3383', 'G3366', 'G4012',   // neither/nor, not even, whether, about: they rank high once rarity counts
   // Hebrew object marker, particles, prepositions, pronouns, quantifiers
   'H853', 'H834', 'H3605', 'H4480', 'H5921', 'H413', 'H3588', 'H518', 'H3808', 'H1571',
   'H3651', 'H2088', 'H1931', 'H859', 'H589', 'H5704', 'H5973', 'H4994', 'H6258', 'H3651',
+  'H854', 'H996',   // "with", "between"
+  // Aramaic (Daniel 2-7, Ezra 4-7): that/of, this, he, be. Other Aramaic small words are caught by _isFunctionWord,
+  // which follows "(Aramaic) corresponding to H…" to the Hebrew word.
+  'H1768', 'H1668', 'H1791', 'H1836', 'H1932', 'H1934', 'H1994',
   'H9999', 'H1961'  // H1961 הָיָה ("to be") excluded as low-content copula in aggregation
 ]);
 var _KW_FN_RX = /\b(definite article|primary particle|primitive particle|particle of|primary preposition|primitive preposition|used as a preposition|relative pronoun|demonstrative pronoun|personal pronoun|primary pronoun|reflexive pronoun|interrogative pronoun|conjunction)\b/i;
@@ -467,12 +485,16 @@ var _KW_FN_RX = /\b(definite article|primary particle|primitive particle|particl
 // descriptively (e.g. H430 Elohim, H3220 sea), which would wrongly drop real nouns.
 function _isFunctionWord(code, entry) {
   if (_KW_EXCLUDE.has(code)) return true;
-  return _KW_FN_RX.test(((entry && entry.deriv) || '').toLowerCase());
+  var d = (entry && entry.deriv) || '';
+  if (_KW_FN_RX.test(d.toLowerCase())) return true;
+  var m = /^\(Aramaic\).*?corresponding to (H\d+)/.exec(d);   // an Aramaic word that stands for a Hebrew small word
+  return !!(m && _KW_EXCLUDE.has(m[1]));
 }
+function _isAramaic(entry) { return /^\(Aramaic\)/.test((entry && entry.deriv) || ''); }
 
 // One collapsible key-word card: gloss row → expand for a definition preview + a button that
 // opens the full word-study blade (lexicon + every occurrence) layered over the desk.
-function _keywordCard(code, entry, gloss, count, lang) {
+function _keywordCard(code, entry, gloss, count, lang, total) {
   var card = document.createElement('div');
   card.className = 'study-kw';
   var btn = document.createElement('button');
@@ -484,7 +506,8 @@ function _keywordCard(code, entry, gloss, count, lang) {
     '<span class="study-kw__lemma">' + _esc(entry.lemma || code) + '</span>' +
     (entry.translit ? '<span class="study-kw__translit">' + _esc(entry.translit) + '</span>' : '') +
     '<span class="study-kw__gloss">' + _esc(gloss) + '</span>' +
-    '<span class="study-kw__count">×' + count + '</span>';
+    '<span class="study-kw__count"' + (total ? ' title="' + count + ' times here, ' + total + ' in the ' + (lang === 'hebrew' ? 'Old' : 'New') + ' Testament"' : '') + '>×' + count +
+      (total ? '<span class="study-kw__of"> of ' + total + '</span>' : '') + '</span>';
   var body = document.createElement('div');
   body.className = 'study-kw__body';
   body.hidden = true;
@@ -516,31 +539,39 @@ function _fillKeywords(bookId, ch, key) {
     if (_curKey !== key || !host.isConnected) return;
     var chData = data && data[String(ch)];
     if (!chData) { host.innerHTML = '<p class="study-empty">No original-language data for this book.</p>'; return; }
-    var counts = Object.create(null), lang = null;
+    var counts = Object.create(null), lang = null, P = 0;
     Object.keys(chData).forEach(function (vKey) {
       if (!_inRange(parseInt(vKey, 10))) return;
       (chData[vKey] || []).forEach(function (tok) {
         if (!tok || !tok.s) return;
         if (!lang) lang = (tok.s.charAt(0) === 'H') ? 'hebrew' : 'greek';
         if (!counts[tok.s]) counts[tok.s] = { count: 0, text: tok.text || '' };
-        counts[tok.s].count++;
+        counts[tok.s].count++; P++;
       });
     });
     var repeated = Object.keys(counts).filter(function (c) { return counts[c].count >= 2; });
     if (!repeated.length) { host.innerHTML = '<p class="study-empty">No repeated terms in this range.</p>'; return; }
-    loadStrongs(lang || 'greek').then(function (dict) {
+    Promise.all([loadStrongs(lang || 'greek'), _loadCounts(lang || 'greek')]).then(function (got) {
+      var dict = got[0], bible = got[1];
       if (_curKey !== key || !host.isConnected) return;
+      var T = bible && bible._tokens, aramaic = 0;
+      Object.keys(counts).forEach(function (c) { if (_isAramaic(dict && dict[c])) aramaic += counts[c].count; });
+      var score = function (code) {
+        var n = counts[code].count, all = (bible && bible._aramaic && _isAramaic(dict && dict[code])) ? bible._aramaic : T;
+        return T ? n * Math.log((n / P) / (((bible[code] || n) + 5) / all)) : n;
+      };
       var content = repeated.filter(function (code) { return !_isFunctionWord(code, dict && dict[code]); })
-        .sort(function (a, b) { return counts[b].count - counts[a].count; }).slice(0, 25);
+        .sort(function (a, b) { return score(b) - score(a) || counts[b].count - counts[a].count; }).slice(0, 25);
       if (!content.length) { host.innerHTML = '<p class="study-empty">No repeated content words in this range.</p>'; return; }
-      host.innerHTML = '<p class="study-sec-note">' + (lang === 'hebrew' ? 'Hebrew' : 'Greek') +
-        ' verbs, nouns &amp; concepts repeated here — tap to expand</p><div class="study-keywords"></div>';
+      host.innerHTML = '<p class="study-sec-note">' + (lang !== 'hebrew' ? 'Greek' : aramaic * 2 > P ? 'Aramaic' : aramaic * 10 > P ? 'Hebrew and Aramaic' : 'Hebrew') + ' words repeated here, ' +
+        (T ? 'those this passage uses far more than the rest of the Bible first' : 'the most frequent first') + '. Tap one to open it.</p><div class="study-keywords"></div>';
       var wrap = host.querySelector('.study-keywords');
       content.forEach(function (code) {
         var entry = (dict && dict[code]) || {};
         var gloss = entry.gloss || counts[code].text || '';
-        _lastData.keywords.push({ code: code, lang: lang, lemma: entry.lemma || '', translit: entry.translit || '', gloss: gloss, count: counts[code].count });
-        wrap.appendChild(_keywordCard(code, entry, gloss, counts[code].count, lang));
+        var total = T ? (bible[code] || 0) : 0;
+        _lastData.keywords.push({ code: code, lang: lang, lemma: entry.lemma || '', translit: entry.translit || '', gloss: gloss, count: counts[code].count, total: total });
+        wrap.appendChild(_keywordCard(code, entry, gloss, counts[code].count, lang, total));
       });
     });
   }).catch(function () { if (host.isConnected) host.innerHTML = '<p class="study-empty">Could not load.</p>'; });
@@ -1099,7 +1130,7 @@ function _buildSheet(notes) {
   if (d.powers.length) { L.push('## Regional powers of the period'); L.push(d.powers.join('; ')); L.push(''); }
   if (d.outline.length) { L.push('## Outline'); d.outline.forEach(function (o) { L.push('- **' + o.range + '** ' + o.text); }); L.push(''); }
   if (d.speakers.length) { L.push('## Speakers'); d.speakers.forEach(function (s) { L.push('- **' + s.label + '** — ' + s.ranges); }); L.push(''); }
-  if (d.keywords.length) { L.push('## Key words'); d.keywords.forEach(function (w) { L.push('- ' + (w.lemma || '') + (w.translit ? ' (' + w.translit + ')' : '') + ' — ' + (w.gloss || '') + ' ×' + w.count); }); L.push(''); }
+  if (d.keywords.length) { L.push('## Key words'); d.keywords.forEach(function (w) { L.push('- ' + (w.lemma || '') + (w.translit ? ' (' + w.translit + ')' : '') + ' — ' + (w.gloss || '') + ' ×' + w.count + (w.total ? ' (of ' + w.total + ' in the Bible)' : '')); }); L.push(''); }
   if (d.places.length) { L.push('## Places'); d.places.forEach(function (p) { L.push('- ' + p.name + ' (v' + p.verses.join(', ') + ')' + (p.under ? ' — under ' + p.under : '')); }); L.push(''); }
   if (d.xrefs.length) { L.push('## Cross-references'); L.push(d.xrefs.join('; ')); L.push(''); }
   if (d.echoes.length) { L.push('## Echoes & allusions'); d.echoes.forEach(function (e) { L.push('- ' + e); }); L.push(''); }
@@ -1142,7 +1173,7 @@ var _PATH = [
          'What is repeated, contrasted or compared?',
          'What commands, promises or warnings does it give?'],
     acts: [['Outline', 'sec:sd-outline'], ['Speakers', 'sec:sd-speakers'], ['Places', 'tool:placetime']] },
-  { name: 'Words', does: 'Find the words the passage turns on, and what they meant in Hebrew or Greek.',
+  { name: 'Words', does: 'Find the words the passage turns on, and what they meant in Hebrew, Aramaic or Greek.',
     qs: ['Which few words carry the meaning of this chapter?',
          'What does the original word mean, and where else does the Bible use it?',
          'Do the versions translate it differently? Why might that be?'],
@@ -1155,7 +1186,8 @@ var _PATH = [
   { name: 'Hear the church', does: 'Once you have read it yourself, hear how Christians through the centuries have read it.',
     qs: ['What do the commentators agree on?',
          'Where do they differ, and why?',
-         'What did they see that you missed?'],
+         'What did they see that you missed?',
+         'If you have read it in a way no Christian before you has, look again.'],
     acts: [['Summary of the voices', 'tool:section-synthesis'], ['The voices', 'tool:witnesses'], ['Commentary', 'tool:commentary']] },
   { name: 'Apply', does: 'Ask what the passage shows of God, and what it asks of you.',
     qs: ['What does it show about God, and about Christ?',

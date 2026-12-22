@@ -24,8 +24,11 @@ older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
   Compare · Hear the church · Apply · Save). Each stop has a line saying what to do, three or four
   questions, and buttons that open the sections and tabs that answer them. "Put these questions in my
   notes" adds them to Your notes, and the stop reached is kept per chapter (`bsw_study_path`).
-- **Not built yet** (the plan's improvements 2–4): key words ranked by how unusual they are, ready-made
-  Desk layouts by purpose, and spelled-out side labels.
+- **Built 2026-12-22:** key words ranked by how unusual they are in the passage (keyness against the
+  whole Testament), so John 3 leads with "born" and "believe". Each card shows "×8 of 97": 8 times here,
+  97 in the Testament.
+- **Not built yet** (the plan's improvements 3–4): ready-made Desk layouts by purpose, and spelled-out
+  side labels.
 
 **Roles.**
 - **N - Bible Study** owns these pages.
@@ -39,6 +42,7 @@ older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
 | `assets/js/study-desk.js` | The Passage Study panel: the study path (`_PATH`), outline, speakers, key words, places, setting, cross-references, echoes, commentary by section, Your notes |
 | `assets/css/reader-study.css` | Its styles |
 | `assets/js/reader-rail.js`, `assets/js/reader.js` | "Study this chapter" (button; on a phone, the first chip above the chapter) |
+| `scripts/build-word-counts.py` | Writes `data/strongs/counts-greek.json` and `counts-hebrew.json` (each word's count across the Testament, and the Aramaic total) from data/interlinear; `--check` says if they are stale |
 | `assets/js/notebook.js`, `assets/js/notes-db.js` | Passage notes are the My Study note `n_ch_<book>_<ch>` (old `bsw_study_notes_*` moved in) |
 | `assets/js/desk.js`, `assets/js/desk-frame.js`, `src/pages/desk/` | The Desk: panels in iframes, linking, named and shared layouts (`bsw_desk_layouts_v1`) |
 | `src/pages/study/passage/` | The stand-alone Passage Study page, also used as a Desk panel |
@@ -66,6 +70,10 @@ older design notes are in [../plans/OL-DESK-PLAN.md](../plans/OL-DESK-PLAN.md).
   new heading.
 - **Speakers and places once were wrong (Step 0).** These are facts a beginner cannot check: change
   their data only from a source.
+- **Key words:** a function word that slips into the top of the list goes in `_KW_EXCLUDE`. Aramaic words
+  are measured against the Bible's Aramaic (`_aramaic` in counts-hebrew.json), and an Aramaic word that
+  stands for an excluded Hebrew word is dropped. After the interlinear changes, run
+  `python scripts/build-word-counts.py`, then `scripts/build-offline-manifest.py`.
 - **The study path's questions are about method only.** "Hear the church" asks where commentators
   differ and why; it never gives an answer. N - theology reads any change to their wording.
 - **The Desk's panels are iframes.** Test linking through the real Desk, not by opening a panel's

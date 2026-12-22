@@ -361,6 +361,7 @@
   flex-shrink: 0; font-size: var(--type-min); font-weight: 700; color: var(--color-accent);
   background: color-mix(in srgb, var(--color-accent) 10%, transparent); border-radius: 999px; padding: 0.05rem 0.45rem;
 }
+.study-kw__of { font-weight: 400; }   /* "×8 of 97": 8 here, 97 in the Testament */
 .study-kw__body { padding: 0 0.5rem 0.5rem 1.4rem; }
 .study-kw__body[hidden] { display: none; }
 .study-kw__def { font-size: 0.82rem; color: var(--color-text); margin: 0.1rem 0 0.3rem; }

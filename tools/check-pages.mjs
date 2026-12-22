@@ -1055,6 +1055,8 @@ async function checkStudyPath() {
   need(await wait("document.activeElement && document.activeElement.id === 'sd-notes-ta'"), '"your notes" does not take the reader to the notes box');
   await run("(() => { const t = document.getElementById('sd-notes-ta'); t.value += '\\nBorn from above.'; t.dispatchEvent(new Event('input')); })()");
   need(await wait("/Saved in/.test(document.getElementById('sd-notes-said').textContent)"), 'writing a note does not say it was saved');
+  // key words lead with what this chapter is about, not the words every chapter uses
+  need(await wait("(() => { const l = [...document.querySelectorAll('#sd-keywords .study-kw__lemma')].slice(0, 3).map(e => e.textContent); return l.includes('γεννάω') && l.includes('πιστεύω') && !l.includes('θεός') || l; })()"), 'John 3: the key words do not lead with born and believe');
   // the study path: seven stops; Observe asks its questions, puts them in the notes and is remembered for John 3
   need(await run("document.querySelectorAll('#sd-path .sp-step').length === 7 && /Read the whole chapter/.test(document.getElementById('sd-path').textContent) || document.getElementById('sd-path')?.textContent.slice(0, 200)"), 'the study path does not show seven stops, opening at Read');
   await run("document.querySelector('#sd-path .sp-step[data-step=\"1\"]').click()");

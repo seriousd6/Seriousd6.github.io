@@ -68,5 +68,7 @@ pick it up from here. Status is in [search-checklist.md](search-checklist.md). T
 - **A topic page counts as a right answer** in the score only when a right verse stands beside it.
 - **The verse-id encoding** (`bookIdx << 16 | ch << 8 | v`, delta-encoded) is written in
   build-search-index.mjs and read in search-index.js. Change both together.
+- **Words a written answer lists in its Asked rules count as known** (ecd96ab3f, from B - Apologetics):
+  spelling correction leaves them alone, so "big bang" is no longer turned into "bag".
 - **search-words.js is read at build time as well,** so a change needs a rebuild before it is
   scored.
