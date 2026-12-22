@@ -8,6 +8,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-22 (Step 8 synthesis refresh: Genesis 24–29 live (batches 81–82, 70 passages). N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Genesis 8–23 live (batches 78–80, 116 passages). N - theology's changes are in,
 > including the churches' answers on veneration (Genesis 23:7) and merit (Genesis 22:15).)
 > 2026-12-22 (Step 8 synthesis refresh: Genesis 4–7 live (batch 77, 36 passages). N - theology's changes are in.

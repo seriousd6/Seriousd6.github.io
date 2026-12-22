@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**80 of 112 batches live, 0 written and awaiting review, 3 assigned, 29 open; 2693 of 3890 keys live.**
+**82 of 112 batches live, 0 written and awaiting review, 3 assigned, 27 open; 2763 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -99,14 +99,14 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 75 | 1john 5 (21); 2john 1 (5); 3john 1 (5); jude 1 (14) | 45 | live | b2cd5bb49 |
 | 76 | genesis 1 (8); genesis 2 (8); genesis 3 (14) | 30 | live | 00b9c0e44 |
 | 77 | genesis 4 (17); genesis 5 (6); genesis 6 (6); genesis 7 (7) | 36 | live | b555af2c5 |
-| 78 | genesis 8 (8); genesis 9 (7); genesis 10 (7); genesis 11 (10); genesis 12 (5) | 37 | live | this push |
-| 79 | genesis 13 (6); genesis 14 (6); genesis 15 (11); genesis 16 (6); genesis 17 (10) | 39 | live | this push |
-| 80 | genesis 18 (4); genesis 19 (10); genesis 20 (6); genesis 21 (6); genesis 22 (9); genesis 23 (5) | 40 | live | this push |
-| 81 | genesis 24 (21); genesis 25 (9) | 30 | assigned | B - Reader helper, 2026-12-22 |
-| 82 | genesis 26 (13); genesis 27 (5); genesis 28 (7); genesis 29 (15) | 40 | assigned | B - Reader helper, 2026-12-22 |
+| 78 | genesis 8 (8); genesis 9 (7); genesis 10 (7); genesis 11 (10); genesis 12 (5) | 37 | live | 79bac2108 |
+| 79 | genesis 13 (6); genesis 14 (6); genesis 15 (11); genesis 16 (6); genesis 17 (10) | 39 | live | 79bac2108 |
+| 80 | genesis 18 (4); genesis 19 (10); genesis 20 (6); genesis 21 (6); genesis 22 (9); genesis 23 (5) | 40 | live | 79bac2108 |
+| 81 | genesis 24 (21); genesis 25 (9) | 30 | live | this push |
+| 82 | genesis 26 (13); genesis 27 (5); genesis 28 (7); genesis 29 (15) | 40 | live | this push |
 | 83 | genesis 30 (4); genesis 31 (10); genesis 32 (6); genesis 33 (6); genesis 34 (5); genesis 35 (7) | 38 | assigned | B - Reader helper, 2026-12-22 |
-| 84 | genesis 36 (12); genesis 37 (21); genesis 38 (6) | 39 | open |  |
-| 85 | genesis 39 (5); genesis 40 (5); genesis 41 (12); genesis 42 (5); genesis 43 (4); genesis 44 (4) | 35 | open |  |
+| 84 | genesis 36 (12); genesis 37 (21); genesis 38 (6) | 39 | assigned | B - Reader helper, 2026-12-22 |
+| 85 | genesis 39 (5); genesis 40 (5); genesis 41 (12); genesis 42 (5); genesis 43 (4); genesis 44 (4) | 35 | assigned | B - Reader helper, 2026-12-22 |
 | 86 | genesis 45 (7); genesis 46 (4); genesis 47 (5); genesis 48 (5); genesis 49 (15); genesis 50 (9) | 45 | open |  |
 | 87 | psalms 1 (3); psalms 2 (4); psalms 3 (2); psalms 4 (8); psalms 5 (12); psalms 6 (3); psalms 7 (5); psalms 8 (3) | 40 | open |  |
 | 88 | psalms 9 (8); psalms 10 (4); psalms 11 (3); psalms 12 (2); psalms 13 (3); psalms 14 (2); psalms 15 (5); psalms 16 (5); psalms 17 (5) | 37 | open |  |

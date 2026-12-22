@@ -1,60 +1,82 @@
 {
  "1": {
   "voices": [
+   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "C.I. Scofield"
   ],
-  "range": "1-2",
-  "pericope_label": "Abraham and Keturah",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill dates the marriage three years after Sarah's death, when Abraham was a hundred and forty, but reports a bishop's opinion that answers the objection: that Abraham took Keturah as a concubine some twenty years after marrying Sarah, when she proved barren and long before Hagar, the notice being deferred so as not to break the thread of the history; he supports it from her being called a concubine and from Abraham's having great-grandchildren by her. Calvin calls the late dating very absurd, since Abraham was dead in his own body thirty-eight years before Sarah died and Paul commends his faith on that ground, so it would be unworthy of the man's gravity that one cold and impotent at a hundred should father many sons forty years afterwards."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the plain order of the narrative: Abraham had buried Sarah and married off Isaac, the two dear companions of his life, and being now solitary with his household wanting a governess he took Keturah, probably the chief of his maidservants, marriage not being forbidden to old age. He looks past the names of the six sons to the promise, seeing in so late a family a part-fulfilment of what was said about the increase of Abraham's posterity."
+    "prevalence": "majority",
+    "summary": "Henry and Poole place the marriage after Sarah’s death and read the sons as the lasting fruit of the promise; Scofield reads Keturah as a type of Israel’s fertility."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley follows Henry on the marriage and presses the point about the sons further, that the strength Abraham received by the promise still remained in him, to show how far the virtue of a promise exceeds the power of nature. Clarke is readier than the rest to hunt the names in the map, offering a city named from Zimran on the authority of Stephanus Byzantinus while thinking it likelier, with Calmet, that all these sons lived in Arabia Deserta; he reports that several learned men identify Jokshan with the father of the Arabs, gives Medan and Midian to the country east of the Dead Sea, and derives the brook Jabbok from Ishbak and the Sacceans from Shuah."
+    "summary": "Wesley repeats Henry’s account; Clarke thinks the marriage was in Sarah’s lifetime and rejects Keturah as Hagar."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill collects the early-marriage views and the traces of the sons’ names; Calvin prefers a marriage in Sarah’s lifetime and censures it."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott holds the date undecided, since the Hebrew says only that Abraham added and took a wife; it is possible Isaac's marriage left him solitary and he took Keturah then, the sole objection being his own words that a son was beyond nature for a man of a hundred. He thinks the supposed traces of the six names in Arabia untrustworthy, though Josephus and Jerome place the family in Arabia Felix, and singles out the one name with a future: Midian's race became famous traders, and since the same men are called Medanites in one verse and Midianites in another the two tribes probably coalesced, Jethro belonging to them. Keil and Delitzsch work the second generation the same way, connecting Sheba with the Sabaeans who stole Job's oxen and Dedan with the traders named beside Tema."
+    "summary": "Keil and Delitzsch, JFB and Ellicott hold the text indefinite or out of order and call the traces of the names uncertain."
    }
   ],
   "debates": [
    {
-    "question": "When did Abraham marry Keturah?",
+    "question": "When did Abraham take Keturah?",
     "sides": [
      {
-      "position": "after Sarah’s death, in the order the narrative gives — he was solitary and his household wanted a governess",
+      "position": "after Sarah’s death and Isaac’s marriage, with renewed strength",
       "holders": [
        "Henry",
        "Wesley",
-       "Gill"
+       "Poole",
+       "Calvin (Augustine’s view, as one possibility)"
       ]
      },
      {
-      "position": "during Sarah’s lifetime — Abraham was dead in his own body thirty-eight years before she died, and Paul says so",
+      "position": "in Sarah’s lifetime or long before; the notice is out of chronological order",
       "holders": [
-       "Calvin"
+       "Clarke",
+       "JFB",
+       "Keil and Delitzsch",
+       "Gill (Clayton, Lightfoot)",
+       "Calvin (as most probable)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Keturah the same as Hagar?",
+    "sides": [
+     {
+      "position": "yes (the Targums, some rabbis)",
+      "holders": [
+       "Gill (reporting)",
+       "Clarke (reporting)"
       ]
      },
      {
-      "position": "undecided — the Hebrew says only that Abraham added and took a wife",
+      "position": "no, they are distinct",
       "holders": [
-       "Ellicott"
+       "Gill",
+       "Clarke",
+       "Ellicott",
+       "Calvin",
+       "Poole"
       ]
      }
     ]
@@ -62,20 +84,23 @@
   ],
   "outliers": [
    {
-    "voice": "Ellicott",
-    "claim": "refuses the Jewish identification of Keturah with Hagar, since the gifts made to the sons of the concubines plainly allude to two women and not one — a refusal Calvin makes from the same verse"
+    "voice": "C.I. Scofield",
+    "note": "Reads Keturah and her children as a type of the natural seed of Israel after its restoration."
    }
   ],
   "themes": [
-   "then again Abraham took a wife, and her name was Keturah",
-   "the sons of Keturah and the tribes of Arabia",
-   "the promise of increase fulfilled in old age",
-   "Midian and the later history of Israel"
+   "Abraham takes Keturah",
+   "the strength of the promise",
+   "the date of the marriage",
+   "Keturah is not Hagar",
+   "the six sons"
   ],
+  "range": "1-2",
+  "pericope_label": "Abraham and Keturah",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -94,510 +119,77 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.11
    }
   }
  },
  "3": {
   "voices": [
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
    "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "John Calvin"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "3-6",
-  "pericope_label": "The sons of the concubines sent away",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes the gift of all to Isaac as a last will rather than a delivery in Abraham's lifetime, since he plainly reserved something for himself and for gifts to the others, so the words may be rendered had given; and he explains what a concubine was in this household, a half wife or secondary one, espoused but not by writing, ranking as a head servant, whose children did not inherit. Calvin faces how the dismissal appears: to constitute one son sole heir and send the rest away with gifts was apparently harsh and cruel, but it was agreeable to God's appointment, and Abraham was not at liberty to divide at his own pleasure an inheritance granted entire to another. He is careful that nobody take it for a precedent, since a man who now disinherited his other sons would do them injury and light a flame of pernicious strife in his family."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reckons the estate as the principal flocks and above all the right to Canaan, guesses the gifts to have been cattle for breeding, seed and implements of husbandry, and explains the sending away as a precaution taken while Abraham lived, lest after his death the others dispute a settlement in the land of promise with Isaac. From that circumstance, he says, arose the law prevailing in almost every country by which the estate goes to the eldest son of a lawful wife, and he adds a parallel from Solon, whose law excluded natural children from the paternal inheritance while allowing a present not exceeding a thousand drachmas. Wesley makes the gift to Isaac a matter of justice rather than favour, owed to Sarah his first wife and to Rebekah, who had married him on the assurance of it."
-   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott extends the dispersion to Arabia and southern Mesopotamia, where by their superior vigour and organisation the descendants of Abraham established their supremacy over the natives, and closes with an observation from Burckhardt that the Bedaween still follow the practice, each younger son being given his share and moving off, leaving the eldest brother in quiet possession of the home. Keil and Delitzsch take up the phrase that will describe Abraham's own end: to be gathered to his people is constantly distinguished from dying and from being buried, and means reunion in Sheol with friends already gone, so the expression presupposes a belief in the personal continuance of a man after death, which the promises of God had raised in the patriarchs from a presentiment into a firm assurance of faith."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Calvin",
-    "claim": "insists the dismissal must not be taken as a precedent — Abraham was compelled by the grant made to Isaac, and a father who now singled out one heir would light a flame of pernicious strife"
-   }
-  ],
-  "themes": [
-   "Abraham gave all that he had unto Isaac",
-   "unto the sons of the concubines he gave gifts",
-   "gathered to his people, and what the phrase presupposes",
-   "the eldest son and the law of inheritance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.3
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "range": "7-11",
-  "pericope_label": "The death of Abraham",
-  "schools": [
+    "summary": "Ellicott reads Sheba and Dedan as districts and the plural names as tribes; Keil and Delitzsch hold the traces uncertain and place the east country in Arabia."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin counts the hundred and seventy-five years as a pilgrimage and praises a wonderful and incomparable patience, Abraham having wandered a hundred years while God led him about, content in life and death with the bare promise; let those be ashamed who find it hard to bear the disquiet of a year or two. On the closing phrase he quarrels with an inference: those are mistaken who take gave up the ghost for a sudden and painless death, since Moses means the father of the faithful was not exempt from the common lot, so our minds should not languish when the outward man perishes but let this frail tabernacle be dissolved with tranquillity. Gill takes the very reading Calvin rejects, having Abraham go readily and cheerfully, with no previous sickness and no pain, by mere decay of nature."
+    "summary": "Gill reads the plurals as dwellings or occupations and the gifts as money and goods; Calvin reads the dismissal as God’s decree for the land."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the transfer of the blessing as the point of the passage, that the blessing of Abraham did not die with him but survived to all the children of the promise."
+    "prevalence": "several",
+    "summary": "Poole gives the sense of the promised gift; Henry links Abraham’s gift to God’s."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke thinks the phrase the days of the years has a beauty too little regarded, since good men do not live by centuries nor even count by years but by days, as creatures of a day spending it with reference to eternity. He dissents from the English rendering gave up the ghost, the Hebrew verb signifying to pant for breath and cease breathing, so that expired would everywhere be proper; ghost now means only the immortal spirit, and giving up a spirit is no act proper to man. He is less sanguine about the heir than the others, asking how little we hear in Isaac of the work of faith and the patience of hope, and observing that only one Abraham ever appeared where there should have been many imitators. Wesley finds in the good old age both a discharge and a crown, adds that a good man dies full of days even if he does not die old, and distinguishes the two gatherings, the body to the congregation of the dead and the soul to the congregation of the blessed."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott works the arithmetic out to a domestic result: Abraham was seventy-five when he left Haran, so his sojourn in Canaan lasted a hundred years, a quarter of it spent in the trial of his faith before Isaac was given; and since the twins were born when Isaac was sixty, they were fifteen when their grandfather died and had probably often seen him. Keil and Delitzsch notice who buried him, Isaac and Ishmael together, since Ishmael, though shut out from the covenant, had been acknowledged by God as Abraham's son in a distinct blessing and so stood above Keturah's sons; they add that the blessing passed to Isaac, who settled by Hagar's well, having been there already."
+    "summary": "Wesley states justice and prudence in providing for the sons; Clarke gives the gifts as cattle, seed and tools."
    }
   ],
   "debates": [
    {
-    "question": "What does gave up the ghost imply about how Abraham died?",
+    "question": "What are Asshurim, Letushim and Leummim?",
     "sides": [
      {
-      "position": "an easy death by mere decay of nature, without previous sickness or pain",
+      "position": "tribes or families, not individuals",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "descriptions of dwellings or occupations",
       "holders": [
        "Gill"
       ]
-     },
-     {
-      "position": "those who read it so are mistaken — Moses means he was not exempt from the common lot",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "the English is at fault altogether — the verb means to cease breathing, and expired is the proper word",
-      "holders": [
-       "Clarke"
-      ]
      }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "the days of the years of Abraham’s life",
-   "gave up the ghost, and died in a good old age",
-   "Isaac and Ishmael buried him",
-   "God blessed his son Isaac"
+   "the line of Jokshan and Midian",
+   "all that he had to Isaac",
+   "gifts to the sons of the concubines",
+   "sent eastward",
+   "the land kept for Isaac"
   ],
+  "range": "3-6",
+  "pericope_label": "The sons of the concubines sent away",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  }
- },
- "12": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "12-18",
-  "pericope_label": "The generations of Ishmael",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill puts the purpose of the list shortly, that the Lord was not unmindful of what he had said about multiplying Abraham's seed. Calvin values the fulfilment as evidence of God's veracity and thinks it no common gift that Ishmael should have twelve sons holding rank over as many tribes; but he is careful to call the benefit adventitious, superadded to the spiritual covenant, and observes that once the towns are enumerated Moses buries the whole race in oblivion, so that a substantial perpetuity remains only in the Church."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sees the writer showing how the promises were fulfilled to both branches, Isaac's blessing having just been noticed and Ishmael's increase now proved. On the towns and castles he takes the first for places of encampment in the wilderness, such as the Arabs have used from the remotest times, and the second for towers, probably mountain tops, fortified rocks and fastnesses in wooded or hilly country. Wesley marks the close of the line rather than its spread, taking Ishmael's hundred and thirty-seven years as recorded to show the efficacy of Abraham's prayer that Ishmael might live before God, and noting that he too was gathered to his people and died in the presence of all his brethren, with his friends about him, a thing anyone might wish for."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott states the rule the book follows, that Ishmael is not dismissed without a short record, after which he falls into the background and the historian returns to his main subject, the preparation of the race of whom Christ came; and he gives a reason for keeping such notices at all, that it was God's purpose the Jewish Messiah should be the Redeemer of the Gentiles too. Against Clarke he denies there were any towns or castles in the wilderness of Paran, defining the first word as an unwalled but settled village and the second, rendered castle here and tent in the Psalms, as a cluster of tents, the movable encampment of a tribe; from the distinction he draws an ethnography of two classes of Arabs, the nomads and the agricultural sort, who are reckoned inferiors and to this day pay a kind of blackmail to the nobler tribes. Keil and Delitzsch note that by the settled plan of Genesis this account precedes the history of Isaac, connect Nebajoth and Kedar with the rich flock-owners of Isaiah and, on the current opinion which Wetzstein disputes, with Pliny's Nabataeans."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What are the towns and castles of the Ishmaelites?",
-    "sides": [
-     {
-      "position": "places of encampment, and towers or fortified mountain fastnesses",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "there were no towns or castles in the wilderness of Paran — the words mean an unwalled village and a cluster of tents",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "these are the generations of Ishmael",
-   "twelve princes according to their nations",
-   "by their towns, and by their castles",
-   "the promise to Hagar fulfilled"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
-   }
-  }
- },
- "19": {
-  "voices": [
-   "Adam Clarke",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "range": "19-21",
-  "pericope_label": "Isaac entreats the Lord for Rebekah",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill and Calvin mark the turn of the narrative, what was said of the Ishmaelites having been incidental, so that Moses takes up the subject he is really concerned with, which Calvin calls the progress of the Church. Calvin then presses the delay hardest of any: nothing seems less accordant with reason than that the propagation of the Church should be so small and so slow, Abraham in extreme old age receiving a slender solace with all his hope centred in one man, and Isaac himself bordering on old age and still not a father; who would not suppose God was dealing deceitfully in leaving those houses empty? He answers that the twenty years were meant so, that despair might give the greater lustre to a blessing suddenly granted. On the prayer he takes the recourse itself as evidence of two things Isaac knew, that he was childless because God had not blessed him and that fruitfulness is a special gift, distributed in various degrees to show men are not born fortuitously; and he adds that though Moses says in a single word that Isaac obtained offspring by prayer, reason dictates the praying had gone on for years. Gill notes that the word implies earnest and constant supplication, and reports the alternative rendering before his wife, she being present and joining in it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds the arrangement of the chapter odd, since the entrance of these twins into the world is unusually the most considerable part of their story, little being told of Isaac himself except what bears on his father while he lived and on his sons afterwards; Isaac, he thinks, was no man of action nor much tried, but spent his days in quietness and silence. He counts the barrenness at twenty years and draws the lesson that though the accomplishment of God's promise is always sure it is often slow and seems crossed by Providence, so that faith may be tried and mercies long waited for be the more welcome. He notices too what Isaac did not do while the mercy was delayed: he did not approach a handmaid's bed, as Abraham had done and Jacob would, for he loved Rebekah."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke notes that a new section of the law begins here, makes the childless years nineteen rather than twenty, and thinks the form of the original worth notice, since Isaac entreated the Lord directly and purposely for his wife; he cites Ainsworth for their praying together and the rabbins for the tradition that the two went to Mount Moriah, where Isaac had once been bound, and prayed there for a son. He sees a pattern besides, God exercising Isaac's faith before Jacob's birth as he had Abraham's before Isaac's. Wesley states the principle, that God's promises must not supersede our prayers but encourage them, and that Isaac, having prayed many years unheard, did not leave off."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch give the reason for the delay in a sentence: the seed of the promise had to be prayed for from the Lord, so that it might not be taken merely for a fruit of nature but received and recognised as a gift of grace."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How long was Rebekah barren?",
-    "sides": [
-     {
-      "position": "twenty years — married at forty, a father at sixty",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "nineteen, from the same figures",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "these are the generations of Isaac",
-   "Isaac intreated the Lord for his wife, because she was barren",
-   "the promise sure but slow",
-   "the seed of promise sought by prayer"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.19
-   }
-  }
- },
- "22": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "range": "22-23",
-  "pericope_label": "The children struggle, and the oracle",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill calls the motion in the womb extraordinary, the two striving as if for mastery, and takes it for an emblem of the difference between Esau and Jacob, of the contentions of their offspring, and of the conflict between flesh and spirit in good men. Calvin rejects outright the reading that makes Rebekah's cry a woman's impatience: the complaint was extorted not by pain but by abhorrence of a prodigy, since she saw the conflict had no natural cause but portended a dreadful end, and felt the fear of divine anger stealing over her, as the faithful trace an evil to its source and tremble at the apprehension of judgment. He grants she was at first more disturbed than she should have been, but she soon found a remedy, and by her example we learn not to indulge sorrow excessively in perplexing affairs."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke translates the verb as dashing against or bruising each other, so violent that the mother feared for her own safety and her children's, and reads her broken words as meaning, if I must suffer such things, why did I ever wish for a child — a speech not uncommon, he says, in a first pregnancy. On the enquiry he canvasses Melchizedek, Shem and Abraham, ruling out Shem as ten years dead while allowing that Abraham was living, and adds the wry remark that she went to enquire of the Lord as women now consult a physician, intercourse with God being less common than in those times of primitive simplicity. He quotes Bishop Newton for the principle governing the whole oracle, that these prophecies were meant not so much of single persons as of whole nations, since what was predicted of the brothers was verified in their posterity. Wesley mentions Melchizedek as the possible oracle, or some Urim or Teraphim, and turns the uncertainty to use, the word and prayer by which we now enquire giving great relief to the perplexed."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch hear something graver in the cry than impatience, an evil omen that the pregnancy so long entreated would end in misfortune and the fruit of her womb miss the promised blessing, so that she asks in intense excitement wherefore am I alive; they report the guesses about how she enquired and observe that consulting a prophet was frequent in later Israel but improbable in the patriarchal age. Ellicott refuses the conjectures altogether: God spoke directly, as of old to Adam and Eve, and we read of no appearance and must not invent one, since the manner has not been revealed and it is enough to know that Jehovah did speak to men. He takes the answer as poetry in four lines and reads them in order, the second showing that even in childhood the sons would be unlike and unfriendly, then their growth into hostile nations, and last the prediction that the son who began with the birthright and the greater force of arms would end in the inferior place; he names a secondary cause, Jacob's people being settled by Joseph in the fruitful Delta and constantly reinforced by Semitic immigrants."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is behind Rebekah’s cry?",
-    "sides": [
-     {
-      "position": "a speech not uncommon in a first pregnancy, wrung out by violent pain and fear",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "not female impatience but abhorrence of a prodigy and fear of divine anger",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "an evil omen that the long-entreated pregnancy would miss the promised blessing",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How did Rebekah enquire of the Lord?",
-    "sides": [
-     {
-      "position": "through some prophet or oracle — Melchizedek, Shem, Abraham, Urim or Teraphim",
-      "holders": [
-       "Clarke",
-       "Wesley",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "God spoke directly; we read of no appearance and must not invent one",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the children struggled together within her",
-   "she went to enquire of the Lord",
-   "two nations are in thy womb",
-   "the elder shall serve the younger"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  }
- },
- "24": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "range": "24-28",
-  "pericope_label": "The birth of the twins and the divided house",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill records that Esau's red was either his body or the hair covering it, and passes on Jarchi's reading that it foretold a shedder of blood, as he and his posterity proved; on the parents' preference he explains Isaac's taste literally, the venison being in his mouth, that is, to his liking. Calvin reads the word used of Jacob antithetically rather than as praise, Moses setting the mild disposition of a man who loved home so much that he might seem indolent against the vigour of a brother addicted to hunting. He turns the partiality itself into evidence: God let Esau be so preferred in his father's affection that Jacob looked a rejected man, precisely to show that his election needs no assistance and can overcome any obstacle, so that it is intolerable presumption to make that adoption depend on the will of man."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry has Esau hunt with such dexterity that he became a conqueror ruling his neighbours, while Jacob liked the true delights of retirement better than all pretended pleasures, a stranger and pilgrim in spirit and a shepherd all his days. On the divided affections he warns that godly parents may feel their affections drawn to a godly child yet must not show partiality, lest evils arise."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the redness for red hair all over, confirmed later when Rebekah had to use kid-skins on Jacob's hands and neck, and is uncertain about the name Esau, since the root may mean made or perfected while the Arabic gives to make firm; he guesses the child was so called for seeming more robust than his brother. On the second name he derives it from a verb meaning to defraud, that is, to overthrow a man by tripping his heels, and takes the grasp as emblematic of Jacob's supplanting his brother. Wesley says Esau was red and hairy as though already grown, an indication of a strong constitution, while Jacob was smooth and tender as other children; he reads the name the same way Clarke does, as signifying both the pursuit of the birthright from the first and the eventual prevailing for it, and allows both senses of the word describing Jacob, an honest man who dealt fairly and one who kept to the tents either as shepherd or as a student."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the redness a secondary reason for the later name Edom, notes that the words describing the down are elsewhere used of the sheepskin jacket worn by prophets, and takes the covering for a sign of a vigorous but sensual nature. On Jacob's name he denies that the phrase describes a grasp at all: twins are usually born an hour or more apart, and the words mean only that here there was no interval, a rare but recorded occurrence, the name signifying one who follows at another's heels, with the bad sense first put on it by Esau. Those who defend the literal reading from Hosea know only the English, he says, since the Hebrew there says he heeled his brother, that is, overreached him; and he objects that supplant is a poor rendering, containing a different metaphor. Of the word rendered plain he holds both that and perfect wrong, since it conveys no idea of blamelessness but only of general integrity and should everywhere be translated upright. Keil and Delitzsch have Esau wandering the fields and Jacob one whose disposition found pleasure in the quiet of home, sitting in the tents rather than merely dwelling in them."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the name Jacob mean, and does the heel-grasp describe a real act?",
-    "sides": [
-     {
-      "position": "from a verb meaning to defraud by tripping the heels — the grasp is literal and emblematic of supplanting",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "the phrase is metaphorical, meaning only that there was no interval between the births; supplant is a poor rendering",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the first came out red, all over like an hairy garment",
-   "his hand took hold on Esau’s heel",
-   "a cunning hunter, and a plain man dwelling in tents",
-   "Isaac loved Esau, but Rebekah loved Jacob"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -620,51 +212,63 @@
    }
   }
  },
- "29": {
+ "7": {
   "voices": [
-   "Adam Clarke",
+   "Charles Ellicott",
    "John Calvin",
+   "Adam Clarke",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
-   "Matthew Henry"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
-  "excluded_voices": [
-   "Keil and Delitzsch"
-  ],
-  "range": "29-31",
-  "pericope_label": "Esau sells his birthright",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes that boiling broth was no usual employment of Jacob's, passes on the Targum's tradition that this was the day Abraham died, lentils being the food of mourners, and adds that lentils were much used in Egypt and that those of Pelusium are named by Virgil and Martial. He lists what the birthright carried, honour and authority next to the parents, a double portion, the parental blessing, and above all the promises of the Messiah and the inheritance of Canaan as a type of the heavenly one, and supposes Rebekah knew from the oracle that these were designed for Jacob. Calvin attends to how Esau asks, the Hebrew running feed me with that red, that red, with the word pottage left out, the repetition and the omission showing the haste of a man whose eye was caught by the colour while hunger left him careless of consequences; he allows that in desiring food Esau does nothing worthy of reprehension, but the next words undo him, since to say what profit shall this birthright do to me betrays a profane desire wholly addicted to the earth. On the bargain he is harshest of all, calling it little different from the sport of children and asking what kind of bargain this was, since Jacob ought of his own accord to have satisfied his brother's hunger and, refusing, is open to the charge of inhumanity; his answer is that God was proving Esau's disposition in a small matter and bringing to light what lay hid in both."
+    "summary": "Calvin reads the age as the reward of patience and godliness and the gathering as a sign of a future life; Gill reads the gathering as the soul’s entrance into heaven."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry calls the birthright Esau's by providence but Jacob's by promise, a spiritual privilege carrying the excellency of dignity and of power as well as the double portion. On the buyer he is exactly balanced: Jacob is to be commended for coveting earnestly the best gifts, having grown acquainted with spiritual blessings in his tents while Esau lost the scent of them in the field, but he cannot be justified in taking advantage of a brother's necessity, nor was such an indirect course agreeable to his character as a plain man."
+    "prevalence": "several",
+    "summary": "Henry and Poole read full of years as satisfied with life and gathered as the soul joining the blessed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke supplies a traveller's description from Barbary, where lentils dissolve easily into a mass and make a pottage of a chocolate colour, which he identifies with the red pottage of the story, and thinks the transaction shows Esau was so exhausted that he must have perished without immediate refreshment, having returned from the field too spent to make his own preparations. On what was sold he gives the usual list, then reports Calmet controverting most of it with apparent reason, holding the double portion the only incontestable right of the first-born and the rest conceded rather than fixed by law. Wesley reaches Calvin's verdict by another road, granting that if the birthright were only a temporal advantage there was something true in what Esau said, since worldly enjoyments stand us in no stead in a dying hour; but the thing being spiritual, his undervaluing of it was the greatest profaneness imaginable, and it is egregious folly to part with our interest in God and heaven for the riches of this world."
+    "summary": "Clarke objects to ‘gave up the ghost’ and contrasts Abraham’s hope with the poets’; Wesley repeats Henry’s lesson."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read the age, the reunion in Sheol and the reconciliation of the sons."
    }
   ],
   "debates": [
    {
-    "question": "Was Esau really in danger of death?",
+    "question": "What does ‘gathered to his people’ mean?",
     "sides": [
      {
-      "position": "yes — he was so exhausted he must have perished without immediate refreshment",
+      "position": "his soul joining the blessed in heaven",
       "holders": [
-       "Clarke"
+       "Gill",
+       "Poole",
+       "Clarke",
+       "JFB"
       ]
      },
      {
-      "position": "the plea is beside the point — the words betray a profane mind addicted to the earth",
+      "position": "reunion in Sheol with those who had gone before, implying life after death",
       "holders": [
-       "Calvin",
-       "Wesley"
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "a state of future life shared by all, not only the faithful",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
@@ -672,20 +276,23 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "claim": "charges Jacob with inhumanity for not satisfying his brother’s hunger of his own accord, and warns against suspending Jacob’s election on a foreseen worthiness"
+    "voice": "Adam Clarke",
+    "note": "Alone argues that ‘gave up the ghost’ should be reserved for Christ."
    }
   ],
   "themes": [
-   "Jacob sod pottage, and Esau came from the field",
-   "behold, I am at the point to die",
-   "what profit shall this birthright do to me?",
-   "what the birthright actually carried"
+   "a hundred years a sojourner",
+   "a good old age",
+   "gathered to his people",
+   "Isaac and Ishmael bury him",
+   "the blessing passes to Isaac"
   ],
+  "range": "7-11",
+  "pericope_label": "The death of Abraham",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -704,60 +311,81 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.12
    }
   }
  },
- "32": {
+ "12": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
    "John Gill",
-   "John Wesley"
-  ],
-  "excluded_voices": [
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Wesley",
    "Jamieson, Fausset and Brown"
   ],
-  "range": "32-34",
-  "pericope_label": "Thus Esau despised his birthright",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill canvasses what Esau meant by being at the point to die, whether the common frailty of life, or, as Aben Ezra suggests, the danger he ran among wild beasts, and settles on his present faintness; he sees in the oath a precaution binding Esau to let his brother enjoy the birthright undisputed, observes that Jacob gave more than was bargained for, bread as well as pottage though nothing until the oath was taken, and sums the pair up by saying that, cunning as Esau was and plain as Jacob was, the plain man outwitted the cunning one. Calvin defends the demand, since Jacob took nothing from Esau but only sought confirmation of a right divinely granted him already, and did so with a pious intention, to establish the certainty of his own election. What he will not excuse is the seller, whose infatuation is that in the name and presence of God he does not hesitate to put his birthright to sale, making God himself a witness of his ingratitude. On the four flat verbs that close the chapter Calvin asks why so plain a sentence should be recorded and answers that it commends the piety of Jacob, who was no log of wood and, in preparing food, must have sharpened his own hunger, while on the other side the words describe Esau's indifference exactly."
+    "summary": "Calvin reads the account as the proof of God’s truth, the gifts being adventitious to the spiritual covenant; Gill lists the names and weighs ‘gathered to his people’."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB explain the names, the villages and encampments, and the lot that fell."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the list as God’s faithfulness and read the last clause in different ways."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke will not have the buyer better than the seller. The apostle calls Esau profane, and rightly, since he should have perished rather than alienate such a right; but what, Clarke asks, of his most unnatural brother, who refused a starving man a morsel unless he gave up his birthright? Surely he who bought it in such circumstances was as bad as he who sold it, and by this act Jacob verified his claim to the name of supplanter. Wesley adds the aggravation on the other side: Esau used no means to get the bargain revoked and made no appeal to his father about it, so that what necessity might have excused his profaneness confirmed, and by his later neglect and contempt he put it past recall."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads the closing clause as graphic, there being no regret in it and no sad feeling that Esau had prolonged his life at too high a cost. He grants the meanness of the purchase and still finds a difference, since Jacob at least valued the privileges, and he traces the sequel as reward and punishment together: Jacob was confirmed in the birthright and became progenitor of the chosen race, yet from this day his life was full of danger and difficulty, fleeing his brother's enmity and falling perpetually victim to fraud and cruel deceit. Gradually his character ripened, until the scheming Jacob became an Israel, and in his pious old age we see a man full of trust and faith, unworldly and unselfish, purified of his early infirmities and strengthened by sorrow."
+    "summary": "Clarke settles Hadad and the proverb of the three names; Wesley says the age shows the effect of Abraham’s prayer."
    }
   ],
   "debates": [
    {
-    "question": "Is Jacob any better than Esau in this bargain?",
+    "question": "What does ‘he died in the presence of all his brethren’ mean?",
     "sides": [
      {
-      "position": "no — he who bought it in such circumstances was as bad as he who sold it",
+      "position": "he died with his friends about him",
       "holders": [
-       "Clarke"
+       "Wesley",
+       "Henry"
       ]
      },
      {
-      "position": "Jacob acted with a pious intention, seeking confirmation of a right already divinely granted",
+      "position": "his lot fell, or he dwelt, in the presence of his brethren",
       "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "the purchase was mean, but there is a difference — Jacob at least valued the privileges",
-      "holders": [
+       "Gill",
+       "Calvin",
+       "Clarke",
+       "Poole",
+       "JFB",
        "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does ‘gathered to his people’ show Ishmael’s repentance?",
+    "sides": [
+     {
+      "position": "the phrase is used of none but good men",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "it is used of both good and bad",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -765,15 +393,18 @@
   ],
   "outliers": [],
   "themes": [
-   "swear to me this day: and he sware unto him",
-   "he did eat and drink, and rose up, and went his way",
-   "thus Esau despised his birthright",
-   "was the buyer better than the seller?"
+   "the promise to Ishmael fulfilled",
+   "the twelve names",
+   "hearing, silence and patience",
+   "towns and encampments",
+   "Havilah to Shur"
   ],
+  "range": "12-18",
+  "pericope_label": "The generations of Ishmael",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -792,7 +423,569 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.13
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the twenty years as the slow growth of the Church and the lasting prayer of faith; Gill gathers the rabbinic accounts of the prayer and Padan."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, JFB and Clarke place the section, the name Padan-aram and the years of waiting."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say the promise requires prayer and that the line was kept by grace rather than nature."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says promises encourage prayer and are the ground of faith; Clarke counts the nineteen years of Isaac’s trial."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How should ‘Isaac entreated the Lord for his wife’ be rendered?",
+    "sides": [
+     {
+      "position": "for his wife, earnestly and constantly",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "before or opposite his wife, in prayer together or in one design",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole",
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the generations of Isaac",
+   "Padan-aram",
+   "twenty years of barrenness",
+   "Isaac’s prayer",
+   "promise and prayer"
+  ],
+  "range": "19-21",
+  "pericope_label": "Isaac entreats the Lord for Rebekah",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin distinguishes the common adoption of a people from the special election Paul has in view; Gill reads the struggle as flesh against spirit."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott set out the omen, the unrecorded manner of her inquiry and the oracle’s two nations."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole take God as free in dispensing grace and read the service as fulfilled under David."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke, with Newton and Dodd, reads the text as about nations and external favours, not unconditional predestination of persons; Wesley says word and prayer relieve the perplexed."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does Paul apply ‘the elder shall serve the younger’ to persons or to peoples?",
+    "sides": [
+     {
+      "position": "to the election of persons, a free grace before they had done good or evil",
+      "holders": [
+       "Henry",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "to nations and their external favours, not to unconditional predestination of persons",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How did Rebekah inquire of the Lord?",
+    "sides": [
+     {
+      "position": "through a prophet, Shem, Melchizedek or Abraham",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "by prayer in retirement, and God spoke directly",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Gill (as one possibility)",
+       "Poole (as one possibility)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the struggle in the womb",
+   "Rebekah’s cry",
+   "how she inquired of the Lord",
+   "two nations",
+   "Romans 9 and election"
+  ],
+  "range": "22-23",
+  "pericope_label": "The children struggle, and the oracle",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the strife and the blessing of the younger as the pattern of election, and judges Isaac’s partiality sharply; Gill reads Jacob as godly and Esau as fierce."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB explain the names, the meaning of ‘plain’ and the parents’ divided love."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read Esau as a man of the world and Jacob as sincere; Scofield says Esau stands for the natural man."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says Rebekah loved him whom God loved; Clarke says the parents’ favouritism divided the household."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does Jacob’s name and the grasp of the heel mean?",
+    "sides": [
+     {
+      "position": "to supplant or defraud, foretelling his pursuit of the birthright",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "to follow at another’s heels; the hand on the heel marks the close birth",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Rebekah’s love for Jacob right?",
+    "sides": [
+     {
+      "position": "yes, she loved him whom God loved by the oracle",
+      "holders": [
+       "Wesley",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "perhaps, if she followed the oracle, but possibly her love was ill regulated",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "the parents’ divided love was an unwarrantable favouritism",
+      "holders": [
+       "Clarke",
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads Esau as the type of the mere man of the earth, in the direct line of the Abrahamic promise."
+   }
+  ],
+  "themes": [
+   "twins and the heel",
+   "Esau and Jacob named",
+   "hunter and tent-dweller",
+   "what ‘plain’ means",
+   "Isaac loved Esau, Rebekah Jacob"
+  ],
+  "range": "24-28",
+  "pericope_label": "The birth of the twins and the divided house",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "C.I. Scofield",
+   "John Gill",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads Esau as the mirror of the reprobate and Jacob as the elect, with grace alone as the cause; Gill thinks Rebekah had told Jacob."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB say the birthright carried the chieftainship, the priesthood and the promise, and that Esau showed himself profane."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Henry, Poole and Scofield judge Jacob’s desire right and his method wrong; Esau despised a spiritual thing."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says neither can be excused; Clarke lists the privileges of the birthright."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did Jacob do right?",
+    "sides": [
+     {
+      "position": "his desire was right but he took advantage of his brother’s need",
+      "holders": [
+       "Henry",
+       "Wesley",
+       "Poole",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "the compact looks illicit, yet God used it to test Esau",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the account teach about election?",
+    "sides": [
+     {
+      "position": "Esau shows what the reprobate are when left to their own disposition",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Esau lost the blessing because of a fleshly disposition",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Names the birthright’s three elements, including the Satan-Bruiser and Earth-Blesser promises."
+   }
+  ],
+  "themes": [
+   "the birthright",
+   "the red pottage",
+   "Jacob’s means",
+   "profane Esau",
+   "Hebrews 12:16"
+  ],
+  "range": "29-31",
+  "pericope_label": "Esau sells his birthright",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin sees Jacob’s oath as pious and Esau’s as an offence to God, and the sale as the indifference of the profane; Gill reads the pottage and the sale together with Hebrews 12."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB take ‘at the point to die’ as hunting risk or hunger and read Esau’s indifference, while seeing Jacob’s later discipline."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry call Esau secure and impenitent, and Jacob subtle in hurrying the oath."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says Esau used no means to revoke the sale; Clarke judges Jacob as bad as Esau and calls Esau’s act an alienation of spiritual offices."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does ‘I am at the point to die’ mean?",
+    "sides": [
+     {
+      "position": "the present hunger and faintness",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "the daily danger of his hunting life",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Gill (as one possibility)"
+      ]
+     },
+     {
+      "position": "a sincere sense of death, yet a profane valuing of the birthright",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Jacob right to require the oath and bargain?",
+    "sides": [
+     {
+      "position": "yes, it confirmed a right the oracle had granted",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "no, he acted subtly and hurried his brother",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Ellicott (as cunning and mean)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "at the point to die",
+   "the oath",
+   "bread and pottage",
+   "he did eat and drink",
+   "despised his birthright"
+  ],
+  "range": "32-34",
+  "pericope_label": "Thus Esau despised his birthright",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }

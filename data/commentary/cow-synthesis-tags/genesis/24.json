@@ -2,67 +2,409 @@
   "1": {
     "voices": [
       "Charles Ellicott",
-      "John Calvin",
+      "John Gill",
       "Matthew Henry",
-      "John Wesley",
+      "Keil and Delitzsch",
+      "Jamieson, Fausset and Brown",
+      "John Calvin",
       "Adam Clarke",
-      "John Gill"
+      "John Wesley",
+      "Matthew Poole",
+      "C.I. Scofield"
     ],
     "schools": [
       {
         "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott fixes the chronology on both sides — Isaac forty at his marriage, Abraham surviving it thirty-five years to see Esau and Jacob nearly grown."
+        "prevalence": "majority",
+        "summary": "Ellicott counts the years and doubts that the servant is Eliezer; Keil and Delitzsch take the thigh as the seat of posterity and note the oath by Jehovah; JFB give the tribal and covenant motives."
       },
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Calvin reads the notice of age as the reason for the errand and grounds the ban on Canaanite marriage in the covenant separation rather than in Canaanite morals; Gill distinguishes Abraham's country from Canaan, which was his by promise only."
+        "summary": "Calvin reads old age as the call to order a household and defends a lawful oath; Gill reads the blessing chiefly as temporal gifts and leans to the Seed reading of the thigh."
       },
       {
         "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry gives the two motives for acting now and makes the two negatives — not a Canaanite, and not a journey for Isaac himself — a rule for parents."
+        "prevalence": "several",
+        "summary": "Henry gives Abraham’s two reasons and his two cautions; Poole prefers Nahor’s kindred to the Canaanites; Scofield reads the chapter as a type of the Spirit seeking the Church for Christ."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley states the same two cautions; Clarke adds the curse on Canaan as the older ground and reports the custom of proxy betrothal still keeping in the East."
+        "summary": "Wesley and Clarke name the servant as Eliezer; Clarke reads the thigh as the covenant of circumcision."
       }
     ],
     "debates": [
       {
-        "question": "Why must Isaac not marry a Canaanite?",
+        "question": "What does the hand under the thigh signify?",
         "sides": [
           {
-            "position": "because God had separated Abraham from them by covenant and appointed them to destruction",
+            "position": "a sign of the servant’s subjection to his master",
             "holders": [
-              "Calvin",
-              "Henry"
+              "Gill",
+              "Poole",
+              "Calvin (the simpler reading)"
             ]
           },
           {
-            "position": "because Canaan already lay under the curse pronounced on him",
+            "position": "the promised Seed who would come from Abraham’s thigh",
             "holders": [
-              "Clarke"
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "an oath by the covenant of circumcision",
+            "holders": [
+              "Ellicott",
+              "Clarke",
+              "Keil and Delitzsch"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Who is the servant?",
+        "sides": [
+          {
+            "position": "Eliezer, as generally held",
+            "holders": [
+              "Gill",
+              "Clarke",
+              "Wesley",
+              "Poole",
+              "Keil and Delitzsch"
+            ]
+          },
+          {
+            "position": "a younger man holding the same office",
+            "holders": [
+              "Ellicott"
             ]
           }
         ]
       }
     ],
+    "outliers": [
+      {
+        "voice": "C.I. Scofield",
+        "note": "Reads the whole chapter as a type of the Spirit, the Church and the Bridegroom."
+      }
+    ],
     "themes": [
-      "an old man setting his house in order",
-      "not a daughter of Canaan",
-      "not a journey back",
-      "the promise and the land"
+      "an old man’s last care",
+      "a wife for the heir",
+      "the oath under the thigh",
+      "not a Canaanite wife",
+      "parents’ consent",
+      "the chapter as a type"
     ],
     "range": "1-4",
     "pericope_label": "Abraham charges his servant to seek a wife from his own kindred",
-    "outliers": [],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.09
+      }
+    }
+  },
+  "5": {
+    "voices": [
+      "John Gill",
+      "Matthew Poole",
+      "John Calvin",
+      "Matthew Henry",
+      "Adam Clarke",
+      "Keil and Delitzsch",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill takes the servant’s question as prudent, answers the puzzle of “again” from Levi in Abraham’s loins, and allows the Angel to be the Son of God; Calvin admires the servant’s scruple and Abraham’s hope as a stranger."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole praises the inquiry into the oath, gives three answers to “again”, and gives two grounds for the refusal; Henry sets the rule that an oath be rightly limited."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke reads the Angel of the Covenant and cites the ancients’ literal view of oaths; Wesley takes the angels as guides of the heirs of promise."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "single",
+        "summary": "Keil and Delitzsch set the refusal on Jehovah’s call and promise of Canaan."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Who is the angel Abraham promises?",
+        "sides": [
+          {
+            "position": "a created angel, or the uncreated Angel, the Son of God",
+            "holders": [
+              "Gill"
+            ]
+          },
+          {
+            "position": "the Angel of the Covenant",
+            "holders": [
+              "Clarke"
+            ]
+          },
+          {
+            "position": "one of the ministering spirits sent for the heirs of promise",
+            "holders": [
+              "Wesley",
+              "Henry",
+              "Calvin"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "How can Isaac be brought ‘again’ to a land he never saw?",
+        "sides": [
+          {
+            "position": "he was in Abraham’s loins, as Levi was in Abraham’s",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "the words are addressed to the servant, or limit a second stay",
+            "holders": [
+              "Poole"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the servant’s question",
+      "an oath rightly limited",
+      "bring not my son again",
+      "the God who called Abraham",
+      "the angel sent before"
+    ],
+    "range": "5-8",
+    "pericope_label": "The servant's scruple, and Abraham's answer",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.27
+      }
+    }
+  },
+  "9": {
+    "voices": [
+      "John Gill",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "Matthew Poole",
+      "John Calvin",
+      "Matthew Henry",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke gives the longest account, from the Targums, of the circumcision covenant, the three attributes in the oath, and the penalty for perjury; Wesley notes that swearing follows the custom of the country."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill prefers the promised Seed as the reference; Calvin sets out the readings and leaves them open, noting that the name of God is interposed."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole offers subjection or the blessed Seed; Henry notes honour to the covenant of circumcision and to God who is sworn by."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "single",
+        "summary": "Ellicott takes the thigh as the source of posterity and the oath as by the covenant of circumcision."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What did the hand under the thigh mean?",
+        "sides": [
+          {
+            "position": "an oath by the covenant of circumcision",
+            "holders": [
+              "Clarke",
+              "Ellicott",
+              "Henry (some think)"
+            ]
+          },
+          {
+            "position": "a reference to the promised Seed, Christ",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "a sign of the servant’s subjection",
+            "holders": [
+              "Poole",
+              "Calvin (the simpler)",
+              "Gill (Clayton)"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the hand under the thigh",
+      "the covenant of circumcision",
+      "the form of the oath",
+      "the penalty for perjury",
+      "the name of God invoked"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.96
+      }
+    }
+  },
+  "10": {
+    "voices": [
+      "John Gill",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "John Calvin",
+      "Adam Clarke",
+      "Matthew Poole",
+      "Matthew Henry",
+      "Keil and Delitzsch"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill gives the camels, the distance and the goods as presents; Calvin reads the camels as proof of Abraham’s wealth and rejects the written schedule."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "JFB and Ellicott explain the equipage and the well at evening; Ellicott accounts for Isaac’s staying at home; Keil and Delitzsch place the halt outside Haran at the hour women draw."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry praises the servant and reports a type of the Church’s espousal by Christ’s ministers; Poole reads the goods as in the servant’s power to take."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke notes that a dowry was then given for a wife and the business left to the servant’s discretion."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What are ‘all the goods of his master’ in the servant’s hand?",
+        "sides": [
+          {
+            "position": "the servant’s power to take what he thought fit",
+            "holders": [
+              "Poole",
+              "Calvin"
+            ]
+          },
+          {
+            "position": "a schedule of Abraham’s goods, or choice goods as presents",
+            "holders": [
+              "Henry",
+              "Gill"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "ten camels",
+      "Aram-Naharaim",
+      "the city of Nahor",
+      "the well at evening",
+      "the faithful servant",
+      "the type of the Church’s espousal"
+    ],
+    "range": "10-11",
+    "pericope_label": "The journey to the city of Nahor, and the halt at the well",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
       "grade": "A",
       "checks": [
         "length",
@@ -85,1440 +427,73 @@
       }
     }
   },
-  "5": {
-    "voices": [
-      "John Gill",
-      "John Calvin",
-      "Adam Clarke",
-      "Keil and Delitzsch",
-      "Charles Ellicott",
-      "Matthew Henry",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill calls the servant's question prudently asked; Calvin admires a man who will not swear rashly and notes he raises no doubt about Isaac."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke explains from Calmet how strictly the ancients held themselves to the letter of an oath; Wesley and Henry take the angel as the ministry of guidance promised to the heirs."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch ground the refusal in the call and the promise of the land; Ellicott weighs the two principles at stake and finds the ban on returning the weightier."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry draws the caution that oaths should be limited and understood before they are taken, not after."
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Ellicott",
-        "note": "Holds that intermarriage within the race was a means to an end and not a law for its own sake, while the ban on returning to Padan-aram was absolute."
-      }
-    ],
-    "themes": [
-      "a servant who reads the oath first",
-      "never back to Mesopotamia",
-      "the angel sent before",
-      "a discharge if she refuses"
-    ],
-    "range": "5-8",
-    "pericope_label": "The servant's scruple, and Abraham's answer",
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.4
-      }
-    }
-  },
-  "9": {
-    "voices": [
-      "John Gill",
-      "Charles Ellicott",
-      "Adam Clarke",
-      "John Calvin",
-      "Matthew Henry"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott argues from 'thigh' as the source of posterity that the gesture was a euphemism, making the oath one by the covenant of circumcision."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke reaches the same conclusion through the Targums, paraphrases what the oath was understood to mean, and defends the rite against modern delicacy."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin lays out the Jewish and Christian explanations, prefers the plainer, and declines to decide, insisting only that the rite was not profane since God's name was interposed; Gill reports the Targum's paraphrase."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry makes swearing an ordinance common to mankind, to be performed by whatever signs a country has appointed."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What did putting the hand under the thigh signify?",
-        "sides": [
-          {
-            "position": "the covenant of circumcision, of which that member was the sign",
-            "holders": [
-              "Ellicott",
-              "Clarke",
-              "the Targums (as reported by Gill and Clarke)"
-            ]
-          },
-          {
-            "position": "a token of a servant's subjection to his master",
-            "holders": [
-              "Calvin",
-              "some Jewish writers (as reported by Calvin)"
-            ]
-          },
-          {
-            "position": "honour done to the blessed seed to come from Abraham's loins",
-            "holders": [
-              "Christian writers (as reported by Calvin)"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "the form of the oath",
-      "circumcision as its sign",
-      "God as witness and judge",
-      "reverence in a strange rite"
-    ],
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.86
-      }
-    }
-  },
-  "10": {
-    "voices": [
-      "Charles Ellicott",
-      "John Calvin",
-      "Adam Clarke",
-      "Matthew Henry",
-      "John Gill",
-      "Keil and Delitzsch"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott explains the size of the convoy, answers why Isaac did not go himself, and identifies Nahor's city as Haran; Keil and Delitzsch place it the same way."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin reads the presents as the argument that would persuade a girl to leave home, and takes 'all the goods in his hand' as the narrative's own account of the servant's authority; Gill notes that kneeling is taught to camels, not natural."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke reports the custom of giving rather than receiving a dowry, and the same practice of women drawing water still keeping in Bengal."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry makes the unnamed servant an example to all servants, and records the older reading of the errand as a figure of the church espoused by Christ's ministers."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What does 'all the goods of his master were in his hand' mean?",
-        "sides": [
-          {
-            "position": "a schedule or inventory carried to show the family",
-            "holders": [
-              "Henry",
-              "some Jewish interpreters (as reported by Calvin)"
-            ]
-          },
-          {
-            "position": "the reason he could travel so splendidly — his master's whole substance was at his disposal",
-            "holders": [
-              "Calvin",
-              "Ellicott"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "ten camels and a dowry",
-      "why the heir stayed home",
-      "kneeling at the well",
-      "the hour the women draw"
-    ],
-    "range": "10-11",
-    "pericope_label": "The journey to the city of Nahor, and the halt at the well",
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.14
-      }
-    }
-  },
   "12": {
     "voices": [
       "John Gill",
-      "Matthew Henry",
       "John Calvin",
-      "Adam Clarke"
+      "Matthew Poole",
+      "John Wesley",
+      "C.I. Scofield",
+      "Adam Clarke",
+      "Jamieson, Fausset and Brown"
     ],
     "schools": [
       {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Gill notes he invokes not his own God but his master's; Calvin feels the difficulty of prescribing to God and resolves it by the secret impulse of the Spirit rather than by excusing the prayer."
+        "summary": "Calvin sets out the difficulty of prescribing a sign and resolves it by the Spirit’s impulse; Gill reads good speed as an event ordered by God’s determinate counsel."
       },
       {
         "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry defends praying for particulars, admires the qualities the sign was designed to test, and notes where the man went to look for such a woman."
+        "prevalence": "several",
+        "summary": "Poole sees a special expectation wrought by the Spirit and a plea to mercy, not merit; Scofield says signs are given to faith, not to doubt."
       },
       {
         "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke asks for use of means with faith and prayer, answering Dodd; Wesley says we may be particular in committing affairs to providence."
+      },
+      {
+        "school": "grammatical-historical",
         "prevalence": "single",
-        "summary": "Clarke quotes Dodd's defence of asking a natural sign and then presses past it, holding that no use of the rational faculties could have decided this case."
+        "summary": "JFB read the tokens as sensible tests of character joined with trust in God’s leading."
       }
     ],
     "debates": [
       {
-        "question": "Was it lawful to ask for so specific a sign?",
+        "question": "Was it right to name a sign for God to give?",
         "sides": [
           {
-            "position": "yes — a prayer, not a limit set on God, and asking only what a good wife would naturally do",
+            "position": "yes, by the Spirit’s secret impulse, and it is no general precedent",
             "holders": [
-              "Henry",
-              "Dodd (as reported by Clarke)"
+              "Calvin",
+              "Poole"
             ]
           },
           {
-            "position": "it departs from the modesty of prayer, and is excused only because the servant was moved by the Spirit",
+            "position": "it was a rational sign, and a pattern for using means; yet this case needed God’s special help",
             "holders": [
-              "Calvin"
+              "Clarke (citing Dodd)",
+              "JFB"
             ]
           }
         ]
       }
     ],
-    "outliers": [
-      {
-        "voice": "Clarke",
-        "note": "States the rule both ways: to expect a good end without the means is enthusiasm, and to expect good from the means without God's blessing is no better."
-      }
-    ],
+    "outliers": [],
     "themes": [
-      "the God of my master",
-      "a sign that tests character",
-      "providence in small circumstances",
-      "following providence, not forcing it"
+      "the God of my master Abraham",
+      "good speed",
+      "a sign named in prayer",
+      "signs given to faith",
+      "means and prayer together"
     ],
     "range": "12-14",
     "pericope_label": "The servant's prayer at the well",
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.33
-      }
-    }
-  },
-  "15": {
-    "voices": [
-      "John Gill",
-      "Adam Clarke",
-      "John Calvin",
-      "John Wesley",
-      "Matthew Henry",
-      "Charles Ellicott"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill notes the prayer was mental and answered as the last words formed; Calvin observes that Rebekah had left home before it began, and makes the point about God ordering both movements rather than about speed."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke marks how exactly providence fitted the circumstances; Wesley lists the qualities asked for and finds them all present."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry reads her conduct at the well as the whole argument — she minded her business and answered modestly."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott explains the flight of steps down to a spring-fed well and quotes a traveller's description of the same well outside Haran today."
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Calvin",
-        "note": "Refuses to make the speed of this answer a rule, since delay is often expedient; what is proved is that the prayers of God's people are never in vain."
-      }
-    ],
-    "themes": [
-      "answered before he had done",
-      "a woman minding her work",
-      "the steps down to the well",
-      "modesty at a first meeting"
-    ],
-    "range": "15-17",
-    "pericope_label": "Rebekah comes out to the well",
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.7
-      }
-    }
-  },
-  "18": {
-    "voices": [
-      "John Gill",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "John Calvin"
-    ],
-    "schools": [
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke makes her exceeding the request the proof that the kindness was her own, and rebukes the servant for letting her water ten camels unaided."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill lists everything the man wondered at, from her courtesy to the timing of her arrival; Calvin takes the wondering for real doubt and declines to excuse it away."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott reports that the rare verb is read by the ancient versions as gazing attentively in silence, so that the man is observing and concluding rather than merely astonished."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What is the man doing while she waters the camels?",
-        "sides": [
-          {
-            "position": "wondering — astonished at how exactly his prayer was being answered",
-            "holders": [
-              "Gill",
-              "Clarke",
-              "Calvin"
-            ]
-          },
-          {
-            "position": "gazing attentively and holding his peace, in order to know",
-            "holders": [
-              "Ellicott",
-              "the Septuagint, Syriac and Vulgate (as reported by Ellicott)"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [
-      {
-        "voice": "Clarke",
-        "note": "Says he cannot tell which to admire more, Rebekah's condescension or the servant's cold and apparently stupid indifference."
-      }
-    ],
-    "themes": [
-      "more than was asked",
-      "free kindness, not compulsion",
-      "doubt inside faith",
-      "a silence variously read"
-    ],
-    "range": "18-21",
-    "pericope_label": "She waters the camels; the man watches",
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.73
-      }
-    }
-  },
-  "22": {
-    "voices": [
-      "Charles Ellicott",
-      "Adam Clarke",
-      "Keil and Delitzsch",
-      "John Calvin",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott shows from the later verse and from Ezekiel and Proverbs that the ornament was a nose-ring, and Keil and Delitzsch add that the man placed the ornaments on her in return for her kindness, not as a bridal gift."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke rules out ear-rings from the singular number, follows Symmachus for the nose, and takes the second ornament for armlets rather than anklets."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin reads the gift as an act of confidence and turns it into a warning against ornament, meeting the objection to a maiden accepting it from a stranger; Gill reconciles the order of gift and question with Schmidt."
-      }
-    ],
-    "debates": [
-      {
-        "question": "May Rebekah's jewels be pleaded in defence of ornament?",
-        "sides": [
-          {
-            "position": "no — particular examples do not license what the general law condemns, and those who cite her do not imitate her labour",
-            "holders": [
-              "Calvin"
-            ]
-          },
-          {
-            "position": "they were customary betrothal gifts, no more disfiguring than ornaments worn today",
-            "holders": [
-              "Ellicott"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "a ring for the nose",
-      "gift before question",
-      "ornament and its defence",
-      "the wife appointed by Jehovah"
-    ],
-    "range": "22-25",
-    "pericope_label": "The gold given, and her family named",
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.31
-      }
-    }
-  },
-  "26": {
-    "voices": [
-      "Matthew Henry",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry takes the thanksgiving clause by clause — praise for answered prayer, praise while the issue is still uncertain, praise for another's mercy, praise for being led."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill notes the words were spoken in Rebekah's hearing, so that she learned from them who he was and whence he came."
-      }
-    ],
-    "themes": [
-      "wonder turned to worship",
-      "mercy and truth continued",
-      "led in the way",
-      "thanks before certainty"
-    ],
-    "range": "26-27",
-    "pericope_label": "The servant bows and blesses the God of his master",
-    "debates": [],
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 1.11
-      }
-    }
-  },
-  "28": {
-    "voices": [
-      "Charles Ellicott",
-      "Adam Clarke",
-      "John Calvin",
-      "John Gill",
-      "Matthew Henry",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott explains 'her mother's house' from the separate tent of a sheikh's wife, and traces Laban's standing as Rebekah's representative through the rest of the chapter."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke allows the same domestic arrangement while thinking Bethuel probably dead; Wesley credits the welcome to Rebekah's report of the man's devotion."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill reads Laban's haste straight from the sight of the gold and calls his covetousness plain from the whole story; Calvin takes the simpler view that she went to her mother's chamber because she could tell it there more easily."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry says bluntly that here was a man there was something to be got by, and cites the proverb that a man's gift makes room for him."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Why is the welcome so warm?",
-        "sides": [
-          {
-            "position": "Laban saw the gold and expected to be rewarded",
-            "holders": [
-              "Gill",
-              "Henry"
-            ]
-          },
-          {
-            "position": "hospitality was almost a matter of course in the East, though the gold may have sharpened it",
-            "holders": [
-              "Ellicott"
-            ]
-          },
-          {
-            "position": "they had heard of the man's worship and concluded he was blessed of God",
-            "holders": [
-              "Gill",
-              "Wesley"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [
-      {
-        "voice": "Ellicott",
-        "note": "Finds it remarkable that Laban should say 'blessed of Jehovah', since the family's monotheism was impure and their other gods were probably teraphim."
-      }
-    ],
-    "themes": [
-      "the mother's tent",
-      "Laban's motive",
-      "blessed of the LORD",
-      "the beasts served first"
-    ],
-    "range": "28-32",
-    "pericope_label": "Laban runs out; the stranger is brought in",
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.2
-      }
-    }
-  },
-  "33": {
-    "voices": [
-      "Matthew Henry",
-      "Adam Clarke",
-      "John Gill",
-      "Keil and Delitzsch"
-    ],
-    "schools": [
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry makes the refusal to eat the measure of the man and reads the speech as advocacy, noting the tact of its opening and the objection it forestalls."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke sets the gesture among eastern customs and hears an echo of it in the Lord's words about his own meat."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill takes the inventory of Abraham's wealth as spoken for the family's benefit rather than as boasting."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Keil and Delitzsch set out the speech as it stands, from the disclosure of identity to the charge repeated in its own words."
-      }
-    ],
-    "themes": [
-      "business before food",
-      "the estate and the heir",
-      "natural affection kept",
-      "walking before God"
-    ],
-    "range": "33-38",
-    "pericope_label": "The errand told: Abraham's wealth and Abraham's charge",
-    "debates": [],
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.36
-      }
-    }
-  },
-  "39": {
-    "voices": [
-      "Matthew Henry",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry sees in the retold exchange the care the servant took to leave the family free to consent or refuse."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke notes the appeal to Abraham as the friend of God, and presses almah as meaning a pure virgin in the proper sense; he also dismisses the tale of a miraculous one-day journey."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott identifies almah as a young woman ripening for marriage, the word used of Miriam and of the mother of Immanuel."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill lets the repetition stand as the servant gave it, referring each clause back to the event."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What does almah mean here?",
-        "sides": [
-          {
-            "position": "a young woman just ripening for marriage",
-            "holders": [
-              "Ellicott"
-            ]
-          },
-          {
-            "position": "a pure virgin in the proper sense, one still concealed from man",
-            "holders": [
-              "Clarke"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "the oath repeated exactly",
-      "liberty to refuse",
-      "a disputed word",
-      "the sign restated"
-    ],
-    "range": "39-44",
-    "pericope_label": "The servant retells Abraham's answer and his own prayer",
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 1.4
-      }
-    }
-  },
-  "45": {
-    "voices": [
-      "John Wesley",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "Matthew Henry",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley says the man notes the prayer was mental to forestall the suspicion that Rebekah had overheard and obliged him; Clarke argues public prayer would have been out of place among servants with no stake in it."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott improves the idiom — before I had done speaking to my heart — and settles the ornament as worn on the nose."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry lingers on 'the right way' and reads the closing appeal as the fairness of a man who has dealt fairly."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill takes the final address as made to the whole family, and especially to Laban and Bethuel."
-      }
-    ],
-    "outliers": [
-      {
-        "voice": "Clarke",
-        "note": "Calls fanciful the suggestion that turning to the right hand or the left hinted at seeking a wife among the descendants of Ishmael or Lot."
-      }
-    ],
-    "themes": [
-      "a prayer none overheard",
-      "the right way",
-      "tell me, and do not hold me in suspense",
-      "no pressure applied"
-    ],
-    "range": "45-49",
-    "pericope_label": "The retelling completed, and the question put",
-    "debates": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 1.19
-      }
-    }
-  },
-  "50": {
-    "voices": [
-      "John Calvin",
-      "Matthew Henry",
-      "John Wesley",
-      "John Gill",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "Keil and Delitzsch"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin finds the submission of half-corrupted idolaters a rebuke to better-taught readers, and says Moses repeats the thanksgiving because neglect of it betrays shameful indolence; Gill weighs who actually spoke, given the singular verb."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry notes what they did not object, and identifies what they trusted — much to the servant's integrity, more to God's providence."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley draws the plain conclusion about marriages that proceed from the Lord; Clarke takes Laban and Bethuel for brothers, the father being dead."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott keeps the father alive and explains the order by the estrangement polygamy produced; Keil and Delitzsch set out the order of thanks, gifts and food."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Who is the Bethuel who answers with Laban?",
-        "sides": [
-          {
-            "position": "the father, old and leaving management to his son",
-            "holders": [
-              "Gill",
-              "Aben Ezra (as reported by Gill)"
-            ]
-          },
-          {
-            "position": "a younger brother of that name, the father being dead",
-            "holders": [
-              "Clarke",
-              "Josephus (as reported by Gill)"
-            ]
-          },
-          {
-            "position": "the father, placed after the brother because polygamy estranged fathers from their children",
-            "holders": [
-              "Ellicott"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "the thing proceedeth from the LORD",
-      "silence giving consent",
-      "worship before anything else",
-      "glory to God, not to the angel"
-    ],
-    "range": "50-52",
-    "pericope_label": "Laban and Bethuel consent; the servant worships",
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.55
-      }
-    }
-  },
-  "53": {
-    "voices": [
-      "John Gill",
-      "Matthew Henry",
-      "Keil and Delitzsch",
-      "Adam Clarke",
-      "Charles Ellicott"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill describes the presents as proof of Abraham's wealth and of his liberality in furnishing his servant so amply."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry counts three motives at once — proof of his master's generosity, gratitude for the family's civility, and a means of ingratiating himself."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch note the division between bride and relations; Ellicott explains that a wife had to be bought and that these were articles of substantial value, not ornaments merely."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke distinguishes the earlier token of respect from this dowry, and traces the word behind 'precious things' through its other uses."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Why do the gifts go to the brother and the mother, not the father?",
-        "sides": [
-          {
-            "position": "because Bethuel lay ill and died that very day",
-            "holders": [
-              "Jewish tradition (as reported by Ellicott)"
-            ]
-          },
-          {
-            "position": "because polygamy had made the mother's tent the customary destination",
-            "holders": [
-              "Ellicott"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "dowry, not ornament",
-      "vessels of silver and gold",
-      "the mother's tent again",
-      "courtesy and interest together"
-    ],
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.65
-      }
-    }
-  },
-  "54": {
-    "voices": [
-      "Adam Clarke",
-      "Matthew Henry",
-      "John Calvin",
-      "Charles Ellicott",
-      "Keil and Delitzsch",
-      "John Gill",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke marks that he ate only after the favourable answer, and canvasses every rendering of the disputed phrase for the delay; Wesley reads the request as reluctance after consent."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry praises a servant who preferred his work to his pleasure and reads the family's reluctance as proof that no pleasure in this world is unmixed."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin sees the Lord impelling the man for Isaac's sake, and calls the year-or-months reading forced, hearing only a mother's tenderness; Gill notes Laban set before his mother as the chief speaker."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott prefers to take the decade as the name for a third of a month, which would make Terah's family reckon time in ten-day periods."
-      }
-    ],
-    "debates": [
-      {
-        "question": "How long a delay did the family ask for?",
-        "sides": [
-          {
-            "position": "about ten days",
-            "holders": [
-              "Clarke",
-              "the Septuagint (as reported by Clarke)"
-            ]
-          },
-          {
-            "position": "a year, or ten months",
-            "holders": [
-              "Onkelos, Saadja and Rashi (as reported by Ellicott)"
-            ]
-          },
-          {
-            "position": "a month of days",
-            "holders": [
-              "Houbigant (as reported by Clarke)",
-              "the Syriac (as reported by Clarke)"
-            ]
-          },
-          {
-            "position": "a decade, being a third of a month",
-            "holders": [
-              "Ellicott"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "eating at last",
-      "send me away",
-      "a disputed measure of days",
-      "no unmixed pleasure"
-    ],
-    "range": "54-56",
-    "pericope_label": "The servant asks leave; the family ask for delay",
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.21
-      }
-    }
-  },
-  "57": {
-    "voices": [
-      "Matthew Henry",
-      "John Calvin",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry states the rule both ways: children ought not to marry without their parents' consent, nor parents marry them without their own."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Calvin guards the balance from the other side, holding parental authority sacred but denying the father any tyranny over an unwilling daughter; Gill supposes she had withdrawn out of modesty and had to be called."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke takes her answer as deciding the whole business, and canvasses whether the question was about going at all or going at once."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott reads her readiness as of a piece with everything else shown of her, though she will never see her relatives again."
-      }
-    ],
-    "outliers": [
-      {
-        "voice": "Calvin",
-        "note": "Defends her prompt answer against the charge of despising her father's house or being over-eager for a husband."
-      }
-    ],
-    "themes": [
-      "enquire at her mouth",
-      "consent on both sides",
-      "I will go",
-      "leaving without returning"
-    ],
-    "range": "57-58",
-    "pericope_label": "Rebekah is consulted and consents",
-    "debates": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.86
-      }
-    }
-  },
-  "59": {
-    "voices": [
-      "John Gill",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "John Calvin",
-      "Matthew Henry",
-      "John Wesley",
-      "Keil and Delitzsch"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill insists the dismissal was affectionate and honourable; Calvin explains the office of a household nurse and the ancient custom of blessing a bride."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke names the nurse Deborah and calls her going good sense and prudence, and sets the blessing among customs still kept; Wesley infers from the damsels that Rebekah drew water by choice."
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott divides the blessing into fruitfulness and victory and notes the Hebrew has no word for a million; Keil and Delitzsch read the figure as hyperbole and match the second half to the promise after the binding of Isaac."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry thinks the family had heard of that promise and framed their blessing on it, and observes that nothing is said of a portion."
-      }
-    ],
-    "themes": [
-      "Deborah the nurse",
-      "no portion mentioned",
-      "thousands of ten thousands",
-      "the gate of their enemies"
-    ],
-    "range": "59-61",
-    "pericope_label": "Rebekah is sent away with her nurse and the family's blessing",
-    "debates": [],
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.68
-      }
-    }
-  },
-  "62": {
-    "voices": [
-      "John Gill",
-      "Charles Ellicott",
-      "Adam Clarke",
-      "John Calvin",
-      "Matthew Henry",
-      "John Wesley",
-      "Keil and Delitzsch"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott places Lahai-roi in the Negeb, works out what the journey's length implies about Abraham's shifting stations, and prefers meditation to prayer for the rare verb; Keil and Delitzsch record Isaac's coming from that well."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "several",
-        "summary": "Gill identifies the well as Hagar's and reports Onkelos and Jonathan for 'to pray'; Calvin explains Isaac's separate dwelling without allowing any failure of filial duty, and leaves the verb open."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke derives the verb from bending down, body or mind, and declines to guess the subject; Wesley makes the field and the evening the fit place and time for such exercises."
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry turns the scene into a discourse on solitude and on providences that find us in the way of our duty."
-      }
-    ],
-    "debates": [
-      {
-        "question": "What was Isaac doing in the field?",
-        "sides": [
-          {
-            "position": "meditating — the related noun is used of religious meditation, and it suits his character",
-            "holders": [
-              "Ellicott",
-              "Clarke"
-            ]
-          },
-          {
-            "position": "praying, as the Targums render it, and probably for the success of this very errand",
-            "holders": [
-              "Gill",
-              "Onkelos and Jonathan (as reported by Gill)",
-              "Henry",
-              "Wesley"
-            ]
-          },
-          {
-            "position": "either; the Hebrew allows both, and the Lord granted a token of his presence regardless",
-            "holders": [
-              "Calvin"
-            ]
-          }
-        ]
-      }
-    ],
-    "themes": [
-      "the well Lahai-roi",
-      "alone in the field at evening",
-      "meditation or prayer",
-      "seeing the camels come"
-    ],
-    "range": "62-63",
-    "pericope_label": "Isaac in the field at eventide",
-    "outliers": [],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
+      "generated": "2026-12-22",
       "grade": "A",
       "checks": [
         "length",
@@ -1541,75 +516,1336 @@
       }
     }
   },
-  "64": {
+  "15": {
     "voices": [
-      "Charles Ellicott",
+      "John Gill",
       "John Calvin",
       "Adam Clarke",
       "Matthew Henry",
       "John Wesley",
-      "John Gill"
+      "Jamieson, Fausset and Brown",
+      "Keil and Delitzsch",
+      "Matthew Poole",
+      "Charles Ellicott"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott explains the dismounting as eastern courtesy, sets this moment in the sequence of qualities the chapter has shown in her, and describes the bridal veil as far larger than the everyday one."
-      },
-      {
         "school": "reformed",
         "prevalence": "several",
-        "summary": "Calvin refutes the reading that she fell in fright, shows the question came before the dismounting, and derives the Latin word for marrying from the custom of veiling brides; Gill notes she asked as soon as she saw a man walking toward them."
+        "summary": "Calvin reads the timing as God’s providence on both sides and the delay of prayer as for our good; Gill sets out Rebekah’s descent and the purpose of the request for water."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry and Poole praise Rebekah’s diligence and truthful virginity; Henry warns against over-bold prescription to God."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke observes that the word for the veil occurs here first and is of doubtful meaning, most taking it as the eastern sign of chastity and subjection; Wesley reads both gestures as humility, modesty and subjection."
+        "summary": "Wesley and Clarke see providence adapting every circumstance to the prayer."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "JFB, Keil and Delitzsch and Ellicott describe the scene, the steps of the well and the servant’s testing."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "before he had done speaking",
+      "Rebekah’s descent",
+      "diligence and kindness",
+      "a virgin in truth",
+      "the well at Haran",
+      "the test of the sign"
+    ],
+    "range": "15-17",
+    "pericope_label": "Rebekah comes out to the well",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.47
+      }
+    }
+  },
+  "18": {
+    "voices": [
+      "John Gill",
+      "Matthew Poole",
+      "Adam Clarke",
+      "Matthew Henry",
+      "Charles Ellicott",
+      "Keil and Delitzsch",
+      "John Calvin"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill reads the offer of water as the token granted and the silence as wonder; Calvin reads the silence as faith’s excusable doubt."
       },
       {
         "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry finds great kindness in a small service and a lesson to notice providence; Poole reads the silence as wonder at God’s answer."
+      },
+      {
+        "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Henry admires what she did not complain of, and applies the veil to those espoused to Christ."
+        "summary": "Clarke argues that her going beyond the prayer shows a free and benevolent act."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch weigh the meaning of the verb for the man’s silence."
       }
     ],
     "debates": [
       {
-        "question": "Why did Rebekah alight from the camel?",
+        "question": "Why does the man hold his peace?",
         "sides": [
           {
-            "position": "in courtesy, as an inferior dismounts to meet a superior",
+            "position": "in wonder at the providence and her kindness",
             "holders": [
-              "Ellicott",
-              "Calvin"
+              "Gill",
+              "Poole"
             ]
           },
           {
-            "position": "struck with fear at the sight of him",
+            "position": "gazing attentively to learn whether the Lord had prospered him",
             "holders": [
-              "the interpreters Calvin reports"
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "from an excusable doubt, as faith is never wholly free from doubts",
+            "holders": [
+              "Calvin"
             ]
           }
         ]
       }
     ],
+    "outliers": [],
+    "themes": [
+      "drink, my lord",
+      "water for ten camels",
+      "a free and generous act",
+      "the man held his peace",
+      "faith and doubt"
+    ],
+    "range": "18-21",
+    "pericope_label": "She waters the camels; the man watches",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.59
+      }
+    }
+  },
+  "22": {
+    "voices": [
+      "Keil and Delitzsch",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
+      "John Gill",
+      "John Calvin",
+      "Matthew Poole",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin takes the gift as a sign of confidence and argues that Scripture’s examples are not all to be copied, so that ornaments call for moderation; Gill reckons the value and traces Rebekah’s descent."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Keil and Delitzsch, Ellicott and JFB give the weights, the nose-ring and armlets, and the genealogy."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry notes that her ornaments did not make her despise humble labour; Poole fixes the order of the question and the gift."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke argues that the singular ‘earring’ means a nose-ring."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What was the gift put on Rebekah?",
+        "sides": [
+          {
+            "position": "a nose-ring, not an earring",
+            "holders": [
+              "Clarke",
+              "Ellicott",
+              "Keil and Delitzsch",
+              "JFB"
+            ]
+          },
+          {
+            "position": "a jewel hanging from the forehead (the margin)",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the nose-ring and armlets",
+      "a gift in return for kindness",
+      "scripture examples and moderation in dress",
+      "whose daughter art thou",
+      "Milcah and Nahor"
+    ],
+    "range": "22-25",
+    "pericope_label": "The gold given, and her family named",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.23
+      }
+    }
+  },
+  "26": {
+    "voices": [
+      "John Calvin",
+      "John Gill",
+      "Adam Clarke",
+      "Matthew Poole",
+      "Keil and Delitzsch",
+      "Matthew Henry",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin reads the thanks as an ascription of success to providence, not luck, and the words mercy and truth as God’s freely given and faithful dealing; Gill reads grace in promising and faithfulness in performing."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry draws six points from the thanksgiving; Poole reads the words as true mercy, a hendiadys."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke distinguishes the bow to Rebekah from the prostration to Jehovah; Wesley says to meet coming favours with praise."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "single",
+        "summary": "Keil and Delitzsch gloss mercy and truth as the love and the fulfilled promise of God."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "he bowed down his head",
+      "mercy and truth",
+      "the Lord led me in the way",
+      "thanks for answered prayer",
+      "providence, not chance"
+    ],
+    "range": "26-27",
+    "pericope_label": "The servant bows and blesses the God of his master",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.68
+      }
+    }
+  },
+  "28": {
+    "voices": [
+      "John Gill",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Calvin",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "Keil and Delitzsch",
+      "Matthew Henry",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill and Calvin explain the mother’s house and read Laban’s haste in the light of his covetousness or his father’s sending."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott, JFB and Keil and Delitzsch explain the women’s tents, Laban’s motives and the family’s mixed worship."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry and Poole read ‘blessed of the Lord’ as a blessing owned by God and a lesson in welcoming the blessed."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke read the greeting as a wish of prosperity and note the care for the camels."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What was the religion of Nahor’s family at Haran?",
+        "sides": [
+          {
+            "position": "worshippers of the true God, inclinable to Abraham’s religion",
+            "holders": [
+              "Wesley",
+              "Henry"
+            ]
+          },
+          {
+            "position": "true worship mixed with household gods, though not idolaters",
+            "holders": [
+              "Ellicott"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "Why did Laban hurry out?",
+        "sides": [
+          {
+            "position": "because he saw the rich gifts",
+            "holders": [
+              "JFB",
+              "Henry",
+              "Gill",
+              "Keil and Delitzsch"
+            ]
+          },
+          {
+            "position": "hospitality was a matter of course, quickened by the gifts",
+            "holders": [
+              "Ellicott"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "her mother’s house",
+      "Laban runs out",
+      "come in, thou blessed of the Lord",
+      "the house prepared",
+      "care for the camels"
+    ],
+    "range": "28-32",
+    "pericope_label": "Laban runs out; the stranger is brought in",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.15
+      }
+    }
+  },
+  "33": {
+    "voices": [
+      "John Gill",
+      "Adam Clarke",
+      "Matthew Henry",
+      "Charles Ellicott",
+      "John Calvin",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin analyses the aim of the servant’s speech and cautions that angels are not to be invoked; Gill gives the account of Abraham’s wealth and Sarah’s son."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry sets the work for God or man before necessary food and praises the servant’s prudence and integrity."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke compares the servant with Christ at John 4 and argues from Isaac’s suitability to the danger of unequal yoking; Wesley notes Abraham’s name was well known."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "single",
+        "summary": "Ellicott explains the Eastern law of hospitality behind the refusal to eat."
+      }
+    ],
+    "debates": [],
     "outliers": [
       {
-        "voice": "Calvin",
-        "note": "Turns from the ancient custom to his own age, whose bridal apparel seems contrived for the subversion of all modesty."
+        "voice": "John Calvin",
+        "note": "Alone uses the servant’s prayers to deny that angels may be invoked."
       }
     ],
     "themes": [
-      "alighting to meet him",
-      "the bride's veil",
-      "modesty as announcement",
-      "subjection signified"
+      "I will not eat until I have told mine errand",
+      "Abraham’s wealth and heir",
+      "the servant’s plan of speech",
+      "angels and worship due to God",
+      "suitability in marriage"
+    ],
+    "range": "33-38",
+    "pericope_label": "The errand told: Abraham's wealth and Abraham's charge",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.34
+      }
+    }
+  },
+  "39": {
+    "voices": [
+      "Matthew Poole",
+      "Matthew Henry",
+      "John Calvin",
+      "C.I. Scofield",
+      "John Gill",
+      "Adam Clarke",
+      "Charles Ellicott"
+    ],
+    "schools": [
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "majority",
+        "summary": "Poole reads walking before God as obedience and trust; Henry reads it as the conscience of holy living; Poole notes oath and curse; Scofield refers to angels."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin reads walking before God as faith setting God before him; Gill reads the sign as the token of God’s success."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke takes the Hebrew word as a pure virgin."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "single",
+        "summary": "Ellicott says the word means a young woman ripening for marriage."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What does ‘before whom I walk’ mean?",
+        "sides": [
+          {
+            "position": "obedience and trust, or a conscience of holy living",
+            "holders": [
+              "Poole",
+              "Henry"
+            ]
+          },
+          {
+            "position": "faith setting God before him as governor of life",
+            "holders": [
+              "Calvin"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "What is the Hebrew word for ‘virgin’ in v.43?",
+        "sides": [
+          {
+            "position": "a pure virgin, the same as bethulah",
+            "holders": [
+              "Clarke"
+            ]
+          },
+          {
+            "position": "a different word, a young woman ripening for marriage",
+            "holders": [
+              "Ellicott"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "before whom I walk",
+      "clear from my oath",
+      "the prayer retold",
+      "the Hebrew almah",
+      "the finger of God"
+    ],
+    "range": "39-44",
+    "pericope_label": "The servant retells Abraham's answer and his own prayer",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 1.16
+      }
+    }
+  },
+  "45": {
+    "voices": [
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Wesley",
+      "Matthew Henry",
+      "Matthew Poole",
+      "John Gill",
+      "Keil and Delitzsch",
+      "John Calvin"
+    ],
+    "schools": [
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley says the prayer was spoken in the heart, so that none could have humoured it; Clarke concludes the whole prayer was mental."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry reads events as appointed by God yet no hindrance to means, and the servant’s request as fair dealing; Poole fixes the order of events and the proverb."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill and Calvin take the question as a request that the family say yes or no at once, so he may seek elsewhere."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott corrects ‘face’ to ‘nose’ and the Hebrew idiom for speaking in the heart; Keil and Delitzsch say he would seek in other families."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What are the right hand and the left?",
+        "sides": [
+          {
+            "position": "the servant would seek a wife elsewhere in the family or beyond",
+            "holders": [
+              "Gill",
+              "Keil and Delitzsch",
+              "Poole"
+            ]
+          },
+          {
+            "position": "the daughters of Ishmael and of Lot",
+            "holders": [
+              "Gill (reporting Jewish writers; thinks it unlikely)",
+              "Clarke (fanciful)"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "speaking in my heart",
+      "the answer to a silent prayer",
+      "upon her nose",
+      "kindly and truly",
+      "the right hand or the left"
+    ],
+    "range": "45-49",
+    "pericope_label": "The retelling completed, and the question put",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.71
+      }
+    }
+  },
+  "50": {
+    "voices": [
+      "John Gill",
+      "John Wesley",
+      "Matthew Henry",
+      "Keil and Delitzsch",
+      "John Calvin",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "Adam Clarke"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin reads the consent as the fear of God keeping its hold and thanksgiving as the best sacrifice; Gill reads Laban as speaking for his father."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry and Poole read the consent as trust in the servant’s integrity and God’s providence, and the family’s worship as true yet mixed with idols; Henry notes the servant worships God, not the angel."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley reads providence as smiling on the marriage and calls for thanks in every step; Clarke makes Laban the eldest brother."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "JFB, Ellicott and Keil and Delitzsch explain why Laban speaks first and the brother’s share in the match."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Who is the Bethuel who answers beside Laban?",
+        "sides": [
+          {
+            "position": "Rebekah’s old father, who left the business to his son",
+            "holders": [
+              "Gill",
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "a younger brother, the father being dead",
+            "holders": [
+              "Clarke",
+              "Poole",
+              "JFB (father probably dead)"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the thing proceedeth from the Lord",
+      "Laban speaks first",
+      "a family’s mixed worship",
+      "Rebekah is before thee",
+      "worship, not the angel"
+    ],
+    "range": "50-52",
+    "pericope_label": "Laban and Bethuel consent; the servant worships",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.47
+      }
+    }
+  },
+  "53": {
+    "voices": [
+      "Adam Clarke",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "Matthew Poole",
+      "John Gill",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke reads the vessels as a dowry in distinction from the first token of respect."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "JFB read the gifts as the dowry of pastoral tribes; Ellicott as the purchase presents of ancient custom, going to the mother’s tent."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole sets the gifts as portions for wives; Henry as proof of Abraham’s wealth and a courtesy repaid."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill collects later wedding customs and weighs the readings of ‘precious things’."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What were the ‘precious things’ given to the brother and mother?",
+        "sides": [
+          {
+            "position": "fruits of the land of Israel (Jarchi)",
+            "holders": [
+              "Gill (reporting)",
+              "Poole (precious fruits of the servant’s land)"
+            ]
+          },
+          {
+            "position": "costly raiment or things of value generally",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "delicacies and gifts of lesser kind",
+            "holders": [
+              "Clarke"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "jewels of silver and gold",
+      "raiment",
+      "the dowry",
+      "precious things for brother and mother",
+      "no gift to the father"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.69
+      }
+    }
+  },
+  "54": {
+    "voices": [
+      "John Gill",
+      "Matthew Henry",
+      "John Calvin",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "Matthew Poole",
+      "John Wesley",
+      "Keil and Delitzsch"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill reads the servant’s haste as fidelity and weighs the year’s delay; Calvin sees the Spirit’s impulse and a mother’s tender wish."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry commends hasty return to duty and sees the family’s reluctance as the alloy in worldly joy; Poole finds the long delay improbable."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley repeats the lesson of reluctance; Clarke weighs the Septuagint, Houbigant and the Syriac."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott takes the decade as a third of a month; Keil and Delitzsch summarise the morning’s request and Rebekah’s decision."
+      }
+    ],
+    "debates": [
+      {
+        "question": "How long a delay did the family ask for?",
+        "sides": [
+          {
+            "position": "at least ten days",
+            "holders": [
+              "Clarke",
+              "Ellicott",
+              "Calvin",
+              "Poole"
+            ]
+          },
+          {
+            "position": "a year, or at the least ten months",
+            "holders": [
+              "Gill (reporting Onkelos, Jonathan)"
+            ]
+          },
+          {
+            "position": "a full month (Syriac and Houbigant)",
+            "holders": [
+              "Clarke (reporting)"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "send me away to my master",
+      "loitering does not become a faithful servant",
+      "the mother’s tender wish",
+      "days or ten",
+      "the alloy in worldly joy"
+    ],
+    "range": "54-56",
+    "pericope_label": "The servant asks leave; the family ask for delay",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.26
+      }
+    }
+  },
+  "57": {
+    "voices": [
+      "John Gill",
+      "Matthew Poole",
+      "Matthew Henry",
+      "John Wesley",
+      "John Calvin",
+      "Jamieson, Fausset and Brown",
+      "Adam Clarke",
+      "Charles Ellicott"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Calvin reads Rebekah’s consulting as a free choice within a parent’s sacred authority; Gill reads the question as whether she will go at once and her answer as modest and divinely moved."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry and Poole read the inquiry as the ground of a rule on consent, and Poole as about the speed of departure."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley repeats Henry’s rule; Clarke says her ‘I will go’ settled the matter as the will of God."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "JFB and Ellicott set the consent in the providential frame and the fact of the brothers’ lead."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What is Rebekah being asked at ‘wilt thou go with this man’?",
+        "sides": [
+          {
+            "position": "whether she would leave at once, the marriage being already agreed",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "whether she would accept the match, her will being left free",
+            "holders": [
+              "Calvin",
+              "Clarke",
+              "Henry"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "call the damsel",
+      "inquire at her mouth",
+      "consent of parents and of children",
+      "I will go",
+      "the haste of departure"
+    ],
+    "range": "57-58",
+    "pericope_label": "Rebekah is consulted and consents",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.89
+      }
+    }
+  },
+  "59": {
+    "voices": [
+      "John Gill",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Calvin",
+      "Matthew Henry",
+      "John Wesley",
+      "Keil and Delitzsch",
+      "Matthew Poole"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill sets out the honourable dismissal and reads the blessing as fulfilled in Christ; Calvin sees a solemn custom and an unwitting prophecy."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry commends prayer for those entering a new condition and sees an eye to the promise; Poole glosses the family tie."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke reads the nurse and the blessing against ancient customs; Wesley notes the servants she had."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott splits the blessing into fruitfulness and victory; Keil and Delitzsch call the first part a hyperbole and the second near Genesis 22:17."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Does the blessing echo the promise to Abraham?",
+        "sides": [
+          {
+            "position": "yes, the family had an eye to it, or learned it from the servant",
+            "holders": [
+              "Henry",
+              "Gill"
+            ]
+          },
+          {
+            "position": "it is near the promise but hardly borrowed from it",
+            "holders": [
+              "Keil and Delitzsch"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "her nurse Deborah",
+      "they blessed Rebekah",
+      "mother of thousands of millions",
+      "possess the gate of those that hate them",
+      "a blessing fulfilled in Christ"
+    ],
+    "range": "59-61",
+    "pericope_label": "Rebekah is sent away with her nurse and the family's blessing",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.44
+      }
+    }
+  },
+  "62": {
+    "voices": [
+      "John Gill",
+      "Matthew Poole",
+      "C.I. Scofield",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "Keil and Delitzsch",
+      "John Calvin",
+      "Matthew Henry",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill places Isaac at Lahairoi and reads meditation as prayer for the servant; Calvin gives reasons for his separate dwelling and sees the meeting as a token of God’s presence."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole and Henry read the evening in the field as prayer and meditation; Scofield names the well."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott and Keil and Delitzsch fix the south country and weigh meditation against prayer, with Ellicott seeing Isaac as a type of the Lamb."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke reads the verb as bowing in deep thought; Wesley repeats Henry’s lesson on solitude and devotion."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Was Isaac praying or meditating?",
+        "sides": [
+          {
+            "position": "meditating, from the use of the noun in Psalm 104:34",
+            "holders": [
+              "Ellicott",
+              "Clarke"
+            ]
+          },
+          {
+            "position": "praying (Onkelos, Jonathan), or both together",
+            "holders": [
+              "Gill",
+              "Calvin",
+              "Poole",
+              "Henry"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "the well Lahairoi",
+      "to meditate at eventide",
+      "a place of solitude",
+      "Isaac as a type of the Lamb",
+      "providences that find us at duty"
+    ],
+    "range": "62-63",
+    "pericope_label": "Isaac in the field at eventide",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-22",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.33
+      }
+    }
+  },
+  "64": {
+    "voices": [
+      "John Gill",
+      "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "John Calvin",
+      "Adam Clarke",
+      "John Wesley",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill reads the dismounting as willing honour and the veil as modesty and subjection; Calvin rejects a fall from fear and notes the veil as the mark of a bride."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott and JFB read the dismounting and the large bridal veil as Eastern custom."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry praises Rebekah’s cheerfulness and draws the lesson for souls espoused to Christ; Poole reads modesty, reverence and subjection."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke read the veil as humility, modesty and subjection."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Did Rebekah fall or dismount?",
+        "sides": [
+          {
+            "position": "alighted willingly in honour of Isaac",
+            "holders": [
+              "Gill",
+              "Ellicott",
+              "JFB",
+              "Calvin",
+              "Poole"
+            ]
+          },
+          {
+            "position": "bowed on the camel without dismounting (Jarchi)",
+            "holders": [
+              "Gill (reporting)"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "she lighted off the camel",
+      "what man is this",
+      "the bridal veil",
+      "modesty and subjection",
+      "the soul espoused to Christ"
     ],
     "range": "64-65",
     "pericope_label": "Rebekah alights and veils herself",
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
+      "generated": "2026-12-22",
       "grade": "A",
       "checks": [
         "length",
@@ -1628,55 +1864,62 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.73
+        "expansion": 0.6
       }
     }
   },
   "66": {
     "voices": [
       "John Gill",
-      "Matthew Henry",
-      "Charles Ellicott"
+      "C.I. Scofield",
+      "Adam Clarke",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "John Calvin",
+      "Matthew Henry"
     ],
     "schools": [
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill lists what the servant's report to Isaac must have contained, the chapter going over the same events a fourth time."
+        "prevalence": "several",
+        "summary": "Gill sets out the bringing in, the love and the comfort; Calvin finds in the order of words the lawful mode of marriage and warns that grief be mitigated."
       },
       {
         "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry gives Isaac as son and husband; Scofield makes the servant a model; Poole reads Sarah’s tent as possession and consummation."
+      },
+      {
+        "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Henry dates the comfort three years after Sarah's death, reads the son's affection across into the husband's, and takes the chapter's very length as the lesson — providence is to be noticed in the little common occurrences of life."
+        "summary": "Clarke argues for free consent in marriage and warns against marriage for money."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "single",
-        "summary": "Ellicott had appealed to this verse earlier as evidence that a wife of standing kept a tent of her own."
+        "summary": "JFB place Rebekah at once in the rights of a wife before Isaac had seen her face."
       }
     ],
+    "debates": [],
     "outliers": [
       {
-        "voice": "Henry",
-        "note": "Holds that Scripture dwells on minute domestic circumstances and despatches great mysteries briefly on purpose, since it was not written for philosophers and statesmen only."
+        "voice": "Adam Clarke",
+        "note": "Alone argues at length against marriages made for money, and for a child’s free consent."
       }
     ],
     "themes": [
-      "the story told a fourth time",
-      "Sarah's tent",
-      "comfort after mourning",
-      "providence in common life"
+      "the servant tells all",
+      "Sarah’s tent",
+      "the lawful mode of marriage",
+      "he loved her",
+      "Isaac comforted after his mother’s death"
     ],
     "range": "66-67",
     "pericope_label": "Isaac takes Rebekah, and is comforted",
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
-    ],
-    "debates": [],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-08-12",
+      "generated": "2026-12-22",
       "grade": "A",
       "checks": [
         "length",
@@ -1695,7 +1938,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.22
+        "expansion": 0.19
       }
     }
   }
