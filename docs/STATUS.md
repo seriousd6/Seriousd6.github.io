@@ -1,6 +1,10 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Luke part 2. /study-guides/luke-9-24/ "Luke 9–24: To Seek and to Save the Lost", twelve sessions from the
+> good Samaritan to the ascension, with maps of Galilee to Jerusalem, the Jericho road, and Jerusalem to Emmaus, a chart of the
+> road to Jerusalem and beyond, and a leader's page. N - theology read the doctrine; their changes (for whom Christ died, the
+> Eucharist as sacrifice, the manuscripts of 22:43–44) are in. The two parts of Luke link to each other.)
 > 2026-12-21 (Step 6b: the first new book in the new shape. /study-guides/luke-1-9/ "Luke 1–9: Good News of Great Joy", ten
 > sessions from the promise to Zechariah to the mountain of glory, one to a page, with maps of Nazareth to Bethlehem, Nazareth
 > and Capernaum, and the lake, a chart of the good news, and a leader's page. N - theology read the doctrine; their changes,

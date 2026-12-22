@@ -1,0 +1,868 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Luke, part 2 of 2: twelve meetings on chosen passages of Luke 10–24, on the road to Jerusalem, at the cross and at the empty tomb; part 1 (luke-1-9) comes before. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.mjs and checked by scripts/check-study-guides.py.",
+  "shape": 2,
+  "slug": "luke-9-24",
+  "book": "luke",
+  "title": "Luke 9–24: To Seek and to Save the Lost",
+  "sessions_line": "12 sessions",
+  "part": "Part 2 of 2: chapters 9–24",
+  "intro": "At 9:51 Jesus sets out for Jerusalem, and the rest of Luke follows him there. On the road he teaches love for the neighbor, prayer, and trust instead of worry; he welcomes the lost, and the Father runs to meet them. In Jerusalem he gives his body and blood, prays in anguish, dies forgiving, and rises from the dead. Twelve meetings take chosen passages of Luke 10–24.",
+  "key_verse": "Luke 19:10",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Luke 9–24 follows Jesus on the road to Jerusalem, to the cross, the empty tomb and his ascension. Part 1 told who he is, from his birth to Peter's confession. The chart below follows part 2. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "lost",
+    "title": "The road to Jerusalem and beyond",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Luke shows", "What it means for me"],
+    "groups": [
+      ["On the road to Jerusalem: 10–19", [
+        ["l-neighbor", "Go and do likewise", "Luke 10:36-37"],
+        ["l-father", "Father, hallowed be Your name", "Luke 11:2-4"],
+        ["l-rich", "Rich toward God", "Luke 12:20-21"],
+        ["l-found", "Lost and found", "Luke 15:20-24"],
+        ["l-thanks", "Give glory to God", "Luke 17:15-19"],
+        ["l-justified", "Went home justified", "Luke 18:13-14"],
+        ["l-seek", "To seek and to save", "Luke 19:9-10"]
+      ]],
+      ["In Jerusalem: 19–24", [
+        ["l-king", "Blessed is the King", "Luke 19:38-42"],
+        ["l-covenant", "The new covenant in My blood", "Luke 22:19-20"],
+        ["l-will", "Not My will, but Yours", "Luke 22:41-42"],
+        ["l-paradise", "Today in Paradise", "Luke 23:42-43"],
+        ["l-risen", "He has risen", "Luke 24:5-7"],
+        ["l-witness", "You are witnesses", "Luke 24:46-48"]
+      ]]
+    ]
+  },
+  "maps": {
+    "lk-road": {
+      "title": "Galilee to Jerusalem",
+      "box": [[31.45, 34.7], [33.05, 35.95]],
+      "regions": [
+        ["region-galilee", 32.85, 35.3, "Galilee"],
+        ["region-samaria", 32.25, 35.2, "Samaria"],
+        ["region-judea", 31.65, 35.0, "Judea"]
+      ],
+      "places": [
+        ["nazareth", "Nazareth", "left"],
+        ["jericho", "Jericho", "right"],
+        ["jerusalem", "Jerusalem", "left"]
+      ],
+      "labels": [
+        ["Sea of Galilee", 32.8, 35.6, "water"],
+        ["Jordan River", 32.3, 35.56, "river"],
+        ["Dead Sea", 31.6, 35.5, "water"]
+      ],
+      "caption": "Jesus went up to Jerusalem “passing between Samaria and Galilee” (17:11). Galilean pilgrims often went down the Jordan valley and up from Jericho, about 150 kilometres; the road through Samaria was shorter, but Samaritans might refuse them (9:53)."
+    },
+    "lk-jericho": {
+      "title": "Jerusalem to Jericho",
+      "box": [[31.62, 35.08], [31.98, 35.62]],
+      "places": [
+        ["jerusalem", "Jerusalem", "left"],
+        ["bethany", "Bethany", "right"],
+        ["jericho", "Jericho", "right"]
+      ],
+      "labels": [
+        ["Dead Sea", 31.72, 35.52, "water"]
+      ],
+      "caption": "The road down from Jerusalem to Jericho falls about 1,000 metres in some 25 kilometres, through dry, rocky wilderness where robbers could hide (10:30). Jericho, an oasis near the Jordan, was the last stop before the long climb to Jerusalem by way of Bethany and the Mount of Olives (19:1, 19:29). At Bethany the risen Jesus blessed his disciples and was carried up into heaven (24:50–51)."
+    },
+    "lk-emmaus": {
+      "title": "Jerusalem to Emmaus",
+      "box": [[31.66, 35.0], [31.9, 35.45]],
+      "places": [
+        ["emmaus", "Emmaus", "left"],
+        ["jerusalem", "Jerusalem", "right"]
+      ],
+      "caption": "Emmaus was “about seven miles from Jerusalem” (24:13). Its site is not certain: the map shows Motza, west of the city, one of several places proposed. The two walked there and back the same day (24:33)."
+    }
+  },
+  "related": [
+    ["Luke 1–9: Good News of Great Joy", "/study-guides/luke-1-9/"],
+    ["Mark 8–16: The Way of the Cross", "/study-guides/mark-8-16/"]
+  ],
+  "sessions": [
+    {
+      "title": "Go and Do Likewise",
+      "ref": "Luke 10:25-42",
+      "readings": [["Luke 10:25-37", "The good Samaritan"], ["Luke 10:38-42", "Martha and Mary"]],
+      "setting": "Jesus “resolutely set out for Jerusalem” (9:51), and the rest of the Gospel follows that road. An expert in the law knew the Scriptures well. Jews and Samaritans had been enemies for centuries, and a Samaritan village had just refused Jesus (9:53).",
+      "start": "Who has stopped to help you when they did not have to?",
+      "look": [
+        {
+          "q": "What did the expert in the law ask, and how did he answer his own question (10:25–28)?",
+          "core": true,
+          "note": "What must I do to inherit eternal life? From the Law: love God with all your heart, soul, strength and mind, and love your neighbor as yourself. Jesus said he had answered correctly: do this and you will live."
+        },
+        {
+          "q": "What happened on the road to Jericho, and who helped the man (10:30–35)?",
+          "map": "lk-jericho",
+          "note": "Robbers stripped and beat him and left him half dead. A priest and a Levite saw him and passed by on the other side. A Samaritan had compassion: he bandaged his wounds, took him to an inn, cared for him and paid for him to be looked after."
+        },
+        {
+          "q": "How did Jesus turn the man's question around (10:29, 10:36–37)?",
+          "core": true,
+          "chart": ["l-neighbor"],
+          "note": "The man asked who his neighbor was, to limit whom he must love. Jesus asked which of the three proved to be a neighbor, and told him: go and do likewise."
+        },
+        {
+          "q": "What did Martha and Mary each do when Jesus came, and what did he say to Martha (10:38–42)?",
+          "note": "Martha welcomed him and was busy with the preparations; Mary sat at his feet listening. When Martha complained, Jesus said she was worried about many things, but only one thing is necessary, and Mary had chosen the good portion."
+        }
+      ],
+      "think": [
+        {
+          "q": "The man wanted “to justify himself” (10:29). Why can no one keep 10:27 well enough to earn eternal life by it?",
+          "core": true,
+          "note": "The Law asks for love with all the heart, without limit, for God and for every neighbor, and no one has done it. The parable shows how boundless that love is, and leaves us needing mercy ourselves. Many of the Fathers saw Jesus himself in the Samaritan, who came to us when we lay half dead.",
+          "teach": [
+            "The expert asked, “what must I do to inherit eternal life?” ({Luke 10:25|10:25}). He answered from the Law: “Love your neighbor as yourself” ({Luke 10:27|10:27}). Then he asked, “And who is my neighbor?” ({Luke 10:29|10:29}). “But when a Samaritan on a journey came upon him, he looked at him and had compassion” ({Luke 10:33|10:33}). Jesus said, “Go and do likewise” ({Luke 10:37|10:37}). To Martha he said, “But only one thing is necessary” ({Luke 10:42|10:42})."
+          ]
+        },
+        {
+          "q": "Why does Jesus make a Samaritan the hero of the story (10:33)?",
+          "note": "Jews despised Samaritans, and a Samaritan village had just refused Jesus. The one the expert would least expect is the one who shows mercy: love crosses every line of race and hostility."
+        },
+        {
+          "q": "What is the “one thing” that is necessary (10:42), and how does it fit with the parable before it?",
+          "note": "Sitting at Jesus' feet to hear his word. Loving our neighbor and listening to the Lord belong together: we serve best from what we receive from him."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who is lying by the road in your life, someone you could pass by on the other side? What would mercy look like this week (10:37)?",
+          "core": true
+        },
+        {
+          "q": "What distracts you from sitting at Jesus' feet, and how could you make room this week (10:41–42)?"
+        }
+      ],
+      "pray": "Pray for someone in need whom you could help. Ask the Lord for Mary's choice: to listen to him first.",
+      "week": "Read 11:1–13 before we meet.",
+      "leader": {
+        "purpose": "That the group sees that eternal life is not earned by keeping the Law, hears Jesus' call to show mercy to anyone in need, and chooses, with Mary, to listen to him.",
+        "firm": "Asked how to inherit eternal life, Jesus pointed to the Law: love God with all your being and your neighbor as yourself (10:25–28). When the expert tried to limit who his neighbor was, Jesus told of a Samaritan who had compassion on a wounded stranger, and said, ‘Go and do likewise’ (10:29–37). Mary sat at the Lord's feet listening to his word, and Jesus said she had chosen the one thing necessary (10:38–42).",
+        "misread": [
+          "‘Do this and you will live’ (10:28) is not a way to earn eternal life by good works. The Law is right, but no one loves as it asks, and the man's wish to justify himself (10:29) shows the problem. Eternal life is God's gift in Christ; love for our neighbor is its fruit.",
+          "Martha's service (10:40) is not wrong, and the story does not set prayer against work. Jesus corrects her worry and her complaint, not her welcome: listening to him comes first, and service flows from it."
+        ]
+      }
+    },
+    {
+      "title": "Lord, Teach Us to Pray",
+      "ref": "Luke 11:1-13",
+      "readings": [["Luke 11:1-4", "The Lord's Prayer"], ["Luke 11:5-13", "Ask, seek, knock"]],
+      "recall": "Last time Jesus told of the good Samaritan. What did he tell the expert to do (10:37)?",
+      "setting": "Luke often shows Jesus praying (3:21; 6:12; 9:18). Teachers like John gave their disciples prayers of their own. Hospitality to a traveler was a duty, and a host with no bread was shamed. A whole family often slept in one room.",
+      "start": "Who taught you to pray, or how did you learn?",
+      "look": [
+        {
+          "q": "What did the disciple ask, and what did Jesus teach them to pray for (11:1–4)?",
+          "core": true,
+          "chart": ["l-father"],
+          "note": "‘Lord, teach us to pray.’ He taught them to call God Father; to ask that his name be honored and his kingdom come; for daily bread; for forgiveness, as they forgive others; and not to be led into temptation."
+        },
+        {
+          "q": "What happens in the story of the friend at midnight (11:5–8)?",
+          "note": "A man with a guest and no bread knocks on his friend's door at midnight. The friend does not want to get up, but because the man keeps asking, he gets up and gives him all he needs."
+        },
+        {
+          "q": "What does Jesus promise to those who ask, seek and knock (11:9–10)?",
+          "core": true,
+          "note": "Everyone who asks receives; the one who seeks finds; the door will be opened to the one who knocks."
+        },
+        {
+          "q": "What does Jesus say the Father will give, and how does he argue it (11:11–13)?",
+          "note": "No father gives his son a snake for a fish or a scorpion for an egg. If sinful parents give good gifts, how much more will the Father in heaven give the Holy Spirit to those who ask him."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus teaches us to call God “Father” (11:2). What does that change about how we pray?",
+          "core": true,
+          "note": "We come as children to a Father who loves us and wants to give, not as strangers to a distant power. We may come boldly, because Jesus the Son brings us with him.",
+          "teach": [
+            "A disciple asked, “Lord, teach us to pray, just as John taught his disciples” ({Luke 11:1|11:1}). Jesus said, “Father, hallowed be Your name. Your kingdom come” ({Luke 11:2|11:2}). “Give us each day our daily bread” ({Luke 11:3|11:3}). “And forgive us our sins, for we also forgive everyone who sins against us” ({Luke 11:4|11:4}). “Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you” ({Luke 11:9|11:9}). “How much more will your Father in heaven give the Holy Spirit to those who ask Him!” ({Luke 11:13|11:13})."
+          ]
+        },
+        {
+          "q": "The prayer asks first for God's name and kingdom, then for our needs (11:2–4). Why that order?",
+          "note": "God comes first, and our needs find their place under his purposes. Yet he cares about bread, forgiveness and protection too: nothing we need is too small to ask."
+        },
+        {
+          "q": "Why does Jesus say the Father gives “the Holy Spirit” (11:13) as his best gift?",
+          "note": "The Spirit is God himself with us, the gift that includes every other. Matthew's account says ‘good things’ ({Matthew 7:11}); Luke shows the best of them."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which line of the Lord's Prayer do you most need to pray this week, and why (11:2–4)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray the Lord's Prayer together slowly, pausing after each line for each to add a short prayer of their own.",
+      "week": "Read 12:13–34 before we meet.",
+      "leader": {
+        "purpose": "That the group learns from Jesus to pray to God as Father, putting his name and kingdom first, and to ask boldly, trusting his goodness.",
+        "firm": "At his disciples' request Jesus taught them to pray: to the Father, that his name be hallowed and his kingdom come, for daily bread, for forgiveness as we forgive, and for protection from temptation (11:1–4). He told them to ask, seek and knock with persistence (11:5–10), and promised that the Father will give the Holy Spirit to those who ask him (11:11–13).",
+        "misread": [
+          "‘For we also forgive everyone who sins against us’ (11:4) does not mean that we earn God's forgiveness by forgiving. Those who receive mercy show mercy; a heart that refuses to forgive has not taken God's forgiveness to heart ({Matthew 18:32-35}).",
+          "The friend at midnight (11:5–8) does not picture God as unwilling, to be worn down. Jesus argues from the lesser to the greater: if a reluctant neighbor gives, how much more our Father, who is glad to give (11:13)."
+        ]
+      }
+    },
+    {
+      "title": "Rich toward God",
+      "ref": "Luke 12:13-34",
+      "readings": [["Luke 12:13-21", "The rich fool"], ["Luke 12:22-34", "Do not worry"]],
+      "recall": "Last time Jesus taught us to pray. What does the Father give to those who ask him (11:13)?",
+      "setting": "Teachers of the Law were sometimes asked to settle disputes over an inheritance. Ravens were unclean birds under the Law, and the grass of the field was dried and burned to heat clay ovens. Solomon was remembered as the richest and most splendid of Israel's kings.",
+      "start": "What do people around you worry about most?",
+      "look": [
+        {
+          "q": "What did the man in the crowd want, and how did Jesus answer (12:13–15)?",
+          "note": "He wanted Jesus to tell his brother to divide the inheritance with him. Jesus refused to be his judge and warned the crowd against every kind of greed, for life does not consist in possessions."
+        },
+        {
+          "q": "What did the rich man plan, and what did God say to him (12:16–21)?",
+          "core": true,
+          "chart": ["l-rich"],
+          "note": "To tear down his barns, build bigger ones, store everything and take life easy for many years. God called him a fool: his life would be required of him that night, and who would have his goods then? So it is for anyone who stores up treasure for himself and is not rich toward God."
+        },
+        {
+          "q": "What reasons does Jesus give not to worry (12:22–30)?",
+          "core": true,
+          "note": "Life is more than food and the body more than clothes. God feeds the ravens and clothes the lilies, and you are worth far more. Worry cannot add an hour to life. The Father knows what you need."
+        },
+        {
+          "q": "What should the disciples seek and do instead (12:31–34)?",
+          "note": "Seek his kingdom, and these things will be added. Do not be afraid: the Father is pleased to give them the kingdom. Sell possessions, give to the poor, and keep treasure in heaven that does not fail."
+        }
+      ],
+      "think": [
+        {
+          "q": "What does it mean to be “rich toward God” (12:21)?",
+          "core": true,
+          "note": "To treasure God himself above possessions, to use what he gives for his kingdom and for others, and to live as one who will give account to him. The rich man spoke only to himself (12:17–19); he left God out.",
+          "teach": [
+            "“Guard yourselves against every form of greed, for one's life does not consist in the abundance of his possessions” ({Luke 12:15|12:15}). God said, “You fool! This very night your life will be required of you” ({Luke 12:20|12:20}). “This is how it will be for anyone who stores up treasure for himself but is not rich toward God” ({Luke 12:21|12:21}). “But seek His kingdom, and these things will be added unto you” ({Luke 12:31|12:31}). “Do not be afraid, little flock, for your Father is pleased to give you the kingdom” ({Luke 12:32|12:32}). “For where your treasure is, there your heart will be also” ({Luke 12:34|12:34})."
+          ]
+        },
+        {
+          "q": "Greed and worry seem to be opposites. How are they alike (12:15, 12:22)?",
+          "note": "Both put our trust in things instead of in God: greed grasps for more, worry fears having too little. The cure for both is the same, to trust the Father and seek his kingdom."
+        },
+        {
+          "q": "“Where your treasure is, there your heart will be also” (12:34). Why does Jesus say the heart follows the treasure?",
+          "note": "What we give ourselves and our money to draws our love after it. Giving to God and to the poor turns the heart toward heaven."
+        }
+      ],
+      "live": [
+        {
+          "q": "What worries you most right now? What would seeking his kingdom first (12:31) look like in that?",
+          "core": true
+        },
+        {
+          "q": "How could you be rich toward God with what you have this week (12:33)?"
+        }
+      ],
+      "pray": "Bring your worries to the Father, each in a sentence, and thank him that he knows what you need (12:30).",
+      "week": "Read 15:1–32 before we meet.",
+      "leader": {
+        "purpose": "That the group guards against greed, trusts the Father instead of worrying, and seeks his kingdom as its treasure.",
+        "firm": "Jesus warned against every kind of greed, for life does not consist in possessions (12:13–15). The rich fool stored up goods for himself and died that night, not rich toward God (12:16–21). Disciples need not worry, for the Father who feeds the ravens and clothes the lilies knows their needs (12:22–30). They are to seek his kingdom, give generously and keep their treasure in heaven, for the heart follows its treasure (12:31–34).",
+        "misread": [
+          "The rich man's fault (12:19–21) is not that he planned or saved, but that he lived for himself, as if his life were his own and his goods were all he needed. Scripture commends wise provision ({Proverbs 6:6-8}); it condemns trust in riches.",
+          "‘Sell your possessions and give to the poor’ (12:33) has been followed to the letter by some, as monks and nuns do in their vows; most Christians are called to give generously and to hold what they have loosely. All are called to put the kingdom before possessions."
+        ]
+      }
+    },
+    {
+      "title": "Lost and Found",
+      "ref": "Luke 15:1-32",
+      "readings": [["Luke 15:1-10", "The lost sheep and the lost coin"], ["Luke 15:11-32", "The lost son"]],
+      "recall": "Last time Jesus warned against greed. Where will your heart be (12:34)?",
+      "setting": "To eat with someone was to welcome them, and tax collectors and sinners were outsiders. A son who asked for his share while his father lived was as good as wishing him dead. Feeding pigs was the lowest work a Jew could do, and an old man did not run in public.",
+      "start": "Tell of a time you lost something precious and found it again.",
+      "look": [
+        {
+          "q": "What made the Pharisees and scribes grumble (15:1–2)?",
+          "core": true,
+          "note": "Tax collectors and sinners were gathering to listen to Jesus, and he welcomed them and ate with them."
+        },
+        {
+          "q": "What do the shepherd and the woman do, and how do they feel when they find what was lost (15:4–10)?",
+          "note": "They search until they find it, then call their friends and neighbors to rejoice with them. So there is joy in heaven over one sinner who repents."
+        },
+        {
+          "q": "What did the younger son do, and how did the father receive him (15:12–24)?",
+          "core": true,
+          "chart": ["l-found"],
+          "note": "He took his share, wasted it in wild living, and ended feeding pigs. He came to his senses and went home to confess his sin and ask to be a hired servant. While he was still far off, his father ran to him, embraced and kissed him, dressed him in the best robe, put a ring on his finger and held a feast: his son was dead and is alive, was lost and is found."
+        },
+        {
+          "q": "How did the older son react, and what did the father say to him (15:25–32)?",
+          "note": "He was angry and refused to go in, complaining that he had served for years and never been given a party. The father came out and pleaded with him: you are always with me, and all I have is yours, but we had to celebrate, because your brother was lost and is found."
+        }
+      ],
+      "think": [
+        {
+          "q": "All three stories end in joy (15:7, 15:10, 15:24). What do they show about God's heart toward sinners?",
+          "core": true,
+          "note": "God seeks the lost and rejoices when they are found. He is not grudging but glad to welcome them home, and he runs to meet them.",
+          "teach": [
+            "The Pharisees grumbled, “This man welcomes sinners and eats with them” ({Luke 15:2|15:2}). The shepherd says, “Rejoice with me, for I have found my lost sheep!” ({Luke 15:6|15:6}). “There will be more joy in heaven over one sinner who repents” ({Luke 15:7|15:7}). The son says, “Father, I have sinned against heaven and against you” ({Luke 15:18|15:18}). “But while he was still in the distance, his father saw him and was filled with compassion” ({Luke 15:20|15:20}). “For this son of mine was dead and is alive again! He was lost and is found!” ({Luke 15:24|15:24})."
+          ]
+        },
+        {
+          "q": "What does repentance look like in the younger son (15:17–21)?",
+          "note": "He came to his senses, saw that he had sinned against heaven and his father, gave up any claim, and came home. Yet his father ran to him before he could finish his speech."
+        },
+        {
+          "q": "Whom does the older brother stand for, and why does the story end without saying whether he went in (15:25–32)?",
+          "note": "The Pharisees and scribes who grumbled (15:2), and anyone who serves God but resents his grace to others. The father pleads with him too; the ending is left open, for them and for us."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which son are you more like? What does the father say to you (15:20–24, 15:31–32)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank the Father for running to meet sinners. Pray by name for anyone you know who is far from home.",
+      "week": "Read 16:19–17:19 before we meet.",
+      "leader": {
+        "purpose": "That the group knows God's joy over every sinner who repents, and sees itself in both sons, welcomed home by the Father's grace.",
+        "firm": "When the Pharisees grumbled that Jesus welcomed sinners, he told three parables (15:1–3). The shepherd and the woman search until they find what was lost, and rejoice, as heaven rejoices over one sinner who repents (15:4–10). The younger son wasted everything, came to his senses and returned; his father ran to him and welcomed him as a son, with a feast (15:11–24). The older son refused to share the joy, and the father pleaded with him too (15:25–32).",
+        "misread": [
+          "The parable of the lost son is not the whole gospel, and does not mean that no atonement was needed. It answers the grumblers by showing the Father's welcome; Luke shows elsewhere the cost of that welcome, the Son of Man who must suffer (9:22; 24:46–47).",
+          "‘Ninety-nine righteous ones who do not need to repent’ (15:7) does not mean that some people need no repentance. Jesus is speaking to those who thought themselves righteous (5:32; 18:9). Everyone needs to repent."
+        ]
+      }
+    },
+    {
+      "title": "Lazarus at the Gate",
+      "ref": "Luke 16:19-17:19",
+      "readings": [["Luke 16:19-31", "The rich man and Lazarus"], ["Luke 17:1-10", "Forgive, believe, serve"], ["Luke 17:11-19", "Ten lepers"]],
+      "recall": "Last time the father welcomed his lost son. What did he say when the son came home (15:24)?",
+      "setting": "Purple cloth was worn by kings and the very rich. In Jewish thought Abraham's side was the place of honor at the feast of the righteous, and Hades the realm of the dead. Lepers had to live apart and call out to others from a distance.",
+      "start": "What does it take to change someone's mind?",
+      "look": [
+        {
+          "q": "How were the rich man and Lazarus different in life and after death (16:19–26)?",
+          "core": true,
+          "note": "In life the rich man lived in splendor, and Lazarus lay at his gate covered with sores, longing for crumbs. After death Lazarus was carried by angels to Abraham's side and comforted, while the rich man was in torment, with a great chasm fixed between them."
+        },
+        {
+          "q": "What did the rich man ask for his brothers, and what did Abraham answer (16:27–31)?",
+          "note": "That Lazarus be sent to warn them. Abraham said they have Moses and the prophets: if they will not listen to them, they will not be persuaded even if someone rises from the dead."
+        },
+        {
+          "q": "What does Jesus tell his disciples about forgiveness and faith (17:3–6)?",
+          "note": "If a brother sins, rebuke him; if he repents, forgive him, even seven times in a day. When they asked for more faith, he said faith the size of a mustard seed could uproot a tree."
+        },
+        {
+          "q": "What happened to the ten lepers, and what did the one who came back do (17:11–19)?",
+          "core": true,
+          "chart": ["l-thanks"],
+          "map": "lk-road",
+          "note": "Jesus sent them to the priests, and on the way they were cleansed. One, a Samaritan, came back praising God and fell at Jesus' feet to thank him. Jesus asked where the other nine were, and told him his faith had made him well."
+        }
+      ],
+      "think": [
+        {
+          "q": "Abraham says that those who will not listen to Moses and the prophets will not be persuaded “even if someone rises from the dead” (16:31). What does this say about the Scriptures, and about Jesus' own resurrection?",
+          "core": true,
+          "note": "God's word is enough to lead us to repentance; a hard heart will refuse even a miracle. Jesus did rise from the dead, and many still refused to believe; the risen Lord himself pointed his disciples to Moses and the Prophets (24:27).",
+          "teach": [
+            "“And a beggar named Lazarus lay at his gate, covered with sores” ({Luke 16:20|16:20}). Abraham said, “a great chasm has been fixed between us and you” ({Luke 16:26|16:26}), and, “They have Moses and the prophets; let your brothers listen to them” ({Luke 16:29|16:29}). “If they do not listen to Moses and the prophets, they will not be persuaded even if someone rises from the dead” ({Luke 16:31|16:31}). The apostles said, “Increase our faith!” ({Luke 17:5|17:5}). Jesus asked, “Was no one found except this foreigner to return and give glory to God?” ({Luke 17:18|17:18})."
+          ]
+        },
+        {
+          "q": "Why was the rich man condemned, when the story names no crime of his (16:19–25)?",
+          "note": "He lived in splendor while a starving man lay at his gate, and did nothing. His sin was a heart closed to God and to his neighbor, though he had Moses and the prophets to teach him."
+        },
+        {
+          "q": "Ten were cleansed, but only one came back (17:15–18). What did he receive that the others missed (17:19)?",
+          "note": "More than healing: he came back to Jesus himself, in thanks and worship, and was sent away whole. Thanksgiving turned a healing into a meeting with the Lord."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who is at your gate: someone in need you could easily never see (16:20)?",
+          "core": true
+        },
+        {
+          "q": "What has God done for you that you have not yet come back to thank him for (17:15–16)?"
+        }
+      ],
+      "pray": "Give thanks aloud, each for one thing God has done. Pray for the poor near you, and for anyone you know who will not listen.",
+      "week": "Read 18:9–19:10 before we meet.",
+      "leader": {
+        "purpose": "That the group takes to heart the warning of the rich man, listens to the Scriptures, forgives freely, and returns to Jesus with thanks.",
+        "firm": "The rich man lived in luxury and ignored Lazarus at his gate; after death Lazarus was comforted and the rich man was in torment, with a great chasm between them (16:19–26). Those who will not listen to Moses and the prophets will not be persuaded even by one who rises from the dead (16:27–31). Disciples must forgive a brother who repents, again and again, and serve as servants who have only done their duty (17:1–10). Of ten lepers cleansed, only a Samaritan returned to give thanks, and Jesus said his faith had made him well (17:11–19).",
+        "misread": [
+          "The story does not teach that the poor are saved because they are poor and the rich lost because they are rich. Lazarus's name means ‘God has helped’; the rich man's fault was a life closed to God's word and to his neighbor (16:29–31). Christians differ on how far its picture describes the state of the dead, but the historic churches agree that it teaches judgment after death, and that the choice made in this life is not reversed then.",
+          "‘We are unworthy servants’ (17:10) does not mean that God does not value our service. It means that we cannot put him in our debt: all we do is owed to him, and all we receive is grace. Jesus also promises that the master will serve his faithful servants (12:37)."
+        ]
+      }
+    },
+    {
+      "title": "To Seek and to Save the Lost",
+      "ref": "Luke 18:9-19:10",
+      "readings": [["Luke 18:9-17", "The Pharisee and the tax collector"], ["Luke 18:18-34", "The rich ruler"], ["Luke 18:35-19:10", "A blind man and Zacchaeus"]],
+      "recall": "Last time one leper came back. What did Jesus say to him (17:19)?",
+      "setting": "Pharisees were respected for their careful keeping of the Law; tax collectors were despised. Jericho was a rich town on the trade road and the last stop before the climb to Jerusalem. As a chief tax collector, Zacchaeus had grown rich from others' taxes.",
+      "start": "What makes someone acceptable to God, in most people's eyes?",
+      "look": [
+        {
+          "q": "How did the Pharisee and the tax collector pray, and which went home justified (18:10–14)?",
+          "core": true,
+          "chart": ["l-justified"],
+          "note": "The Pharisee thanked God that he was not like others, and listed his fasting and tithes. The tax collector stood at a distance, beat his breast and asked for mercy as a sinner. The tax collector went home justified."
+        },
+        {
+          "q": "What did the rich ruler ask, and why did he go away sad (18:18–23)?",
+          "note": "What he must do to inherit eternal life. He said he had kept the commandments from his youth; Jesus told him to sell everything, give to the poor and follow him. He was very sad, because he was extremely wealthy."
+        },
+        {
+          "q": "What did the blind man by the road cry out, and what did Jesus do (18:35–43)?",
+          "note": "‘Jesus, Son of David, have mercy on me!’, louder when told to be quiet. Jesus stopped, asked what he wanted, and gave him his sight; he followed Jesus, glorifying God."
+        },
+        {
+          "q": "What happened when Jesus came to Zacchaeus (19:1–10)?",
+          "core": true,
+          "chart": ["l-seek"],
+          "map": "lk-jericho",
+          "note": "Zacchaeus climbed a sycamore tree to see him. Jesus called him by name and said he must stay at his house. The crowd grumbled; Zacchaeus gave half his goods to the poor and promised to repay fourfold anyone he had cheated. Jesus said salvation had come to his house, for the Son of Man came to seek and to save the lost."
+        }
+      ],
+      "think": [
+        {
+          "q": "The tax collector prayed, “God, have mercy on me, a sinner!” (18:13), and went home justified (18:14). What does it mean to be justified, and how did he receive it?",
+          "core": true,
+          "note": "To be declared right with God. He did not offer his record; he asked for mercy, and God gave it. The Pharisee trusted in his own righteousness (18:9) and went home without it.",
+          "teach": [
+            "Jesus told this parable “To some who trusted in their own righteousness and viewed others with contempt” ({Luke 18:9|18:9}). The tax collector prayed, “God, have mercy on me, a sinner!” ({Luke 18:13|18:13}). “I tell you, this man, rather than the Pharisee, went home justified” ({Luke 18:14|18:14}). “What is impossible with man is possible with God” ({Luke 18:27|18:27}). To Zacchaeus Jesus said, “Today salvation has come to this house” ({Luke 19:9|19:9}). “For the Son of Man came to seek and to save the lost” ({Luke 19:10|19:10})."
+          ]
+        },
+        {
+          "q": "The rich ruler and Zacchaeus were both wealthy (18:23; 19:2). Why did one go away sad and the other welcome Jesus joyfully?",
+          "note": "The ruler held on to his wealth; Jesus was not his treasure. Zacchaeus, found by Jesus, gladly let his go. What is impossible with man is possible with God (18:27)."
+        },
+        {
+          "q": "Who is seeking whom in 19:1–10?",
+          "note": "Zacchaeus was trying to see Jesus (19:3), but Jesus called him by name and said he must stay at his house. Before we seek him, he seeks us."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where are you tempted to trust in your own righteousness, as the Pharisee did (18:9–12)?",
+          "core": true
+        },
+        {
+          "q": "Zacchaeus's joy showed in giving and putting things right (19:8). What would that look like for you?"
+        }
+      ],
+      "pray": "Pray the tax collector's prayer together (18:13). Thank Jesus for seeking you, and pray for someone who seems far from him.",
+      "week": "Read 19:28–48 before we meet.",
+      "leader": {
+        "purpose": "That the group sees that God justifies sinners who ask for mercy, not those who trust in themselves, and that Jesus came to seek and to save the lost.",
+        "firm": "The tax collector who asked for mercy, not the Pharisee who trusted in his own righteousness, went home justified (18:9–14). The kingdom must be received like a little child (18:15–17). The rich ruler would not part with his wealth to follow Jesus; salvation is impossible with man but possible with God (18:18–30). Jesus foretold his death and rising (18:31–34), gave sight to a blind man who cried for mercy (18:35–43), and brought salvation to Zacchaeus, for the Son of Man came to seek and to save the lost (19:1–10).",
+        "misread": [
+          "Zacchaeus's giving and repayment (19:8) did not buy his salvation. Jesus came to him first, and his generosity was the fruit of his joy at being found; Jesus says salvation has come because the Son of Man seeks the lost (19:9–10).",
+          "Jesus' command to the rich ruler (18:22) was for a man whose wealth stood between him and God. It is not a rule that every Christian must sell everything, but it asks every disciple whether anything is held above Jesus (14:33)."
+        ]
+      }
+    },
+    {
+      "title": "The King Who Comes",
+      "ref": "Luke 19:28-48",
+      "readings": [["Luke 19:28-40", "The King comes"], ["Luke 19:41-48", "Jesus weeps and cleanses the temple"]],
+      "recall": "Last time Jesus came to Zacchaeus. Why did the Son of Man come (19:10)?",
+      "setting": "Jesus climbed about 1,000 metres from Jericho to the Mount of Olives, east of Jerusalem, as Passover drew near and the city filled with pilgrims. Zechariah had foretold a king coming humbly on a colt (Zechariah 9:9). In the temple courts traders sold animals for sacrifice.",
+      "start": "What would a crowd expect a king's arrival to look like?",
+      "look": [
+        {
+          "q": "What did Jesus send two disciples to do, and how did he come down toward Jerusalem (19:29–36)?",
+          "map": "lk-jericho",
+          "note": "To bring a colt no one had ridden, telling anyone who asked that the Lord needed it. They found it as he said, put their cloaks on it and set him on it; the people spread their cloaks on the road."
+        },
+        {
+          "q": "What did the disciples shout, and how did Jesus answer the Pharisees (19:37–40)?",
+          "core": true,
+          "chart": ["l-king"],
+          "note": "They praised God for his miracles: ‘Blessed is the King who comes in the name of the Lord! Peace in heaven and glory in the highest!’ When the Pharisees told him to rebuke them, he said that if they were silent, the stones would cry out."
+        },
+        {
+          "q": "What did Jesus do and say as he saw the city (19:41–44)?",
+          "core": true,
+          "note": "He wept over it, saying that if only it had known what would bring it peace; now it was hidden. Enemies would surround it and level it, because it did not recognize the time of God's visitation."
+        },
+        {
+          "q": "What did Jesus do in the temple, and how did the leaders and the people respond (19:45–48)?",
+          "note": "He drove out those who were selling: God's house was to be a house of prayer, but they had made it a den of robbers. He taught there every day; the leaders wanted to kill him, but the people hung on his words."
+        }
+      ],
+      "think": [
+        {
+          "q": "The crowd calls Jesus “the King who comes in the name of the Lord” (19:38). What kind of king comes riding a colt, and then weeps over his city?",
+          "core": true,
+          "note": "A king who comes in humility and peace, not with an army; who grieves over those who refuse him; and who goes to Jerusalem to die for them. He is the King Zechariah foretold, and the Lord himself visiting his people (19:44).",
+          "teach": [
+            "The disciples shouted, “Blessed is the King who comes in the name of the Lord!” ({Luke 19:38|19:38}). Jesus answered, “if they remain silent, the very stones will cry out” ({Luke 19:40|19:40}). “As Jesus approached Jerusalem and saw the city, He wept over it” ({Luke 19:41|19:41}). “If only you had known on this day what would bring you peace!” ({Luke 19:42|19:42}). It would fall “because you did not recognize the time of your visitation from God” ({Luke 19:44|19:44}). “My house will be a house of prayer” ({Luke 19:46|19:46})."
+          ]
+        },
+        {
+          "q": "Why did Jesus weep over Jerusalem (19:41–44)?",
+          "note": "The city did not recognize the time of God's visitation and would be destroyed, as it was in AD 70. Jesus grieves over those who reject him, even as he warns them."
+        },
+        {
+          "q": "Why was Jesus angry in the temple (19:45–46)?",
+          "note": "God's house, meant for prayer for all nations, had become a place of trade and profit. His zeal was for true worship."
+        }
+      ],
+      "live": [
+        {
+          "q": "What would it mean to welcome Jesus as King in your life this week, and not only to praise him (19:38–42)?",
+          "core": true
+        }
+      ],
+      "pray": "Praise Jesus as King together (19:38). Pray for your town or city, that it may know what brings peace.",
+      "week": "Read 22:7–38 before we meet.",
+      "leader": {
+        "purpose": "That the group welcomes Jesus as the humble King who comes in the Lord's name, shares his grief over those who reject him, and honors God's house as a house of prayer.",
+        "firm": "Jesus sent for a colt and rode down from the Mount of Olives, as Zechariah foretold of a humble king (19:28–36). His disciples praised God, ‘Blessed is the King who comes in the name of the Lord!’, and he said the stones would cry out if they were silent (19:37–40). He wept over Jerusalem, which did not recognize the time of God's visitation, and foretold its destruction (19:41–44). He drove the traders from the temple, calling it a house of prayer, and taught there daily, while the leaders sought to kill him (19:45–48).",
+        "misread": [
+          "Jesus' grief over Jerusalem and the destruction of AD 70 (19:43–44) are no warrant for contempt of the Jewish people. Jesus wept over the city; the first believers were Jews; and Paul says that God has not rejected his people ({Romans 11:1-2}).",
+          "The cleansing of the temple (19:45–46) is not a license for private violence or rage. It was the Lord acting in his own house, as the prophets foretold ({Malachi 3:1-3}); his zeal was for prayer and true worship."
+        ]
+      }
+    },
+    {
+      "title": "This Is My Body",
+      "ref": "Luke 22:7-38",
+      "readings": [["Luke 22:7-23", "The Last Supper"], ["Luke 22:24-38", "The greatest is the one who serves"]],
+      "recall": "Last time Jesus came to Jerusalem as King. Why did he weep over the city (19:42)?",
+      "setting": "Passover remembered Israel's rescue from Egypt, when the blood of a lamb marked the doors and death passed over. Families ate the lamb with unleavened bread and cups of wine, retelling the story. Judas had already agreed to hand Jesus over (22:3–6).",
+      "start": "What meal do you remember most, and why?",
+      "look": [
+        {
+          "q": "How did Jesus prepare for the Passover, and how did he feel about this meal (22:7–16)?",
+          "note": "He sent Peter and John into the city to follow a man carrying a jug of water to a large upper room, and they found everything as he said. He told the apostles he had eagerly desired to eat this Passover with them before his suffering."
+        },
+        {
+          "q": "What did Jesus say as he gave the bread and the cup (22:17–20)?",
+          "core": true,
+          "chart": ["l-covenant"],
+          "note": "‘This is My body, given for you; do this in remembrance of Me.’ And after supper, ‘This cup is the new covenant in My blood, which is poured out for you.’"
+        },
+        {
+          "q": "What did the disciples argue about, and what did Jesus teach them (22:24–27)?",
+          "note": "Which of them was the greatest. Rulers of the nations lord it over others, but among them the greatest must be like the youngest, and the leader like one who serves, as Jesus is among them as one who serves."
+        },
+        {
+          "q": "What did Jesus say to Simon Peter, and how did Peter answer (22:31–34)?",
+          "core": true,
+          "note": "Satan had asked to sift them like wheat, but Jesus had prayed that Peter's faith would not fail; when he had turned back, he was to strengthen his brothers. Peter said he was ready to go to prison and death; Jesus said he would deny him three times before the rooster crowed."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus calls the cup “the new covenant in My blood” (22:20). What does the Last Supper show about the meaning of his death?",
+          "core": true,
+          "note": "His body is given and his blood poured out ‘for you’: his death is a sacrifice for his people, as the Passover lamb was. It makes the new covenant promised in Jeremiah 31:31–34, in which God forgives sins and writes his law on the heart.",
+          "teach": [
+            "“I have eagerly desired to eat this Passover with you before My suffering” ({Luke 22:15|22:15}). “This is My body, given for you; do this in remembrance of Me” ({Luke 22:19|22:19}). “This cup is the new covenant in My blood, which is poured out for you” ({Luke 22:20|22:20}). “But I am among you as one who serves” ({Luke 22:27|22:27}). “But I have prayed for you, Simon, that your faith will not fail” ({Luke 22:32|22:32}). Scripture must be fulfilled: “And He was numbered with the transgressors” ({Luke 22:37|22:37})."
+          ]
+        },
+        {
+          "q": "At the very table where Jesus gave himself, the disciples argued about greatness (22:24). How does Jesus redefine greatness (22:25–27)?",
+          "note": "Not by ruling over others but by serving them, as he does at this very table, where he gives himself for them. Greatness in his kingdom is measured by service."
+        },
+        {
+          "q": "Jesus knew Peter would deny him, yet he prayed for him and gave him a task (22:31–32). What does that show about Jesus?",
+          "note": "He knows our weakness and still keeps us. His prayer, not Peter's strength, would hold Peter's faith; and his failure would not end his calling."
+        }
+      ],
+      "live": [
+        {
+          "q": "Jesus says, “I am among you as one who serves” (22:27). Where could you serve this week instead of seeking to be first?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus for his body given and his blood poured out for you. Pray for one another, as Jesus prayed for Peter, that your faith will not fail.",
+      "week": "Read 22:39–71 before we meet.",
+      "leader": {
+        "purpose": "That the group receives Jesus' death as the sacrifice of the new covenant, given for them, and follows him in serving, trusting his prayer for them when they fail.",
+        "firm": "Jesus ate the Passover with his apostles, eager to share it before his suffering (22:7–16). Giving the bread, he said, ‘This is My body, given for you’; giving the cup, ‘This cup is the new covenant in My blood, which is poured out for you’ (22:17–20). He named his betrayer at the table (22:21–23). When the disciples argued over greatness, he said the greatest must be like one who serves, as he serves among them (22:24–27). He promised them a kingdom, prayed that Peter's faith would not fail, and foretold Peter's denial (22:28–34).",
+        "misread": [
+          "All the churches keep the Lord's Supper at his command and agree that it proclaims his death ({1 Corinthians 11:26}); they differ on how Christ is present. Catholic and Orthodox Christians hold that the bread and wine become his body and blood; Lutherans, that his body and blood are truly present in, with and under the bread and wine; Reformed Christians, that believers truly feed on Christ by the Spirit through faith; many other Protestants see the Supper chiefly as a memorial. Catholic and Orthodox teaching also holds that the Eucharist makes present the one sacrifice of the cross; Protestants receive it as a remembrance of that sacrifice, offered once for all ({Hebrews 10:10}).",
+          "The two swords (22:36–38) are not a command to arm the church or to spread the gospel by force. When the disciples took his words literally, Jesus said ‘That is enough’, and when a sword was used, he forbade it and healed the wound (22:49–51). He was warning of the hostility to come, when he would be numbered with the transgressors."
+        ]
+      }
+    },
+    {
+      "title": "Not My Will, but Yours",
+      "ref": "Luke 22:39-71",
+      "readings": [["Luke 22:39-53", "On the Mount of Olives"], ["Luke 22:54-71", "Peter's denial; before the council"]],
+      "recall": "Last time Jesus gave the bread and the cup. What did he call the cup (22:20)?",
+      "setting": "Jesus often spent the night on the Mount of Olives, at a place the other Gospels call Gethsemane. The high priest's house was in the upper city. The Sanhedrin, the council of priests, elders and scribes, could not carry out a death sentence without the Roman governor.",
+      "start": "When have you had to do something you dreaded?",
+      "look": [
+        {
+          "q": "How did Jesus pray on the Mount of Olives, and what did he find when he came back (22:40–46)?",
+          "core": true,
+          "chart": ["l-will"],
+          "note": "He knelt and prayed, ‘Father, if You are willing, take this cup from Me. Yet not My will, but Yours be done.’ An angel strengthened him; in anguish he prayed more earnestly, his sweat like drops of blood. He found the disciples asleep, exhausted from sorrow, and told them to get up and pray."
+        },
+        {
+          "q": "What happened when Judas arrived (22:47–53)?",
+          "note": "Judas came with a crowd and approached to kiss Jesus. One disciple cut off the high priest's servant's ear; Jesus said ‘No more of this!’ and healed him. He told the leaders that this was their hour and the power of darkness."
+        },
+        {
+          "q": "How did Peter deny Jesus, and what happened when the rooster crowed (22:54–62)?",
+          "core": true,
+          "note": "Three times, to a servant girl and two men, he said he did not know Jesus. As the rooster crowed, the Lord turned and looked at Peter; Peter remembered his words, went out and wept bitterly."
+        },
+        {
+          "q": "What did the council ask Jesus, and what did he answer (22:66–71)?",
+          "note": "Whether he was the Christ. He said that from now on the Son of Man would be seated at the right hand of the power of God. When they asked whether he was the Son of God, he said, ‘You say that I am,’ and they took it as enough."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus prayed, “Yet not My will, but Yours be done” (22:42). What does his struggle show about the cost of the cross, and about his obedience?",
+          "core": true,
+          "note": "The cup was the judgment he would bear for sin. As a true man he shrank from it in anguish; yet he chose the Father's will. Where Adam disobeyed in a garden, Jesus obeyed.",
+          "teach": [
+            "“Pray that you will not enter into temptation” ({Luke 22:40|22:40}). “Father, if You are willing, take this cup from Me. Yet not My will, but Yours be done” ({Luke 22:42|22:42}). “Judas, are you betraying the Son of Man with a kiss?” ({Luke 22:48|22:48}). “But this hour belongs to you and to the power of darkness” ({Luke 22:53|22:53}). “And the Lord turned and looked at Peter” ({Luke 22:61|22:61}). “But from now on the Son of Man will be seated at the right hand of the power of God” ({Luke 22:69|22:69})."
+          ]
+        },
+        {
+          "q": "“The Lord turned and looked at Peter” (22:61). What do you think that look meant, and why did Peter weep?",
+          "note": "Not a look of contempt but of knowing love: Jesus had foretold this and prayed for him (22:32). Peter saw his failure in the light of that love, and wept in sorrow that led to repentance."
+        },
+        {
+          "q": "What is Jesus claiming in 22:69–70, and why did the council take it as enough?",
+          "note": "That he will sit at God's right hand and share his rule ({Psalm 110:1}; {Daniel 7:13-14}), and that he is the Son of God. ‘You say that I am’ is a yes. To them it was blasphemy; to Luke's readers it is the truth."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you need to pray, “Not My will, but Yours be done” (22:42)?",
+          "core": true
+        },
+        {
+          "q": "When have you denied Jesus by word or by silence? What do his look toward Peter and his prayer for him (22:32, 22:61) say to you?"
+        }
+      ],
+      "pray": "Pray, as Jesus told the disciples, that you will not enter into temptation (22:40). Thank him for drinking the cup for you.",
+      "week": "Read 23:26–56 before we meet.",
+      "leader": {
+        "purpose": "That the group sees Jesus' willing obedience to the Father in the face of the cross, his mercy to failing Peter, and his claim to sit at God's right hand.",
+        "firm": "On the Mount of Olives Jesus prayed in anguish, ‘Not My will, but Yours be done’, and was strengthened by an angel, while the disciples slept (22:39–46). Judas betrayed him with a kiss; Jesus forbade the sword, healed the servant's ear and gave himself up (22:47–53). Peter denied him three times, and when the Lord looked at him, he wept bitterly (22:54–62). Before the council Jesus said that the Son of Man would be seated at the right hand of God, and did not deny that he is the Son of God (22:66–71).",
+        "misread": [
+          "Jesus' prayer (22:42) does not mean that the Son was at odds with the Father, or less than God. As the Third Council of Constantinople taught, he is one person with a divine will and a human will; his human will shrank from the cup and freely chose the Father's will, which was also his own. Some early manuscripts lack 22:43–44 (the angel and the sweat like drops of blood); others have them, and they were known to the Fathers from the second century.",
+          "Peter's denial (22:54–62) does not show that he was never a true disciple. Jesus had prayed that his faith would not fail and told him to strengthen his brothers when he turned back (22:32), and the risen Lord appeared to him (24:34)."
+        ]
+      }
+    },
+    {
+      "title": "Today in Paradise",
+      "ref": "Luke 23:26-56",
+      "readings": [["Luke 23:26-43", "The cross"], ["Luke 23:44-56", "His death and burial"]],
+      "recall": "Last time Jesus prayed on the Mount of Olives. What did he pray (22:42)?",
+      "setting": "Pilate found no guilt in Jesus but gave in to the crowd (23:1–25). Crucifixion was Rome's cruelest death, kept for slaves and rebels, and the condemned carried the crossbeam. The sixth hour is about noon. The Sabbath began at sunset on Friday.",
+      "start": "What would you want to say if you knew you had only hours to live?",
+      "look": [
+        {
+          "q": "Who carried Jesus' cross, and what did Jesus say to the women who mourned (23:26–31)?",
+          "note": "Simon of Cyrene was made to carry it. Jesus told the daughters of Jerusalem not to weep for him but for themselves and their children, because of the days of judgment to come."
+        },
+        {
+          "q": "What did Jesus pray as they crucified him, and how did the rulers, the soldiers and one criminal mock him (23:33–39)?",
+          "core": true,
+          "note": "‘Father, forgive them, for they do not know what they are doing.’ The rulers sneered that he saved others and should save himself if he was the Christ; the soldiers mocked him as King of the Jews; one criminal jeered at him to save himself and them."
+        },
+        {
+          "q": "What did the other criminal say, and what did Jesus promise him (23:40–43)?",
+          "core": true,
+          "chart": ["l-paradise"],
+          "note": "He rebuked the first: they were punished justly, but Jesus had done nothing wrong. He asked Jesus to remember him when he came into his kingdom. Jesus said, ‘Truly I tell you, today you will be with Me in Paradise.’"
+        },
+        {
+          "q": "What happened at Jesus' death, and who buried him (23:44–53)?",
+          "note": "Darkness fell from noon until three; the veil of the temple was torn. Jesus cried, ‘Father, into Your hands I commit My Spirit,’ and died. The centurion praised God and called him righteous. Joseph of Arimathea, a council member, laid his body in a new tomb cut in the rock."
+        }
+      ],
+      "think": [
+        {
+          "q": "The rulers said, “He saved others; let Him save Himself” (23:35). Why did Jesus not save himself?",
+          "core": true,
+          "note": "To save others, he would not save himself. He stayed on the cross by his own will, to bear the sins of the world and win forgiveness for them. The mockers spoke more truly than they knew.",
+          "teach": [
+            "“Father, forgive them, for they do not know what they are doing” ({Luke 23:34|23:34}). The criminal said, “Jesus, remember me when You come into Your kingdom!” ({Luke 23:42|23:42}). Jesus answered, “Truly I tell you, today you will be with Me in Paradise” ({Luke 23:43|23:43}). “The veil of the temple was torn down the middle” ({Luke 23:45|23:45}). “Father, into Your hands I commit My Spirit” ({Luke 23:46|23:46}). The centurion said, “Surely this was a righteous man” ({Luke 23:47|23:47})."
+          ]
+        },
+        {
+          "q": "What did the dying criminal understand about himself and about Jesus (23:40–42)?",
+          "note": "That he deserved his punishment and feared God; that Jesus was innocent; and that Jesus, dying beside him, was a King who would come into his kingdom. He asked only to be remembered, and was given Paradise."
+        },
+        {
+          "q": "Why was the veil of the temple torn at Jesus' death (23:45)?",
+          "note": "The curtain closed off the Most Holy Place, where only the high priest could enter, once a year. Through Jesus' death the way into God's presence is opened ({Hebrews 10:19-20})."
+        }
+      ],
+      "live": [
+        {
+          "q": "Jesus prayed for those who crucified him (23:34). Whom do you need to forgive, and how could you pray for them this week?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Jesus for dying for you, each in a sentence. End by praying his words: “Father, into Your hands I commit My Spirit” (23:46).",
+      "week": "Read 24:1–35 before we meet.",
+      "leader": {
+        "purpose": "That the group stands at the cross and sees Jesus forgiving, saving a dying criminal, and giving up his life in trust to the Father, for us.",
+        "firm": "Simon of Cyrene carried the cross, and Jesus warned the women of Jerusalem of judgment to come (23:26–31). He was crucified between two criminals, prayed for his executioners' forgiveness, and was mocked as one who saved others but would not save himself (23:32–39). To the criminal who turned to him he promised, ‘today you will be with Me in Paradise’ (23:40–43). Darkness fell, the temple veil was torn, and Jesus committed his spirit to the Father and died; the centurion praised God (23:44–49). Joseph of Arimathea laid his body in a new tomb, and the women saw where (23:50–56).",
+        "misread": [
+          "‘Father, forgive them’ (23:34) does not mean that all are forgiven whether they repent or not, nor does it lay the guilt of his death on the Jewish people as a whole. Jesus prayed for those who crucified him, Jew and Gentile, and forgiveness in his name is offered to all who repent (24:47).",
+          "The criminal was saved at the last hour by grace through faith, with no time for good works or baptism. This shows that salvation is God's gift; it does not make baptism needless for those who can receive it, for Christ commands it ({Matthew 28:19}). Christians differ on what ‘Paradise’ (23:43) is before the resurrection, but agree that he would be with Christ."
+        ]
+      }
+    },
+    {
+      "title": "He Has Risen!",
+      "ref": "Luke 24:1-35",
+      "readings": [["Luke 24:1-12", "The empty tomb"], ["Luke 24:13-35", "The road to Emmaus"]],
+      "recall": "Last time Jesus died on the cross. What did he promise the criminal (23:43)?",
+      "setting": "The women came at dawn on Sunday, the first day of the week, to finish anointing the body. In that day a woman's testimony counted for little in court; no one inventing the story would have made women its first witnesses. Emmaus was a village about eleven kilometres from Jerusalem.",
+      "start": "When has something in plain sight suddenly become clear to you?",
+      "look": [
+        {
+          "q": "What did the women find at the tomb, and what did the two men tell them (24:1–8)?",
+          "core": true,
+          "chart": ["l-risen"],
+          "note": "The stone was rolled away and the body was gone. Two men in radiant clothes asked why they looked for the living among the dead: he is not here, he has risen, as he told them in Galilee that he must be crucified and rise on the third day. And they remembered his words."
+        },
+        {
+          "q": "How did the apostles respond to the women's report (24:9–12)?",
+          "note": "Their words seemed like nonsense, and they did not believe them. But Peter ran to the tomb, saw only the linen cloths, and went away wondering."
+        },
+        {
+          "q": "What were the two disciples on the road to Emmaus talking about, and what had they hoped (24:13–24)?",
+          "map": "lk-emmaus",
+          "note": "Everything that had happened to Jesus of Nazareth, a mighty prophet, handed over and crucified. They had hoped he was the one who would redeem Israel; now some women said angels told them he was alive."
+        },
+        {
+          "q": "How did Jesus open their eyes, and what did they do then (24:25–35)?",
+          "core": true,
+          "note": "Beginning with Moses and all the Prophets, he explained what the Scriptures said about himself. At table he took bread, blessed and broke it and gave it to them, and they recognized him; he vanished. They hurried back to Jerusalem and found the Eleven saying that the Lord had risen and appeared to Simon."
+        }
+      ],
+      "think": [
+        {
+          "q": "Jesus asked, “Was it not necessary for the Christ to suffer these things and then to enter His glory?” (24:26). Why was the cross necessary, and how do “all the Scriptures” point to it (24:27)?",
+          "core": true,
+          "note": "It was God's plan, foretold in the Law and the Prophets: in the Passover lamb, the suffering Servant of Isaiah 53, the rejected stone of Psalm 118. The Christ was to save by suffering, and then to reign.",
+          "teach": [
+            "The two men asked, “Why do you look for the living among the dead?” ({Luke 24:5|24:5}). “He is not here; He has risen!” ({Luke 24:6|24:6}). Jesus said, “O foolish ones, how slow are your hearts to believe all that the prophets have spoken!” ({Luke 24:25|24:25}). “Was it not necessary for the Christ to suffer these things and then to enter His glory?” ({Luke 24:26|24:26}). They said, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?” ({Luke 24:32|24:32}). “The Lord has indeed risen and has appeared to Simon!” ({Luke 24:34|24:34})."
+          ]
+        },
+        {
+          "q": "Why do you think the two did not recognize Jesus until he broke the bread (24:16, 24:30–31)?",
+          "note": "Their eyes were kept from it until he had opened the Scriptures to them; then, as he gave them bread as at the Last Supper, he made himself known. Faith comes as he opens both the word and our eyes."
+        },
+        {
+          "q": "Why does it matter that the first witnesses found an empty tomb, not only a vision (24:3, 24:12, 24:24)?",
+          "note": "The body was gone, as friends and enemies could check. The resurrection was not an idea or a dream but something that happened to Jesus' body in history."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you need Jesus to open the Scriptures to you, so that your heart burns (24:32)?",
+          "core": true
+        }
+      ],
+      "pray": "Rejoice together: “The Lord has indeed risen” (24:34). Ask him to open the Scriptures to you and make himself known.",
+      "week": "Read 24:36–53 before we meet.",
+      "leader": {
+        "purpose": "That the group believes the Lord has truly risen, sees how all the Scriptures point to his suffering and glory, and knows him present with his people.",
+        "firm": "On the first day of the week the women found the tomb empty, and the angels told them, ‘He is not here; He has risen!’, reminding them of his words (24:1–8). The apostles did not believe them, but Peter saw the linen cloths (24:9–12). The risen Jesus walked with two disciples to Emmaus, showed them from Moses and all the Prophets that the Christ had to suffer and enter his glory, and was recognized in the breaking of the bread (24:13–31). They returned to Jerusalem and heard that the Lord had appeared to Simon (24:32–35).",
+        "misread": [
+          "The resurrection is not a way of saying that Jesus' cause lived on, or that the disciples had visions. The tomb was empty, and the risen Jesus walked, talked and ate with them (24:3, 24:15, 24:42–43). All the historic churches confess that he rose bodily on the third day.",
+          "The breaking of the bread (24:30, 24:35) recalls the Last Supper. Many, from the Fathers on, see here the Lord made known in the Eucharist; others read it as an ordinary meal at which he revealed himself. All agree that the risen Christ makes himself known to his people in the Scriptures and at his table."
+        ]
+      }
+    },
+    {
+      "title": "You Are Witnesses",
+      "ref": "Luke 24:36-53",
+      "readings": [["Luke 24:36-49", "Jesus among them"], ["Luke 24:50-53", "Carried up into heaven"]],
+      "recall": "Last time two disciples walked to Emmaus. When did they recognize Jesus (24:35)?",
+      "setting": "That same evening the disciples were gathered in Jerusalem. Luke ends his Gospel where it began, in the temple, and goes on with the story in Acts, written for the same Theophilus (Acts 1:1–2).",
+      "start": "What would convince you that someone had come back from the dead?",
+      "look": [
+        {
+          "q": "How did Jesus show the disciples that he was not a spirit (24:36–43)?",
+          "core": true,
+          "note": "He showed them his hands and feet and told them to touch him, for a spirit does not have flesh and bones. Then he asked for food and ate a piece of broiled fish in front of them."
+        },
+        {
+          "q": "What did Jesus say the Scriptures had written, and what must be proclaimed (24:44–48)?",
+          "core": true,
+          "chart": ["l-witness"],
+          "note": "Everything written about him in the Law of Moses, the Prophets and the Psalms must be fulfilled: the Christ will suffer and rise on the third day, and repentance and forgiveness of sins will be proclaimed in his name to all nations, beginning at Jerusalem. They are witnesses of these things."
+        },
+        {
+          "q": "What did Jesus promise, and what did he tell them to do until it came (24:49)?",
+          "note": "He would send the promise of his Father upon them. They were to stay in the city until they were clothed with power from on high."
+        },
+        {
+          "q": "Where did Jesus lead them, and what happened there (24:50–53)?",
+          "map": "lk-jericho",
+          "note": "Out as far as Bethany. He lifted up his hands and blessed them, and while blessing them he was carried up into heaven. They worshiped him and returned to Jerusalem with great joy, praising God in the temple."
+        }
+      ],
+      "think": [
+        {
+          "q": "“You are witnesses of these things” (24:48). Of what are they witnesses, and what are they to proclaim?",
+          "core": true,
+          "note": "Of Jesus' death and resurrection, as the Scriptures foretold. They are to proclaim repentance and forgiveness of sins in his name to all nations, beginning where they are. Every Christian since has received their witness and shares their task.",
+          "teach": [
+            "Jesus said, “Peace be with you” ({Luke 24:36|24:36}). “Look at My hands and My feet. It is I Myself” ({Luke 24:39|24:39}). “Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms” ({Luke 24:44|24:44}). “The Christ will suffer and rise from the dead on the third day” ({Luke 24:46|24:46}), “and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem” ({Luke 24:47|24:47}). “And they worshiped Him and returned to Jerusalem with great joy” ({Luke 24:52|24:52})."
+          ]
+        },
+        {
+          "q": "Why does Jesus eat in front of them (24:41–43)?",
+          "note": "To show that he is truly risen in the body, not a ghost or a vision. The same Jesus who died is alive, flesh and bones, glorified."
+        },
+        {
+          "q": "The disciples returned “with great joy” (24:52) though Jesus had left them. Why joy, and not sorrow?",
+          "note": "He had not abandoned them: he was exalted to heaven, he had blessed them, and he would send the promised Spirit. The good news of great joy announced at his birth (2:10) ends in great joy."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who in your life needs to hear of repentance and forgiveness in Jesus' name (24:47)? How could you be his witness this week?",
+          "core": true
+        }
+      ],
+      "pray": "Worship the risen Lord together. Pray for the Spirit's power to be his witnesses, beginning where you live.",
+      "week": "The guide ends here. Luke's story goes on in Acts: read Acts 1–2 to see the promise of the Father poured out.",
+      "leader": {
+        "purpose": "That the group knows Jesus is bodily risen, sees him as the fulfillment of all the Scriptures, and goes out with joy as his witnesses, in the Spirit's power.",
+        "firm": "The risen Jesus stood among the disciples, showed them his hands and feet, and ate fish before them: he was not a spirit but risen in the body (24:36–43). He opened their minds to the Scriptures: the Christ must suffer and rise on the third day, and repentance and forgiveness of sins be proclaimed in his name to all nations; they are his witnesses (24:44–48). He promised to send the promise of the Father, power from on high (24:49). At Bethany he blessed them and was carried up into heaven; they worshiped him and returned to Jerusalem with great joy (24:50–53).",
+        "misread": [
+          "Jesus' risen body (24:39) is the same body that was crucified, now glorified: not a ghost, and not a new body unconnected with the old. It is the pattern of our own resurrection ({1 Corinthians 15:20}; {Philippians 3:21}).",
+          "The ascension (24:51) does not mean that Jesus is now absent or far away. He reigns at the Father's right hand (22:69), sends the Spirit (24:49), and is with his people always ({Matthew 28:20}); he will come again in the same way ({Acts 1:11})."
+        ]
+      }
+    }
+  ]
+}

@@ -46,7 +46,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   the four hand-built ones: eight sessions, a map of Asia, a chart of who we are and how we walk. **Psalms, Romans 1–8 and the
   Sermon on the Mount rebuilt** (2026-12-21): eight, nine and seven sessions, a map and a chart each; no hand-built guide is
   left. **Luke 1–9 built** (2026-12-21), the first new book: "Good News of Great Joy", ten sessions, three maps, a chart
-  of the good news; N - theology read the doctrine. Next: Luke 9–24 (twelve sessions, drafted after part 1).
+  of the good news; N - theology read the doctrine. **Luke 9–24 built** (2026-12-21): "To Seek and to Save the Lost", twelve
+  sessions, three maps, a chart of the road to Jerusalem and beyond; N - theology read the doctrine. Next: more new books, on
+  David's word.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

@@ -911,12 +911,20 @@
         "chapters_done": [],
         "chapters_total": 24
       },
-      "group_guide": {
-        "exists": true,
-        "url": "study-guides/luke-1-9/",
-        "sessions": 10,
-        "covers": "chapters 1–9"
-      }
+      "group_guide": [
+        {
+          "exists": true,
+          "url": "study-guides/luke-1-9/",
+          "sessions": 10,
+          "covers": "chapters 1–9"
+        },
+        {
+          "exists": true,
+          "url": "study-guides/luke-9-24/",
+          "sessions": 12,
+          "covers": "chapters 9–24"
+        }
+      ]
     },
     "john": {
       "guide": {
