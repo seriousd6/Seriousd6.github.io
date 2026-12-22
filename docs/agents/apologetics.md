@@ -103,6 +103,13 @@ checklist with the commit.
 
 ## Rules that are easy to break
 
+- **Every answer is strong** (the owner, 2026-12-22). State the objection in its strongest form, then answer it and end on the
+  answer, not on a concession. No "neither is proof", "those are fair points" or "history cannot decide it for you" endings. Lead
+  with the strongest positive evidence: enemies' admissions, details no one would invent, hostile witnesses, independent agreement.
+  Strength never loosens accuracy: sources only, "most" where there is no count, silence worded as what the record shows. Brief
+  hostile-read helpers to test accuracy, not to soften conclusions. Pages strengthened so far: jesus-resurrection,
+  resurrection-other-explanations, did-jesus-exist, can-the-bible-be-trusted, gospels-eyewitness; the other answers still to check.
+
 - Never repeat a live answer: deepen it on its own address.
 - Nothing from memory on a page. The plans' titles and years are unverified.
 - A living group's teaching comes only from its own sources that we hold. If we hold none, the page is not written.
