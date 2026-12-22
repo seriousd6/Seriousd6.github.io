@@ -1,6 +1,8 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Step 8 synthesis refresh: 1 Corinthians 5–15 live (batches 50–52, 110 passages); N - theology's changes
+> are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Romans finished (11, 15–16; batches 46 and 48) and 1 Corinthians 1–4 live
 > (batch 49), 107 passages; N - theology's changes are in. qa grades restamped where review edits moved them.)
 > 2026-12-22 (Step 8 synthesis refresh: Romans 8–10 and 12–14 live (batches 45 and 47, 54 passages); N - theology's

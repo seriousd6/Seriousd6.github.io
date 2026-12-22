@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**49 of 112 batches live, 0 written and awaiting review, 5 assigned, 58 open; 1600 of 3890 keys live.**
+**52 of 112 batches live, 0 written and awaiting review, 4 assigned, 56 open; 1710 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -67,17 +67,17 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 43 | romans 1 (14); romans 2 (8); romans 3 (10) | 32 | live | 49fc485fe |
 | 44 | romans 4 (16); romans 5 (6); romans 6 (8); romans 7 (10) | 40 | live | 49fc485fe |
 | 45 | romans 8 (14); romans 9 (13); romans 10 (7) | 34 | live | 5a233d2ea |
-| 46 | romans 11 (36) | 36 | live | this push |
+| 46 | romans 11 (36) | 36 | live | ec5028074 |
 | 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | live | 5a233d2ea |
-| 48 | romans 15 (22); romans 16 (13) | 35 | live | this push |
-| 49 | 1corinthians 1 (11); 1corinthians 2 (8); 1corinthians 3 (8); 1corinthians 4 (9) | 36 | live | this push |
-| 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | assigned | B - Reader helper, 2026-12-22 |
-| 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | assigned | B - Reader helper, 2026-12-22 |
-| 52 | 1corinthians 13 (6); 1corinthians 14 (13); 1corinthians 15 (17) | 36 | assigned | B - Reader helper, 2026-12-22 |
+| 48 | romans 15 (22); romans 16 (13) | 35 | live | ec5028074 |
+| 49 | 1corinthians 1 (11); 1corinthians 2 (8); 1corinthians 3 (8); 1corinthians 4 (9) | 36 | live | ec5028074 |
+| 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | live | this push |
+| 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | live | this push |
+| 52 | 1corinthians 13 (6); 1corinthians 14 (13); 1corinthians 15 (17) | 36 | live | this push |
 | 53 | 1corinthians 16 (24); 2corinthians 1 (11) | 35 | assigned | B - Reader helper, 2026-12-22 |
 | 54 | 2corinthians 2 (6); 2corinthians 3 (6); 2corinthians 4 (6); 2corinthians 5 (12); 2corinthians 6 (8) | 38 | assigned | B - Reader helper, 2026-12-22 |
-| 55 | 2corinthians 7 (7); 2corinthians 8 (12); 2corinthians 9 (6); 2corinthians 10 (6); 2corinthians 11 (8) | 39 | open |  |
-| 56 | 2corinthians 12 (6); 2corinthians 13 (8); galatians 1 (9); galatians 2 (11) | 34 | open |  |
+| 55 | 2corinthians 7 (7); 2corinthians 8 (12); 2corinthians 9 (6); 2corinthians 10 (6); 2corinthians 11 (8) | 39 | assigned | B - Reader helper, 2026-12-22 |
+| 56 | 2corinthians 12 (6); 2corinthians 13 (8); galatians 1 (9); galatians 2 (11) | 34 | assigned | B - Reader helper, 2026-12-22 |
 | 57 | galatians 3 (7); galatians 4 (13); galatians 5 (10); galatians 6 (9) | 39 | open |  |
 | 58 | ephesians 1 (18); ephesians 2 (6); ephesians 3 (12) | 36 | open |  |
 | 59 | ephesians 4 (11); ephesians 5 (13); ephesians 6 (8) | 32 | open |  |
