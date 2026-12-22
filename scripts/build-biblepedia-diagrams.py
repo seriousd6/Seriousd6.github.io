@@ -3430,7 +3430,7 @@ n("g-christ", "Christ", 2, 1, "John 1:3", a="", sub="who the Son is")
 n("g-scripture", "Scripture", 3, 1, "Jude 1:3", a="", sub=["what the Bible is, and", "what may be added"])
 n("g-salvation", "Salvation", 5, 1, "Ephesians 2:8-9", a="", sub="how a person is saved")
 n("g-end", "The end", 7, 1, "Matthew 25:46", a="", sub=["what happens", "at the last"])
-n("modalism", "Modalism", 0, 2, "Matthew 28:19", a="", sub=["one person in", "three roles", "Rome, 177 to 202"],
+n("modalism", "Modalism", 0, 2, "Matthew 28:19", a="", sub=["one person in", "three roles", "Rome, about 190 to 220"],
   note="Father, Son and Spirit are not three persons but one God who shows himself in three ways. Praxeas was in Rome between 177 and 202, by "
        "Schaff's reckoning. Also touches Christ: its opponents said that this made the Father himself be born, suffer and die. The church answered "
        "from Scripture that the Son prays to the Father, and the Father sends the Son and the Spirit.")
@@ -3455,7 +3455,7 @@ n("pelagianism", "Pelagianism", 5, 2, "Ephesians 2:8-9", a="", sub=["we can obey
 n("judaizers", "The Judaizers", 6, 2, "Acts 15:10-11", a="", sub=["the law of Moses", "for salvation", "the first church"],
   note="The apostles answered at Jerusalem, and Paul in Galatians, that we are saved by the grace of the Lord Jesus, not by works of the law. "
        "This is not an attack on Jewish believers who keep Jewish customs as their heritage. The error is to make the customs a condition for salvation.")
-n("universalism", "Universalism", 7, 2, "Matthew 25:46", a="", sub=["all will be saved", "in the end"],
+n("universalism", "Universalism", 7, 2, "Matthew 25:46", a="", sub=["all will be saved", "in the end", "third century on"],
   note="It starts from a true thing, that God wants everyone to be saved. But Jesus spoke of \"eternal punishment\" alongside \"eternal life\", "
        "and the historic churches, Catholic, Orthodox and Protestant, have all taught that the punishment of the lost does not end. We may hope "
        "and pray for all, and still not teach that all will be saved.")
@@ -3464,7 +3464,7 @@ apol_error_tree = {
     "title": "The family tree of error: eight old teachings, by what they touch",
     "caption": "Eight teachings from the first centuries, each put under the matter it touches most. It describes teachings and not the groups that "
                "hold them today; the pages name no living group in this picture. A teaching can touch more than one matter, as the note on it says. "
-               "The picture does not decide whether a teaching is wrong: each page sets out what the church answered, from Scripture.",
+               "Each page sets out the teaching first, where it parts from what the church has always confessed, and the answer from Scripture.",
     "unit": [150, 96], "box": [142, 72],
     "nodes": N,
     "families": [{"from": "root", "to": ["g-god", "g-christ", "g-scripture", "g-salvation", "g-end"]},
