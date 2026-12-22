@@ -5,7 +5,7 @@ ZOOM = zoom("zechariah", "Zechariah", "zechariah-the-book-of", "minor", "Zechari
     "The shape of Zechariah, drawn from its own repeated words. Three dated openings start the first half of the book (1:1, 1:7, 7:1). "
     "The night of visions (1:8 to 6:8) is told in the first person, and the angel who was speaking with the prophet is named in ten of its "
     "verses. The crowning of Joshua (6:9-15) follows it, and chapters 7 and 8 answer the question whether to keep fasting. The last six "
-    "chapters are two burdens (9:1, 12:1); \"On that day\" falls in 16 of the 44 verses of the second (12:1 to 14:21). Christians read the "
+    "chapters are two burdens (9:1, 12:1); \"On that day\" falls in 16 of the 44 verses of the second (12:1 to 14:21). Jesus quotes 13:7 on the night He was betrayed (Matthew 26:31). Christians read the "
     "visions and the last chapters in different ways; the drawing shows only how the book is laid out. Boxes are to scale in verses "
     "within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to "
     "read it; the phrases are the Berean Standard Bible's.",

@@ -6,7 +6,7 @@ ZOOM = zoom("mark", "Mark", "mark-gospel-according-to", "gospel", "Mark: the sha
     "the last week: the story moves fast through Galilee. At Caesarea Philippi Jesus asks \"Who do you say I am?\" (8:29), and from there the "
     "book is \"on the way\" to Jerusalem (8:27; 9:33, 9:34). Three times Jesus says what will happen to Him, each time ending \"after three "
     "days\" (8:31, 9:31, 10:34). The last week, from the approach to Jerusalem to the end, takes 251 of the book's 673 verses. "
-    "\"the Son of God\" stands at the start (1:1) and at the cross, in the centurion's words (15:39). Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at "
+    "\"the Son of God\" stands at the start (1:1, in most manuscripts) and at the cross, in the centurion's words (15:39). The two oldest complete manuscripts end the book at 16:8; most others go on to 16:20, and the churches have long read those verses as Scripture. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at "
     "the foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
     [{"label": "The beginning", "short": "Beginning", "quote": "\"the beginning of the gospel of Jesus Christ\" (1:1)", "end": "1:13",
       "blocks": [("Good news", "1:1", "beginning of the gospel"), ("John", "1:4", "John the Baptist appeared"), ("Baptized", "1:9", "baptized by John"),

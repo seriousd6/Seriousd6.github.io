@@ -7,7 +7,7 @@ ZOOM = zoom("joel", "Joel", "joel-book-of", "minor", "Joel: the shape of the boo
     "is blown twice in Zion, first as an alarm (2:1) and then to call a fast (2:15). The book turns at 2:18, \"Then the LORD became "
     "jealous for His land\", and what follows is promise. Boxes are to scale in verses within their row (a box too short for its "
     "name is widened), and the strip at the foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean "
-    "Standard Bible's. Christians read the last chapters in different ways; the drawing shows only how the book is laid out.",
+    "Standard Bible's. Christians read the signs of 2:30-31 and the judgment of chapter 3 in different ways; the drawing shows only how the book is laid out.",
     [{"label": "The heading", "short": "Heading", "quote": "\"This is the word of the LORD that came to Joel\" (1:1)", "end": "1:1",
       "blocks": [("Joel", "1:1", "This is the word of the LORD that came to Joel")]},
      {"label": "The locusts", "short": "Locusts", "quote": "\"Hear this\" (1:2); \"Alas for the day!\" (1:15)", "end": "1:20",

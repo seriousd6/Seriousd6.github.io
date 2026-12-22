@@ -8,7 +8,8 @@ ZOOM = zoom("romans", "Romans", "romans-epistle-to-the", "paul", "Romans: the sh
     "to live, and \"Now I urge you\" comes twice more (15:30; 16:17). The letter ends in greetings (16:3-16) and a closing line of praise (16:27). "
     "Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. "
     "Tap a box to read it; the phrases are the Berean Standard Bible's.",
-    [{"label": "Greeting and theme", "short": "Theme", "quote": "\"Paul, a servant of Christ Jesus\" (1:1)", "end": "1:17",
+    [{"see": [("Paul quotes Habakkuk 2:4 at 1:17", "habakkuk", "Habakkuk", "2:4", "the righteous will live by faith")],
+      "label": "Greeting and theme", "short": "Theme", "quote": "\"Paul, a servant of Christ Jesus\" (1:1)", "end": "1:17",
       "blocks": [("Greeting", "1:1", "Paul, a servant"), ("Thanks", "1:8", "I thank my God"), ("The theme", "1:16", "not ashamed of the gospel", "accent")],
       "brackets": [("\"The righteous will live by faith\"", 2, 2, "1:17", "righteous will live by faith")]},
      {"label": "All have sinned; by faith", "short": "Sin, faith", "quote": "\"for all have sinned and fall short of the glory of God\" (3:23)", "end": "5:21",
@@ -21,7 +22,7 @@ ZOOM = zoom("romans", "Romans", "romans-epistle-to-the", "paul", "Romans: the sh
       "brackets": [("\"What then\"", 0, 5, "6:1 6:15 7:7 8:31", "What then")]},
      {"label": "Israel", "short": "Israel", "quote": "\"the people of Israel\" (9:4); \"all Israel will be saved\" (11:26)", "end": "11:36",
       "blocks": [("Sorrow", "9:1", "speak the truth in Christ"), ("Is God unjust?", "9:14", "Is God unjust"), ("By faith", "9:30", "What then will we say"), ("Their salvation", "10:1", "for their salvation"),
-                 ("Did God reject?", "11:1", "did God reject His people"), ("The mystery", "11:25", "this mystery"), ("The depth", "11:33", "depth of the riches", "hope")],
+                 ("Certainly not!", "11:1", "Certainly not!"), ("The mystery", "11:25", "this mystery"), ("The depth", "11:33", "depth of the riches", "hope")],
       "brackets": [("\"What then\"", 1, 4, "9:14 9:30 11:7", "What then")]},
      {"label": "Therefore I urge you", "short": "Live", "quote": "\"Therefore I urge you, brothers\" (12:1)", "end": "15:13",
       "blocks": [("Living sacrifice", "12:1", "Therefore I urge you", "accent"), ("Love", "12:9", "Love must be sincere"), ("Authorities", "13:1", "governing authorities"),

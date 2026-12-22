@@ -17,7 +17,7 @@ ZOOM = zoom("micah", "Micah", "micah-book-of", "minor", "Micah: the shape of the
       "blocks": [("Hear now", "3:1", "Hear now, O leaders of Jacob", "accent"), ("Now hear this", "3:9", "Now hear this"),
                  ("Zion plowed", "3:12", "Zion will be plowed like a field"), ("Last days", "4:1", "In the last days", "hope"),
                  ("Bethlehem", "5:2", "Bethlehem Ephrathah", "hope"), ("In that day", "5:10", "In that day")],
-      "see": [("The chief priests quote 5:2 to Herod", "matthew", "Matthew", "2:6", "Bethlehem, in the land of Judah")]},
+      "see": [("The chief priests and scribes quote 5:2 to Herod", "matthew", "Matthew", "2:6", "Bethlehem, in the land of Judah")]},
      {"label": "Third call", "short": "Third", "quote": "\"Hear now what the LORD says\" (6:1)", "end": "7:20",
       "blocks": [("Hear now", "6:1", "Hear now what the LORD says", "accent"), ("What He requires", "6:8", "what does the LORD require"),
                  ("Woe is me", "7:1", "Woe is me"), ("I will wait", "7:7", "I will look to the LORD", "hope"),

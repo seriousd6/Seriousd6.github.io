@@ -79,22 +79,12 @@ kinds (poetry, history...) before any building.
 - [x] Book posters and structure bands: plans shown (docs/plans/book-posters.md). David chose D bands for all 66 + C structure zoom per book
 - [x] Structure bands for all 66 (level 1): `book-bands-ot`, `book-bands-nt`; markers for 63 books in `BAND_MARKS` (none yet for Philemon, 2 John, 3 John)
 - [x] Structure zooms per book (level 2), clearest shapes first: Amos, Judges, Lamentations, Psalms, Revelation, Matthew, Genesis, Deuteronomy, Ezekiel (all nine live 2026-12-22 as `zoom-<book>`; all nine verified by N - theology). More books can follow the same way: draft from the book's own repeated words, let the build check every phrase and quote, send to N - theology.
-- [ ] Zooms for the other 57 books. David, 2026-12-22: "do zooms for the rest of the books, I like these a lot". One file a book in
-  `scripts/diagrams/zooms/` (method: the lane guide, "Book zooms"). Sonnet helpers draft a batch each, two at a time; the lane
-  reviews, builds, looks, ships each batch and sends it to N - theology and B - Mgr. Mark a book live with its commit.
-  1. Exodus, Leviticus, Numbers
-  2. Joshua, Ruth, 1 Samuel, 2 Samuel
-  3. 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles
-  4. Ezra, Nehemiah, Esther, Jonah
-  5. Job, Proverbs, Ecclesiastes, Song of Songs
-  6. Isaiah, Jeremiah, Daniel
-  7. Hosea, Joel, Obadiah, Micah, Nahum, Habakkuk
-  8. Zephaniah, Haggai, Zechariah, Malachi
-  9. Mark, Luke, John
-  10. Acts, Romans, Hebrews
-  11. 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians
-  12. 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon
-  13. James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude
+- [x] Zooms for the other 57 books, all live 2026-12-22. David: "do zooms for the rest of the books, I like these a lot". One file
+  a book in `scripts/diagrams/zooms/` (method: the lane guide, "Book zooms"); Sonnet helpers drafted, the lane reviewed, built, looked
+  and shipped each batch; N - theology reads every batch (the last one pending). All 66 books now have a zoom.
+  - Exodus to 2 Samuel (7): 96e5ae44e. 1 Kings to Daniel (15): 05564a727. Hosea to Hebrews (16): f2133aa43.
+  - 1 Corinthians to Jude (19), with N - theology's changes to Hosea-Hebrews: the commit after f2133aa43 that names them.
+  - Learned on the way: zoom() checks caption quotes as well as row phrases; layout() warns on cut strip names; "1 chapter".
 
 - **Apologetics diagrams:** a new spec in `docs/agents/apologetics-visual-specs.md` (the "Apologetics plan current state" session
   writes them; Step 13, `docs/plans/apologetics.md`). Build as the guide says, "Answers pages" section.

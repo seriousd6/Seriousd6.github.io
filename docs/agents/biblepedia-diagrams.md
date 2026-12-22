@@ -182,7 +182,9 @@ texts together. Leave no warning. Examples to copy: `genesis.py` (headings), `ju
   promise and restoration, `near` for side lines and short asides, `story` (dashed) for a narrative set among speeches or
   poems. Most blocks have no tone.
 - Labels: block labels short (one to three words; the check warns when cut); row labels 25 letters at most; `short` (the
-  whole-book strip) one word where it can be.
+  whole-book strip) one word where it can be; the check warns when a row's share of the strip would cut it (a share
+  too thin for six letters drops the name, which is fine: the row's name shows on hover). One see line a row; a second
+  link for the same row goes into the caption.
 - Caption: start "The shape {Book} gives itself" or "The shape of {Book}, drawn from its own repeated words" (never "The shape Ruth
   gave her story" unless the book names its writer, as Amos 1:1 and Paul's letters do: N - theology, 2026-12-22), say what the
   markers are and how many, with references, then the standard lines: "Boxes are to scale in verses within their row (a box too

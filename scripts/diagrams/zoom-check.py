@@ -29,7 +29,7 @@ for f in books:
         last = traceback.extract_tb(e.__traceback__)[-1]
         print(f"FAIL {f}: {e}" + ("" if isinstance(e, AssertionError) else f"  ({type(e).__name__}, line {last.lineno} of {os.path.basename(last.filename)})"))
         continue
-    print(f"ok   {f}: {d['title']} ({len(d['ch'])} chapters, {d['v']} verses, {len(d['rows'])} rows)")
+    print(f"ok   {f}: {d['title']} ({len(d['ch'])} chapter{'s' if len(d['ch']) > 1 else ''}, {d['v']} verses, {len(d['rows'])} rows)")
     for r in d["rows"]:
         print(f"  {r['label']}  [{r['short']}]  {r['quote']}")
         print("    " + " | ".join(b["label"] + " " + b["r"] + (" (" + b["tone"] + ")" if b.get("tone") else "") for b in r["blocks"]))
