@@ -74,6 +74,7 @@ the common ones (`id`, `kind`, `title`, `caption`, `refs`, `links`, `articles`, 
 | parallel | two lists read side by side | `genealogy-of-jesus` | `top`, `segments`, `cols` |
 | venn | shared and unique material | `synoptic-gospels-shared` | `sets`, `regions` |
 | barcode | where a Hebrew or Greek word falls, one mark a verse | `word-love` | `barcode()` in the build script reads `data/strongs/refs`: `axis`, `total`, `rows` |
+| bands | one structure band a book, every book the same width; on a book's own article only its band | `book-bands-ot`, `book-bands-nt` | `_band()` reads the site's book-introduction outlines and `BAND_MARKS` (phrases checked in the BSB at build): `rows` with `parts`, `marks`, `ch`; `caption_one` |
 | chain | a sequence of cards | `covenants`, `apol-case-at-a-glance` | `cards`; `variant: "steps"` for numbered cards that each open an Answers page (from `ast()`) |
 | cycle | a repeating pattern | `judges` | `steps`, `bars`, `worse`, `end` |
 | ring | items in a circle, item 1 at the top | `priestly-courses`, `nehemiahs-gates` | `ring`, `start`, `ccw`, `center`, `table` |

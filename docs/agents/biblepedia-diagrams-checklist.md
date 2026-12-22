@@ -77,7 +77,7 @@ kinds (poetry, history...) before any building.
 - [x] Word-distribution barcodes: eight `word-*` diagrams, kind `barcode`, data from data/strongs/refs
 - [x] Contemporaries bars: `prophets-and-empires` (the prophets and kings of Israel and Judah beside Assyria, Babylon and Egypt, 800-560 BC; fills the gap before `exile`)
 - [x] Book posters and structure bands: plans shown (docs/plans/book-posters.md). David chose D bands for all 66 + C structure zoom per book
-- [ ] Structure bands for all 66 (level 1)
+- [x] Structure bands for all 66 (level 1): `book-bands-ot`, `book-bands-nt`; markers for 63 books in `BAND_MARKS` (none yet for Philemon, 2 John, 3 John)
 - [ ] Structure zooms per book (level 2), clearest shapes first: Amos, Judges, Lamentations, Psalms, Revelation, Matthew, Genesis, Deuteronomy, Ezekiel
 
 - **Apologetics diagrams:** a new spec in `docs/agents/apologetics-visual-specs.md` (the "Apologetics plan current state" session

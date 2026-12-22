@@ -2727,3 +2727,28 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
 .is-assyria.bp-dg-tl-bar, .bp-dg-swatch.is-tl-assyria { fill: var(--tl-assyria); background: var(--tl-assyria); }
 .is-egypt.bp-dg-tl-bar, .bp-dg-swatch.is-tl-egypt { fill: var(--tl-egypt); background: var(--tl-egypt); }
 .is-israel.bp-dg-tl-bar, .bp-dg-swatch.is-tl-israel { fill: var(--tl-israel); background: var(--tl-israel); }
+/* bands: the shape of every book, one band a book */
+.bp-diagram--bands .bp-dg--bands { width: 100%; height: auto; min-width: 680px; max-width: 1008px; }
+.bp-dg-bd-kind { font-size: 13px !important; font-weight: 700; }
+.bp-dg-bd-name { font-size: 13.5px !important; font-weight: 700; }
+.bp-dg-bd-sub, .bp-dg-bd-note { font-size: 11px !important; fill: var(--color-text-muted, #666) !important; }
+a.bp-dg-bd-book:hover .bp-dg-bd-name, a.bp-dg-bd-book:focus-visible .bp-dg-bd-name { fill: var(--dg-cur) !important; text-decoration: underline; }
+.bp-dg-bd-cur { fill: var(--dg-node); stroke: var(--dg-cur); stroke-width: 1.5; }
+.bp-dg-bd-part rect { fill-opacity: .16; stroke-dasharray: 3 2; stroke-width: 1; }
+.bp-dg-bd-part.is-odd rect { fill-opacity: .3; }
+.bp-dg-bd-part text { font-size: 10px !important; pointer-events: none; }
+.bp-dg-bd-tick { fill: none; stroke: var(--dg-line); stroke-width: .7; }
+.bp-dg-bd-mk { cursor: pointer; outline: none; }
+.bp-dg-bd-mk path, .bp-dg-bd-mk circle { stroke: var(--color-surface, #fff); stroke-width: 1; }
+.bp-dg-bd-mk.is-two circle { fill: var(--color-surface, #fff) !important; stroke-width: 2; }
+.bp-dg-bd-mk:hover path, .bp-dg-bd-mk:focus-visible path, .bp-dg-bd-mk:hover circle, .bp-dg-bd-mk:focus-visible circle { stroke: var(--color-text, #1a1a1a); stroke-width: 2; }
+.bp-dg-bd-kind.is-law, .bp-dg-bd-mk.is-law path { fill: var(--sh-law) !important; } .bp-dg-bd-part.is-law rect { fill: var(--sh-law); stroke: var(--sh-law); } .bp-dg-bd-mk.is-two.is-law circle { stroke: var(--sh-law); }
+.bp-dg-bd-kind.is-history, .bp-dg-bd-mk.is-history path { fill: var(--sh-history) !important; } .bp-dg-bd-part.is-history rect { fill: var(--sh-history); stroke: var(--sh-history); } .bp-dg-bd-mk.is-two.is-history circle { stroke: var(--sh-history); }
+.bp-dg-bd-kind.is-wisdom, .bp-dg-bd-mk.is-wisdom path { fill: var(--sh-wisdom) !important; } .bp-dg-bd-part.is-wisdom rect { fill: var(--sh-wisdom); stroke: var(--sh-wisdom); } .bp-dg-bd-mk.is-two.is-wisdom circle { stroke: var(--sh-wisdom); }
+.bp-dg-bd-kind.is-major, .bp-dg-bd-mk.is-major path { fill: var(--sh-major) !important; } .bp-dg-bd-part.is-major rect { fill: var(--sh-major); stroke: var(--sh-major); } .bp-dg-bd-mk.is-two.is-major circle { stroke: var(--sh-major); }
+.bp-dg-bd-kind.is-minor, .bp-dg-bd-mk.is-minor path { fill: var(--sh-minor) !important; } .bp-dg-bd-part.is-minor rect { fill: var(--sh-minor); stroke: var(--sh-minor); } .bp-dg-bd-mk.is-two.is-minor circle { stroke: var(--sh-minor); }
+.bp-dg-bd-kind.is-gospel, .bp-dg-bd-mk.is-gospel path { fill: var(--sh-gospel) !important; } .bp-dg-bd-part.is-gospel rect { fill: var(--sh-gospel); stroke: var(--sh-gospel); } .bp-dg-bd-mk.is-two.is-gospel circle { stroke: var(--sh-gospel); }
+.bp-dg-bd-kind.is-paul, .bp-dg-bd-mk.is-paul path { fill: var(--sh-paul) !important; } .bp-dg-bd-part.is-paul rect { fill: var(--sh-paul); stroke: var(--sh-paul); } .bp-dg-bd-mk.is-two.is-paul circle { stroke: var(--sh-paul); }
+.bp-dg-bd-kind.is-general, .bp-dg-bd-mk.is-general path { fill: var(--sh-general) !important; } .bp-dg-bd-part.is-general rect { fill: var(--sh-general); stroke: var(--sh-general); } .bp-dg-bd-mk.is-two.is-general circle { stroke: var(--sh-general); }
+.bp-dg-bd-kind.is-prophecy, .bp-dg-bd-mk.is-prophecy path { fill: var(--sh-prophecy) !important; } .bp-dg-bd-part.is-prophecy rect { fill: var(--sh-prophecy); stroke: var(--sh-prophecy); } .bp-dg-bd-mk.is-two.is-prophecy circle { stroke: var(--sh-prophecy); }
+.bp-diagram--bands .bp-dg--bands.is-one { min-width: 480px; max-width: 708px; }

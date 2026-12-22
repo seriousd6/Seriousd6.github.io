@@ -1508,8 +1508,85 @@ function _barcodeList(d) {
     }).join('') + '</tbody></table></div>';
 }
 
+// ── Bands (one structure band a book, every book the same width) ────────────────────────────
+// d.rows: [{n, s, a, k, v, ch: [verses in each chapter], parts: [{label, r, f, t}], marks: [{label, at: [{ref, i}]}]}];
+// f, t and i are verse indexes within the book. d.kinds names the kinds (the bookshelf's colours).
+function _bdFit(s, w, px) {   // cut a label to the width it has, or drop it
+  var n = Math.floor(w / px);
+  return n >= s.length ? s : n < 6 ? '' : s.slice(0, n - 1).replace(/[\s,:;]+$/, '') + '\u2026';
+}
+// On a book's own article only its band is drawn (both books, for an article such as Samuel's), with a link to all of them.
+function _bandsFor(d, slug) {
+  var mine = d.rows.filter(function (r) { return r.a && r.a === slug; });
+  if (!mine.length || mine.length === d.rows.length) return d;
+  var o = Object.assign({}, d, {rows: mine, one: true, caption: d.caption_one || d.caption,
+    title: 'The shape of ' + mine.map(function (r) { return r.n; }).join(' and ')});
+  o.links = [{label: 'Every book\'s band, side by side', href: 'biblepedia/?cat=diagrams&d=' + encodeURIComponent(d.id)}].concat(d.links || []);
+  return o;
+}
+function _bandsSvg(d, slug) {
+  var W = d.one ? 700 : 1000, X0 = d.one ? 124 : 168, X1 = W - 8, PW = X1 - X0, out = [], y = 4, kind = '', label = {};
+  var wrap = function (t) {   // a note's words in lines that fit under the band
+    var max = Math.floor(PW / 5.7), lines = [''];
+    t.split(' ').forEach(function (w) { var l = lines[lines.length - 1]; if (l && (l + ' ' + w).length > max) lines.push(w); else lines[lines.length - 1] = l ? l + ' ' + w : w; });
+    return lines;
+  };
+  d.kinds.forEach(function (k) { label[k.k] = k.label; });
+  d.rows.forEach(function (b) {
+    var sx = function (i) { return X0 + PW * i / b.v; };
+    if (b.k !== kind) {
+      kind = b.k; y += kind === d.rows[0].k ? 0 : 6;
+      out.push('<text class="bp-dg-bd-kind is-' + _e(kind) + '" x="0" y="' + (y + 13) + '">' + _e(label[kind] || kind) + '</text>');
+      y += 20;
+    }
+    var notes = b.marks.map(function (m, si) { return wrap((si ? '\u25cf ' : '\u25c6 ') + m.label); });
+    var h = 44 + notes.reduce(function (n, l) { return n + l.length * 14; }, 0), cur = !d.one && b.a && b.a === slug;
+    if (cur) out.push('<rect class="bp-dg-bd-cur" x="-4" y="' + (y - 2) + '" width="' + (W + 8) + '" height="' + (h + 2) + '" rx="4"/>');
+    var name = '<text class="bp-dg-bd-name" x="0" y="' + (y + 25) + '">' + _e(b.n) + '</text>' +
+      '<text class="bp-dg-bd-sub" x="0" y="' + (y + 39) + '">' + _e((b.ch.length > 1 ? b.ch.length + ' chapters, ' : '1 chapter, ') + b.v.toLocaleString('en-US') + ' verses') + '</text>';
+    out.push(_link(b.a, name, b.n, 'bp-dg-bd-book' + (cur ? ' is-current' : '')));
+    // parts: the site's outline, shaded, dashed edges, each labelled if its label fits
+    b.parts.forEach(function (p, i) {
+      var x1 = sx(p.f), x2 = sx(p.t + 1), lab = _bdFit(p.label, x2 - x1 - 6, 5.6);
+      out.push('<g class="bp-dg-bd-part is-' + _e(b.k) + (i % 2 ? ' is-odd' : '') + '"><title>' + _e(p.label + ' (' + p.r + ')') + '</title>' +
+        '<rect x="' + x1.toFixed(1) + '" y="' + (y + 14) + '" width="' + Math.max(1, x2 - x1).toFixed(1) + '" height="18"/>' +
+        (lab ? '<text x="' + (x1 + 3).toFixed(1) + '" y="' + (y + 27) + '">' + _e(lab) + '</text>' : '') + '</g>');
+    });
+    // chapters (verses for a one-chapter book) as ticks under the band
+    var ticks = [], at = 0;
+    if (b.ch.length > 1) b.ch.forEach(function (n) { ticks.push(sx(at)); at += n; });
+    else for (var v = 0; v < b.v; v++) ticks.push(sx(v));
+    out.push('<path class="bp-dg-bd-tick" d="' + ticks.map(function (x) { return 'M' + x.toFixed(1) + ' ' + (y + 33) + 'v4'; }).join('') + 'M' + X0 + ' ' + (y + 33) + 'H' + X1 + '"/>');
+    // the book's own words: set 1 diamonds, set 2 circles, on the line over the band; each opens its verse
+    b.marks.forEach(function (m, si) {
+      m.at.forEach(function (p) {
+        var x = sx(p.i + 0.5), cy = y + 7;
+        var shape = si ? '<circle cx="' + x.toFixed(1) + '" cy="' + cy + '" r="3.6"/>'
+                       : '<path d="M' + x.toFixed(1) + ' ' + (cy - 5) + 'l4.5 5-4.5 5-4.5-5z"/>';
+        out.push('<g class="bp-dg-bd-mk is-' + _e(b.k) + (si ? ' is-two' : '') + '" data-ref="' + _e(p.ref) + '" tabindex="0" role="button"><title>' + _e(p.ref) + '</title>' +
+          '<rect class="bp-dg-hit" x="' + (x - 6).toFixed(1) + '" y="' + (cy - 7) + '" width="12" height="14"/>' + shape + '</g>');
+      });
+      var before = notes.slice(0, si).reduce(function (n, l) { return n + l.length; }, 0);
+      notes[si].forEach(function (line, li) {
+        out.push('<text class="bp-dg-bd-note" x="' + (X0 + (li ? 10 : 0)) + '" y="' + (y + 52 + (before + li) * 14) + '">' + _e(line) + '</text>');
+      });
+    });
+    y += h + 4;
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--bands' + (d.one ? ' is-one' : '') + '" viewBox="-4 0 ' + (W + 8) + ' ' + y + '" width="' + (W + 8) + '" height="' + y +
+    '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+function _bandsList(d, slug) {
+  var link = function (a, t) { return a ? '<a class="wiki-link' + (a === slug ? ' is-current' : '') + '" href="' + _e(_href(a)) + '">' + _e(t) + '</a>' : _e(t); };
+  return '<details class="bp-dg-words"><summary>The same, in words</summary><ul>' + d.rows.map(function (b) {
+    return '<li>' + link(b.a, b.n) + ' (' + b.v.toLocaleString('en-US') + ' verses): ' + b.parts.map(function (p) { return _e(p.label) + ' (' + _e(p.r) + ')'; }).join('; ') + '.' +
+      b.marks.map(function (m) { return ' ' + _e(m.label) + ': ' + m.at.map(function (p) { return _refSpan(p.ref); }).join(', ') + '.'; }).join('') + '</li>';
+  }).join('') + '</ul></details>';
+}
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
+  if (d.kind === 'bands') d = _bandsFor(d, slug);
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
           : d.kind === 'parallel' ? _parallelSvg(d, slug) : d.kind === 'wheel' ? _wheelSvg(d, slug) : d.kind === 'weeks' ? _weeksSvg(d, slug) : '';
   var body = d.kind === 'days' ? _daysHtml(d, slug) : d.kind === 'chain' ? _chainHtml(d, slug)
@@ -1519,6 +1596,7 @@ function _figureHtml(d, open, slug) {
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
+           : d.kind === 'bands' ? '<div class="bp-diagram__scroll" tabindex="0">' + _bandsSvg(d, slug) + '</div>' + _bandsList(d, slug)
            : d.kind === 'barcode' ? '<div class="bp-diagram__scroll" tabindex="0">' + _barcodeSvg(d, slug) + '</div>' + _barcodeList(d)
            : d.kind === 'venn' ? '<div class="bp-diagram__scroll" tabindex="0">' + _vennSvg(d) + '</div>' + _vennList(d, slug)
            : d.kind === 'ages' ? '<div class="bp-diagram__scroll" tabindex="0">' + _agesSvg(d) + '</div>' + _agesPairs(d, slug)
