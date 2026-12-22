@@ -1,67 +1,111 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
-   "John Wesley",
-   "John Chrysostom"
+   "John Chrysostom",
+   "Adam Clarke",
+   "Cyril of Jerusalem",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "The third coming and the rule of witnesses",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB set the Greek of “third time” and “as when”, and read the witnesses as a full inquiry."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill offers two reckonings of the visits and counts the admonitions as the witnesses; Calvin makes the three approaches stand in the place of three witnesses by accommodation, and defends naming notorious offenders in public."
+    "summary": "Calvin and Gill read three comings or three letters as witnesses and the punishment as excommunication."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the two epistles for the witnesses and refers the rule to Christ’s directions rather than to the law of Moses, adding that the account Paul kept is also kept in heaven."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes argues from \"the second time\" that Paul had been at Corinth only once; Ellicott weighs three visits against one visit, one abandoned purpose and one intention, prefers the latter, and attacks the reading that makes Paul’s comings themselves the witnesses; Robertson leaves the grammar undecided."
+    "summary": "Poole and Henry take the three resolves or two epistles as warnings and name church censures."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports and rejects the case for an unrecorded second visit and takes the threatened punishment as a real power to inflict bodily harm; Wesley holds that the earlier comings were intended rather than made."
+    "summary": "Wesley and Clarke: a third intention to come; Clarke rejects Calmet’s second visit."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom sees Paul joining the unwritten to the written, putting his comings and warnings in the place of witnesses, and praises a discipline that warns often and punishes late in imitation of God."
+    "summary": "Chrysostom admires Paul’s slowness to punish; Cyril of Jerusalem applies the witnesses rule to the resurrection."
    }
   ],
   "debates": [
-   "How many times Paul had actually visited Corinth, where Barnes, Clarke and Ellicott argue for one previous visit, an earlier authority Clarke quotes argues for two, and Robertson holds the grammar to be indecisive.",
-   "Whether the two or three witnesses are Paul’s own comings and warnings (Chrysostom, Calvin, Henry, Gill) or the ordinary legal rule applied to the inquiry he will hold (Ellicott, Barnes, Robertson)."
+   {
+    "question": "Is this a third visit or a third intention to visit?",
+    "sides": [
+     {
+      "position": "A third coming after an unrecorded visit",
+      "holders": [
+       "Vincent",
+       "JFB",
+       "Ellicott (as one reading)"
+      ]
+     },
+     {
+      "position": "A third intention, one earlier visit",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Ellicott (preferred)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the witnesses?",
+    "sides": [
+     {
+      "position": "The witnesses who would prove the charges at a full inquiry",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "His own visits or letters",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott calls the accommodated reading of the witnesses strained and almost fantastic and raises a fatal objection to it, without acknowledging that Chrysostom and Calvin hold it in the same collection.",
-   "Calvin turns the passage into a rule for pastoral discipline, permitting public reproof only where the offence is already notorious."
+   {
+    "voice": "Cyril of Jerusalem",
+    "note": "Uses the rule of two or three witnesses for the apostles who testified to the resurrection."
+   }
   ],
   "themes": [
-   "apostolic authority",
-   "church discipline",
-   "excommunication",
-   "witnesses",
-   "pastoral severity"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "third time",
+   "two or three witnesses",
+   "as when present the second time",
+   "I will not spare",
+   "excommunication"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -79,60 +123,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
    "John Wesley"
   ],
   "range": "3-4",
   "pericope_label": "The proof of Christ speaking in Paul, and the weakness of the cross",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill makes the Corinthians themselves the seal of Paul’s apostleship and holds that Christ could have prevented the crucifixion as God; Calvin reads the challenge as an injury to Christ, lays down that any teacher’s doctrine may be examined until Christ has manifested Himself in him, and warns against extending Christ’s voluntary suffering into a denial that his humanity was truly mortal."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: the sense “among you,” the better manuscripts, and weakness as the source of the crucifixion."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes finds the proof in the punishment itself and refers Christ’s power toward them to calamities already suffered, explaining the weakness as a real human sensibility to suffering; Ellicott prefers the shorter reading of the verse and refers \"we shall live with him\" to present spiritual power rather than to the resurrection; Robertson simply expects the proof to be given."
+    "summary": "Calvin and Gill: two natures, crucified by appointment not constraint, raised by divine power."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the proof as apostolic authority and the life as the vigour of his ministry."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke points to their conversion as the proof and stresses that none could take Christ’s life from him; Wesley refers the promised life to being raised from the dead and the power of God to the energy now at work in believers."
+    "summary": "Wesley and Clarke: Christ not powerless; the apostles appear weak by partaking of his sufferings."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: “weakness” is what the unbelieving saw; the power was shown in what he endured and withheld."
    }
   ],
   "debates": [
-   "Whether Christ’s death followed from a nature genuinely liable to death or only from a voluntary permission over a nature not properly mortal, Calvin arguing the first against a version of the second that Gill and Clarke both press.",
-   "Whether \"we shall live with him\" means present spiritual power (Ellicott) or the future resurrection (Wesley).",
-   "What \"not weak toward you\" refers to: miracles and the force of the gospel, or the punitive calamities Barnes prefers."
+   {
+    "question": "What is the “weakness” of Christ’s crucifixion?",
+    "sides": [
+     {
+      "position": "The weakness of the human nature he took, freely accepted",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Calvin",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "What unbelievers took to be weakness, not true weakness",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does “we shall live with him” mean the resurrection or the power of his ministry?",
+    "sides": [
+     {
+      "position": "The vigour of apostolic ministry toward them",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Gill",
+       "JFB",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The resurrection life",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin uses the verse to defend the examination of every teacher’s doctrine, including one who claims to speak with Christ’s authority.",
-   "Ellicott notes that the better manuscripts omit the concessive clause, giving \"for even He was crucified\"."
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Takes the claim that Christ speaks in Paul as proof that Scripture asserts the infallibility of its writers."
+   }
   ],
   "themes": [
-   "apostolic authority",
-   "the crucifixion",
-   "weakness and power",
-   "christology",
-   "discernment of teachers"
+   "proof of Christ speaking in me",
+   "crucified through weakness",
+   "liveth by the power of God",
+   "weak in him",
+   "we shall live with him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -150,59 +249,114 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
    "John Wesley"
   ],
   "range": "5-6",
   "pericope_label": "Examine yourselves, whether ye be in the faith",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill distinguishes standing in the doctrine of faith from possessing the grace of faith; Calvin argues that the one Christ dwelling in the people cannot be denied in the minister, draws from this the dependence of faith on preaching, and uses the verse to defend the assurance of faith against those who allow only a moral conjecture."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: a test applied to themselves; “reprobate” means failing the proof."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott places the emphasis on \"yourselves\" and turns the demand for proof back on the Corinthians, defining \"reprobate\" as failing the scrutiny and denying that later Calvinist senses belong to it; Barnes distinguishes the two verbs and insists proof is made in living rather than in reflection; Robertson notes that this is the word Paul feared for himself."
+    "summary": "Calvin presses assurance of faith; Gill takes “reprobate” as counterfeit, not the opposite of the elect."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Christ must be in them by a lively faith, not only by baptism and profession."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the whole passage through the assaying of adulterated coin and holds that the only reprobation in view is self-incurred; Wesley defines the word as inability to bear the test and reports a rendering that puts Christ among the church rather than within each believer."
+    "summary": "Wesley: those who cannot bear the test; Clarke: the assayer’s touchstone and the Spirit’s witness."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: if Christ is in the disciples, much more in the teacher."
    }
   ],
   "debates": [
-   "What \"reprobate\" means here: failure to pass a test, with Clarke, Wesley and Ellicott all excluding any doctrine of decreed rejection, and Ellicott naming Calvinist theology as the source of the intrusion, while Calvin on the same verse is defending assurance and does not engage the question.",
-   "Whether \"Christ is in you\" is said of each believer or of the church corporately, a rendering Wesley reports without adopting."
+   {
+    "question": "Can a believer know that Christ is in him?",
+    "sides": [
+     {
+      "position": "Yes, with firm assurance",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Moral conjecture, as held by those Calvin attacks",
+      "holders": [
+       "The Sorbonne theologians (as reported by Calvin)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does “reprobate” mean here?",
+    "sides": [
+     {
+      "position": "Failing the test, disapproved on trial",
+      "holders": [
+       "Ellicott",
+       "Vincent",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Counterfeit, void of judgment, not the opposite of the elect",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes proves the point with an axe: its quality is learned in the woods, not by inspection or reading.",
-   "Calvin makes the congregation’s own faith the minister’s only well grounded credential."
+   {
+    "voice": "Albert Barnes",
+    "note": "Tests religion like an axe in the woods: by doing good, enduring and praying."
+   }
   ],
   "themes": [
-   "self-examination",
-   "assurance",
-   "reprobation",
-   "faith and preaching",
-   "apostolic credentials"
+   "examine yourselves",
+   "prove yourselves",
+   "Christ in you",
+   "reprobate",
+   "assurance of faith",
+   "we are not reprobates"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -220,68 +374,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
    "A.T. Robertson",
-   "John Calvin",
+   "Marvin Vincent",
    "John Wesley"
   ],
   "range": "7-9",
   "pericope_label": "The prayer that they do no evil, and the wish for their restoration",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Robertson and JFB: the prayer is for their good even if Paul seems to fail; “perfection” as restoration."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes the better reading \"we pray\" and holds that apostolic authority was never meant for those who walk in the truth; Calvin makes the pastor’s indifference to his own reputation a rule of ministry, limits the power of church officers to the service of the truth against those who claim unbounded dominion, and reads the closing word as the sound proportion of all the members."
+    "summary": "Calvin and Gill: the pastor seeks the Church’s good, and his power is bound by the truth."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the petition a model of intercession and insists that power given for edification cannot be turned to destruction."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes reads the verse as softening the previous threat and takes the maxim about the truth as a guarantee of apostolic integrity; Ellicott finds under it the condition on which the power is held, and renders the closing word \"restoration\"; Robertson takes the maxim generally, that the truth wins in the long run."
+    "summary": "Poole and Henry: power for edification, not destruction; the gospel’s honour above his person."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke records an alternative construal in which Paul prays not to be forced to use the rod, and expounds the closing word as the setting of a dislocated limb and the ordering of a building; Wesley keeps to the plain sense and defines perfection as the faith that works by love."
+    "summary": "Wesley and Clarke: no occasion to show apostolic power; perfection as the faith that works by love, the order of the soul."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Paul softens his threat; power is given for a true and righteous judgment."
    }
   ],
   "debates": [
-   "What \"we can do nothing against the truth\" asserts: the integrity of apostolic teaching and discipline (Barnes, Clarke), the condition limiting the exercise of apostolic power (Ellicott, Gill), the bounds set to all church authority (Calvin, Henry), or a general maxim that truth prevails in the end (Robertson).",
-   "Whether the prayer asks that the Corinthians do no evil or that Paul be spared having to do them harm, an alternative Clarke reports."
+   {
+    "question": "Does the prayer refer to the Corinthians doing no evil, or to Paul?",
+    "sides": [
+     {
+      "position": "The Corinthians do no evil",
+      "holders": [
+       "Wesley",
+       "JFB",
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Perhaps Paul prays he do them no evil",
+      "holders": [
+       "Clarke (as reported)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is “your perfection”?",
+    "sides": [
+     {
+      "position": "Restoration, mending what is out of joint",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Clarke",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Sincerity and growth in grace",
+      "holders": [
+       "Henry",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin turns the verse against those who cite Christ’s \"he that heareth you heareth me\" to claim unlimited authority, answering that rulers in the Church are themselves subject to the truth.",
-   "Ellicott compares Paul’s willingness to seem a failure with the wish to be accursed for his brethren and with the Baptist’s consent to decrease."
+   {
+    "voice": "John Calvin",
+    "note": "Uses the verse against clerical claims to unbounded dominion over the truth."
+   }
   ],
   "themes": [
-   "intercession",
-   "pastoral authority",
-   "truth",
-   "restoration of the church",
-   "self-denial"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "pray that ye do no evil",
+   "not that we should appear approved",
+   "nothing against the truth",
+   "glad when we are weak",
+   "your perfection"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -299,62 +500,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "A.T. Robertson",
-   "John Calvin",
-   "John Chrysostom"
+   "Marvin Vincent"
   ],
   "range": "10",
   "pericope_label": "Written while absent, that he need not be sharp when present",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the verse as summarising Paul’s whole purpose in writing; Calvin holds that the threat is armed with God’s authority rather than personal passion, distinguishes this use of edification from the earlier one, and argues that authority turning to a hearer’s condemnation acts against its own nature."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent: the adverb for “sharply,” and love’s victory over indignation."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes treats the verse as an apology meant to forestall severe measures; Ellicott hears love winning an inner conflict and insists that even action would have aimed at restoration rather than display; Robertson glosses the rare adverb for sharpness as a cutting off."
+    "summary": "Calvin and Gill: the power is God’s and for salvation; pastors must limit its use."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: severe letters spare the need for severe action."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke renders the word as a cutting off and stresses that the power was given for edification rather than destruction."
+    "summary": "Clarke: only a threat, to bring them to reformation."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom collects the severe passages of the letter and has Paul wish the sharpness to stay in the writing and never pass into deeds, while noting that the threat is armed with the Lord’s authority and that punishing the unamended would itself be a building up."
+    "summary": "Chrysostom: sharpness in letters, not in deeds; the authority is the Lord’s."
    }
   ],
-  "debates": [
-   "Whether punishment can itself be edification: Chrysostom concludes that chastising the unrepentant is a building up, while Calvin holds that any turn toward destruction is contrary to the nature of the power given."
-  ],
+  "debates": [],
   "outliers": [
-   "Chrysostom states the apostle’s wish as a preference that his threats remain threats and never be carried out.",
-   "Calvin takes the verse as fixing the limit of pastoral power for all ministers, not only for Paul."
+   {
+    "voice": "John Gill",
+    "note": "Instances Peter’s judgment of Ananias and Sapphira and the delivering of offenders to Satan as the apostolic power."
+   }
   ],
   "themes": [
-   "pastoral discipline",
-   "edification",
-   "apostolic authority",
-   "severity and forbearance"
+   "write being absent",
+   "lest I use sharpness",
+   "edification not destruction",
+   "authority the Lord gave"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -372,64 +581,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.47
+    "checked_by": "self",
+    "expansion": 0.39
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Marvin Vincent",
    "John Wesley"
   ],
   "range": "11",
   "pericope_label": "Finally, brethren, farewell: the closing exhortations",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent and JFB: “rejoice” as the greeting, “be perfect” as restoration, the echo of comfort in the letter."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the farewell as a call to spiritual joy in Christ; Calvin distinguishes unity of sentiment from union of hearts, warns that where strife reigns the devil reigns, and observes that Paul softens the ending so as not to leave the church exasperated."
+    "summary": "Calvin and Gill: reproofs seasoned with honey; joy in Christ; unity in doctrine and affection."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry urges one mind where it can be had and peace where it cannot, so that difference of judgment need not alienate affection, and rests the exhortation on the promise that the God of love and peace dwells with the peaceable."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes and Ellicott both explain the greeting as the ordinary word for rejoicing, Ellicott making consolation the keynote of the epistle and referring the call to unity back to the Corinthian schisms, while Barnes uses \"be perfect\" to challenge the doctrine of sinless perfection to produce a single instance."
+    "summary": "Poole and Henry: perfection as the body’s union; peace where differences of opinion remain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke gives the English word its etymology, reads \"be perfect\" as getting back into joint, and takes the next command as admonition received in order that comfort may follow; Wesley reads the same word as aspiring to the highest degree of holiness."
+    "summary": "Wesley and Clarke: aspire to the highest holiness; get back into joint; be of one creed."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Paul’s part done, the Corinthians’ part awaited; agreement in doctrine and in peace."
    }
   ],
   "debates": [
-   "What \"be perfect\" requires: restoration of a dislocated body to order (Clarke, Ellicott, Barnes) or the pursuit of the highest holiness (Wesley) — with Barnes in the same chapter demanding that any claim of sinless perfection produce one example, and Wesley making no answer.",
-   "Whether the following command means to be comforted, to comfort one another, or to receive admonition, where Barnes, Ellicott and Clarke each take a different option."
+   {
+    "question": "What does “be perfect” mean?",
+    "sides": [
+     {
+      "position": "Be knit together; restoration of the body",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Clarke",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Aspire to the highest holiness",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A command that does not prove anyone has obeyed it",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes and Clarke independently close their comment on the farewell with the same remark about the dying words of Cyrus.",
-   "Clarke concludes that where neither peace nor love is present God is absent and the assembly consists of the congregation and the devil."
+   {
+    "voice": "Albert Barnes",
+    "note": "Says that no one but Christ has been shown to be sinlessly perfect."
+   }
   ],
   "themes": [
-   "unity",
-   "peace",
-   "christian perfection",
-   "consolation",
-   "farewell"
+   "farewell and rejoice",
+   "be perfect",
+   "be comforted",
+   "of one mind",
+   "God of love and peace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -447,53 +693,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
+   "John Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "John Gill",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Marvin Vincent"
   ],
   "range": "12-13",
   "pericope_label": "The holy kiss and the greeting of the saints",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill grounds the mutual greeting in what all the saints share: the same favour, the same redeeming blood and the same sanctifying grace."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Ellicott reads the command as directing a single act at the close of the reading and traces the kiss through the Eastern and Western liturgies to its suppression and replacement by a kissing tablet; Robertson gives the same history from the synagogue practice forward, noting its survival in the Coptic and Russian churches and its abandonment under pagan slander; Barnes places the writing of the letter in Macedonia."
+    "summary": "Ellicott, Vincent and Robertson give the history of the kiss and its dropping in the liturgies."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill grounds the saints’ salutation in the same redemption and sanctification."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the kiss as a custom to be used chastely, not a binding precept."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke takes the kiss as practical counsel toward a good understanding and observes that in the primitive church a saint and a Christian were one and the same."
+    "summary": "Clarke applies it to any friendly act that creates understanding."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the kiss as fuel for love, a holy greeting unlike Judas’s kiss."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the holy kiss a binding precept?",
+    "sides": [
+     {
+      "position": "A custom of the time, to be used holily where used",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "An act for the reading of the letter, later a liturgical rubric",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Ellicott and Robertson independently trace the same later history of the kiss, including its replacement by a tablet passed from hand to hand, Robertson dating the English innovation to the middle of the thirteenth century.",
-   "Ellicott draws from the greeting Paul’s habit of telling one church that he was writing to another."
+   {
+    "voice": "A.T. Robertson",
+    "note": "Remarks on the pax-board kissing tablet and the germ theory of disease."
+   }
   ],
   "themes": [
-   "christian fellowship",
-   "liturgical practice",
-   "greeting",
-   "sainthood"
+   "holy kiss",
+   "all the saints salute you",
+   "Macedonia",
+   "custom and liturgy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -511,75 +791,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.47
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Albert Barnes",
+   "John Calvin",
+   "John Chrysostom",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "range": "14",
   "pericope_label": "The apostolic benediction",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson, Vincent and JFB: the fullest benediction, the inverted order, and the Trinity in unity."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin answers the objection that the love of God should have preceded the grace of Christ by distinguishing what is true when we look at God from what is true when we look at ourselves; Gill takes the grace of Christ either for his eternal love or for the fulness lodged in him as Mediator."
+    "summary": "Calvin and Gill: grace as the whole benefit of redemption, love as its source, communion as the Spirit’s work."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the verse as an acknowledgment of three distinct persons in one God and as the proper dismissal of a worshipping assembly."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott traces the benediction into the Eastern liturgies and the English Prayer Book and explains the inverted order of the divine names by the sequence of Paul’s thought; Barnes argues from the prayer that worship may be offered to the Son and the Spirit, that the divine nature admits a real distinction, and that the Spirit is a person rather than an attribute; Robertson calls it the fullest of the benedictions and reports that the letter achieved its purpose."
+    "summary": "Poole and Henry: an eminent proof of the Trinity and a pattern for worship."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke expounds each divine title, then turns the word for fellowship into an argument that a believer may be as sure of his acceptance as of his own existence, and calls any teaching that allows endless doubt a spurious gospel; Wesley glosses the three clauses and rebukes those who leave before the blessing is finished."
+    "summary": "Wesley and Clarke: the benediction as a solemn blessing, and the believer’s assurance of the Spirit’s fellowship."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem cites the benediction at the close of a catalogue of texts marshalled to prove that the Holy Spirit subsists, lives, speaks and foretells."
+    "summary": "Chrysostom: the benediction shows the Spirit to be of one substance with Father and Son."
    }
   ],
   "debates": [
-   "Why the Son is named before the Father, where Ellicott finds the order settled by the sequence of thought and Calvin by the difference between viewing salvation from God’s side and from ours.",
-   "How far assurance extends, Clarke holding that a believer may know his acceptance as certainly as his own existence and condemning any doctrine that leaves it uncertain."
+   {
+    "question": "Why does the benediction begin with the grace of Christ?",
+    "sides": [
+     {
+      "position": "Through Christ’s grace we first come to the Father’s love",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The sequence of thought in the letter, with no inequality among the Persons",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott dismisses the subscription naming Philippi as the addition of an unknown transcriber, while allowing that it is probably a fair inference.",
-   "Wesley turns the benediction into a rebuke of congregations that disperse before it is pronounced."
+   {
+    "voice": "Adam Clarke",
+    "note": "Argues from the Spirit’s fellowship that a Christian may know his acceptance as surely as his own existence."
+   }
   ],
   "themes": [
-   "the Trinity",
-   "grace",
-   "assurance",
-   "benediction",
-   "public worship"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "apostolic benediction",
+   "grace of the Lord Jesus",
+   "love of God",
+   "communion of the Holy Spirit",
+   "the Trinity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -596,8 +894,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  }
