@@ -2,6 +2,7 @@
 //   node scripts/diagrams/render-check.mjs                 every diagram: fail on "undefined" or "NaN" in the output
 //   node scripts/diagrams/render-check.mjs ID [ID...]      only these
 //   node scripts/diagrams/render-check.mjs --shots ID      also write PNGs (light, dark, phone 390 px) with headless Edge
+//   ... --slug ARTICLE                                     draw as that article shows it (a book's own group, its band)
 // Output goes to %TEMP%/kbs-diagrams/. Look at the PNGs before pushing.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,6 +17,7 @@ fs.mkdirSync(OUT, { recursive: true });
 
 const args = process.argv.slice(2);
 const shots = args.includes('--shots');
+const si = args.indexOf('--slug'), slug = si >= 0 ? args.splice(si, 2)[1] : '';   // draw as on this article (e.g. a book's own group)
 let ids = args.filter(a => !a.startsWith('--'));
 if (!ids.length) ids = fs.readdirSync(DIR).filter(f => f.endsWith('.json') && f !== 'index.json').map(f => f.slice(0, -5));
 
@@ -30,13 +32,13 @@ const EDGE = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C
 let bad = 0;
 for (const id of ids) {
   const d = JSON.parse(fs.readFileSync(path.join(DIR, id + '.json'), 'utf8'));
-  const html = figure(d, true, '');
+  const html = figure(d, true, slug);
   const ok = html && !/undefined|NaN/.test(html);
   if (!ok) bad++;
   console.log((ok ? 'ok   ' : 'BAD  ') + id + '  ' + html.length + ' chars');
   if (!shots) continue;
   for (const [name, theme, w] of [['light', 'light', 1300], ['dark', 'dark', 1300], ['phone', 'light', 390]]) {
-    const page = path.join(OUT, `${id}-${name}.html`);
+    const page = path.join(OUT, `${id}${slug ? '-' + slug : ''}-${name}.html`);
     fs.writeFileSync(page, `<!doctype html><html data-theme="${theme}"><meta name=viewport content="width=device-width">` +
       `<link rel=stylesheet href="${css}"><body style="margin:8px;${theme === 'dark' ? 'background:#1b1b1b;color:#ddd' : ''}">${html}</body></html>`);
     if (!EDGE) { console.log('  no Edge found; HTML only'); continue; }

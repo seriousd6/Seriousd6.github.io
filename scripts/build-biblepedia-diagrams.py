@@ -3761,147 +3761,6 @@ prophets_empires = {
 for _r in prophets_empires["rows"]:
     for _m in _r.get("marks", []): _m["a"] = _m["a"] if has(_m["a"]) else None
 
-# ── 58. The shape of every book: one structure band a book ────────────────────────────────────
-# Each band is one book's verses across the full width (every book the same width, so shapes compare, not lengths).
-# Parts: the site's book-introduction outline (data/books/introductions), drawn dashed: an interpretation, ours.
-# Marks: the book's own repeated words or headings, at verses checked here against the BSB text; the build fails
-# if a phrase is missing from a verse. A set picks some uses of a word only where its label says so.
-BAND_MARKS = {   # book file: [(label, phrases, refs)], at most two sets a book
-    "genesis": [("Headings: \"This is the account of ...\" (5:1: \"This is the book of the generations of Adam\")",
-                 ["This is the account of", "the generations of"], "2:4 5:1 6:9 10:1 11:10 11:27 25:12 25:19 36:1 36:9 37:2")],
-    "exodus": [("Israel reaches Sinai (19:1); the glory of the LORD fills the tabernacle (40:34)", ["In the third month", "glory of the LORD filled"], "19:1 40:34")],
-    "leviticus": [("\"Be holy, because I am holy\" and its echoes", ["be holy"], "11:44 19:2 20:7 20:26")],
-    "numbers": [("The two counts of all Israel: \"Take a census\"", ["Take a census"], "1:2 26:2")],
-    "deuteronomy": [("Its own headings: \"These are the words\", \"This is the law\", \"These are the words of the covenant\", \"This is the blessing\"",
-                     ["These are the words", "This is the law", "This is the blessing"], "1:1 4:44 29:1 33:1")],
-    "joshua": [("\"The land had rest from war\"", ["the land had rest"], "11:23 14:15")],
-    "judges": [("\"The Israelites did evil in the sight of the LORD\"", ["did evil in the sight of the LORD"], "2:11 3:7 3:12 4:1 6:1 10:6 13:1"),
-               ("\"In those days there was no king in Israel\"", ["no king in Israel"], "17:6 18:1 19:1 21:25")],
-    "ruth": [("\"kinsman-redeemer\"", ["kinsman-redeemer"], "2:20 3:9 3:12 4:1 4:3 4:6 4:8 4:14")],
-    "1samuel": [("\"The LORD was with\" Samuel (3:19), then David (18:12-28)", ["the LORD was with"], "3:19 18:12 18:14 18:28")],
-    "2samuel": [("David \"inquired of the LORD\"", ["inquired of the LORD"], "2:1 5:19 5:23")],
-    "1kings": [("\"did what was right in the eyes of the LORD\"", ["did what was right in the eyes"], "15:11 22:43"),
-               ("\"did evil in the sight of the LORD\"", ["did evil in the sight of the LORD"], "11:6 14:22 15:26 15:34 16:25 16:30 22:52")],
-    "2kings": [("\"did what was right in the eyes of the LORD\"", ["did what was right in the eyes"], "12:2 14:3 15:3 15:34 18:3 22:2"),
-               ("\"did evil in the sight of the LORD\"", ["did evil in the sight of the LORD"],
-                "3:2 8:18 8:27 13:2 13:11 14:24 15:9 15:18 15:24 15:28 17:2 21:2 21:20 23:32 23:37 24:9 24:19")],
-    "1chronicles": [("Saul dies and the story of David begins", ["Saul died"], "10:6")],
-    "2chronicles": [("\"did what was right in the eyes of the LORD\"", ["did what was right in the eyes"], "20:32 24:2 25:2 26:4 27:2 29:2 34:2"),
-                    ("\"did evil in the sight of the LORD\"", ["did evil in the sight of the LORD"], "21:6 22:4 33:2 33:22 36:5 36:9 36:12")],
-    "ezra": [("\"The hand of the LORD his God was upon him\" and its echoes", ["hand of"], "7:6 7:9 7:28 8:18 8:22 8:31")],
-    "nehemiah": [("\"Remember me\"", ["Remember me"], "5:19 13:14 13:22 13:31")],
-    "esther": [("\"banquet\"", ["banquet"], "1:9 2:18 5:4 5:5 5:8 5:12 5:14 6:14 7:8")],
-    "job": [("Each speaker's turn begins (\"Then Eliphaz the Temanite replied\", and so on)",
-             ["Job opened his mouth", "Then Eliphaz", "Then Bildad", "Then Zophar", "Then Job", "Job continued", "Elihu", "answered Job out of the whirlwind"],
-             "3:1 4:1 6:1 8:1 9:1 11:1 12:1 15:1 16:1 18:1 19:1 20:1 21:1 22:1 23:1 25:1 26:1 27:1 29:1 32:6 34:1 35:1 36:1 38:1 40:3 40:6 42:1")],
-    "psalms": [("The blessings of God that close Books 1 to 4: \"Blessed be the LORD\"", ["Blessed be the LORD"], "41:13 72:18 89:52 106:48")],
-    "proverbs": [("Its own headings: \"The proverbs of Solomon\", \"the words of the wise\", \"The words of Agur\", \"The words of King Lemuel\"",
-                  ["The proverbs of Solomon", "the words of the wise", "sayings of the wise", "additional proverbs of Solomon", "The words of Agur", "The words of King Lemuel"],
-                  "1:1 10:1 22:17 24:23 25:1 30:1 31:1")],
-    "ecclesiastes": [("\"Futility of futilities\", at the start and the end", ["Futility of futilities"], "1:2 12:8")],
-    "songofsolomon": [("\"Do not arouse or awaken love until the time is right\"", ["Do not arouse or awaken love"], "2:7 3:5 8:4")],
-    "isaiah": [("\"Comfort, comfort My people\" (40:1); \"There is no peace ... for the wicked\" (48:22, 57:21)", ["Comfort, comfort", "for the wicked"], "40:1 48:22 57:21")],
-    "jeremiah": [("Headings: \"The word that came to Jeremiah from the LORD\"", ["came to Jeremiah"], "7:1 11:1 14:1 18:1 21:1 25:1 30:1 32:1 34:1 35:1 40:1 44:1 46:1 47:1 49:34")],
-    "lamentations": [("\"How ...\": the word that opens poems 1, 2 and 4, and the book's Hebrew name", ["How"], "1:1 2:1 4:1")],
-    "ezekiel": [("Dated headings: \"In the ... year\"", ["year"], "1:1 8:1 20:1 24:1 26:1 29:1 29:17 30:20 31:1 32:1 32:17 33:21 40:1")],
-    "daniel": [("Aramaic from 2:4 (\"answered the king in Aramaic\") to 7:28 (\"Thus ends the matter\")", ["in Aramaic", "Thus ends the matter"], "2:4 7:28")],
-    "hosea": [("\"Hear the word of the LORD\": from Hosea's marriage to his oracles", ["Hear the word of the LORD"], "4:1")],
-    "joel": [("\"the Day of the LORD\"", ["Day of the LORD"], "1:15 2:1 2:11 2:31 3:14")],
-    "amos": [("\"For three transgressions ..., even four\"", ["For three transgressions"], "1:3 1:6 1:9 1:11 1:13 2:1 2:4 2:6"),
-             ("The visions: \"This is what the Lord GOD showed me\" (9:1: \"I saw the Lord\")", ["showed me", "I saw the Lord"], "7:1 7:4 7:7 8:1 9:1")],
-    "obadiah": [("\"the Day of the LORD\"", ["Day of the LORD"], "1:15")],
-    "jonah": [("\"The word of the LORD came to Jonah\", twice", ["the word of the LORD came to Jonah"], "1:1 3:1")],
-    "micah": [("\"Hear\" opens each of three parts", ["Hear"], "1:2 3:1 6:1")],
-    "nahum": [("\"This is the burden against Nineveh\"", ["burden"], "1:1")],
-    "habakkuk": [("\"How long, O LORD\" (1:2); \"Then the LORD answered me\" (2:2); \"A prayer of Habakkuk\" (3:1)", ["How long", "answered", "A prayer of Habakkuk"], "1:2 2:2 3:1")],
-    "zephaniah": [("\"the Day of the LORD\"", ["Day of the LORD"], "1:7 1:8 1:14 1:18 2:2 2:3")],
-    "haggai": [("Four dated messages: \"the word of the LORD came\"", ["the word of the LORD came"], "1:1 2:1 2:10 2:20")],
-    "zechariah": [("Dated headings: \"the word of the LORD came\"", ["the word of the LORD came"], "1:1 1:7 7:1"),
-                  ("\"This is the burden of the word of the LORD\"", ["This is the burden"], "9:1 12:1")],
-    "malachi": [("\"But you ask\": the people's questions, each answered", ["you ask"], "1:2 1:6 1:7 2:14 2:17 3:7 3:8 3:13")],
-    "matthew": [("\"From that time on Jesus began\"", ["From that time on Jesus began"], "4:17 16:21"),
-                ("\"When Jesus had finished\" closes each of five discourses", ["Jesus had finished"], "7:28 11:1 13:53 19:1 26:1")],
-    "mark": [("Jesus foretells his death three times", ["Son of Man"], "8:31 9:31 10:33")],
-    "luke": [("On the way to Jerusalem", ["Jerusalem"], "9:51 13:22 17:11 19:28")],
-    "john": [("Three Passovers", ["Passover"], "2:13 6:4 11:55"), ("\"I am the ...\": seven sayings", ["I am the"], "6:35 8:12 10:7 10:11 11:25 14:6 15:1")],
-    "acts": [("The word spreads and the church grows", ["spread", "grew"], "6:7 9:31 12:24 16:5 19:20")],
-    "romans": [("\"Therefore\" at three turns", ["Therefore"], "5:1 8:1 12:1")],
-    "1corinthians": [("\"Now about\": answers to the Corinthians' letter", ["Now about", "Now for the matters"], "7:1 7:25 8:1 12:1 16:1 16:12")],
-    "2corinthians": [("\"boast\"", ["boast"], "1:12 1:14 7:14 8:24 9:2 9:3 10:8 10:13 10:15 10:16 10:17 11:10 11:12 11:16 11:17 11:18 11:21 11:30 12:1 12:5 12:6 12:9")],
-    "galatians": [("No thanksgiving: \"I am amazed\" (1:6); \"O foolish Galatians\" (3:1)", ["I am amazed", "O foolish Galatians"], "1:6 3:1")],
-    "ephesians": [("\"I urge you\": from what God has done to how to live", ["I urge you"], "4:1")],
-    "philippians": [("\"Finally\", twice", ["Finally"], "3:1 4:8")],
-    "colossians": [("\"Therefore\" at two turns", ["Therefore"], "2:6 3:1")],
-    "1thessalonians": [("\"Now about\" and \"we do not want you to be uninformed\"", ["Now about", "uninformed"], "4:9 4:13 5:1")],
-    "2thessalonians": [("\"Now concerning\" (2:1); \"Finally\" (3:1)", ["Now concerning", "Finally"], "2:1 3:1")],
-    "1timothy": [("\"This is a trustworthy saying\"", ["This is a trustworthy saying"], "1:15 3:1 4:9")],
-    "2timothy": [("\"This is a trustworthy saying\"", ["This is a trustworthy saying"], "2:11")],
-    "titus": [("\"This saying is trustworthy\"", ["This saying is trustworthy"], "3:8")],
-    "hebrews": [("\"better\"", ["better"], "6:9 7:19 7:22 8:6 9:23 10:34 11:4 11:16 11:35 11:40 12:24")],
-    "james": [("\"My brothers\": James marks a new turn with it (\"Brothers\" at 4:11 and 5:7)", ["brothers"], "1:2 2:1 2:14 3:1 4:11 5:7 5:12 5:19")],
-    "1peter": [("\"Beloved\"", ["Beloved"], "2:11 4:12")],
-    "2peter": [("\"remind\"", ["remind"], "1:12 3:1")],
-    "1john": [("\"This is the message\"", ["This is the message"], "1:5 3:11")],
-    "jude": [("\"beloved\"", ["beloved"], "1:3 1:17 1:20")],
-    "revelation": [("\"in the Spirit\"", ["in the Spirit"], "1:10 4:2 17:3 21:10")],
-}
-def _bn(t): return t.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"').lower()
-def _band(b):
-    f = _bsb_file(b["n"])
-    ch = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", f + ".json"), encoding="utf8"))["chapters"]
-    order = [(int(c), int(v)) for c in sorted(ch, key=int) for v in sorted(ch[c], key=int)]
-    pos = {cv: i for i, cv in enumerate(order)}
-    nch = len(ch)
-    def at(c, v, end=False):   # verse index; a chapter alone means its first (or last) verse
-        if v is None: v = max(int(x) for x in ch[str(c)]) if end else min(int(x) for x in ch[str(c)])
-        return pos[(c, v)]
-    def rng(s):                # "3-16", "1:1-2:27", "7-9:10", "5", "1:1-14", "22:17-24"; one-chapter books count verses
-        s = s.replace("\u2013", "-").replace(" ", "")
-        a, _, z = s.partition("-"); z = z or a
-        def cv(x):
-            if ":" in x: c, v = x.split(":"); return int(c), int(v)
-            return (1, int(x)) if nch == 1 else (int(x), None)
-        c1, v1 = cv(a)
-        zc, zv = cv(z)
-        ends = {at(zc, zv, end=True)} if str(zc) in ch else set()   # z as a chapter (or chapter:verse)
-        if ":" in a and ":" not in z and nch > 1 and (c1, int(z)) in pos:
-            ends.add(pos[(c1, int(z))])                 # "1:1-14": z may be a verse of the same chapter
-        return at(c1, v1), ends
-    intro = json.load(open(os.path.join(ROOT, "data", "books", "introductions", f + ".json"), encoding="utf8"))
-    spans = [(p, *rng(p["chapters"])) for p in intro["outline"]]
-    assert spans[0][1] == 0, f"{f}: outline does not start at 1:1"
-    parts = []
-    for k, (p, s, ends) in enumerate(spans):        # a part runs to the verse before the next part begins
-        e = spans[k + 1][1] - 1 if k + 1 < len(spans) else len(order) - 1
-        assert e in ends, f"{f}: outline part {p['chapters']} does not end where the next begins"
-        parts.append({"label": p["label"], "r": p["chapters"].replace("-", "\u2013"), "f": s, "t": e})
-    marks = []
-    for label, phrases, refs in BAND_MARKS.get(f, []):
-        pts = []
-        for r in refs.split():
-            c, v = map(int, r.split(":"))
-            text = _bn(ch[str(c)][str(v)])
-            assert any(_bn(p) in text for p in phrases), f"{f} {r}: none of {phrases} in the BSB"
-            pts.append({"ref": b["n"] + " " + r, "i": pos[(c, v)]})
-        marks.append({"label": label, "at": pts})
-    assert len(marks) <= 2, f
-    return {"n": b["n"], "s": b["s"], "a": b["a"], "k": b["k"], "v": len(order),
-            "ch": [len(ch[c]) for c in sorted(ch, key=int)], "parts": parts, "marks": marks}
-_BAND_KEY = ("The shaded parts, with dashed edges, are this site's outline of the book, from its book introduction: one reading among "
-             "others. The diamonds and circles are the book's own repeated words or headings, at verses checked in the Berean Standard Bible; "
-             "tap one to read the verse.")
-_BAND_NOTE = ("Each book is drawn the same width, so the bands compare shapes, not lengths; the thin ticks under a band are its chapters "
-              "(verses, for the five one-chapter books). " + _BAND_KEY)
-_BAND_ONE = "The book from its first verse to its last; the thin ticks under the band are its chapters (its verses, if it has one chapter). " + _BAND_KEY
-book_bands_ot = {"id": "book-bands-ot", "kind": "bands", "title": "The shape of every Old Testament book",
-                 "caption": "The 39 books of the Old Testament, one band each, in the order of most English Bibles. " + _BAND_NOTE,
-                 "caption_one": _BAND_ONE, "kinds": shelf["kinds"], "rows": [_band(b) for b in SHELF_OT],
-                 "articles": ["old-testament"] + sorted({b["a"] for b in SHELF_OT}), "first_on": []}
-book_bands_nt = {"id": "book-bands-nt", "kind": "bands", "title": "The shape of every New Testament book",
-                 "caption": "The 27 books of the New Testament, one band each, in the order of most English Bibles. " + _BAND_NOTE,
-                 "caption_one": _BAND_ONE, "kinds": shelf["kinds"], "rows": [_band(b) for b in SHELF_NT],
-                 "articles": ["new-testament"] + sorted({b["a"] for b in SHELF_NT}), "first_on": []}
-
 # ── 59. Book zooms: the shape a writer gave his book, drawn from its own words ──────────────────
 # One file a book in scripts/diagrams/zooms/ (BLURB and ZOOM = zoom(...)); the checks and the layout rules are in
 # scripts/diagrams/zoomlib.py, and scripts/diagrams/zoom-check.py checks a book alone. Loaded here in Bible order.
@@ -3913,13 +3772,61 @@ ZOOMS, ZOOM_BLURB = [], {}
 for _f in zoomlib.files():
     _d, ZOOM_BLURB["zoom-" + _f] = zoomlib.load(_f)
     ZOOMS.append(_d)
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt) + tuple(ZOOMS)
+
+# ── 60. Every book by its shape: the zooms' rows as one line a book, books built alike side by side ───
+# David chose this 2026-12-22 (option C of the book-line mockups) in place of the outline bands. Each line is built
+# from the book's zoom (scripts/diagrams/zooms/), so nothing is typed twice: its parts are the zoom's rows, its dots the
+# zoom's accents. The groups below are this site's sorting of the books by the kind of shape their zooms show.
+SHAPE_GROUPS = [
+    ("A heading or marker the book repeats", "Each section opens or closes with words the book repeats: a heading, a formula, a feast.",
+     ["genesis", "leviticus", "deuteronomy", "psalms", "proverbs", "matthew", "john"]),
+    ("Journeys, stage by stage", "The parts are stages of a road: out, through, in, onward.",
+     ["exodus", "numbers", "joshua", "ezra", "mark", "luke", "acts"]),
+    ("Judge after judge, king after king", "The story moves leader by leader, each told in much the same frame.",
+     ["judges", "1kings", "2kings", "1chronicles", "2chronicles"]),
+    ("A story in scenes", "One story, told scene by scene.",
+     ["ruth", "1samuel", "2samuel", "nehemiah", "esther", "jonah"]),
+    ("Poems built on a pattern", "Rounds of speeches, refrains, alphabets.",
+     ["job", "ecclesiastes", "songofsolomon", "lamentations"]),
+    ("Oracles, woes and calls to hear", "Burdens, woes and calls to hear mark the turns.",
+     ["isaiah", "hosea", "joel", "amos", "obadiah", "micah", "nahum", "habakkuk", "zephaniah", "malachi"]),
+    ("Dated words and visions", "Dates, or visions counted off, set the order.",
+     ["jeremiah", "ezekiel", "daniel", "haggai", "zechariah", "revelation"]),
+    ("Letters", "A greeting, the body and a closing, with each letter's own turns between.",
+     ["romans", "1corinthians", "2corinthians", "galatians", "ephesians", "philippians", "colossians", "1thessalonians",
+      "2thessalonians", "1timothy", "2timothy", "titus", "philemon", "hebrews", "james", "1peter", "2peter", "1john",
+      "2john", "3john", "jude"]),
+]
+_ZBY = {d["id"][5:]: d for d in ZOOMS}
+assert sorted(f for _, _, fs in SHAPE_GROUPS for f in fs) == sorted(_ZBY), "every book with a zoom in exactly one shape group"
+def _span(r):   # a row's range, from its first block's start to its last block's end
+    first, last = r["blocks"][0]["r"], r["blocks"][-1]["r"]
+    end = last.split("\u2013")[-1]
+    if ":" not in end: end = last.split(":")[0] + ":" + end
+    return first.split("\u2013")[0] + "\u2013" + end
+def _shape_line(f):
+    d = _ZBY[f]
+    return {"n": "Psalms" if d["book"] == "Psalm" else d["book"], "a": d["a"], "k": d["k"], "v": d["v"], "ch": d["ch"], "z": d["id"],
+            "parts": [{"label": r["label"], "short": r["short"], "r": _span(r), "f": r["blocks"][0]["f"], "t": r["blocks"][-1]["t"]} for r in d["rows"]],
+            "dots": [{"label": bl["label"], "ref": bl["ref"], "i": (bl["f"] + bl["t"]) / 2}
+                     for r in d["rows"] for bl in r["blocks"] if bl.get("tone") == "accent"]}
+book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by its shape",
+               "caption": "All 66 books, one line each, set beside the books built the same way. Each line is the book's own shape from "
+                          "its zoom: the parts are the zoom's rows, named in the zoom's words where the name fits, and a dot marks a turning "
+                          "point the zoom marks (tap it to read the verse). Every line is the same width, so the lines compare shapes, not "
+                          "lengths. Tap a book's name for its article and \"zoom\" for its zoom. The groups are this site's sorting of the "
+                          "books by the shape their zooms show; some books could sit in two.",
+               "caption_one": "The books whose zooms show the same kind of shape as this one, one line a book. The parts are each zoom's rows; "
+                              "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
+               "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
+               "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes) + tuple(ZOOMS)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
 def _items(d):   # every linked person, event or part in a diagram
-    if d["kind"] == "bands":
-        return d["rows"]
+    if d["kind"] == "shapes":
+        return [r for g in d["groups"] for r in g["rows"]]
     if d["kind"] == "zoom":
         return [{"a": d["a"]}]
     if d["kind"] == "shelf":
@@ -3968,7 +3875,7 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "bands": "One band a book", "zoom": "A book's own shape"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
@@ -3983,7 +3890,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes"]),
     ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
@@ -3999,7 +3906,7 @@ for _sec, _per, _ids in PERIODS:
 PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
 # The browse page's type filter: each renderer kind falls in one of five families.
 FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
-          "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "bands": "plan", "zoom": "plan",
+          "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan",
           "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
           "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
@@ -4019,8 +3926,7 @@ BOOKS_EXTRA = {"kings-and-prophets": ["1 Kings", "2 Kings", "2 Chronicles"]}   #
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
-    "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
-    "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
+    "book-shapes": "All 66 books, one line each, grouped with the books built the same way: each line is the book's zoom in small.",
     "prophets-and-empires": "The prophets and the kings of Israel and Judah beside the kings of Assyria, Babylon and Egypt, 800 to 560 BC, to scale.",
     "word-love": "Every verse that holds chesed, ahab, agape or agapao, marked along the 66 books laid end to end.",
     "word-grace-and-faith": "Every verse that holds the Hebrew and Greek words for grace and faith, marked along the whole Bible.",

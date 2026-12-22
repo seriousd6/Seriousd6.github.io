@@ -74,7 +74,7 @@ the common ones (`id`, `kind`, `title`, `caption`, `refs`, `links`, `articles`, 
 | parallel | two lists read side by side | `genealogy-of-jesus` | `top`, `segments`, `cols` |
 | venn | shared and unique material | `synoptic-gospels-shared` | `sets`, `regions` |
 | barcode | where a Hebrew or Greek word falls, one mark a verse | `word-love` | `barcode()` in the build script reads `data/strongs/refs`: `axis`, `total`, `rows` |
-| bands | one structure band a book, every book the same width; on a book's own article only its band | `book-bands-ot`, `book-bands-nt` | `_band()` reads the site's book-introduction outlines and `BAND_MARKS` (phrases checked in the BSB at build): `rows` with `parts`, `marks`, `ch`; `caption_one` |
+| shapes | every book as one line from its zoom (parts = the zoom's rows, dots = its accents), grouped by kind of shape; on a book's own article only its group, the book marked | `book-shapes` | section 60 builds it from `ZOOMS` and `SHAPE_GROUPS` (every zoomed book in exactly one group, checked at build): `groups` of `rows` with `parts`, `dots`, `z`; `caption_one`. Replaced the outline bands (`book-bands-ot`/`-nt`), 2026-12-22 |
 | zoom | one book's own shape, row by row: blocks to scale within a row (widened only to fit a name), brackets over repeats, dashed blocks for stories, a whole-book strip at the foot | `zoom-amos` | one file a book in `scripts/diagrams/zooms/` (see "Book zooms" below); `zoom()` in `scripts/diagrams/zoomlib.py`: each block runs to the verse before the next; every phrase checked in the BSB and the whole book covered (unless `cover=False`): `rows` with `blocks`, `brackets`, optional `see` (a tappable line to another passage, its phrase checked there), `bare` rows (no ranges), `a`, `k`; `check=` names the version phrases are checked in (MSB for psalm titles), `whole=True` shows whole-chapter ranges; every "quote" (ref) in a row quote is checked in its verse; `k` and `a` must be the bookshelf's for that book |
 | chain | a sequence of cards | `covenants`, `apol-case-at-a-glance` | `cards`; `variant: "steps"` for numbered cards that each open an Answers page (from `ast()`) |
 | cycle | a repeating pattern | `judges` | `steps`, `bars`, `worse`, `end` |
@@ -154,8 +154,8 @@ for review. It stays out of the data, the catalog and the pages. Empty it once t
 
 ## Book zooms
 
-David, 2026-12-22: "do zooms for the rest of the books, I like these a lot" (after the first nine). Level 1 is the bands
-(`book-bands-ot`/`-nt`, one band a book); level 2 is a zoom for every book, `zoom-<file>`, in the browse page's "Book by book" period.
+David, 2026-12-22: "do zooms for the rest of the books, I like these a lot" (after the first nine). Level 1 is `book-shapes`
+(one line a book, built from the zooms, grouped by kind of shape: David chose it 2026-12-22 over the outline bands); level 2 is a zoom for every book, `zoom-<file>`, in the browse page's "Book by book" period.
 
 **Files.** One file a book: `scripts/diagrams/zooms/<file>.py`, where `<file>` is the BSB file's name (`exodus`, `1samuel`,
 `songofsolomon`, `1john`). It sets `BLURB` (the browse page's one line) and `ZOOM = zoom(file, name, article, kind, title,

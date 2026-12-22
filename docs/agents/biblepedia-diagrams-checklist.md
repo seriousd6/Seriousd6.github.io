@@ -78,6 +78,8 @@ kinds (poetry, history...) before any building.
 - [x] Contemporaries bars: `prophets-and-empires` (the prophets and kings of Israel and Judah beside Assyria, Babylon and Egypt, 800-560 BC; fills the gap before `exile`)
 - [x] Book posters and structure bands: plans shown (docs/plans/book-posters.md). David chose D bands for all 66 + C structure zoom per book
 - [x] Structure bands for all 66 (level 1): `book-bands-ot`, `book-bands-nt`; markers for 63 books in `BAND_MARKS` (none yet for Philemon, 2 John, 3 John)
+- [x] Book lines rebuilt from the zooms, grouped by shape: `book-shapes` replaces `book-bands-ot`/`-nt`. David 2026-12-22 picked option C
+  of the mockups (artifact "Book lines: three options (mockups)"): "i like c the best". Group sorting is ours; N - theology reads the group texts.
 - [x] Structure zooms per book (level 2), clearest shapes first: Amos, Judges, Lamentations, Psalms, Revelation, Matthew, Genesis, Deuteronomy, Ezekiel (all nine live 2026-12-22 as `zoom-<book>`; all nine verified by N - theology). More books can follow the same way: draft from the book's own repeated words, let the build check every phrase and quote, send to N - theology.
 - [x] Zooms for the other 57 books, all live 2026-12-22. David: "do zooms for the rest of the books, I like these a lot". One file
   a book in `scripts/diagrams/zooms/` (method: the lane guide, "Book zooms"); Sonnet helpers drafted, the lane reviewed, built, looked
@@ -94,6 +96,7 @@ kinds (poetry, history...) before any building.
 ## Parked
 
 - Book posters, one per book: sample `book-genesis` on branch `parked/book-poster` (222a2f97e, 92f0a9ef2; N - theology approved). David 2026-12-21: a per-book project for later.
+  David 2026-12-22: "i think the book zooms replace the posters. Unless there can be a version of posters that doesn't repeat what the zooms did."
 
 ## Apologetics specs (docs/agents/apologetics-visual-specs.md), 2026-12-22
 
