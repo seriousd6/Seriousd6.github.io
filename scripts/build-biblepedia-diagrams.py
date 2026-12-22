@@ -2898,14 +2898,57 @@ revelation_sevens = {
     "first_on": ["seal", "trumpet", "bowl"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens)
+# ── 49. The kingdom: already and not yet ────────────────────────────────────────────────────
+# Two ages, the second breaking in before the first ends; then what is ours now and what is to come.
+def pr(topic, a, now, then): return {"topic": topic, "a": a if has(a) else None, "now": now, "then": then}
+already = {
+    "id": "already-not-yet", "kind": "ages",
+    "title": "The kingdom: already and not yet",
+    "caption": "Scripture speaks of two ages, \"this age\" and \"the one to come\" (Matthew 12:32). The prophets looked for the age to come to replace this one "
+               "at a single stroke. The New Testament shows it arriving in two stages: it broke in when Christ came, died, rose and poured out the Spirit, "
+               "but this present age goes on until He returns. Christians now live where the two overlap, with the powers of the coming age already at work "
+               "and its fullness still ahead. Drawn as a picture, not to scale.",
+    "ages": [
+        {"label": "This present evil age", "ref": "Galatians 1:4", "from": 0, "to": 80, "cls": "old"},
+        {"label": "The age to come", "ref": "Hebrews 6:5", "from": 50, "to": 96, "promised": 6, "promised_label": "promised by the prophets (Isaiah 65:17; Joel 2:28)", "arrow": True, "cls": "new", "lx": 51},
+    ],
+    "marks": [{"at": 0, "label": "Creation and the fall", "ref": "Genesis 3"},
+              {"at": 50, "label": "Christ's first coming: cross, resurrection, Pentecost", "ref": "Acts 2:16-17"},
+              {"at": 80, "label": "Christ's return", "ref": "1 Corinthians 15:23"}],
+    "overlap": {"from": 50, "to": 80, "label": "Now: \"the fulfillment of the ages has come\" (1 Corinthians 10:11)"},
+    "pairs": [
+        pr("The kingdom", "kingdom-of-god", ["\"The kingdom of God has come upon you\"", "Matthew 12:28"], ["\"Your kingdom come\"", "Matthew 6:10"]),
+        pr("Salvation", "salvation", ["\"By grace you have been saved\"", "Ephesians 2:8"], ["\"Our salvation is nearer now than when we first believed\"", "Romans 13:11"]),
+        pr("Sons of God", "adoption", ["\"We are now children of God\"", "1 John 3:2"], ["\"We wait eagerly for our adoption as sons, the redemption of our bodies\"", "Romans 8:23"]),
+        pr("Resurrection", "resurrection", ["\"You have been raised with Christ\"", "Colossians 3:1"], ["\"Then at His coming, those who belong to Him\"", "1 Corinthians 15:23"]),
+        pr("Death", "death", ["Christ \"has abolished death\"", "2 Timothy 1:10"], ["\"The last enemy to be destroyed is death\"", "1 Corinthians 15:26"]),
+        pr("The Spirit", "holy-spirit", ["\"Sealed with the promised Holy Spirit\"", "Ephesians 1:13"], ["\"The pledge of our inheritance until the redemption\"", "Ephesians 1:14"]),
+        pr("Satan", "satan", ["\"I saw Satan fall like lightning from heaven\"", "Luke 10:18"], ["\"Thrown into the lake of fire and sulfur\"", "Revelation 20:10"]),
+        pr("The new creation", "new-creation", ["\"If anyone is in Christ, he is a new creation\"", "2 Corinthians 5:17"], ["\"He who began a good work in you will carry it on to completion\"", "Philippians 1:6"]),
+    ],
+    "views": [
+        {"title": "Why it matters",
+         "text": "The pattern explains much of the Christian life: forgiven and yet still fighting sin, sons of God and yet groaning with creation (Romans 8:22-23), "
+                 "living in a kingdom that has come and praying for it to come. It guards against two errors: expecting everything now, as if the age to come "
+                 "were already complete, and expecting nothing now, as if it had not yet begun."},
+        {"title": "Where the phrase comes from",
+         "text": "The words \"already and not yet\" are a modern summary, made common by Geerhardus Vos, Oscar Cullmann and George Eldon Ladd in the twentieth "
+                 "century. The pattern they describe is the New Testament's own, and it is held across the traditions, whatever view of the millennium is taken."},
+    ],
+    "refs": ["Matthew 12:28-32", "Romans 8:18-25", "1 Corinthians 15:20-28", "Hebrews 6:4-5"],
+    "articles": ["kingdom-of-god", "eschatology", "age", "kingdom-of-heaven"],
+    "first_on": ["kingdom-of-god"],
+    "members": ["salvation", "adoption", "resurrection", "new-creation"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
@@ -2927,11 +2970,11 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared"}
 SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
             ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
-            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "millennium-views"])]
+            ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
 BLURB = {
@@ -2973,6 +3016,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "already-not-yet": "The two ages overlapping between Christ's first and second comings, and eight things that are ours now with what is still to come.",
     "revelation-seals-trumpets-bowls": "The seven seals, trumpets and bowls side by side, with the parallels between them and the two main ways of ordering them.",
     "daniel-four-kingdoms": "Nebuchadnezzar's statue, Daniel's four beasts, the ram and the goat side by side, with the two main ways the four kingdoms are named.",
     "daniel-11": "The kings of the South and the North in Daniel 11, the Ptolemies and the Seleucids, with the years each verse describes and three readings of verses 36 to 45.",
@@ -2990,6 +3034,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")
