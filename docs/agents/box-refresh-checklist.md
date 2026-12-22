@@ -4,7 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: bc14a7504 (2026-12-21; B - Mgr updates this line after each refresh).
+- Box at: e56ea7f12 (2026-12-22 03:00; B - Mgr updates this line after each refresh). Everything sent so far is on it and checked
+  by its session, except the apologist's last check of the whole first edition.
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -18,11 +19,18 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 - [x] Sidebar: edge tab only while the sidebar is closed (d909ba855).
 - [x] Lane docs asked of every session; this guide.
 
+## Done 2026-12-21/22
+
+- [x] The recorded BSB reading installed on the box (1,189 chapters); re-linked by every refresh.
+- [x] Refresh failures fixed: a killed refresh's stale lock; CRLF helper scripts; a root-owned `site.old` folder (rule in the guide).
+- [x] Step 13 apologetics: plan approved, Answers and Library lanes given to the apologist; first edition on the box (e56ea7f12).
+- [x] B - Reader finished David's 2026-12-21 list of study guides; B - Visuals the diagram queue (57); B - Biblepedia maps step 3
+  (Leaflet gone); N - theology Step 8 items 1-3.
+- [x] Lane guides: every running session asked to bring its guide up to date (2026-12-22).
+
 ## Waiting for David
 
-- [ ] Step 6b: B - Reader's six proposals (A–F) in [../plans/study-guides-teaching.md](../plans/study-guides-teaching.md).
-  The new shape is already live for John, Mark, Genesis and James.
-- [ ] The recorded BSB reading on the box: N - Bible Study sends the tar and `apply.sh`; B - Mgr reads `apply.sh` before it runs.
+- [ ] Faster refreshes (copy only changed files): offered 2026-12-21, no answer yet.
 
 ## To pass on
 
