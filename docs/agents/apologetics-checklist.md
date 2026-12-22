@@ -27,18 +27,18 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `resurrection-other-explanations` The other explanations of Easter | Deepen | x | x | x | x |   | x | (the same chart) |
 | `easter-accounts` Do the Easter accounts agree? | Deepen | x | x | x | x |   | x | The four accounts side by side (parallel) |
 | `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New | x | x | x |  |  |  | none |
-| `arianism` Arianism: "the Son is a creature" | Deepen | x | x | x | x |  |  | on the family tree |
-| `modalism` Modalism: "one person in three roles" | Deepen | x | x | x | x |  |  | on the family tree |
-| `gnosticism` Gnosticism | Deepen | x | x | x | x |  |  | on the family tree |
-| `marcionism` Marcion: the Old Testament God against Jesus | Deepen | x | x | x | x |  |  | on the family tree |
-| `pelagianism` Pelagianism: "we can obey God by the nature he gave us" | Deepen | x | x | x | x |  |  | on the family tree |
-| `judaizers` The Judaizers: the law for salvation | Deepen | x | x | x | x |  |  | on the family tree |
-| `montanism` Montanism: new prophets, new scripture | Deepen | x | x | x | x |  |  | on the family tree |
-| `universalism` Universalism: "all will be saved" | Deepen | x | x | x | x |  |  | on the family tree |
-| `latter-day-saints` The Latter-day Saints | New |  |  |  |  |  |  | Five questions (compare), first columns |
-| `jehovahs-witnesses` Jehovah's Witnesses | New |  |  |  |  |  |  | (the same) |
-| `black-hebrew-israelites` The Black Hebrew Israelites | New |  |  |  |  |  |  | Five questions (compare), a column |
-| `islam` Do Muslims and Christians worship the same God? | Deepen |  |  |  |  |  |  | Jesus in the Bible and in the Qur'an (compare) |
+| `arianism` Arianism: "the Son is a creature" | Deepen | x | x | x | x |   | x | on the family tree |
+| `modalism` Modalism: "one person in three roles" | Deepen | x | x | x | x |   | x | on the family tree |
+| `gnosticism` Gnosticism | Deepen | x | x | x | x |   | x | on the family tree |
+| `marcionism` Marcion: the Old Testament God against Jesus | Deepen | x | x | x | x |   | x | on the family tree |
+| `pelagianism` Pelagianism: "we can obey God by the nature he gave us" | Deepen | x | x | x | x |   | x | on the family tree |
+| `judaizers` The Judaizers: the law for salvation | Deepen | x | x | x | x |   | x | on the family tree |
+| `montanism` Montanism: new prophets, new scripture | Deepen | x | x | x | x |   | x | on the family tree |
+| `universalism` Universalism: "all will be saved" | Deepen | x | x | x | x |   | x | on the family tree |
+| `latter-day-saints` The Latter-day Saints | New | x | x | x |  |  |  | Five questions (compare), first columns |
+| `jehovahs-witnesses` Jehovah's Witnesses | New | x | x | x |  |  |  | (the same) |
+| `black-hebrew-israelites` The Black Hebrew Israelites | New | x | x | x |  |  |  | Five questions (compare), a column |
+| `islam` Do Muslims and Christians worship the same God? | Deepen | x | x | x |  |  |  | Jesus in the Bible and in the Qur'an (compare) |
 | `doubt` What if I'm not sure I believe any more? | Deepen | x | x | x |  |  |  | "What is making it hard to believe?" (path; a list until the kind exists) |
 | `taking-faith-apart` "I am taking my faith apart" | New | x | x | x |  |  |  | none |
 | `someone-left-the-faith` Someone I love has left the faith | New | x | x | x |  |  |  | none |
