@@ -26,7 +26,7 @@ ZOOM = zoom("exodus", "Exodus", "exodus-book-of", "law", "Exodus: the shape of t
                  ("The song", "15:1", "sang this song")],
       "brackets": [("\"let My people go\" last", 0, 0, "10:3 10:4", "Let My people go"),
                    ("\"know that I am the LORD\"", 0, 6, "10:2 14:4 14:18", "know that I am the LORD")]},
-     {"label": "To Sinai", "short": "Journey", "quote": "\"On the fifteenth day of the second month\" (16:1)", "end": "18:27",
+     {"label": "To Sinai", "short": "Desert", "quote": "\"On the fifteenth day of the second month\" (16:1)", "end": "18:27",
       "blocks": [("Marah", "15:22", "three days"), ("Manna", "16:1", "second month"), ("Rephidim", "17:1", "Rephidim"),
                  ("Jethro", "18:1", "Jethro")]},
      {"label": "At Sinai", "short": "Sinai", "quote": "\"In the third month\" (19:1)", "end": "24:18",

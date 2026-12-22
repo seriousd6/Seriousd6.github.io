@@ -21,7 +21,7 @@ ZOOM = zoom("2samuel", "2 Samuel", "samuel-books-of", "history", "2 Samuel: the 
                  ("David's prayer", "7:18", "Who am I, O Lord GOD"), ("Wars", "8:1", "Some time later"),
                  ("Kindness", "9:1", "show kindness"), ("Ammon", "10:1", "Some time later")],
       "brackets": [("\"Forever\"", 1, 2, "7:13 7:16 7:24 7:25 7:26 7:29", "forever")]},
-     {"label": "Bathsheba and Nathan", "short": "Bathsheba", "quote": "\"Bathsheba, the daughter of Eliam\" (11:3); \"You are that man!\" (12:7)", "end": "12:31",
+     {"label": "Bathsheba and Nathan", "short": "Nathan", "quote": "\"Bathsheba, the daughter of Eliam\" (11:3); \"You are that man!\" (12:7)", "end": "12:31",
       "blocks": [("Rabbah", "11:1", "besieged Rabbah"), ("Bathsheba", "11:2", "a woman bathing"), ("Uriah", "11:14", "wrote a letter to Joab"),
                  ("Nathan", "12:1", "the LORD sent Nathan", "accent"), ("The child", "12:15", "struck the child"), ("Rabbah taken", "12:26", "captured the royal fortress")],
       "brackets": [("\"The sword\"", 2, 3, "11:25 12:9 12:10", "the sword")]},

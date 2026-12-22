@@ -1633,7 +1633,7 @@ function _zoomSvg(d) {
   // the whole book: chapters, and under them each row's share
   var bx = function (i) { return X0 + PW * i / d.v; }, at = 0;
   out.push('<text class="bp-dg-zm-row" x="0" y="' + (y + 13) + '">The whole book</text>' +
-    '<text class="bp-dg-zm-quote" x="0" y="' + (y + 27) + '">' + _e(d.ch.length + ' chapters, ' + d.v + ' verses') + '</text>');
+    '<text class="bp-dg-zm-quote" x="0" y="' + (y + 27) + '">' + _e((d.ch.length > 1 ? d.ch.length + ' chapters, ' : '1 chapter, ') + d.v + ' verses') + '</text>');
   d.ch.forEach(function (c, i) {
     var x1 = bx(at), x2 = bx(at + c);
     out.push('<rect class="bp-dg-zm-ch' + (i % 2 ? ' is-odd' : '') + '" x="' + x1.toFixed(1) + '" y="' + y + '" width="' + (x2 - x1).toFixed(1) + '" height="14"/>' +

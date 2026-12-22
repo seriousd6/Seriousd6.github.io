@@ -41,7 +41,7 @@ ZOOM = zoom("joshua", "Joshua", "joshua-the-book-of", "history", "Joshua: the sh
                  ("Phinehas sent", "22:13", "Phinehas son of Eleazar"), ("Their answer", "22:21", "answered the leaders"),
                  ("Witness", "22:34", "named the altar Witness")],
       "brackets": [("\"A witness\" between the tribes", 3, 4, "22:27 22:28 22:34", "a witness")]},
-     {"label": "Two farewells", "short": "Farewells", "quote": "\"Joshua was old\" (23:1); \"Joshua assembled all the tribes\" (24:1)", "end": "24:33",
+     {"label": "Two farewells", "short": "Charge", "quote": "\"Joshua was old\" (23:1); \"Joshua assembled all the tribes\" (24:1)", "end": "24:33",
       "blocks": [("First farewell", "23:1", "Joshua was old"), ("Shechem", "24:1", "Joshua assembled all the tribes"),
                  ("Choose", "24:14", "fear the LORD and serve Him", "accent"), ("The stone", "24:25", "made a covenant"),
                  ("Joshua dies", "24:29", "Joshua son of Nun, the servant of the LORD, died")],

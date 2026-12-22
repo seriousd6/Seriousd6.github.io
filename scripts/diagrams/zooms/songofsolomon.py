@@ -2,14 +2,15 @@
 # "Book zooms". Check this book alone: python -X utf8 scripts/diagrams/zoom-check.py songofsolomon
 BLURB = "The Song of Songs' own shape: a poem of love, three times the plea not to awaken love before its time, and three times the question \"Who is this\"."
 ZOOM = zoom("songofsolomon", "Song of Songs", "solomon-song-of", "wisdom", "Song of Songs: the shape of the book",
-    "The shape of the Song of Songs, drawn from its own repeated words. It is one poem, named \"Solomon's Song of Songs\" (1:1). "
+    "The shape of the Song of Songs, drawn from its own repeated words. It is titled \"Solomon's Song of Songs\" (1:1). "
     "Three times comes the plea \"Do not arouse or awaken love until the time is right\" (2:7; 3:5; 8:4), and each is "
     "addressed to the daughters of Jerusalem, who are named in seven verses in all (first in 1:5). Three times the poem asks \"Who "
     "is this coming up from the wilderness\" (3:6; 8:5) or \"Who is this who shines like the dawn\" (6:10). The poem ends with "
     "\"Come away, my beloved\" (8:14). Boxes are to scale in verses within their row (a box too short for its name is widened), and "
     "the strip at the foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's. "
-    "Christians read the Song in different ways: as God's love for His people, as Christ and the church, or as the love of husband "
-    "and wife; the drawing shows only how the book is laid out.",
+    "Jewish readers have long taken the Song as God's love for Israel; most Christian readers since the Fathers read it as Christ "
+    "and the church, or Christ and the soul; many also read it as the love of husband and wife, which does not exclude the others. "
+    "The drawing shows only how the book is laid out.",
     [{"label": "Longing and praise", "short": "Longing", "quote": "\"Let him kiss me with the kisses of his mouth!\" (1:2)", "end": "2:7",
       "blocks": [("Title", "1:1", "Song of Songs"), ("Longing", "1:2", "kiss me"), ("Dark, yet lovely", "1:5", "dark, yet lovely"),
                  ("Praise", "1:9", "I compare you"), ("The rose", "2:1", "rose of Sharon")],

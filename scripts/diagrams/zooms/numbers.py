@@ -33,7 +33,7 @@ ZOOM = zoom("numbers", "Numbers", "numbers-book-of", "law", "Numbers: the shape 
                  ("First", "23:7", "lifted up an oracle"), ("Second", "23:18", "lifted up an oracle"), ("Third", "24:3", "lifted up an oracle"),
                  ("Fourth", "24:15", "lifted up an oracle"), ("Three more", "24:20", "lifted up an oracle")],
       "brackets": [("\"lifted up an oracle\"", 3, 7, "23:7 23:18 24:3 24:15 24:20 24:21 24:23", "lifted up an oracle")]},
-     {"label": "Numbered again", "short": "Second count", "quote": "\"601,730 in all\" (26:51)", "end": "27:23",
+     {"label": "Numbered again", "short": "Recount", "quote": "\"601,730 in all\" (26:51)", "end": "27:23",
       "blocks": [("Peor", "25:1", "Shittim"), ("The second count", "26:1", "After the plague had ended", "accent"),
                  ("Land by lot", "26:52", "The LORD said to Moses"), ("Zelophehad's daughters", "27:1", "daughters of Zelophehad", "story"),
                  ("Joshua", "27:12", "Then the LORD said to Moses")],

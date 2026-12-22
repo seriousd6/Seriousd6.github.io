@@ -6,7 +6,8 @@ ZOOM = zoom("esther", "Esther", "esther-book-of", "history", "Esther: the shape 
     "(1:3, 1:9, 2:18); she gives two more for the king and Haman (5:4-5, 7:1), and three times the king says \"Even up to half the kingdom\" to her (5:3, 5:6, 7:2). "
     "Haman's edict sends word to \"destroy, kill, and annihilate\" the Jews (3:13), and Mordecai's letter lets the Jews meet their enemies with the same words (8:11); the "
     "signet ring passes from Haman (3:10) to Mordecai (8:2). The days of Purim are named and set in chapter 9 (9:26). The words \"God\", \"LORD\" and \"pray\" do not "
-    "appear in the Berean Standard Bible's text of Esther. Boxes are to scale in verses within their row (a box too short for its name is widened), and "
+    "appear in the Berean Standard Bible's text of Esther; the Greek Esther, which Catholic and Orthodox Bibles include, "
+    "adds prayers of Mordecai and Esther that name God. Boxes are to scale in verses within their row (a box too short for its name is widened), and "
     "the strip at the foot is the whole book, to scale. Tap a box to read it. The phrases are the Berean Standard Bible's.",
     [{"label": "Feasts, and a new queen", "short": "Queen", "quote": "\"held a feast\" (1:3); \"gave a banquet\" (1:9); \"Esther's banquet\" (2:18)", "end": "2:23",
       "blocks": [("Xerxes", "1:1", "days of Xerxes"), ("Feast", "1:3", "held a feast"), ("Vashti", "1:9", "gave a banquet"), ("The search", "2:1", "remembered Vashti"),

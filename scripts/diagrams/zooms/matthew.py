@@ -9,7 +9,7 @@ ZOOM = zoom("matthew", "Matthew", "matthew-gospel-according-to", "gospel", "Matt
     "9:35, around the Sermon on the Mount and the mighty works. The darker boxes are the five teachings; the fifth is drawn as two, the woes and the end of the age. Boxes are to scale in verses "
     "within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to "
     "read it; the phrases are the Berean Standard Bible's.",
-    [{"label": "Beginnings", "short": "Beginnings", "quote": "\"This is the record of the genealogy of Jesus Christ\" (1:1)", "end": "4:16",
+    [{"label": "Beginnings", "short": "Start", "quote": "\"This is the record of the genealogy of Jesus Christ\" (1:1)", "end": "4:16",
       "blocks": [("Genealogy", "1:1", "record of the genealogy"), ("Birth", "1:18", "birth of Jesus Christ"), ("Magi", "2:1", "Magi"),
                  ("Egypt", "2:13", "flee to Egypt"), ("John", "3:1", "John the Baptist"), ("Baptism", "3:13", "to be baptized"),
                  ("Tempted", "4:1", "to be tempted"), ("Galilee", "4:12", "withdrew to Galilee")]},

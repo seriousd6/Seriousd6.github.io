@@ -175,4 +175,9 @@ def layout(d):
                 warn.append(f"{r['label']}: the see line \"{k['text']}\" is too long for one line")
         if len(r.get("see", [])) > 1:
             warn.append(f"{r['label']}: only one see line a row can be drawn")
+    for r in d["rows"]:   # the whole-book strip: each row's short name over its share, as _bdFit(r.short, w - 4, 5.6) cuts it
+        bl = r["blocks"]
+        w = PW * (bl[-1]["t"] + 1 - bl[0]["f"]) / d["v"] - 4
+        if 6 <= w // 5.6 < len(r["short"]):   # under six letters' room it is dropped, which is fine; a cut name ends in "..."
+            warn.append(f"{r['label']}: the strip name \"{r['short']}\" is cut (share {w:.0f}px holds {int(w // 5.6)} letters)")
     return warn
