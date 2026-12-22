@@ -18,7 +18,7 @@ Any session can pick this lane up from here. Kept by B - Mgr; update it with eve
 |---|---|---|
 | B - Mgr | plan file, box refreshes, coordination, refresh scripts | this file |
 | N - theology | Step 8 commentary; reads doctrine for study guides, diagrams and apologetics before they go live | [step8-gospels-acts.md](step8-gospels-acts.md), [doctrine-review.md](doctrine-review.md) |
-| N - Bible Study | search, Passage Study and the Desk, the recorded BSB reading | [search.md](search.md), [passage-study-desk.md](passage-study-desk.md), [recorded-reading.md](recorded-reading.md) |
+| N - Bible Study | search, Passage Study and the Desk (Step 4 done 2026-12-22), the recorded BSB reading | [search.md](search.md), [passage-study-desk.md](passage-study-desk.md), [recorded-reading.md](recorded-reading.md) |
 | B - Reader | Step 6b study guides | [study-guides.md](study-guides.md) |
 | B - Biblepedia | Biblepedia articles; the map engine | [biblepedia-articles.md](biblepedia-articles.md), [maps-engine.md](maps-engine.md) |
 | B - Visuals | article and Answers diagrams | [biblepedia-diagrams.md](biblepedia-diagrams.md) |
@@ -68,7 +68,8 @@ Where the time goes (measured 2026-12-22, with other sessions keeping the CPU at
 - A test (24,838 files to send, 122 MB, the rest kept) passed the final check exactly.
 - First real run, 90df2e019: 398 files sent (14 MB), 85,417 kept, final check exact, about 19 minutes in all with
   the one-reader listing (the full copy took 26 the run before).
-- Excluding the kbs-box folder from antivirus scanning would make the PC side seconds; that is David's call (security setting).
+- Second run, dfc26f70b, with the 32 readers: listing and copy 82 s (366 files sent), the whole refresh under 6
+  minutes. An antivirus exclusion for kbs-box is no longer worth asking for.
 
 Files beside the site that belong to the fast copy: `site.manifest` and `site.hashes.json`. Deleting either is safe;
 the next run then reads every file again on the box (about 20 s).

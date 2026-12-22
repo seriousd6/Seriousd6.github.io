@@ -4,8 +4,9 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: e56ea7f12 (2026-12-22 03:00; B - Mgr updates this line after each refresh). Everything sent so far is on it and checked
-  by its session, except the apologist's last check of the whole first edition.
+- Box at: dfc26f70b (2026-12-22 12:50; B - Mgr updates this line after each refresh); 85c276162 queued. Everything
+  sent so far is on it; checked by its session: Step 8 Romans and 1 Cor 1-4 (B - Reader), the diagrams to zoom-amos
+  (B - Visuals).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -42,7 +43,9 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 ## Done 2026-12-22
 
 - [x] The fast copy: refreshes send only changed files (David asked 2026-12-22; scripts/box/sitesync.py, guide section
-  "The fast copy").
+  "The fast copy"). Second run: copy step 82 s, whole refresh under 6 minutes.
+- [x] N - Bible Study finished Step 4's four improvements (Desk layouts 24363092d, whole-word tabs 85c276162).
+- [x] validate-synthesis fails mangled or unreadable ref links; 80 old ones repaired (ba54256a4, B - Reader asked).
 
 ## Passed on
 
@@ -52,4 +55,4 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
     from `topicList[].k` and one clause on the `known` line.
   - The measure: the 100-question benchmark was 97 before and after; a new 30-question apologetics test passes 30 of 30.
   - Also changed: `tools/check-pages.mjs --search` gained `--questions <file>`; with no option it uses the default file as before.
-  - Their call: keep it, redo it or revert it; the apologist will follow. The apologist now asks N - Bible Study before touching search.
+  - Their call (answered 2026-12-22: kept, and written into the search guide). The apologist will follow. The apologist now asks N - Bible Study before touching search.
