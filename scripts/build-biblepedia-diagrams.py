@@ -3640,9 +3640,12 @@ BLURB = {
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 assert sorted(k for k in BLURB if k not in HELD) == sorted(_byid), "every diagram needs a browse blurb"
+# The browse page shows a thumbnail when both pictures exist (node scripts/diagrams/thumbs.mjs makes them).
+def _thumb(i): return all(os.path.exists(f"{OUT}/thumbs/{i}{s}.webp") for s in ("", "-dark"))
 catalog = [{"section": sec, "period": PERIOD_OF[i], "id": i, "title": _byid[i]["title"], "kind": KIND_BY_ID.get(i) or KIND_LABEL[_byid[i]["kind"]],
             "family": FAMILY[_byid[i]["kind"]], "books": _books(_byid[i]),
             **({"answers": [[a, ANSWER_TITLE[a]] for a in _byid[i]["answers"]]} if _byid[i].get("answers") else {}),
+            **({"thumb": True} if _thumb(i) else {}),
             "blurb": BLURB[i], "articles": _byid[i]["articles"]} for sec, ids in SECTIONS for i in ids]
 json.dump({"_doc": "articles: article id -> diagram ids drawn open after the intro; members: articles that appear in a diagram, "
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "

@@ -68,19 +68,24 @@ list); the others open only in Biblepedia articles and the browse page. Live = o
 
 ## Open, and what comes next
 
-Nothing is in progress (2026-12-22). Every queue below is finished; new diagrams start only from David or from a new spec.
+David, 2026-12-22: "do the smaller things first, the thumbnails, ezekiels temple, distribution barcodes, contemporaries bars";
+for book posters and structure bands, a few well-thought plans with a common structure shared by all books or by similar
+kinds (poetry, history...) before any building.
+
+- [x] Browse page thumbnails (scripts/diagrams/thumbs.mjs)
+- [ ] Ezekiel's temple (Ezekiel 40-43)
+- [ ] Word-distribution barcodes (where a Hebrew or Greek word falls across the Bible)
+- [ ] Contemporaries bars (whose lives and reigns overlapped)
+- [ ] Book posters and structure bands: plans for David to choose from; no posters until he picks
 
 - **Apologetics diagrams:** a new spec in `docs/agents/apologetics-visual-specs.md` (the "Apologetics plan current state" session
   writes them; Step 13, `docs/plans/apologetics.md`). Build as the guide says, "Answers pages" section.
-- **Browse page thumbnails:** David approved the browse page redesign (4d00ebec6) with thumbnails left for later. Not started:
-  the idea is a small static preview per diagram in the list, made at build time, not a live render per row.
 - **Book posters:** see Parked.
 - Inventory section 3 is done; anything further from `docs/plans/article-visualizations/inventory.md` needs David's pick first.
 
 ## Parked
 
 - Book posters, one per book: sample `book-genesis` on branch `parked/book-poster` (222a2f97e, 92f0a9ef2; N - theology approved). David 2026-12-21: a per-book project for later.
-- Browse page thumbnails (above).
 
 ## Apologetics specs (docs/agents/apologetics-visual-specs.md), 2026-12-22
 

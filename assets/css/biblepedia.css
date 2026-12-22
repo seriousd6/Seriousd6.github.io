@@ -2284,6 +2284,18 @@ a.bp-dg-letter-g:hover .bp-dg-letter, a.bp-dg-letter-g:focus .bp-dg-letter { tex
   color: var(--color-text, #1a1a1a); border: 1px solid var(--color-border, #e0e0e0); border-radius: var(--radius-card, 8px); background: var(--color-surface, #fff); }
 .bp-dgx-item:hover, .bp-dgx-item:focus-visible { border-color: var(--color-primary, #55682f); }
 .bp-dgx-icon { flex: none; color: var(--color-primary, #55682f); display: inline-flex; }
+.bp-dgx-thumb { position: relative; flex: none; width: 6.4rem; aspect-ratio: 8 / 5; border: 1px solid var(--color-border, #e0e0e0);
+  border-radius: 4px; overflow: hidden; background: var(--color-surface, #fff); }
+.bp-dgx-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bp-dgx-thumb .is-dark { display: none; }
+[data-theme="dark"] .bp-dgx-thumb .is-light { display: none; }
+[data-theme="dark"] .bp-dgx-thumb .is-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .bp-dgx-thumb .is-light { display: none; }
+  :root:not([data-theme="light"]) .bp-dgx-thumb .is-dark { display: block; }
+}
+.bp-dgx-thumb .bp-dgx-icon { position: absolute; right: 2px; bottom: 2px; padding: 2px; border-radius: 3px; background: var(--color-surface, #fff); }
+.bp-dgx-thumb .bp-dgx-icon svg { width: .95rem; height: .95rem; }
 .bp-dgx-icon svg { width: 1.45rem; height: 1.45rem; }
 .bp-dgx-text { display: flex; flex-direction: column; gap: .1rem; min-width: 0; }
 .bp-dgx-title { font-weight: 700; line-height: 1.3; color: var(--color-primary, #55682f); }

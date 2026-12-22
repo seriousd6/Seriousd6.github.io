@@ -11,7 +11,7 @@ Plan and ranked list: [../plans/article-visualizations.md](../plans/article-visu
   section 3, and the five apologetics specs. Five of the 57 are drawn on /answers/ pages as well (see "Answers pages").
 - **The browse page** (`/biblepedia/?cat=diagrams`) was rebuilt on David's word (4d00ebec6): search, type and book filters, period
   groups, a compact list and a viewer with Previous/Next.
-- **Open:** browse page thumbnails and book posters, both parked; new apologetics specs when that session writes them. Nothing is in
+- **Open:** book posters (David wants plans first); new apologetics specs when that session writes them. Nothing is in
   progress. Details: the checklist's "Open, and what comes next".
 
 ## What David asked
@@ -39,6 +39,8 @@ Plan and ranked list: [../plans/article-visualizations.md](../plans/article-visu
     dark and 390 px PNGs with headless Edge to `%TEMP%\kbs-diagrams\`.
   - `push-master.sh`: fetch, rebase, settle the offline list, check, push (step 7).
   - `box-check.sh`: checks diagrams on the box after a refresh (step 9).
+  - `thumbs.mjs`: the browse page thumbnails, `data/biblepedia/diagrams/thumbs/<id>.webp` and `<id>-dark.webp` (320 x 200),
+    from the drawing alone; the catalog's `thumb: true` turns them on. They live under data/ so the offline list carries them.
   - `checklist.py`: rewrites the checklist table from the catalog and git history; edit everything from "## Open" down by hand.
 - Shared with permission, touch only the diagram parts:
   - the browse page: `_showDiagrams`, `_dgList`, `_dgViewer` and the `DG_*`/`_dg*` helpers in `assets/js/biblepedia.js`
@@ -131,7 +133,8 @@ for review. It stays out of the data, the catalog and the pages. Empty it once t
 2. Add the data just above `ALL = (patriarchs,` and append it to `ALL`. Add it to a period in `PERIODS` and to `BLURB` (the script
    asserts both). `articles` open it, `first_on` puts it first in an article, `members` show it folded, `answers` put it on Answers pages.
 3. `python -X utf8 scripts/build-biblepedia-diagrams.py`, then `node scripts/diagrams/render-check.mjs --shots <id>` and **look at**
-   all three PNGs (labels overlapping, boxes too narrow, text off the edge).
+   all three PNGs (labels overlapping, boxes too narrow, text off the edge). Then `node scripts/diagrams/thumbs.mjs` (makes the
+   browse page's light and dark thumbnails for new or changed diagrams) and run the build script again so the catalog marks them.
 4. Doctrine (see the next section): push to a review branch and wait for N - theology.
 5. Before pushing: `npm run build` (about 6 minutes), `node tools/check-pages.mjs` (all pass), and for Answers diagrams `grep -l
    data-answer dist/answers/*/index.html` lists exactly the pages you meant.

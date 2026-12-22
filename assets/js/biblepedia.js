@@ -25,6 +25,7 @@ import { addBaseMap } from './base-map.js';
 var DICT_VIDX_URL     = _resolve('../../data/dictionary/verse-index/');
 var BP_ARTICLES_URL   = _resolve('../../data/biblepedia/articles/');
 var BP_IDX_URL        = _resolve('../../data/biblepedia/index.json');
+var BP_DG_THUMBS     = _resolve('../../data/biblepedia/diagrams/thumbs/');   // the browse page's pictures (scripts/diagrams/thumbs.mjs)
 var BP_STRONGS_URL    = _resolve('../../data/biblepedia/strongs/');
 var BP_LINKS_URL      = _resolve('../../data/biblepedia/links.json');
 // Reader page for full library texts; article JSONs carry library_refs:[{id,title,author,type}]
@@ -623,7 +624,10 @@ function _dgList(container, catalog, st) {
         period = c.period;
       }
       html += '<li><a class="bp-dgx-item" data-id="' + escHtml(c.id) + '" href="' + escHtml(_dgUrl(st, c.id)) + '">' +
-        '<span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span><span class="bp-dgx-text">' +
+        (c.thumb ? '<span class="bp-dgx-thumb" aria-hidden="true"><img class="is-light" src="' + BP_DG_THUMBS + escHtml(c.id) + '.webp" alt="" loading="lazy" width="320" height="200">' +
+          '<img class="is-dark" src="' + BP_DG_THUMBS + escHtml(c.id) + '-dark.webp" alt="" loading="lazy" width="320" height="200">' +
+          '<span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span></span>'
+        : '<span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span>') + '<span class="bp-dgx-text">' +
         '<span class="bp-dgx-title">' + escHtml(c.title) + '</span>' +
         '<span class="bp-dgx-blurb">' + escHtml(c.blurb) + '</span>' +
         '<span class="bp-dgx-kind">' + escHtml(c.kind) + '</span></span></a></li>';
