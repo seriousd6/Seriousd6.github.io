@@ -1274,6 +1274,46 @@ function _ringSvg(d, slug) {
 }
 
 
+// ── Ages (two overlapping ages, e.g. the kingdom already and not yet) ─────────────────────
+// d.ages: [{label, ref, from, to, promised?, arrow?, cls}] on a 0-100 scale (no years); d.marks:
+// [{at, label, ref}]; d.overlap: {from, to, label}; d.pairs: [{topic, a?, now: [text, ref], then: [text, ref]}].
+function _agesSvg(d) {
+  var L = 30, R = 30, U = 7, W = L + 100 * U + R, TOP = 64, RH = 54, out = [];
+  var X = function (v) { return L + v * U; }, H = TOP + d.ages.length * RH + 46;
+  if (d.overlap) {
+    out.push('<rect class="bp-dg-ages-overlap" x="' + X(d.overlap.from) + '" y="' + (TOP - 14) + '" width="' + (X(d.overlap.to) - X(d.overlap.from)) + '" height="' + (d.ages.length * RH + 4) + '"/>');
+    out.push('<text class="bp-dg-ages-olabel" x="' + (X(d.overlap.from) + X(d.overlap.to)) / 2 + '" y="' + (H - 20) + '">' + _e(d.overlap.label) + '</text>');
+  }
+  d.marks.forEach(function (m) {
+    out.push('<line class="bp-dg-ages-mark" x1="' + X(m.at) + '" x2="' + X(m.at) + '" y1="' + (TOP - 22) + '" y2="' + (TOP + d.ages.length * RH - 6) + '"/>');
+    _wrap(m.label, 22).forEach(function (t, i) {
+      var anc = m.at <= 5 ? 'start' : m.at >= 95 ? 'end' : 'middle';   // keep edge labels inside the drawing
+      out.push('<text class="bp-dg-ages-mlabel" x="' + (X(m.at) + (anc === 'start' ? -4 : 0)) + '" y="' + (16 + i * 14) + '" style="text-anchor:' + anc + '">' + _e(t) + '</text>');
+    });
+  });
+  d.ages.forEach(function (a, i) {
+    var y = TOP + i * RH, x1 = X(a.from), x2 = X(a.to);
+    if (a.promised != null) {
+      out.push('<line class="bp-dg-ages-promised is-' + _e(a.cls) + '" x1="' + X(a.promised) + '" x2="' + x1 + '" y1="' + (y + 9) + '" y2="' + (y + 9) + '"/>');
+      if (a.promised_label) out.push('<text class="bp-dg-ages-plabel" x="' + X(a.promised) + '" y="' + (y + 34) + '">' + _e(a.promised_label) + '</text>');
+    }
+    out.push('<rect class="bp-dg-ages-bar is-' + _e(a.cls) + '" x="' + x1 + '" y="' + y + '" width="' + (x2 - x1) + '" height="18" rx="4"/>');
+    if (a.arrow) out.push('<path class="bp-dg-ages-bar is-' + _e(a.cls) + '" d="M' + x2 + ' ' + (y - 4) + 'L' + (x2 + 16) + ' ' + (y + 9) + 'L' + x2 + ' ' + (y + 22) + 'Z"/>');
+    out.push('<text class="bp-dg-ages-label" x="' + (a.lx != null ? X(a.lx) : x1 + 8) + '" y="' + (y + 34) + '">' + _e(a.label) + ' <tspan class="bp-dg-ages-ref">' + _e(a.ref) + '</tspan></text>');
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--ages" viewBox="0 0 ' + (W + 16) + ' ' + H + '" width="' + (W + 16) + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+function _agesPairs(d, slug) {
+  if (!d.pairs) return '';
+  var cell = function (c) { return '<td>' + _e(c[0]) + ' ' + _refSpan(c[1]) + '</td>'; };
+  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table"><thead><tr><th scope="col"></th><th scope="col">' + _e(d.now_head || 'Already') +
+    '</th><th scope="col">' + _e(d.then_head || 'Not yet') + '</th></tr></thead><tbody>' + d.pairs.map(function (p) {
+      var t = p.a ? '<a class="wiki-link' + (p.a === slug ? ' is-current' : '') + '" href="' + _e(_href(p.a)) + '">' + _e(p.topic) + '</a>' : _e(p.topic);
+      return '<tr><th scope="row">' + t + '</th>' + cell(p.now) + cell(p.then) + '</tr>';
+    }).join('') + '</tbody></table></div>';
+}
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1284,6 +1324,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'ages' ? '<div class="bp-diagram__scroll" tabindex="0">' + _agesSvg(d) + '</div>' + _agesPairs(d, slug)
            : d.kind === 'ring' ? '<div class="bp-diagram__scroll" tabindex="0">' + _ringSvg(d, slug) + '</div>' + (d.mark_note ? '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch is-ring-mark"></i>' + _e(d.mark_note) + '</span></p>' : '')
            : d.kind === 'money' ? '<div class="bp-diagram__scroll" tabindex="0">' + _moneySvg(d, slug) + '</div>' + _moneyLegend() + (d.ladder ? '<h4 class="bp-dg-subhead">' + _e(d.ladder_title) + '</h4>' + _moneyLadder(d, slug) : '')
            : d.kind === 'timeline' ? '<div class="bp-diagram__scroll" tabindex="0">' + _timelineSvg(d, slug) + '</div>' + _timelineLegend(d)
