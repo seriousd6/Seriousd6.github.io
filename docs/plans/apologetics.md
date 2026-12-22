@@ -6,7 +6,8 @@
 >
 > **Checked against the site, 2026-12-21 (the apologist).** The corrections are under "Corrections and gaps" below, and they
 > change Phases 1 to 4. Phase 5 is widened in a plan of its own, [heresies-and-movements.md](heresies-and-movements.md), which
-> the owner approved the same day.
+> the owner approved the same day. The modern atheist and philosophical debates are Phase 7, in
+> [modern-debates.md](modern-debates.md), a draft that waits for the owner.
 
 ## The aim
 
