@@ -193,6 +193,7 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
     if (e.hitchcock_meaning) o.hitchcock_meaning = e.hitchcock_meaning;
     if (e.has_article !== undefined) o.has_article = e.has_article;
     if (e.redirect) o.redirect = e.redirect;
+    if (e.anchor) o.anchor = e.anchor;   // a merged subject's section in its article (biblepedia.js _bpArticleUrl)
     if (e.aliases && e.aliases.length) o.aliases = e.aliases;
     return o;
   });

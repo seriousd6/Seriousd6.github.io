@@ -16,6 +16,7 @@ import {
   BIBLEPEDIA_URL
 } from './library.js';
 import { wireRefLinks } from './wire.js';
+import { loadBPTag } from './bp-lite.js';
 import { showEncycArticle, showEncycBrowse, fillEncycHome, encycSearchHtml, encycLookup } from './encyclopedia.js';
 import { KL as L } from './kbs-map.js';
 import { addBaseMap } from './base-map.js';
@@ -181,6 +182,43 @@ var RECENT_MAX = 8;
 var _bpIdxData    = null;
 var _bpIdxMap     = null;    // id → entry
 var _bpIdxLoading = null;
+
+// ── What an article page brings with it ─────────────────────────────────────────
+// INTENT: A pre-rendered /biblepedia/<id>/ page carries its own index entry, its row of the link
+//   graph and its Nave's topics (#bp-page-data, written by src/pages/biblepedia/[slug]). With
+//   the tag index (/assets/bp-tag.json: every id, term, category, redirect, alias; the term
+//   layer loads it anyway) that is all the article view needs. Before, every article fetched
+//   index.json, links.json and nave.json: 1.1 MB compressed for a 4 KB page.
+// CHANGE? The full index is still what _bpIdxLoad() gives: search, lists and in-page moves to
+//   another article call it, and it replaces the light data when it arrives. A field read here
+//   from ANOTHER entry must be in bp-tag.json (tools/build-assets.mjs).
+// VERIFY: open /biblepedia/jerusalem/ with the cache empty: no index.json, links.json or
+//   nave.json request; Connections and the Nave's section are there. Type in the search: then
+//   index.json loads.
+var _bpPage;   // undefined: not read yet; null: none on this page
+function _bpPageData(slug) {
+  if (_bpPage === undefined) {
+    _bpPage = null;
+    var el = document.getElementById('bp-page-data');
+    if (el) { try { _bpPage = JSON.parse(el.textContent); } catch (e) { _bpPage = null; } }
+  }
+  return (_bpPage && _bpPage.entry && _bpPage.entry.id === slug) ? _bpPage : null;
+}
+
+var _bpIdxLightLoading = null;
+function _bpIdxLoadFor(slug) {
+  var page = _bpPageData(slug);
+  if (_bpIdxLoading || !page) return _bpIdxLoad();
+  if (_bpIdxLightLoading) return _bpIdxLightLoading;
+  _bpIdxLightLoading = loadBPTag().then(function (tag) {
+    if (_bpIdxLoading) return _bpIdxLoading;          // the full index was asked for meanwhile
+    if (!tag || !tag.length) return _bpIdxLoad();
+    _bpIdxData = tag.map(function (e) { return e.id === slug ? page.entry : e; });
+    _bpIdxMap  = {};
+    _bpIdxData.forEach(function (e) { _bpIdxMap[e.id] = e; });
+  }, function () { return _bpIdxLoad(); });
+  return _bpIdxLightLoading;
+}
 
 function _bpIdxLoad() {
   if (_bpIdxLoading) return _bpIdxLoading;
@@ -1164,7 +1202,7 @@ function _showArticle(container, slug) {
     /\/biblepedia\/[^/]+\/(index\.html)?$/.test(window.location.pathname) &&
     window.location.pathname.indexOf('/biblepedia/' + slug + '/') >= 0;
   if (!prerendered) container.innerHTML = '<p class="bp-loading-init">Loading article…</p>';
-  _bpIdxLoad().then(function () {
+  (prerendered ? _bpIdxLoadFor(slug) : _bpIdxLoad()).then(function () {
     var s = slug, anchor = '';
     for (var hop = 0; hop < 6 && _bpIdxMap && _bpIdxMap[s] && _bpIdxMap[s].redirect && _bpIdxMap[_bpIdxMap[s].redirect]; hop++) {
       if (_bpIdxMap[s].anchor) anchor = _bpIdxMap[s].anchor;
@@ -1533,7 +1571,10 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
     _renderMotif(container, slug);
   };
 
-  if (naveSlugs.length) {
+  var pageNave = _bpPageData(slug) && _bpPageData(slug).nave;
+  if (pageNave) {
+    doWithNave(pageNave);
+  } else if (naveSlugs.length) {
     _naveLoad().then(function () {
       var topics = naveSlugs
         .map(function (s) { return _naveMap && _naveMap[s]; })
@@ -2413,8 +2454,9 @@ function _connLabels(curCat) {
 function _loadConnections(container, slug, bodies) {
   var el = container.querySelector('#bp-related-body');
   if (!el) return;
-  _bpLinksLoad().then(function () {
-    var node = _bpLinks.links && _bpLinks.links[slug];
+  var page = _bpPageData(slug);
+  (page && 'links' in page ? Promise.resolve(null) : _bpLinksLoad()).then(function () {
+    var node = page && 'links' in page ? page.links : (_bpLinks.links && _bpLinks.links[slug]);
     if (!node || !node.conn || !node.conn.length) {
       _loadRelatedArticles(container, bodies[0], bodies[1], bodies[2], slug);  // fallback
       return;

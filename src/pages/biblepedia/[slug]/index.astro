@@ -25,15 +25,23 @@ export async function getStaticPaths() {
   const files = new Set(fs.readdirSync(path.join(root, 'articles')).map(f => f.replace(/\.json$/, '')));
   const safe = /^[a-z0-9.-]+$/;
   const written = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8')).answers;
+  // What the article view would otherwise fetch whole (links.json, nave.json): this article's share.
+  const links = JSON.parse(fs.readFileSync(path.join(root, 'links.json'), 'utf8')).links || {};
+  const naveBySlug = new Map(JSON.parse(fs.readFileSync('./data/topical/nave.json', 'utf8')).map(t => [t.slug, t]));
   return index
     .filter(e => e.has_article !== false && files.has(e.id) && safe.test(e.id))
     .map(e => {
       const article = JSON.parse(fs.readFileSync(path.join(root, 'articles', `${e.id}.json`), 'utf8'));
-      return { params: { slug: e.id }, props: { meta: e, article, asked: written.filter(a => (a.read || []).some(r => r[1] === `/biblepedia/${e.id}/`)) } };
+      // Same rule as biblepedia.js _populateArticleBody.
+      const naveSlugs = article.nave_slugs || (e.nave_topics || []).map(t => t.slug);
+      const pageData = { entry: e, links: links[e.id] || null, nave: naveSlugs.map(s => naveBySlug.get(s)).filter(Boolean) };
+      return { params: { slug: e.id }, props: { meta: e, article, pageData, asked: written.filter(a => (a.read || []).some(r => r[1] === `/biblepedia/${e.id}/`)) } };
     });
 }
 
-const { meta, article, asked } = Astro.props;
+const { meta, article, asked, pageData } = Astro.props;
+// Inline JSON: "<" escaped so no text in it can close the script element.
+const pageJson = JSON.stringify(pageData).replace(/</g, '\\u003c');
 const term = article.term || meta.term;
 const cat = article.category || meta.category || 'concepts';
 const CAT = {
@@ -125,5 +133,6 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
         </aside>
       </div>
     </div>
+    <script is:inline type="application/json" id="bp-page-data" set:html={pageJson}></script>
   </main>
 </Base>
