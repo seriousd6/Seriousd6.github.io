@@ -594,7 +594,7 @@ CHECKS.push({ name: 'Group guide, second shape: Exodus 19–40, the Wilderness o
   test: `(async () => { const bad = [], qs = document.querySelectorAll('.sg2-qs > li');
     if (qs.length < 8 || qs.length > 10) bad.push(qs.length + ' questions, not 8 to 10');
     if (![...document.querySelectorAll('.sg2-map__place text')].some((x) => x.textContent === 'Mount Sinai')) bad.push('Mount Sinai is not on the map');
-    if (!document.querySelector('.sg2-chart textarea[data-cell^="d-treasure:"]')) bad.push('the chart row for God's treasured possession is not under its question');
+    if (!document.querySelector('.sg2-chart textarea[data-cell^="d-treasure:"]')) bad.push('the chart row for the treasured possession is not under its question');
     if (document.querySelectorAll('.sg2-passage .sg2-v').length !== 25) bad.push(document.querySelectorAll('.sg2-passage .sg2-v').length + ' verses in the passage, not 25');
     const front = new DOMParser().parseFromString(await (await fetch('../')).text(), 'text/html');
     if (front.querySelectorAll('.sg2-list a').length !== 10) bad.push('the front page does not list 10 sessions');
