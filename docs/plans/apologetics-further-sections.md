@@ -1,6 +1,6 @@
 # Apologetics: nine further sections
 
-> **Approved by the owner, 2026-12-21** ("all 9 are good"), with Phase 17 added by the owner the same day. These are Phases 8 to 17 of the [apologetics plan](apologetics.md)
+> **Approved by the owner, 2026-12-21** ("all 9 are good"), with Phases 17 and 18 added by the owner the same day. These are Phases 8 to 18 of the [apologetics plan](apologetics.md)
 > (Step 13). Nothing is built. The seventeen rules of the three earlier plans apply to every page here. Names, titles and dates
 > are from memory: verify each when its page is written.
 
@@ -11,7 +11,7 @@
 | [apologetics.md](apologetics.md) | 1 to 6 | The hub; the core case; contradiction notes; Library sources; faith pages; teaching |
 | [heresies-and-movements.md](heresies-and-movements.md) | 5, widened | Heresies, movements, other religions, unbelief |
 | [modern-debates.md](modern-debates.md) | 7 | The arguments for and against God today; the philosophies of the age |
-| **This plan** | 8 to 17 | Doctrine defended; moral objections; the church's record; doubt; tools; the books; the three great rivals; the resurrection; evidence you can see; the good Christianity does |
+| **This plan** | 8 to 18 | Doctrine defended; moral objections; the church's record; doubt; tools; the books; the three great rivals; the resurrection; evidence you can see; the good Christianity does; the treatise |
 
 ## Phase 8. Objections to the doctrines themselves (about 14 pages)
 
@@ -280,6 +280,114 @@ A **timeline**, "Two thousand years of mercy", goes to the diagram lane (B - Vis
   Abolition of the Slave-Trade* (1808); Müller's *Narrative*; Booth, *In Darkest England* (1890); Julian's letters; Gregory
   Nazianzen's Oration 43 on Basil.
 
+## Phase 18. The treatise: why the Christian faith is true and better than every other view of the world
+
+Asked for by the owner on 2026-12-21: "a comprehensive treatise on why Christianity is superior to every worldview". The other
+phases are pages a reader looks up. This is one work read from start to end: a book of about 30 chapters and 90,000 words,
+published on the site chapter by chapter, with a print edition and an offline copy.
+
+**Working title:** *No Other Name: the Christian faith among the beliefs of the world* (Acts 4:12). The owner may change it.
+
+### What "superior" means here
+
+The treatise argues four things, and says so on its first page:
+
+1. **It is true.** It fits the facts: the world, the human heart, and the public event of the resurrection.
+2. **It explains more.** It accounts for what every other view must deny or leave unexplained: reason, right and wrong, human
+   worth, evil, beauty, and the longing for more.
+3. **It gives what no other gives.** Every other way tells a person what to do to rise; the gospel tells what God did to come
+   down. Grace, a God who suffers with and for his creatures, the forgiveness of sins and the resurrection of the body have no
+   equal elsewhere.
+4. **It can be lived, and it bears fruit** (Phase 17).
+
+It does **not** argue that Christians are better people, that other views hold no truth, or that their followers are fools.
+Each chapter on another view begins with what that view gets right, and Acts 17:22-28 is the model. Rules 2, 5 and 14 govern
+every chapter.
+
+### The method: the same questions put to every view
+
+A view of the world is tested by eight questions and four tests, and the treatise puts the same ones to each, Christianity first.
+
+| The eight questions | The four tests |
+|---|---|
+| Why is there anything? | Does it agree with itself? |
+| What is a human being? | Does it fit the facts? |
+| How do we know anything? | Can it be lived? |
+| What is right, and why? | Does it answer the heart's need? |
+| What has gone wrong with us? | |
+| What can put it right? | |
+| What does suffering mean? | |
+| What happens at death, and where is history going? | |
+
+### The chapters
+
+**Part 1. The ground (4 chapters)**
+
+1. Everyone has a view of the world
+2. How to judge between them, and why judging is not arrogance
+3. The honest difficulties of the Christian (what this book grants at the start)
+4. The Christian faith stated: creation, fall, Israel, Christ, the church, the new creation
+
+**Part 2. The eight questions (8 chapters).** Each takes one question, gives the Christian answer, sets the rival answers
+beside it, and shows where each stands or falls.
+
+5. Why there is something: a Creator, an accident, or an illusion
+6. What a human being is: image of God, animal, machine, or a drop in the ocean of being
+7. How we know: a mind made for truth, and what becomes of reason and science without it
+8. Right and wrong: a law with a Lawgiver, and the rivals' grounds for morals
+9. What is wrong with us: sin, set against ignorance, society, desire and illusion
+10. What puts it right: grace, set against law, knowledge, revolution and escape
+11. Suffering: the God who was crucified, set against fate, karma, illusion and silence
+12. Death and the end of all things: resurrection, set against extinction, rebirth and the wheel
+
+**Part 3. The rivals, one by one (13 chapters).** Each gives the view in its own words, what it sees truly, how it answers the
+eight questions, where it fails by its own measure, and what Christ gives in its place.
+
+13. Atheism and naturalism
+14. Secular humanism and the faith in progress
+15. Marxism and the political faiths
+16. Relativism and postmodernism
+17. The religion of the self
+18. Nihilism, and the honest end of unbelief
+19. Pantheism, the New Age and "the spiritual"
+20. Hinduism
+21. Buddhism
+22. The ways of China and Japan: Confucius, the Tao, Shinto
+23. Islam
+24. The old gods, old and new: polytheism, animism, the occult
+25. Deism, moralism and "being a good person": the commonest rival of all
+
+**Part 4. The special cases (2 chapters)**
+
+26. Judaism: not a rival to be refuted but the root, and the promise kept (Romans 9-11; Decision 6 of the heresies plan)
+27. The counterfeits: faiths that use Christ's name and change his gospel (drawing on the root pages)
+
+**Part 5. The case gathered (3 chapters)**
+
+28. The fact at the centre: the resurrection, the one claim that can be checked and the one on which the faith stakes all
+    (1 Corinthians 15:14)
+29. The fruit: what it has done in the world (Phase 17), and the charges against it answered (Phase 10)
+30. Christ himself: the argument ends in a person, and an invitation
+
+Every chapter ends with a summary in five lines, the strongest objection to the chapter with its answer, and links to the pages
+of the other phases where each point is made in full.
+
+### How it is written
+
+- **By hand, by the apologist, and read chapter by chapter by N - theology**, like the study guides.
+- **In the site's plain style**, for a reader with no philosophy. Terms are explained as they come, and "Going deeper" notes
+  carry the names and the steps (rule 16).
+- **It stands on the church's own treatises.** This is an old kind of book: Augustine's *City of God*, Aquinas's *Summa contra
+  Gentiles*, Pascal's *Pensées*, Butler's *Analogy*, Orr's *Christian View*, Chesterton's *Everlasting Man*, Kuyper's *Lectures*
+  (all in the Library), with Lactantius, Eusebius, Grotius, Bavinck and Fairbairn to add. Each chapter says which of them it
+  follows, and quotes them.
+- **Where Christians differ, it does not choose** (rule 17). It argues the faith of the creeds, which Catholic, Orthodox and
+  Protestant readers hold together.
+- **Order of writing:** the outline and Part 1 first, so that the method is fixed and reviewed early. Parts 2 and 3 are written
+  as the pages they rest on are finished (Phases 2, 5, 7 and 8). Part 5 comes last. A chapter is published when it is ready.
+- **Beside it:** a one-page chart of the eight questions across all the views (to N - theology, then B - Visuals), and a study
+  guide of 10 sessions for a group reading it (B - Reader's format).
+
 ## Size and order
 
 | Phase | Size |
@@ -294,8 +402,9 @@ A **timeline**, "Two thousand years of mercy", goes to the diagram lane (B - Vis
 | 15 The resurrection | 10 pages |
 | 16 Evidence | About 100 finds, 4 pages |
 | 17 The good Christianity does | 24 pages, 40 lives, a timeline |
+| 18 The treatise | 30 chapters, about 90,000 words |
 
-With the earlier plans, Step 13 is now about 345 pages, 180 Reader notes beyond Haley's, and 300 short entries. It is the largest
+With the earlier plans, Step 13 is now about 345 pages and a book of 30 chapters, 180 Reader notes beyond Haley's, and 300 short entries. It is the largest
 step in the site plan, and N - theology's reading is the narrow point. So the order across all four plans is by the reader's
 need, not by phase number:
 
@@ -307,7 +416,10 @@ need, not by phase number:
 3. **The most-met challenges:** the first eight modern debates (Phase 7); the eight main root heresies and the four most-met
    movements; the doctrine objections (Phase 8); Islam in depth (Phase 14).
 4. **The Reader notes,** in their own lane throughout: Phase 3 and Phase 9.
-5. **The rest,** in batches: the church's record (10) with the good Christianity does (17), written together so that each
+5. **The treatise** (18): its outline and Part 1 with the front door, and the other parts as their pages are finished.
+6. **The Library sources,** throughout: the 104 works of the [sources checklist](../agents/apologetics-sources-checklist.md), in
+   three batches that follow this order.
+7. **The rest,** in batches: the church's record (10) with the good Christianity does (17), written together so that each
    answers the other; the remaining heresies, movements and debates; Judaism and the three
    traditions (14); the books (13); the evidence (16); teaching (6).
 
