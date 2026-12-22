@@ -46,7 +46,8 @@ import Base from '../../layouts/Base.astro';
                one-line "continue" banner. Without it the footer jumped down as the text arrived. -->
           <script is:inline>(function(){var r=document.getElementById('reader-results'),f=false,h=[];try{f=window.self!==window.top}catch(e){f=true}
 try{h=JSON.parse(localStorage.getItem('bsw_history')||'[]')}catch(e){}
-r.classList.add(location.search.length>1||(f&&h.length)?'reader-results--await':h.length?'reader-results--back':'reader-results--first');})();</script>
+r.classList.add(location.search.length>1||(f&&h.length)?'reader-results--await':h.length?'reader-results--back':'reader-results--first');
+try{var q=new URLSearchParams(location.search);if(/:\s*\d+\s*$/.test(q.get('ref')||q.get('q')||''))r.classList.add('reader-results--verse')}catch(e){}})();</script>
 
         </div>
 

@@ -4400,7 +4400,13 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
   .reader-results--await:empty,
   .reader-results--await:has(> .reader-hint:only-child) { min-height: 100vh; }
   .reader-results--first:empty { min-height: 18.5rem; }
+  /* One verse (?ref=John+3:16) is far shorter than a screen: the full-screen room made the
+     footer jump up into view when it arrived (0.066). Measured: 394px phone, 355px wider. */
+  .reader-results--verse.reader-results--await:empty,
+  .reader-results--verse.reader-results--await:has(> .reader-hint:only-child) { min-height: 24.5rem; }
 }
 @media screen and (min-width: 600px) {
   .reader-results--first:empty { min-height: 14rem; }
+  .reader-results--verse.reader-results--await:empty,
+  .reader-results--verse.reader-results--await:has(> .reader-hint:only-child) { min-height: 22rem; }
 }
