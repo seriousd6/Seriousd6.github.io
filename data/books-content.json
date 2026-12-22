@@ -857,12 +857,26 @@
         "chapters_done": [],
         "chapters_total": 28
       },
-      "group_guide": {
-        "exists": true,
-        "url": "study-guides/sermon-on-the-mount/",
-        "sessions": 7,
-        "covers": "the Sermon on the Mount"
-      }
+      "group_guide": [
+        {
+          "exists": true,
+          "url": "study-guides/matthew-1-13/",
+          "sessions": 10,
+          "covers": "chapters 1–13"
+        },
+        {
+          "exists": true,
+          "url": "study-guides/sermon-on-the-mount/",
+          "sessions": 7,
+          "covers": "the Sermon on the Mount"
+        },
+        {
+          "exists": true,
+          "url": "study-guides/matthew-14-28/",
+          "sessions": 12,
+          "covers": "chapters 14–28"
+        }
+      ]
     },
     "mark": {
       "guide": {
@@ -1146,6 +1160,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 4
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/colossians/",
+        "sessions": 6,
+        "covers": ""
       }
     },
     "1thessalonians": {
@@ -1281,7 +1301,21 @@
           13
         ],
         "chapters_total": 13
-      }
+      },
+      "group_guide": [
+        {
+          "exists": true,
+          "url": "study-guides/hebrews-1-7/",
+          "sessions": 7,
+          "covers": "chapters 1–7"
+        },
+        {
+          "exists": true,
+          "url": "study-guides/hebrews-8-13/",
+          "sessions": 10,
+          "covers": "chapters 8–13"
+        }
+      ]
     },
     "james": {
       "guide": {
@@ -1321,6 +1355,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 5
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/1-peter/",
+        "sessions": 7,
+        "covers": ""
       }
     },
     "2peter": {

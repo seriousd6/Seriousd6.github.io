@@ -1,6 +1,14 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Matthew in two parts around the Sermon on the Mount guide. /study-guides/matthew-1-13/ "Matthew 1–13:
+> The King Has Come" (ten sessions) and /study-guides/matthew-14-28/ "Matthew 14–28: All Authority" (twelve), chosen
+> passages, three maps each, a chart and a leader's page. N - theology read the doctrine; their changes are in.)
+> 2026-12-21 (Step 6b: Hebrews, 1 Peter and Colossians, next in David's order. /study-guides/hebrews-1-7/ "Our Great High
+> Priest" (seven sessions) and /study-guides/hebrews-8-13/ "Run with Endurance" (ten), with maps of the wilderness years,
+> Abraham's journey, and Sinai and Zion; /study-guides/1-peter/ "1 Peter: A Living Hope" (seven) with a map of the five
+> provinces of 1:1; /study-guides/colossians/ "Colossians: Christ Above All" (six) with a map of the Lycus valley. Each has a
+> chart and a leader's page. N - theology read the doctrine; their changes are in.)
 > 2026-12-21 (Step 6b: Philippians, 1 John and Galatians, the next three books in David's order. /study-guides/philippians/
 > "Philippians: To Live Is Christ", /study-guides/1-john/ "1 John: That You May Know" and /study-guides/galatians/
 > "Galatians: Set Free in Christ", seven, seven and eight sessions on the whole letter, each with a chart and a leader's
