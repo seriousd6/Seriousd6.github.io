@@ -11,7 +11,7 @@
 > arguments given in our own words, with at most one sentence quoted. Phases 8 to 18 are in
 > [apologetics-further-sections.md](apologetics-further-sections.md), approved the same day; its last section gives the order of
 > work across all four plans. The diagrams and other visuals are planned in
-> [apologetics-visualizations.md](apologetics-visualizations.md), a draft that waits for the owner.
+> [apologetics-visualizations.md](apologetics-visualizations.md), approved the same day.
 
 ## The aim
 

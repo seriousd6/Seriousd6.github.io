@@ -126,7 +126,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   objections, hard-passage notes, the church's record, the doubt path, honesty and training tools, who wrote each book, Islam,
   Judaism and the three traditions in depth, the resurrection cluster, the evidence catalogue, the good Christianity does, and a treatise of 30 chapters on why the faith is true and better than
   every other view of the world. The 104 Library works to fetch are in
-  [agents/apologetics-sources-checklist.md](agents/apologetics-sources-checklist.md). That file's "Size and order"
+  [agents/apologetics-sources-checklist.md](agents/apologetics-sources-checklist.md). The visuals are in
+  [plans/apologetics-visualizations.md](plans/apologetics-visualizations.md) (owner-approved 2026-12-21): about 110, planned
+  with their pages; B - Visuals builds them from the apologist's specs, and builds the `argument` kind early. That file's "Size and order"
   gives the order across all four plans.
 
 ### Content review follow-ups (2026-12-15)

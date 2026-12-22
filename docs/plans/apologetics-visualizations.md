@@ -1,9 +1,9 @@
 # Apologetics: diagrams, infographics and other visualizations
 
-> **Draft for the owner, 2026-12-21.** The owner asked to "think through diagrams, infographics, and other visualizations and
+> **Approved by the owner, 2026-12-21, with all three recommended decisions (see the end).** The owner asked to "think through diagrams, infographics, and other visualizations and
 > plan for those as well to be included in the works as we go". This file goes with the four apologetics plans (Step 13:
 > [apologetics.md](apologetics.md), [heresies-and-movements.md](heresies-and-movements.md), [modern-debates.md](modern-debates.md),
-> [apologetics-further-sections.md](apologetics-further-sections.md)). Nothing is built. Three decisions for the owner are at the end.
+> [apologetics-further-sections.md](apologetics-further-sections.md)). Nothing is built.
 
 ## The principle: the picture is planned with the page
 
@@ -208,7 +208,7 @@ play to be understood: a still picture carries everything.
   built first of the new kinds, since about 20 pages wait on it. After that, each visual is built with its page.
 - A page whose visual is still queued goes live with its facts table (rule 7), and the picture is added when it is built.
 
-## Decisions for the owner
+## Decisions (the owner approved all three recommendations, 2026-12-21)
 
 1. **The diagram lane's order.** On 2026-12-21 the owner told that lane to build the diagrams already identified before any new
    kinds of visualization. Recommended: that stays as the rule for Biblepedia, and apologetics visuals join the lane's list as
