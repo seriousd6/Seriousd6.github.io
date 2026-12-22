@@ -793,7 +793,8 @@
    "book-bands-ot"
   ],
   "exodus-book-of": [
-   "book-bands-ot"
+   "book-bands-ot",
+   "zoom-exodus"
   ],
   "ezra-book-of": [
    "book-bands-ot"
@@ -827,7 +828,8 @@
    "book-bands-ot"
   ],
   "joshua-the-book-of": [
-   "book-bands-ot"
+   "book-bands-ot",
+   "zoom-joshua"
   ],
   "kings-the-books-of": [
    "book-bands-ot"
@@ -837,7 +839,8 @@
    "zoom-lamentations"
   ],
   "leviticus": [
-   "book-bands-ot"
+   "book-bands-ot",
+   "zoom-leviticus"
   ],
   "malachi": [
    "book-bands-ot"
@@ -852,7 +855,8 @@
    "book-bands-ot"
   ],
   "numbers-book-of": [
-   "book-bands-ot"
+   "book-bands-ot",
+   "zoom-numbers"
   ],
   "obadiah-book-of": [
    "book-bands-ot"
@@ -861,10 +865,13 @@
    "book-bands-ot"
   ],
   "ruth-book-of": [
-   "book-bands-ot"
+   "book-bands-ot",
+   "zoom-ruth"
   ],
   "samuel-books-of": [
-   "book-bands-ot"
+   "book-bands-ot",
+   "zoom-1samuel",
+   "zoom-2samuel"
   ],
   "solomon-song-of": [
    "book-bands-ot"
@@ -947,6 +954,12 @@
   ],
   "titus-epistle-to": [
    "book-bands-nt"
+  ],
+  "joshua": [
+   "zoom-joshua"
+  ],
+  "ruth": [
+   "zoom-ruth"
   ]
  },
  "members": {
@@ -3888,6 +3901,54 @@
   {
    "section": "Across Scripture",
    "period": "Book by book",
+   "id": "zoom-exodus",
+   "title": "Exodus: the shape of the book",
+   "kind": "A book's own shape",
+   "family": "plan",
+   "books": [
+    "Exodus"
+   ],
+   "thumb": true,
+   "blurb": "Exodus's own shape: \"Let My people go\", the road to Sinai by its dated stops, the tabernacle told twice, and \"as the LORD had commanded Moses\".",
+   "articles": [
+    "exodus-book-of"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Book by book",
+   "id": "zoom-leviticus",
+   "title": "Leviticus: the shape of the book",
+   "kind": "A book's own shape",
+   "family": "plan",
+   "books": [
+    "Leviticus"
+   ],
+   "thumb": true,
+   "blurb": "Leviticus's own shape: the offerings and \"This is the law\", the clean and the unclean, the one day of atonement, and \"I am the LORD\" through the holiness laws.",
+   "articles": [
+    "leviticus"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Book by book",
+   "id": "zoom-numbers",
+   "title": "Numbers: the shape of the book",
+   "kind": "A book's own shape",
+   "family": "plan",
+   "books": [
+    "Numbers"
+   ],
+   "thumb": true,
+   "blurb": "Numbers' own shape: two numberings, the stages of the march, and the people's complaints between them.",
+   "articles": [
+    "numbers-book-of"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Book by book",
    "id": "zoom-deuteronomy",
    "title": "Deuteronomy: the shape of the book",
    "kind": "A book's own shape",
@@ -3899,6 +3960,23 @@
    "blurb": "Deuteronomy's own shape: Moses' words, the law, the statutes and ordinances, the covenant and the blessing, each under its own heading.",
    "articles": [
     "deuteronomy"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Book by book",
+   "id": "zoom-joshua",
+   "title": "Joshua: the shape of the book",
+   "kind": "A book's own shape",
+   "family": "plan",
+   "books": [
+    "Joshua"
+   ],
+   "thumb": true,
+   "blurb": "Joshua's own shape: the crossing, the conquest ending in a list of thirty-one kings, the land shared out (seven lots at Shiloh), and two farewells.",
+   "articles": [
+    "joshua-the-book-of",
+    "joshua"
    ]
   },
   {
@@ -3916,6 +3994,55 @@
    "articles": [
     "judges-book-of",
     "judges"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Book by book",
+   "id": "zoom-ruth",
+   "title": "Ruth: the shape of the book",
+   "kind": "A book's own shape",
+   "family": "plan",
+   "books": [
+    "Ruth"
+   ],
+   "thumb": true,
+   "blurb": "Ruth's own shape: four chapters, four places (the road from Moab, the barley field, the threshing floor, the city gate), and a line of ten names that ends at David.",
+   "articles": [
+    "ruth-book-of",
+    "ruth"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Book by book",
+   "id": "zoom-1samuel",
+   "title": "1 Samuel: the shape of the book",
+   "kind": "A book's own shape",
+   "family": "plan",
+   "books": [
+    "1 Samuel"
+   ],
+   "thumb": true,
+   "blurb": "1 Samuel's own shape: Eli's house and the ark, the people's demand for a king, Saul rejected, and David chosen, hunted until Saul dies on Mount Gilboa.",
+   "articles": [
+    "samuel-books-of"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Book by book",
+   "id": "zoom-2samuel",
+   "title": "2 Samuel: the shape of the book",
+   "kind": "A book's own shape",
+   "family": "plan",
+   "books": [
+    "2 Samuel"
+   ],
+   "thumb": true,
+   "blurb": "2 Samuel's own shape: David anointed at Hebron and then over Israel, the promise of a house \"forever\", Bathsheba and Nathan, Absalom, and last chapters of famine, a song and a census.",
+   "articles": [
+    "samuel-books-of"
    ]
   },
   {

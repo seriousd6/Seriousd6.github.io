@@ -135,6 +135,12 @@ def layout(d):
         bl = r["blocks"]
         if len(r["label"]) * 6.6 > X0 - 6:   # 13px bold; "In the Spirit: wilderness" (25 letters) just fits
             warn.append(f"row label \"{r['label']}\" is too long for the left column ({len(r['label'])} letters; 25 at most)")
+        lines = [""]   # the quote wraps at 29 letters under the row's name, as _zoomSvg's wrap() does
+        for w in r["quote"].split(" "):
+            if lines[-1] and len(lines[-1] + " " + w) > 29: lines.append(w)
+            else: lines[-1] = (lines[-1] + " " + w) if lines[-1] else w
+        if len(lines) > 4:
+            warn.append(f"{r['label']}: the quote takes {len(lines)} lines under the row's name (4 at most): give one or two references, not a list")
         need = [max(len(b["label"]) * 6.6, 0 if r.get("bare") else len(b["r"]) * 5.3) + 12 for b in bl]
         n = sum(b["t"] - b["f"] + 1 for b in bl)
         ws = [PW * (b["t"] - b["f"] + 1) / n for b in bl]
