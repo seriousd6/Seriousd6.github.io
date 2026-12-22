@@ -2557,3 +2557,14 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
 .bp-dg-ages-label { font-size: 13px; font-weight: 700; }
 .bp-dg-ages-plabel { font-size: 12px; font-style: italic; fill: var(--color-text-muted, #666) !important; }
 .bp-dg-ages-ref { font-weight: 400; fill: var(--color-text-muted, #666) !important; }
+
+/* venn: three sets */
+.bp-dg-venn-set { fill-opacity: .13; stroke-width: 2; }
+.bp-dg-venn-set.is-s0 { fill: #b7791f; stroke: #b7791f; }
+.bp-dg-venn-set.is-s1 { fill: #2a7a8e; stroke: #2a7a8e; }
+.bp-dg-venn-set.is-s2 { fill: #6a4c9c; stroke: #6a4c9c; }
+.bp-dg-venn-name { font-size: 16px; font-weight: 700; text-anchor: middle; }
+.bp-dg-venn-name.is-s0 { fill: #b7791f !important; } .bp-dg-venn-name.is-s1 { fill: #2a7a8e !important; } .bp-dg-venn-name.is-s2 { fill: #6a4c9c !important; }
+.bp-dg-venn-label { font-size: 12.5px; font-weight: 700; text-anchor: middle; }
+.bp-dg-venn-sub { font-size: 11.5px; text-anchor: middle; fill: var(--color-text-muted, #666) !important; }
+.bp-dg-venn-items { margin: 0; padding-left: 1.1rem; }

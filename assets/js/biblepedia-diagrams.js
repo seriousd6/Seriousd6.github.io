@@ -1314,6 +1314,42 @@ function _agesPairs(d, slug) {
     }).join('') + '</tbody></table></div>';
 }
 
+// ── Venn (three sets and what each pair and all three share) ─────────────────────────────────
+// d.sets: three [{k, label}] (top, lower left, lower right); d.regions: [{in: [k, ...], label, sub,
+// items: [{label, ref, a?}]}], one per region; the examples are listed under the drawing.
+function _vennSvg(d) {
+  var R = 150, C = [[300, 178], [215, 322], [385, 322]], out = [], W = 600, H = 512;
+  var at = { '0': [300, 92], '1': [130, 372], '2': [470, 372], '01': [214, 228], '02': [386, 228], '12': [300, 366], '012': [300, 288] };
+  d.sets.forEach(function (st, i) {
+    out.push('<circle class="bp-dg-venn-set is-s' + i + '" cx="' + C[i][0] + '" cy="' + C[i][1] + '" r="' + R + '"/>');
+    var lx = i === 0 ? 300 : i === 1 ? 80 : 520, ly = i === 0 ? 20 : 500;
+    out.push('<text class="bp-dg-venn-name is-s' + i + '" x="' + lx + '" y="' + ly + '">' + _e(st.label) + '</text>');
+  });
+  d.regions.forEach(function (rg) {
+    var key = rg['in'].map(function (k) { return d.sets.map(function (st) { return st.k; }).indexOf(k); }).sort().join('');
+    var p = at[key];
+    if (!p) return;
+    var lines = key.length === 2 ? rg.label.replace(' and ', '\n and ').split('\n') : [rg.label];   // pair labels on two lines
+    lines.forEach(function (t, i) {
+      out.push('<text class="bp-dg-venn-label" x="' + p[0] + '" y="' + (p[1] + i * 15) + '">' + _e(t.trim()) + '</text>');
+    });
+    if (rg.sub) _wrap(rg.sub, 16).forEach(function (t, i) {
+      out.push('<text class="bp-dg-venn-sub" x="' + p[0] + '" y="' + (p[1] + lines.length * 15 + i * 13) + '">' + _e(t) + '</text>');
+    });
+  });
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--venn" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
+    '" role="img" aria-label="' + _e(d.title) + '">' + out.join('') + '</svg>';
+}
+function _vennList(d, slug) {
+  return '<div class="bp-diagram__table-wrap"><table class="bp-diagram__table"><thead><tr><th scope="col">' + _e(d.list_head || 'Found in') + '</th><th scope="col">' +
+    _e(d.list_items || 'For example') + '</th></tr></thead><tbody>' + d.regions.map(function (rg) {
+      return '<tr><th scope="row">' + _e(rg.label) + '</th><td><ul class="bp-dg-venn-items">' + rg.items.map(function (it) {
+        var t = it.a ? '<a class="wiki-link' + (it.a === slug ? ' is-current' : '') + '" href="' + _e(_href(it.a)) + '">' + _e(it.label) + '</a>' : _e(it.label);
+        return '<li>' + t + ' ' + _refSpan(it.ref) + '</li>';
+      }).join('') + '</ul></td></tr>';
+    }).join('') + '</tbody></table></div>';
+}
+
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
 function _figureHtml(d, open, slug) {
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1324,6 +1360,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'venn' ? '<div class="bp-diagram__scroll" tabindex="0">' + _vennSvg(d) + '</div>' + _vennList(d, slug)
            : d.kind === 'ages' ? '<div class="bp-diagram__scroll" tabindex="0">' + _agesSvg(d) + '</div>' + _agesPairs(d, slug)
            : d.kind === 'ring' ? '<div class="bp-diagram__scroll" tabindex="0">' + _ringSvg(d, slug) + '</div>' + (d.mark_note ? '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch is-ring-mark"></i>' + _e(d.mark_note) + '</span></p>' : '')
            : d.kind === 'money' ? '<div class="bp-diagram__scroll" tabindex="0">' + _moneySvg(d, slug) + '</div>' + _moneyLegend() + (d.ladder ? '<h4 class="bp-dg-subhead">' + _e(d.ladder_title) + '</h4>' + _moneyLadder(d, slug) : '')

@@ -2999,14 +2999,65 @@ ordo = {
     "first_on": ["salvation"],
 }
 
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo)
+# ── 51. The synoptic Gospels: what they share ───────────────────────────────────────────────
+def vi(label, ref, a=None): return {"label": label, "ref": ref, "a": a if has(a) else None}
+synoptics = {
+    "id": "synoptic-gospels-shared", "kind": "venn",
+    "title": "The synoptic Gospels: what they share",
+    "caption": "Matthew, Mark and Luke are called the synoptic Gospels, from the Greek for \"seen together\", because they tell many of the same events, often in "
+               "the same order and the same words. Nearly all of Mark is also in Matthew, and more than half of it in Luke (B. H. Streeter's count, 1924). "
+               "Matthew and Luke also share much teaching that Mark does not have, and each has material of its own. The circles show where a passage is "
+               "found, not how long it is; John stands apart and is not shown.",
+    "sets": [{"k": "mk", "label": "Mark"}, {"k": "mt", "label": "Matthew"}, {"k": "lk", "label": "Luke"}],
+    "regions": [
+        {"in": ["mt", "mk", "lk"], "label": "In all three", "sub": "the \"triple tradition\"", "items": [
+            vi("The baptism of Jesus", "Matthew 3:13-17; Mark 1:9-11; Luke 3:21-22"), vi("The parable of the sower", "Matthew 13:1-9; Mark 4:1-9; Luke 8:4-8"),
+            vi("Feeding the five thousand", "Matthew 14:13-21; Mark 6:32-44; Luke 9:10-17"), vi("The transfiguration", "Matthew 17:1-8; Mark 9:2-8; Luke 9:28-36", "transfiguration")]},
+        {"in": ["mt", "mk"], "label": "Matthew and Mark", "sub": "", "items": [
+            vi("Walking on the water", "Matthew 14:22-33; Mark 6:45-52"), vi("The Canaanite woman's daughter", "Matthew 15:21-28; Mark 7:24-30"),
+            vi("Feeding the four thousand", "Matthew 15:32-39; Mark 8:1-10")]},
+        {"in": ["mk", "lk"], "label": "Mark and Luke", "sub": "", "items": [
+            vi("The man with an unclean spirit at Capernaum", "Mark 1:23-28; Luke 4:33-37"), vi("The exorcist who was not one of the Twelve", "Mark 9:38-40; Luke 9:49-50"),
+            vi("The widow's offering", "Mark 12:41-44; Luke 21:1-4")]},
+        {"in": ["mt", "lk"], "label": "Matthew and Luke", "sub": "mostly teaching", "items": [
+            vi("The Beatitudes", "Matthew 5:3-12; Luke 6:20-23", "beatitudes"), vi("The Lord's Prayer", "Matthew 6:9-13; Luke 11:2-4", "lords-prayer"),
+            vi("The centurion's servant", "Matthew 8:5-13; Luke 7:1-10"), vi("The lost sheep", "Matthew 18:12-14; Luke 15:3-7")]},
+        {"in": ["mt"], "label": "Matthew only", "sub": "", "items": [
+            vi("The wise men from the east", "Matthew 2:1-12", "magi"), vi("The wheat and the weeds", "Matthew 13:24-30, 36-43"),
+            vi("The sheep and the goats", "Matthew 25:31-46")]},
+        {"in": ["mk"], "label": "Mark only", "sub": "only a few passages", "items": [
+            vi("The seed that grows by itself", "Mark 4:26-29"), vi("The blind man at Bethsaida", "Mark 8:22-26"),
+            vi("The young man who fled naked", "Mark 14:51-52")]},
+        {"in": ["lk"], "label": "Luke only", "sub": "", "items": [
+            vi("The Good Samaritan", "Luke 10:25-37"), vi("The prodigal son", "Luke 15:11-32"), vi("Zacchaeus", "Luke 19:1-10", "zacchaeus"),
+            vi("The road to Emmaus", "Luke 24:13-35", "emmaus")]},
+    ],
+    "views": [
+        {"title": "Mark first, and a second source",
+         "text": "Most scholars today hold that Mark was written first and that Matthew and Luke each used it, along with a collection of Jesus' sayings, "
+                 "now lost, that they call Q (from the German Quelle, \"source\"). Luke says plainly that he used earlier accounts handed down \"by the initial "
+                 "eyewitnesses and servants of the word\" (Luke 1:1-3)."},
+        {"title": "Other answers",
+         "text": "Some hold Mark came first but that Luke used Matthew, with no Q (the Farrer view). The early church put Matthew first: Augustine thought Mark "
+                 "followed Matthew as his abridger (Harmony of the Gospels 1.2.4), and some still hold Matthew first, with Mark drawing on both Matthew and Luke "
+                 "(the Griesbach view). Papias, about AD 120, says Mark wrote down Peter's preaching (Eusebius, Church History 3.39)."},
+        {"title": "Why it matters",
+         "text": "However the three are related, the church has received each as Scripture in its own right. Their agreement shows a shared witness to the same "
+                 "events; their differences show four writers, each with his own purpose, choosing and ordering what they tell."},
+    ],
+    "refs": ["Luke 1:1-4", "Matthew 1-28", "Mark 1-16", "Luke 1-24"],
+    "articles": ["synoptic-gospels", "gospels", "matthew", "mark", "luke", "luke-gospel-of"],
+    "first_on": ["synoptic-gospels"],
+}
+
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics)
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "parallel":
         out = list(d["top"]["names"])
         for s in d["segments"]:
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
-    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages"):
+    if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
@@ -3028,10 +3079,10 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared"}
 SECTIONS = [("Old Testament", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations", "patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel", "tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests", "priestly-courses", "judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets", "house-of-omri", "exile", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates", "feasts", "between-the-testaments", "hasmoneans"]),
-            ("New Testament", ["genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
+            ("New Testament", ["synoptic-gospels-shared", "genealogy-of-jesus", "herods", "judea-under-rome", "herods-temple", "jewish-parties", "life-of-christ", "passion-week", "twelve-apostles", "money-in-wages", "acts-and-letters"]),
             ("Across Scripture", ["covenants", "seventy-weeks", "shield-of-the-trinity", "seven-councils", "canon-shelves", "baptism-views", "lords-supper-views", "revelation-seals-trumpets-bowls", "already-not-yet", "order-of-salvation", "millennium-views"])]
 _byid = {d["id"]: d for d in ALL}
 assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every diagram belongs in exactly one browse section"
@@ -3074,6 +3125,7 @@ BLURB = {
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
+    "synoptic-gospels-shared": "Matthew, Mark and Luke in three circles: what all three tell, what two share, and what is each one's own, with examples.",
     "order-of-salvation": "The ordo salutis step by step in the Reformed, Lutheran, Wesleyan and Catholic traditions, and where they differ most.",
     "already-not-yet": "The two ages overlapping between Christ's first and second comings, and eight things that are ours now with what is still to come.",
     "revelation-seals-trumpets-bowls": "The seven seals, trumpets and bowls side by side, with the parallels between them and the two main ways of ordering them.",
@@ -3093,6 +3145,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

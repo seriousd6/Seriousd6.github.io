@@ -1,0 +1,241 @@
+{
+ "id": "synoptic-gospels-shared",
+ "kind": "venn",
+ "title": "The synoptic Gospels: what they share",
+ "caption": "Matthew, Mark and Luke are called the synoptic Gospels, from the Greek for \"seen together\", because they tell many of the same events, often in the same order and the same words. Nearly all of Mark is also in Matthew, and more than half of it in Luke (B. H. Streeter's count, 1924). Matthew and Luke also share much teaching that Mark does not have, and each has material of its own. The circles show where a passage is found, not how long it is; John stands apart and is not shown.",
+ "sets": [
+  {
+   "k": "mk",
+   "label": "Mark"
+  },
+  {
+   "k": "mt",
+   "label": "Matthew"
+  },
+  {
+   "k": "lk",
+   "label": "Luke"
+  }
+ ],
+ "regions": [
+  {
+   "in": [
+    "mt",
+    "mk",
+    "lk"
+   ],
+   "label": "In all three",
+   "sub": "the \"triple tradition\"",
+   "items": [
+    {
+     "label": "The baptism of Jesus",
+     "ref": "Matthew 3:13-17; Mark 1:9-11; Luke 3:21-22",
+     "a": null
+    },
+    {
+     "label": "The parable of the sower",
+     "ref": "Matthew 13:1-9; Mark 4:1-9; Luke 8:4-8",
+     "a": null
+    },
+    {
+     "label": "Feeding the five thousand",
+     "ref": "Matthew 14:13-21; Mark 6:32-44; Luke 9:10-17",
+     "a": null
+    },
+    {
+     "label": "The transfiguration",
+     "ref": "Matthew 17:1-8; Mark 9:2-8; Luke 9:28-36",
+     "a": "transfiguration"
+    }
+   ]
+  },
+  {
+   "in": [
+    "mt",
+    "mk"
+   ],
+   "label": "Matthew and Mark",
+   "sub": "",
+   "items": [
+    {
+     "label": "Walking on the water",
+     "ref": "Matthew 14:22-33; Mark 6:45-52",
+     "a": null
+    },
+    {
+     "label": "The Canaanite woman's daughter",
+     "ref": "Matthew 15:21-28; Mark 7:24-30",
+     "a": null
+    },
+    {
+     "label": "Feeding the four thousand",
+     "ref": "Matthew 15:32-39; Mark 8:1-10",
+     "a": null
+    }
+   ]
+  },
+  {
+   "in": [
+    "mk",
+    "lk"
+   ],
+   "label": "Mark and Luke",
+   "sub": "",
+   "items": [
+    {
+     "label": "The man with an unclean spirit at Capernaum",
+     "ref": "Mark 1:23-28; Luke 4:33-37",
+     "a": null
+    },
+    {
+     "label": "The exorcist who was not one of the Twelve",
+     "ref": "Mark 9:38-40; Luke 9:49-50",
+     "a": null
+    },
+    {
+     "label": "The widow's offering",
+     "ref": "Mark 12:41-44; Luke 21:1-4",
+     "a": null
+    }
+   ]
+  },
+  {
+   "in": [
+    "mt",
+    "lk"
+   ],
+   "label": "Matthew and Luke",
+   "sub": "mostly teaching",
+   "items": [
+    {
+     "label": "The Beatitudes",
+     "ref": "Matthew 5:3-12; Luke 6:20-23",
+     "a": null
+    },
+    {
+     "label": "The Lord's Prayer",
+     "ref": "Matthew 6:9-13; Luke 11:2-4",
+     "a": "lords-prayer"
+    },
+    {
+     "label": "The centurion's servant",
+     "ref": "Matthew 8:5-13; Luke 7:1-10",
+     "a": null
+    },
+    {
+     "label": "The lost sheep",
+     "ref": "Matthew 18:12-14; Luke 15:3-7",
+     "a": null
+    }
+   ]
+  },
+  {
+   "in": [
+    "mt"
+   ],
+   "label": "Matthew only",
+   "sub": "",
+   "items": [
+    {
+     "label": "The wise men from the east",
+     "ref": "Matthew 2:1-12",
+     "a": "magi"
+    },
+    {
+     "label": "The wheat and the weeds",
+     "ref": "Matthew 13:24-30, 36-43",
+     "a": null
+    },
+    {
+     "label": "The sheep and the goats",
+     "ref": "Matthew 25:31-46",
+     "a": null
+    }
+   ]
+  },
+  {
+   "in": [
+    "mk"
+   ],
+   "label": "Mark only",
+   "sub": "only a few passages",
+   "items": [
+    {
+     "label": "The seed that grows by itself",
+     "ref": "Mark 4:26-29",
+     "a": null
+    },
+    {
+     "label": "The blind man at Bethsaida",
+     "ref": "Mark 8:22-26",
+     "a": null
+    },
+    {
+     "label": "The young man who fled naked",
+     "ref": "Mark 14:51-52",
+     "a": null
+    }
+   ]
+  },
+  {
+   "in": [
+    "lk"
+   ],
+   "label": "Luke only",
+   "sub": "",
+   "items": [
+    {
+     "label": "The Good Samaritan",
+     "ref": "Luke 10:25-37",
+     "a": null
+    },
+    {
+     "label": "The prodigal son",
+     "ref": "Luke 15:11-32",
+     "a": null
+    },
+    {
+     "label": "Zacchaeus",
+     "ref": "Luke 19:1-10",
+     "a": "zacchaeus"
+    },
+    {
+     "label": "The road to Emmaus",
+     "ref": "Luke 24:13-35",
+     "a": "emmaus"
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "title": "Mark first, and a second source",
+   "text": "Most scholars today hold that Mark was written first and that Matthew and Luke each used it, along with a collection of Jesus' sayings, now lost, that they call Q (from the German Quelle, \"source\"). Luke says plainly that he used earlier accounts handed down \"by the initial eyewitnesses and servants of the word\" (Luke 1:1-3)."
+  },
+  {
+   "title": "Other answers",
+   "text": "Some hold Mark came first but that Luke used Matthew, with no Q (the Farrer view). The early church put Matthew first: Augustine thought Mark followed Matthew as his abridger (Harmony of the Gospels 1.2.4), and some still hold Matthew first, with Mark drawing on both Matthew and Luke (the Griesbach view). Papias, about AD 120, says Mark wrote down Peter's preaching (Eusebius, Church History 3.39)."
+  },
+  {
+   "title": "Why it matters",
+   "text": "However the three are related, the church has received each as Scripture in its own right. Their agreement shows a shared witness to the same events; their differences show four writers, each with his own purpose, choosing and ordering what they tell."
+  }
+ ],
+ "refs": [
+  "Luke 1:1-4",
+  "Matthew 1-28",
+  "Mark 1-16",
+  "Luke 1-24"
+ ],
+ "articles": [
+  "synoptic-gospels",
+  "gospels",
+  "matthew",
+  "mark",
+  "luke",
+  "luke-gospel-of"
+ ],
+ "first_on": [
+  "synoptic-gospels"
+ ]
+}
