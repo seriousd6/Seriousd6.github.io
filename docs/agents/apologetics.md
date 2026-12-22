@@ -107,8 +107,7 @@ checklist with the commit.
   answer, not on a concession. No "neither is proof", "those are fair points" or "history cannot decide it for you" endings. Lead
   with the strongest positive evidence: enemies' admissions, details no one would invent, hostile witnesses, independent agreement.
   Strength never loosens accuracy: sources only, "most" where there is no count, silence worded as what the record shows. Brief
-  hostile-read helpers to test accuracy, not to soften conclusions. Pages strengthened so far: jesus-resurrection,
-  resurrection-other-explanations, did-jesus-exist, can-the-bible-be-trusted, gospels-eyewitness; the other answers still to check.
+  hostile-read helpers to test accuracy, not to soften conclusions. All 179 answers were strengthened to this standard on 2026-12-22 (by file, with Sonnet helpers under a shared brief; N - theology read every batch). New answers must meet it from the first draft.
 
 - Never repeat a live answer: deepen it on its own address.
 - Nothing from memory on a page. The plans' titles and years are unverified.
