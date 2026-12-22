@@ -92,8 +92,8 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 68 | hebrews 10 (11); hebrews 11 (14); hebrews 12 (9) | 34 | live | ba9c3c895 |
 | 69 | hebrews 13 (9); james 1 (19) | 28 | live | ba9c3c895 |
 | 70 | james 2 (15); james 3 (7); james 4 (7); james 5 (9) | 38 | live | 5dc3c393f |
-| 71 | 1peter 1 (13); 1peter 2 (14); 1peter 3 (6) | 33 | live | this push |
-| 72 | 1peter 4 (12); 1peter 5 (6); 2peter 1 (8); 2peter 2 (8) | 34 | live | this push |
+| 71 | 1peter 1 (13); 1peter 2 (14); 1peter 3 (6) | 33 | live | 2546bb196 |
+| 72 | 1peter 4 (12); 1peter 5 (6); 2peter 1 (8); 2peter 2 (8) | 34 | live | 2546bb196 |
 | 73 | 2peter 3 (10); 1john 1 (7); 1john 2 (10) | 27 | assigned | B - Reader helper, 2026-12-22 |
 | 74 | 1john 3 (16); 1john 4 (6) | 22 | assigned | B - Reader helper, 2026-12-22 |
 | 75 | 1john 5 (21); 2john 1 (5); 3john 1 (5); jude 1 (14) | 45 | assigned | B - Reader helper, 2026-12-22 |
