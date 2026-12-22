@@ -46,6 +46,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 | New Testament | The twelve apostles in the four lists | `twelve-apostles` | Four lists compared | 979a1ea16 |
 | New Testament | Money in the New Testament, in days' wages | `money-in-wages` | Chart in days' wages | 38c721bd3 |
 | New Testament | Acts, from Jerusalem to Rome, with Paul's letters | `acts-and-letters` | Rings and timeline | 979a1ea16 |
+| Across Scripture | Jerusalem growing, from David to AD 70 | `jerusalem-growing` | Plan, not to scale | 241feec00 |
 | Across Scripture | The covenants of God, one after another | `covenants` | Chain of cards | fdf5b1a02 |
 | Across Scripture | Daniel's seventy weeks: how they have been counted | `seventy-weeks` | Readings compared | fdf5b1a02 |
 | Across Scripture | The Shield of the Trinity | `shield-of-the-trinity` | Diagram with Scripture | 0df1bd4aa |
@@ -66,7 +67,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26, 39, 44, 40, 41, 46, 49 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19, 26, 39, 44, 40, 41, 46, 49, 35 (2026-12-21).
 Queue, cheapest first:
 
 - [x] 43 Ten Commandments: two tablets with both numberings (compare)
@@ -89,5 +90,5 @@ Queue, cheapest first:
 - [x] 41 Order of salvation in lanes (N - theology reads)
 - [x] 46 The synoptic Gospels' shared material (Venn)
 - [x] 49 The canon as a bookshelf by kind (shelf)
-- [ ] 35 Jerusalem growing over time: ask N - Bible Study first (their /maps/#jerusalem)
+- [x] 35 Jerusalem growing over time (schematic plan, links to /maps/#jerusalem; B - Biblepedia chose this)
 - Covered already: 28 (millennium-views), 42 (canon-shelves).
