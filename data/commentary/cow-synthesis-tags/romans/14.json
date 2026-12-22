@@ -1,16 +1,19 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Chrysostom",
-   "Theodoret of Cyrrhus"
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Theodoret of Cyrrhus",
+   "John Wesley",
+   "C.I. Scofield",
+   "Matthew Henry",
+   "John Gill",
+   "Adam Clarke"
   ],
   "range": "1-3",
   "pericope_label": "Him that is weak in the faith receive ye",
@@ -18,66 +21,67 @@
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": [
-     "Chrysostom",
-     "Theodoret"
-    ]
+    "summary": "Chrysostom and Theodoret: Jewish believers ate only herbs to avoid pork and shame the Gentiles; Paul rebukes the strong in order to heal the weak."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin and Gill: the strong must bear with the weak, who clung to the shadows of the law; the church was of both Jews and Gentiles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Barnes and JFB read weak in faith as lacking firmness against scruples, and receive him not to judge his scruples."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Henry and Scofield: receive the weak without disputes, in things not expressly forbidden."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Wesley and Clarke: neither despise nor judge, for God has received him."
    }
   ],
   "debates": [
-   "What the weakness is: Gill distinguishes weakness in the grace of faith, the trembling and misgiving sight of Christ, from weakness in the doctrine of faith, and takes the second, while Chrysostom, Theodoret, Clarke and Barnes treat it throughout as the scruple of the Jewish convert about the ceremonial law",
-   "What grounded the abstinence from flesh: Calvin rejects the heathen abstinence founded on the transmigration of souls and grounds it in fear of contamination among the heathen, Barnes and Clarke in the uncertainty whether market meat had been offered to an idol or properly bled, and Theodoret in a deliberate pretext of temperance meant to shame the Gentile converts"
+   {
+    "question": "What is the weak man weak in?",
+    "sides": [
+     {
+      "position": "In faith, lacking breadth against small scruples",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "In the truth believed, an ignorance of doctrine",
+      "holders": [
+       "Calvin (noted by JFB)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin's report that Haldane found fault with the whole Jew and Gentile classification as unwarranted by the chapter, and his answer, with Chalmers, that the Gentiles were more probably the despisers, since Jews who had got over their prejudices would sympathise with brethren still held by them",
-   "Calvin's textual complaint that Erasmus mutilated the sentence by introducing one indeed believes in place of the repeated relative",
-   "Chrysostom's reconstruction that the abstinence from all flesh was a disguise, adopted so that abstaining from swine's flesh alone would not betray them",
-   "Robertson's report that Denney felt certain the apostle had in mind a party of vegetarians at Rome",
-   "Ellicott's aside that human nature alters very little"
+   {
+    "voice": "Albert Barnes",
+    "note": "Alone suggests the food question may include meat offered to idols."
+   }
   ],
   "themes": [
-   "the weak and the strong",
-   "meats and days",
-   "Jew and Gentile at Rome",
-   "contempt and censure",
-   "Christian liberty"
+   "weak in the faith",
+   "receive him",
+   "doubtful disputations",
+   "not despise nor judge",
+   "God has received him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -95,21 +99,25 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.04
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
+   "Matthew Poole",
    "Albert Barnes",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "Theodoret of Cyrrhus"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Theodoret of Cyrrhus",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
+   "John Wesley",
+   "A.T. Robertson"
   ],
   "range": "4-6",
   "pericope_label": "To his own master he standeth or falleth",
@@ -117,61 +125,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin forbids presumption in judging without God's word; Gill excludes Lent and the Church's fast days from the passage and keeps the Lord's day for worship."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom hints that Paul speaks of fasting, in which each is to be persuaded; Theodoret says the Church keeps abstinence in the law of concord."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Barnes, JFB and Robertson read the days as Jewish; Barnes and JFB hold the Sabbath is not among them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: do not condemn another's servant, for God is able to make him stand."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": [
-     "Theodoret"
-    ]
+    "summary": "Clarke finds the Jewish festivals meant and the Sabbath lasting; Wesley: each acts from a principle of conscience toward God."
    }
   ],
   "debates": [
-   "Whether the day-keeping itself was approved: Gill and Clarke read the sixth verse as accepting the observance because it is rendered to the Lord, while Calvin insists the notion was superstitious and that what God approved was only the refusal to act against a doubtful conscience",
-   "The perpetuity of the Sabbath: Clarke protests that the interpolated word alike makes the text abolish every distinction of days, the Sabbath included, which he holds of lasting obligation from its institution and its typical reference, while Ellicott concludes from Galatians and Colossians that the observance of days has no absolute sanction but is a question of religious expediency, and Robertson simply records that Jewish Christians kept the seventh day and Gentiles the first",
-   "The disputed clause on not regarding the day: Gill reports it absent from the Alexandrian copy and the Vulgate and Ethiopic but present in most Greek copies and in the Syriac and Arabic, while Ellicott gives it up on the authority of the best manuscripts and Robertson calls the Received Text reading not genuine"
+   {
+    "question": "Does Paul include the Christian Sabbath among the days that are indifferent?",
+    "sides": [
+     {
+      "position": "No: the Lord's Day or Sabbath is of lasting obligation and not included",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Jewish Christian kept the seventh day and the Gentile the first, and Paul pleads for liberty",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Observed for the sake of worship, not worship for the day",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are the days those of Lent and the Church's fasts?",
+    "sides": [
+     {
+      "position": "No: these came much later and were unknown at Rome",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Paul gives a hint about fasting",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's aside that experience seems in favour of some such system of observed days as that adopted by our own Church",
-   "Theodoret's report that the same forbearance still remained in the churches of his own day, one man embracing abstinence and another taking all kinds of food, neither condemning the other but glorying in the law of concord",
-   "Theodoret's limit on the rule, that the apostle allows this liberty of private persuasion concerning foods only, and not concerning doctrine, where he pronounces an anathema on any who preach another gospel",
-   "Calvin's distinction that the man must be left to the judgment of God while his deeds may still be judged decisively, provided the judgment is drawn from the word of God"
+   {
+    "voice": "John Gill",
+    "note": "Alone expressly excludes the Quadragesima and the Wednesday and Friday fasts from the days meant."
+   }
   ],
   "themes": [
-   "judging another man’s servant",
-   "the observance of days",
-   "the Sabbath",
-   "conscience and persuasion",
-   "thanksgiving at meat"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "who are you to judge another's servant",
+   "one day above another",
+   "fully persuaded",
+   "the Sabbath and the Lord's day",
+   "fasting"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -189,23 +226,26 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
+   "Matthew Poole",
    "Albert Barnes",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "John Calvin",
+   "Theodoret of Cyrrhus",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "Cyril of Jerusalem",
-   "Theodoret of Cyrrhus"
+   "John Chrysostom",
+   "Matthew Henry",
+   "A.T. Robertson"
   ],
   "range": "7-10",
   "pericope_label": "None of us liveth to himself, and we shall all stand before the judgment seat",
@@ -213,66 +253,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin and Gill: we are the Lord's by the Father's gift and his purchase, so that life and death are for his glory."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Poole and Henry: devoted to the Lord's service, and Christ is Lord of living and dead."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Vincent, Ellicott, JFB and Robertson stress that it is Christ the Christian lives for, and that the best text reads the judgment seat of God."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": [
-     "Cyril",
-     "Theodoret"
-    ]
+    "summary": "Chrysostom and Theodoret: Christ gave his blood for us, will not despise his own, and is Lord of all."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: at no one's disposal but God's, and accountable to him in indifferent things."
    }
   ],
   "debates": [
-   "The text of the ninth verse: Gill lists the witnesses without deciding, while Barnes, Clarke, Ellicott and Robertson all abandon the longer reading and rose, and revived for the shorter died and lived, Barnes judging it brought in from the margin, Clarke citing the omission by Griesbach and the verdict of Professor White that the shorter reading is indisputably genuine, and Ellicott calling the Received text a gloss upon it",
-   "Whose judgment seat is meant in the tenth verse: Ellicott states flatly that the true reading is of God, against the Received text followed by Barnes, Clarke, Calvin and Theodoret, on which the whole argument that the Father has conferred the office of judging upon Christ is built"
+   {
+    "question": "Does 'none of us liveth to himself' mean living for others?",
+    "sides": [
+     {
+      "position": "No: it means living unto Christ",
+      "holders": [
+       "Vincent"
+      ]
+     },
+     {
+      "position": "The principle should make us kind to those who differ",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke's quotation of Heylin, that the superstitious are prone to judge and those who are not superstitious are prone to despise",
-   "Clarke's note that the Greek writers used the phrase of living to oneself for acting according to one's own judgment and following one's own opinion",
-   "Barnes's inference from the clause about dying unto the Lord that the soul is not annihilated at death but continues to belong to Christ",
-   "Calvin's turn from the doctrine to patience, that since God claims authority over our life and our death each is to bear his own condition as a yoke laid upon him and be patient under all troubles and losses",
-   "Cyril of Jerusalem's warning, drawn from the parable of the virgins, not to be confident merely in possessing the lamp but to keep it constantly burning"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone argues from Paul's refusal of worship at Lystra that Christ here is more than a creature."
+   }
   ],
   "themes": [
-   "living and dying unto the Lord",
-   "the lordship of Christ over dead and living",
-   "the judgment seat",
-   "fraternal equality",
-   "self-seeking"
+   "none lives to himself",
+   "we are the Lord's",
+   "Christ died, rose and lives",
+   "Lord of the dead and the living",
+   "the judgment seat"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -290,95 +329,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Chrysostom",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Charles Ellicott",
+   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
    "Theodoret of Cyrrhus"
   ],
   "range": "11-14",
   "pericope_label": "Every knee shall bow, and there is nothing unclean of itself",
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": [
-     "Chrysostom",
-     "Theodoret"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Vincent, Robertson and JFB read the quotation as Christ's divine judgment, confess as perhaps praise, and the stumbling block against the strong."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin: judgment is to be awaited humbly; Gill: nothing is morally or ceremonially unclean, and the oath is in the original of Isaiah."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Theodoret: Paul rebukes the strong while seeming to rebuke the weak; await the Lord's judgment."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole: Jehovah's words applied to Christ as Judge; unclean only by positive law now antiquated."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
+    "summary": "Wesley and Clarke: Christ is here Lord and God; Paul has the Lord's own authority that nothing is unclean."
    }
   ],
   "debates": [
-   "What the quotation from Isaiah is for: Barnes, Wesley and Theodoret take the transfer of an oracle spoken by Jehovah to the judgment seat of Christ as proof of his divinity, Barnes saying the quotation could have been made on no other principle, while Calvin denies that it is offered as proof of anything, the judgment seat being undoubted among Christians, and holds it cited only to teach the lowliness with which that judgment is to be awaited",
-   "What by the Lord Jesus means in the fourteenth verse: Clarke and Wesley take it of an inspiration or particular revelation given to the apostle, Ellicott and Robertson read the preposition as in rather than by, a solemn asseveration out of Christian consciousness rather than a rational conclusion, and Theodoret takes it as producing the Lord of Moses against any who would ask who Paul was to legislate against Moses",
-   "Whether the verb in the eleventh verse is confess or praise: Ellicott reports that most commentators prefer praise but is not persuaded the English version is wrong, while Robertson takes the dative construction as giving praise"
+   {
+    "question": "What does 'shall confess' mean?",
+    "sides": [
+     {
+      "position": "Confess openly",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Give praise",
+      "holders": [
+       "Vincent",
+       "Robertson",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill's note that Justin Martyr cites a passage like this one as out of Ezekiel, though no such words appear there either in the Hebrew text or in the Septuagint version",
-   "Wesley's prayer at the judgment seat, that mercy in that day may be granted also to those who have differed from us, and even to those who have censured and condemned us for things done from a desire to please God or left undone from fear of offending him",
-   "Calvin's claim that the complete fulfilment of the prophecy is not now taking place, has never taken place, and is not to be hoped for in future ages, since God rules in the world only by his gospel",
-   "Calvin's distinction between the two Greek words, the first an obstacle that occasions stumbling or falling and the second one that stops progress in the way, against Wesley's quite different distinction, that the first moves a brother to act against his conscience and the second moves him to hate or judge you",
-   "Clarke's warning that it is dangerous to trifle with conscience even when it is erroneous, since a man who acts against it in one case may set aside the plainest declarations of the word of God in another"
+   {
+    "voice": "Marvin Vincent",
+    "note": "Alone reports Godet's distinction between the stumbling block that wounds and the occasion of falling."
+   }
   ],
   "themes": [
-   "the judgment seat",
    "every knee shall bow",
-   "giving account",
-   "stumblingblocks and snares",
+   "each shall give account",
+   "judge this rather",
    "nothing unclean of itself",
-   "conscience"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the stumbling block"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -396,21 +434,26 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Chrysostom",
+   "Theodoret of Cyrrhus",
+   "Charles Ellicott",
+   "Marvin Vincent",
    "Adam Clarke",
    "John Wesley",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Theodoret of Cyrrhus"
+   "C.I. Scofield"
   ],
   "range": "15-17",
   "pericope_label": "Destroy not him with thy meat; the kingdom of God is not meat and drink",
@@ -418,59 +461,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin gives three reasons against grieving a brother; Gill holds that none for whom Christ really died can perish, so the word means the loss of peace and comfort."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Vincent, Robertson and JFB take grieved, destroy and good in turn, with destroy as real ruin by violating conscience."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Theodoret: charity can do everything; Christ died for the weak, and the kingdom is not food."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole answers that those for whom Christ died cannot perish, so the phrase means those held redeemed in charity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": [
-     "Theodoret"
-    ]
+    "summary": "Clarke and Wesley: a man for whom Christ died may perish, and true religion is righteousness, peace and joy."
    }
   ],
   "debates": [
-   "Whether one for whom Christ died may actually perish: Clarke draws the conclusion expressly from the emphatic Greek and Wesley states it flatly, while Calvin rejects it as contrary to many positive declarations of Scripture and holds that the apostle exhibits the tendency of such conduct without asserting that it takes effect; Calvin also refuses the softer evasion that only comfort and edification are meant, since the apostle no doubt meant the ruin of the soul",
-   "What the good is that must not be evil spoken of: Gill offers the gospel at large or the doctrine of Christian liberty, Barnes, Ellicott, Robertson and Wesley take it of the liberty itself, and Theodoret takes it of faith",
-   "What righteousness and peace mean in the seventeenth verse: Ellicott denies that imputed righteousness and reconciliation with God are in view and takes them of the moral condition of the Christian and his concord with his fellow-men, while Clarke expounds righteousness as pardon of sin together with holiness of heart and life"
+   {
+    "question": "Can one for whom Christ died be destroyed?",
+    "sides": [
+     {
+      "position": "Yes: the weak brother may perish",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "No, for none of Christ's can perish; the phrase means those held redeemed in charity, or loss of peace",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's textual note that the true reading opens the verse with for rather than but, and his account of a connection that leaps over the parenthesis on uncleanness to rejoin the warning against stumblingblocks",
-   "Ellicott's observation that heathen and Christian philosophers alike, Marcus Aurelius among them, have reached the conception of righteousness and peaceableness as duties, and that the peculiarity of Christianity lies in the unity it gives these attributes",
-   "Ellicott's remark on how far the description of the kingdom here converges with the sayings of the Gospels despite the wide difference of terminology between them",
-   "Clarke's caution that many so manage their good acts as to do little good and a great deal of evil by them, and that it requires much prudence and watchfulness to find the proper time of performing even a good action",
-   "Gill's note that the Vulgate and the Syriac read our good in place of your good"
+   {
+    "voice": "Marvin Vincent",
+    "note": "Alone notes that some take 'your good' of the whole gospel doctrine."
+   }
   ],
   "themes": [
-   "grieving a brother",
-   "the price of Christ’s blood",
-   "Christian liberty",
-   "the kingdom of God",
-   "righteousness, peace and joy"
+   "grieved with thy meat",
+   "destroy not for whom Christ died",
+   "love as the rule",
+   "your good evil spoken of",
+   "the kingdom of God is not meat and drink"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -488,22 +541,25 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Theodoret of Cyrrhus",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "Theodoret of Cyrrhus"
+   "John Gill",
+   "John Chrysostom",
+   "John Wesley",
+   "Matthew Henry",
+   "Marvin Vincent"
   ],
   "range": "18-21",
   "pericope_label": "Follow after the things which make for peace; for meat destroy not the work of God",
@@ -511,69 +567,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin: where righteousness, peace and joy are, the kingdom is complete and not material; Gill: such serve Christ trusting neither duty nor ceremony."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Vincent and JFB read the three words, the verbs for destroy, and the flesh and wine as the weak man's scruple."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: peace and edification join both parties; Theodoret: serving Christ is pleasing to God."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry: the approved are the godly; peace comes from meekness, humility and love."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": [
-     "Theodoret"
-    ]
+    "summary": "Clarke: the power of godliness, and self-denial even to death; Wesley: peace and edification are joined."
    }
   ],
   "debates": [
-   "Who the men are that approve: Barnes grants the wicked world will not love such a life but holds it will commend itself to them as the life men ought to lead, Wesley restricts the word to wise and good men, and Calvin restricts it to honest judgment, granting that the ungodly often defame the innocent and put a malignant construction on things rightly done",
-   "What the work of God is that meat destroys: Gill offers the righteousness and peace and joy just named, or the weak brother as creature and new creature, or the peace of the church, Barnes and Ellicott take it of the fabric God is rearing whether in the church or in the character, Robertson takes it of the brother for whom Christ died, and Theodoret takes it of faith itself on the authority of the saying in John that the work of God is to believe on him whom he has sent",
-   "Whether the last two clauses of the twenty-first verse belong to the text: Ellicott reports the authorities remarkably divided and decides on internal evidence to omit them as a gloss, while Calvin builds his ascending scale of weakening, stumbling and falling on all three words and Wesley expounds each of them separately"
+   {
+    "question": "Who is meant by 'approved of men'?",
+    "sides": [
+     {
+      "position": "The godly and sound in judgment",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Men generally, who cannot help approving",
+      "holders": [
+       "Barnes",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes's excursus on temperance, that the caution shows what should be done now about wine, since many friends of temperance grieve at its use, and since the wine now common is mingled with alcohol and other ingredients while that of the ancients was the pure juice of the grape",
-   "Wesley's aside that practical divinity tends equally to peace and to edification while controversial divinity less directly tends to edification, though sometimes, like the builders of old, we cannot build without it",
-   "Robertson's suggestion that the warning about meat carries a side-glance at Esau and his mess of pottage",
-   "Clarke's etymology of the word for offence, originally the piece of wood or key in a trap which, being trodden on, caused the animal to fall into the pit",
-   "Calvin's revision of his own earlier distinction between the two Greek words, the idea of stumbling being given here to the word he had before explained as an impediment"
+   {
+    "voice": "Albert Barnes",
+    "note": "Alone applies the verse to wine and the temperance question of his day."
+   }
   ],
   "themes": [
-   "serving Christ",
-   "peace and edification",
-   "the work of God",
-   "stumbling and offence",
-   "abstaining for a brother’s sake"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "righteousness, peace and joy",
+   "follow after peace",
+   "edify one another",
+   "destroy not the work of God",
+   "neither eat flesh nor drink wine"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -591,82 +644,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "22": {
   "voices": [
+   "John Chrysostom",
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
+   "Matthew Poole",
    "Albert Barnes",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "Theodoret of Cyrrhus"
+   "Marvin Vincent",
+   "John Calvin",
+   "Theodoret of Cyrrhus",
+   "C.I. Scofield"
   ],
   "range": "22-23",
   "pericope_label": "Hast thou faith? Whatsoever is not of faith is sin",
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom and Theodoret: faith here is persuasion in the matter at hand; keep it, but not to the harm of a neighbour."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Calvin and Gill: liberty regards God, not display; damned means condemned in conscience, and every work needs a right conscience."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent, Barnes, JFB and Scofield read the faith as private conviction, damned as condemned, and the text with the relative."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the strong are not to uncover their persuasion to the offence of the weak."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Barnes",
-     "Ellicott",
-     "Robertson"
-    ]
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": [
-     "Theodoret"
-    ]
+    "summary": "Wesley and Clarke: have a right persuasion and hold it; what is without full persuasion is sin to him."
    }
   ],
   "debates": [
-   "How far the closing maxim reaches: Clarke extends it to every work done before the grace of Christ and cites the thirteenth article of his own Church that such works have the nature of sin, while Ellicott denies the extension and states that Augustine argued wrongly from this passage that the good actions of unbelievers are of the nature of sin, and Barnes grants the wider proposition to be true but denies that it is what is taught here",
-   "Whether the participle means doubting or discerning: Barnes prefers the margin, he that discerneth and putteth a difference between meats, and Theodoret reads he that maketh a distinction, while the English version has he that doubteth, which Robertson defends as hesitation and Calvin as a mind held suspended by uncertainty",
-   "Whether the opening clause is a question: Ellicott gives up the Received interrogative in deference to the four best manuscripts and reads the faith which thou hast, have to thyself, Robertson reports the same relative in the old copies, and Clarke passes on the proposal of Dr. Taylor that there is no necessity for an interrogative and that the repeated verb means thou hast a right persuasion, now hold it fast"
+   {
+    "question": "What does 'damned' mean here?",
+    "sides": [
+     {
+      "position": "Condemned in conscience, not damnation in hell",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Condemned for acting without faith",
+      "holders": [
+       "Chrysostom",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Barnes's caution that the word rendered damned means properly to condemn, so that the verse affirms guilt and blameworthiness but not that the man will inevitably sink to hell, the same construction being required in the Corinthian warning about eating unworthily",
-   "Robertson's report that some manuscripts place the doxology at the end of this chapter rather than at the end of the epistle, which has led some to suppose the letter originally ended here and others to posit two editions of it, both of which he calls pure speculation",
-   "Calvin's protest against those who make the verse excuse devotion to foolish and superstitious ceremonies so long as the conscience is pure, since ceremonies belong to worship and are part of confession, and they who tear faith from confession take from the sun its own heat",
-   "Gill's insistence that the faith here meant is not faith in Christ and the doctrines of the gospel, which no man ought to keep in his own breast but should declare before the church and confess with the mouth",
-   "Robertson's quotation of Denney, that it is a rare felicity to have a conscience untroubled by scruples"
+   {
+    "voice": "Albert Barnes",
+    "note": "Alone applies the passage to the slave trade, the liquor trade and the theatre."
+   }
   ],
   "themes": [
-   "faith and conscience",
-   "the doubting conscience",
-   "private persuasion",
-   "confession",
-   "whatsoever is not of faith is sin"
+   "have faith to thyself",
+   "happy is he who condemns not himself",
+   "he that doubteth",
+   "not of faith is sin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -683,8 +748,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  }

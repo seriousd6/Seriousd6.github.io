@@ -1,6 +1,8 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-22 (Step 8 synthesis refresh: Romans 8–10 and 12–14 live (batches 45 and 47, 54 passages); N - theology's
+> changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Romans 1–7 live (batches 43–44, 72 passages), each summary rewritten from all the
 > voices with a "Start with this" line; N - theology read the doctrine and their changes are in.)
 > 2026-12-22 (Step 8 item 4, the synthesis refresh, started on David's word: 70 batches (43–112, 2,523 keys) for the

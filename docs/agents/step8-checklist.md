@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**44 of 112 batches live, 0 written and awaiting review, 6 assigned, 62 open; 1439 of 3890 keys live.**
+**46 of 112 batches live, 0 written and awaiting review, 5 assigned, 61 open; 1493 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -66,13 +66,13 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 42 | acts 26 (8); acts 27 (12); acts 28 (17) | 37 | live | 3b922055d |
 | 43 | romans 1 (14); romans 2 (8); romans 3 (10) | 32 | live | 49fc485fe |
 | 44 | romans 4 (16); romans 5 (6); romans 6 (8); romans 7 (10) | 40 | live | 49fc485fe |
-| 45 | romans 8 (14); romans 9 (13); romans 10 (7) | 34 | assigned | B - Reader helper, 2026-12-22 |
+| 45 | romans 8 (14); romans 9 (13); romans 10 (7) | 34 | live | this push |
 | 46 | romans 11 (36) | 36 | assigned | B - Reader helper, 2026-12-22 |
-| 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | assigned | B - Reader helper, 2026-12-22 |
+| 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | live | this push |
 | 48 | romans 15 (22); romans 16 (13) | 35 | assigned | B - Reader helper, 2026-12-22 |
 | 49 | 1corinthians 1 (11); 1corinthians 2 (8); 1corinthians 3 (8); 1corinthians 4 (9) | 36 | assigned | B - Reader helper, 2026-12-22 |
 | 50 | 1corinthians 5 (5); 1corinthians 6 (6); 1corinthians 7 (14); 1corinthians 8 (5); 1corinthians 9 (9) | 39 | assigned | B - Reader helper, 2026-12-22 |
-| 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | open |  |
+| 51 | 1corinthians 10 (10); 1corinthians 11 (10); 1corinthians 12 (15) | 35 | assigned | B - Reader helper, 2026-12-22 |
 | 52 | 1corinthians 13 (6); 1corinthians 14 (13); 1corinthians 15 (17) | 36 | open |  |
 | 53 | 1corinthians 16 (24); 2corinthians 1 (11) | 35 | open |  |
 | 54 | 2corinthians 2 (6); 2corinthians 3 (6); 2corinthians 4 (6); 2corinthians 5 (12); 2corinthians 6 (8) | 38 | open |  |
