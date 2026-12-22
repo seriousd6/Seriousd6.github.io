@@ -1917,6 +1917,10 @@ a.bp-dg-node:hover rect, a.bp-dg-node:focus rect { stroke: var(--dg-cur); stroke
 .bp-dg-node.is-current rect { fill: var(--dg-cur); stroke: var(--dg-cur); }
 .bp-dg-node.is-current text { fill: var(--color-on-primary, #fff); }
 .bp-dg-node.is-plain rect { stroke-dasharray: 3 3; }
+.bp-dg-side { font-size: 11.5px; font-style: italic; fill: var(--color-text-muted, var(--color-muted, #666)) !important; }
+.bp-dg-node.is-tone-japheth rect { stroke: #2a7a8e; stroke-width: 2; }
+.bp-dg-node.is-tone-ham rect { stroke: #b7791f; stroke-width: 2; }
+.bp-dg-node.is-tone-shem rect { stroke: #6a4c9c; stroke-width: 2; }
 
 /* lanes */
 .bp-dg-lane { fill: var(--color-surface-subtle, #f7f5f0); }

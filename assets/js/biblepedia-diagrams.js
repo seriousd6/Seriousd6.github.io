@@ -55,10 +55,20 @@ function _treeSvg(d, slug) {
   d.nodes.forEach(function (n) { by[n.k] = n; maxX = Math.max(maxX, n.x); maxY = Math.max(maxY, n.y); });
   var L = function (n) { return pad + n.x * ux; };
   var T = function (n) { return pad + n.y * uy; };
-  var W = Math.ceil(pad * 2 + bw + maxX * ux), H = Math.ceil(pad * 2 + bh + maxY * uy);
+  var W = Math.ceil(pad * 2 + bw + maxX * ux + (d.sidew || 0)), H = Math.ceil(pad * 2 + bh + maxY * uy);
   var out = [];
 
-  d.families.forEach(function (f) {
+  // d.across: generations run left to right (x is the generation, y the row), for wide families
+  // such as the table of nations; each name may carry a note beside it (side) or above it (over).
+  if (d.across) d.families.forEach(function (f) {
+    var p = by[f.from], kids = f.to.map(function (k) { return by[k]; });
+    var px = L(p) + bw, py = T(p) + bh / 2, bus = Math.min.apply(null, kids.map(L)) - 16;
+    var ys = kids.map(function (c) { return T(c) + bh / 2; }).concat([py]);
+    var path = 'M' + px + ' ' + py + 'H' + bus + 'M' + bus + ' ' + Math.min.apply(null, ys) + 'V' + Math.max.apply(null, ys);
+    kids.forEach(function (c) { path += 'M' + bus + ' ' + (T(c) + bh / 2) + 'H' + L(c); });
+    out.push('<path class="bp-dg-line' + (f.dashed ? ' is-dashed' : '') + '" d="' + path + '"/>');
+  });
+  if (!d.across) d.families.forEach(function (f) {
     var p = by[f.from], kids = f.to.map(function (k) { return by[k]; });
     var px = L(p) + bw / 2, py = T(p) + bh;
     var top = Math.min.apply(null, kids.map(T)), bus = top - 14;
@@ -108,7 +118,9 @@ function _treeSvg(d, slug) {
       subs.map(function (s, i) {
         return '<text class="bp-dg-sub" x="' + (x + bw / 2) + '" y="' + (top + 16 + i * 14) + '">' + _e(s) + '</text>';
       }).join('');
-    var title = n.label + (subs.length ? ' (' + subs.join(' ') + ')' : '') + ' — ' + n.ref;
+    if (n.side) inner += '<text class="bp-dg-side" x="' + (x + bw + 7) + '" y="' + (y + bh / 2 + 4) + '">' + _e(n.side) + '</text>';
+    if (n.over) inner += '<text class="bp-dg-side" x="' + (x + 2) + '" y="' + (y - 4) + '">' + _e(n.over) + '</text>';
+    var title = n.label + (subs.length ? ' (' + subs.join(' ') + ')' : '') + (n.side || n.over ? ': ' + (n.side || n.over) : '') + ' — ' + n.ref;
     out.push(_link(n.a, inner, title, 'bp-dg-node' + (n.tone ? ' is-tone-' + n.tone : '') + (cur ? ' is-current' : '') + (n.a ? '' : ' is-plain')));
   });
   return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--tree" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H +
