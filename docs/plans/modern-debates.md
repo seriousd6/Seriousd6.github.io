@@ -1,8 +1,7 @@
 # The modern atheist and philosophical debates: the plan
 
-> **Draft for the owner, 2026-12-21.** The owner asked that the apologetics work "also treat the modern atheist and
-> philosophical debates". This file adds Phase 7 to the [apologetics plan](apologetics.md) (Step 13). Nothing is built. Five
-> decisions for the owner are at the end. Names, titles and dates here are from memory: verify each when its page is written.
+> **Approved by the owner, 2026-12-21, with all five recommended decisions (see the end).** The owner asked that the apologetics work "also treat the modern atheist and
+> philosophical debates". This file adds Phase 7 to the [apologetics plan](apologetics.md) (Step 13). Nothing is built. Names, titles and dates here are from memory: verify each when its page is written.
 
 ## The aim
 
@@ -148,7 +147,7 @@ It runs after Phase 2 of the apologetics plan, because each page builds on a cor
 by N - theology before it is live. The pages join the Reasons for faith hub, the Answers download category and the search test
 list.
 
-## Decisions for the owner
+## Decisions (the owner approved all five recommendations, 2026-12-21)
 
 1. **Naming living writers** (rule 12). Recommended: name them, give their argument fairly in our own words with the book and
    chapter, and quote at most one sentence. This widens rule 4 of the apologetics plan.

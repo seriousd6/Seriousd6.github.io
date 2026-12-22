@@ -116,7 +116,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   Reasons for faith hub) first, then Phases 2 and 4 together, with Phase 3 (the contradiction notes) in a lane of its own;
   Phases 5 and 6 last. B - Mgr assigns the lanes. Phase 5 is widened by
   [plans/heresies-and-movements.md](plans/heresies-and-movements.md) (owner-approved 2026-12-21): 30 root heresies, 36 other
-  full pages and about 60 short entries; the directory and "How to recognise false teaching" come first.
+  full pages and about 60 short entries; the directory and "How to recognise false teaching" come first. Phase 7 is
+  [plans/modern-debates.md](plans/modern-debates.md) (owner-approved 2026-12-21): 44 pages on the modern atheist and
+  philosophical debates, after Phase 2.
 
 ### Content review follow-ups (2026-12-15)
 
