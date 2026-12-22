@@ -106,6 +106,13 @@ def validate_file(path, check_warnings=False):
     if i_count or b_count:
         fails.append(f"[R6] Deprecated tags: {i_count} <i>, {b_count} <b>")
 
+    # ── R5b: Links left from a wiki (2026-12-22) ────────────────────────────
+    # Wikisource's own links are site-relative (/wiki/Author:X, /w/index.php?...redlink); on our
+    # site they are 404s. Keep the words, drop the link.
+    wiki_links = len(re.findall(r'<a\b[^>]*\bhref="/w(?:iki/|/index\.php)', raw))
+    if wiki_links:
+        fails.append(f"[R5b] {wiki_links} link(s) to /wiki/ or /w/index.php left from Wikisource (404 here)")
+
     # ── R7: External chrome ─────────────────────────────────────────────────
     if soup.find(class_=re.compile(r"mw-heading")):
         fails.append("[R7] MediaWiki mw-heading div(s) found")
