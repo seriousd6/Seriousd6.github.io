@@ -44,7 +44,7 @@ tree, lanes, plan (takes `scale` and a per-shape `z`), parallel, days, chain, wh
 4. Doctrine (views where Christians differ, or anything a tradition teaches): N - theology reads it before it goes live. Push it to a
    branch, send them the commit, apply their corrections. Rules: [../plans/answers/CLASSIC.md](../plans/answers/CLASSIC.md).
 5. Before pushing: `npm run build`, `node tools/check-pages.mjs` (all pass), `python -X utf8 scripts/build-offline-manifest.py --check`.
-6. Commit by name and rebase on origin/master. `data/offline-manifest.json` conflicts nearly every time: take origin's, regenerate it,
+6. Commit by name, then push with `bash scripts/diagrams/push-master.sh`: it rebases, settles the offline list and pushes only if every step passed (never chain rebase and push by hand). The details: `data/offline-manifest.json` conflicts nearly every time: take origin's, regenerate it,
    and commit it last as a separate "Offline list" commit. Push master.
 7. Run `python -X utf8 scripts/diagrams/checklist.py` and update the plan in the same push. Send B - Mgr the commit for the box refresh.
 8. When B - Mgr reports the refresh, check the box: `tr -d '\r' < scripts/diagrams/box-check.sh | MSYS_NO_PATHCONV=1 wsl -d nomad -u root --exec bash -s -- <ids>`
