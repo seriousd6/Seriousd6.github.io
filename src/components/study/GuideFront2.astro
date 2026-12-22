@@ -7,7 +7,7 @@ import GuideChart from './GuideChart.astro';
 import GuideScript from './GuideScript.astro';
 const { g } = Astro.props;
 const keyText = bsbText(g.key_verse);
-const desc = `${g.title}: a ${g.sessions.length}-session group Bible study, one session to a page, with questions that start in the text, a chart to fill in, maps, a leader's page and a print version.`;
+const desc = `${g.title}: a ${g.sessions.length}-session group Bible study, one session to a page, with questions that start in the text, a chart to fill in, ${Object.keys(g.maps || {}).length ? 'maps, ' : ''}a leader's page and a print version.`;
 ---
 <Base title={`${g.title} — Study Guide — Kingdom Bible Study`} description={desc} bodyAttrs={{ class: 'tg-study' }}>
 <Fragment slot="head-end">

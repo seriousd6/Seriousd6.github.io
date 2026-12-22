@@ -49,8 +49,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   of the good news; N - theology read the doctrine. **Luke 9–24 built** (2026-12-21): "To Seek and to Save the Lost", twelve
   sessions, three maps, a chart of the road to Jerusalem and beyond; N - theology read the doctrine. **Acts built**
   (2026-12-21) in two parts: "You Will Be My Witnesses" (1–12) and "To the Ends of the Earth" (13–28), eleven sessions
-  each, seven maps; N - theology read the doctrine. Next (David, 2026-12-21, by how often each book is studied in
-  groups): Philippians, 1 John, Galatians, Hebrews, 1 Peter, Colossians, Matthew,
+  each, seven maps; N - theology read the doctrine. **Philippians, 1 John and Galatians built** (2026-12-21): "To Live
+  Is Christ", "That You May Know" and "Set Free in Christ", seven, seven and eight sessions on the whole letter; 1 John
+  has no map (the letter names no place). Next (David, 2026-12-21, by how often each book is studied in groups): Hebrews, 1 Peter, Colossians, Matthew,
   Exodus, Proverbs, Daniel, Revelation, Romans 9–16, Ruth and Jonah.
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.

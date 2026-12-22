@@ -1,6 +1,11 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-21 (Step 6b: Philippians, 1 John and Galatians, the next three books in David's order. /study-guides/philippians/
+> "Philippians: To Live Is Christ", /study-guides/1-john/ "1 John: That You May Know" and /study-guides/galatians/
+> "Galatians: Set Free in Christ", seven, seven and eight sessions on the whole letter, each with a chart and a leader's
+> page. Philippians has a map from Rome to Philippi and Galatians one of Galatia, Antioch and Jerusalem; 1 John has none, and
+> a guide's front page now says "maps" only when it has one. N - theology read the doctrine; their changes are in.)
 > 2026-12-21 (Step 6b: Acts part 2. /study-guides/acts-13-28/ "Acts 13–28: To the Ends of the Earth", eleven sessions from
 > Pisidian Antioch to Rome, with maps of the first journey, Macedonia, Achaia and Asia, and the voyage to Rome, a chart, and a
 > leader's page. N - theology read the doctrine; their changes are in. The two parts of Acts link to each other.)

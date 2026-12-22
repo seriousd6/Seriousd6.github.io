@@ -1,0 +1,612 @@
+{
+  "_doc": "Group study guide, second shape (Step 6b, 2026-12-21; docs/plans/study-guides-teaching.md). Galatians: eight meetings on the whole letter, in order. Drawn by src/pages/study-guides/[guide]/ through src/lib/study-guides2.",
+  "shape": 2,
+  "slug": "galatians",
+  "book": "Galatians",
+  "title": "Galatians: Set Free in Christ",
+  "sessions_line": "8 sessions",
+  "part": "The whole letter",
+  "intro": "Paul writes in alarm to churches he had founded in Galatia. Teachers had come telling Gentile believers that faith in Christ was not enough: they must also be circumcised and keep the Law of Moses. Paul answers with all his strength. There is no other gospel; a person is justified by faith in Christ; believers are sons and heirs, not slaves; and the Spirit gives a freedom that serves in love. Eight meetings take the letter in order.",
+  "key_verse": "Galatians 5:1",
+  "overview": [
+    "Each session is one meeting of about an hour, on its own page, which fits a phone and prints with room to write. Read the passage aloud together, then take the questions in order: <strong>Look</strong> at what the passage says, <strong>Think</strong> about what it means, and <strong>Live</strong> it out. The questions marked ● are the core of the session: if time is short, keep those.",
+    "Galatians moves from the gospel Paul received (chapters 1–2), to the case for justification by faith (chapters 3–4), to the life of freedom in the Spirit (chapters 5–6). The chart below follows all three. Fill it in as you go: on screen it is kept on this device, and it prints.",
+    "Leading a group? The leader's page has the purpose of each session, a plan for the hour, notes on the questions and what the passage plainly teaches."
+  ],
+  "chart": {
+    "id": "free",
+    "title": "Set free",
+    "intro": "Add each row when you meet it. Write in your own words.",
+    "columns": ["What Paul says", "What it means for me"],
+    "groups": [
+      ["The gospel: chapters 1–2", [
+        ["g-gospel", "No other gospel", "Galatians 1:6-9"],
+        ["g-called", "Called by grace", "Galatians 1:15-16"],
+        ["g-justified", "Justified by faith", "Galatians 2:16"],
+        ["g-crucified", "Crucified with Christ", "Galatians 2:20"]
+      ]],
+      ["By faith: chapters 3–4", [
+        ["g-abraham", "Abraham believed", "Galatians 3:6-9"],
+        ["g-curse", "Redeemed from the curse", "Galatians 3:13-14"],
+        ["g-one", "One in Christ", "Galatians 3:26-29"],
+        ["g-abba", "Abba, Father", "Galatians 4:4-7"]
+      ]],
+      ["Free in the Spirit: chapters 5–6", [
+        ["g-freedom", "Set free", "Galatians 5:1"],
+        ["g-love", "Faith expressed through love", "Galatians 5:6-14"],
+        ["g-fruit", "The fruit of the Spirit", "Galatians 5:22-23"],
+        ["g-burdens", "Carry one another's burdens", "Galatians 6:1-2"],
+        ["g-sow", "Sowing and reaping", "Galatians 6:7-9"]
+      ]]
+    ]
+  },
+  "maps": {
+    "gal-galatia": {
+      "sheet": "world.webp",
+      "title": "Galatia, Antioch and Jerusalem",
+      "box": [[31.3, 29.0], [40.5, 38.5]],
+      "regions": [
+        ["region-galatia", 39.6, 32.4, "Galatia"]
+      ],
+      "places": [
+        ["pisidian-antioch", "Pisidian Antioch", "above", 38.31, 31.19],
+        ["iconium", "Iconium", "right"],
+        ["lystra", "Lystra", "below"],
+        ["derbe", "Derbe", "right"],
+        ["antioch", "Antioch", "right"],
+        ["damascus", "Damascus", "right"],
+        ["jerusalem", "Jerusalem", "left"]
+      ],
+      "labels": [
+        ["Mediterranean Sea", 34.0, 31.5, "water"]
+      ],
+      "caption": "Paul and Barnabas founded churches at Pisidian Antioch, Iconium, Lystra and Derbe, in the Roman province of Galatia (Acts 13–14). After his conversion Paul went into Arabia and back to Damascus, then up to Jerusalem, then to Syria and Cilicia (1:17–21). At Antioch in Syria he opposed Peter to his face (2:11)."
+    }
+  },
+  "related": [
+    ["Romans 1–8: The Righteousness of God", "/study-guides/romans-1-8/"],
+    ["Acts 13–28: To the Ends of the Earth", "/study-guides/acts-13-28/"]
+  ],
+  "sessions": [
+    {
+      "title": "No Other Gospel",
+      "ref": "Galatians 1:1-24",
+      "readings": [
+        ["Galatians 1:1-10", "No other gospel"],
+        ["Galatians 1:11-24", "A gospel from Christ"]
+      ],
+      "setting": "Paul had preached in Galatia, and churches were born there. After he left, teachers came saying that Gentile believers must be circumcised and keep the Law of Moses to belong to God's people. This is Paul's sharpest letter: he skips his usual thanksgiving.",
+      "start": "When has someone tried to add a condition to something that was meant to be free?",
+      "look": [
+        {
+          "q": "Find Galatia on the map. What does Paul say Christ did, and why (vv. 3–5)?",
+          "core": true,
+          "map": "gal-galatia",
+          "note": "He “gave Himself for our sins to rescue us from the present evil age, according to the will of our God and Father” (v. 4). The letter begins with grace."
+        },
+        {
+          "q": "What amazes Paul, and what does he say about any other gospel (vv. 6–9)?",
+          "core": true,
+          "chart": ["g-gospel"],
+          "note": "How quickly they are deserting the One who called them by grace and turning to a different gospel, “which is not even a gospel.” Anyone who preaches a gospel contrary to the one they received, even an angel, is to be under a curse."
+        },
+        {
+          "q": "Where did Paul's gospel come from (vv. 11–12)?",
+          "note": "Not from any man: “I received it by revelation from Jesus Christ” (v. 12)."
+        },
+        {
+          "q": "What was Paul before, and what did God do (vv. 13–16)?",
+          "chart": ["g-called"],
+          "note": "He persecuted the church and tried to destroy it, zealous for the traditions of his fathers. Then God, who set him apart and called him by grace, was pleased “to reveal His Son in me so that I might preach Him among the Gentiles” (v. 16)."
+        }
+      ],
+      "think": [
+        {
+          "q": "Why is Paul so fierce about “a different gospel” (vv. 6–9), when it seems only to add one thing?",
+          "core": true,
+          "note": "Adding a condition to Christ changes the whole gospel: it says Christ is not enough. A gospel of Christ plus something is a different gospel.",
+          "teach": [
+            "Paul begins with grace: Christ “gave Himself for our sins to rescue us from the present evil age” ({Galatians 1:4|1:4}). He is amazed that the Galatians are turning to a different gospel, “which is not even a gospel” ({Galatians 1:7|1:7}). “If anyone is preaching to you a gospel contrary to the one you received, let him be under a curse!” ({Galatians 1:9|1:9}). His gospel was “not devised by man” ({Galatians 1:11|1:11}): “I received it by revelation from Jesus Christ” ({Galatians 1:12|1:12})."
+          ]
+        },
+        {
+          "q": "Why does Paul tell his own story (vv. 13–24)?",
+          "note": "To show that his gospel did not come from the leaders in Jerusalem, and that he was no people-pleaser (v. 10). His life was turned around by God himself, and the churches of Judea glorified God because of him (vv. 23–24)."
+        },
+        {
+          "q": "Paul asks, “Am I now seeking the approval of men, or of God?” (v. 10). How does wanting people's approval bend the gospel?",
+          "note": "The false teachers made the gospel easier for some to accept (6:12). A message shaped to please people soon stops being the gospel."
+        }
+      ],
+      "live": [
+        {
+          "q": "What do you tend to add to Christ to feel accepted, by God or by others (vv. 6–10)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for the gospel of his grace. Ask for courage to seek his approval more than other people's.",
+      "week": "Read 2:1–21 before we meet.",
+      "leader": {
+        "purpose": "That the group holds fast to the one gospel of grace in Christ, refuses any gospel of Christ plus something, and sees God's grace at work in Paul's own story.",
+        "firm": "Christ gave himself for our sins to rescue us from the present evil age (1:4). There is no other gospel; anyone who preaches a gospel contrary to the one received is under a curse (1:6–9). Paul received his gospel by revelation from Jesus Christ, not from man (1:11–12). God, who called him by his grace, revealed his Son in him so that he might preach him among the Gentiles (1:15–16).",
+        "misread": [
+          "The words “let him be under a curse” (1:8–9) are aimed at those who change the gospel, not at believers who are confused or who differ on lesser matters. They are no license to curse fellow Christians.",
+          "Scholars debate whether the letter went to the southern cities of Acts 13–14 (Pisidian Antioch, Iconium, Lystra and Derbe) or to the old Galatian people further north. The map follows the first view; the message does not depend on it."
+        ]
+      }
+    },
+    {
+      "title": "Justified by Faith",
+      "ref": "Galatians 2:1-21",
+      "readings": [
+        ["Galatians 2:1-10", "The pillars agree"],
+        ["Galatians 2:11-21", "Paul opposes Peter"]
+      ],
+      "recall": "Last time Paul said there is no other gospel. Where did his gospel come from (1:12)?",
+      "setting": "Paul tells of two meetings. In Jerusalem the leading apostles agreed with him. At Antioch, Peter drew back from eating with Gentile believers, and Paul confronted him in front of them all.",
+      "start": "When have you seen someone stand up for what was right, at a cost?",
+      "look": [
+        {
+          "q": "What happened about Titus in Jerusalem, and why did Paul not give in (vv. 3–5)?",
+          "note": "Titus, a Greek, was not compelled to be circumcised. Paul did not give in to the false brothers for a moment, “so that the truth of the gospel would remain with you” (v. 5)."
+        },
+        {
+          "q": "What did James, Cephas and John do (vv. 7–10)?",
+          "note": "They saw that Paul had been entrusted with the gospel to the Gentiles, as Peter to the Jews, and gave him and Barnabas “the right hand of fellowship” (v. 9). They asked only that they remember the poor."
+        },
+        {
+          "q": "Find Antioch on the map. What did Peter do there, and why did Paul oppose him (vv. 11–14)?",
+          "core": true,
+          "map": "gal-galatia",
+          "note": "Peter used to eat with the Gentiles, but when men came from James he drew back, for fear of the circumcision group. Others followed, even Barnabas. Paul saw that they were “not walking in line with the truth of the gospel” (v. 14)."
+        },
+        {
+          "q": "How is a person justified, and how not (v. 16)?",
+          "core": true,
+          "chart": ["g-justified"],
+          "note": "Paul says that “a man is not justified by works of the law, but by faith in Jesus Christ.” He says it three times in one verse."
+        }
+      ],
+      "think": [
+        {
+          "q": "Peter did not preach a different doctrine; he only changed whom he ate with (v. 12). Why did Paul treat it as a matter of the gospel?",
+          "core": true,
+          "note": "Separating from Gentile believers said they were second-class unless they kept the law. What we do at the table can deny what we say about grace.",
+          "teach": [
+            "Paul did not give in, “so that the truth of the gospel would remain with you” ({Galatians 2:5|2:5}). At Antioch, Peter and the others “were not walking in line with the truth of the gospel” ({Galatians 2:14|2:14}). We “know that a man is not justified by works of the law, but by faith in Jesus Christ” ({Galatians 2:16|2:16}). “I have been crucified with Christ, and I no longer live, but Christ lives in me” ({Galatians 2:20|2:20}). “For if righteousness comes through the law, Christ died for nothing” ({Galatians 2:21|2:21})."
+          ]
+        },
+        {
+          "q": "What does Paul mean by “I have been crucified with Christ” (v. 20)?",
+          "core": true,
+          "chart": ["g-crucified"],
+          "note": "The old self that tried to stand before God by the law died with Christ. Now Christ lives in him, and he lives by faith in the Son of God, “who loved me and gave Himself up for me.”"
+        },
+        {
+          "q": "Paul says that “if righteousness comes through the law, Christ died for nothing” (v. 21). Why?",
+          "note": "If we could be made right by keeping the law, the cross was not needed. To add the law is to set aside the grace of God."
+        }
+      ],
+      "live": [
+        {
+          "q": "Who might feel second-class around you, and how could you welcome them as Christ has welcomed you (vv. 11–14)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Christ, who loved you and gave himself for you. Ask for grace to welcome every believer as an equal at his table.",
+      "week": "Read 3:1–14 before we meet.",
+      "leader": {
+        "purpose": "That the group grasps that a person is justified by faith in Christ, not by works of the law, and lives that out in how it welcomes others.",
+        "firm": "Paul did not yield to those who would bind Gentiles to the law, so that the truth of the gospel would remain (2:3–5). The apostles in Jerusalem gave him the right hand of fellowship (2:9). At Antioch, Peter's withdrawal from Gentile believers was not in line with the truth of the gospel (2:11–14). A person is justified not by works of the law but by faith in Jesus Christ (2:16). The believer has been crucified with Christ, and Christ lives in him; if righteousness came through the law, Christ died for nothing (2:20–21).",
+        "misread": [
+          "Christians have long debated what Paul means by “works of the law” (2:16). Many Protestants, with Luther, read it as any work done to earn God's favor. Many of the Fathers, such as Jerome, took it chiefly of the ceremonies of the Law of Moses, and many modern scholars (the ‘New Perspective’) stress the marks that set Israel apart, such as circumcision, food laws and holy days. Catholic teaching holds that no one is justified by any works done before or apart from grace. All agree that we are justified through faith in Christ, not by keeping the law.",
+          "Paul's rebuke of Peter (2:11) does not make Peter a false teacher or deny his place among the apostles. Peter acted against what he himself believed (Acts 10–11; 15:7–11). The church honors both as apostles: leaders can fail and be corrected."
+        ]
+      }
+    },
+    {
+      "title": "The Blessing of Abraham",
+      "ref": "Galatians 3:1-14",
+      "readings": [
+        ["Galatians 3:1-5", "By hearing with faith"],
+        ["Galatians 3:6-14", "The blessing of Abraham"]
+      ],
+      "recall": "Last time Paul said a person is justified by faith in Christ. What did he say of his own life (2:20)?",
+      "setting": "The teachers claimed that only those who kept the law were true children of Abraham. Paul answers from the Galatians' own experience of the Spirit, and from what the Scriptures say about Abraham.",
+      "start": "What is the best gift you ever received that you did nothing to earn?",
+      "look": [
+        {
+          "q": "How did the Galatians receive the Spirit (vv. 2–5)?",
+          "core": true,
+          "note": "Not by works of the law but “by hearing with faith” (v. 2). Having begun in the Spirit, why would they finish in the flesh?"
+        },
+        {
+          "q": "How was Abraham counted righteous, and who are his children (vv. 6–9)?",
+          "core": true,
+          "chart": ["g-abraham"],
+          "note": "“Abraham believed God, and it was credited to him as righteousness” (v. 6). So “those who have faith are sons of Abraham” (v. 7), and through him all nations are blessed."
+        },
+        {
+          "q": "What does the law bring on those who rely on it (vv. 10–12)?",
+          "note": "A curse: “Cursed is everyone who does not continue to do everything written in the Book of the Law” (v. 10). No one keeps it all; “The righteous will live by faith” (v. 11)."
+        },
+        {
+          "q": "How did Christ deal with the curse, and why (vv. 13–14)?",
+          "core": true,
+          "chart": ["g-curse"],
+          "note": "He “redeemed us from the curse of the law by becoming a curse for us” (v. 13), so that the blessing of Abraham would come to the Gentiles and we might receive the promised Spirit by faith."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul asks, “After starting in the Spirit, are you now finishing in the flesh?” (v. 3). How do Christians try to finish by their own effort?",
+          "note": "By making growth a matter of rules and performance, as though grace got us started and the rest is up to us. The Christian life is by the Spirit from first to last."
+        },
+        {
+          "q": "Why does Paul go back to Abraham (v. 6), long before the law was given?",
+          "core": true,
+          "note": "Abraham was counted righteous by faith before he was circumcised and centuries before Sinai. God's way of making people right has always been by faith; the gospel was announced in advance to Abraham (v. 8).",
+          "teach": [
+            "The Galatians received the Spirit “by hearing with faith” ({Galatians 3:2|3:2}). “Abraham believed God, and it was credited to him as righteousness” ({Galatians 3:6|3:6}). So “those who have faith are sons of Abraham” ({Galatians 3:7|3:7}). No one is justified by the law, for “The righteous will live by faith” ({Galatians 3:11|3:11}). “Christ redeemed us from the curse of the law by becoming a curse for us” ({Galatians 3:13|3:13}), so “that the blessing promised to Abraham would come to the Gentiles in Christ Jesus” ({Galatians 3:14|3:14})."
+          ]
+        },
+        {
+          "q": "Christ became “a curse for us” (v. 13). What does that show about the cross?",
+          "note": "He took on himself the curse the law pronounced on us. The one hung on a tree bore what we deserved, so that blessing could come to us. This is the heart of the gospel Paul defends."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you need to rest on what Christ has done, rather than on your own record (vv. 10–14)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Christ, who became a curse for us. Thank God for the Spirit given by faith, and ask to walk by him.",
+      "week": "Read 3:15–29 before we meet.",
+      "leader": {
+        "purpose": "That the group sees that God has always counted people righteous by faith, as he did Abraham, and that Christ bore the curse of the law so that the blessing comes to all who believe.",
+        "firm": "The Galatians received the Spirit by hearing with faith, not by works of the law (3:2–5). Abraham believed God, and it was credited to him as righteousness; those who have faith are his sons and are blessed with him (3:6–9). All who rely on works of the law are under a curse, for no one is justified by the law; the righteous will live by faith (3:10–11). Christ redeemed us from the curse of the law by becoming a curse for us, so that the blessing of Abraham comes to the Gentiles and we receive the promised Spirit by faith (3:13–14).",
+        "misread": [
+          "Paul does not say the law is bad (3:21; {Romans 7:12}). His point is that it cannot give life or make anyone right with God: it shows sin and points to Christ.",
+          "Christians describe how Christ bore the curse (3:13) with different stresses. Many Protestants speak of Christ bearing our punishment in our place; Catholics and the Orthodox also confess that he took our curse on himself, and stress his self-offering and his victory over sin and death. All agree that Christ redeemed us by his cross."
+        ]
+      }
+    },
+    {
+      "title": "Heirs According to the Promise",
+      "ref": "Galatians 3:15-29",
+      "readings": [
+        ["Galatians 3:15-22", "The promise and the law"],
+        ["Galatians 3:23-29", "One in Christ"]
+      ],
+      "recall": "Last time we read about Abraham. How was he counted righteous (3:6)?",
+      "setting": "If we are saved by God's promise to Abraham, why did God give the law at Sinai? Paul answers by comparing the law to a guardian who looks after a child until he comes of age.",
+      "start": "Who looked after you, or kept you in line, when you were young? How did that change as you grew?",
+      "look": [
+        {
+          "q": "Why can the law not cancel the promise God made to Abraham (vv. 15–18)?",
+          "note": "A covenant once ratified cannot be cancelled. The law came 430 years later and does not revoke the promise; God gave the inheritance freely, by promise."
+        },
+        {
+          "q": "Why then was the law given (vv. 19, 23–24)?",
+          "core": true,
+          "note": "“It was added because of transgressions” (v. 19), “until the arrival of the seed.” It held God's people “in custody” (v. 23), and “became our guardian to lead us to Christ” (v. 24)."
+        },
+        {
+          "q": "Who are the sons of God, and what have the baptized done (vv. 26–27)?",
+          "core": true,
+          "chart": ["g-one"],
+          "note": "“You are all sons of God through faith in Christ Jesus” (v. 26). All who were baptized into Christ “have clothed yourselves with Christ” (v. 27)."
+        },
+        {
+          "q": "What divisions does Paul say no longer count, and who are Abraham's seed (vv. 28–29)?",
+          "core": true,
+          "note": "“There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus” (v. 28). All who belong to Christ are Abraham's seed and heirs."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul says the promise was to one “seed,” who is Christ (v. 16). Why does it matter that the promise centers on him?",
+          "note": "All of God's promises find their yes in Christ. We share in them not by birth or law but by belonging to him (v. 29)."
+        },
+        {
+          "q": "How was the law a guardian “to lead us to Christ” (v. 24)?",
+          "core": true,
+          "note": "It guarded and disciplined God's people, showed them their sin and their need, and pointed forward to Christ. Now that faith has come, believers are no longer under the guardian; they are not lawless, but sons.",
+          "teach": [
+            "“The law that came 430 years later does not revoke the covenant previously established by God” ({Galatians 3:17|3:17}). The law “was added because of transgressions” ({Galatians 3:19|3:19}). “So the law became our guardian to lead us to Christ, that we might be justified by faith” ({Galatians 3:24|3:24}). “You are all sons of God through faith in Christ Jesus” ({Galatians 3:26|3:26}). “There is neither Jew nor Greek, slave nor free, male nor female, for you are all one in Christ Jesus” ({Galatians 3:28|3:28}). “And if you belong to Christ, then you are Abraham’s seed and heirs according to the promise” ({Galatians 3:29|3:29})."
+          ]
+        },
+        {
+          "q": "What does “neither Jew nor Greek, slave nor free, male nor female” (v. 28) mean for a church today?",
+          "note": "In Christ all stand equal before God as sons and heirs; no one has a better place by race, class or sex. Paul does not erase the differences, but they give no one a better standing with God, or a reason to look down on another."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whom do you find it hard to see as your equal in Christ, and what would change if you did (v. 28)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God that you are his children through faith and heirs of his promise. Pray for unity among believers of different backgrounds.",
+      "week": "Read 4:1–20 before we meet.",
+      "leader": {
+        "purpose": "That the group understands that the law served God's promise by leading to Christ, and that all who believe are sons of God, one in Christ and heirs of the promise.",
+        "firm": "The law, coming 430 years after the promise, cannot cancel it; the inheritance comes by promise (3:15–18). The law was added because of transgressions until Christ came; it was a guardian to lead us to Christ, that we might be justified by faith (3:19–24). All are sons of God through faith in Christ Jesus; the baptized have clothed themselves with Christ (3:26–27). In Christ there is neither Jew nor Greek, slave nor free, male nor female; all are one, Abraham's seed and heirs (3:28–29).",
+        "misread": [
+          "Verse 28 is about who belongs to God and inherits his promise: all equally, by faith. It does not erase the difference between men and women that Scripture keeps elsewhere, and the historic churches have never read it as setting aside what Scripture teaches about marriage. Christians differ on what it means for roles in church and home; keep the group on equal standing in Christ.",
+          "Christians understand being baptized into Christ (3:27) in different ways. Catholics, the Orthodox, Lutherans and Anglicans hold that God unites us to Christ in baptism; Reformed Christians speak of baptism as a sign and seal of that union, through which the Spirit gives what it signifies to those who believe; Baptists and many others see it as a believer's outward confession of a faith already given. All agree that it is through faith in Christ that we are sons of God (3:26)."
+        ]
+      }
+    },
+    {
+      "title": "Sons, Not Slaves",
+      "ref": "Galatians 4:1-20",
+      "readings": [
+        ["Galatians 4:1-11", "God sent His Son"],
+        ["Galatians 4:12-20", "Paul's plea"]
+      ],
+      "recall": "Last time Paul said we are all one in Christ. Whose heirs are we (3:29)?",
+      "setting": "Paul goes on with the picture of an heir who is still a child. Then he turns personal: he reminds the Galatians how they first welcomed him when he was ill, and pleads with them like a mother in labor.",
+      "start": "What is the difference between living in a house as a servant and living in it as a son or daughter?",
+      "look": [
+        {
+          "q": "What did God do “when the time had fully come” (vv. 4–5)?",
+          "core": true,
+          "chart": ["g-abba"],
+          "note": "He sent his Son, “born of a woman, born under the law” (v. 4), “to redeem those under the law, that we might receive our adoption as sons” (v. 5)."
+        },
+        {
+          "q": "What has God sent into our hearts, and what does he cry (v. 6)?",
+          "core": true,
+          "note": "God sent “the Spirit of His Son into our hearts,” crying out, “Abba, Father!” Abba is the Aramaic word a child uses for a father, the word Jesus used in prayer ({Mark 14:36})."
+        },
+        {
+          "q": "What were the Galatians turning back to (vv. 8–10)?",
+          "note": "To “those weak and worthless principles” they had been slaves to before, now by keeping special days and seasons as a way to stand before God."
+        },
+        {
+          "q": "How had the Galatians first welcomed Paul, and what has changed (vv. 13–16)?",
+          "note": "He came to them ill, and they welcomed him “as if I were an angel of God, as if I were Christ Jesus Himself” (v. 14). Now he asks, “Have I now become your enemy by telling you the truth?” (v. 16)."
+        }
+      ],
+      "think": [
+        {
+          "q": "What is the difference between a slave and a son before God (v. 7)?",
+          "core": true,
+          "note": "A slave works for his place and can lose it; a son belongs and inherits. Through Christ we are sons and heirs, and we come to God as children, not hired hands.",
+          "teach": [
+            "“But when the time had fully come, God sent His Son, born of a woman, born under the law” ({Galatians 4:4|4:4}), “to redeem those under the law, that we might receive our adoption as sons” ({Galatians 4:5|4:5}). Because they are sons, God sent the Spirit of his Son into their hearts, crying out, “Abba, Father!” ({Galatians 4:6|4:6}). “So you are no longer a slave, but a son; and since you are a son, you are also an heir through God” ({Galatians 4:7|4:7})."
+          ]
+        },
+        {
+          "q": "Paul says they now “know God, or rather are known by God” (v. 9). Why does he correct himself?",
+          "note": "Our knowing God rests on his knowing us first. Salvation starts with him, which is why going back to rules to earn his favor makes no sense."
+        },
+        {
+          "q": "Paul is in the pains of childbirth “until Christ is formed in you” (v. 19). What does that say about the goal of the Christian life?",
+          "note": "The goal is not keeping rules but Christ formed in us: his likeness grown in his people. Paul's love for them is a mother's love."
+        }
+      ],
+      "live": [
+        {
+          "q": "Where do you live more like a servant earning a place than a child who belongs (vv. 6–7)?",
+          "core": true
+        }
+      ],
+      "pray": "Pray to God as “Abba, Father,” and thank him for adopting you as his child. Ask that Christ may be formed in each of you.",
+      "week": "Read 4:21–5:15 before we meet.",
+      "leader": {
+        "purpose": "That the group rejoices that God sent his Son to redeem us and his Spirit to make us cry Abba, Father, and refuses to go back to living as slaves.",
+        "firm": "When the time had fully come, God sent his Son, born of a woman, born under the law, to redeem those under the law, that we might be adopted as sons (4:4–5). Because we are sons, God sent the Spirit of his Son into our hearts, crying, Abba, Father; so we are no longer slaves but sons and heirs (4:6–7). To turn back to the weak and worthless principles is to return to slavery (4:8–11). Paul labors until Christ is formed in them (4:19).",
+        "misread": [
+          "Verse 10 is not a ban on the Christian calendar or on keeping the Lord's Day. Paul objects to keeping days as a way of standing right before God, or of going back under the law (compare {Romans 14:5-6}). Christians keep Sunday and the feasts of the church year in thanks for grace, not to earn it.",
+          "The words “born of a woman” (4:4) confirm that the Son became truly human. The early church read them alongside the virgin birth ({Luke 1:34-35}); they do not deny it."
+        ]
+      }
+    },
+    {
+      "title": "Stand Firm in Freedom",
+      "ref": "Galatians 4:21-5:15",
+      "readings": [
+        ["Galatians 4:21-31", "Two women, two covenants"],
+        ["Galatians 5:1-15", "Called to freedom"]
+      ],
+      "recall": "Last time Paul said, “you are no longer a slave, but a son.” What did God send into our hearts (4:6)?",
+      "setting": "Paul uses the story of Abraham's two sons, one by Hagar the slave and one by Sarah the free woman, as a picture of slavery under the law and freedom by promise. Then he calls the Galatians to stand firm in that freedom, and to use it to serve one another.",
+      "start": "What does a free person have that a slave does not?",
+      "look": [
+        {
+          "q": "What do Hagar and Sarah stand for, and whose children are believers (4:24–28, 31)?",
+          "note": "Hagar stands for the covenant from Sinai, which bears children into slavery; the free woman, for “the Jerusalem above,” our mother. Believers, like Isaac, are “children of promise” (4:28)."
+        },
+        {
+          "q": "What has Christ done, and what must they do (5:1)?",
+          "core": true,
+          "chart": ["g-freedom"],
+          "note": "“It is for freedom that Christ has set us free.” So they must stand firm, and not take up a yoke of slavery again."
+        },
+        {
+          "q": "What happens to those who seek to be justified by the law (5:2–4)?",
+          "note": "Christ will be of no value to them; they are obliged to obey the whole law; they “have been severed from Christ” and “have fallen away from grace” (v. 4)."
+        },
+        {
+          "q": "What counts in Christ Jesus, and what are they to do with their freedom (5:6, 13–14)?",
+          "core": true,
+          "chart": ["g-love"],
+          "note": "What matters is “faith, expressed through love” (v. 6). They are not to use their freedom for the flesh, but to “serve one another in love” (v. 13). The whole law is fulfilled in “Love your neighbor as yourself” (v. 14)."
+        }
+      ],
+      "think": [
+        {
+          "q": "How can adding the law to Christ make a believer a slave again (5:1–4)?",
+          "core": true,
+          "note": "The law becomes a ladder we must climb to be accepted, and no one can climb it. Trusting Christ plus the law means no longer trusting Christ alone, and so falling away from grace.",
+          "teach": [
+            "Believers are “children of promise” ({Galatians 4:28|4:28}). “It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery” ({Galatians 5:1|5:1}). Those trying to be justified by the law have “fallen away from grace” ({Galatians 5:4|5:4}). “All that matters is faith, expressed through love” ({Galatians 5:6|5:6}). “For you, brothers, were called to freedom; but do not use your freedom as an opportunity for the flesh. Rather, serve one another in love” ({Galatians 5:13|5:13})."
+          ]
+        },
+        {
+          "q": "Paul warns against using freedom “as an opportunity for the flesh” (5:13). How is Christian freedom different from doing whatever we like?",
+          "core": true,
+          "note": "Freedom in Christ is freedom from the law as a way to earn God's favor, and from sin's rule; it is not freedom to sin. Its shape is love that serves."
+        },
+        {
+          "q": "Why does Paul say that “biting and devouring one another” (5:15) destroys a church?",
+          "note": "Arguments over the law had turned the church against itself. Where love does not serve, people consume one another."
+        }
+      ],
+      "live": [
+        {
+          "q": "How could you use your freedom this week to serve someone in love (5:13)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank Christ, who set you free. Ask for grace to stand firm in that freedom, and to serve one another in love.",
+      "week": "Read 5:16–26 before we meet.",
+      "leader": {
+        "purpose": "That the group stands firm in the freedom Christ has won, refuses any return to the law as a way to be right with God, and uses its freedom to serve one another in love.",
+        "firm": "Believers are children of the free woman, children of promise (4:28, 31). Christ has set us free for freedom; we are to stand firm and not take up a yoke of slavery again (5:1). Those who seek to be justified by the law are severed from Christ and fallen from grace (5:4). In Christ what counts is faith expressed through love (5:6). We are called to freedom, not to indulge the flesh but to serve one another in love, for the whole law is fulfilled in loving our neighbor as ourselves (5:13–14).",
+        "misread": [
+          "Paul's picture of Hagar and Sarah (4:21–31) is about two covenants, slavery under the law and freedom by promise. It is not a judgment on Arab peoples or on the Jewish people; Paul himself grieves for Israel ({Romans 9:1-5}).",
+          "Being “fallen away from grace” (5:4) is said of those who turn from Christ to the law for their justification. Catholics, the Orthodox, Lutherans and Wesleyans read the verse as showing that a believer can fall from grace; Reformed Christians and many Baptists hold that a true believer will not finally fall away, and read it of those who turn from Christ to the law. All agree that to trust the law instead of Christ is to leave the way of grace.",
+          "Paul's wish in 5:12 is sharp, almost crude. It shows how serious he thought the false teaching was; it is not a pattern for how believers speak of one another."
+        ]
+      }
+    },
+    {
+      "title": "Walk by the Spirit",
+      "ref": "Galatians 5:16-26",
+      "readings": [
+        ["Galatians 5:16-21", "The flesh and the Spirit"],
+        ["Galatians 5:22-26", "The fruit of the Spirit"]
+      ],
+      "recall": "Last time Paul said we are called to freedom. What are we to do with it (5:13)?",
+      "setting": "If believers are not under the law, what keeps them from sin? Paul's answer is the Holy Spirit, who is at war with the flesh and grows his fruit in those who walk by him.",
+      "start": "What grows slowly in your life that you cannot simply make happen?",
+      "look": [
+        {
+          "q": "What does Paul promise to those who walk by the Spirit (vv. 16–18)?",
+          "core": true,
+          "note": "He says, “walk by the Spirit, and you will not gratify the desires of the flesh” (v. 16). The flesh and the Spirit are at war; those led by the Spirit are not under the law."
+        },
+        {
+          "q": "What are the acts of the flesh, and what does Paul warn (vv. 19–21)?",
+          "note": "Sexual immorality, impurity, idolatry, hatred, discord, jealousy, rage, envy, drunkenness and the like. Paul warns that “those who practice such things will not inherit the kingdom of God” (v. 21)."
+        },
+        {
+          "q": "What is the fruit of the Spirit (vv. 22–23)?",
+          "core": true,
+          "chart": ["g-fruit"],
+          "note": "The fruit is “love, joy, peace, patience, kindness, goodness, faithfulness” (v. 22), “gentleness, and self-control” (v. 23). Against such things there is no law."
+        },
+        {
+          "q": "What have those who belong to Christ done with the flesh (v. 24)?",
+          "note": "They “have crucified the flesh with its passions and desires.” What was done when they came to Christ they now live out."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul speaks of the acts of the flesh but the fruit of the Spirit (vv. 19, 22). Why the different words?",
+          "core": true,
+          "note": "Acts are things we do; fruit grows from a life joined to its source. The Spirit's fruit is one fruit with many sides, and it grows as we walk with him, not by straining at a list.",
+          "teach": [
+            "Paul says, “walk by the Spirit, and you will not gratify the desires of the flesh” ({Galatians 5:16|5:16}). “The acts of the flesh are obvious” ({Galatians 5:19|5:19}). “But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness” ({Galatians 5:22|5:22}), “gentleness, and self-control. Against such things there is no law” ({Galatians 5:23|5:23}). “Those who belong to Christ Jesus have crucified the flesh with its passions and desires” ({Galatians 5:24|5:24}). “Since we live by the Spirit, let us walk in step with the Spirit” ({Galatians 5:25|5:25})."
+          ]
+        },
+        {
+          "q": "Many acts of the flesh are sins of division: discord, rivalries, factions (v. 20). Why might Paul stress these to the Galatians?",
+          "note": "Their church was quarreling over the law (5:15). Religious people can avoid open immorality and still live by the flesh in pride and division."
+        },
+        {
+          "q": "What does it mean to “walk in step with the Spirit” (v. 25)?",
+          "note": "To keep pace with him day by day: hearing Scripture, praying, obeying what he shows us, and refusing what grieves him. The Spirit gives the life; we keep in step."
+        }
+      ],
+      "live": [
+        {
+          "q": "Which part of the fruit of the Spirit do you most need to grow this season, and where (vv. 22–23)?",
+          "core": true
+        }
+      ],
+      "pray": "Ask the Holy Spirit to grow his fruit in each of you. Confess the works of the flesh you see in yourselves, and thank God that those who belong to Christ have crucified the flesh.",
+      "week": "Read 6:1–18 before we meet.",
+      "leader": {
+        "purpose": "That the group walks by the Spirit, turns from the works of the flesh, and looks to the Spirit to grow his fruit in them.",
+        "firm": "Those who walk by the Spirit will not gratify the desires of the flesh; the flesh and the Spirit are opposed (5:16–17). The acts of the flesh are plain, and those who practice them will not inherit the kingdom of God (5:19–21). The fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control (5:22–23). Those who belong to Christ have crucified the flesh with its passions and desires; since we live by the Spirit, we are to keep in step with him (5:24–25).",
+        "misread": [
+          "Paul's “the flesh” (5:16–17) does not mean the body, which God made good. It means our fallen nature, turned in on itself and against God.",
+          "Verse 21 does not mean that a believer who falls into one of these sins is lost for good. Paul means those whose lives are given over to them. Christians differ on how grave sin bears on a believer's standing: Catholics, the Orthodox and Lutherans hold that grave sin, freely chosen, drives out grace or faith until the sinner repents (Catholics call such sins mortal); Reformed and many other Protestants hold that a true believer's standing is not lost, though his peace and assurance may be. All agree that the Spirit calls us to turn from these things, and that there is forgiveness for those who repent."
+        ]
+      }
+    },
+    {
+      "title": "Sowing and Reaping",
+      "ref": "Galatians 6:1-18",
+      "readings": [
+        ["Galatians 6:1-10", "Carry one another's burdens"],
+        ["Galatians 6:11-18", "Boasting in the cross"]
+      ],
+      "recall": "Last time we read about the fruit of the Spirit. What does it include (5:22–23)?",
+      "setting": "Paul ends with practical words for life together. Then he takes the pen himself and writes in large letters to sum up the whole letter: boast only in the cross.",
+      "start": "Who has helped you carry something heavy, in any sense? What did it mean to you?",
+      "look": [
+        {
+          "q": "How should they treat someone caught in a sin (vv. 1–2)?",
+          "core": true,
+          "chart": ["g-burdens"],
+          "note": "Those who are spiritual should restore him “with a spirit of gentleness,” watching themselves. “Carry one another’s burdens, and in this way you will fulfill the law of Christ” (v. 2)."
+        },
+        {
+          "q": "What does Paul say about sowing and reaping (vv. 7–9)?",
+          "core": true,
+          "chart": ["g-sow"],
+          "note": "“Whatever a man sows, he will reap in return” (v. 7). Sowing to the flesh reaps destruction; sowing to the Spirit reaps eternal life. So “Let us not grow weary in well-doing” (v. 9)."
+        },
+        {
+          "q": "Why did the false teachers want the Galatians circumcised (vv. 12–13)?",
+          "note": "To make a good impression and to avoid persecution for the cross of Christ. They did not keep the law themselves, but wanted to boast in the Galatians' flesh."
+        },
+        {
+          "q": "What is the only thing Paul will boast in, and what counts (vv. 14–15)?",
+          "core": true,
+          "note": "Only “the cross of our Lord Jesus Christ” (v. 14), through which the world is crucified to him and he to the world. Neither circumcision nor uncircumcision means anything: “What counts is a new creation” (v. 15)."
+        }
+      ],
+      "think": [
+        {
+          "q": "Paul says, “Carry one another’s burdens” (v. 2), and also that “each one should carry his own load” (v. 5). How do the two fit?",
+          "note": "Some burdens are too heavy to carry alone, and we help. Each person also has his own responsibility before God, which no one else can carry. Love helps without taking over."
+        },
+        {
+          "q": "Why does Paul end the whole letter with the cross and a new creation (vv. 14–15)?",
+          "core": true,
+          "note": "The argument of the letter comes down to this: everything rests on what Christ did on the cross, not on what we add. In him God makes a new creation, and that is all that counts.",
+          "teach": [
+            "“Carry one another’s burdens, and in this way you will fulfill the law of Christ” ({Galatians 6:2|6:2}). “Whatever a man sows, he will reap in return” ({Galatians 6:7|6:7}). “Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up” ({Galatians 6:9|6:9}). “But as for me, may I never boast, except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world” ({Galatians 6:14|6:14}). “What counts is a new creation” ({Galatians 6:15|6:15})."
+          ]
+        },
+        {
+          "q": "Paul blesses “all who walk by this rule” (v. 16). What is “this rule”?",
+          "note": "The rule of the cross and the new creation (vv. 14–15): to walk trusting Christ alone. Christians read “the Israel of God” in the same verse in different ways; the leader's notes say more."
+        }
+      ],
+      "live": [
+        {
+          "q": "Whose burden could you help carry this week, and where are you tempted to grow weary in doing good (vv. 2, 9)?",
+          "core": true
+        }
+      ],
+      "pray": "Thank God for the cross of our Lord Jesus Christ. Pray for anyone you know who carries a heavy burden, and for those who are weary of doing good.",
+      "week": "This is the last session. Read the whole letter again in one sitting, and mark each place where Paul speaks of freedom or of the Spirit.",
+      "leader": {
+        "purpose": "That the group carries one another's burdens, sows to the Spirit without growing weary, and boasts only in the cross of Christ.",
+        "firm": "Believers are to restore those caught in sin gently and carry one another's burdens, fulfilling the law of Christ (6:1–2). Whatever a person sows, he will reap: sowing to the flesh reaps destruction, sowing to the Spirit eternal life; so we must not grow weary in doing good (6:7–9). Paul boasts only in the cross of our Lord Jesus Christ; neither circumcision nor uncircumcision counts, but a new creation (6:14–15).",
+        "misread": [
+          "Christians read “the Israel of God” (6:16) in different ways: as the whole church of Jews and Gentiles in Christ, as Jewish believers in Jesus within it, or as the Israel to whom God will yet show mercy ({Romans 11:26}). Keep the group on the rule of the cross.",
+          "“Whatever a man sows, he will reap” (6:7) is not a promise that every good deed is repaid in money, nor that every hardship is a punishment. It speaks of the harvest of a whole life, sown to the flesh or to the Spirit, reaped in full at the last."
+        ]
+      }
+    }
+  ]
+}
