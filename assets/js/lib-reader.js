@@ -110,9 +110,17 @@ export function initLibReaderPage() {
     });
   }
 
-  // Fetch the catalog index first so we can resolve html_url and build the vol switcher
-  fetchRetry(LIB_INDEX_URL, 2)
-    .then(function(r) { return r.json(); })
+  // The catalog entry (html_url) and the series' volumes: carried by the page itself
+  // (#lr-page-data, src/pages/library/read/[doc]); else the whole catalog (72 KB gz), which
+  // also had to arrive before the text could even be asked for.
+  var pageData = null;
+  try { pageData = JSON.parse((document.getElementById('lr-page-data') || {}).textContent || 'null'); } catch (e) {}
+  var indexP = (pageData && pageData.entry && pageData.entry.id === docId)
+    ? Promise.resolve(pageData.series && pageData.series.length ? pageData.series : [pageData.entry]).then(function (list) {
+        return list.some(function (d) { return d.id === docId; }) ? list.map(function (d) { return d.id === docId ? pageData.entry : d; }) : [pageData.entry].concat(list);
+      })
+    : fetchRetry(LIB_INDEX_URL, 2).then(function(r) { return r.json(); });
+  indexP
     .then(function(index) {
       _libIndex = index;
       var entry   = index.find(function(d) { return d.id === docId; });

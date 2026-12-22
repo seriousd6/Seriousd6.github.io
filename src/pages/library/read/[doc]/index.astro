@@ -33,11 +33,16 @@ export async function getStaticPaths() {
       const doc = JSON.parse(fs.readFileSync(path.join(root, 'docs', `${entry.id}.json`), 'utf8'));
       sections = (doc.sections || []).map(s => ({ heading: s.heading || '', html: s.html || '' }));
     }
-    return { params: { doc: entry.id }, props: { entry, sections } };
+    // What the reader needs from the catalog (lib-reader.js): this entry and its series' volumes.
+    const series = entry.series ? index.filter(d => d.series === entry.series)
+      .map(({ id, series, volume, volume_label, title }) => ({ id, series, volume, volume_label, title })) : [];
+    return { params: { doc: entry.id }, props: { entry, sections, series } };
   });
 }
 
-const { entry, sections } = Astro.props;
+const { entry, sections, series } = Astro.props;
+// Inline JSON: "<" escaped so no text in it can close the script element.
+const pageJson = JSON.stringify({ entry, series }).replace(/</g, '\\u003c');
 const STATIC_CAP = 120_000; // chars of section HTML rendered statically
 
 let budget = STATIC_CAP;
@@ -129,5 +134,6 @@ const description = (entry.desc ||`${entry.title} — full text in the Kingdom B
       </div><!-- /.lr-layout -->
 
     </div><!-- /.container -->
+    <script is:inline type="application/json" id="lr-page-data" set:html={pageJson}></script>
   </main>
 </Base>
