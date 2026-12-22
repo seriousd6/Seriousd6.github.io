@@ -4132,7 +4132,7 @@ zoom_matthew = zoom("matthew", "Matthew", "matthew-gospel-according-to", "gospel
     "Jesus had finished\" (7:28; 11:1; 13:53; 19:1; 26:1; quoted under each row's name), and each row here runs up to one of those lines: "
     "deeds, then words. Twice \"From that time on Jesus began\" turns the story, first to preaching (4:17) and then to the cross (16:21). "
     "The same words, \"teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease\", stand at 4:23 and "
-    "9:35, around the Sermon on the Mount and the mighty works. The darker boxes are the five teachings. Boxes are to scale in verses "
+    "9:35, around the Sermon on the Mount and the mighty works. The darker boxes are the five teachings; the fifth is drawn as two, the woes and the end of the age. Boxes are to scale in verses "
     "within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to "
     "read it; the phrases are the Berean Standard Bible's.",
     [{"label": "Beginnings", "short": "Beginnings", "quote": "\"This is the record of the genealogy of Jesus Christ\" (1:1)", "end": "4:16",
@@ -4149,7 +4149,7 @@ zoom_matthew = zoom("matthew", "Matthew", "matthew-gospel-according-to", "gospel
      {"label": "Questions, parables", "short": "3", "quote": "\"When Jesus had finished these parables\" (13:53)", "end": "13:53",
       "blocks": [("John's question", "11:2", "John heard in prison"), ("Lord of the Sabbath", "12:1", "Sabbath"),
                  ("Parables of the kingdom", "13:1", "sat by the sea", "accent")],
-      "brackets": [("\"The kingdom of heaven is like\"", 2, 2, "13:24 13:31 13:33 13:44 13:45 13:47 13:52", "kingdom of heaven is like")]},
+      "brackets": [("\"The kingdom of heaven is like\"", 2, 2, "13:24 13:31 13:33 13:44 13:45 13:47", "kingdom of heaven is like")]},
      {"label": "Toward the cross", "short": "4", "quote": "\"When Jesus had finished saying these things\" (19:1)", "end": "19:2",
       "blocks": [("Hometown", "13:54", "hometown"), ("Herod; loaves", "14:1", "Herod the tetrarch"), ("Who am I?", "16:13", "Who do people say"),
                  ("He must suffer", "16:21", "From that time on Jesus began"), ("Transfigured", "17:1", "high mountain"),
@@ -4169,23 +4169,55 @@ zoom_genesis = zoom("genesis", "Genesis", "genesis", "law", "Genesis: the shape 
     "The shape Genesis gives itself. First the seven days, each of the six closed by \"And there was evening, and there was morning\". "
     "Then eleven headings carry the book: ten times \"This is the account of\" and once \"This is the book of the generations of Adam\" "
     "(5:1), each a new section named for the father whose family it follows; so Abraham's story comes under Terah, Jacob's under Isaac, "
-    "and Joseph's under Jacob. The paler boxes are the side lines (Noah's sons, Shem, Ishmael and Esau), each told briefly before the "
+    "and Joseph's under Jacob. The paler boxes are the side lines (Noah's sons, Ishmael and Esau), each told briefly before the "
     "chosen line goes on. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
-    "foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
-    [{"label": "In the beginning", "short": "Days", "quote": "\"And there was evening, and there was morning\" (1:5, 1:8, 1:13, 1:19, 1:23, 1:31)", "end": "2:3",
-      "blocks": [("Day 1", "1:1", "In the beginning"), ("Day 2", "1:6", "expanse"), ("Day 3", "1:9", "dry land"), ("Day 4", "1:14", "lights"),
+    "foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's. Christians read the days in different ways; the drawing "
+    "shows only how the text is laid out.",
+    [{"label": "The seven days", "short": "Days", "quote": "\"And there was evening, and there was morning\" (1:5, 1:8, 1:13, 1:19, 1:23, 1:31)", "end": "2:3",
+      "blocks": [("In the beginning", "1:1", "In the beginning"), ("Day 1", "1:3", "Let there be light"), ("Day 2", "1:6", "expanse"), ("Day 3", "1:9", "dry land"), ("Day 4", "1:14", "lights"),
                  ("Day 5", "1:20", "living creatures"), ("Day 6", "1:24", "living creatures"), ("Day 7", "2:1", "completed", "hope")],
-      "brackets": [("\"And God saw that it was good\"", 2, 5, "1:10 1:12 1:18 1:21 1:25", "it was good")]},
+      "brackets": [("\"And God saw that it was good\"", 3, 6, "1:10 1:12 1:18 1:21 1:25", "it was good")]},
      {"label": "Before Abraham", "short": "Before Abraham", "quote": "\"This is the account of\" (2:4, 6:9, 10:1, 11:10); \"This is the book of the generations of Adam\" (5:1)", "end": "11:26",
       "blocks": [("The heavens and the earth", "2:4", "account of the heavens and the earth"), ("Adam", "5:1", "generations of Adam"),
-                 ("Noah", "6:9", "account of Noah"), ("Noah's sons", "10:1", "account of Noah", "near"), ("Shem", "11:10", "account of Shem", "near")]},
+                 ("Noah", "6:9", "account of Noah"), ("Noah's sons", "10:1", "account of Noah", "near"), ("Shem", "11:10", "account of Shem")]},
      {"label": "The fathers", "short": "The fathers", "quote": "\"This is the account of\" (11:27, 25:12, 25:19, 36:1, 36:9, 37:2)", "end": "50:26",
       "blocks": [("Terah: Abraham", "11:27", "account of Terah"), ("Ishmael", "25:12", "account of Abraham's son Ishmael", "near"),
                  ("Isaac: Jacob", "25:19", "account of Abraham's son Isaac"), ("Esau", "36:1", "account of Esau", "near"),
                  ("Esau", "36:9", "account of Esau", "near"), ("Jacob: Joseph", "37:2", "account of Jacob", "accent")],
       "brackets": [("\"God intended for good\"", 5, 5, "50:20", "God intended for good")]}],
     articles=["genesis"], refs=["Genesis 1:1", "Genesis 2:4", "Genesis 11:27", "Genesis 37:2"])
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew, zoom_genesis)
+zoom_deuteronomy = zoom("deuteronomy", "Deuteronomy", "deuteronomy", "law", "Deuteronomy: the shape of the book",
+    "Deuteronomy is Moses' words to Israel on the plains of Moab, and its own headings divide it (each quoted under its row's name): "
+    "\"These are the words\" (1:1), \"This is the law\" (4:44), the statutes and ordinances (12:1 to 26:16), \"These are the words of "
+    "the covenant\" (29:1) and \"This is the blessing\" (33:1), then his death. \"Hear, O Israel\" calls the people to listen again and "
+    "again. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the foot is the "
+    "whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
+    [{"label": "These are the words", "short": "The words", "quote": "\"These are the words that Moses spoke to all Israel\" (1:1)", "end": "4:43",
+      "blocks": [("Heading", "1:1", "These are the words"), ("Horeb", "1:6", "Horeb"), ("Wilderness", "2:1", "wilderness"),
+                 ("Sihon and Og", "2:24", "Sihon"), ("Moses pleads", "3:23", "pleaded"), ("Hear now", "4:1", "Hear now, O Israel", "accent"),
+                 ("Refuge", "4:41", "three cities")]},
+     {"label": "This is the law", "short": "The law", "quote": "\"This is the law that Moses set before the Israelites\" (4:44)", "end": "11:32",
+      "blocks": [("Heading", "4:44", "This is the law"), ("Ten Commandments", "5:1", "Hear, O Israel", "accent"),
+                 ("The Shema", "6:1", "commandments and statutes and ordinances"), ("Nations", "7:1", "drives out"),
+                 ("Remember", "8:1", "carefully follow"), ("Golden calf", "9:1", "Hear, O Israel"),
+                 ("What He asks", "10:12", "what does the LORD your God ask")],
+      "brackets": [("\"Hear, O Israel\"", 1, 5, "5:1 6:4 9:1", "Hear, O Israel")]},
+     {"label": "Statutes and ordinances", "short": "Statutes", "quote": "\"These are the statutes and ordinances\" (12:1)", "end": "28:68",
+      "blocks": [("Worship", "12:1", "These are the statutes and ordinances"), ("Leaders", "16:18", "judges and officials"),
+                 ("Life together", "19:1", "cut off the nations"), ("Firstfruits", "26:1", "When you enter the land"),
+                 ("Mount Ebal", "27:1", "Keep all the commandments"), ("Blessings, curses", "28:1", "faithfully obey", "accent")],
+      "brackets": [("\"statutes and ordinances\": the code begins and ends", 0, 3, "12:1 26:16", "statutes and ordinances")]},
+     {"label": "Words of the covenant", "short": "Covenant", "quote": "\"These are the words of the covenant\" (29:1)", "end": "32:52",
+      "blocks": [("Covenant in Moab", "29:1", "words of the covenant"), ("Return", "30:1", "When all these things"),
+                 ("Choose life", "30:11", "not too difficult", "hope"), ("Joshua", "31:1", "finished speaking"),
+                 ("The Song", "31:30", "words of this song"), ("Nebo", "32:48", "On that same day")],
+      "brackets": [("\"Therefore choose life\"", 2, 2, "30:19", "choose life")]},
+     {"label": "The blessing", "short": "Blessing", "quote": "\"This is the blessing that Moses the man of God pronounced\" (33:1)", "end": "34:12",
+      "blocks": [("The blessing of the tribes", "33:1", "This is the blessing"), ("Moses dies", "34:1", "Mount Nebo", "accent")],
+      "brackets": [("\"no prophet has risen in Israel like Moses\"", 1, 1, "34:10", "no prophet has risen in Israel like Moses")],
+      "see": [("Moses promised \"a prophet like me\" (18:15), and Peter names Jesus as that prophet", "acts", "Acts", "3:22", "prophet like me")]}],
+    articles=["deuteronomy"], refs=["Deuteronomy 1:1", "Deuteronomy 4:44", "Deuteronomy 29:1", "Deuteronomy 33:1"])
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms, zoom_revelation, zoom_matthew, zoom_genesis, zoom_deuteronomy)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4255,7 +4287,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew", "zoom-genesis"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms", "zoom-revelation", "zoom-matthew", "zoom-genesis", "zoom-deuteronomy"]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4296,6 +4328,7 @@ BLURB = {
     "zoom-revelation": "Revelation's own shape: four visions, each opened \"in the Spirit\", with the seven letters, seals, trumpets and bowls as the book counts them.",
     "zoom-matthew": "Matthew's own shape: five blocks of Jesus' teaching, each closed with \"When Jesus had finished\", and two turns at \"From that time on Jesus began\".",
     "zoom-genesis": "Genesis's own shape: the seven days, then eleven headings, \"This is the account of\", each following one father's family.",
+    "zoom-deuteronomy": "Deuteronomy's own shape: Moses' words, the law, the statutes and ordinances, the covenant and the blessing, each under its own heading.",
     "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",

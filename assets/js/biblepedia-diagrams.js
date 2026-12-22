@@ -1596,7 +1596,7 @@ function _zoomSvg(d) {
   };
   d.rows.forEach(function (r, ri) {
     // widths to scale in verses, except that a box too short for its name is widened to MIN and the rest share what is left
-    var need = r.blocks.map(function (b) { return Math.max(_tw(b.label, 6.1), r.bare ? 0 : _tw(b.r, 5.3)) + 12; });
+    var need = r.blocks.map(function (b) { return Math.max(_tw(b.label, 6.6), r.bare ? 0 : _tw(b.r, 5.3)) + 12; });
     var n = r.blocks.reduce(function (a, b) { return a + b.t - b.f + 1; }, 0), ws = r.blocks.map(function (b) { return PW * (b.t - b.f + 1) / n; });
     for (var pass = 0; pass < 4; pass++) {
       var small = ws.map(function (w, i) { return w < need[i]; }), fixed = need.reduce(function (a, x, i) { return a + (small[i] ? x : 0); }, 0);
@@ -1606,7 +1606,7 @@ function _zoomSvg(d) {
     }
     var xs = [X0];
     ws.forEach(function (w) { xs.push(xs[xs.length - 1] + w); });
-    var q = wrap(r.quote, 29), bh = 38, h = Math.max(bh + 8, 22 + q.length * 13) + (r.brackets || r.see ? 26 : 0);
+    var q = wrap(r.quote, 29), bh = 38, h = Math.max(bh + 8, 22 + q.length * 13) + (r.brackets || r.see ? 26 : 0) + (r.brackets && r.see ? 16 : 0);
     out.push('<text class="bp-dg-zm-row" x="0" y="' + (y + 15) + '">' + _e(r.label) + '</text>');
     q.forEach(function (l, li) { out.push('<text class="bp-dg-zm-quote" x="0" y="' + (y + 31 + li * 13) + '">' + _e(l) + '</text>'); });
     r.blocks.forEach(function (b, bi) {
@@ -1626,7 +1626,7 @@ function _zoomSvg(d) {
     });
     (r.see || []).forEach(function (k) {   // a line pointing elsewhere in Scripture, under the row
       out.push('<g class="bp-dg-zm-see" data-ref="' + _e(k.ref) + '" tabindex="0" role="button"><title>' + _e(k.ref) + '</title>' +
-        '<text x="' + X0 + '" y="' + (y + bh + 19) + '">' + _e(k.text + ': ' + k.ref.replace('-', '\u2013')) + ' \u203a</text></g>');
+        '<text x="' + X0 + '" y="' + (y + bh + 19 + (r.brackets ? 16 : 0)) + '">' + _e(k.text + ': ' + k.ref.replace('-', '\u2013')) + ' \u203a</text></g>');
     });
     y += h + 8;
   });

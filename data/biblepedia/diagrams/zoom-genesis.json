@@ -2,7 +2,7 @@
  "id": "zoom-genesis",
  "kind": "zoom",
  "title": "Genesis: the shape of the book",
- "caption": "The shape Genesis gives itself. First the seven days, each of the six closed by \"And there was evening, and there was morning\". Then eleven headings carry the book: ten times \"This is the account of\" and once \"This is the book of the generations of Adam\" (5:1), each a new section named for the father whose family it follows; so Abraham's story comes under Terah, Jacob's under Isaac, and Joseph's under Jacob. The paler boxes are the side lines (Noah's sons, Shem, Ishmael and Esau), each told briefly before the chosen line goes on. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's.",
+ "caption": "The shape Genesis gives itself. First the seven days, each of the six closed by \"And there was evening, and there was morning\". Then eleven headings carry the book: ten times \"This is the account of\" and once \"This is the book of the generations of Adam\" (5:1), each a new section named for the father whose family it follows; so Abraham's story comes under Terah, Jacob's under Isaac, and Joseph's under Jacob. The paler boxes are the side lines (Noah's sons, Ishmael and Esau), each told briefly before the chosen line goes on. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a box to read it; the phrases are the Berean Standard Bible's. Christians read the days in different ways; the drawing shows only how the text is laid out.",
  "book": "Genesis",
  "a": "genesis",
  "k": "law",
@@ -61,15 +61,22 @@
  ],
  "rows": [
   {
-   "label": "In the beginning",
+   "label": "The seven days",
    "short": "Days",
    "quote": "\"And there was evening, and there was morning\" (1:5, 1:8, 1:13, 1:19, 1:23, 1:31)",
    "blocks": [
     {
-     "label": "Day 1",
-     "r": "1:1–5",
-     "ref": "Genesis 1:1-5",
+     "label": "In the beginning",
+     "r": "1:1–2",
+     "ref": "Genesis 1:1-2",
      "f": 0,
+     "t": 1
+    },
+    {
+     "label": "Day 1",
+     "r": "1:3–5",
+     "ref": "Genesis 1:3-5",
+     "f": 2,
      "t": 4
     },
     {
@@ -119,8 +126,8 @@
    "brackets": [
     {
      "text": "\"And God saw that it was good\"",
-     "i": 2,
-     "j": 5,
+     "i": 3,
+     "j": 6,
      "refs": [
       "Genesis 1:10",
       "Genesis 1:12",
@@ -170,8 +177,7 @@
      "r": "11:10–26",
      "ref": "Genesis 11:10-26",
      "f": 276,
-     "t": 292,
-     "tone": "near"
+     "t": 292
     }
    ]
   },
