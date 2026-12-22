@@ -1,8 +1,7 @@
 # The Christian response to heresies, cults and other faiths: the plan
 
-> **Draft for the owner, 2026-12-21.** The owner asked for "the Christian response to all the heresies and other cults in the
-> world". This file widens Phase 5 of the [apologetics plan](apologetics.md) (Step 13). Nothing is built. Six decisions for the
-> owner are at the end. Names, dates and editions here are from memory: verify each one when its page is written.
+> **Approved by the owner, 2026-12-21, with all six recommended decisions (see the end).** The owner asked for "the Christian response to all the heresies and other cults in the
+> world". This file widens Phase 5 of the [apologetics plan](apologetics.md) (Step 13). Nothing is built. Names, dates and editions here are from memory: verify each one when its page is written.
 
 ## The aim
 
@@ -196,7 +195,7 @@ Each batch is written by hand and read by N - theology before it is live (Decisi
 - No full texts of living groups' copyrighted scriptures.
 - Tier C will never be complete. The rule for adding is the answer to that.
 
-## Decisions for the owner
+## Decisions (the owner approved all six recommendations, 2026-12-21)
 
 1. **The line.** Recommended: the ecumenical creeds and the gospel of grace are the test. Catholic, Orthodox and Protestant
    differences stay under "Where Christians differ" and are not listed as heresies.

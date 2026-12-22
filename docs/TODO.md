@@ -114,7 +114,9 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
 
 - [ ] **Step 13, apologetics** (owner-approved 2026-12-21): [plans/apologetics.md](plans/apologetics.md). Phase 1 (the
   Reasons for faith hub) first, then Phases 2 and 4 together, with Phase 3 (the contradiction notes) in a lane of its own;
-  Phases 5 and 6 last. B - Mgr assigns the lanes.
+  Phases 5 and 6 last. B - Mgr assigns the lanes. Phase 5 is widened by
+  [plans/heresies-and-movements.md](plans/heresies-and-movements.md) (owner-approved 2026-12-21): 30 root heresies, 36 other
+  full pages and about 60 short entries; the directory and "How to recognise false teaching" come first.
 
 ### Content review follow-ups (2026-12-15)
 

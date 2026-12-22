@@ -6,7 +6,7 @@
 >
 > **Checked against the site, 2026-12-21 (the apologist).** The corrections are under "Corrections and gaps" below, and they
 > change Phases 1 to 4. Phase 5 is widened in a plan of its own, [heresies-and-movements.md](heresies-and-movements.md), which
-> waits for the owner.
+> the owner approved the same day.
 
 ## The aim
 
