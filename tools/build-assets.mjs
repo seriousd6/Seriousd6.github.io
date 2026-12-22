@@ -234,6 +234,50 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
   console.log(`[build-assets] echo-counts.json: ${Object.keys(counts).length} books, ${(json.length / 1024).toFixed(0)} KB`);
 }
 
+// ── 6.45 The daily page's small files ─────────────────────────────────────────
+// The daily page (the phone home page and the Desk's first panel) fetched a whole devotional
+// (265 KB gz for Spurgeon, 458 KB for Winslow) to show one day, and a whole book of the Bible
+// (Genesis: 61 KB gz) for the verse of the day. Now:
+//   /assets/devotionals/<slug>/<MM-DD>.json  one day's entry (daily.js falls back to the whole
+//                                            file, which is what Settings → Offline keeps)
+//   /assets/votd/<VERSION>.json              the text of every verse of the day, in the order of
+//                                            data/votd/verses.json (first verse of a range, as
+//                                            daily.js shows it); falls back to the book.
+{
+  const devDir = path.join(ROOT, 'data/devotionals');
+  let days = 0;
+  for (const f of fs.readdirSync(devDir).filter((f) => f.endsWith('.json'))) {
+    const data = JSON.parse(fs.readFileSync(path.join(devDir, f), 'utf8'));
+    const out = path.join(DIST, 'assets', 'devotionals', f.replace(/\.json$/, ''));
+    fs.mkdirSync(out, { recursive: true });
+    for (const [key, entry] of Object.entries(data)) {
+      if (!/^\d\d-\d\d$/.test(key)) continue;
+      fs.writeFileSync(path.join(out, key + '.json'), JSON.stringify(entry));
+      days++;
+    }
+  }
+  const refs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/votd/verses.json'), 'utf8'));
+  const bibleDir = path.join(ROOT, 'data/bible');
+  fs.mkdirSync(path.join(DIST, 'assets', 'votd'), { recursive: true });
+  let versions = 0;
+  for (const ver of fs.readdirSync(bibleDir).filter((d) => fs.statSync(path.join(bibleDir, d)).isDirectory())) {
+    const books = {};
+    const texts = refs.map((ref) => {
+      const m = /^(.+?) (\d+):(\d+)/.exec(ref);
+      if (!m) return null;
+      const id = m[1].toLowerCase().replace(/\s+/g, '').replace(/^psalm$/, 'psalms');
+      const file = path.join(bibleDir, ver, id + '.json');
+      if (!(id in books)) books[id] = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
+      const chs = books[id]?.chapters || books[id];   // { chapters: { ch: { v: text } } }, as loadBook reads it
+      return chs?.[m[2]]?.[m[3]] ?? null;
+    });
+    if (texts.every((t) => t === null)) continue;
+    fs.writeFileSync(path.join(DIST, 'assets', 'votd', ver + '.json'), JSON.stringify(texts));
+    versions++;
+  }
+  console.log(`[build-assets] daily page: ${days} devotional days, verse of the day in ${versions} versions`);
+}
+
 // ── 6.5 Answers-page manifest ───────────────────────────────────────────────
 // The slug list of built /answers/ pages, so the verse search can offer a
 // topic's answer page without risking a 404 (fetched lazily by search.js).

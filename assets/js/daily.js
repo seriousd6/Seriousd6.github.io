@@ -34,6 +34,8 @@ var DAILY_PLANS_ROOT    = _resolve('../../data/plans');
 var DAILY_VOTD_URL      = _resolve('../../data/votd/verses.json');
 var DAILY_CALENDAR_BASE = _resolve('../../read/');
 var DAILY_DEVOT_BASE    = _resolve('../../data/devotionals');
+var DAILY_DEVOT_DAY_BASE = _resolve('../devotionals/');   // /assets/devotionals/<slug>/<MM-DD>.json
+var DAILY_VOTD_TEXT_BASE = _resolve('../votd/');          // /assets/votd/<VERSION>.json
 
 var DAILY_PLAN_META = [
   { id: 'bible-in-a-year',               title: 'Bible in a Year',               days: 365, desc: 'The whole Bible in a year, Old and New Testament each day.' },
@@ -568,9 +570,17 @@ function _dailyRenderVOTD() {
         return;
       }
       var version = englishVersion();
-      return loadBook(version, parsed.bookId).then(function (chapters) {
-        var chData = chapters && chapters[String(parsed.ch)];
-        var text   = chData && chData[String(parsed.v)];
+      // The year's verse texts for this version (~20 KB gz, kept all year), else the whole book.
+      var fromBook = function () {
+        return loadBook(version, parsed.bookId).then(function (chapters) {
+          var chData = chapters && chapters[String(parsed.ch)];
+          return chData && chData[String(parsed.v)];
+        });
+      };
+      return fetch(DAILY_VOTD_TEXT_BASE + version + '.json')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (all) { var t = all && all[(doy - 1) % verses.length]; return t || fromBook(); }, fromBook)
+        .then(function (text) {
         if (!text) { el.innerHTML = '<p class="daily-plan-empty">Verse unavailable.</p>'; return; }
         el.innerHTML =
           '<blockquote>' + escHtml(text) + '</blockquote>' +
@@ -758,12 +768,16 @@ function _dailyRenderDevotional(source, period) {
 function _dailyFetchDevotEntry(slug, dateKey) {
   var meta = DAILY_DEVOT_SOURCES[slug];
   if (!meta) return Promise.resolve(null);
-  return fetch(DAILY_DEVOT_BASE + '/' + meta.file)
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (data) {
-      if (!data || !data[dateKey]) return null;
-      return { slug: slug, meta: meta, entry: data[dateKey] };
-    })
+  // The day's own file (tools/build-assets.mjs, ~3 KB); the whole year's file only when that is
+  // missing (a gap date, a dev server) or out of reach (offline: Settings → Offline keeps it).
+  var whole = function () {
+    return fetch(DAILY_DEVOT_BASE + '/' + meta.file)
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) { return data && data[dateKey]; });
+  };
+  return fetch(DAILY_DEVOT_DAY_BASE + slug + '/' + dateKey + '.json')
+    .then(function (r) { return r.ok ? r.json() : whole(); }, whole)
+    .then(function (entry) { return entry ? { slug: slug, meta: meta, entry: entry } : null; })
     .catch(function () { return null; });
 }
 
