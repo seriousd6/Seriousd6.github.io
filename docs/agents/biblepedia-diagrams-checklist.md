@@ -9,6 +9,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 |---|---|---|---|---|
 | Old Testament | Lifespans from Adam to Abraham | `lifespans-adam-to-abraham` | Timeline to scale | 99a3695d5 |
 | Old Testament | Noah's ark, to scale | `noahs-ark` | To scale, with the flood year | bd9900d43 |
+| Old Testament | The table of nations | `table-of-nations` | Family tree, read across | 57366b56d |
 | Old Testament | The patriarchs: Terah to the twelve sons of Jacob | `patriarchs` | Family tree | b05c436cc |
 | Old Testament | The twelve tribes in six lists | `twelve-tribes` | Six lists compared | 0df1bd4aa |
 | Old Testament | The ten plagues: three cycles of three, and the last | `ten-plagues` | Pattern in a table | 99a3695d5 |
@@ -58,7 +59,7 @@ are in git log. Live = on master; the box follows when B - Mgr refreshes.
 ## Picked, not built
 
 David, 2026-12-21: build the diagrams already identified (inventory.md section 3) before any new kinds of visualization.
-Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34 (2026-12-21).
+Numbers are inventory.md's. Built from section 3 so far: 16, 20, 21, 24, 30, 31, 36, 47 (earlier sessions); 17, 37, 45, 43, 38, 23, 25, 18, 29, 27, 48, 50, 32, 33, 34, 19 (2026-12-21).
 Queue, cheapest first:
 
 - [x] 43 Ten Commandments: two tablets with both numberings (compare)
@@ -73,7 +74,7 @@ Queue, cheapest first:
 - [x] 32 The high priest's garments and the breastplate grid (plan)
 - [x] 33 The Day of Atonement traced on the tabernacle plan (plan)
 - [x] 34 Nehemiah 3's gates and builders (plan; "approximate")
-- [ ] 19 The table of nations, Genesis 10 (tree; "usually linked with")
+- [x] 19 The table of nations, Genesis 10 (tree; "usually linked with")
 - [ ] 26 Daniel 11: kings of the north and south (lanes; three readings of 11:36-45)
 - [ ] 39 Daniel 2's statue beside Daniel 7's beasts (concept)
 - [ ] 44 Revelation's seals, trumpets and bowls: sequence or recapitulation (concept; N - theology reads)
