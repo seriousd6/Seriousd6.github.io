@@ -8,6 +8,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-22 (Step 8 synthesis refresh: 2 Peter 3 and 1 John 1–4 live (batches 73–74, 49 passages); 2 Peter complete.
+> N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: 1 Peter and 2 Peter 1–2 live (batches 71–72, 67 passages); 1 Peter complete.
 > N - theology's changes are in, including the churches on Christ's descent to the dead (1 Peter 3:18).)
 > 2026-12-22 (Step 8 synthesis refresh: James 2–5 live (batch 70, 38 passages); James complete. N - theology's changes

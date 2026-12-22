@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**72 of 112 batches live, 0 written and awaiting review, 3 assigned, 37 open; 2417 of 3890 keys live.**
+**74 of 112 batches live, 0 written and awaiting review, 3 assigned, 35 open; 2466 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -94,11 +94,11 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 70 | james 2 (15); james 3 (7); james 4 (7); james 5 (9) | 38 | live | 5dc3c393f |
 | 71 | 1peter 1 (13); 1peter 2 (14); 1peter 3 (6) | 33 | live | 2546bb196 |
 | 72 | 1peter 4 (12); 1peter 5 (6); 2peter 1 (8); 2peter 2 (8) | 34 | live | 2546bb196 |
-| 73 | 2peter 3 (10); 1john 1 (7); 1john 2 (10) | 27 | assigned | B - Reader helper, 2026-12-22 |
-| 74 | 1john 3 (16); 1john 4 (6) | 22 | assigned | B - Reader helper, 2026-12-22 |
+| 73 | 2peter 3 (10); 1john 1 (7); 1john 2 (10) | 27 | live | this push |
+| 74 | 1john 3 (16); 1john 4 (6) | 22 | live | this push |
 | 75 | 1john 5 (21); 2john 1 (5); 3john 1 (5); jude 1 (14) | 45 | assigned | B - Reader helper, 2026-12-22 |
-| 76 | genesis 1 (8); genesis 2 (8); genesis 3 (14) | 30 | open |  |
-| 77 | genesis 4 (17); genesis 5 (6); genesis 6 (6); genesis 7 (7) | 36 | open |  |
+| 76 | genesis 1 (8); genesis 2 (8); genesis 3 (14) | 30 | assigned | B - Reader helper, 2026-12-22 |
+| 77 | genesis 4 (17); genesis 5 (6); genesis 6 (6); genesis 7 (7) | 36 | assigned | B - Reader helper, 2026-12-22 |
 | 78 | genesis 8 (8); genesis 9 (7); genesis 10 (7); genesis 11 (10); genesis 12 (5) | 37 | open |  |
 | 79 | genesis 13 (6); genesis 14 (6); genesis 15 (11); genesis 16 (6); genesis 17 (10) | 39 | open |  |
 | 80 | genesis 18 (4); genesis 19 (10); genesis 20 (6); genesis 21 (6); genesis 22 (9); genesis 23 (5) | 40 | open |  |
