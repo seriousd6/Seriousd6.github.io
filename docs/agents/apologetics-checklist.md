@@ -27,14 +27,14 @@ Each page passes six gates, in order: **S** sources held and facts verified; **W
 | `resurrection-other-explanations` The other explanations of Easter | Deepen | x | x | x | x |  |  | (the same chart) |
 | `easter-accounts` Do the Easter accounts agree? | Deepen | x | x | x | x |  |  | The four accounts side by side (parallel) |
 | `church-teaching-on-sex` Is the church's teaching on sex and gender harmful? | New |  |  |  |  |  |  | none |
-| `arianism` Arianism: "the Son is a creature" | Deepen | x | x | x |  |  |  | on the family tree |
-| `modalism` Modalism: "one person in three roles" | Deepen | x | x | x |  |  |  | on the family tree |
-| `gnosticism` Gnosticism | Deepen | x | x | x |  |  |  | on the family tree |
-| `marcionism` Marcion: the Old Testament God against Jesus | Deepen | x | x | x |  |  |  | on the family tree |
-| `pelagianism` Pelagianism: "we can obey God by the nature he gave us" | Deepen | x | x | x |  |  |  | on the family tree |
-| `judaizers` The Judaizers: the law for salvation | Deepen | x | x | x |  |  |  | on the family tree |
-| `montanism` Montanism: new prophets, new scripture | Deepen | x | x | x |  |  |  | on the family tree |
-| `universalism` Universalism: "all will be saved" | Deepen | x | x | x |  |  |  | on the family tree |
+| `arianism` Arianism: "the Son is a creature" | Deepen | x | x | x | x |  |  | on the family tree |
+| `modalism` Modalism: "one person in three roles" | Deepen | x | x | x | x |  |  | on the family tree |
+| `gnosticism` Gnosticism | Deepen | x | x | x | x |  |  | on the family tree |
+| `marcionism` Marcion: the Old Testament God against Jesus | Deepen | x | x | x | x |  |  | on the family tree |
+| `pelagianism` Pelagianism: "we can obey God by the nature he gave us" | Deepen | x | x | x | x |  |  | on the family tree |
+| `judaizers` The Judaizers: the law for salvation | Deepen | x | x | x | x |  |  | on the family tree |
+| `montanism` Montanism: new prophets, new scripture | Deepen | x | x | x | x |  |  | on the family tree |
+| `universalism` Universalism: "all will be saved" | Deepen | x | x | x | x |  |  | on the family tree |
 | `latter-day-saints` The Latter-day Saints | New |  |  |  |  |  |  | Five questions (compare), first columns |
 | `jehovahs-witnesses` Jehovah's Witnesses | New |  |  |  |  |  |  | (the same) |
 | `black-hebrew-israelites` The Black Hebrew Israelites | New |  |  |  |  |  |  | Five questions (compare), a column |
