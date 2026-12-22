@@ -34,8 +34,14 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
 - **Lighter groups (step 3, live):** the Greek and Hebrew group reads a small index of Strong's by meaning instead of
   all of Strong's (909 KB), and the Passages group a small index of the passages' words instead of their whole text
   (444 KB). A first search now downloads 1.3–1.5 MB in all (it was 2.6–2.9 MB).
-- **Still to do:** the site's page list (242 KB, could be split by kind), Torrey's topics (126 KB), smaller blocks of
-  page lines; new questions for the newly searched parts and a timing check (step 6).
+- **Smaller base files (step 3, live):** the commentary list is packed by book (82 KB → 13 KB; a section's label is
+  read from its chapter file when shown), the passage headings are cut by the stems of their words (44 KB read whole →
+  3–8 KB a search, fetched beside the verse pieces), and a book is read whole only when more than 60% of its chapters
+  are wanted (Genesis whole was 61 KB for a dozen chapters). Verses on a slow phone connection: 4.4–5.2 s → 3.9–4.5 s.
+  The 107 questions give the same results as before, checked by running the old and new code side by side.
+- **Still to do:** the topic list (92 KB, read whole by the verses and the panel above them), the article names
+  (41 KB), the site's page list (242 KB, could be split by kind), Torrey's topics (126 KB), smaller blocks of page
+  lines; new questions for the newly searched parts and a timing check (step 6).
 
 **Roles.**
 - **N - Bible Study** owns the search code and the score.
@@ -51,7 +57,7 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
 | `assets/js/search-index.js` | Reads the built index files and scores verses (word weights by rarity, asked-topic boosts) |
 | `assets/js/search-words.js` | STOP, WEAK, ASKED and TRANSLIT lists. The build reads it too |
 | `assets/js/search-synonyms.js` | How people ask → how the text says it. Shared with `src/lib/answers-topics.mjs` |
-| `tools/build-search-index.mjs` | Writes `dist/assets/search-index/` at build time: the BSB verse index (`BSB/<two letters>.json`, every piece written even when empty) and its spelling lists (`BSB/spell-<letter>.json`), the verses' text a chapter at a time (`text/<book>/<ch>.json`, kept out of the offline download), how well known each verse is, the commentary sections (`notes/`, cut again past 40 KB; `words.json` lists the cuts and the pieces), the Greek and Hebrew words (`words.json`, the rest in `words-all/<letter>.json`), Strong's by meaning (`strongs/<two letters>.json` lists the entries whose definition holds a word, `strongs/cards/` a short line for each entry) and the passages' words (`passages/<two letters>.json`, read by `findInBodies` in `assets/js/sections.js`); run by `npm run build` |
+| `tools/build-search-index.mjs` | Writes `dist/assets/search-index/` at build time: the BSB verse index (`BSB/<two letters>.json`, every piece written even when empty) and its spelling lists (`BSB/spell-<letter>.json`), the verses' text a chapter at a time (`text/<book>/<ch>.json`, kept out of the offline download), how well known each verse is, the commentary sections (`notes/`, cut again past 40 KB; `words.json` lists the cuts and the pieces), the Greek and Hebrew words (`words.json`, the rest in `words-all/<letter>.json`), the passage headings by the stems of their words (`heads/<two letters>.json`; `words.json` lists the pieces), where each commentary section is (`notes-at.json`, packed by book), Strong's by meaning (`strongs/<two letters>.json` lists the entries whose definition holds a word, `strongs/cards/` a short line for each entry) and the passages' words (`passages/<two letters>.json`, read by `findInBodies` in `assets/js/sections.js`); run by `npm run build` |
 | `tools/build-site-index.mjs` | Writes `dist/assets/search-index/site/`: `docs.json` (every page: kind, title, address), `w/<letters>.json` (the word index, cut by first letters; `split.json` names the longer cuts), `desc/<n>.json` (a line about each page). Every file carries the build's stamp `_v`; run by `tools/build-assets.mjs` (about 2 minutes) |
 | `assets/js/site-search.js` | Searches the site index: `search(q, { kinds, typing })`, `describe(ids)`, and `SCOPES`, the sections a search can keep to. A file whose stamp differs from the list's was cached by an older build and is fetched again |
 | `assets/js/quick-search.js` | The search window every page opens; `core-boot.js` (`buildSearchNav`) loads it on first use |

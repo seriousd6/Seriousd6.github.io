@@ -460,9 +460,10 @@ function _rank(m, text, ph, literal) {
 // of the Bible) is read whole; otherwise the BSB's chapters come one small file each (search-index/text/<book>/<ch>.json,
 // tools/build-search-index.mjs), not the whole book: on a first visit that was most of what a search downloaded.
 var _CHAPTER_TEXT = 'BSB';
-function _verseText(version, bookId, chs) {
-  // Many chapters of one book cost more than the book.
-  if (version !== _CHAPTER_TEXT || chs.length > 8 || bookCache[version + ':' + bookId]) return loadBook(version, bookId);
+function _verseText(version, bookId, chs, total) {
+  // A chapter alone costs about a third more than its share of the whole book (Genesis: 1.7 KB against 1.25 KB
+  // compressed), so the book is read whole only when most of its chapters are wanted.
+  if (version !== _CHAPTER_TEXT || chs.length > 0.6 * (total || 8 / 0.6) || bookCache[version + ':' + bookId]) return loadBook(version, bookId);
   var stored = typeof caches !== 'undefined' && caches.match
     ? caches.match(DATA_ROOT + '/' + version + '/' + bookId + '.json').then(function (r) { return !!r; }, function () { return false; })
     : Promise.resolve(false);
@@ -484,7 +485,7 @@ function _fillVerses(res, literal, version) {
     need[d.bookIdx] = true; (chs[d.bookIdx] = chs[d.bookIdx] || {})[d.ch] = 1; taken.push({ m: m, d: d });
   });
   return Promise.all(Object.keys(need).map(function (bi) {
-    return _verseText(version, books[bi].id, Object.keys(chs[bi])).then(function (c) { need[bi] = c; }).catch(function () { need[bi] = null; });
+    return _verseText(version, books[bi].id, Object.keys(chs[bi]), books[bi].chapters).then(function (c) { need[bi] = c; }).catch(function () { need[bi] = null; });
   })).then(function () {
     var want = literal && _even(literal);
     var list = taken.map(function (t) {
@@ -849,9 +850,9 @@ function _exploreNotes(res, kind, container, gen) {
       if (!best) return '';
       var part = (said[at] + (said[at].length < 260 ? said[at + 1] || '' : '')).trim();
       if (part.length > 420) part = part.slice(0, 420).replace(/\s\S*$/, '') + '…';
-      var place = b.name + ' ' + n.ch + ':' + n.from;
+      var place = b.name + ' ' + n.ch + ':' + n.from, label = (typeof e === 'object' && e.pericope_label) || n.label;
       return '<div class="bsw-search-result omni-note"><a class="bsw-search-result__ref" href="/study/passage/?ref=' + encodeURIComponent(place) + '&open=' + (kind === 's' ? 'synthesis' : 'digest') + '&to=' + n.to + '">' + escHtml(place + (n.to > n.from ? '–' + n.to : '')) + '</a>' +
-        (n.label ? '<span class="bsw-search-result__title">' + escHtml(n.label) + '</span>' : '') +
+        (label ? '<span class="bsw-search-result__title">' + escHtml(label) + '</span>' : '') +
         '<p class="omni-note__text">' + _markWords(part, Array.from(main).concat(Array.from(also))) + '</p></div>';
     }).catch(function () { return ''; });
   }
@@ -903,7 +904,8 @@ function _exploreSections(about, container) {
     var bookIds = {}, chs = {};
     show.forEach(function (it) { bookIds[it.s.book] = true; (chs[it.s.book] = chs[it.s.book] || {})[it.s.ch] = 1; });
     Promise.all(Object.keys(bookIds).map(function (b) {
-      return _verseText(version, b, Object.keys(chs[b])).then(function (ch) { bookIds[b] = ch; }).catch(function () { bookIds[b] = null; });
+      var bk = (metaBooks || []).find(function (x) { return x.id === b; });
+      return _verseText(version, b, Object.keys(chs[b]), bk && bk.chapters).then(function (ch) { bookIds[b] = ch; }).catch(function () { bookIds[b] = null; });
     })).then(function () {
       var html = show.map(function (it) {
         var s = it.s;
@@ -1249,6 +1251,6 @@ export function _getSearchHistory() {
 // as this script runs, before the page's Bible data has loaded: on a first visit that was a quarter of the wait.
 (function () {
   if (typeof location === 'undefined' || !/[?&]q=/.test(location.search) || /[?&]in=/.test(location.search)) return;
-  ['search-index/words.json', 'topics-lite.json', 'search-index/fame.json', 'search-index/notes-list.json', 'search-index/headings.json'].forEach(function (p) { _search.get(p); });
+  ['search-index/words.json', 'topics-lite.json', 'search-index/fame.json', 'search-index/notes-at.json'].forEach(function (p) { _search.get(p); });
   _loadArticles(); _buildTopicsIndex();
 }());

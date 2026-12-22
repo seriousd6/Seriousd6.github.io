@@ -8,12 +8,14 @@
  *                                   the first two letters of the word (pieceOf; tools/build-search-index.mjs)
  *   search-index/BSB/spell-<a|0>.json every word beginning with the letter and its count, for the spelling check
  *   search-index/fame.json          how often each verse is cited by the cross-references, one character each (0–z)
- *   search-index/headings.json      passage headings and well-known names: [title, bookIdx, chapter, from, to, name?]
+ *   search-index/heads/<aa>.json    passage headings and well-known names, by the stems of their words:
+ *                                   { r: { n: [title, bookIdx, chapter, from, to, name?] }, s: { stem: [n…] } }
  *   search-index/notes/<xx|xxx>.json stem → commentary sections, by the stem's first two letters (more where words.json's
  *                                   `notes` lists the piece as cut again; `pieces` lists those that exist)
- *   search-index/notes-list.json    what each section number is
+ *   search-index/notes-at.json      where each section number is, packed by book (notePlaces)
  *   search-index/articles.json      Biblepedia articles: name → title (used by search.js)
- *   search-index/words.json         { key: the Greek and Hebrew words people search, with their key verses; notes: cut pieces }
+ *   search-index/words.json         { key: the Greek and Hebrew words people search, with their key verses; notes: cut
+ *                                   pieces; pieces: the commentary pieces; heads: the heading pieces }
  *   search-index/words-all/<a>.json every other transliteration → Strong's numbers, read for a one-word search only
  *
  * HOW A QUERY IS ANSWERED (findAnswers):
@@ -85,6 +87,34 @@ export function createSearch(getJson) {
     return cache[path];
   }
   function pieceOf(w) { return /^[a-z]{2}/.test(w) ? w.slice(0, 2) : /^[a-z]/.test(w) ? w[0] + '_' : '0'; }
+  // notes-at.json → [kind, bookIdx, ch, from, to] by section number, unpacked once per copy of the file.
+  var placesOf = null;
+  function notePlaces(d) {
+    if (placesOf && placesOf.src === d) return placesOf.list;
+    var list = [];
+    ((d && d.b) || []).forEach(function (row, b) {
+      if (!row) return;
+      ['s', 'c'].forEach(function (k, ki) {
+        if (!row[ki]) return;
+        row[ki].split(';').forEach(function (cs) {
+          var at = cs.indexOf(':'), ch = +cs.slice(0, at), es = cs.slice(at + 1).split(',');
+          es.forEach(function (e, n) { var p = e.split('-'); list.push([k, b, ch, +p[0], p.length > 1 ? +p[1] : +es[n + 1].split('-')[0] - 1]); });
+        });
+      });
+    });
+    placesOf = { src: d, list: list };
+    return list;
+  }
+  // The headings holding any of these stems, in their order. `have` is words.json's list of pieces (null: try each).
+  function headRows(stems, have) {
+    var ps = [];
+    stems.forEach(function (s) { var p = pieceOf(s); if ((!have || have.has(p)) && ps.indexOf(p) === -1) ps.push(p); });
+    return Promise.all(ps.map(function (p) { return get('search-index/heads/' + p + '.json'); })).then(function (ds) {
+      var rows = Object.create(null);
+      ds.forEach(function (d) { if (d && d.s) stems.forEach(function (s) { (d.s[s] || []).forEach(function (i) { rows[i] = d.r[i]; }); }); });
+      return Object.keys(rows).map(Number).sort(function (a, b) { return a - b; }).map(function (i) { return rows[i]; });
+    });
+  }
   function chunk(word) { return get('search-index/BSB/' + pieceOf(word) + '.json').then(function (d) { return (d && d.tokens) || null; }); }
   function spellList(word) { return get('search-index/BSB/spell-' + (/^[a-z]/.test(word) ? word[0] : '0') + '.json').then(function (d) { return (d && d.n) || null; }); }
   // Commentary pieces: the stem's first two letters, one more each time words.json's `notes` names the piece as cut
@@ -184,14 +214,16 @@ export function createSearch(getJson) {
     if (!content.length) return Promise.resolve(null);
     var res = { query: all, corrections: [], related: [], topics: [], word: null, verses: [], notes: [] };
 
-    return Promise.all([get('search-index/words.json'), get('topics-lite.json'), get('search-index/fame.json'), get('search-index/notes-list.json'), get('search-index/headings.json')]).then(function (base) {
-      var words = base[0] || { key: {} }, topicList = base[1] || [], fame = base[2] || [], sections = base[3] || [], headings = base[4] || [];
+    return Promise.all([get('search-index/words.json'), get('topics-lite.json'), get('search-index/fame.json'), get('search-index/notes-at.json')]).then(function (base) {
+      var words = base[0] || { key: {} }, topicList = base[1] || [], fame = base[2] || [], sections = notePlaces(base[3]);
       var askedSet = null;
       function askedWords() {
         if (!askedSet) { askedSet = Object.create(null); topicList.forEach(function (t) { (t.k || []).forEach(function (rule) { rule.split(/[ |]/).forEach(function (x) { if (x) askedSet[x] = 1; }); }); }); }
         return askedSet;
       }
       noteCut = new Set(words.notes || []); notePieces = words.pieces ? new Set(words.pieces) : null;
+      // The heading pieces of the words as typed start now, beside the verses' pieces (a corrected word reads its own later).
+      content.forEach(function (w) { var p = pieceOf(stemWord(w)); if (!words.heads || words.heads.indexOf(p) !== -1) get('search-index/heads/' + p + '.json'); });
       function fameOf(id) { var d = decodeVerseId(id), c = fame[d.bookIdx] && fame[d.bookIdx][d.ch - 1]; return c ? parseInt(c[d.v - 1] || '0', 36) / 35 : 0; }
 
       return Promise.all(content.map(function (w) {
@@ -237,7 +269,9 @@ export function createSearch(getJson) {
           res.words = text.map(function (c) { return c.w; });
           res.topics = findTopics(all, text, topicList, opt.books).sort(function (a, b) { return b.w - a.w; }).slice(0, 3);
 
-          return Promise.all(res.topics.map(function (t) { return get('../answers/' + t.slug + '/key.json'); })).then(function (keys) {
+          var heads = headRows(text.map(function (c) { return stemWord(c.w); }), words.heads ? new Set(words.heads) : null);
+          return Promise.all([Promise.all(res.topics.map(function (t) { return get('../answers/' + t.slug + '/key.json'); })), heads]).then(function (got) {
+            var keys = got[0], headings = got[1];
             var score = Object.create(null), keyOf = Object.create(null), full = text.reduce(function (a, c) { return a + c.idf; }, 0) || 1;
             function add(id, x) { score[id] = (score[id] || 0) + x; }
 

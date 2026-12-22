@@ -117,6 +117,10 @@ write('fame.json', books.map((b) => {
 }));
 
 /* ── Passage headings, and the names people know passages by ─ */
+// Cut by the stems of their words, so a search reads only its own stems' pieces: heads/<pieceOf(stem)>.json =
+// { r: { heading number: [title, bookIdx, chapter, from, to, name?] }, s: { stem: [heading numbers] } }. words.json
+// lists the pieces (`heads`). The stems are found as the reader's side finds them (findAnswers in search-index.js).
+const headPieces = [];
 {
   const at = new Map(books.map((b, i) => [b.id, i])), byName = new Map(books.map((b, i) => [b.name, i]));
   const J = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
@@ -125,7 +129,19 @@ write('fame.json', books.map((b) => {
     const m = /^(.+?) (\d+)(?::(\d+)(?:-(\d+))?)?/.exec(ref); if (!m || !byName.has(m[1])) continue;
     heads.push([a.title, byName.get(m[1]), +m[2], +(m[3] || 1), +(m[4] || m[3] || 0), known]);
   }
-  console.log(`[search-index] headings: ${heads.length}, ${(write('headings.json', heads) / 1024).toFixed(0)} KB`);
+  const byPiece = new Map();
+  heads.forEach((r, i) => {
+    const st = new Set();
+    for (const n of [r[0], r[5]]) if (n) for (const w of wordsOf(n)) if (!STOP.has(w)) st.add(stemWord(w));
+    for (const s of st) {
+      const p = pieceOf(s); if (!byPiece.has(p)) byPiece.set(p, { r: {}, s: {} });
+      const d = byPiece.get(p); d.r[i] = r; (d.s[s] ||= []).push(i);
+    }
+  });
+  let hBytes = 0, hBig = 0;
+  for (const [p, d] of byPiece) { const n = write(`heads/${p}.json`, d); hBytes += n; hBig = Math.max(hBig, n); headPieces.push(p); }
+  headPieces.sort();
+  console.log(`[search-index] headings: ${heads.length} in ${byPiece.size} pieces, ${(hBytes / 1024).toFixed(0)} KB, largest ${(hBig / 1024).toFixed(1)} KB`);
 }
 
 /* ── Biblepedia articles, by every name they answer to ───────
@@ -210,7 +226,20 @@ const cutNotes = (k, d) => {
   for (const [k2, d2] of Object.entries(parts)) cutNotes(k2, d2);
 };
 for (const [k, d] of [...files]) { files.delete(k); cutNotes(k, d); }
-let noteBytes = write('notes-list.json', sections), biggest = 0;
+// Where each section is, by its number: per book, the site's own ('s') then the digest's ('c'), each "ch:v[-end],…;ch:…"
+// (an end is written only where it is not the next section's verse less one). The reader's side (notePlaces in
+// search-index.js) unpacks it in the same order; a section's label is read from its chapter file when it is shown.
+const notesAt = [];
+for (let i = 0; i < sections.length;) {
+  const b = sections[i][1], row = { s: [], c: [] };
+  while (i < sections.length && sections[i][1] === b) {
+    const k = sections[i][0], ch = sections[i][2], ents = [];
+    while (i < sections.length && sections[i][1] === b && sections[i][0] === k && sections[i][2] === ch) ents.push(sections[i++]);
+    row[k].push(ch + ':' + ents.map((e, j) => { const nx = ents[j + 1]; return e[3] + (nx && e[4] === nx[3] - 1 ? '' : '-' + e[4]); }).join(','));
+  }
+  notesAt[b] = [row.s.join(';'), row.c.join(';')];
+}
+let noteBytes = write('notes-at.json', { n: sections.length, b: notesAt }), biggest = 0;
 for (const [k, d] of files) { const n = write(`notes/${k}.json`, d); noteBytes += n; biggest = Math.max(biggest, n); }
 console.log(`[search-index] commentary: ${sections.length} sections, ${post.size} words, ${files.size} files, ${(noteBytes / 1048576).toFixed(1)} MB, largest ${(biggest / 1024).toFixed(0)} KB`);
 
@@ -234,7 +263,7 @@ for (const w of Object.keys(rest)) rest[w] = rest[w].slice(0, 6);
 const byLetter = {};
 for (const [w, codes] of Object.entries(rest)) (byLetter[w[0]] ||= {})[w] = codes;
 for (const l of 'abcdefghijklmnopqrstuvwxyz') write(`words-all/${l}.json`, byLetter[l] || {});   // every letter, so none is missing
-console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more in ${Object.keys(byLetter).length} files, ${(write('words.json', { key, notes: noteSplit.sort(), pieces: [...files.keys()].sort() }) / 1024).toFixed(0)} KB; commentary pieces cut again: ${noteSplit.length}`);
+console.log(`[search-index] words: ${Object.keys(key).length} with verses, ${Object.keys(rest).length} more in ${Object.keys(byLetter).length} files, ${(write('words.json', { key, notes: noteSplit.sort(), pieces: [...files.keys()].sort(), heads: headPieces }) / 1024).toFixed(0)} KB; commentary pieces cut again: ${noteSplit.length}`);
 
 /* ── Greek and Hebrew words by meaning: the Search page's "Greek and Hebrew words" group ──
  * That group once read all of Strong's (3.7 MB, 909 KB as sent) to look through every entry. Here, ahead of time:
