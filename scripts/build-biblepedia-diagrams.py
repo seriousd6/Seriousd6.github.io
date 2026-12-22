@@ -3910,14 +3910,17 @@ def _zoom_book(f):
     ch = json.load(open(os.path.join(ROOT, "data", "bible", "BSB", f + ".json"), encoding="utf8"))["chapters"]
     order = [(int(c), int(v)) for c in sorted(ch, key=int) for v in sorted(ch[c], key=int)]
     return ch, order, {cv: i for i, cv in enumerate(order)}
-def zoom(f, name, a, k, title, caption, rows, cover=True, **kw):
+def zoom(f, name, a, k, title, caption, rows, cover=True, check="BSB", whole=False, **kw):
+    """check: the version whose words the phrases are checked in (MSB keeps the psalm titles); whole: blocks are whole
+    chapters (psalms), and a block's range is shown as chapter numbers."""
     assert k in {x["k"] for x in shelf["kinds"]}, f"{f}: kind {k} is not one of the shelf's kinds"
     ch, order, pos = _zoom_book(f)
+    cw = ch if check == "BSB" else json.load(open(os.path.join(ROOT, "data", "bible", check, f + ".json"), encoding="utf8"))["chapters"]
     def at(r):
         c, v = map(int, r.split(":")); return pos[(c, v)]
     def has_phrase(r, p):
         if p is None: return    # a bracket about the Hebrew itself, which no English phrase can show
-        c, v = r.split(":"); assert _bn(p) in _bn(ch[c][v]), f"{f} {r}: \"{p}\" is not in the BSB"
+        c, v = r.split(":"); assert _bn(p) in _bn(cw[c][v]), f"{f} {r}: \"{p}\" is not in the {check}"
     out = []
     for row in rows:
         bl = row["blocks"]
@@ -3930,7 +3933,11 @@ def zoom(f, name, a, k, title, caption, rows, cover=True, **kw):
             t = starts[i + 1] - 1 if i + 1 < len(bl) else end
             fr, to = order[starts[i]], order[t]
             r = f"{fr[0]}:{fr[1]}" + ("" if t == starts[i] else ("\u2013" + (str(to[1]) if to[0] == fr[0] else f"{to[0]}:{to[1]}")))
-            blocks.append({"label": b[0], "r": r, "ref": name + " " + r.replace("\u2013", "-"), "f": starts[i], "t": t,
+            if whole:   # whole psalms: a block starts at a verse 1 and ends at a chapter's last verse
+                assert fr[1] == 1 and to[1] == len(ch[str(to[0])]), f"{f}: {b[0]} is not whole chapters"
+                rr = r
+                r = str(fr[0]) + ("" if to[0] == fr[0] else f"\u2013{to[0]}")
+            blocks.append({"label": b[0], "r": r, "ref": name + " " + (rr if whole else r).replace("\u2013", "-"), "f": starts[i], "t": t,
                            **({"tone": b[3]} if len(b) > 3 and b[3] else {}), **({"title": b[4]} if len(b) > 4 else {})})
         br = []
         for text, i, j, refs, phrase in row.get("brackets", []):
@@ -4039,7 +4046,39 @@ zoom_lamentations = zoom("lamentations", "Lamentations", "lamentations-book-of",
       "blocks": [("\"Remember, O LORD, what has happened to us\"", "5:1", "Remember, O LORD"),
                  ("\"Restore us to Yourself, O LORD\"", "5:21", "Restore us to Yourself")]}],
     articles=["lamentations-book-of"], refs=["Lamentations 1:1", "Lamentations 3:22-23", "Lamentations 5:21"])
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations)
+zoom_psalms = zoom("psalms", "Psalm", "psalms", "wisdom", "Psalms: the shape of the book",
+    "The Psalter's own shape: five books, each closed by a blessing of God (quoted under each book's name). Within a book a box is a run "
+    "of psalms whose titles name the same singer or collection; where the titles name no one, the box is dashed and named by the psalms' "
+    "own words. Boxes are to scale in verses within their row (a box too short for its name is widened), and the strip at the "
+    "foot is the whole Psalter, to scale. The titles are quoted from the Majority Standard Bible, the Berean text with the psalm titles "
+    "kept. Tap a box to read it.",
+    [{"label": "Book One", "short": "Book One", "quote": "\"from everlasting to everlasting. Amen and Amen\" (41:13)", "end": "41:13",
+      "blocks": [("Doorway", "1:1", "Blessed is the man", "story"), ("David", "3:1", "of David")]},
+     {"label": "Book Two", "short": "Book Two", "quote": "\"may all the earth be filled with His glory. Amen and amen\" (72:19)", "end": "72:20",
+      "blocks": [("Sons of Korah", "42:1", "sons of Korah"), ("Asaph", "50:1", "of Asaph"), ("David", "51:1", "of David"),
+                 ("Solomon", "72:1", "Of Solomon")],
+      "brackets": [("\"Thus conclude the prayers of David son of Jesse\"", 3, 3, "72:20", "Thus conclude the prayers of David")]},
+     {"label": "Book Three", "short": "Book Three", "quote": "\"Blessed be the LORD forever! Amen and amen\" (89:52)", "end": "89:52",
+      "blocks": [("Asaph", "73:1", "of Asaph"), ("Korah", "84:1", "sons of Korah"), ("David", "86:1", "of David"),
+                 ("Korah", "87:1", "sons of Korah"), ("Ethan", "89:1", "Ethan the Ezrahite", "accent")],
+      "brackets": [("\"Where ... is Your loving devotion ... You faithfully swore to David?\"", 4, 4, "89:49", "You faithfully swore to David")]},
+     {"label": "Book Four", "short": "Book Four", "quote": "\"Let all the people say, 'Amen!' Hallelujah!\" (106:48)", "end": "106:48",
+      "blocks": [("Moses", "90:1", "prayer of Moses"), ("Shelter; Sabbath", "91:1", "He who dwells in the shelter", "story"),
+                 ("The LORD reigns", "93:1", "The LORD reigns", "story"), ("David", "101:1", "of David"),
+                 ("The afflicted", "102:1", "one who is afflicted", "story"), ("David", "103:1", "Of David"),
+                 ("Bless the LORD", "104:1", "Bless the LORD", "story")],
+      "brackets": [("\"The LORD reigns\"", 2, 2, "93:1 96:10 97:1 99:1", "The LORD reigns")]},
+     {"label": "Book Five", "short": "Book Five", "quote": "\"Let everything that has breath praise the LORD!\" (150:6)", "end": "150:6",
+      "blocks": [("Thanks", "107:1", "Give thanks to the LORD", "story"), ("David", "108:1", "of David"),
+                 ("Hallelujah", "111:1", "Hallelujah", "story"), ("The Law", "119:1", "the Law of the LORD", "story"),
+                 ("Ascents", "120:1", "song of ascents"), ("Hallelujah", "135:1", "Hallelujah", "story"),
+                 ("David", "138:1", "Of David"), ("Hallelujah", "146:1", "Hallelujah", "story")],
+      "brackets": [("\"A song of ascents\" (15)", 4, 4,
+                    "120:1 121:1 122:1 123:1 124:1 125:1 126:1 127:1 128:1 129:1 130:1 131:1 132:1 133:1 134:1", "song of ascents"),
+                   ("Opens and ends \"Hallelujah!\"", 7, 7, "146:1 146:10 147:1 147:20 148:1 148:14 149:1 149:9 150:1 150:6", "Hallelujah")]}],
+    check="MSB", whole=True,
+    articles=["psalms"], refs=["Psalm 41:13", "Psalm 72:18-20", "Psalm 89:52", "Psalm 106:48", "Psalm 150"])
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_bands_ot, book_bands_nt, zoom_amos, zoom_judges, zoom_lamentations, zoom_psalms)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4109,7 +4148,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-bands-ot", "book-bands-nt", "zoom-amos", "zoom-judges", "zoom-lamentations", "zoom-psalms"]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4146,6 +4185,7 @@ assert sorted(i for _, ids in SECTIONS for i in ids) == sorted(_byid), "every di
 BLURB = {
     "zoom-amos": "Amos's own shape: eight oracles, three messages and two woes, five visions and the promise, each starting where his own words start it.",
     "zoom-judges": "Judges' own shape: an opening told twice, twelve judges (rest after five, none after Gideon) begun with \"did evil in the sight of the LORD\", and an ending framed by \"no king in Israel\".",
+    "zoom-psalms": "The Psalter's own shape: five books, each closed by a blessing of God, and within them the runs of psalms their titles give to David, Korah, Asaph and others.",
     "zoom-lamentations": "Lamentations' own shape: four alphabet poems and a fifth with twenty-two lines and no letters, the middle poem three times as long.",
     "book-bands-ot": "Each Old Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
     "book-bands-nt": "Each New Testament book as one band: its parts, its chapters, and the words or headings it repeats, at their verses.",
