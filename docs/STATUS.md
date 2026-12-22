@@ -8,6 +8,9 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-22 (Step 8 synthesis refresh: Genesis 1–3 live (batch 76, 30 passages), the first Old Testament batch; Genesis 1:26
+> is the seat for marriage. Garbled sentences repaired in Luke 10, Luke 13, Matthew 1 and Leviticus 10; the validator now fails
+> entities left without their "&".)
 > 2026-12-22 (Step 8 synthesis refresh: 1 John 5, 2 John, 3 John and Jude live (batch 75, 45 passages); the letters
 > (Romans–Jude) are complete. N - theology's changes are in, including answers on images (1 John 5:21) and church order (3 John 9).)
 > 2026-12-22 (Step 8 synthesis refresh: 2 Peter 3 and 1 John 1–4 live (batches 73–74, 49 passages); 2 Peter complete.

@@ -60,6 +60,8 @@ def bad_links(html):
             bad.append(t)
     return bad
 
+_ENTITY_FRAG = re.compile(r'(?<!&)((?:rsquo|lsquo|ldquo|rdquo|mdash|ndash|hellip|nbsp);)')
+
 VALID_SCHOOLS = {
     'eastern-antiochene', 'eastern-alexandrian', 'latin-fathers', 'reformed',
     'lutheran', 'wesleyan-arminian', 'puritan-evangelical', 'grammatical-historical'
@@ -183,6 +185,11 @@ def validate_verse(book, ch):
         check(not ul, f'A {book} {ch}:{v}: every scripture ref is a .ref link (unlinked: {ul[:4]})')
         bl = bad_links(html)
         check(not bl, f'A {book} {ch}:{v}: every link is <a class="ref" data-ref="..."> (bad: {bl[:3]})')
+        # A replace that treated "&" in the new text as "the matched text" (sed, re.sub) once left
+        # "Adamrsquo;s" fragments and pasted sentences two or three times (Genesis 3:9, Luke 10 and 13,
+        # Matthew 1, Leviticus 10; N - theology, 2026-12-22).
+        frag = _ENTITY_FRAG.findall(html or '')
+        check(not frag, f'A {book} {ch}:{v}: no entity left without its "&" (found: {frag[:3]})')
         t = tags.get(v)
         check(isinstance(t, dict), f'A {book} {ch}:{v}: has a tags entry')
         if isinstance(t, dict) and 'qa' in t:

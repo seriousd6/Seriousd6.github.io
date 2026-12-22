@@ -49,6 +49,10 @@ the chapter's end). Read every voice on every verse of the range:
 
 Skip fragments plainly not about the passage, and say so in the report.
 
+**HTML.** Never curl the quotes inside an HTML tag: `<a class="ref" data-ref="Romans 11:1">`, never `class=&ldquo;ref&rdquo;`
+(batch 43 broke 79 links that way and the validator passed). Before reporting, `grep -c '=&ldquo;\|=“'` on your
+synthesis files must print 0.
+
 **Prose.** 350–650 words (the validator enforces it). Name the voices and report what each holds,
 accurately, without padding; a short passage with little comment still needs 350 words, so give more of
 what more voices say. Where they differ, set the readings out fairly. Scripture refs are links:
@@ -229,6 +233,12 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
   bread and wine a foreshadowing of the Eucharist (CCC 1333; the Roman Canon names "the holy sacrifice" of
   Melchizedek). Protestants generally read it as a king's gift to Abram's weary men, and note that Hebrews
   draws on his name, his priesthood and his blessing, not on the bread and wine.
+- *Original sin* (Romans 3 and 5). Firm: all have sinned in Adam and need the grace of Christ (Romans 5:12; 3:23),
+  and no one turns to God without that grace. The Reformed and Lutherans teach that original sin has corrupted the whole
+  nature, so that no one can turn to God without grace (Westminster Confession 6.2–4; Augsburg Confession 2). Catholic
+  teaching holds that human nature is wounded and inclined to sin but not wholly corrupted (Council of Trent, session 5;
+  Catechism 405). The Orthodox commonly speak of ancestral sin, by which all inherit mortality and a nature inclined to
+  sin, though most do not speak of inheriting Adam's own guilt.
 - *Celibacy* (1 Corinthians 7; 1 Timothy 4:3). Firm: marriage is good and to be held in honour (Hebrews
   13:4); forbidding marriage as evil is false teaching (1 Timothy 4:3); celibacy for the kingdom is a gift
   (Matthew 19:12; 1 Corinthians 7:7). Catholic teaching holds the celibacy of Latin-rite priests a discipline
@@ -237,6 +247,11 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
   ministers may marry (Augsburg Confession 23). Where a voice calls clerical celibacy a "doctrine of demons",
   attribute it, and add: "Catholic teaching holds celibacy a free gift for the kingdom, and marriage a
   sacrament."
+- *Marriage* (seat: Genesis 1:26; N - theology, 2026-12-22). Firm: God made marriage the union of one man and
+  one woman, meant for life (Genesis 2:24; Matthew 19:4-6). Catholic and Orthodox teaching counts it a sacrament
+  (Catechism 1601; Confession of Dositheus 15); Lutheran, Reformed and Anglican teaching holds it a holy estate
+  ordained by God but not a sacrament of the Gospel (Thirty-Nine Articles 25; Westminster Confession 27.4).
+  Elsewhere, point to Genesis 1:26.
 
 ## 3. Reviewing a batch (N - theology)
 
