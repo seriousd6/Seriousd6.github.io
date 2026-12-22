@@ -7,6 +7,8 @@
  * the passage, instead of flinging you to a separate single-verse page.
  *
  * Sections (each COLLAPSIBLE; collapsed state persisted in localStorage bsw_study_collapsed):
+ *   • Study path   — seven guided stops (Read · Observe · Words · Compare · Hear the church · Apply · Save) with
+ *                    questions; each opens the sections and tabs that answer them (see _PATH).
  *   • Outline      — pericope headings from data/paragraphs/{book}.json; click → scroll.
  *   • Speakers     — who speaks across the chapter (paragraph breaks[].speaker), with ranges.
  *   • Key words    — repeated original-language terms in the range (interlinear + Strong's).
@@ -1116,6 +1118,141 @@ function _exportSheet(notes) {
   setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
 }
 
+// ── Study path (plan Step 4, improvement 1) ────────────────────────────────
+// INTENT: a guided way through any chapter for a reader who does not know where to begin: seven stops, Read ·
+//   Observe · Words · Compare · Hear the church · Apply · Save. Each stop says what to do in one line, asks three or
+//   four questions, and opens the parts of this panel that answer them; nothing new is written per passage. The
+//   questions can be put in the reader's notes, so the path ends in a page in My Study. The stop reached is kept per
+//   chapter (bsw_study_path), so coming back to John 3 opens where the reader left it.
+// CHANGE? Questions are about method only; where Christians differ, "Hear the church" asks why rather than giving
+//   an answer. Actions: 'sec:<id>' opens a section of this panel, 'tool:<type>' a binder tab, and 'listen', 'top',
+//   'notes', 'export', 'mystudy'. Reader-only actions are left out in the solo panel and on the Desk.
+// VERIFY: /read/?ref=John+3 → Study this chapter → Study path → Observe lists four questions; "Put these questions
+//   in my notes" adds them to Your notes, saved in My Study; reopen John 3 → the path opens at Observe.
+var _PATH_KEY = 'bsw_study_path';
+var _PATH = [
+  { name: 'Read', does: 'Read the whole chapter once, straight through, before studying any of it.',
+    qs: ['What happens, or what is said, in this chapter? Put it in one sentence.',
+         'Where does the chapter turn: a new scene, a new speaker or a new subject?',
+         'What surprised you, and what do you not understand yet?'],
+    acts: [['Listen to it', 'listen'], ['Go to verse 1', 'top']] },
+  { name: 'Observe', does: 'Look closely at what the text says before deciding what it means.',
+    qs: ['Who is here, and who speaks?',
+         'Where and when does it happen?',
+         'What is repeated, contrasted or compared?',
+         'What commands, promises or warnings does it give?'],
+    acts: [['Outline', 'sec:sd-outline'], ['Speakers', 'sec:sd-speakers'], ['Places', 'tool:placetime']] },
+  { name: 'Words', does: 'Find the words the passage turns on, and what they meant in Hebrew or Greek.',
+    qs: ['Which few words carry the meaning of this chapter?',
+         'What does the original word mean, and where else does the Bible use it?',
+         'Do the versions translate it differently? Why might that be?'],
+    acts: [['Key words', 'sec:sd-keywords'], ['Word study', 'tool:word-study'], ['Across versions', 'tool:crossversion']] },
+  { name: 'Compare', does: 'Let Scripture explain Scripture: read the passages this one is linked to.',
+    qs: ['Which other passages say the same thing, and what do they add?',
+         'Is this passage quoted or echoed elsewhere? How is it used there?',
+         'How does it fit the book it is in, and the story of the whole Bible?'],
+    acts: [['Connections', 'sec:sd-connections'], ['About the book', 'tool:book-details']] },
+  { name: 'Hear the church', does: 'Once you have read it yourself, hear how Christians through the centuries have read it.',
+    qs: ['What do the commentators agree on?',
+         'Where do they differ, and why?',
+         'What did they see that you missed?'],
+    acts: [['Summary of the voices', 'tool:section-synthesis'], ['The voices', 'tool:witnesses'], ['Commentary', 'tool:commentary']] },
+  { name: 'Apply', does: 'Ask what the passage shows of God, and what it asks of you.',
+    qs: ['What does it show about God, and about Christ?',
+         'What does it show about people, and about me?',
+         'Is there a promise to trust, a command to obey, a sin to confess or an example to follow?',
+         'What will I do this week because of it?'],
+    acts: [['Write in your notes', 'notes']] },
+  { name: 'Save', does: 'Write down what you found. Your notes are kept in My Study under this chapter.',
+    qs: ['Sum up the chapter in a sentence or two.',
+         'Write down one verse to remember.',
+         'Write down one thing to pray about.'],
+    acts: [['Write in your notes', 'notes'], ['Export study sheet', 'export'], ['Open My Study', 'mystudy']] }
+];
+function _pathAll() { try { return JSON.parse(localStorage.getItem(_PATH_KEY) || '{}') || {}; } catch (e) { return {}; } }
+function _pathGet(key) { var p = _pathAll()[key]; return p && typeof p.at === 'number' ? p : { at: 0, seen: [0] }; }
+function _pathSet(key, st) {
+  var all = _pathAll(); delete all[key]; all[key] = st;
+  var keys = Object.keys(all); while (keys.length > 300) delete all[keys.shift()];   // oldest first: keep the last 300 chapters
+  try { localStorage.setItem(_PATH_KEY, JSON.stringify(all)); } catch (e) {}
+}
+function _openSection(id) {
+  var sec = document.getElementById(id);
+  if (!sec) return null;
+  if (sec.hidden) { var t = sec.parentNode.querySelector('.study-sec-toggle'); if (t) t.click(); }
+  return sec;
+}
+function _goToNotes() {
+  _openSection('sd-notes');
+  var ta = document.getElementById('sd-notes-ta');
+  if (ta) { ta.scrollIntoView({ block: 'center' }); ta.focus({ preventScroll: true }); }
+}
+function _pathAct(act) {
+  if (act === 'notes') return _goToNotes();
+  if (act === 'export') { var ex = document.getElementById('sd-export-btn'); if (ex) ex.click(); return; }
+  if (act === 'mystudy') { location.href = _resolve('../../notes/'); return; }
+  if (act === 'top') { _scrollToVerse(1); return; }
+  if (act === 'listen') { var lb = document.querySelector('.reader-audio-btn'); if (lb) lb.click(); return; }   // inside this tap, so audio may start
+  if (act.indexOf('sec:') === 0) { var s = _openSection(act.slice(4)); if (s) s.parentNode.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+  if (act.indexOf('tool:') === 0) openTool(act.slice(5));
+}
+function _pathCanDo(act) {
+  if (act === 'listen') return !_soloMode && !!document.querySelector('.reader-audio-btn');
+  if (act === 'top') return !_soloMode && !!document.getElementById('reader-results');
+  return true;
+}
+function _addQuestionsToNotes(i) {
+  var ta = document.getElementById('sd-notes-ta');
+  if (!ta || ta.disabled) return false;
+  var stop = _PATH[i], head = stop.name + ':';
+  var block = head + '\n' + stop.qs.map(function (q) { return '- ' + q + '\n  '; }).join('\n');
+  if (ta.value.indexOf(stop.qs[0]) === -1) {
+    ta.value = (ta.value.replace(/\s+$/, '') ? ta.value.replace(/\s+$/, '') + '\n\n' : '') + block;
+    ta.dispatchEvent(new Event('input'));
+  }
+  _goToNotes();
+  return true;
+}
+function _fillPath(key) {
+  var host = document.getElementById('sd-path');
+  if (!host) return;
+  var st = _pathGet(key), i = Math.max(0, Math.min(_PATH.length - 1, st.at)), stop = _PATH[i];
+  var chips = _PATH.map(function (p, n) {
+    return '<li><button type="button" class="sp-step' + (st.seen.indexOf(n) !== -1 ? ' sp-step--seen' : '') + '" data-step="' + n + '"' +
+      (n === i ? ' aria-current="step"' : '') + '><span class="sp-step__n" aria-hidden="true">' + (n + 1) + '</span>' + _esc(p.name) + '</button></li>';
+  }).join('');
+  var acts = stop.acts.filter(function (a) { return _pathCanDo(a[1]); }).map(function (a) {
+    return '<button type="button" class="sp-act" data-act="' + _esc(a[1]) + '">' + _esc(a[0]) + '</button>';
+  }).join('');
+  host.innerHTML =
+    '<ol class="sp-steps" aria-label="Stops on the study path">' + chips + '</ol>' +
+    '<div class="sp-stop">' +
+      '<h3 class="sp-stop__name">' + (i + 1) + '. ' + _esc(stop.name) + '</h3>' +
+      '<p class="sp-stop__does">' + _esc(stop.does) + '</p>' +
+      '<ol class="sp-qs">' + stop.qs.map(function (q) { return '<li>' + _esc(q) + '</li>'; }).join('') + '</ol>' +
+      (acts ? '<div class="sp-acts">' + acts + '</div>' : '') +
+      '<div class="sp-nav">' +
+        (i > 0 ? '<button type="button" class="sp-nav__btn" data-step="' + (i - 1) + '">← ' + _esc(_PATH[i - 1].name) + '</button>' : '<span></span>') +
+        '<button type="button" class="sp-nav__add" id="sd-path-add">Put these questions in my notes</button>' +
+        (i < _PATH.length - 1 ? '<button type="button" class="sp-nav__btn sp-nav__btn--next" data-step="' + (i + 1) + '">' + _esc(_PATH[i + 1].name) + ' →</button>' : '<span></span>') +
+      '</div>' +
+    '</div>';
+  host.onclick = function (e) {
+    var b = e.target.closest('button');
+    if (!b || !host.contains(b)) return;
+    if (b.dataset.step != null) {
+      var n = parseInt(b.dataset.step, 10), s2 = _pathGet(key);
+      s2.at = n; if (s2.seen.indexOf(n) === -1) s2.seen.push(n);
+      _pathSet(key, s2);
+      _fillPath(key);
+      var cur = host.querySelector('.sp-step[aria-current]'); if (cur) cur.focus({ preventScroll: true });
+      return;
+    }
+    if (b.dataset.act) return _pathAct(b.dataset.act);
+    if (b.id === 'sd-path-add') _addQuestionsToNotes(i);
+  };
+}
+
 // ── Range scope control ────────────────────────────────────────────────────
 function _buildRangeControl() {
   var opts = function (sel) {
@@ -1187,8 +1324,9 @@ function _render() {
     _bodyEl.innerHTML =
       '<button type="button" class="study-bookbtn" id="sd-book-btn">📖 About ' + _esc(bookName) + ' — book details →</button>' +
       (_maxV > 1 ? _buildRangeControl() : '') +
-      '<p class="study-howto">Read the outline, look at the key words, then write what you notice in ' +
+      '<p class="study-howto">Follow the study path one stop at a time, or go straight to ' +
         '<button type="button" class="study-howto__go" id="sd-to-notes">your notes</button>.</p>' +
+      _sectionShell('sd-path', 'Study path') +
       _sectionShell('sd-outline', 'Outline') +
       _sectionShell('sd-speakers', 'Speakers') +
       _sectionShell('sd-keywords', 'Key words') +
@@ -1202,13 +1340,9 @@ function _render() {
       openBlade('book-details', { bookId: nav.bookId, bookName: bookName }, bookName);
     });
     var toNotes = document.getElementById('sd-to-notes');
-    if (toNotes) toNotes.addEventListener('click', function () {
-      var sec = document.getElementById('sd-notes');
-      if (sec && sec.hidden) { var t = sec.parentNode.querySelector('.study-sec-toggle'); if (t) t.click(); }
-      var ta = document.getElementById('sd-notes-ta');
-      if (ta) { ta.scrollIntoView({ block: 'center' }); ta.focus({ preventScroll: true }); }
-    });
+    if (toNotes) toNotes.addEventListener('click', _goToNotes);
     _wireToggles();
+    _fillPath(key);
     _wireRange(nav.bookId, bookName, nav.ch, key);
     _fillOutline(chData && chData.headings, _maxV);
     _fillSpeakers(chData && chData.breaks, _maxV, nav.bookId);

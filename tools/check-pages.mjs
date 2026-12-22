@@ -59,7 +59,7 @@ const MAP_TEST = `(() => { const bad = [];
   if (!document.querySelector('.kbs-base-map .leaflet-control-attribution')?.textContent.includes('Natural Earth')) bad.push('map credit missing');
   return bad; })()`;
 
-const SEARCH_LEAST = 86;   // raise it when the search improves; never lower it to let a change through
+const SEARCH_LEAST = 94;   // raise it when the search improves; never lower it to let a change through
 const CHECKS = [
   { name: 'Search, a question', url: '/search/?q=should+christians+keep+the+sabbath', ready: `document.querySelectorAll('[data-explore-section="notes"] .omni-note').length > 0`,
     test: `(() => { const bad = [], open = [...document.querySelectorAll('[data-explore-section]')].filter(s => !s.hidden);
@@ -1055,12 +1055,22 @@ async function checkStudyPath() {
   need(await wait("document.activeElement && document.activeElement.id === 'sd-notes-ta'"), '"your notes" does not take the reader to the notes box');
   await run("(() => { const t = document.getElementById('sd-notes-ta'); t.value += '\\nBorn from above.'; t.dispatchEvent(new Event('input')); })()");
   need(await wait("/Saved in/.test(document.getElementById('sd-notes-said').textContent)"), 'writing a note does not say it was saved');
+  // the study path: seven stops; Observe asks its questions, puts them in the notes and is remembered for John 3
+  need(await run("document.querySelectorAll('#sd-path .sp-step').length === 7 && /Read the whole chapter/.test(document.getElementById('sd-path').textContent) || document.getElementById('sd-path')?.textContent.slice(0, 200)"), 'the study path does not show seven stops, opening at Read');
+  await run("document.querySelector('#sd-path .sp-step[data-step=\"1\"]').click()");
+  need(await wait("document.querySelectorAll('#sd-path .sp-qs li').length === 4 && /Observe/.test(document.querySelector('#sd-path .sp-stop__name').textContent)"), 'the Observe stop does not show its questions');
+  await run("document.getElementById('sd-path-add').click()");
+  need(await wait("document.getElementById('sd-notes-ta').value.includes('What is repeated, contrasted or compared?') && document.getElementById('sd-notes-ta').value.includes('Born from above')"), 'the questions are not added to the notes, or the notes lost what was there');
+  need(await wait("/Saved in/.test(document.getElementById('sd-notes-said').textContent)"), 'the notes with the questions are not saved');
+  await run("document.querySelector('#sd-path .sp-act[data-act=\"sec:sd-outline\"]').click()");
+  need(await wait("!document.getElementById('sd-outline').hidden"), 'the Outline button of the path does not open the outline');
   await go('/notes/', "document.getElementById('nb-page')?.dataset.ready === '1'");
   const card = "[...document.querySelectorAll('.nb-card')].find(c => /Born from above/.test(c.textContent))";
   need(await run(`!!${card} && /John 3/.test(${card}.textContent) && /panel=study/.test(${card}.querySelector('a[href*="/read/"]')?.getAttribute('href') || '') || document.getElementById('nb-list').innerText.slice(0, 300)`), 'the note is not in My Study as John 3, with a way back to the study panel');
   const back = await run(`${card}.querySelector('a[href*="/read/"]').getAttribute('href')`);
   await go(back, "!!document.getElementById('sd-notes-ta') && !document.getElementById('sd-notes-ta').disabled");
   need(await run("document.getElementById('sd-notes-ta').value.includes('Born from above') && localStorage.getItem('bsw_reader_comm_mode') !== '1' || document.getElementById('sd-notes-ta').value"), 'back from My Study: the note is not there, or the reader turned on other tools');
+  need(await wait("/Observe/.test(document.querySelector('#sd-path .sp-stop__name')?.textContent || '')"), 'back at John 3: the study path does not open at the stop the reader left it');
   // a phone: the button is there and the notes box can be reached
   await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
   // the reader's bar is folded under Tools on a phone; the chip row at the chapter's head carries the way in

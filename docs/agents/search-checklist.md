@@ -14,3 +14,4 @@ The guide is [search.md](search.md). Update this file with every push in this la
 | 8 | Better matching of Answers in search | live 2026-12-16 | 42afceb9d |
 | 9 | A question in the address always opens the Search tab | live 2026-12-19 | 3786beda5 |
 | 10 | Questions whose subject is not one word | open | waits on Step 5's written answers (B - Biblepedia) |
+| 11 | Score re-measured at 97 of 100 (after ecd96ab3f); the page check's minimum raised from 86 to 94 | live 2026-12-22 | this commit |

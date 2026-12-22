@@ -604,6 +604,41 @@
 .study-notes-said a { color: var(--color-accent); }
 .study-howto { font-size: 0.9rem; color: var(--color-text); margin: 0.2rem 0 0.8rem; line-height: 1.5; }
 .study-howto__go { font: inherit; color: var(--color-accent); background: none; border: 0; padding: 0; min-height: 24px; text-decoration: underline; cursor: pointer; }
+
+/* Study path: seven stops, one shown at a time (study-desk.js _PATH) */
+.sp-steps { list-style: none; margin: 0 0 0.6rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.sp-step {
+  font-family: var(--font-ui); font-size: 0.8rem; min-height: 28px; padding: 0.2rem 0.55rem 0.2rem 0.3rem; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  color: var(--color-text); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 999px;
+}
+.sp-step__n {
+  display: inline-grid; place-items: center; width: 1.25rem; height: 1.25rem; border-radius: 50%;
+  font-size: 0.72rem; font-weight: 700; border: 1px solid var(--color-border); color: var(--color-text);
+}
+.sp-step--seen .sp-step__n { border-color: var(--color-accent); }
+.sp-step[aria-current="step"] { border-color: var(--color-accent); box-shadow: inset 0 0 0 1px var(--color-accent); font-weight: 700; }
+.sp-step[aria-current="step"] .sp-step__n { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); }
+.sp-step:hover { border-color: var(--color-accent); }
+.sp-step:focus-visible, .sp-act:focus-visible, .sp-nav__btn:focus-visible, .sp-nav__add:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.sp-stop { border-left: 3px solid var(--color-accent); padding: 0.1rem 0 0.1rem 0.75rem; }
+.sp-stop__name { font-family: var(--font-ui); font-size: 1rem; color: var(--color-heading); margin: 0 0 0.2rem; }
+.sp-stop__does { font-size: 0.9rem; color: var(--color-text); margin: 0 0 0.45rem; line-height: 1.5; }
+.sp-qs { margin: 0 0 0.6rem; padding-left: 1.3rem; font-size: 0.9rem; line-height: 1.5; color: var(--color-text); }
+.sp-qs li { margin: 0.15rem 0; }
+.sp-acts { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.6rem; }
+.sp-act {
+  font-family: var(--font-ui); font-size: 0.82rem; min-height: 28px; padding: 0.2rem 0.65rem; cursor: pointer;
+  color: var(--color-accent); background: none; border: 1px solid var(--color-accent); border-radius: 6px;
+}
+.sp-act:hover { background: var(--color-surface); }
+.sp-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem; }
+.sp-nav__btn, .sp-nav__add {
+  font-family: var(--font-ui); font-size: 0.82rem; min-height: 28px; padding: 0.2rem 0.5rem; cursor: pointer;
+  color: var(--color-text); background: none; border: 1px solid var(--color-border); border-radius: 6px;
+}
+.sp-nav__btn--next { font-weight: 700; border-color: var(--color-accent); }
+.sp-nav__add { color: var(--color-accent); border-style: dashed; }
 .study-export-btn {
   font-family: var(--font-ui); font-size: 0.82rem; font-weight: 600; cursor: pointer;
   background: var(--color-primary); color: var(--color-on-primary);
