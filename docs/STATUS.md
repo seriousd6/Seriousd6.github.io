@@ -8,6 +8,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-22 (Step 8 synthesis refresh: James 2–5 live (batch 70, 38 passages); James complete. N - theology's changes
+> are in, including the churches' positions on oaths, anointing of the sick and confession (James 5:12, 5:13, 5:16).)
 > 2026-12-22 (Step 8 synthesis refresh: Hebrews 10–13 and James 1 live (batches 68–69, 62 passages);
 > Hebrews complete. N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Hebrews 6–9 live (batch 67, 30 passages); N - theology's changes are in.)
