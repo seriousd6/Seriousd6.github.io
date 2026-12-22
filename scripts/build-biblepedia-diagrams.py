@@ -4221,9 +4221,10 @@ zoom_ezekiel = zoom("ezekiel", "Ezekiel", "ezekiel-book-of", "major", "Ezekiel: 
     "The shape of Ezekiel, drawn from its own repeated words. The glory of the LORD that Ezekiel sees by the river (1:28) leaves the "
     "temple and the city (10:18; 11:23) before Jerusalem falls, and returns to the new temple at the end (43:4-5). Twice God makes him "
     "a watchman (3:17; 33:7): at his call, and again just before the news that the city has been taken (33:21), where the book turns "
-    "from judgment to hope. In 61 verses God says that people will \"know that I am the LORD\". Boxes are to scale in "
+    "from judgment to hope. In 61 verses God says that people will \"know that I am the LORD\" or \"the Lord GOD\". Boxes are to scale in "
     "verses within their row (a box too short for its name is widened), and the strip at the foot is the whole book, to scale. Tap a "
-    "box to read it; the phrases are the Berean Standard Bible's.",
+    "box to read it; the phrases are the Berean Standard Bible's. Christians read Gog and the new temple in different ways; the "
+    "drawing shows only how the book is laid out.",
     [{"label": "The call", "short": "Call", "quote": "\"the heavens opened and I saw visions of God\" (1:1)", "end": "3:27",
       "blocks": [("The glory", "1:1", "the heavens opened", "accent"), ("The scroll", "2:1", "stand up on your feet"),
                  ("Watchman", "3:16", "At the end of seven days")],
