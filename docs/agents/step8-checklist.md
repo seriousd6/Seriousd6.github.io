@@ -106,7 +106,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 82 | genesis 26 (13); genesis 27 (5); genesis 28 (7); genesis 29 (15) | 40 | live | 333fb804c |
 | 83 | genesis 30 (4); genesis 31 (10); genesis 32 (6); genesis 33 (6); genesis 34 (5); genesis 35 (7) | 38 | live | a57aecce1 |
 | 84 | genesis 36 (12); genesis 37 (21); genesis 38 (6) | 39 | live | a57aecce1 |
-| 85 | genesis 39 (5); genesis 40 (5); genesis 41 (12); genesis 42 (5); genesis 43 (4); genesis 44 (4) | 35 | live | this push |
+| 85 | genesis 39 (5); genesis 40 (5); genesis 41 (12); genesis 42 (5); genesis 43 (4); genesis 44 (4) | 35 | live | 408fe7954 |
 | 86 | genesis 45 (7); genesis 46 (4); genesis 47 (5); genesis 48 (5); genesis 49 (15); genesis 50 (9) | 45 | assigned | B - Reader helper, 2026-12-22 |
 | 87 | psalms 1 (3); psalms 2 (4); psalms 3 (2); psalms 4 (8); psalms 5 (12); psalms 6 (3); psalms 7 (5); psalms 8 (3) | 40 | assigned | B - Reader helper, 2026-12-22 |
 | 88 | psalms 9 (8); psalms 10 (4); psalms 11 (3); psalms 12 (2); psalms 13 (3); psalms 14 (2); psalms 15 (5); psalms 16 (5); psalms 17 (5) | 37 | assigned | B - Reader helper, 2026-12-22 |
