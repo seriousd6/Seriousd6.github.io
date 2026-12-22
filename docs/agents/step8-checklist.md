@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**84 of 112 batches live, 0 written and awaiting review, 3 assigned, 25 open; 2840 of 3890 keys live.**
+**85 of 112 batches live, 0 written and awaiting review, 3 assigned, 24 open; 2875 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -104,12 +104,12 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 80 | genesis 18 (4); genesis 19 (10); genesis 20 (6); genesis 21 (6); genesis 22 (9); genesis 23 (5) | 40 | live | 79bac2108 |
 | 81 | genesis 24 (21); genesis 25 (9) | 30 | live | 333fb804c |
 | 82 | genesis 26 (13); genesis 27 (5); genesis 28 (7); genesis 29 (15) | 40 | live | 333fb804c |
-| 83 | genesis 30 (4); genesis 31 (10); genesis 32 (6); genesis 33 (6); genesis 34 (5); genesis 35 (7) | 38 | live | this push |
-| 84 | genesis 36 (12); genesis 37 (21); genesis 38 (6) | 39 | live | this push |
-| 85 | genesis 39 (5); genesis 40 (5); genesis 41 (12); genesis 42 (5); genesis 43 (4); genesis 44 (4) | 35 | assigned | B - Reader helper, 2026-12-22 |
+| 83 | genesis 30 (4); genesis 31 (10); genesis 32 (6); genesis 33 (6); genesis 34 (5); genesis 35 (7) | 38 | live | a57aecce1 |
+| 84 | genesis 36 (12); genesis 37 (21); genesis 38 (6) | 39 | live | a57aecce1 |
+| 85 | genesis 39 (5); genesis 40 (5); genesis 41 (12); genesis 42 (5); genesis 43 (4); genesis 44 (4) | 35 | live | this push |
 | 86 | genesis 45 (7); genesis 46 (4); genesis 47 (5); genesis 48 (5); genesis 49 (15); genesis 50 (9) | 45 | assigned | B - Reader helper, 2026-12-22 |
 | 87 | psalms 1 (3); psalms 2 (4); psalms 3 (2); psalms 4 (8); psalms 5 (12); psalms 6 (3); psalms 7 (5); psalms 8 (3) | 40 | assigned | B - Reader helper, 2026-12-22 |
-| 88 | psalms 9 (8); psalms 10 (4); psalms 11 (3); psalms 12 (2); psalms 13 (3); psalms 14 (2); psalms 15 (5); psalms 16 (5); psalms 17 (5) | 37 | open |  |
+| 88 | psalms 9 (8); psalms 10 (4); psalms 11 (3); psalms 12 (2); psalms 13 (3); psalms 14 (2); psalms 15 (5); psalms 16 (5); psalms 17 (5) | 37 | assigned | B - Reader helper, 2026-12-22 |
 | 89 | psalms 18 (8); psalms 19 (6); psalms 20 (6); psalms 21 (3); psalms 22 (6); psalms 23 (3); psalms 24 (3); psalms 25 (4) | 39 | open |  |
 | 90 | psalms 26 (3); psalms 27 (3); psalms 28 (4); psalms 29 (2); psalms 30 (5); psalms 31 (4); psalms 32 (5); psalms 33 (5); psalms 34 (4); psalms 35 (4) | 39 | open |  |
 | 91 | psalms 36 (5); psalms 37 (7); psalms 38 (4); psalms 39 (3); psalms 40 (4); psalms 41 (3); psalms 42 (4); psalms 43 (2); psalms 44 (6) | 38 | open |  |
