@@ -22,6 +22,9 @@ pick it up from here. Status is in [search-checklist.md](search-checklist.md). T
 - **The result:** 90 of the 100 questions have a right answer in the first three results (it was
   30), and none find nothing (it was 45).
 
+**Next (owner, 2026-12-22):** site-wide, fast, and scoped to the section you are in. The plan and its
+measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
+
 **Roles.**
 - **N - Bible Study** owns the search code and the score.
 - **B - Biblepedia** writes Answers and articles: Step 5 is the cure for questions whose subject is
@@ -44,7 +47,10 @@ pick it up from here. Status is in [search-checklist.md](search-checklist.md). T
 ## How to make one change, start to finish
 
 1. Run `npm run build`, then `node tools/check-pages.mjs --search` **before** the change, and note
-   the total. Add `--all` to list every question with where its first right answer came.
+   the total and the *verse place* (1 when the first verse shown is right). Add `--all` to list every question with
+   where its first right answer came and, in the fourth column, where its first right verse came.
+   For a change to search code alone, `node tools/build-assets.mjs` (30 seconds) rebuilds the scripts and the index
+   without the pages.
 2. Make the change: usually a word list in `search-words.js` or `search-synonyms.js`, or a weight
    in `search-index.js`.
 3. Build, and score again.

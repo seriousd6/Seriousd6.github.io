@@ -1,0 +1,87 @@
+# Search: site-wide, fast, and scoped to where you are
+
+Owner's request (2026-12-22): "start on the verse ranking in search … evaluate search for many other improvements. right
+now the omnisearch doesn't include answers, biblepedia, etc. I want it to be lightning fast and site wide. once it is
+improved, adding the reduction in focus for specific sections, like while in biblepedia just search biblepedia
+articles, with the toggle to search the entire site."
+
+Lane: N - Bible Study (search). Working guide: [../agents/search.md](../agents/search.md); progress:
+[../agents/search-checklist.md](../agents/search-checklist.md).
+
+## 1. What was measured (2026-12-22, before any change)
+
+**Score** (`node tools/check-pages.mjs --search --all`, 100 real questions): 97 have a right answer in the first three
+results; 94 show a right verse among the first five verses. A finer measure was added the same day, *verse place*:
+1 when the first verse shown is right, ½ when the second is, and so on. It was 0.835 on the tuning questions and
+0.767 on the held-back ones.
+
+**Speed** (a computer with the site served locally, so a phone on mobile data is slower by several times):
+
+| | Time to the verses | What it fetched |
+|---|---|---|
+| First search of a visit | 0.5–1.0 s | 13 MB in all on a first visit (the offline copy being saved at the same time); the search's own share: five base files of 130–310 KB each (words, topics, notes list, headings, a letter of the verse index), then whole Bible books |
+| A later search, same page | 0.1–0.3 s | 4–21 files a search: index letters, and **up to 18 whole Bible books** (100–220 KB each) only to show ten verses' text, then commentary chapters for the snippets |
+| The Library group | — | its 2.6 MB passage list, whole, on the first search |
+
+**What the search reaches.** The Search page answers from the Bible (BSB index), the site's commentary and the
+summaries of the older commentators, passage headings, the Greek and Hebrew words, and then the "Also found" groups:
+
+| Part of the site | Pages | Searched today? |
+|---|---|---|
+| Bible verses | 31,086 | Yes, by every word (BSB; other versions by a slow book-by-book scan) |
+| Commentary and summaries of the older commentators | — | Yes, by word |
+| Answers (written answers, Reasons for faith, Teachings) | 179 written, 4,900 topic pages | **Titles only.** The text of an answer is not searched |
+| Biblepedia | 4,618 articles (9.6 million characters) | **Titles and other names only.** "Who wrote Hebrews" does not reach the article that discusses it |
+| Library | 403 works | Section headings and the **first 240 characters** of each section; the rest of the 224 MB is not searched |
+| Studies and study guides | about 430 pages | Titles only |
+| Church history and the timeline | 171 events | **No** |
+| Maps | 95 places | **No** |
+| Learn Greek, Hebrew, Aramaic | 3 courses, 22 readings | **No** |
+| The site's own tools (Desk, Compare, My Study, Settings, plans …) | about 30 | **No** ("settings", "flashcards" find nothing useful) |
+
+**Where a search can start.** Only on /search/. No other page has a search box for the whole site; Biblepedia and the
+Library each have their own, which search only themselves, in their own way.
+
+## 2. Findings
+
+1. Most of what the site has written is out of the search's reach: the text of every answer, every Biblepedia
+   article, every Library work past its first lines, the studies, history, maps and lessons.
+2. Each group reads its own files in its own way (titles here, a 2.6 MB list there), so the more the search covers,
+   the slower it gets. A site-wide search needs one index built ahead of time, read a small piece at a time.
+3. The verses' text costs the most: whole books are downloaded to show ten verses.
+4. A search can be started only from one page.
+5. Verse order: a long verse that holds the words outranked a short one that holds the same words (fixed, §3 step 1).
+
+## 3. The plan, in order
+
+1. **Verse order** — *done 2026-12-22.* A long verse stands a little behind a short one with the same words
+   ((24 / words)^0.15, at most 1.1; a topic's key verse is left alone). Verse place 0.835 → 0.849 (tuning) and
+   0.767 → 0.777 (held back); total unchanged at 97. A bonus for the words standing close together was tried and
+   dropped: it raised verses that only share the question's words and lowered every score.
+2. **One index for the whole site**, built with the site (`tools/build-site-index.mjs`): every answer, topic page,
+   Biblepedia article, Library section (its whole text), study, history event, place, lesson and tool page, as one list
+   of documents with a kind, a title and an address; and one word index over all of them, cut by the words' first two
+   letters so a search reads only the few small pieces its words need. Titles and headings weigh most; a word that
+   says little ("the", "lord") keeps only its best documents, so no piece grows large. The Search page's Topics,
+   Biblepedia, Names, Library and Studies groups read this index instead of their own files.
+3. **Faster verses**: the verses' text from small files of one chapter each (built with the index) instead of whole
+   books; the base files trimmed and read only when needed.
+4. **A search box on every page**: in the site menu and on the phone's top bar, opened with the "/" key too.
+   Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
+   Enter opens the full Search page.
+5. **Scoped to where you are**: on a Biblepedia page the box searches Biblepedia first, in the Library the Library,
+   and so on, with one tap for "Whole site". The Search page takes `?in=biblepedia` (etc.) the same way, and its
+   result groups can be narrowed to one kind.
+6. **Held by checks**: the 100 questions keep their floor; new questions for the parts not searched before (an
+   answer's text, an article's text, a Library passage, an event, a place, a tool) join the file; and the page checks
+   time a search and count what it fetches, so it cannot quietly slow down again.
+
+Each step is pushed when it passes its checks; B - Mgr refreshes the box after each.
+
+## 4. Other improvements found, not in the plan above (for the owner to choose)
+
+- **Other Bible versions** are searched by a slow book-by-book scan; an index for the KJV and the other public versions
+  would make them as fast as the BSB (about 2 MB each).
+- **The older commentators' full text** (296 MB) is searched only through the site's summaries of them.
+- **My Study**: the reader's own notes and highlights could appear in the results (they stay in the browser).
+- **Questions whose subject is not one word** still depend on written answers (plan Step 5).

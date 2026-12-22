@@ -874,12 +874,13 @@ async function measureSearch() {
     const okVerse = (h) => h.ref && want.some((w) => meets(w, span(h.ref)));
     const good = hits.map((h) => okVerse(h) || (!!h.page && q.pages.includes(h.page) && (!h.topic || hits.slice(0, 6).some(okVerse))));
     const at = good.indexOf(true) + 1;
-    const s = (score[q.set] ||= { n: 0, top3: 0, verse5: 0, nothing: 0 });
+    const s = (score[q.set] ||= { n: 0, top3: 0, verse5: 0, nothing: 0, rr: 0 });
+    const vAt = hits.filter((h) => h.ref).slice(0, 10).findIndex(okVerse) + 1; s.rr += vAt ? 1 / vAt : 0;   // where the first right verse stands among the verses
     s.n++; s.top3 += at > 0 && at <= 3; s.verse5 += hits.slice(0, 8).filter((h) => h.ref).slice(0, 5).some(okVerse); s.nothing += !hits.length;
-    if (process.argv.includes('--all') || !(at > 0 && at <= 3)) lines.push(`${at || '-'}\t${q.set}\t${q.q}\t${hits.slice(0, 5).map((h) => h.ref || '[' + h.page + ']').join(', ')}`);
+    if (process.argv.includes('--all') || !(at > 0 && at <= 3)) lines.push(`${at || '-'}\t${q.set}\t${q.q}\t${vAt || '-'}\t${hits.slice(0, 5).map((h) => h.ref || '[' + h.page + ']').join(', ')}`);
   }
   console.log(lines.join('\n'));
-  for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three results; ${s.verse5} show a right verse among the first five verses; ${s.nothing} find nothing`);
+  for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three results; ${s.verse5} show a right verse among the first five verses; ${s.nothing} find nothing; verse place ${(s.rr / s.n).toFixed(3)} (1 = the first verse is right)`);
   return Object.values(score).reduce((a, s) => a + s.top3, 0);
 }
 if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} right in the first three`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }

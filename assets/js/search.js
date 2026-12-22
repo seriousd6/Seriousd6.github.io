@@ -35,7 +35,7 @@ import {
 
 var _LIBRARY_ROOT = _resolve('../../library/');
 import { _naveLoad, _naveData } from './library.js';
-import { createSearch, decodeVerseId, phraseScore, stemWord } from './search-index.js';
+import { createSearch, decodeVerseId, phraseScore, stemWord, wordsOf } from './search-index.js';
 import { STOP, WEAK } from './search-words.js';
 
 // Lazy list of built /answers/ pages (emitted by tools/build-assets.mjs) so
@@ -436,6 +436,18 @@ export function handleSearchInput(query) {
   }).catch(function (e) { console.warn('[search]', e); if (gen === _searchGeneration) _scanAll(query, literal, allowed, version, gen); });
 }
 
+// The verse's place in the list: the index's score; the words as a phrase (+3, or +0.8 close and in order); and a long
+// verse a little behind a short one with the same words, (LEN_AVG / words) ^ LEN_POW, at most 1.1. A topic's key verse
+// is left as it is. Measured 2026-12-22 (verse place 0.835 → 0.849 tuning, 0.767 → 0.777 held back, total unchanged at 97).
+// A bonus for the searched words standing close together was tried too and dropped: it lifted verses that only share
+// the question's words ("God can raise up children" for "how to raise children") and lowered every score.
+var LEN_AVG = 24, LEN_POW = 0.15;
+function _rank(m, text, ph, literal) {
+  var score = m.score + (ph === 1 ? 3 : ph ? 0.8 : 0);
+  if (literal || m.key) return score;
+  return score * Math.min(1.1, Math.pow(LEN_AVG / Math.max(6, wordsOf(text).length), LEN_POW));
+}
+
 // Puts the verse texts to the index's answers, moves a verse that holds the query as a phrase to the front, and drops the tail.
 function _fillVerses(res, literal, version) {
   var books = metaBooks || [], need = {}, taken = [];
@@ -455,7 +467,7 @@ function _fillVerses(res, literal, version) {
       var ph = literal ? 0 : phraseScore(text, res.query, res.words), b = books[d.bookIdx], head = literal ? null : t.m.head;
       var ref = b.name + ' ' + d.ch + ':' + d.v, whole = !!head && head.to > d.v;
       return { ref: whole ? ref + '-' + head.to : ref, bookId: b.id, ch: d.ch, v: d.v, text: text, title: head && head.title, whole: whole,
-        _curated: t.m.key && !literal, phrase: ph === 1, all: t.m.all, base: t.m.score, score: t.m.score + (ph === 1 ? 3 : ph ? 0.8 : 0) };
+        _curated: t.m.key && !literal, phrase: ph === 1, all: t.m.all, base: t.m.score, score: _rank(t.m, text, ph, literal) };
     }).filter(Boolean).sort(function (a, b) { return b.score - a.score; });
     if (literal) return list;
     var top = list.reduce(function (a, x) { return Math.max(a, x.base); }, 0), least = 0.2 * Math.min(top, 3);
