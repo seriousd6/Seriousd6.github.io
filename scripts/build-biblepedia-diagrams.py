@@ -2762,17 +2762,17 @@ daniel11 = {
     "views": [
         {"title": "Still Antiochus",
          "text": "The king of verse 36 is the same man as in verses 21 to 35, Antiochus IV. Most modern scholars read it so, as Porphyry did in the third century. "
-                 "But verses 40 to 45 do not match what is known of Antiochus's end: he died in Persia in 164, not \"between the sea and the beautiful holy mountain\" (11:45)."},
+                 "Verses 40 to 45 are the hard part for this reading: Antiochus died in Persia in 164, not \"between the sea and the beautiful holy mountain\" (11:45)."},
         {"title": "The Antichrist at the end",
          "text": "The chapter turns at verse 36 from Antiochus to the last enemy of God's people. \"The time of the end\" (11:35, 40), the great distress and the "
                  "resurrection that follow at once (12:1-2) look past the second century BC to the end of history (compare 2 Thessalonians 2:3-4). Jerome read it so, "
                  "and so do most futurist interpreters."},
         {"title": "Antiochus as a picture of what is to come",
          "text": "The prophecy speaks of Antiochus, but through him of a greater enemy he foreshadows, as Jesus applied the abomination of 11:31 to a desolation "
-                 "still to come (Matthew 24:15). Many older commentators read it so; Calvin took verses 36 to 45 as the Roman Empire."},
+                 "still to come (Matthew 24:15). Many older commentators read it so. Calvin read it differently again: he took verses 36 to 45 as the Roman Empire."},
         {"title": "Written before the events",
-         "text": "Because the chapter is so exact, Porphyry and many modern scholars hold it was written after the events, about 165 BC. The church has held it is "
-                 "prophecy given to Daniel in the sixth century BC: Jesus speaks of \"the prophet Daniel\" (Matthew 24:15), and the God who says \"I declare the end "
+         "text": "Because the chapter is so exact, Porphyry and many modern scholars hold it was written after the events, about 165 BC. Through the centuries the church "
+                 "received it as prophecy given to Daniel in the sixth century BC, and many hold so today: Jesus speaks of \"the prophet Daniel\" (Matthew 24:15), and the God who says \"I declare the end "
                  "from the beginning\" (Isaiah 46:10) can foretell in detail."},
     ],
     "refs": ["Daniel 11", "Daniel 12:1-4", "1 Maccabees 1-4", "Matthew 24:15"],
