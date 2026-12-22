@@ -26,7 +26,8 @@ Guide: [maps-engine.md](maps-engine.md). One line per piece: picked, built, live
   - [x] Reader place pop-up (`reader-place.js`), checked by `tools/check-maps.mjs` (tiles, label, hover name, drag, + button)
   - [x] Biblepedia location maps (`biblepedia.js`): the place map and the region map, checked by `tools/check-maps.mjs`
         (tiles, dots, the place pop-up, a region hover name)
-  - [ ] Passage Study (`study-desk.js`)
+  - [x] Passage Study (`study-desk.js`): the "Where & when" map in its Places tab; its own Leaflet loader is gone.
+        Checked by `tools/check-maps.mjs` (Romans 1: empires, the place of writing, a hover name above its dot)
   - [ ] Maps page (`maps.js`)
   - [ ] Time-lapse (`timelapse-map.js`): the engine's vectors are SVG; check its speed on a phone before moving it
 - [ ] Delete the Leaflet files (`assets/vendor/leaflet/`, and `assets/js/leaflet-loader.js`, which nothing imports since the Biblepedia move)

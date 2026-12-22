@@ -670,7 +670,7 @@ Tooltip.prototype = {
     var m = this._layer._map, el = this._el;
     if (!m || !el) return;
     var lay = this._layer, a = this._at ? m.latLngToLayerPoint(this._at) : lay._anchor(), off = toPoint(this.options.offset);
-    var dir = this.options.direction, w = el.offsetWidth, h = el.offsetHeight, r = lay._isCircle && !this._at ? lay._radius : 0;
+    var dir = this.options.direction, w = el.offsetWidth, h = el.offsetHeight, r = 0;   // like Leaflet: from the centre, a 6 px gap, no radius
     if (dir === 'auto') dir = m.layerPointToContainerPoint(a).x < m.getSize().x / 2 ? 'right' : 'left';
     var p;
     if (dir === 'top') p = new Point(a.x - w / 2 + off.x, a.y - h - 6 - r + off.y);
@@ -729,8 +729,7 @@ Popup.prototype = {
     if (!m || !this._el) return;
     var a = this._at && !this._layer.getLatLng ? m.latLngToLayerPoint(this._at) : this._layer._anchor(), off = toPoint(this.options.offset);
     var el = this._el, w = el.offsetWidth, h = el.offsetHeight;
-    var r = this._layer._isCircle ? this._layer._radius : 0;
-    DomUtil.setPosition(el, new Point(Math.round(a.x - w / 2 + off.x), Math.round(a.y - h - 20 - r + off.y)));
+    DomUtil.setPosition(el, new Point(Math.round(a.x - w / 2 + off.x), Math.round(a.y - h - 20 + off.y)));
   }
 };
 

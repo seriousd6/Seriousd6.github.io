@@ -91,7 +91,7 @@ await sleep(1500);
   fs.writeFileSync(path.join(OUT, 'reader-place.png'), Buffer.from(img.data, 'base64')); }
 // Biblepedia: a place article's location map and a region article's map, on our own engine.
 const bpMap = async (name, u, sel, file) => {
-  await go(u);
+  if (u) await go(u);
   await send('Emulation.setDeviceMetricsOverride', { width: 1200, height: 900, deviceScaleFactor: 1, mobile: false });
   const ready = await until(`!!document.querySelector('${sel}.kbs-map .kbs-tile img.leaflet-tile-loaded')`, 30000);
   await sleep(1500);
@@ -99,9 +99,10 @@ const bpMap = async (name, u, sel, file) => {
     return {kbs: c.classList.contains('kbs-map'), leaflet: !!window.L, size: [c.clientWidth, c.clientHeight], loaded: t.filter(i=>i.complete&&i.naturalWidth).length,
       dots: c.querySelectorAll('path.leaflet-interactive').length, zoom: c._kbsMap && c._kbsMap.getZoom()}})()`);
   check(name, ready && info && info.kbs && !info.leaflet && info.loaded > 0 && info.dots > 0 && info.size[1] > 100, info);
-  const r = await run(`(()=>{const e=document.querySelector('${sel}'); e.scrollIntoView({block:'center'}); const b=e.getBoundingClientRect(); return {x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}})()`);
+  const r = await run(`(()=>{const e=document.querySelector('${sel}'); if(!e||!e.clientWidth) return null; e.scrollIntoView({block:'center'}); const b=e.getBoundingClientRect(); return {x:b.left+scrollX,y:b.top+scrollY,w:b.width,h:b.height}})()`);
+  if (!r) return info;
   const img = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: r.x, y: r.y, width: r.w, height: r.h, scale: 1 } });
-  fs.writeFileSync(path.join(OUT, file), Buffer.from(img.data, 'base64'));
+  if (img.data) fs.writeFileSync(path.join(OUT, file), Buffer.from(img.data, 'base64'));
   return info;
 };
 await bpMap('biblepedia place map', '/biblepedia/?a=bethlehem', '.bp-loc-map', 'bp-place.png');
@@ -113,6 +114,17 @@ await bpMap('biblepedia region map', '/biblepedia/galilee/', '.bp-region-map', '
 const rhover = await run(`(()=>{const d=document.querySelector('.bp-region-map path.bp-rmap-marker'); if(!d) return null; d.dispatchEvent(new MouseEvent('mouseover',{bubbles:true}));
   const t=(document.querySelector('.bp-region-map .leaflet-tooltip')||{}).textContent||null; d.dispatchEvent(new MouseEvent('mouseout',{bubbles:true})); return t})()`);
 check('biblepedia region hover name', !!rhover, rhover);
+// Passage Study's "Where & when" map in its Places tab (study-desk.js), on our own engine: Romans 1.
+await go('/study/passage/?ref=Romans+1');
+await until(`!!document.querySelector('#sd-tab-placetime')`, 30000);
+await run(`document.querySelector('#sd-tab-placetime').click(), 1`);
+await bpMap('passage study map', null, '.study-map', 'study-map.png');
+const sd = await run(`(()=>{const c=document.querySelector('.study-map'); if(!c) return null; const d=[...c.querySelectorAll('path.leaflet-interactive')].pop(); const all=[...c.querySelectorAll('path')];
+  d.dispatchEvent(new MouseEvent('mouseover',{bubbles:true})); const t=c.querySelector('.leaflet-tooltip'), tb=t&&t.getBoundingClientRect(), db=d.getBoundingClientRect();
+  const out={powers: all.filter(p=>!p.classList.contains('leaflet-interactive')).length, write: !!c.querySelector('.study-write-marker'), label: c.querySelector('.study-power-label')?.textContent||null,
+    tip: t&&t.textContent.slice(0,40), tipAbove: !!(tb && tb.bottom <= db.top + 1 && tb.bottom >= db.top - 16)};
+  d.dispatchEvent(new MouseEvent('mouseout',{bubbles:true})); return out})()`);
+check('passage study map pieces', sd && sd.powers > 0 && sd.write && sd.label && sd.tip && sd.tipAbove, sd);
 check('no page errors', !errors.length, errors.slice(0, 5));
 console.log(out.join('\n'));
 ws.close(); chrome.kill(); process.exit(0);

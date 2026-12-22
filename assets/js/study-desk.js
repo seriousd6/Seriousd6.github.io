@@ -27,9 +27,7 @@
  *     data/study/book-places.json   — per-book landmark place ids (generated from the text)
  *     data/study/era-powers.json    — eras + empire polygons/opacity-stages + event→ref index
  *   (regenerate the latter three via scripts/generate-book-context.py / -book-places.py /
- *    -era-powers.py). Leaflet is lazy-loaded (self-hosted vendor copy) ONLY when a map is shown — it is not
- *   on the reader page otherwise; _ensureLeaflet waits for the stylesheet too, or the map
- *   panes are unpositioned and render blank.
+ *    -era-powers.py). The maps are drawn by our own map engine (kbs-map.js), which brings its own styles.
  * VERIFY: Open /read/, load Romans 1, "📖 Study" → "Where & when" shows "Written from Corinth
  *   …", the Roman Empire shaded, Rome/Jerusalem landmark dots, and a powers legend — even
  *   though Romans 1 names no place. Load Matthew 4 → Roman-era map with Capernaum/Nazareth.
@@ -47,6 +45,7 @@ import { lexSlot, fillLexicon } from './lexicon.js';
 import { renderEchoCardsGrouped } from './parallels.js';
 import { illustratorButton } from './illustrator.js';
 import { addBaseMap } from './base-map.js';
+import { KL } from './kbs-map.js';
 import * as db from './notes-db.js';
 
 var _PARA_URL   = _resolve('../../data/paragraphs/');
@@ -71,8 +70,7 @@ var _open = false;
 var _curKey = null;          // "bookId:ch" last rendered
 var _paraCache = Object.create(null);
 var _placesCache = null, _ctxCache = null, _bplaceCache = null, _powersCache = null, _journeyCache = null, _theoCache = null;
-var _placeMaps = [];         // [{map, bounds}] — every Leaflet instance in the desk (destroy on re-render)
-var _leafletPromise = null;
+var _placeMaps = [];         // [{map, bounds}] — every map in the desk (destroy on re-render)
 
 // Range scope: which verses the aggregating sections cover. Reset to the full chapter on
 // every chapter change; narrowed by the range control without a full re-render.
@@ -267,7 +265,7 @@ function _wireToggles() {
       btn.setAttribute('aria-expanded', open ? 'false' : 'true');
       body.hidden = open;
       _setCollapsed(body.id, open);
-      // A Leaflet map sized while hidden renders blank; re-measure + re-fit on reveal.
+      // A map sized while hidden renders blank; re-measure + re-fit on reveal.
       if (!open && body.id === 'sd-maps') {
         _placeMaps.forEach(function (pm) {
           if (!pm.map) return;
@@ -658,43 +656,6 @@ function _passagePeriods(powers, bookId, ch) {
   }).sort(function (a, b) { return a.t - b.t; });
 }
 
-// ── Leaflet lazy-load (waits for CSS too) ──────────────────────────────────
-// INTENT: Load Leaflet (CSS + JS, self-hosted) on first map use. The reader page does NOT ship
-//   Leaflet. Critically resolves only after BOTH the stylesheet and script load — resolving on
-//   the script alone leaves the map panes unpositioned (blank tiles), which is the "map isn't
-//   rendering at all" bug. Caches the in-flight promise.
-// CHANGE? Pin (leaflet@1.9.4) must match maps/index.html. If you bump it, change both URLs.
-// VERIFY: First map in the desk → Network shows leaflet.css + leaflet.js once; the map tiles
-//   actually paint. Switching chapters does not re-fetch them.
-function _ensureLeaflet() {
-  if (window.L) return Promise.resolve(window.L);
-  if (_leafletPromise) return _leafletPromise;
-  _leafletPromise = new Promise(function (resolve, reject) {
-    var cssReady = false, jsReady = false, done = false;
-    function maybe() { if (cssReady && jsReady && !done) { done = true; resolve(window.L); } }
-    var link = document.getElementById('sd-leaflet-css');
-    if (link && link.dataset.loaded) { cssReady = true; }
-    else if (!link) {
-      link = document.createElement('link');
-      link.id = 'sd-leaflet-css'; link.rel = 'stylesheet';
-      link.href = '/assets/vendor/leaflet/leaflet.css';
-      link.onload = function () { link.dataset.loaded = '1'; cssReady = true; maybe(); };
-      link.onerror = function () { cssReady = true; maybe(); };  // proceed; tiles may still paint
-      document.head.appendChild(link);
-    } else {
-      link.addEventListener('load', function () { cssReady = true; maybe(); });
-      cssReady = true;  // already in DOM, assume usable
-    }
-    var s = document.createElement('script');
-    s.id = 'sd-leaflet-js'; s.src = '/assets/vendor/leaflet/leaflet.js';
-    s.onload = function () { jsReady = true; maybe(); };
-    s.onerror = function () { _leafletPromise = null; reject(new Error('leaflet load failed')); };
-    document.head.appendChild(s);
-    // Safety: if CSS onload never fires (cached without event in some browsers), proceed.
-    setTimeout(function () { cssReady = true; maybe(); }, 1500);
-  });
-  return _leafletPromise;
-}
 function _destroyMaps() {
   _placeMaps.forEach(function (pm) { try { pm.map.remove(); } catch (e) {} });
   _placeMaps = [];
@@ -778,7 +739,7 @@ function _fillMaps(bookId, bookName, ch, key, hostEl) {
 
     host.innerHTML = html || '<p class="study-empty">No context available.</p>';
 
-    _ensureLeaflet().then(function (L) {
+    Promise.resolve(KL).then(function (L) {
       if (_curKey !== key || !host.isConnected) return;
       _destroyMaps();
       periods.forEach(function (p, idx) {
@@ -1562,7 +1523,7 @@ function _bladeTo(level) {
 }
 function _closeBlades() {
   _bladeStack = [];
-  _destroyMaps();   // tear down any Leaflet maps the Places blade built (only blade that makes them)
+  _destroyMaps();   // tear down any maps the Places blade built (only blade that makes them)
   if (_deskEl) _deskEl.classList.remove('reader-study-desk--blade');
   var b = document.getElementById('sd-blade-body');
   if (b) b.innerHTML = '';
@@ -2250,7 +2211,7 @@ function _renderCrossVersionBlade(params, body) {
 //   and the period(s) the passage belongs to (deep-linking the /timeline/). Complements the
 //   "Where & when" section (which draws the annotated map) with quick jumps out to the dedicated
 //   tools. Computes places itself (range-scoped _detectPlaces) so it's independent of whether the
-//   section's Leaflet map has finished building.
+//   section's map has finished building.
 // CHANGE? Places via _loadPlaces + _detectPlaces; period via _passagePeriods (events index) with
 //   the book's settingEra as a fallback. Map link: /maps/?focus=lat,lon,zoom; period link:
 //   /timeline/?era=id. Controller computed from _powersAt at the period's t.

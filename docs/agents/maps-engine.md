@@ -35,7 +35,7 @@ the task itself is in [../TODO.md](../TODO.md) ("Maps: our own map engine in pla
 | `assets/js/base-map.js` | Draws the tiers as tile layers, with our engine or Leaflet, whichever made the map (closer tiers above), then lines and names. Names are dropped where they would overlap a more important one. |
 | `assets/css/style.css` | The base-map section: `.kbs-base-map`, `.kbs-map-name`, `.kbs-map-place`. |
 | `assets/js/kbs-map.js` | Our own map engine (step 3), exported as `KL` with Leaflet's call shapes and class names. Maps move to it one at a time; the plan and call list are in [maps-leaflet-inventory.md](maps-leaflet-inventory.md). |
-| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, and the maps already on our engine work: the reader's place pop-up (tiles, label, hover, drag, zoom) and the Biblepedia place and region maps (tiles, dots, pop-up, hover); screenshots go to `tools/out/`. |
+| `tools/check-maps.mjs` | Browser check: tiles load at six views from zoom 5 to 14, names appear, and the maps already on our engine work: the reader's place pop-up (tiles, label, hover, drag, zoom) and the Biblepedia place and region maps (tiles, dots, pop-up, hover) and Passage Study's Places tab (empires, journeys, the place of writing, hover); screenshots go to `tools/out/`. |
 
 The five users of the background: Maps (`assets/js/maps.js`), Time-lapse (`timelapse-map.js`), Passage Study places
 (`study-desk.js`), Biblepedia location maps (`biblepedia.js`) and the reader's place map (`reader-place.js`).
@@ -83,7 +83,9 @@ The five users of the background: Maps (`assets/js/maps.js`), Time-lapse (`timel
   page may hold both (the Desk). A moved map imports `KL` from `kbs-map.js`; it never sets `window.L`. The engine adds
   its own base styles as the first `<style>` in `<head>`, so the site's map CSS still wins. It keeps Leaflet's class
   names (`leaflet-container`, `leaflet-tooltip`, `leaflet-interactive` ...) because the site CSS, `placeNames()` and
-  `tools/check-pages.mjs` look for them. Add a call to the engine only when a map needs it, and list it in the inventory.
+  `tools/check-pages.mjs` look for them. Add a call to the engine only when a map needs it, and list it in the inventory. Match Leaflet's behaviour exactly, not
+  what looks better: a tooltip sits 6 px from the layer's centre with no allowance for a circle's radius, because the
+  maps pass their own offsets for that (Passage Study's `offset: [0, -6]`).
 - `tools/check-pages.mjs` treats an `img` in the `kbsPaper` pane as "the map drew a background". Tiles live in that pane.
 - The coast lines come from Natural Earth 1:10m, as does the land mask in the tiles, so the two line up. At zoom 12
   both are about a kilometre off the true coast.
