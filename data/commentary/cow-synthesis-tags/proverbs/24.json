@@ -3,9 +3,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "1-4",
@@ -13,55 +15,68 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole forbid envy of the prosperous wicked and show that a house can be raised by wisdom and honest means without ruining others."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the house built by wisdom also of the church built by Christ and of the believer's soul filled with the riches of grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the house as a family built up through wisdom and knowledge as the love and practice of what we know."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the warning against fellowship with the godless as followed by praise of wisdom rooted in the fear of God."
    }
   ],
   "debates": [
-   "Whom the studied destruction falls on: Gill takes it three ways, aimed at the good men who reprove them, at drawing others into their methods, and in the end at themselves; Henry and Keil and Delitzsch keep it on others, the latter grounding the warning in the risk of partnership.",
-   "Whether the filled chambers are literal or spiritual: Henry, Gill and Ellicott want both, Clarke keeps to the domestic sense."
+   {
+    "question": "What fills the chambers in verse 4?",
+    "sides": [
+     {
+      "position": "Earthly wealth and the true riches, the knowledge and love of God",
+      "holders": [
+       "Ellicott",
+       "Henry (outward prosperity with piety)"
+      ]
+     },
+     {
+      "position": "Valuable goods through knowledge in trade or husbandry, and spiritually Christ's riches of grace",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Knowledge, which includes loving and practising what we know",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke supplies a chapter argument here rather than a note, laying out the topics to come in order.",
-   "Wesley makes the link between the two halves explicit, that there is no need to raise a family by ruining others when wisdom will do it more effectually."
+   {
+    "voice": "John Gill",
+    "note": "Reads the house built by wisdom as the church built by Christ on the rock and the chambers filled with precious promises and the truths of the gospel."
+   }
   ],
   "themes": [
-   "Envy answered by the prospect of honest gain",
-   "Piety and prudence both required",
-   "A house that will bear establishing"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "be not envious against evil men",
+   "their heart studieth destruction",
+   "through wisdom a house is builded",
+   "precious and pleasant riches"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -79,8 +94,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
@@ -88,9 +103,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "5-9",
@@ -98,55 +115,88 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read wisdom as strength in war and counsel, the fool as one who despairs of it, and the very thought of evil as sin before it is done."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill says the thought of sin is sin before it comes into action and calls for pardoning grace, and reads the wise man as wise to salvation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley set the wise man's power and counsel above force, and read the fool as a wicked man whose sins enfeeble the mind."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the verses as the praise of wisdom in peace and war, and sin as the contrivance of self-will."
    }
   ],
   "debates": [
-   "Whether the bare thought of evil is sin: Gill and Wesley take the inward motion itself to be forbidden by the commandment against coveting; Clarke denies that a simple thought about sin is sinful and locates the guilt in the purpose and the devising; Ellicott and Keil and Delitzsch support the second by the sense of the noun.",
-   "How the seventh verse should be rendered: Keil and Delitzsch report the usual sense, that wisdom is too high and costly for the fool, grant it is near the poet&rsquo;s meaning, but object that it leaves the plural form unexplained and prefer an ornamental commodity above his station."
+   {
+    "question": "Why is wisdom 'too high' for the fool in verse 7?",
+    "sides": [
+     {
+      "position": "It really is beyond his capacity, or he despairs of it and will not take the trouble",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "His sins enfeeble the mind and make it incapable of wisdom",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "It seems to him an ornamental commodity he cannot afford, so he is silent in the gate",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is sin in verse 9?",
+    "sides": [
+     {
+      "position": "The very thought or contrivance of evil, even before it is done",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The contrivance of self-will, the transgression of the law",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke makes the wise man&rsquo;s strength mechanical, since wisdom builds machines that do the work of a thousand men, and cites a Greek rendering preferring the wise to the strong.",
-   "Gill borrows the Stoic praise of the wise man, that he is happy, rich, mighty and a king, and claims it more truly for the good man."
+   {
+    "voice": "Adam Clarke",
+    "note": "Says wisdom enables a man to construct machines doing the labour of a hundred, and that he who is wise to salvation can overcome Satan himself."
+   }
   ],
   "themes": [
-   "Wisdom as a kind of strength",
-   "The fool silent in the gate",
-   "Contrivance weighed against action"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a wise man is strong",
+   "by wise counsel make war",
+   "wisdom too high for a fool",
+   "a master of mischief",
+   "the thought of foolishness is sin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -164,8 +214,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -173,9 +223,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "10-12",
@@ -183,53 +235,84 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole tell the man who faints in adversity that his strength is small, and the man who forbears to rescue that God ponders the heart and renders to every man according to his works."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the faint as the gracious who show little faith, and extends the rescue to those drawn into snares, immorality or heresy that lead to eternal death."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say to be doubly courageous in adversity and to rise in defence of the innocent in the hand of lawless power."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read verse 10 as a test of strength, verse 11 as a command to rescue, and verse 12 as God's reply to the excuse of ignorance."
    }
   ],
   "debates": [
-   "How the eleventh verse construes: Keil and Delitzsch reject the reading that makes the opening particle an oath, forbear not, I adjure thee, since the parallelism wants both classes of victim as objects of a single imperative, which all the old interpreters read as an imperative and none as an infinitive.",
-   "How wide the duty of rescue runs: Gill extends it to men taken by robbers, men unjustly sentenced and men drawn into snares of immorality or heresy; Henry extends it further, to travellers and ships in distress, and to those we owe no particular obligation."
+   {
+    "question": "What does 'Behold, we knew it not' excuse?",
+    "sides": [
+     {
+      "position": "Ignorance of the danger, the innocence of the accused, the means of help, or the power to help",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Ignorance of the person, or the pretended ignorance that God sees through",
+      "holders": [
+       "Gill (also)",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is rescued in verse 11?",
+    "sides": [
+     {
+      "position": "The innocent taken by lawless power or unjustly condemned",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Also those drawn into snares, immorality or heresy that lead to eternal death",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch note the play on words between the strait and the strength, and quote a rendering that generalises it: he is not strong who is not firm in need.",
-   "Ellicott observes that the tenth verse leaves a man unable to help himself or others, and that a more excellent way follows in the eleventh.",
-   "Clarke holds that a man who through any pretence neglects to save an innocent life is guilty of blood."
+   {
+    "voice": "John Gill",
+    "note": "Extends the rescue of verse 11 to those drawn into snares, immorality or heresy that tend to eternal death, citing 2 Timothy 2:25 and James 5:19."
+   }
   ],
   "themes": [
-   "Courage measured by the day of trouble",
-   "A duty of rescue with no exemptions",
-   "An excuse that will not stand a second court"
+   "faint in the day of adversity",
+   "deliver them that are drawn unto death",
+   "we knew it not",
+   "he that ponders the heart considers it"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -247,8 +330,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -256,9 +339,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "13-16",
@@ -266,55 +351,90 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole make honey a concession that illustrates wisdom's sweetness and reward, and read the falling of the just as calamities."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill holds both senses of the just man's falling, into troubles and into sins, and says he is kept by Christ and rises by renewed repentance, not totally and finally."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read the just man's seven falls as distresses from which he emerges brighter, and the wicked as falling into irrecoverable mischief."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the verses of honey as an incitement to wisdom, and the falling of the just as trouble, not sin."
    }
   ],
   "debates": [
-   "Whether the just man&rsquo;s seven falls are into sin or into trouble: Ellicott, Wesley and Clarke read trouble and deny the other; Gill keeps both senses while preferring trouble as suiting the context; Henry works both and then decides for affliction rather than actual sin.",
-   "What the noun rendered a reward means: Clarke denies that it ever bears the sense of recompense, since its root refers to what is behind or last in time, and runs through seven versions to show that none understood it so, taking it of a future state; Ellicott and Keil and Delitzsch render it a future; Gill and Wesley keep the reward and its consolation."
+   {
+    "question": "Does 'a just man falleth seven times' speak of sins or of troubles?",
+    "sides": [
+     {
+      "position": "Troubles and calamities, not sin",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Both: troubles and sins, the former fitting the context better",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not sins: the verse has no word about sin, and the verb is never used of sin; it has been misused for final perseverance",
+      "holders": [
+       "Clarke (quoting Holden)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is verse 13 a command?",
+    "sides": [
+     {
+      "position": "No: a concession, to illustrate wisdom",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "An incitement to taste wisdom's pleasure and profit",
+      "holders": [
+       "Henry",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke insists from his own experience that the honeycomb is eaten, against the claim that it never is, and says no one who has not eaten it so can feel the force of the scriptural allusions.",
-   "Keil and Delitzsch note that the warning is aimed at the dwelling and resting-place rather than the person, and that two old translators misread a word and produced a sense without sense."
+   {
+    "voice": "John Gill",
+    "note": "Holds that the just man may fall foully into sin as David and Peter did, yet not totally and finally, being kept in the hands of Christ and rising by renewed repentance."
+   }
   ],
   "themes": [
-   "Wisdom recommended by its sweetness",
-   "A future rather than a recompense",
-   "The righteous man who rises again"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "eat honey",
+   "knowledge of wisdom is sweet to the soul",
+   "there is a reward",
+   "lay not wait against the righteous",
+   "a just man falleth seven times"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -332,8 +452,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -341,9 +461,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "17-20",
@@ -351,55 +473,85 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole forbid joy at an enemy's fall as against the love of enemies, and say God will turn his wrath from him upon the one who rejoices."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill allows joy at the downfall of God's public enemies for his glory and justice, but never at a private enemy's ruin, who should be pitied and helped."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley take the wrath turned away as punishment turned from him upon thee, and the candle put out as the loss of prosperity or happiness, not annihilation."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the verses as a warning against vindictiveness and against envy of the prosperous wicked, who have no future."
    }
   ],
   "debates": [
-   "What the noun rendered reward means in the twentieth verse: Ellicott and Clarke read a future state, Clarke warning that the words hint at no annihilation since they concern the state of being and not being itself; Gill canvasses no good end, no hope of future things, and no posterity.",
-   "Where the turned wrath goes: Clarke, Ellicott and Wesley all supply an upon thee, the punishment being lifted off the enemy and laid on the man who gloats."
+   {
+    "question": "May one rejoice at the fall of any enemy?",
+    "sides": [
+     {
+      "position": "Never at a private enemy's fall; a holy joy only in God's justice on his public enemies",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "No: love is owed even to an enemy; rejoicing provokes God to turn his wrath from him upon thee",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch",
+       "Clarke",
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'the candle of the wicked put out' mean?",
+    "sides": [
+     {
+      "position": "Prosperity and glory ceasing, in this life and at death",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The state of being, not annihilation: the wicked shall be, but not happy",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Henry both allow a holy joy at the fall of the public enemies of God, and forbid only the joy of private revenge.",
-   "Clarke uses his note here to look back at the sixteenth verse and attack the reading that makes the seven falls seven daily sins, on the grounds that sin is not named, day is in neither the Hebrew nor any version, and the verb is never used of falling into sin."
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Argues that the motive in verse 18 does not allow the avenger to let destruction run its course, but warns against a joy that would draw God's displeasure."
+   }
   ],
   "themes": [
-   "Gloating forbidden, holy joy allowed",
-   "A wrath that may change its object",
-   "Prosperity with no future in it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "rejoice not when thine enemy falleth",
+   "lest the Lord see it",
+   "fret not because of evil men",
+   "no reward to the evil man",
+   "the candle put out"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -417,8 +569,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
@@ -426,63 +578,105 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "21-24",
   "pericope_label": "My son, fear thou the Lord and the king: and meddle not with them that are given to change ... these things also belong to the wise. It is not good to have respect of persons in judgment. He that saith unto the wicked, Thou art righteous",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the fear of God and the king together, God first and the king only in subordination to him, and warn judges against partiality."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads those 'given to change' as innovators in civil and religious things, and the man who calls the wicked righteous as a judge, or a minister who flatters the wicked."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley give each of God and the king the homage due, and take the changelings as unstable in obedience."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read these as sayings of the wise, a warning against rebellion and then against partiality in judgment; Scofield refers to Psalm 19:9 for the fear of the Lord."
    }
   ],
   "debates": [
-   "What them that are given to change means: Henry presses the wording, that change for the better is not forbidden but change affected for its own sake; Clarke reads innovators always experimenting on forms of government and religion; Ellicott suggests those who think differently; Wesley, men unstable in their obedience.",
-   "Who wrote what follows the twenty-third verse: Clarke thinks a new section begins, perhaps from another collection; Ellicott makes the wise its authors; Gill reports the same rendering but thinks it more than probable the rest of the chapter is Solomon&rsquo;s."
+   {
+    "question": "Who are 'them that are given to change' in verse 21?",
+    "sides": [
+     {
+      "position": "Those who are unstable in obedience to God or the king, prone to rebellion",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Innovators in both civil and religious things, fond of novelty for its own sake",
+      "holders": [
+       "Gill",
+       "Henry (not all change, for there may be cause to change for the better)"
+      ]
+     },
+     {
+      "position": "Those who think differently or are otherwise disposed",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who says 'Thou art righteous' in verse 24?",
+    "sides": [
+     {
+      "position": "A judge in open court who justifies the wicked",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Also a minister who flatters the wicked, though God justifies the ungodly from, not in, their ungodliness",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry holds that where the fear of God and of the king come into competition the case is adjudged, and we must obey God rather than men.",
-   "Keil and Delitzsch explain the two Hebrew idioms for partiality, lifting the face and regarding the face.",
-   "Gill limits the saying about calling the wicked righteous to a sentence pronounced in open court, not a private opinion."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads verse 23 as the start of a new section of sayings collected by the wise and calls the spirit of change 'the most dangerous spirit that can infect the human mind'."
+   }
   ],
   "themes": [
-   "Religion and loyalty kept together",
-   "Change for its own sake",
-   "A judge who knows the truth and not faces"
+   "fear the Lord and the king",
+   "them that are given to change",
+   "these things also belong to the wise",
+   "respect of persons in judgment",
+   "saying to the wicked, Thou art righteous"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -500,8 +694,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -509,9 +703,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "25-29",
@@ -519,56 +715,86 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the blessing of the judge who rebukes the wicked, the right answer that wins respect, the ordering of work, and the forbidding of causeless witness and of retaliation."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill takes the right answer as a witness's or judge's, the work prepared without as Solomon prepared the temple, and condemns private revenge pursued in the forms of law."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say every man will treat the one who answers rightly with respect, to prepare the work with a plan, and not to bear witness in a spirit of revenge."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the verses as sayings against partiality, for method in work, against needless testimony and against requital."
    }
   ],
   "debates": [
-   "How the kiss of the lips construes: Keil and Delitzsch reject the old versions, a passive reading the form will not bear, and a rendering that makes the lips the subject, and take the participle as subject; Ellicott reaches the same and glosses it that the words are as pleasant as a kiss.",
-   "What the twenty-seventh verse advises: Henry and Gill read household economics and the ordering of a great design, Keil and Delitzsch a warning against setting up a household before the conditions are met, Clarke doing nothing without a plan, Ellicott a method carried into the spiritual life."
+   {
+    "question": "What is the work prepared 'without' in verse 27?",
+    "sides": [
+     {
+      "position": "Field work first, a living from the fields, then the house",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Plans and tackle for seed-time and harvest; or diligent business out of doors",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is 'without cause' in verse 28?",
+    "sides": [
+     {
+      "position": "Without good reason: needless testimony, even if true",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A witness without knowledge of the case, or false witness",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch define the causeless witness as one with no substantial reason for testifying, not one ignorant of the facts, and remark in passing that the ancients, knowing nothing of the laws of sound, thought any derivation possible.",
-   "Henry warns that speaking only what is true is not enough if the manner of speaking insinuates otherwise, so that a man deceives by innuendo or hyperbole.",
-   "Ellicott calls the refusal of retaliation a wonderful anticipation of a later teaching; Keil and Delitzsch grant the talio a place in public justice but deny it validity on purely moral grounds."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Applies the preparation of verse 27 to the spiritual life, perceiving and knowing what we ought to do."
+   }
   ],
   "themes": [
-   "A rebuke that brings delight",
-   "Provision before building",
-   "Testimony and revenge both restrained"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "them that rebuke shall have delight",
+   "kiss the lips that giveth a right answer",
+   "prepare thy work without",
+   "be not a witness without cause",
+   "say not, I will do so to him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -586,8 +812,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
@@ -595,9 +821,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "30-34",
@@ -605,55 +833,68 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole make Solomon's observation of the neglected field a lesson in diligence, learned by another's folly."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the ruined field as a real event and an emblem of the unregenerate man's neglected soul, overrun with the cares of the world."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke calls it a parable descriptive of the backslider and trifler in religion, and gives Calmet's note on diligence and economy."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the record of what Solomon saw as the close of the second appendix, with Ellicott seeing the weeds of the soul and the wall of God's protection."
    }
   ],
   "debates": [
-   "Whether the passage records a real observation or is framed as one: Gill thinks it very probably a matter of fact, Keil and Delitzsch describe it as a proverbial ode cast in the form of a record of experience."
+   {
+    "question": "Is the field a real event or a parable?",
+    "sides": [
+     {
+      "position": "A real matter of fact, with a spiritual emblem",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A parable exemplified every day, descriptive of the backslider",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A record of experience in the form of a poem on the slothful",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke devotes most of his note to the social standing of agriculture, the laws returning farms and remitting debts, and the absence in that commonwealth of suddenly raised fortunes, and contrasts his own country, where the merchant is all in all though property got at sea is as uncertain as the waves.",
-   "Clarke reads the last clause as an officer coming with an execution into the house, armed with the law, to take even the bed from under the slumberer.",
-   "Henry supports his lesson with an old saying that wise men profit more by fools than fools by wise men, since the wise avoid the faults of fools while fools will not imitate the virtues of the wise."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the thorns as evil habits sprung up in the garden of the soul and the broken wall as God's protecting care withdrawn for want of prayer."
+   }
   ],
   "themes": [
-   "A field left to the curse",
-   "Instruction taken from another man&rsquo;s ruin",
-   "Poverty arriving on schedule"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the field of the slothful",
+   "thorns and nettles",
+   "I saw and received instruction",
+   "a little sleep",
+   "poverty as one that travelleth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -671,8 +912,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }

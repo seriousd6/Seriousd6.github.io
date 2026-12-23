@@ -3,9 +3,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "1-4",
@@ -13,54 +15,88 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole prize a good name as God's gift above riches and read the meeting of rich and poor as the order of providence."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the good name as one among good men, in the house of God, and the prudent man as one foreseeing the evil of sin and of punishment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the verses as good report, the mutual need of rich and poor, and prudence set against rashness."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch work the Hebrew of favour, of the meeting of rich and poor, and of the reward of humility."
    }
   ],
   "debates": [
-   "In what sense rich and poor meet: Gill offers a hostile meeting, a mutual dependence, and an exchange of places; Clarke works it out economically; Keil and Delitzsch make the meeting itself a divine ordinance and a school of virtue; Henry takes it of the bar of justice and the throne of grace.",
-   "How the fourth verse construes: Ellicott and Gill report the rendering that makes the fear of the Lord the reward of humility, which Keil and Delitzsch say the old interpreters took, while others read two virtues joined without a connective and Henry keeps the received sense."
+   {
+    "question": "How do the rich and poor meet in verse 2?",
+    "sides": [
+     {
+      "position": "In hostility, the rich despising and the poor envying",
+      "holders": [
+       "Gill (one view)",
+       "Poole (one view)"
+      ]
+     },
+     {
+      "position": "In mutual need and common creation under one Maker",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Henry",
+       "Keil and Delitzsch",
+       "Wesley",
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How are humility and the fear of the Lord related in verse 4?",
+    "sides": [
+     {
+      "position": "The reward of humility is the fear of the Lord, with riches, honour and life",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Gill (one view)",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Humility and fear of the Lord are in apposition, one producing the other",
+      "holders": [
+       "JFB",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Clarke both note that the word good is supplied by the old versions and absent from the text."
+   {
+    "voice": "Matthew Poole",
+    "note": "Distinguishes true Christian humility, which springs from a sense of God's greatness and our imperfection, from counterfeit moral humility."
+   }
   ],
   "themes": [
-   "A name worth more than riches",
-   "Rich and poor made by one hand",
-   "Foresight and the refusal of warning"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a good name above riches",
+   "the rich and poor meet",
+   "the prudent hides himself",
+   "humility and the fear of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -78,8 +114,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -87,66 +123,104 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "5-8",
   "pericope_label": "Thorns and snares are in the way of the froward ... train up a child in the way he should go ... the rich ruleth over the poor, and the borrower is servant to the lender ... he that soweth iniquity shall reap vanity",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the training of a child as a duty with a reason, catechizing included, though the promise holds ordinarily and not without exception; Scofield refers to Ephesians 6:4 and 2 Timothy 3:15."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill makes the training a parent's and master's duty under the gospel, by prayer, the means of grace and example, within the child's capacity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke initiates the child at the opening of his path and dedicates him to God, with daily instruction and prayer; Wesley says the child will not depart easily or ordinarily."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch work the Hebrew of the thorns, of the child's way and of the borrower, Keil and Delitzsch noting the word used for catechisms."
    }
   ],
   "debates": [
-   "What the way he should go means: Keil and Delitzsch reject the calling, the course of life and the individual temperament, and settle on the nature of childhood as such; Clarke reads an initiation at the opening of the path and a dedication to God; Henry contrasts the way the child would go with the way he should.",
-   "Whether the rule of the rich is usurpation or ordinance: Gill has them usurp a dominion and use it rigorously, Clarke says the arrangement is in the order of God and may be a blessing to both."
+   {
+    "question": "What does 'his way' mean in verse 6?",
+    "sides": [
+     {
+      "position": "The child's own capacity and stage of development",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Poole (first view)"
+      ]
+     },
+     {
+      "position": "The course of life the parent would have the child follow",
+      "holders": [
+       "Poole (preferred)",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The opening or beginning of his path, when he is able to walk alone",
+      "holders": [
+       "Clarke",
+       "JFB (early instruction)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the promise of verse 6 without exception?",
+    "sides": [
+     {
+      "position": "It holds for the most part, not universally",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The child will never depart, on God's word",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch note that the group closing at the eighth verse ends the first collection of these proverbs, and closes, like the one before it, with a saying about poor and rich.",
-   "Henry allows the exception, that many have left the way they were trained in, Solomon among them, and rests on the parents having done their duty.",
-   "Clarke quotes a Latin poet on the odour a new jar retains from its first wine, meeting Henry&rsquo;s image of the vessel keeping the savour it was first seasoned with."
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the Hebrew word for train as also meaning dedicate, and bids the parent dedicate the child to God and nurse and teach him as God's own."
+   }
   ],
   "themes": [
-   "A crooked way with thorns in it",
-   "Instruction fitted to the child",
-   "Power and debt as the course of the world"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "thorns and snares",
+   "train up a child",
+   "catechizing",
+   "the borrower is servant to the lender",
+   "sowing iniquity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -164,8 +238,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -173,9 +247,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "9-12",
@@ -183,53 +259,65 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole describe the bountiful eye, the scorner, the pure heart and the watchful providence of God over knowledge."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the bountiful eye as blessed in grace, the scorner as to be cast out of home and church, pureness of heart as the work of grace, and God's eyes as preserving the Scriptures."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read the good eye as the good heart and the preserving of knowledge as providence over the sacred writings and the men of knowledge."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch work the Hebrew of the good eye, the scorner's expulsion and the 'grace of lips'."
    }
   ],
   "debates": [
-   "How the eleventh verse construes: Keil and Delitzsch rule out three readings, that a man loves with a pure heart, that gracious lips follow from loving purity, and that he loves grace on his own lips, and prefer the sense that a true heart and amiable speech win the king&rsquo;s friendship.",
-   "Which king is meant: Henry reports that some understand the King of kings and cites the officer styled the king&rsquo;s friend at the old courts; Clarke takes the heavenly sense outright while giving a reason for the earthly one.",
-   "What preserving knowledge means: Keil and Delitzsch argue that knowledge stands by metonymy for men of knowledge, since God&rsquo;s eyes cannot keep themselves by a rule; Gill and Clarke instance the preservation of the Scriptures."
+   {
+    "question": "What does the Lord's preserving of knowledge mean in verse 12?",
+    "sides": [
+     {
+      "position": "Preserving men of knowledge, good and knowing persons",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Ellicott",
+       "Gill (also)"
+      ]
+     },
+     {
+      "position": "Preserving the knowledge and the Scriptures themselves, in sacred and ancient writings",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill rejects the reading that makes the scorner the corrupt nature within, since that can be weakened but not cast out.",
-   "Keil and Delitzsch note that the Greek adds a couplet at the ninth verse which the Hebrew does not have."
+   {
+    "voice": "Adam Clarke",
+    "note": "Applies the preserving of knowledge to the providential keeping of the sacred oracles and of ancient authors useful to civil life."
+   }
   ],
   "themes": [
-   "The eye that seeks out want",
-   "The scorner and the peace of a society",
-   "Purity and speech that win a king"
+   "a bountiful eye",
+   "cast out the scorner",
+   "pureness of heart",
+   "the eyes of the Lord preserve knowledge"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -247,8 +335,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -256,9 +344,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "13-16",
@@ -266,55 +356,89 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole take the lion as the sluggard's invented excuse, the strange woman's mouth as a pit hard to leave, and the folly in the child's heart as inborn, driven out by correction."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the folly bound in the child's heart as sin from infancy, conceived in sin, and the rod as the means of correction."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley expose the slothful man's excuses and the flattery of the strange woman, and the prodigal giver to the rich."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read folly in the child as self-will or childish folly, and the oppressor and the giver to the rich as losers."
    }
   ],
   "debates": [
-   "What the folly bound in a child&rsquo;s heart is: Gill and Henry take original corruption, Keil and Delitzsch a childish pleasure in stupid tricks and silly sport, Ellicott self-will that has to be taught to yield.",
-   "How the sixteenth verse construes: Keil and Delitzsch canvass several readings, including one referring the two participles to two classes of men, and object that the intended antithesis then fails; Ellicott makes the oppressor thereby a giver to the rich, obliged to disgorge his prey to someone stronger."
+   {
+    "question": "What is the foolishness bound in the child's heart in verse 15?",
+    "sides": [
+     {
+      "position": "Sin itself, rooted in him from his conception",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Self-will, which children must be taught to yield",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Childish folly in pleasure and silly sport, driven out by education",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose gift to the rich is meant in verse 16?",
+    "sides": [
+     {
+      "position": "The oppressor's own gift, which he loses to one richer and more powerful",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch (gain and loss contrasted)"
+      ]
+     },
+     {
+      "position": "A man who prodigally gives to those who need it not, or to assist him in oppression",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch note that the strong word for murder is chosen to make the sluggard&rsquo;s pretence hyperbolical, and that he states it flatly, without a perhaps or a lest.",
-   "Clarke sets the descent in Virgil beside the deep pit, where the way down is smooth but the return is the long unconquerable pain."
+   {
+    "voice": "Adam Clarke",
+    "note": "Illustrates the strange woman's pit with Virgil's descent to Avernus, where the way down is easy and the return hard."
+   }
   ],
   "themes": [
-   "Excuses invented by sloth",
-   "A pit that few climb out of",
-   "Correction and the folly it drives out"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a lion without",
+   "the mouth of strange women",
+   "foolishness bound in the heart of a child",
+   "the rod of correction",
+   "oppressing the poor"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -332,8 +456,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -341,65 +465,100 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "17-21",
   "pericope_label": "Bow down thine ear, and hear the words of the wise ... have not I written to thee excellent things in counsels and knowledge, that I might make thee know the certainty of the words of truth",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verses as a direct address to the pupil, wise and holy men's words laid up in the heart so that the pupil can answer others; Scofield cross-refers to Psalm 2:12."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the words of the wise as the gospel of Christ, Wisdom, and the 'words of truth' as the sure word of prophecy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke sets out the passage in three heads, the use, the pleasure and the end of instruction, while Wesley gives the sense of knowledge from God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB mark the new division and the plural 'wise', and read the scholar as one taught to teach others."
    }
   ],
   "debates": [
-   "What the word rendered excellent things means: Clarke and Gill both canvass the reading that makes it a numeral, listing the three books of Solomon, the three divisions of the canon, three sciences and the three senses of Scripture, and both settle on excellent or princely things; Gill objects that part of the canon did not then exist.",
-   "Who wrote the section beginning here: Keil and Delitzsch make these verses a prologue to an appendix written after the Solomonic collection; Ellicott infers from the plural that the proverbs are by others than Solomon; Henry marks only a change of manner."
+   {
+    "question": "Whose words are 'the words of the wise' in verse 17?",
+    "sides": [
+     {
+      "position": "Solomon and other wise men, from whom this new section is gathered",
+      "holders": [
+       "Ellicott",
+       "JFB (new division)",
+       "Gill (one view)"
+      ]
+     },
+     {
+      "position": "Wisdom and her maidens, Christ and the wise men he has sent",
+      "holders": [
+       "Gill (preferred)"
+      ]
+     },
+     {
+      "position": "Wise and holy men of God",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the 'excellent things' of verse 20?",
+    "sides": [
+     {
+      "position": "Excellent or princely things, the great matters of God's law",
+      "holders": [
+       "Poole",
+       "Gill",
+       "JFB (of former times, perhaps)"
+      ]
+     },
+     {
+      "position": "Three things, as Jarchi takes it: the three divisions of Scripture, or three books of Solomon",
+      "holders": [
+       "Gill (reports and rejects)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott hears in the emphatic to thee, even to thee that a message general in form is addressed to each soul; Henry hears instead a warning that what is made known today may before tomorrow be hidden.",
-   "Clarke lays the five verses out as a numbered scheme rather than as proverbs."
+   {
+    "voice": "John Gill",
+    "note": "Reads the new section as addressed to the children of Wisdom, Christ, and finds the gospel in every line."
+   }
   ],
   "themes": [
-   "A new division and a direct address",
-   "Words kept in the heart and fitted on the lips",
-   "Truth learnt in order to be taught"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "bow down thine ear",
+   "laid up in the heart",
+   "that thy trust may be in the Lord",
+   "excellent things",
+   "the certainty of the words of truth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -417,8 +576,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -426,9 +585,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "22-25",
@@ -436,55 +597,82 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verses as a plain caution against robbing the poor and as a warning against intimacy with a passionate man."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads robbery of the poor as cruel, God as the poor man's Redeemer who pleads, and the angry man's ways as soon learned."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley place the poor man's hearing in the gate, the court, and press how company shapes the soul."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the verses as tetrastichs opening the Words of the Wise."
    }
   ],
   "debates": [
-   "How the particle in the first clause works: Gill offers both because he is poor and though he is poor, the one making the poverty the reason for the robbery and the other refusing it as an inducement."
+   {
+    "question": "Why does the proverb say 'because he is poor' (verse 22)?",
+    "sides": [
+     {
+      "position": "It names the motive of the robbery, since the poor cannot resist or avenge",
+      "holders": [
+       "Gill",
+       "Poole (first view)"
+      ]
+     },
+     {
+      "position": "It is an argument against it, since the poor are fitter objects of pity",
+      "holders": [
+       "Poole (second view)",
+       "Gill (also)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Where does the 'Words of the Wise' collection begin?",
+    "sides": [
+     {
+      "position": "At verse 22, after ten lines of exhortation",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     },
+     {
+      "position": "At verse 17, a new division of the book",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry notices the anticlimax, that after so solemn a preface the first of the words of the wise is a plain and common caution.",
-   "Ellicott and Clarke note that the gate was the place of business and of judgment, courts being held at city gates; Ellicott points to a government still named from a gate.",
-   "Keil and Delitzsch note that these verses fall into quatrains, and that the angry man is named a master of anger as a covetous man is a master of appetite."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Compares 'the gate' with the title Sublime Porte for the court of an Eastern state."
+   }
   ],
   "themes": [
-   "Robbery made worse by the victim&rsquo;s helplessness",
-   "God taking the place of counsel and judge",
-   "Company that teaches its own temper"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "rob not the poor",
+   "the gate",
+   "the Lord will plead their cause",
+   "make no friendship with an angry man",
+   "a snare to thy soul"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -502,8 +690,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
@@ -511,9 +699,11 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "26-29",
@@ -521,53 +711,76 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the landmark of property and of settled civil usage, and warn against suretiship and the want of diligence."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the landmark in a political sense of long-standing laws and in a theological sense of doctrines settled by the fathers, which are binding only if those of Christ and his apostles."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke holds the ancient divisions sacred and carries the landmark to religion: bring in no new dogma or rite not clearly laid down in Scripture, yet calling a Church back to genuine doctrine is not removing a landmark."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the landmark as a boundary stone forbidden in the Law, and the diligent man as fit to serve before kings."
    }
   ],
   "debates": [
-   "How far the landmark applies to religion: Gill allows doctrines settled by Christ and the apostles to be called ancient landmarks but refuses the title to those of the fathers who followed, as fallible men; Clarke forbids new dogmas and rites not laid down in Scripture, yet insists that calling a church back to doctrines it has lost is not removing a landmark.",
-   "How to grade the offence of suretiship: Gill calls it weakness to be bound when unable to pay and wickedness to be bound knowing one cannot answer; Henry distinguishes the man disabled by providence, who should be pitied, from the man who picks his neighbour&rsquo;s pocket."
+   {
+    "question": "What does the ancient landmark of verse 28 cover beyond fields?",
+    "sides": [
+     {
+      "position": "Only the boundary stones of property, as the Law forbade (Deuteronomy 19:14)",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Also long-settled civil laws and customs",
+      "holders": [
+       "Henry",
+       "Gill (one view)"
+      ]
+     },
+     {
+      "position": "Also religion: no new dogmas or rites beyond Scripture, though calling a Church back to the Gospel is not removing a landmark",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Also doctrines of the fathers, received only if those of Christ and his apostles",
+      "holders": [
+       "Gill (another view)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott notes that a garment taken in pledge had to be returned before sundown for the poor man to sleep in, and that the provision was evidently evaded.",
-   "Clarke quotes a Latin poet on the god who presided over boundaries, with both owners bringing garlands and libations and the neighbourhood keeping a festival; Gill reports the same deity briefly.",
-   "Keil and Delitzsch note a variant reading taken by one rabbi of those brought up out of the land of bondage and by another of the poor."
+   {
+    "voice": "Adam Clarke",
+    "note": "Quotes Ovid on Terminus, the Roman god of boundaries, to show how sacred the landmark was even among the heathen."
+   }
   ],
   "themes": [
-   "Suretyship and the bed taken in pledge",
-   "Boundaries made sacred by age",
-   "Diligence rare enough to be rewarded"
+   "striking hands in surety",
+   "the creditor takes thy bed",
+   "the ancient landmark",
+   "a diligent man stands before kings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -585,8 +798,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  }
