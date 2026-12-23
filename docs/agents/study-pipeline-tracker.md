@@ -15,6 +15,10 @@
 > (COW generation 1,189/1,189; polish and legacy queues closed 2026-12-06).
 > Numbers 31 is the one chapter still below standard (see docs/TODO.md).
 >
+> **2026-12-23:** David asked for a Full Treatment of every book. The working guide is now
+> [treatments.md](treatments.md) (helpers, BSB-only quotations, `scripts/treatments/check.py`); it overrides the
+> procedure below where they differ. Five complete (Philemon, Hebrews, Romans, Revelation, Psalms).
+>
 > Snapshot (2026-12-14): **4/66** treatments complete (Philemon, Hebrews,
 > **Romans**, **Revelation**); **62** eligible and not started. Reference
 > exemplar: **Philemon**. Reframe exemplars done: Hebrews, Romans (16 ch),
@@ -43,7 +47,7 @@
 | 16 | Nehemiah | OT | 13 | ⬜ |
 | 17 | Esther | OT | 10 | ⬜ |
 | 18 | Job | OT | 42 | ⬜ |
-| 19 | Psalms | OT | 150 | 🔄 @2026-12-14T00:30 local gemma3:12b drafting (see study-pipeline.md, "Local drafting") |
+| 19 | Psalms | OT | 150 | ✅ |
 | 20 | Proverbs | OT | 31 | ⬜ |
 | 21 | Ecclesiastes | OT | 12 | ⬜ |
 | 22 | Song of Solomon | OT | 8 | ⬜ |
@@ -67,7 +71,7 @@
 | 40 | Matthew | NT | 28 | ⬜ |
 | 41 | Mark | NT | 16 | ⬜ |
 | 42 | Luke | NT | 24 | ⬜ |
-| 43 | John | NT | 21 | ⬜ |
+| 43 | John | NT | 21 | 🔄 @2026-12-23 N - Bible Study, Sonnet helpers (docs/agents/treatments.md) |
 | 44 | Acts | NT | 28 | ⬜ |
 | 45 | Romans | NT | 16 | ✅ |
 | 46 | 1 Corinthians | NT | 16 | ⬜ |

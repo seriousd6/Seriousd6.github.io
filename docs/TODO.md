@@ -72,8 +72,15 @@ Keep [STATUS.md](STATUS.md) current in that same commit.
   **Ruth and Jonah built** (2026-12-22): "Under His Wings" and "The Compassionate God", four sessions each, a chapter
   to a session, a map each; N - theology read the doctrine. That completes David's 2026-12-21 list (by how often each
   book is studied in groups): all 24 books, 33 guides, live on the site and the box and verified by N - theology
-  (2026-12-22). More books wait for David's word. The lane is written down for a fresh agent in
-  [agents/study-guides.md](agents/study-guides.md), with the checklist beside it.
+  (2026-12-22). The lane is written down for a fresh agent in
+  [agents/study-guides.md](agents/study-guides.md), with the checklist beside it. **2026-12-23, every book:** David: "focus
+  on the study guides and complete treatment for each book". N - Bible Study holds the lane: a group guide and a Full
+  Treatment for all 66 books ([agents/treatments.md](agents/treatments.md); `scripts/treatments/check.py`). **1 Corinthians
+  built** (2026-12-23): "The Word of the Cross", twelve sessions on the whole letter, a map of Corinth, Ephesus and
+  Macedonia; N - theology read the doctrine (six changes in). **2 Corinthians** ("Power in Weakness", nine sessions),
+  **1 Thessalonians** ("Waiting for His Son", four) and **2 Thessalonians** ("Stand Firm", three, no map) built the same
+  day, each read by N - theology. Next guides: the Pastorals (1 Timothy written, with N - theology). Full Treatment
+  of John under way (chapters 1-3 read by N - theology).
 - [ ] **Beside them, the languages** (N0-N4). N0, the Hebrew, Aramaic and Greek Bible in the reader, is built (2026-12-16). Next: N1, a trial of the
   Greek lessons for the owner to approve. Later for N0: the Septuagint, a second Greek text, and marking words already learned.
 

@@ -2,7 +2,8 @@
 
 > Step 6b, first part (2026-12-21). The owner asked that, before more guides are written, the way Bible studies are
 > best taught be looked at — pacing, questions, diagrams and maps — "make it a useful tool, not just a mountain of words."
-> This is the finding and a short list of changes **for the owner to approve or strike**. Nothing has been changed yet.
+> This is the finding and a short list of changes for the owner to approve or strike. **The owner approved changes A–F on
+> 2026-12-21**; every guide since is built in that shape ("shape 2", [../agents/study-guides.md](../agents/study-guides.md)).
 
 ## 1. What good practice says
 

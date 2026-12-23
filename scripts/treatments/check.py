@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""check.py: check Full Treatment files (data/commentary/exposition/<book>/) beyond validate-commentary.py.
+
+INTENT: a Full Treatment chapter is long prose written by helpers; this catches what a reader would trust wrongly.
+  * everything validate-commentary.py checks (sections, every verse once, refs linked, _source);
+  * every phrase in curly double quotes is the BSB's own wording (as in the study guides): Scripture is quoted only
+    from the BSB, and anyone else's words go in single quotes or are paraphrased;
+  * every witness voice named in a section's `witnesses` list occurs in that chapter's source catena
+    (data/commentary/cow/<book>/<ch>.json) or its synthesis: no invented voices;
+  * no straight double quotes in prose, no leaked instructions ("your brief", "as an AI", "TODO").
+USE: PYTHONUTF8=1 python scripts/treatments/check.py john            # _book.json and every chapter present
+     PYTHONUTF8=1 python scripts/treatments/check.py john 1 2 3      # those chapters (and _book.json if present)
+VERIFY: exits 0 and prints "ok" per file on a good book (romans); exits 1 naming the file and the phrase on a bad one.
+"""
+import importlib.util
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+EXPO = os.path.join(ROOT, 'data/commentary/exposition')
+
+spec = importlib.util.spec_from_file_location('vc', os.path.join(ROOT, 'scripts/validate-commentary.py'))
+vc = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(vc)
+
+
+def norm(s):
+    s = re.sub(r'<[^>]+>', ' ', s)
+    s = s.replace('\u2019', "'").replace('\u2018', "'").replace('\u2014', ' ').replace('\u2013', ' ')
+    s = re.sub(r"[^a-z0-9' ]+", ' ', s.lower())
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+books = json.load(open(os.path.join(ROOT, 'data/bible/books.json'), encoding='utf-8'))
+books = books.get('books', books) if isinstance(books, dict) else books
+whole = []
+for b in books:
+    p = os.path.join(ROOT, 'data/bible/BSB', b['id'] + '.json')
+    if os.path.exists(p):
+        for c in (json.load(open(p, encoding='utf-8')).get('chapters') or {}).values():
+            for t in c.values():
+                whole.append(norm(str(t)))
+WHOLE = ' | '.join(whole)
+LEAK = re.compile(r'\b(per the brief|your brief|in the brief|as an ai|language model|TODO|TBD|lorem|helper agent|the prompt)\b', re.I)
+
+SLUR = re.compile(r'\b(popish|papists?|romish|romanists?|heretics? of rome)\b', re.I)
+problems = []
+
+
+def strings(x, path=''):
+    if isinstance(x, str):
+        yield path, x
+    elif isinstance(x, dict):
+        for k, v in x.items():
+            if k != '_source':
+                yield from strings(v, f'{path}.{k}' if path else k)
+    elif isinstance(x, list):
+        for i, v in enumerate(x):
+            yield from strings(v, f'{path}[{i}]')
+
+
+def check_text(name, data):
+    quotes = 0
+    for where, t in strings(data):
+        text = re.sub(r'<[^>]+>', ' ', t)
+        if '"' in text:
+            problems.append(f'{name}: {where}: straight double quote in prose (use curly quotes)')
+        m = LEAK.search(text)
+        if m:
+            problems.append(f'{name}: {where}: leaked wording "{m.group(0)}"')
+        m = SLUR.search(text)
+        if m:
+            problems.append(f'{name}: {where}: "{m.group(0)}": name the tradition plainly ("the Catholic theologians of his day")')
+        for q in re.findall(r'\u201c([^\u201d]+)\u201d', t):
+            quotes += 1
+            for part in re.split(r'\u2026|\.\.\.', q):
+                nq = norm(part)
+                if nq and nq not in WHOLE:
+                    problems.append(f'{name}: {where}: \u201c{q[:90]}\u201d is not the BSB\'s wording')
+                    break
+    return quotes
+
+
+def check_voices(book, ch, data):
+    src = ''
+    for tree in ('cow', 'cow-synthesis'):
+        p = os.path.join(ROOT, 'data/commentary', tree, book, f'{ch}.json')
+        if os.path.exists(p):
+            src += open(p, encoding='utf-8').read()
+    for k, sec in data.items():
+        if k == '_meta' or not isinstance(sec, dict):
+            continue
+        for w in sec.get('witnesses') or []:
+            voice = (w or {}).get('voice', '')
+            names = [t for t in re.sub(r'[^A-Za-z\u00C0-\u024F ]', ' ', voice).split() if len(t) >= 4]
+            if names and not any(t in src for t in names):
+                problems.append(f'{book} {ch}:{k}: witness "{voice}" is not in this chapter\'s catena')
+
+
+def main():
+    a = sys.argv[1:]
+    if not a:
+        sys.exit(__doc__)
+    book, chs = a[0], a[1:]
+    d = os.path.join(EXPO, book)
+    if not chs:
+        chs = sorted((f[:-5] for f in os.listdir(d) if f.endswith('.json') and f[0].isdigit()), key=int)
+    before = len(vc.fails)
+    if os.path.exists(os.path.join(d, '_book.json')):
+        vc.validate_overview(book)
+        n = check_text(f'{book} _book', json.load(open(os.path.join(d, '_book.json'), encoding='utf-8')))
+        print(f'  {book} _book: {n} quotations')
+    words = 0
+    for ch in chs:
+        vc.validate_chapter(book, ch)
+        p = os.path.join(d, f'{ch}.json')
+        if not os.path.exists(p):
+            continue
+        data = json.load(open(p, encoding='utf-8'))
+        n = check_text(f'{book} {ch}', data)
+        check_voices(book, ch, data)
+        w = sum(len(re.sub(r'<[^>]+>', ' ', t).split()) for _, t in strings(data))
+        words += w
+        print(f'  {book} {ch}: {w} words, {n} quotations')
+    bad = len(vc.fails) - before + len(problems)
+    for p in problems:
+        print('FAIL', p)
+    print(f'{book}: {len(chs)} chapter(s), {words} words; ' + (f'{bad} problem(s)' if bad else 'ok'))
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == '__main__':
+    main()

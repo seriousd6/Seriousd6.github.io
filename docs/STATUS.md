@@ -1,6 +1,9 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-23 (Step 6b, every book (N - Bible Study): four new group guides live: 1 Corinthians (12 sessions),
+> 2 Corinthians (9), 1 Thessalonians (4), 2 Thessalonians (3); Full Treatments begun (docs/agents/treatments.md,
+> scripts/treatments/check.py), John first.)
 > 2026-12-22 (Site optimizer, first pass: Biblepedia articles fetch ~70 KB of data instead of 1.1 MB; the service worker
 > shows a kept page after 3.5 s on a weak connection and no longer refetches current data; deploy waits for every
 > check (validate.yml deploys the checked build); sitemap addresses end in their slash; layout shift on the daily

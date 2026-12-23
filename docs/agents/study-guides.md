@@ -1,15 +1,16 @@
 # Step 6b: group study guides in the second shape
 
-This is the working guide for the study-guide lane (session "B - Reader"). An agent new to the lane can pick it up
+This is the working guide for the study-guide lane (session "N - Bible Study" since 2026-12-23; "B - Reader" before). An agent new to the lane can pick it up
 cold from this file. Progress for every book is in [study-guides-checklist.md](study-guides-checklist.md), which
 `scripts/study-guides/status.py` generates from [study-guides-units.json](study-guides-units.json) and git. The
 tools are in `scripts/study-guides/`.
 
 ## Where it stands (2026-12-22)
 
-**Done. Nothing is open.** Every book David asked for is live on the site and on the NOMAD box. N - theology
-approved each one, and verified their changes on master. Start another book only when David asks for it; the
-lane's own list is finished.
+**2026-12-23: every book.** David: "focus on the study guides and complete treatment for each book". The lane now
+writes a guide for every book not yet covered, by how often groups study it: 1 and 2 Corinthians and 1 and 2
+Thessalonians (live 2026-12-23), then 1–2 Timothy and Titus, then the rest. The Full Treatments beside them have their own guide,
+[treatments.md](treatments.md). The 24 books David asked for on 2026-12-21 are all live:
 
 | Book | Slug(s) | Sessions |
 |---|---|---|
