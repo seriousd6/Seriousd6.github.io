@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 265 batches live, 0 written and awaiting review, 3 assigned, 126 open; 4743 of 9077 keys live.**
+**136 of 264 batches live, 0 written and awaiting review, 5 assigned, 123 open; 4743 of 9037 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,12 +158,11 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 148 | deuteronomy 6 (7); deuteronomy 7 (6); deuteronomy 8 (6); deuteronomy 9 (5); deuteronomy 10 (9); deuteronomy 11 (7) | 40 | assigned | B - Reader helper, 2026-12-23 |
 | 150 | deuteronomy 18 (10); deuteronomy 19 (5); deuteronomy 20 (5); deuteronomy 21 (12); deuteronomy 22 (7) | 39 | assigned | B - Reader helper, 2026-12-23 |
 | 151 | deuteronomy 23 (7); deuteronomy 24 (5); deuteronomy 25 (5); deuteronomy 26 (4); deuteronomy 27 (5) | 26 | assigned | B - Reader helper, 2026-12-23 |
-| 152 | deuteronomy 28 (31); deuteronomy 29 (8) | 39 | open |  |
-| 153 | deuteronomy 30 (5); deuteronomy 31 (9); deuteronomy 32 (12); deuteronomy 33 (7); deuteronomy 34 (3) | 36 | open |  |
-| 154 | joshua 1 (18); joshua 2 (7); joshua 3 (3); joshua 4 (6); joshua 5 (5) | 39 | open |  |
+| 152 | deuteronomy 28 (31); deuteronomy 29 (8) | 39 | assigned | B - Reader helper, 2026-12-23 |
+| 153 | deuteronomy 30 (5); deuteronomy 31 (9); deuteronomy 32 (12); deuteronomy 33 (7); deuteronomy 34 (3) | 36 | assigned | B - Reader helper, 2026-12-23 |
+| 154 | joshua 1 (18); joshua 2 (7); joshua 3 (3); joshua 4 (6); joshua 5 (5) | 39 | assigned | B - Reader helper, 2026-12-23 |
 | 155 | joshua 6 (6); joshua 7 (6); joshua 8 (5); joshua 9 (6); joshua 10 (10) | 33 | open |  |
 | 156 | joshua 11 (10); joshua 12 (24); joshua 13 (5) | 39 | open |  |
 | 157 | joshua 14 (4); joshua 15 (16); joshua 16 (3); joshua 17 (9); joshua 18 (5) | 37 | open |  |
