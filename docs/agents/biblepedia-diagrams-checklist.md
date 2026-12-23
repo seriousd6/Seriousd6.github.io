@@ -115,8 +115,9 @@ to add to our diagrams library". Smallest first; doctrine goes to N - theology.
   `src/pages/biblepedia/books/[book]/index.astro`, data `src/lib/book-infographic.mjs`, look `assets/css/book-infographic.css`.
   Linked from the reader's book introduction (reader.js) and from the foot of each book's zoom and poster. Places are counted
   from the BSB text (data/study/book-places.json was too thin); the map is drawn at build time from data/maps/base/base.json.
-- [ ] "Where readers differ" (`data/books/differ.json`, 153 points, guide `docs/agents/book-differ-guide.md`): drafted by two
-  Sonnet helpers, numbered citations checked, views against a book's own claims dropped. Waiting on N - theology's read.
+- [x] "Where readers differ" (`data/books/differ.json`, 153 points, guide `docs/agents/book-differ-guide.md`): drafted by two
+  Sonnet helpers, numbered citations checked, views against a book's own claims dropped; N - theology read all 153 and their
+  fixes are in (74a1b2c33).
 - [ ] People web and cross-references as full features: proposal in `docs/plans/people-and-crossrefs-features.md`, waiting on David
 - [x] Survey of teaching drawings for the library: `docs/plans/article-visualizations/teaching-drawings.md` (64 candidates)
 - [x] **Build every teaching drawing in the survey, then more.** Built: 52 live (110dbd0de), then 17 more, `reformation-era` and `weights-and-measures`; the survey's "More" section says what was skipped and why. Each drawing is a file in `scripts/diagrams/teaching/`, checked by `teach-check.py`; N - theology read the first 52 on 2026-12-22 and their fixes are in. David 2026-12-22: "all of th eteachign drawings, and do more please".
