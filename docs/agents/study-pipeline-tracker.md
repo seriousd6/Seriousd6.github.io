@@ -71,7 +71,7 @@
 | 40 | Matthew | NT | 28 | ⬜ |
 | 41 | Mark | NT | 16 | ⬜ |
 | 42 | Luke | NT | 24 | ⬜ |
-| 43 | John | NT | 21 | 🔄 @2026-12-23 N - Bible Study, Sonnet helpers (docs/agents/treatments.md) |
+| 43 | John | NT | 21 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 21 chapters |
 | 44 | Acts | NT | 28 | ⬜ |
 | 45 | Romans | NT | 16 | ✅ |
 | 46 | 1 Corinthians | NT | 16 | ⬜ |
