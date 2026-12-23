@@ -42,7 +42,13 @@ for (const id of ids) {
     fs.writeFileSync(page, `<!doctype html><html data-theme="${theme}"><meta name=viewport content="width=device-width">` +
       `<link rel=stylesheet href="${css}"><body style="margin:8px;${theme === 'dark' ? 'background:#1b1b1b;color:#ddd' : ''}">${html}</body></html>`);
     if (!EDGE) { console.log('  no Edge found; HTML only'); continue; }
-    execFileSync(EDGE, ['--headless', '--disable-gpu', `--window-size=${w},1400`, `--screenshot=${page.replace(/\.html$/, '.png')}`, 'file:///' + page.replace(/\\/g, '/')], { stdio: 'ignore' });
+    // headless Edge will not make a window narrower than about 500 px, so the phone page is shot inside a 390 px frame
+    let shoot = page;
+    if (w < 500) {
+      shoot = page.replace(/\.html$/, '-frame.html');
+      fs.writeFileSync(shoot, `<!doctype html><body style="margin:0"><iframe src="${path.basename(page)}" style="width:${w}px;height:1400px;border:0"></iframe>`);
+    }
+    execFileSync(EDGE, ['--headless', '--disable-gpu', '--allow-file-access-from-files', `--window-size=${Math.max(w, 600)},1400`, `--screenshot=${page.replace(/\.html$/, '.png')}`, 'file:///' + shoot.replace(/\\/g, '/')], { stdio: 'ignore' });
     console.log('  ' + page.replace(/\.html$/, '.png'));
   }
 }

@@ -2792,3 +2792,35 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 .bp-dg-zm-see { cursor: pointer; }
 .bp-dg-zm-see text { font-size: 10.5px; fill: var(--color-primary, #4a5d23); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
 .bp-dg-zm-see:hover text, .bp-dg-zm-see:focus text { text-decoration-color: currentColor; }
+
+/* ── Cards: the teaching drawings (biblepedia-diagrams.js _cardsHtml) ── */
+.bp-diagram--cards { --card-a: #8a5a14; --card-b: #2f6f8f; --card-c: #7a3e6e; --card-d: #2f7d4f; --card-e: #a23b2a; --card-plain: #5a6270; }
+[data-theme="dark"] .bp-diagram--cards { --card-a: #e0a84a; --card-b: #6fb4d6; --card-c: #d08ac0; --card-d: #5cbf85; --card-e: #e98a77; --card-plain: #a7adb6; }
+.bp-dg-cards__group { margin: 1rem 1rem .15rem; font-size: 1rem; }
+.bp-dg-cards__sub { margin: 0 1rem .5rem; color: var(--color-text-muted, #666); font-size: .88rem; }
+.bp-dg-cards { list-style: none; margin: .5rem 1rem .75rem; padding: 0; display: grid; gap: .65rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.bp-dg-cards.is-c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }   /* pairs: left and right always line up */
+@media (max-width: 560px) { .bp-dg-cards.is-c2 { grid-template-columns: 1fr; } }
+.bp-dg-cards.is-c4 { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+.bp-dg-card { --tone: var(--card-plain); padding: .6rem .75rem .55rem; border-radius: 8px; border: 1px solid var(--color-border, #ddd);
+  border-top: 4px solid var(--tone); background: var(--color-surface-subtle, #f7f5f0); font-size: .88rem; line-height: 1.45; }
+.bp-dg-card.is-a { --tone: var(--card-a); } .bp-dg-card.is-b { --tone: var(--card-b); } .bp-dg-card.is-c { --tone: var(--card-c); }
+.bp-dg-card.is-d { --tone: var(--card-d); } .bp-dg-card.is-e { --tone: var(--card-e); }
+.bp-dg-card.is-current { box-shadow: 0 0 0 2px var(--tone); }
+.bp-dg-card__head { display: flex; gap: .6rem; align-items: flex-start; }
+.bp-dg-card__g { flex: none; fill: none; stroke: var(--tone); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.bp-dg-card__title { margin: .1rem 0 0; font-size: .98rem; line-height: 1.3; }
+.bp-dg-card__n { display: inline-block; min-width: 1.35em; padding: 0 .3em; border-radius: 1em; background: var(--tone); color: #fff; font-size: .78rem; text-align: center; }
+[data-theme="dark"] .bp-dg-card__n { color: #111; }
+.bp-dg-card__sub { margin: .1rem 0 0; color: var(--color-text-muted, #666); font-size: .82rem; }
+.bp-dg-card__q { margin: .45rem 0 .35rem; padding: 0 0 0 .55rem; border-left: 2px solid var(--tone); font-style: italic; }
+.bp-dg-card__q .bp-diagram__ref, .bp-dg-card__ref { font-style: normal; }
+.bp-dg-card__lines { margin: .3rem 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .1rem .5rem; }
+.bp-dg-card__lines dt { color: var(--color-text-muted, #666); font-size: .8rem; padding-top: .05rem; }
+.bp-dg-card__lines dd { margin: 0; }
+.bp-dg-card__note { margin: .35rem 0 0; color: var(--color-text-muted, #666); font-size: .82rem; }
+.bp-dg-swatch.is-card-a { background: var(--card-a); } .bp-dg-swatch.is-card-b { background: var(--card-b); } .bp-dg-swatch.is-card-c { background: var(--card-c); }
+.bp-dg-swatch.is-card-d { background: var(--card-d); } .bp-dg-swatch.is-card-e { background: var(--card-e); } .bp-dg-swatch.is-card-plain { background: var(--card-plain); }
+@media (max-width: 420px) { .bp-dg-card__lines { grid-template-columns: 1fr; } .bp-dg-card__lines dt { padding-top: .25rem; } }
+.bp-dg-cards.is-c4 .bp-dg-card__lines { grid-template-columns: 1fr; gap: 0; }
+.bp-dg-cards.is-c4 .bp-dg-card__lines dt { padding-top: .3rem; }

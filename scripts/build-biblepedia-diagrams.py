@@ -2272,7 +2272,7 @@ alive_in_jesus_day = {
     "caption": "The people of the Gospels and Acts beside the rulers and writers of their time, to scale. A solid bar runs through the years the "
                "Bible or a record of the time shows the person alive; a faint end is a range of dates or what early tradition says. Few births "
                "are known, so most bars begin where the sources first meet the person, and Pilate and Caiaphas are known only in office. Read "
-               "down any year to see who lived together: Annas, high priest when Jesus was a boy, still held power at His trial (John 18:13); "
+               "down any year to see who lived together: Annas, high priest when Jesus was a boy and a youth, still held power at His trial (John 18:13); "
                "Josephus, born a few years after the cross, recorded the death of James, the Lord's brother; and Seneca, Nero's tutor, was the "
                "brother of Gallio, who threw out the case against Paul at Corinth (Acts 18:12-17).",
     "from": -75, "to": 102, "tick": 10, "k": 5.6, "lab": 120,
@@ -2286,13 +2286,13 @@ alive_in_jesus_day = {
                                      lb(37, 68, "Nero", "Acts 25:11", "nero", "rome")]},
         {"label": "Priests and teachers", "bars": [lb(6, 33, "Annas", "Luke 3:2; John 18:13; Acts 4:6", "annas", "jewish"),
                                                    lb(18, 36, "Caiaphas", "Matthew 26:57; John 11:49", "caiaphas", "jewish"),
-                                                   lb(30, 34, "Gamaliel", "Acts 5:34; 22:3", "gamaliel", "jewish", post=50)]},
+                                                   lb(30, 34, "Gamaliel", "Acts 5:34; 22:3", "gamaliel", "jewish", pre=15, post=50)]},
         {"label": "Jesus and His family", "bars": [lb(-6, 8, "Joseph", "Matthew 1:18-25; Luke 2:41-51", "joseph", "jesus"),
-                                                   lb(-5, 33, "Mary", "Luke 1:26-38; Acts 1:14", "mary", "jesus"),
+                                                   lb(-6, 33, "Mary", "Luke 1:26-38; Acts 1:14", "mary", "jesus"),
                                                    lb(-5, 29, "John the Baptist", "Luke 1:36, 57; Matthew 14:1-12", "john-the-baptist", "jesus", post=31),
                                                    lb(-5, 33, "Jesus", "Luke 2:1-7; 3:23", "jesus-christ", "jesus"),
-                                                   lb(33, 62, "James, the Lord's brother", "Galatians 1:19; Acts 15:13", "james", "jesus")]},
-        {"label": "Apostles", "bars": [lb(29, 64, "Peter", "John 1:40-42; 21:18-19", "peter", "apostle", post=67),
+                                                   lb(29, 62, "James, the Lord's brother", "Mark 6:3; Galatians 1:19; Acts 15:13", "james", "jesus")]},
+        {"label": "Apostles", "bars": [lb(29, 54, "Peter", "John 1:40-42; 1 Corinthians 9:5", "peter", "apostle", post=67),
                                        lb(29, 44, "James, son of Zebedee", "Mark 1:19-20; Acts 12:2", "james", "apostle"),
                                        lb(29, 49, "John", "Mark 1:19-20; Galatians 2:9", "john-the-apostle", "apostle", post=98),
                                        lb(34, 62, "Paul", "Acts 7:58; 28:30-31", "paul", "apostle", pre=5, post=67)]},
@@ -2308,8 +2308,9 @@ alive_in_jesus_day = {
         {"title": "Where the dates come from",
          "text": "Herod the Great died in 4 BC, after Jesus was born (Matthew 2:19), and Herod Agrippa I in AD 44 (Acts 12:23), both in Josephus. "
                  "Annas and Caiaphas held office in the years Josephus gives. An inscription found at Delphi dates Gallio's year in Corinth to "
-                 "about AD 51-52. Josephus records the stoning of James, the Lord's brother, in AD 62 (Antiquities 20.200), and Tacitus the deaths "
-                 "of Seneca and Gallio's terror in AD 65. James son of Zebedee was killed by Agrippa I (Acts 12:2), so before AD 44."},
+                 "about AD 51-52. Josephus records the stoning of James, the Lord's brother, in AD 62 (Antiquities 20.200), and Tacitus records "
+                 "Seneca's forced death in AD 65 and Gallio pleading for his own life after it (Annals 15.60-64, 73); later writers put "
+                 "Gallio's death soon after. James son of Zebedee was killed by Agrippa I (Acts 12:2), so before AD 44."},
         {"title": "Early tradition",
          "text": "Clement of Rome, writing about AD 96, says Peter and Paul bore witness to the end (1 Clement 5); Eusebius puts both deaths in "
                  "Nero's reign at Rome (Church History 2.25). Irenaeus says the apostle John lived on at Ephesus into the reign of Trajan, "
@@ -2605,6 +2606,69 @@ atonement = {
     "refs": ["Leviticus 16", "Leviticus 23:26-32", "Hebrews 9:1-14", "Hebrews 9:23-28", "Hebrews 13:11-12"],
     "articles": ["day-of-atonement", "azazel", "scapegoat", "atonement", "high-priest", "mercy-seat"],
     "first_on": ["day-of-atonement", "azazel", "scapegoat"],
+}
+
+# ── 63. The tabernacle as a walk to God: the teaching picture, with what the New Testament itself says ──────
+# Teaching drawings survey item 16. The same shapes; eight stops from the gate to the ark. Each stop says whether the
+# New Testament itself draws the link, or whether it is a link teachers draw that the New Testament does not spell out.
+WK = []
+for t in copy.deepcopy(T):
+    t["a"] = None
+    WK.append(t)
+_NT = "The New Testament draws this. "
+_TT = "A link many teachers draw; the New Testament does not spell it out. "
+def wk(k, x, y, label, ref, note):
+    WK.append({"k": k, "shape": "step", "x": x, "y": y, "label": label, "ref": ref, "note": note, "a": None})
+wk("w1", 100, 11.5, "The gate: one way in", "Exodus 27:16",
+   "One gate, twenty cubits wide, on the east side, hung with a curtain of blue, purple and scarlet (Exodus 27:16). " + _TT +
+   "Teachers set beside it \"I am the gate. If anyone enters through Me, he will be saved\" (John 10:9), which Jesus spoke of a sheepfold.")
+wk("w2", 78, 30.6, "The bronze altar: a death in the place of the sinner", "Exodus 27:1",
+   "The first thing inside the gate, where the burnt offerings were made (Exodus 27:1). " + _NT +
+   "\"Without the shedding of blood there is no forgiveness\" (Hebrews 9:22); Christ \"offered for all time one sacrifice for sins\" (Hebrews 10:12), and \"We have an altar\" (Hebrews 13:10).")
+wk("w3", 62, 29.4, "The bronze basin: washing", "Exodus 30:19-20",
+   "The priests washed their hands and feet before they went in or served at the altar, \"so that they will not die\" (Exodus 30:20). " + _NT +
+   "Hebrews calls believers to \"draw near... our bodies washed with pure water\" (Hebrews 10:22).")
+wk("w4", 42.6, 28.2, "The lampstand: light in the holy place", "Exodus 25:37",
+   "Seven lamps \"so that they illuminate the area in front of it\" (Exodus 25:37), the only light in the tent. " + _TT +
+   "Teachers set beside it \"I am the light of the world\" (John 8:12). Revelation uses lampstands for the churches: \"the seven lampstands are the seven churches\" (Revelation 1:20).")
+wk("w5", 42, 21.6, "The table: the Bread of the Presence", "Exodus 25:30",
+   "Twelve loaves set \"before Me at all times\" (Exodus 25:30), renewed each Sabbath. " + _TT +
+   "Teachers set beside it \"I am the bread of life\" (John 6:35).")
+wk("w6", 32, 22.9, "The altar of incense: prayer", "Exodus 30:7",
+   "Incense burned every morning and evening before the veil (Exodus 30:7-8). " + _NT +
+   "Revelation shows incense offered \"along with the prayers of all the saints, on the golden altar before the throne\" (Revelation 8:3), as the psalmist prayed, "
+   "\"May my prayer be set before You like incense\" (Psalm 141:2). Teachers add Christ who \"always lives to intercede\" (Hebrews 7:25).")
+wk("w7", 30, 28.6, "The veil: the way in, opened", "Exodus 26:33",
+   "\"So the veil will separate the Holy Place from the Most Holy Place\" (Exodus 26:33). " + _NT +
+   "At Jesus' death \"the veil of the temple was torn in two from top to bottom\" (Matthew 27:51), and Hebrews speaks of \"the new and living way opened for us "
+   "through the curtain of His body\" (Hebrews 10:20).")
+wk("w8", 25, 22.4, "The ark and the mercy seat: God meets His people", "Exodus 25:22",
+   "\"I will meet with you there above the mercy seat, between the two cherubim\" (Exodus 25:22), where the blood was sprinkled on the Day of Atonement. " + _NT +
+   "Paul calls Christ \"the atoning sacrifice\" (Romans 3:25), using the Greek word that the Greek Old Testament uses for the mercy seat, as Hebrews 9:5 does.")
+tabernacle_walk = {
+    "id": "tabernacle-walk", "kind": "plan", "east": "East →",
+    "title": "The tabernacle as a walk to God",
+    "caption": "A teaching picture used for centuries: walk in at the gate and on to the ark, and each thing you pass shows something of the way to God. "
+               "Hebrews itself teaches the tabernacle this way, calling it \"a copy and shadow of what is in heaven\" (Hebrews 8:5) and \"an illustration for the "
+               "present time\" (Hebrews 9:9). Each stop says whether the New Testament draws its link or whether it is a link teachers add. Ordinary "
+               "Israelites came only to the altar; only priests went into the tent, and only the high priest behind the veil (Hebrews 9:6-7). "
+               "Choose a number to read the stop.",
+    "w": 104, "h": 50, "shapes": WK,
+    "inset": {"x": 20, "y": 20, "w": 30, "h": 10, "scale": 22, "label": "Inside the tent, drawn larger", "keys": _tent + ["w4", "w5", "w6", "w7", "w8"]},
+    "main": ["court", "gate", "altar", "laver", "holy-place", "holy-of-holies", "w1", "w2", "w3"],
+    "order": ["w%d" % i for i in range(1, 9)], "unnumbered": [],
+    "views": [
+        {"title": "How far should the picture go?",
+         "text": "Hebrews says of the furnishings, \"we cannot discuss these things in detail now\" (Hebrews 9:5). Christians have always read the "
+                 "tabernacle as pointing to Christ, but readers differ on how far to take the details: the colours of the curtains, the woods and "
+                 "metals, the number of posts. A careful rule is to lean hardest on what the New Testament itself says, as the stops marked so do, "
+                 "and to hold the rest more lightly."},
+    ],
+    "refs": ["Exodus 25-27", "Exodus 30:1-21", "Hebrews 8:1-6", "Hebrews 9:1-14", "Hebrews 10:19-22"],
+    "links": [{"label": "The tabernacle plan", "href": "biblepedia/?cat=diagrams#diagram-tabernacle"},
+              {"label": "The Day of Atonement, step by step", "href": "biblepedia/?cat=diagrams#diagram-day-of-atonement-route"}],
+    "articles": ["tabernacle", "type", "mercy-seat"],
+    "first_on": [],
 }
 
 # ── 44. Nehemiah's gates ────────────────────────────────────────────────────────────────────
@@ -3837,6 +3901,22 @@ for _f in zoomlib.files():
     _d, ZOOM_BLURB["zoom-" + _f] = zoomlib.load(_f)
     ZOOMS.append(_d)
 
+# ── 62. Teaching drawings: one file each in scripts/diagrams/teaching/ (cards and other kinds) ──────────
+# David 2026-12-22: "all of th eteachign drawings, and do more please" (docs/plans/article-visualizations/teaching-drawings.md).
+# The quote checks and the loader are in scripts/diagrams/cardlib.py.
+import cardlib
+cardlib.use([(b["n"], _bsb_file(b["n"]), b["a"], b["k"]) for b in SHELF_OT + SHELF_NT])
+TEACH, TEACH_BLURB, TEACH_PERIOD = [], {}, {}
+for _f in cardlib.files():
+    _d, TEACH_BLURB[_f], _per, _ord = cardlib.load(_f)
+    TEACH.append((_per, _ord, _d))
+TEACH.sort(key=lambda x: x[1])
+# Diagrams written in this file with quotes in their notes get the same check against the BSB.
+for _dg in (tabernacle_walk, alive_in_jesus_day):
+    cardlib.check_quotes(_dg["caption"], _dg["id"])
+    for _v in _dg.get("views", []): cardlib.check_quotes(_v["text"], _dg["id"])
+    for _x in _dg.get("shapes", []): cardlib.check_quotes(_x.get("note"), _dg["id"] + " " + _x["k"])
+
 # ── 60. Every book by its shape: the zooms' rows as one line a book, books built alike side by side ───
 # David chose this 2026-12-22 (option C of the book-line mockups) in place of the outline bands. Each line is built
 # from the book's zoom (scripts/diagrams/zooms/), so nothing is typed twice: its parts are the zoom's rows, its dots the
@@ -3884,7 +3964,7 @@ book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by it
                               "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
                "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
                "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk,) + tuple(t[2] for t in TEACH)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -3902,6 +3982,8 @@ def _items(d):   # every linked person, event or part in a diagram
         return out
     if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn", "barcode"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
+    if d["kind"] == "cards":
+        return [c for g in d["groups"] for c in g["cards"] if c.get("a")] + [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
         return [x for r in d["rows"] for x in r.get("bars", []) + r.get("marks", [])]
     return d.get("nodes") or d.get("bars") or d.get("shapes")
@@ -3939,13 +4021,13 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape"}
-KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture"}
+KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "tabernacle-walk": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
     ("Old Testament", "Beginnings", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations"]),
     ("Old Testament", "Patriarchs and the Exodus", ["patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel"]),
-    ("Old Testament", "Tabernacle and worship", ["tabernacle", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests",
+    ("Old Testament", "Tabernacle and worship", ["tabernacle", "tabernacle-walk", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests",
                                                  "priestly-courses", "feasts"]),
     ("Old Testament", "Judges and kings", ["judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets",
                                            "prophets-and-empires", "house-of-omri"]),
@@ -3962,6 +4044,13 @@ PERIODS = [
     ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
     ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
 ]
+_doc = [i for i, p in enumerate(PERIODS) if p[1] == "Doctrine and the church"][0]
+for _k, _np in enumerate(cardlib.NEW_PERIODS):     # the teaching drawings' own periods, before "Doctrine and the church"
+    PERIODS.insert(_doc + _k, ("Across Scripture", _np, []))
+for _per, _ord, _d in TEACH:
+    _hit = [p for p in PERIODS if p[1] == _per]
+    assert _hit, f"{_d['id']}: no browse period {_per!r}"
+    _hit[0][2].append(_d["id"])
 PERIODS = [(_s, _p, [i for i in _ids if i not in HELD]) for _s, _p, _ids in PERIODS]
 SECTIONS = []
 for _sec, _per, _ids in PERIODS:
@@ -3970,7 +4059,7 @@ for _sec, _per, _ids in PERIODS:
 PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
 # The browse page's type filter: each renderer kind falls in one of five families.
 FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
-          "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan",
+          "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan", "cards": "compare",
           "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
           "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
@@ -4044,6 +4133,7 @@ BLURB = {
     "between-the-testaments": "Malachi to Christ to scale: Persia, the Greek kings, the Hasmoneans and Rome, with the Septuagint, Antiochus and Herod's temple.",
     "hasmoneans": "The Maccabees' family from Mattathias to Mariamne, the last princess of the line, who married Herod the Great.",
     "alive-in-jesus-day": "Rulers, priests, Jesus' family, the apostles and the writers of the time as lifespans to scale: who lived alongside whom.",
+    "tabernacle-walk": "Eight stops from the gate to the ark, each with what the New Testament itself says of it, and which links are teachers' additions.",
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",
@@ -4061,6 +4151,7 @@ BLURB = {
     "seventy-weeks": "Daniel's seventy weeks (Daniel 9:24-27), with four historic readings side by side.",
 }
 BLURB.update(ZOOM_BLURB)
+BLURB.update(TEACH_BLURB)
 assert sorted(k for k in BLURB if k not in HELD) == sorted(_byid), "every diagram needs a browse blurb"
 # The browse page shows a thumbnail when both pictures exist (node scripts/diagrams/thumbs.mjs makes them).
 def _thumb(i): return all(os.path.exists(f"{OUT}/thumbs/{i}{s}.webp") for s in ("", "-dark"))
@@ -4073,6 +4164,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

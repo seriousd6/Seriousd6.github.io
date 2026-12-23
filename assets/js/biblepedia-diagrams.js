@@ -1651,6 +1651,106 @@ function _zoomList(d) {
 }
 
 // ── Figure ──────────────────────────────────────────────────────────────────────────────────
+// ── Cards (the teaching drawings: a line drawing, a title, the words of Scripture, a few lines) ──
+// d.groups: [{label?, sub?, cards: [{g, title, sub?, q?, ref?, lines?: [{k, t, ref?}], a?, tone?, note?}]}];
+// d.legend: {tone: words}; d.numbered: number the cards across the groups. Quotes are checked in scripts/diagrams/cardlib.py.
+// GLYPH: small line drawings on a 24-unit square, stroked in the card's tone; cardlib.py reads the names from here.
+var GLYPH = {
+  bread: 'M4 14c0-4 3.5-7 8-7s8 3 8 7v4H4zM9 10l-1 3M13 9.5l-1 3.5M17 10.5l-1 2.5',
+  lamp: 'M3 13c3 4 12 4 15 0l3-2h-5c-3-2-9-2-13 2zM10 9.5V8M18 8c1.2-1.4.3-3 0-4 1.3.9 2.2 2.6 0 4z',
+  door: 'M6 21V5a6 6 0 0 1 12 0v16zM3 21h18M15 13h.01',
+  staff: 'M10 21V8a4 4 0 1 1 8 0v1',
+  sunrise: 'M3 18h18M7 18a5 5 0 0 1 10 0M12 5v3M5.6 9.6l2 2M18.4 9.6l-2 2M3 21h18',
+  road: 'M9 21l2-18M15 21l-2-18M12 6v1.5M12 11v2M12 16.5v2.5',
+  vine: 'M12 7V4.5c2 0 3-1 4-2.5M7 5.5c1.3-2 3.3-2 5-.8-1.3 2-3.3 2-5 .8zM9 8.4a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2zM12.2 8.4a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2zM15.4 8.4a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2zM10.6 11.6a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2zM13.8 11.6a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2zM12.2 14.8a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2z',
+  jar: 'M8 3h8M9.5 3v2.5C6.5 7 5.5 9.5 5.5 13c0 4.5 2.5 7 6.5 7s6.5-2.5 6.5-7c0-3.5-1-6-4-7.5V3',
+  hand: 'M7 13V6.5a1.5 1.5 0 0 1 3 0V11M10 11V4.5a1.5 1.5 0 0 1 3 0V11M13 11V5.5a1.5 1.5 0 0 1 3 0V12M16 12V8.5a1.5 1.5 0 0 1 3 0V14c0 4-3 7-7 7-3 0-5-1.5-6-4l-2.2-4a1.5 1.5 0 0 1 2.6-1.4L7 14',
+  fish: 'M3 12c4-5 10-5 14 0-4 5-10 5-14 0zM17 12l4-3.5v7zM7.5 11h.01',
+  waves: 'M2 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0',
+  eye: 'M2 12s4-6.5 10-6.5S22 12 22 12s-4 6.5-10 6.5S2 12 2 12zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z',
+  tomb: 'M2 20h20M4 20v-7a8 8 0 0 1 16 0v7M9 20v-4a3 3 0 0 1 6 0v4M17.5 20a2.5 2.5 0 1 1 3-2.4',
+  heart: 'M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z',
+  crown: 'M4 17L3 8l5 4 4-6 4 6 5-4-1 9zM4 20h16',
+  shield: 'M12 3l7.5 3v6c0 4.6-3.2 7.7-7.5 9.2C7.7 19.7 4.5 16.6 4.5 12V6z',
+  sword: 'M20 3l-.6 4.6L9.6 17.4 6.6 14.4 16.4 4.6zM5 13l6 6M7.8 16.2L4 20',
+  helmet: 'M4 16a8 8 0 0 1 16 0v3h-5v-3.5H9V19H4zM12 8V4.5M9 4.5h6',
+  belt: 'M2 10h20v4H2zM10 8.5h4v7h-4zM12 12h2',
+  breastplate: 'M7 4l5 2 5-2 3 4-2 12H6L4 8zM12 6v14M8 11h8',
+  sandal: 'M6 19c-.5-4 .5-12 5-14 3-1 5 2 5 6l3 5.5c.8 1.6-.2 2.5-1.8 2.5H7.5C6.8 19 6.1 19.5 6 19zM9.5 10.5h6M8.5 14h8',
+  scroll: 'M7 4h10.5A2.5 2.5 0 0 1 20 6.5V18a2 2 0 0 1-2 2H8M7 4a2.5 2.5 0 0 0-2.5 2.5V8H9.5V6.5A2.5 2.5 0 0 0 7 4zM8 20a2 2 0 0 1-2-2v-2h4v2a2 2 0 0 1-2 2zM11 9h6M11 12.5h6',
+  key: 'M8 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7zM11.5 12H21M18 12v3M21 12v2.5',
+  seed: 'M12 21v-7M12 14c-3 0-5-2-5-5 3 0 5 2 5 5zM12 12c0-3 2-5 5-5 0 3-2 5-5 5zM5 21h14',
+  coin: 'M12 4a8 8 0 1 1 0 16 8 8 0 0 1 0-16zM12 7.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z',
+  sheep: 'M5.5 15a3 3 0 0 1 .7-5.6 3 3 0 0 1 5-1.7 3 3 0 0 1 5 1.4 3 3 0 0 1 1.3 5.9zM8 15v4M15 15v4M19 9.5a1.8 1.8 0 1 1 0 3.6',
+  house: 'M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5',
+  tree: 'M12 21v-7M12 15l-3-3M12 16.5l3-3M12 3a6 6 0 0 1 6 6c0 3.3-2.7 5-6 5s-6-1.7-6-5a6 6 0 0 1 6-6zM8 21h8',
+  fruit: 'M12 8.5a6 6 0 1 1-.01 0zM12 8.5V5.5c1-1.2 3-1.2 4 0M12 6c-1-1.5-3-1.5-4-.5',
+  dove: 'M3 12c3 0 5-1.5 6.5-4.5 1 3 3.5 5 7.5 5l4-2-2 4c-3 3.5-9.5 4.2-13.5 2zM14.5 9l1.5-3.5M9 16l-2 3.5',
+  cross: 'M12 3v18M7 8h10',
+  scales: 'M12 4v16M8 20h8M4 7h16M6 7l-3 6.5a3 3 0 0 0 6 0zM18 7l-3 6.5a3 3 0 0 0 6 0z',
+  chain: 'M10 7.5L8.6 6.1a3 3 0 0 0-4.2 0l-.3.3a3 3 0 0 0 0 4.2L6 12.5M14 16.5l1.4 1.4a3 3 0 0 0 4.2 0l.3-.3a3 3 0 0 0 0-4.2L18 11.5M10.5 11l-1.5-2.5M13.5 13l1.5 2.5M8.5 13.5l-2 .5M15.5 10.5l2-.5',
+  family: 'M7.5 4.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM16.5 4.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM12 11a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 20v-3.5a4.5 4.5 0 0 1 9 0M12 20v-3.5a4.5 4.5 0 0 1 9 0',
+  handshake: 'M2 11l4-4 3.5 1.5L13 7l3.5 1L22 11M6 7l-2 8 3 3M18 8l2 7-3 3M8.5 16.5l2 2c.8.8 2 .8 2.8 0l3.7-3.7M9 12.5l3-2.5 4.5 4.5',
+  healing: 'M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM12 8v8M8 12h8',
+  link: 'M9 7.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zM15 7.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z',
+  cloud: 'M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.2 4.4 4.4 0 0 1 17.5 18z',
+  fire: 'M12 21c-4 0-6.5-2.8-6.5-6.3 0-4 4-6 4-10.7 3.2 2 6.3 5 6.3 9.3 1-1 1.2-2.2 1.2-3.3 1.2 1.8 1.5 3.2 1.5 4.7 0 3.5-2.5 6.3-6.5 6.3z',
+  mountain: 'M2 20l7-12 4 6 3-4 6 10zM7.3 11h3.4',
+  tablets: 'M3.5 20V8a4 4 0 0 1 8 0v12zM12.5 20V8a4 4 0 0 1 8 0v12zM6 11h3M6 14h3M6 17h3M15 11h3M15 14h3M15 17h3',
+  pearl: 'M12 6a6 6 0 1 1 0 12 6 6 0 0 1 0-12zM9.5 10a3 3 0 0 1 2.5-1.5',
+  net: 'M4 4h16l-2 16H6zM8.5 4l.8 16M12 4v16M15.5 4l-.8 16M4.6 9h14.8M5.3 14.5h13.4',
+  leaven: 'M3.5 13h17L18 20H6zM6 13c0-4 2.7-6 6-6s6 2 6 6M10 9.5c.5-.8 1.2-1.1 2-1.1',
+  lampstand: 'M12 7v13M8 20h8M4.5 7c0 5 3 6 7.5 6s7.5-1 7.5-6M8 7c0 3 1.7 4 4 4s4-1 4-4M4.5 4.5v.5M8 4.5v.5M12 4.5v.5M16 4.5v.5M19.5 4.5v.5',
+  altar: 'M5 9h14v11H5zM5 9V6.5M19 9V6.5M5 14h14M12 7c-1-1-.4-2.6 0-4 1.2 1.2 1.6 2.8 0 4z',
+  basin: 'M3.5 10h17c0 4-3.4 6.5-8.5 6.5S3.5 14 3.5 10zM12 16.5V20M7.5 20h9',
+  table: 'M3 10h18M5 10v10M19 10v10M6 10V7.5h4V10M14 10V7.5h4V10',
+  incense: 'M7 12h10v8H7zM6 12h12M12 3c-1.8 1.6 1.8 2.6 0 4.5 1.5 1 1 2.2 0 3',
+  veil: 'M3 3.5h18M5 3.5V21M19 3.5V21M5 3.5c3 3 3 14.5 7 17.5M19 3.5c-3 3-3 14.5-7 17.5',
+  ark: 'M4 13h16v7H4zM4 13l2.5-6 5.5 4 5.5-4L20 13M2 16.5h2M20 16.5h2',
+  gate: 'M4 21V9l8-5 8 5v12M8 21v-7a4 4 0 0 1 8 0v7M2 21h20',
+  star: 'M12 3l2.6 5.6 6.1.8-4.5 4.2 1.2 6L12 16.6l-5.4 3 1.2-6-4.5-4.2 6.1-.8z',
+  water: 'M12 3c-4 5-6.5 8-6.5 11.3a6.5 6.5 0 0 0 13 0C18.5 11 16 8 12 3zM9 15a3 3 0 0 0 3 3',
+  salt: 'M8 4h8l1 4H7zM7 8h10v12H7zM10 12h.01M14 12h.01M12 15h.01',
+  wheat: 'M12 21V5M12 9c-2 0-3-1.5-3-3 2 0 3 1.5 3 3zM12 9c2 0 3-1.5 3-3-2 0-3 1.5-3 3zM12 13c-2 0-3-1.5-3-3 2 0 3 1.5 3 3zM12 13c2 0 3-1.5 3-3-2 0-3 1.5-3 3zM12 17c-2 0-3-1.5-3-3 2 0 3 1.5 3 3zM12 17c2 0 3-1.5 3-3-2 0-3 1.5-3 3z',
+  mustard: 'M12 21v-6M12 16l-2.5-2.5M12 17l2.5-2.5M12 3.5c4 0 7 2.6 7 6s-3 5.5-7 5.5-7-2-7-5.5 3-6 7-6zM15 5.5l1.5-1 1.5 1M4 21h16',
+  treasure: 'M3 11h18v9H3zM3 11a9 4.5 0 0 1 18 0M10.5 13h3v3.5h-3z',
+  'lost-coin': 'M10 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10zM10 7.8a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM14 14l6 6',
+  son: 'M8 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM16 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM4.5 20l1.5-8.5 6 3.5 6-3.5 1.5 8.5M9 10.5l3 2 3-2',
+  talent: 'M5 9a7 2.5 0 1 0 14 0 7 2.5 0 1 0-14 0zM5 9v8c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V9M5 13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5',
+  prayer: 'M12 3.5L9 12v5l3 3.5 3-3.5v-5zM12 3.5v17M9 17l-3.5 3M15 17l3.5 3',
+  book: 'M3 5c3-1 6-1 9 1v14c-3-2-6-2-9-1zM21 5c-3-1-6-1-9 1v14c3-2 6-2 9-1z',
+  mouth: 'M4 5h16v11H9.5L4 20z',
+  ear: 'M7.5 9.5a4.5 4.5 0 0 1 9 0c0 3.2-3 4.2-3 7.3a2.7 2.7 0 0 1-5.4 0M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.8-1.5 2.5',
+  feet: 'M8 4a2.5 4 0 1 1-.01 0zM7 13.5h2M16 10a2.5 4 0 1 1-.01 0zM15 19.5h2',
+  body: 'M12 2.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM12 8.5v7M6.5 11h11M12 15.5l-4 6M12 15.5l4 6',
+  dot: 'M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z'
+};
+function _glyph(g) {
+  return '<svg class="bp-dg-card__g" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="' + (GLYPH[g] || GLYPH.dot) + '"/></svg>';
+}
+function _cardsHtml(d, slug) {
+  var n = 0;
+  return (d.groups || []).map(function (g) {
+    return (g.label ? '<h4 class="bp-dg-cards__group">' + _e(g.label) + '</h4>' : '') +
+      (g.sub ? '<p class="bp-dg-cards__sub">' + _e(g.sub) + '</p>' : '') +
+      '<ul class="bp-dg-cards' + (d.cols ? ' is-c' + d.cols : '') + '">' + g.cards.map(function (c) {
+        n++;
+        var cur = c.a && c.a === slug;
+        var title = c.a ? '<a class="wiki-link" href="' + _e(_href(c.a)) + '">' + _e(c.title) + '</a>' : _e(c.title);
+        return '<li class="bp-dg-card is-' + _e(c.tone || 'plain') + (cur ? ' is-current' : '') + '">' +
+          '<div class="bp-dg-card__head">' + _glyph(c.g) + '<div><h5 class="bp-dg-card__title">' + (d.numbered ? '<span class="bp-dg-card__n">' + n + '</span> ' : '') + title + '</h5>' +
+          (c.sub ? '<p class="bp-dg-card__sub">' + _e(c.sub) + '</p>' : '') + '</div></div>' +
+          (c.q ? '<blockquote class="bp-dg-card__q">\u201c' + _e(c.q) + '\u201d ' + (c.ref ? _refSpan(c.ref) : '') + '</blockquote>' : (c.ref ? '<p class="bp-dg-card__ref">' + _refSpan(c.ref) + '</p>' : '')) +
+          ((c.lines || []).length ? '<dl class="bp-dg-card__lines">' + c.lines.map(function (l) {
+            return '<dt>' + _e(l.k) + '</dt><dd>' + _e(l.t) + (l.ref ? ' ' + _refSpan(l.ref) : '') + '</dd>';
+          }).join('') + '</dl>' : '') +
+          (c.note ? '<p class="bp-dg-card__note">' + _e(c.note) + '</p>' : '') + '</li>';
+      }).join('') + '</ul>';
+  }).join('') + (d.legend ? '<p class="bp-diagram__legend">' + Object.keys(d.legend).map(function (k) {
+    return '<span class="bp-diagram__key"><i class="bp-dg-swatch is-card-' + _e(k) + '"></i>' + _e(d.legend[k]) + '</span>';
+  }).join('') + '</p>' : '');
+}
+
 function _figureHtml(d, open, slug) {
   if (d.kind === 'shapes') d = _shapesFor(d, slug);
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -1661,6 +1761,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'acts' ? '<div class="bp-diagram__scroll" tabindex="0">' + _actsRingsSvg(d) + '</div>' +
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
+           : d.kind === 'cards' ? _cardsHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
            : d.kind === 'zoom' ? '<div class="bp-diagram__scroll" tabindex="0">' + _zoomSvg(d) + '</div>' + _zoomList(d)
            : d.kind === 'shapes' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shapesSvg(d, slug) + '</div>' + _shapesList(d, slug)

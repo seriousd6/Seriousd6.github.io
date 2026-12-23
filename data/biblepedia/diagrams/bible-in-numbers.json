@@ -1,0 +1,263 @@
+{
+ "id": "bible-in-numbers",
+ "kind": "cards",
+ "title": "The Bible in numbers",
+ "caption": "Plain counts that readers often ask about: how many books, how many writers, which languages, and how the chapters and verses came to be numbered. The numbers are those of a Protestant Bible, and the first group says where Catholic and Orthodox Bibles differ.",
+ "groups": [
+  {
+   "label": "Books",
+   "cards": [
+    {
+     "g": "book",
+     "title": "66 books",
+     "lines": [
+      {
+       "k": "Old Testament",
+       "t": "39 books"
+      },
+      {
+       "k": "New Testament",
+       "t": "27 books"
+      },
+      {
+       "k": "In a Protestant Bible",
+       "t": "the number most English Bibles have"
+      }
+     ],
+     "a": "bible",
+     "tone": "a"
+    },
+    {
+     "g": "book",
+     "title": "73 books in a Catholic Bible",
+     "lines": [
+      {
+       "k": "Old Testament",
+       "t": "46 books, including books not in the Hebrew Bible (the deuterocanonical books)"
+      },
+      {
+       "k": "New Testament",
+       "t": "27 books, as in every Bible"
+      }
+     ],
+     "a": "deutero-canonical-books",
+     "tone": "b"
+    },
+    {
+     "g": "book",
+     "title": "Orthodox Bibles",
+     "lines": [
+      {
+       "k": "Old Testament",
+       "t": "larger than the Protestant one, and the list differs among the Orthodox churches"
+      },
+      {
+       "k": "New Testament",
+       "t": "27 books"
+      }
+     ],
+     "a": "canon-of-the-old-testament",
+     "tone": "b"
+    }
+   ]
+  },
+  {
+   "label": "Writers and time",
+   "cards": [
+    {
+     "g": "scroll",
+     "title": "About 40 writers",
+     "lines": [
+      {
+       "k": "Why \"about\"",
+       "t": "several books do not name their writer, and scholars count some books as the work of more than one hand"
+      },
+      {
+       "k": "Over",
+       "t": "many centuries: how many, and when each book was written, is argued among scholars"
+      },
+      {
+       "k": "The Bible says",
+       "t": "\"men spoke from God as they were carried along by the Holy Spirit\"",
+       "ref": "2 Peter 1:21"
+      }
+     ],
+     "a": "scripture",
+     "tone": "c"
+    }
+   ]
+  },
+  {
+   "label": "Languages",
+   "sub": "Three",
+   "cards": [
+    {
+     "g": "mouth",
+     "title": "Hebrew",
+     "lines": [
+      {
+       "k": "Where",
+       "t": "most of the Old Testament"
+      }
+     ],
+     "a": "hebrew-language",
+     "tone": "d"
+    },
+    {
+     "g": "mouth",
+     "title": "Aramaic",
+     "lines": [
+      {
+       "k": "Where",
+       "t": "parts of Daniel (from 2:4 to the end of chapter 7) and Ezra (4:8-6:18 and 7:12-26), and one verse in Jeremiah",
+       "ref": "Jeremiah 10:11"
+      },
+      {
+       "k": "Marked in the text",
+       "t": "\"the astrologers answered the king in Aramaic\"",
+       "ref": "Daniel 2:4"
+      },
+      {
+       "k": "In the Gospels",
+       "t": "Jesus' own words \"Talitha koum\"",
+       "ref": "Mark 5:41"
+      }
+     ],
+     "a": "aramaic",
+     "tone": "d"
+    },
+    {
+     "g": "mouth",
+     "title": "Greek",
+     "lines": [
+      {
+       "k": "Where",
+       "t": "all of the New Testament"
+      },
+      {
+       "k": "Also",
+       "t": "the Septuagint, an early Greek translation of the Old Testament, was read in the first century"
+      }
+     ],
+     "a": "septuagint",
+     "tone": "d"
+    }
+   ]
+  },
+  {
+   "label": "Chapters and verses",
+   "sub": "Added long after the books were written",
+   "cards": [
+    {
+     "g": "scroll",
+     "title": "Chapters: about 1227",
+     "lines": [
+      {
+       "k": "By",
+       "t": "Stephen Langton, a teacher in Paris who later became Archbishop of Canterbury"
+      },
+      {
+       "k": "For",
+       "t": "the Latin Bible; the chapter divisions in use today come from his"
+      },
+      {
+       "k": "Count",
+       "t": "1,189 chapters in a Protestant Bible: 929 in the Old Testament, 260 in the New"
+      }
+     ],
+     "a": "chapter",
+     "tone": "e"
+    },
+    {
+     "g": "scroll",
+     "title": "Verses: 1551",
+     "lines": [
+      {
+       "k": "By",
+       "t": "Robert Estienne (Stephanus), a Paris printer, in his Greek New Testament of 1551"
+      },
+      {
+       "k": "Later",
+       "t": "he numbered the whole Latin Bible in 1555; the Geneva Bible of 1560 was the first English Bible to print verse numbers throughout"
+      },
+      {
+       "k": "Count",
+       "t": "about 31,000 verses; the exact number differs a little from one text to another"
+      }
+     ],
+     "tone": "e"
+    },
+    {
+     "g": "scroll",
+     "title": "The longest and the shortest",
+     "lines": [
+      {
+       "k": "Longest chapter",
+       "t": "Psalm 119, with 176 verses: \"Blessed are those whose way is blameless\"",
+       "ref": "Psalm 119:1"
+      },
+      {
+       "k": "Shortest chapter",
+       "t": "Psalm 117, with 2 verses: \"Praise the LORD, all you nations!\"",
+       "ref": "Psalm 117:1"
+      },
+      {
+       "k": "Note",
+       "t": "numbers differ between English and Hebrew texts for some psalms, because of the titles"
+      }
+     ],
+     "a": "psalms",
+     "tone": "e"
+    }
+   ]
+  }
+ ],
+ "legend": {
+  "a": "Protestant Bibles",
+  "b": "Other canons",
+  "c": "Writers",
+  "d": "Languages",
+  "e": "Numbers added later"
+ },
+ "views": [
+  {
+   "title": "Different Old Testaments",
+   "text": "Protestant churches hold the 39 books that Jews hold, counted differently (24 in the Hebrew Bible, see the Law, the Prophets and the Psalms). Catholic and Orthodox churches also hold other books, which Protestants call the Apocrypha and Catholics call deuterocanonical. The churches differ on which books are Scripture; all hold the same 27 books of the New Testament."
+  },
+  {
+   "title": "The numbers are not inspired",
+   "text": "The chapter and verse numbers are a finding tool added by editors. Readers sometimes find that a chapter break falls in the middle of a thought, and the original books had no chapters or verses."
+  }
+ ],
+ "refs": [
+  "Daniel 2:4",
+  "Jeremiah 10:11",
+  "Ezra 4:7",
+  "Mark 5:41",
+  "Psalm 119:1",
+  "Psalm 117:1"
+ ],
+ "links": [
+  {
+   "label": "The Law, the Prophets and the Psalms",
+   "href": "biblepedia/?cat=diagrams#diagram-law-prophets-psalms"
+  }
+ ],
+ "articles": [
+  "bible",
+  "canon",
+  "chapter"
+ ],
+ "first_on": [
+  "chapter"
+ ],
+ "members": [
+  "canon-of-the-old-testament",
+  "deutero-canonical-books",
+  "apocrypha",
+  "aramaic",
+  "septuagint",
+  "vulgate-the",
+  "hebrew-language"
+ ]
+}

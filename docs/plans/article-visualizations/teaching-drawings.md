@@ -161,3 +161,46 @@ Honourable mentions: the Fall-to-Consummation arc (5), miracles table (24), seve
 - John's signs and I AM sayings: [Bible.com plan](https://www.bible.com/reading-plans/4469-the-book-of-john-the-7-signs-and-the-7-i-ams-of-je); [GotQuestions](https://www.gotquestions.org/seven-I-AM-statements.html); [Compelling Truth](https://www.compellingtruth.org/seven-I-AM-statements.html)
 - Larkin: [Wikipedia](https://en.wikipedia.org/wiki/Clarence_Larkin); [Yale MAVCOR](https://mavcor.yale.edu/node/453); [Christian History Institute](https://christianhistoryinstitute.org/magazine/article/enraptured-with-order)
 - Items without a link come from standard teaching tradition and my own knowledge of catechisms and seminary handouts. I did not verify them online, and the verse lists should be checked against the BSB when each diagram is written.
+
+## Framing rules from N - theology (2026-12-22, before building)
+
+The commentary's rules: the historic churches' common ground stated firmly; where they differ, equal columns in each tradition's own
+words, cited to its confessions; no picture ranks one over another.
+
+- **1 Law and Gospel:** label "a Lutheran way of drawing it"; no figure standing for a people or the papacy on the Law side.
+- **6 Five Solas:** a Protestant summary; add the Catholic and Orthodox answer in their own words (Dei Verbum 9-10; Trent session 6), never unlabelled as "the gospel".
+- **7 TULIP / Remonstrance:** equal columns in the documents' words (Dort 1619, Remonstrance 1610); note Catholic and Orthodox hold neither set as such (Trent 6 canons 15-17; Dositheus decree 3).
+- **9 Atonement:** common ground firmly first ("for us and for our salvation", Nicene Creed; 1 Cor 15:3); then equal panels: Catholic satisfaction (CCC 615-616), Protestant penal substitution, Orthodox victory and union; moral influence shown as partial.
+- **10 Justification:** three columns: Protestant (imputed), Catholic (Trent 6 ch. 7, infused), Orthodox (Dositheus decree 13, theosis). Seat Gal 2:16.
+- **11 Faith, works and James:** "faith alone" is Protestant wording (Trent 6 canon 9 rejects it): label it the Reformation catechisms' picture with the Catholic answer beside it, or rework neutrally.
+- **52, 53 Last things, intermediate state:** all historic churches hold the soul lives on (Westminster 32.1; Benedictus Deus; Orthodox teaching). Soul sleep and conditional immortality are marked as held outside the historic churches, not equal options. Purgatory is the Catholic column; Orthodox: prayer for the dead without purgatory. Seat 1 Cor 3:13.
+- **49 Scripture:** Chicago is evangelical; Catholic column Dei Verbum 9-11 (inerrancy for what God willed for our salvation, DV 11). Seat 2 Thess 2:13.
+- **50 Church government:** equal columns; episcopal with apostolic succession in Catholic and Orthodox words (Lumen Gentium 20; CCC 861-862). Seat Eph 4:11.
+- **54 Sacraments:** two (Reformed and most Protestants), seven (Catholic, Trent 7 canon 1), seven mysteries (Orthodox, Dositheus decree 15), Lutheran two or three (absolution, Apology 13).
+- **57 Vine, 60 Sanctification:** "abide" and security belong to the perseverance seat (Gal 5:4); justified-sanctified-glorified is a Protestant order; Catholic teaching does not split justification from sanctification (Trent 6 ch. 7): label it.
+- **65 How we got the Bible:** the deuterocanon as three canons side by side (seat Heb 11:35); no "added books".
+- **64 Reformation timeline:** dated facts only (Constance condemned Hus, 1415); no "forerunners of the truth".
+- **46 Man's nature:** add Catholic teaching, the soul the form of the body (CCC 365); neutral.
+- **33 Gifts:** cessationist and continuationist views; seat 1 Cor 12:1.
+- **General:** no authorship or historicity claims; no line characterising a whole people; groups approving what Scripture calls sin never shown as a Christian option; only ideas from copyrighted tracts; the Romans Road only inside item 8 or with Romans' whole argument. Send batches to N - theology as they ship.
+
+## More (added 2026-12-22, after the survey was built)
+
+David asked for the whole survey and then more. Built from the survey: everything except 19 (Thompson chain: the later editions are
+under copyright and topical-prayer already shows the idea), 20 (the covenant staircase: promise-thread draws it) and 27 (signs and
+sayings paired: in signs-in-john). Still to build from the survey: 11, 37 (Psalm 23), 55-56, 57, 63 (with dispensational and covenant
+theology), 64, 65, 67. New ideas, each a cards drawing unless marked:
+
+| # | Idea | Picture | Seat | Notes |
+|---|---|---|---|---|
+| 68 | Prophet, priest and king | Christ's three offices, each with its Old Testament office and the New Testament verse | Deut 18:15; Heb 4:14; Ps 110 | Widely held (Eusebius, Calvin, Heidelberg Q31, CCC 436, 783) |
+| 69 | Two Adams | Adam and Christ side by side as Paul draws them | Rom 5:12-21; 1 Cor 15:21-22, 45-49 | Agreed picture; how sin passes from Adam is a view note |
+| 70 | Seven sayings from the cross | The seven sayings in the order often taught, with the Gospel for each | Luke 23:34, 43; John 19:26-30; Matt 27:46; Luke 23:46 | The order is a harmony; say so |
+| 71 | Pictures of the Holy Spirit | Dove, fire, wind, water, oil, seal, guarantee, each with its verse | John 3:8; Acts 2:3; Eph 1:13-14 | Little difference |
+| 72 | Pictures of the church | Body, bride, temple, flock, household, branches, people | Eph 2:19-22; 5:25-32; 1 Pet 2:9 | Little difference |
+| 73 | The Great Commission five times | Matthew 28, Mark 16, Luke 24, John 20, Acts 1 | As listed | Mark 16:15 sits in the longer ending; note it plainly |
+| 74 | Wisdom and Folly | Proverbs 9's two women, two houses, two invitations | Prov 9; 1:20-33; 7 | Proverbs' own picture |
+| 75 | Signs of the covenants | Rainbow, circumcision, Sabbath, blood, bread and cup, baptism | Gen 9:13; 17:11; Ex 31:13; Luke 22:20 | Baptism as sign is read differently; link baptism-views |
+| 76 | The "one another" commands | Love, serve, bear burdens, forgive, encourage, each with its verse | John 13:34; Gal 5:13; 6:2; Eph 4:32 | Little difference |
+| 77 | Kinds of psalms | Praise, lament, thanksgiving, royal, wisdom, with examples | Pss 1; 2; 13; 100; 118 | A modern teaching device (Gunkel's types); say so |
+| 78 | Weights and measures ladders (bars, not cards) | Cubit, span, handbreadth, finger; homer, ephah, omer; bath, hin, log | Ex 16:36; Ezek 45:11; Deut 3:11 | Mark what Scripture states against later sources' sizes |
