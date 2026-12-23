@@ -119,7 +119,14 @@ for folder, table, key in (("echoes", EC, "target"), ("parallels", PA, None)):
                         if t: kind(here, parse(t), c)
 
 # Kinds put right by hand after a read (N - theology): (book, ch, v) pairs, either order -> codes, "" to drop the kind.
-FIX = {(("proverbs", 7, 22), ("isaiah", 53, 7)): ""}   # the young man "as an ox to the slaughter" is no type of the Servant
+FIX = {(("proverbs", 7, 22), ("isaiah", 53, 7)): "",   # the young man "as an ox to the slaughter" is no type of the Servant
+       (("judges", 19, 25), ("isaiah", 53, 7)): "",     # no reader sets the concubine's abuse beside the Servant's silence
+       (("isaiah", 11, 4), ("proverbs", 31, 9)): "h",   # "type" keeps its exact sense: these four are shared themes
+       (("isaiah", 35, 5), ("proverbs", 31, 8)): "h",
+       (("exodus", 3, 14), ("genesis", 32, 29)): "h",
+       (("genesis", 24, 15), ("isaiah", 65, 24)): "h",
+       (("genesis", 19, 2), ("judges", 19, 15)): "p",   # Sodom and Gibeah: the text draws the likeness (Hosea 9:9; 10:9)
+       (("genesis", 19, 4), ("judges", 19, 22)): "p"}
 for (x, y), codes in FIX.items():
     for a, b in ((x, y), (y, x)):
         d = kinds[a[0]][a[1]][a[2]]
