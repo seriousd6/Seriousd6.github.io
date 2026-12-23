@@ -1754,10 +1754,7 @@ function _loadReaderXrefs(parsed, container) {
     var bodyHtml = _buildXrefHtml(xdata, parsed);
     if (!bodyHtml) bodyHtml = '<p class="reader-xref-empty">No cross-references for this passage.</p>';
 
-    // The cross-reference explorer draws this chapter's links (B - Visuals, /biblepedia/crossrefs/<book>/).
-    var drawnHtml = '<p class="reader-xref-drawn"><a href="' + escHtml(_resolve('../../biblepedia/crossrefs/' + parsed.bookId + '/') +
-      '?ch=' + parsed.ch + (parsed.v && !parsed.wholeChapter && (!parsed.endV || parsed.endV === parsed.v) ? '&v=' + parsed.v : '')) + '">See these links drawn →</a></p>';
-    container.innerHTML = noteHtml + chipsHtml + '<div class="reader-xref-body">' + bodyHtml + '</div>' + drawnHtml;
+    container.innerHTML = noteHtml + chipsHtml + '<div class="reader-xref-body">' + bodyHtml + '</div>';
     wireRefLinks(container);
 
     // Wire chip clicks to reload refs for the selected passage
@@ -2459,6 +2456,16 @@ function _buildXrefGrid() {
     var hdr = document.createElement('div');
     hdr.className   = 'reader-xref-grid__hdr';
     hdr.textContent = 'Cross References';
+    // The cross-reference explorer draws this chapter's links (B - Visuals, /biblepedia/crossrefs/<book>/).
+    var first = verseData[0];
+    if (first && first.book && first.ch) {
+      var drawn = document.createElement('a');
+      drawn.className = 'reader-xref-drawn';
+      drawn.href = _resolve('../../biblepedia/crossrefs/' + first.book + '/') + '?ch=' + first.ch;
+      drawn.textContent = 'See them drawn →';
+      hdr.appendChild(document.createTextNode(' · '));
+      hdr.appendChild(drawn);
+    }
     grid.appendChild(hdr);
 
     verseData.forEach(function (vd, idx) {
