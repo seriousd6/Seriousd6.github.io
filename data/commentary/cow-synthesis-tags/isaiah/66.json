@@ -1,65 +1,87 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "The heaven is my throne, and the earth is my footstool",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch hear a rebuke of dependence on a building while the heart is untouched; JFB set the verse beside Solomon&rsquo;s and Stephen&rsquo;s words."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears a refutation of trust in outward ceremonies; Gill hears the immensity of God and the humble heart as his temple."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole hear heaven as God&rsquo;s throne and the contrite heart as what he looks to."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley stresses God&rsquo;s keeping things in being and favour to the contrite; Clarke reads &ldquo;mine&rdquo; with the Septuagint."
    }
   ],
   "debates": [
-   "What occasion prompted the saying about the temple",
-   "Whether a word has dropped from the second verse",
-   "What the contrite heart is set against"
+   {
+    "question": "What occasions verse 1?",
+    "sides": [
+     {
+      "position": "A temple to be built by unhumbled exiles",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Uncertain: the strongest statement of a divine truth",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Trust in the temple and outward ceremonies",
+      "holders": [
+       "John Calvin",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott rejects all three historical occasions usually proposed and reads the words as a general truth instead"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Weighs three possible occasions and finds none fully satisfactory."
+   },
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Link the verse with the temple of stone, of the Holy Spirit, and the tabernacle of God with men."
+   }
   ],
   "themes": [
-   "A building measured against the one who fills it",
-   "Reverence for a sanctuary compatible with denying it contains God",
-   "Sacrifice emptied by the offerer&rsquo;s indifference",
-   "The contrite heart named as the true counterpart of holiness"
+   "heaven my throne",
+   "where is the house",
+   "poor and contrite of spirit",
+   "trembleth at my word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -77,62 +99,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "3-4",
   "pericope_label": "He that killeth an ox is as if he slew a man",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB hear formal worship with a heart far from God, and read &ldquo;delusions&rdquo; as the calamities they feared."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears corrupted sacrifices, not their abolition; Gill hears Christ the great sacrifice."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley hears formal worship of the true God as no better than murder; Clarke keeps the literal rendering."
    }
   ],
   "debates": [
-   "Whether the verse compares two acts or identifies them",
-   "Whether the fault is formalism or the continuance of abolished sacrifice",
-   "Whether a word has been lost from the second clause"
+   {
+    "question": "Does verse 3 repeal the sacrifices of the Law?",
+    "sides": [
+     {
+      "position": "No: it censures their corruption, not the sacrifices themselves",
+      "holders": [
+       "John Calvin",
+       "John Wesley",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Sacrifices of that kind have been abolished in the gospel by Christ’s sacrifice",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the sin of verse 3?",
+    "sides": [
+     {
+      "position": "Formal worship of the true God without the heart",
+      "holders": [
+       "John Wesley",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Mingling heathen ceremonies with the Law’s sacrifices",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke holds that most interpreters have lost the sense by departing from the literal rendering, since sacrifice and murder cannot really be of one account with God"
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the common view that the verse abolishes the Law’s sacrifices."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that departing from the literal rendering has lost the sense."
+   }
   ],
   "themes": [
-   "Apostasy possible beneath an unexceptionable ritual",
-   "Sacrifice continued past the time appointed for it",
-   "A choice answered by a corresponding choice",
-   "Delusion granted as the punishment of preferring it"
+   "killeth an ox, as if he slew a man",
+   "an abomination",
+   "chosen their own ways",
+   "I will choose their delusions"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -150,75 +209,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.65
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "5": {
   "voices": [
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "5-6",
   "pericope_label": "Your brethren that hated you said, Let the LORD be glorified",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Barnes hear the faithful remnant mocked and then vindicated, with judgment issuing from the city and temple."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Calvin hears the true worshippers distinguished from boasters and considers Babylon the likely enemy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole hear comfort for those who tremble, and a prophetical ecstasy of judgment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears those cast out for adherence to God&rsquo;s law; Clarke notes a reading."
    }
   ],
   "debates": [
-   "Whether the persecution described belongs to the return from captivity or to the first preaching of the gospel",
-   "Whether the fifth verse says your brethren said or say ye to your brethren",
-   "What the voice from the city announces"
+   {
+    "question": "Who are the enemies in verse 6?",
+    "sides": [
+     {
+      "position": "The hostile nations outside, judged from Jerusalem",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Babylon, or others",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The formalists who gloried in the temple",
+      "holders": [
+       "Matthew Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke prefers a reading attested by the Syriac and one Greek edition that turns the clause from report into command"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that the Syriac and Septuagint read “Say ye to your brethren”."
+   },
+   {
+    "voice": "Albert Barnes",
+    "note": "Notes Rosenmüller’s view that the pious were repelled from worship."
+   }
   ],
   "themes": [
-   "Terror to the wicked distinguished from comfort to the righteous",
-   "Excommunication pronounced in the name of God",
-   "Ruins that keep the holiness conferred on them",
-   "A noise identified only in the third clause"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "ye that tremble at his word",
+   "your brethren that hated you",
+   "a voice of noise from the city"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -236,64 +312,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "7-9",
   "pericope_label": "Before she travailed, she brought forth",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch hear Zion&rsquo;s sudden birth of the new Israel."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears the church&rsquo;s unheard-of restoration by grace; Gill says it is the Lord who brings to birth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole weigh the return from Babylon and the spread of the gospel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears the coming of Christ and the sudden spread of the gospel, with the church bringing forth daily."
    }
   ],
   "debates": [
-   "Whether the man-child is the new Israel or a whole nation of men",
-   "Whether the birth described is the first preaching of the gospel or a later conversion",
-   "Whether the eighth verse opens its second question with a conjunction"
+   {
+    "question": "What is the birth?",
+    "sides": [
+     {
+      "position": "The sudden propagation of the gospel after Christ’s coming",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The restoration of Israel and Zion, after the exile",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "The restoration of the church by God’s grace",
+      "holders": [
+       "John Calvin",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke gives the literal force of the birth term and advises that it be avoided in public prayer and preaching"
+   {
+    "voice": "John Calvin",
+    "note": "Says the church is not restored perfectly in a moment, since the progress is long."
+   },
+   {
+    "voice": "C.I. Scofield",
+    "note": "Refers the passage to the note at Micah 5:1."
+   }
   ],
   "themes": [
-   "Deliverance so sudden it precedes its own labour",
-   "Slow national growth set against supernatural speed",
-   "A work God will not leave unfinished",
-   "Credit for the birth reserved to God rather than the church"
+   "before she travailed",
+   "who hath heard such a thing",
+   "shall I bring to the birth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -311,67 +417,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "10-12",
   "pericope_label": "Rejoice ye with Jerusalem; I will extend peace to her like a river",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch hear Zion&rsquo;s joy shared by the nations, with the glory of the Gentiles flowing in."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear the church&rsquo;s joy and consolation, with Gill&rsquo;s river of peace."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole hears gospel peace, with Jerusalem the mother of us all."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears the gospel as the breast of consolation and a further conversion of Israel to come; Clarke reads the Hebrew."
    }
   ],
   "debates": [
-   "Whether the eleventh verse states a purpose, a consequence or a reason",
-   "Whether a word in the eleventh verse is corrupt",
-   "Which period the promised peace belongs to"
+   {
+    "question": "What is the river of peace?",
+    "sides": [
+     {
+      "position": "Spiritual gospel peace",
+      "holders": [
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The coming glory of Zion, with Gentile wealth",
+      "holders": [
+       "Keil and Delitzsch",
+       "Albert Barnes",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "A further conversion of Israel than yet seen",
+      "holders": [
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke observes that two Jewish commentators effectively concede a corrupt text while denying they are doing so"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says two Hebrew words, “at the breast”, seem to have been omitted from the present text."
+   },
+   {
+    "voice": "John Wesley",
+    "note": "Says the prophecy relates to a further conversion of the Jews than has yet been seen."
+   }
   ],
   "themes": [
-   "Onlookers invited to become nurslings",
-   "The nations friendly to Zion made citizens of her",
-   "Inward and outward blessing promised together",
-   "A textual doubt confessed under cover of a gloss"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "rejoice with Jerusalem",
+   "suck and be satisfied",
+   "peace like a river",
+   "borne upon her sides"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -389,62 +523,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "13-14",
   "pericope_label": "As one whom his mother comforteth, so will I comfort you",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch hear God&rsquo;s tenderness toward a grown son and bones reviving like herbage."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin hears God&rsquo;s inexpressible love and the vigour of faith; Gill says God alone is the efficient cause of comfort."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole says a mother&rsquo;s comfort surpasses a husband&rsquo;s and the church&rsquo;s peace gladdens the God-fearing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears the most tender and compassionate way."
    }
   ],
   "debates": [
-   "Why the word man is used rather than son",
-   "What the bones stand for in the figure",
-   "Whether the comfort described is administered directly or through means"
+   {
+    "question": "Who is the cause of the comfort?",
+    "sides": [
+     {
+      "position": "God alone, ministers and ordinances only means",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Jehovah, with Zion and the nations as shadows of his tenderness",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch defend a word a critic called ill-chosen by taking the people, once thought of as children, as standing before the prophet as a single man"
+   {
+    "voice": "John Calvin",
+    "note": "Says the prophet repeats the theme because he cannot express the warmth of God’s love or satisfy himself in speaking of it."
+   }
   ],
   "themes": [
-   "Human tenderness treated as the shadow of a greater",
-   "A returning exile rather than an infant at the breast",
-   "The body pictured as a tree reviving",
-   "One hand known in mercy and in anger at once"
+   "as one whom his mother comforteth",
+   "ye shall be comforted",
+   "bones shall flourish like an herb"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -462,72 +614,113 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.67
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "15": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "15-17",
   "pericope_label": "The LORD will come with fire, and with his chariots like a whirlwind",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott hear a coming in judgment against idolatry, with the heathen mysteries behind the verse 17 rites."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin hears hypocrites as the enemies and the comfort of believers; Gill hears pretended holiness without inward holiness."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole hears a pleading by words, then by fire, pestilence and blood."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears terrible judgments with fury meaning fervour, and God&rsquo;s regard for seemingly small laws; Clarke follows the Septuagint."
    }
   ],
   "debates": [
-   "Whether God comes in fire or as fire",
-   "What the phrase rendered behind one tree denotes",
-   "Whether the judgment falls on the heathen only or on Israel as well"
+   {
+    "question": "What is the fire of verse 15?",
+    "sides": [
+     {
+      "position": "Terrible judgments",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Storm and lightning",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Material fire or indignation poured out",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are those who sanctify themselves?",
+    "sides": [
+     {
+      "position": "Idolaters mingling heathen rites with Jehovah’s worship, as in Manasseh’s reign",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Hypocrites",
+      "holders": [
+       "John Calvin",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports a proposal to read a feminine form naming a moon-goddess, and calls the arguments for it not improbable"
+   {
+    "voice": "John Wesley",
+    "note": "Says fury properly taken is not in God, so “fury” means fervour."
+   },
+   {
+    "voice": "C.I. Scofield",
+    "note": "Places the passage in the Day of the Lord, with Revelation 19:11-21."
+   }
   ],
   "themes": [
-   "One passage dark on one side and bright on the other",
-   "Fire read as belonging to God before it touches the world",
-   "Weapons of the persecutor turned into instruments of judgment",
-   "A single obscure word carrying a whole account of idolatry"
+   "the Lord will come with fire",
+   "plead with all flesh",
+   "sanctify themselves in gardens",
+   "swine’s flesh and the mouse"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -545,64 +738,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "18": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "18-19",
   "pericope_label": "I will set a sign among them, and send those that escape to the nations",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch supply &ldquo;I know&rdquo; and hear a remnant heralding God&rsquo;s glory to the far nations."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin hears a general confirmation of judgment and a sign alluding to the Exodus; Gill lists the options."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole takes the verse as the conversion of the Gentiles, with Christ or the ministry as sign."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears Christ or the miraculous ministry as the sign, with God&rsquo;s oracles published to the Gentiles; Clarke reads Moschi."
    }
   ],
   "debates": [
-   "What verb is missing at the head of the eighteenth verse",
-   "What the sign set among them is",
-   "Which nations the names in the nineteenth verse denote"
+   {
+    "question": "What is the “sign”?",
+    "sides": [
+     {
+      "position": "Christ, or the ministry of the word with miracles",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "A banner for gathering",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A sign of deliverance for the remnant",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A reference to the Exodus, not the cross or the preaching",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke suspects the phrase who draw the bow is a corrupted national name, the bow having been added to make sense of a misread word"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes “draw the bow” as a corruption of Moschi."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the sign-of-the-cross reading as childish."
+   }
   ],
   "themes": [
-   "A sentence whose main verb has to be supplied",
-   "A remnant preserved in order to be sent",
-   "Heralds despatched to nations that never heard the report",
-   "Judgment made the turning-point of a wider mercy"
+   "I know their works",
+   "all nations and tongues",
+   "a sign among them",
+   "Tarshish, Pul and Lud",
+   "declare my glory"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -620,65 +850,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "20": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "20-22",
   "pericope_label": "They shall bring all your brethren for an offering unto the LORD",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch hear the nations bringing the scattered as an offering and some Gentiles taken into the priestly service."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear gospel ministers as the priests; Gill adds that deacons answer to the Levites."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole hears gospel ministers to teach as priests did."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley hears Gentiles doing the true work of priests and Levites."
    }
   ],
   "debates": [
-   "Whether the priests taken are Gentiles or Israelites of other tribes",
-   "Whether the new heavens are the gospel age or a literal new creation",
-   "What the vehicles named in the twentieth verse were"
+   {
+    "question": "Who are the priests and Levites of verse 21?",
+    "sides": [
+     {
+      "position": "Gospel ministers chosen from among the Gentiles",
+      "holders": [
+       "John Calvin",
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "Gentile converts admitted to the temple’s priestly service",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Spiritual worship open to all believers",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Uncertain: Gentiles or non-priestly Israelites",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott thinks the prophet was keeping the middle wall of partition standing, where Keil and Delitzsch have it coming down at this very point"
+   {
+    "voice": "John Gill",
+    "note": "Says ministers are never called priests in the New Testament, and compares deacons to the Levites."
+   },
+   {
+    "voice": "Albert Barnes",
+    "note": "Says the verse cannot be taken literally, since descent determined priests under the Law."
+   }
   ],
   "themes": [
-   "Returning exiles counted as the offering itself",
-   "A priesthood qualified by character rather than descent",
-   "Continuity kept through a new creation",
-   "Brotherhood defined by faith rather than nation"
+   "brethren as an offering",
+   "priests and Levites",
+   "new heavens and new earth remain",
+   "your seed and your name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -695,67 +961,118 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "23": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "23-24",
   "pericope_label": "From one new moon to another shall all flesh come to worship",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott hears spiritual realities beyond a literal pilgrimage and a final judgment read between the lines; Keil and Delitzsch hear pilgrimage to Jerusalem and corpses outside."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin hears constant spiritual worship and the bad conscience as the worm; Gill hears monthly and Lord&rsquo;s Day worship."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole hears constant gospel worship and eternal torments at the day of judgment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears constant gospel worship in Old Testament terms; Clarke takes up our Lord&rsquo;s use of Gehenna."
    }
   ],
   "debates": [
-   "Whether new moons and sabbaths are literally kept in the promised state",
-   "Whether the last verse describes punishment after death or destruction on earth",
-   "What the going forth of the worshippers means"
+   {
+    "question": "What are the new moons and sabbaths?",
+    "sides": [
+     {
+      "position": "Gospel worship in Old Testament language, constant and spiritual",
+      "holders": [
+       "John Calvin",
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Still celebrated, with all flesh coming to Jerusalem",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A symbol never literally fulfilled",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the worm and the fire?",
+    "sides": [
+     {
+      "position": "Metaphor for the torment of conscience without end",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Eternal torments after judgment, as in Mark 9",
+      "holders": [
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A battlefield on earth, pointing beyond it",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that the closing words, taken strictly, describe an earthly defeat, while conceding that they became the starting-point of a doctrine of the next world"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Say the Sabbath is therefore perpetually obligatory on earth."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Says the passage is not a sufficient ground for proving the abrogation of the Law’s ceremonies."
+   }
   ],
   "themes": [
-   "A book ending with blessing and condemnation together",
-   "Pilgrimage widened from a nation to all flesh",
-   "A valley of past idolatry lending its name to a doctrine",
-   "Suffering pictured by an image the prophet leaves transient"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "from one new moon to another",
+   "all flesh shall come to worship",
+   "their worm shall not die",
+   "an abhorring unto all flesh"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -773,8 +1090,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

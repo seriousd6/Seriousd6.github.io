@@ -1,66 +1,106 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "O that thou wouldest rend the heavens and come down",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and JFB hear a continuation of the prayer and render the fire as kindling brushwood; Keil and Delitzsch repeat the thought of the last verse of chapter 63."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear an appeal to the days of Sinai and the Exodus."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole hear a plea that God come down, with Poole allowing the Messiah&rsquo;s coming as one reading."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley hears a metaphor of breaking down doors, with Sinai in mind; Clarke hears Sinai."
    }
   ],
   "debates": [
-   "What the melting fire of the second verse denotes",
-   "Whether the coming prayed for is the incarnation, the last judgment, or a present deliverance",
-   "Whether the repeated clause in the third verse is accidental or deliberate"
+   {
+    "question": "What is the fire of verse 2?",
+    "sides": [
+     {
+      "position": "A vehement melting fire",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "Fire kindling dry brushwood",
+      "holders": [
+       "Adam Clarke",
+       "Charles Ellicott",
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does “oh that thou wouldest rend the heavens” ask for?",
+    "sides": [
+     {
+      "position": "Vengeance on the enemies of God’s people",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "A fresh display of the Sinai presence",
+      "holders": [
+       "Adam Clarke",
+       "John Calvin",
+       "John Wesley",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke holds the text of the second verse to be much corrupted, since the ancient versions preserve no trace of either interpretation on offer"
+   {
+    "voice": "John Wesley",
+    "note": "Takes the mountains of verse 3 as kings, princes and potentates."
+   },
+   {
+    "voice": "Matthew Poole",
+    "note": "Allows that verse 1 may be the Jews’ wish for the coming of the Messiah."
+   }
   ],
   "themes": [
-   "A prayer continued across a chapter division",
-   "Deliverance asked for openly enough that others must see it",
-   "Sinai remembered as the pattern of what is asked",
-   "Precedent used as the ground of petition"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "rend the heavens",
+   "mountains flow down",
+   "fire kindles brushwood",
+   "terrible things"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -78,64 +118,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "4-5",
   "pericope_label": "Since the beginning of the world men have not heard",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB render &ldquo;a God beside thee&rdquo; and treat Paul&rsquo;s use as an application of the passage&rsquo;s sense."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears believers asking only what God did for the fathers; Gill applies the verse to gospel truths."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears the works of God at all times, with the state of grace and glory; Clarke notes Clement of Rome&rsquo;s quotation."
    }
   ],
   "debates": [
-   "How the apostolic citation relates to the Hebrew text",
-   "Whether the fifth verse continues the retrospect or expresses a wish",
-   "What the final clause of the fifth verse means"
+   {
+    "question": "How does Paul use the verse in 1 Corinthians 2:9?",
+    "sides": [
+     {
+      "position": "As the passage’s sense given by inspired authority, for the gospel",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "As a free application to eternal blessings",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is “a God beside thee”?",
+    "sides": [
+     {
+      "position": "No other god acts for those who wait",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Things or gods, either",
+      "holders": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke pronounces the last clause utterly unintelligible as it stands and reconstructs it by conjecture"
+   {
+    "voice": "Adam Clarke",
+    "note": "Finds the clause “in those is continuance” unintelligible as it stands in the Hebrew."
+   },
+   {
+    "voice": "Albert Barnes",
+    "note": "Says few verses have given more perplexity."
+   }
   ],
   "themes": [
-   "Blessing beyond what any faculty could anticipate",
-   "A God known by what he does for those who wait",
-   "Joy and right action named as one thing",
-   "Confession breaking into the middle of a plea"
+   "since the beginning of the world",
+   "eye hath not seen",
+   "thou meetest him that rejoiceth",
+   "in those is continuance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -153,72 +229,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "6-7",
   "pericope_label": "All our righteousnesses are as filthy rags",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and JFB read the leper and the unclean cloth as ceremonial uncleanness extended to every act; Keil and Delitzsch hear God&rsquo;s giving up to consequences."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Gill hears universal depravity and the church&rsquo;s own works as filthy rags with Christ&rsquo;s imputed righteousness as the robe; Calvin hears the captives&rsquo; confession, not a general statement about merit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry hears persons and performances both defiled, ruinous if trusted in or thought to merit; Poole weighs three readings of the plural."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears one polluted mass in contrast with earlier days; Clarke comments on the Hebrew word."
    }
   ],
   "debates": [
-   "Whether the uncleanness named is leprosy or another ceremonial defilement",
-   "Whether none at all called upon God or comparatively few",
-   "Whether the last clause means consumed us or handed us over"
+   {
+    "question": "What do “our righteousnesses” cover?",
+    "sides": [
+     {
+      "position": "The church’s own best works, imperfect and unable to justify",
+      "holders": [
+       "John Gill",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Every act of the unregenerate, even prayers and praises",
+      "holders": [
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The condition of the captives, not a statement about all human works",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The gross provocations of the people, in the best readings",
+      "holders": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke rebukes preachers for using the phrase filthy rags without knowing what the word denotes"
+   {
+    "voice": "John Calvin",
+    "note": "Says it is at variance with the prophet’s meaning to quote the passage to prove that our works have no merit and are rotten in God’s sight."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Says that if preachers knew the proper meaning of the Hebrew word they would not use it so freely."
+   }
   ],
   "themes": [
-   "Confession as the preparation for deliverance",
-   "No one left fit to intercede",
-   "Sin punished by being handed back to itself",
-   "A remnant praying that the whole nation may be included"
+   "as an unclean thing",
+   "filthy rags",
+   "fade as a leaf",
+   "none calleth upon thy name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -236,65 +341,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "8-9",
   "pericope_label": "Thou art our father; we are the clay, and thou our potter",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Barnes hear the potter&rsquo;s power as the ground of prayer, as in Jeremiah 18, and Barnes the clay as helpless to restore itself."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears adoption as the ground of hope; Gill hears Father by creation and adoption."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Poole plead both creation and adoption."
    }
   ],
   "debates": [
-   "Whether the verse opens with but now or with and thou",
-   "What the image of the potter is meant to establish",
-   "On what ground the appeal for mercy rests"
+   {
+    "question": "In what way is God “our father” here?",
+    "sides": [
+     {
+      "position": "By creation and adoption",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "By adoption, as ground of hope",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "By creation, not by faith",
+      "holders": [
+       "C.I. Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott makes the potter image a ground of prayer rather than of submission, against the sense it usually carries"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the potter here is the ground of prayer, not arbitrary sovereignty."
+   }
   ],
   "themes": [
-   "A relation surviving what has been done to it",
-   "Sovereignty pleaded as a reason for hope",
-   "Wrath deprecated in degree and not in principle",
-   "A claim resting on covenant rather than desert"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "thou art our father",
+   "clay and potter",
+   "be not wroth very sore",
+   "remember not iniquity for ever"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -312,62 +438,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.69
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "10-12",
   "pericope_label": "Thy holy cities are a wilderness; wilt thou refrain thyself?",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
-   },
-   {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and JFB hear Jerusalem&rsquo;s ruin as seen from the exile; JFB see the fall under Nebuchadnezzar prefiguring that under Titus."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Calvin and Gill hear the church recounting her miseries to move God&rsquo;s mercy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives three reasons why the cities are called holy."
    }
   ],
   "debates": [
-   "Why the holy cities are named in the plural",
-   "Whether the pleasant things are parts of the temple or the buildings of the city",
-   "Which temple the house refers to"
+   {
+    "question": "What are the “holy cities”?",
+    "sides": [
+     {
+      "position": "Zion and Jerusalem, the upper and lower city",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "All the cities of the holy land",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill takes the burnt house to be the second temple, where Ellicott sees the destruction of the first foreseen in vision"
+   {
+    "voice": "John Calvin",
+    "note": "Distinguishes the temple as “sanctuary of God” and “sanctuary of the people”, the latter because believers seek their sanctification there."
+   }
   ],
   "themes": [
-   "Holiness extending from the land to its cities",
-   "A ruin presented as a claim on God",
-   "The temple as the climax of the lament",
-   "A prayer ending on an unanswered question"
+   "holy cities a wilderness",
+   "our holy and beautiful house",
+   "wilt thou refrain thyself"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -385,8 +528,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  }

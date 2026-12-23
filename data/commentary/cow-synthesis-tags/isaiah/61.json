@@ -1,64 +1,112 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "1",
   "pericope_label": "The Spirit of the Lord GOD is upon me, because the LORD hath anointed me",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch prove from the Servant passages that the speaker is the Servant of the Lord; Ellicott and JFB take Christ&rsquo;s application as decisive; Barnes allows a subordinate sense of the prophet."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Gill is sure the Messiah speaks, with the Spirit the third Person; Calvin says the gospel is for the afflicted and the minister is heard as sent from heaven."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read prophet, priest and king in the work; Henry sees Christ&rsquo;s satisfaction for the debt of sin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley says it is principally Christ; Clarke sees a primary sense of Isaiah and the jubilee as a type."
    }
   ],
   "debates": [
-   "Who the speaker of the soliloquy is",
-   "Whether the clause means the opening of a prison or the opening of the eyes",
-   "Whether the second divine name belongs to the text"
+   {
+    "question": "Who is the speaker?",
+    "sides": [
+     {
+      "position": "The Servant of the Lord, the Messiah, as Jesus applied it at Nazareth",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Gill",
+       "Henry",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Primarily Isaiah, with Christ as the fuller sense",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The prophet, as the Targum, Aben Ezra and Kimchi hold",
+      "holders": [
+       "Gill (reporting)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are “the meek”?",
+    "sides": [
+     {
+      "position": "The afflicted or poor, as Luke has it",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The humbled in spirit, sensible of sin",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports manuscript support for writing two words as one, giving not merely release from prison but every kind of liberty",
-   "Gill insists that what rested on the speaker was the person of the Spirit and not gifts only"
+   {
+    "voice": "Matthew Poole",
+    "note": "Allows three senses for the poor: the Gentiles, the literally needy, and the poor in spirit."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the verse primarily of Isaiah and the jubilee as a type of salvation."
+   }
   ],
   "themes": [
-   "A soliloquy whose speaker is disputed",
-   "A prophecy with a near sense and a remote one",
-   "The year of jubilee taken as the figure of the work",
-   "Three offices gathered into one commission"
+   "the Spirit of the Lord upon me",
+   "anointed to preach good tidings",
+   "bind up the brokenhearted",
+   "liberty to the captives",
+   "Luke 4 at Nazareth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -76,64 +124,119 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "2": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "2-3",
   "pericope_label": "To proclaim the acceptable year of the LORD, and the day of vengeance of our God",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch set the year of grace against the day of vengeance and read the terebinths as possessors of righteousness; JFB, Barnes and Ellicott read the jubilee and the wordplay; JFB put the day of vengeance at the second coming."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Gill reads the garment of praise as Christ&rsquo;s imputed righteousness; Calvin ascribes deliverance to God&rsquo;s mercy alone and the planting to election and calling."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the vengeance on Satan, sin and death and on those who refuse the offer; Scofield places the day of vengeance at the Messiah&rsquo;s return."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley says the vengeance is on Satan, sin and death, and the trees are engrafted into Christ by faith; Clarke supplies a missing word."
    }
   ],
   "debates": [
-   "Whether the acceptable year is a year at all",
-   "Whether a word has dropped out of the text at the third verse",
-   "What the trees of righteousness are"
+   {
+    "question": "When is the day of vengeance?",
+    "sides": [
+     {
+      "position": "At Christ’s return, after the whole acceptable year of the gospel age",
+      "holders": [
+       "Scofield",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Taken at the cross on sin and Satan, and still to fall on those who refuse the offer",
+      "holders": [
+       "Henry",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A day set against a year, with vengeance on the people’s oppressors",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the “year”?",
+    "sides": [
+     {
+      "position": "Indefinite time, the whole gospel age, not a single year of ministry",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The jubilee, a year of release",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke follows a conjecture that supplies a lost word; Ellicott explains the same gap as the prophet correcting himself while writing"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says a word has been lost at the start of verse 3 and supplies “gladness” by conjecture."
+   },
+   {
+    "voice": "John Gill",
+    "note": "Reads the garment of praise as the robe of Christ’s righteousness imputed to the mourners."
+   }
   ],
   "themes": [
-   "A year of favour set against a single day",
-   "A word for liberty drawn from the flight of a bird",
-   "Mourning garments exchanged for festival ones",
-   "Righteousness figured as a tree that does not fade"
+   "the acceptable year of the Lord",
+   "the day of vengeance",
+   "comfort for all that mourn",
+   "beauty for ashes",
+   "trees of righteousness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -151,77 +254,114 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "4": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "4-7",
   "pericope_label": "They shall build the old wastes, and ye shall be named the Priests of the LORD",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the wastes beyond the exile and the priesthood without a clergy-and-laity separation; Ellicott reads Israel&rsquo;s original ideal fulfilled; JFB read literal Israel in verse 7; Barnes reads signal spiritual prosperity."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Gill reads Gentile pastors and a later call of Israel; Calvin reads the figures as Christ&rsquo;s spiritual kingdom and the double as outweighing every affliction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read Gentile wilderness cultivated and the royal priesthood of believers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley takes the whole body as a royal priesthood; Clarke reads a lost word and a promise of restoring the Jewish people."
    }
   ],
   "debates": [
-   "Who does the rebuilding",
-   "Whether a word has dropped out of the fourth verse",
-   "Who the strangers are",
-   "How badly the seventh verse has been damaged"
+   {
+    "question": "Who are the strangers who feed the flocks?",
+    "sides": [
+     {
+      "position": "Gentile pastors and converts serving the churches",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Foreign servants at Israel’s command, or a figure for signal spiritual prosperity",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the priests of the Lord?",
+    "sides": [
+     {
+      "position": "The whole people, a royal priesthood",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Israel in its original ideal, without clergy and laity",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott parts company with commentators who make the strangers the builders",
-   "Clarke doubts that the desolations of many generations can refer to the exile at all"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says a word has dropped from verse 4 and that the “many generations” point to a later dispersion."
+   },
+   {
+    "voice": "Albert Barnes",
+    "note": "Declines to press either the literal sense or the churches-and-pastors sense of the strangers."
+   }
   ],
   "themes": [
-   "Ruins repaired as the figure of a soul restored",
-   "A whole people raised to a priestly rank",
-   "Rough work assigned to others",
-   "Double given in place of shame"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "build the old wastes",
+   "strangers feed your flocks",
+   "priests of the Lord",
+   "riches of the Gentiles",
+   "double for your shame"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -239,63 +379,119 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "8-9",
   "pericope_label": "For I the LORD love judgment, and their seed shall be known among the Gentiles",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read robbery with violence by the Chaldeans and the work as a reward; Barnes surveys the renderings."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Gill reads sacrifices offered without faith in Christ; Calvin reads hypocrisy and the covenant as the support of perseverance."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says ritual services never atone for the violation of moral precepts; Poole reads sincerity or reward and a renewed covenant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley says the covenant renewed is confirmed with the blood of Christ; Clarke notes a difference of punctuation."
    }
   ],
   "debates": [
-   "Whether the clause condemns robbery brought as an offering or robbery with violence",
-   "Whether the word means their work or their recompense",
-   "Whether the seed is known by increase or by holiness"
+   {
+    "question": "What is “robbery for burnt offering”?",
+    "sides": [
+     {
+      "position": "A gift to God taken by robbery, which sacrifice cannot atone for",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Calvin",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Robbery with violence, the spoil taken from Israel",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is “their work” that God directs in truth?",
+    "sides": [
+     {
+      "position": "The reward of their work or suffering",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Their undertakings, guided by God",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Spiritual service in spirit and truth",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott sets the received rendering aside as not fitting the context and follows the Septuagint and the Targum",
-   "Clarke expects converted Jews to remain visibly distinct long after they are known to be Christians"
+   {
+    "voice": "John Calvin",
+    "note": "Makes the support of perseverance that God, in an everlasting covenant, makes himself our debtor though he owes us nothing."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that the reading turns only on punctuation of the same letters."
+   }
   ],
   "themes": [
-   "A clause whose sense turns on the pointing alone",
-   "Righteousness demanded whole or not at all",
-   "A covenant renewed after it has been broken on one side",
-   "Recognition rather than fame"
+   "I the Lord love judgment",
+   "robbery for burnt offering",
+   "an everlasting covenant",
+   "their seed known among the nations"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -313,72 +509,124 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.69
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "10": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "10-11",
   "pericope_label": "I will greatly rejoice in the LORD, for he hath clothed me with the garments of salvation",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott hear the Servant of the Lord; JFB and Barnes hear Zion giving thanks and the priestly turban; Barnes reads the robe as a mantle."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Gill reads the church&rsquo;s joy in the Word and the robe of Christ&rsquo;s imputed righteousness; Calvin sees salvation and righteousness inseparable and the figure as bride and groom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives three senses of righteousness; Henry takes the righteousness as justification and sanctification together."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley says the church speaks and the garments are salvation and righteousness; Clarke hears the Jews converted and a priestly crown."
    }
   ],
   "debates": [
-   "Who sings the song of the tenth verse",
-   "What the ornament of the bridegroom is",
-   "Whether the second divine name at the last verse belongs to the text"
+   {
+    "question": "Who is the speaker?",
+    "sides": [
+     {
+      "position": "The Servant of the Lord, as in verse 1",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The church, or Zion",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Calvin",
+       "Jamieson, Fausset and Brown",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Both: the prophet for Jerusalem and Christ for the New Testament church",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the robe of righteousness?",
+    "sides": [
+     {
+      "position": "The righteousness of Christ imputed to believers",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Justification and sanctification together",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "Fruits of God’s love, Christ’s imputed righteousness, or imparted graces",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry refuses to choose between the two speakers and takes the one as a type of the other",
-   "Clarke reports a judgement that the divine name is interpolated because it makes the line longer than those around it"
+   {
+    "voice": "John Calvin",
+    "note": "Declines to speculate about Christ’s priesthood in the priestly turban, which he thinks is only the bridegroom’s adornment."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Says “Lord God” in verse 11 has been added to the text."
+   }
   ],
   "themes": [
-   "A song whose singer is disputed",
-   "Salvation and righteousness worn as clothing",
-   "A bridegroom dressed like a priest",
-   "Growth rather than triumph as the figure of the end"
+   "I will greatly rejoice",
+   "garments of salvation",
+   "robe of righteousness",
+   "bridegroom and bride",
+   "righteousness and praise spring forth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -395,8 +643,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  }

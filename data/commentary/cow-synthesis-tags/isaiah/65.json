@@ -1,68 +1,87 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "Found of those who did not seek",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch hear the Hebrew as addressed to Israel in its own day, with Paul&rsquo;s use as application; Barnes and JFB follow Paul."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill follow Paul&rsquo;s use; Calvin says the promise was to all ingrafted by faith."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole follow Paul, with Henry on God finding those who did not seek him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears the gospel invitation to the nations; Clarke vindicates God&rsquo;s dealings."
    }
   ],
   "debates": [
-   "Whether the first verse speaks of the Gentiles or of Israel",
-   "Whether these words answer the prayer of the previous chapter",
-   "How the opening verb should be rendered"
+   {
+    "question": "To whom is verse 1 addressed?",
+    "sides": [
+     {
+      "position": "The Gentiles, as Paul uses it",
+      "holders": [
+       "Matthew Henry",
+       "Matthew Poole",
+       "John Wesley",
+       "Jamieson, Fausset and Brown",
+       "Albert Barnes",
+       "John Calvin",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Israel in Isaiah’s own day, sunk to the level of the heathen",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reads both verses of Israel where Gill, Wesley and Henry follow the apostolic application to the Gentiles"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Take the verb as “I permitted myself to be sought” and the phrase as Israel living like a heathen nation."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Takes the whole of verses 1-2 as addressed to one people."
+   }
   ],
   "themes": [
-   "Grace that precedes seeking",
-   "An apostolic quotation weighed against the Hebrew",
-   "Hands spread out all the day",
-   "A reproach turned back on the reader"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "found of them that sought me not",
+   "behold me, behold me",
+   "hands spread out all the day",
+   "a way that was not good"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -80,62 +99,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "3-5",
   "pericope_label": "Provocation to his face, and a holiness that is apostasy",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB and Keil and Delitzsch read the verses as the idolatry and necromancy of Isaiah&rsquo;s own day, with Ellicott noting Ahaz&rsquo;s time."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear superstition and necromancy, with Calvin on man&rsquo;s own inventions."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole says departing from the Divine rule is the sinfulness of idolatry."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley hears impudence in sacrificing to idols, Clarke the heathen practices."
    }
   ],
   "debates": [
-   "Whether the bricks are altars or the flat roofs of houses",
-   "Whether frequenting graves is mere uncleanness or necromancy",
-   "Whether these practices point to Judah before the exile or to Babylon"
+   {
+    "question": "What is the setting of verses 3-5?",
+    "sides": [
+     {
+      "position": "Judah before the exile, as in the time of Ahaz",
+      "holders": [
+       "Charles Ellicott",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "The practices of the exiles themselves",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the “monuments”?",
+    "sides": [
+     {
+      "position": "Tombs or caves, for necromancy",
+      "holders": [
+       "John Gill",
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Idol temples, for dream-oracles",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott argues from the absence of swine in the cuneiform record against a Babylonian setting"
+   {
+    "voice": "John Calvin",
+    "note": "Calls man’s delight in his own inventions the origin of all superstitions."
+   },
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Say brick altars could take heathen inscriptions that unhewn stone could not."
+   }
   ],
   "themes": [
-   "Sin committed openly",
-   "Sleeping in strange places for an oracle",
-   "Separation claimed on the ground of apostasy",
-   "A punishment already burning"
+   "sacrificeth in gardens",
+   "altars of brick",
+   "graves and monuments",
+   "swine’s flesh",
+   "holier than thou"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -153,63 +219,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "6-7",
   "pericope_label": "Written before me, and measured first into their bosom",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch read the register as God&rsquo;s remembrance and the recompense as full justice on a long-standing sin."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill see the written record as judicial and the fathers&rsquo; sins continued in their children."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Poole say the sins of the parents are made their own by imitation."
    }
   ],
   "debates": [
-   "Whether children are punished for their fathers sins or for their own imitation of them",
-   "How the clause about recompense should be construed"
+   {
+    "question": "Why are the fathers’ iniquities joined with theirs?",
+    "sides": [
+     {
+      "position": "They are made their own by continuing in them",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Consequences of ancestors’ sins pass to posterity",
+      "holders": [
+       "Albert Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch read the word first as preparing the turn to promise, where the others take the verse as pure threatening"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that the Septuagint reads “their” iniquities, and that Asiatics carry things in the bosom of the garment."
+   }
   ],
   "themes": [
-   "A register that forgets nothing",
-   "Long-suffering mistaken for forgetfulness",
-   "Guilt accumulated across generations",
-   "Judgment as the primary duty of a ruler"
+   "it is written before me",
+   "recompense into their bosom",
+   "iniquities of the fathers together",
+   "incense on the mountains"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -227,72 +310,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.63
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "8": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "8-10",
   "pericope_label": "The cluster spared, and the land from Sharon to Achor",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch hear the remnant spared and the land restored after the exile."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear the remnant preserved and the church kept; Gill hears Christ the cluster."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole hear the covenant faithfulness that spares a remnant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears God&rsquo;s answer to the prophet&rsquo;s plea and the return to Zion; Clarke gives Kimchi&rsquo;s cluster."
    }
   ],
   "debates": [
-   "Whether the seed out of Jacob is Christ, the apostles, or the returning remnant",
-   "Whether the phrase is my mountain or my mountains",
-   "Whether the transition from threat to promise is abrupt or prepared"
+   {
+    "question": "Who is the seed from Jacob?",
+    "sides": [
+     {
+      "position": "Christ himself",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The remnant that returns to the land",
+      "holders": [
+       "John Wesley",
+       "Charles Ellicott",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "A small seed that preserves the church",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reads a singular servant referring to the Messiah where the others read the servants collectively"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Record Horsley’s reading “for the sake of my servant, Messiah”."
+   }
   ],
   "themes": [
-   "A remnant according to the election of grace",
-   "The righteous few as a reason for sparing many",
-   "A vintage song turned to prophecy",
-   "Peace measured from coast to wilderness"
+   "new wine in the cluster",
+   "a seed out of Jacob",
+   "Sharon and the valley of Achor"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -310,73 +412,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "11": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "A table set for Gad, and a people numbered to the sword",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read Gad and Meni as gods of fortune and the wordplay as punishment in kind."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says the idols were many and the nature of their guilt the forsaking of the true worship."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears a troop of idols and the choice of sinful ways; Clarke thinks the identity of Gad and Meni uncertain."
    }
   ],
   "debates": [
-   "Whether Gad and Meni are proper names of deities or common nouns",
-   "Whether the idolatry described is Canaanite or Babylonian",
-   "What the two names denote if they are deities"
+   {
+    "question": "Who are Gad and Meni?",
+    "sides": [
+     {
+      "position": "Gods of fortune, planets Jupiter and Venus",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "A troop of many idols, not two planets",
+      "holders": [
+       "John Calvin",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "Uncertain, but false gods",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke declines the identification that Ellicott and Keil and Delitzsch pursue, holding the loss of that knowledge a mercy"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says the learned disquisitions on Gad and Meni are infinite and uncertain."
+   }
   ],
   "themes": [
-   "Idolatry named as forgetting the holy mountain",
-   "A wordplay that turns Number into a sentence",
-   "Judgment neither random nor resistible",
-   "Cost spared for idols and grudged to God"
+   "forsake the Lord",
+   "a table for that troop",
+   "I will number you to the sword",
+   "I called and ye did not answer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -393,65 +508,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "13-16",
   "pericope_label": "Servants fed and adversaries hungry, and a new name",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch hear punishment suited to the sin and a new name; Ellicott hears the Amen."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin hears a separation of hypocrites in the church from true children; Gill hears the songs of electing, redeeming grace."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole hears a distinction between servants and idol-feasters, and the Amen as Christ&rsquo;s Godhead."
    }
   ],
   "debates": [
-   "Whether the penalties are chosen to answer the particular sin",
-   "What it means for a name to be left as a curse",
-   "What the title God of the Amen implies"
+   {
+    "question": "What is the “God of truth”?",
+    "sides": [
+     {
+      "position": "The God of the Amen, whose name Messiah bears",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The true God as opposed to idols, worshipped in all places",
+      "holders": [
+       "John Calvin",
+       "Albert Barnes",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott grounds the new name in the faithfulness of God rather than in the disgrace of the old one alone"
+   {
+    "voice": "John Calvin",
+    "note": "Says nothing is harder than to convince hypocrites, puffed up with pride."
+   }
   ],
   "themes": [
-   "Punishment shaped to the offence",
-   "A parable of the prudent and the foolish servants",
-   "A name that becomes a byword",
-   "Truth kept as the ground of blessing"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "my servants shall eat",
+   "leave your name for a curse",
+   "another name",
+   "the God of the Amen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -469,70 +601,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.56
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "17": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "17-19",
   "pericope_label": "New heavens, a new earth, and a city created a rejoicing",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Barnes hear a transformed Jerusalem and a state of glory, with the New Testament carrying it to the Jerusalem above."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears metaphors of the church&rsquo;s renewal; Gill hears three stages ending in literal new heavens and earth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says in part fulfilled after the captivity and fully in the gospel church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Poole hear a new church and worship until the new heavens appear; Clarke lists readings."
    }
   ],
   "debates": [
-   "Whether the new creation is physical, ecclesiastical, or eschatological",
-   "Whether the promise belongs to the earthly city or the city above",
-   "Whether the silencing of weeping is fulfilled in this life or the next"
+   {
+    "question": "What is the new creation?",
+    "sides": [
+     {
+      "position": "Metaphor for the church’s renewal",
+      "holders": [
+       "John Calvin",
+       "Matthew Henry",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "A new gospel order, then the final new heavens and earth",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The final new heavens and earth, distinct from the kingdom age",
+      "holders": [
+       "C.I. Scofield"
+      ]
+     },
+     {
+      "position": "The renovated earth inherited by Messiah and his saints",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke surveys four readings of the new creation and settles on none of the literal ones"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Distinguishes verse 17 (the eternal state) from verses 18-25 (the kingdom age)."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Lists literal, millennial, religious and post-fire readings."
+   }
   ],
   "themes": [
-   "A promise that rises above the one before it",
-   "Former joys swallowed up as well as former griefs",
-   "God rejoicing in the joy he gives",
-   "Weeping silenced because death is"
+   "new heavens and a new earth",
+   "former shall not be remembered",
+   "I create Jerusalem a rejoicing",
+   "weeping no more"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -550,67 +717,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "20": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "20-22",
   "pericope_label": "Days like the days of a tree",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB hear the longevity of the patriarchal age restored; Keil and Delitzsch hear a new measure of life."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears the church&rsquo;s long and vigorous life under Christ; Gill hears all the Lord&rsquo;s people, Gentiles too."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Poole say the promise is for the godly; the wicked die accursed."
    }
   ],
   "debates": [
-   "Whether the promise is deathless life or restored longevity",
-   "Whether sin still exists in the restored city",
-   "What span the days of a tree are meant to convey"
+   {
+    "question": "What is the longevity of verse 20?",
+    "sides": [
+     {
+      "position": "Patriarchal length of days restored",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The Gospel’s maturity compared with the Law’s schooling, or eternal life",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "A latter-day blessing for the church",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott insists the promise is of individual and not national life"
+   {
+    "voice": "John Calvin",
+    "note": "Calls the reading of “the days of a tree” as eternal life forged ingenuity, far from the prophet’s meaning."
+   }
   ],
   "themes": [
-   "Long life rather than no death",
-   "A curse of the law reversed",
-   "Enjoying what one has built",
-   "Sin present under altered conditions"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "no more an infant of days",
+   "the child shall die a hundred years old",
+   "build and inhabit",
+   "days of a tree"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -628,64 +812,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.47
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "23": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "23-25",
   "pericope_label": "Prayer answered before it is spoken, and the wolf fed with the lamb",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch hear a restored family, immediate answer to prayer, and the peace of Isaiah 11."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears the blessings of Christ&rsquo;s kingdom, with Adam and Christ compared; Gill reads the animals spiritually."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Poole read the peace as the end of persecution; Clarke says salvation is for men only."
    }
   ],
   "debates": [
-   "Where the phrase my chosen belongs in the verse division",
-   "Whether the peace among animals is literal or figurative",
-   "Whether the repetition of an earlier passage argues for one author"
+   {
+    "question": "What is the peace of verse 25?",
+    "sides": [
+     {
+      "position": "Literal peace in nature, discords ended",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The taming of the church’s enemies, spiritually",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Wesley read the beasts as men where Ellicott takes the discords of nature literally"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says the salvation Jesus procures is for men only, not fallen spirits."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Sees an implied comparison between Adam and Christ."
+   }
   ],
   "themes": [
-   "Labour that is not lost",
-   "Prayer anticipated by its answer",
-   "Paradise restored",
-   "A promise bounded to men"
+   "not labour in vain",
+   "before they call I will answer",
+   "the wolf and the lamb",
+   "dust the serpent’s meat"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -703,8 +908,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

@@ -1,65 +1,97 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "Who is this that cometh from Edom",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Barnes hear a conquering warrior judging Edom; Barnes allows the Messiah as conqueror."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears Yahweh avenging his people and rejects the passion reading; Gill hears the Messiah in his vengeance."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads two layers, Edom&rsquo;s defeat and Christ&rsquo;s victory over spiritual enemies; Poole reads Edom as all the enemies."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley hears Christ promising and executing justice; Clarke rejects the Maccabean reading."
    }
   ],
   "debates": [
-   "Who the conqueror coming from Edom is",
-   "Whether the passage was fulfilled in the wars of Judas Maccabaeus",
-   "Whether Edom is a literal enemy or a representative one"
+   {
+    "question": "Who is the figure from Bozrah?",
+    "sides": [
+     {
+      "position": "The Messiah, as conqueror",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "John Gill",
+       "John Wesley",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "Yahweh avenging his people, not the passion of Christ",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Both Edom’s defeat and Christ’s victory",
+      "holders": [
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Not Judas Maccabeus",
+      "holders": [
+       "Albert Barnes",
+       "Adam Clarke",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke rules out the Maccabean reading on geographical grounds that the other voices do not raise"
+   {
+    "voice": "John Calvin",
+    "note": "Says the Christian reading of the red garments as Christ’s own blood on the cross is a distortion of the text."
+   },
+   {
+    "voice": "Albert Barnes",
+    "note": "Says the New Testament never applies the passage to Christ’s passion, and that the warrior is stained with foes’ blood."
+   }
   ],
   "themes": [
-   "A separate oracle standing on its own",
-   "Names that carry their own imagery",
-   "Majesty employed in servile work",
-   "Blood that is not the conquerors own"
+   "from Edom and Bozrah",
+   "red garments",
+   "mighty to save",
+   "the winepress"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -77,64 +109,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "3-4",
   "pericope_label": "Trodden alone, and the year of redemption",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and JFB read the verbs as past, a battle won single-handed, with vengeance as the motive."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears God punishing Edom without human aid; Gill sees Christ executing wrath on his enemies."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke gives &ldquo;none with me&rdquo; a second sense, that the atonement is Christ&rsquo;s alone; Wesley and Poole read it as a metaphor of destruction."
    }
   ],
   "debates": [
-   "Whether the winepress is the wrath Christ bore or the wrath he executes",
-   "Whether the verbs are past or future",
-   "Whether the year is of the redeemed or of redemption"
+   {
+    "question": "Is the winepress Christ’s passion?",
+    "sides": [
+     {
+      "position": "No: it is vengeance on enemies, executed alone",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown",
+       "John Gill",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Also, in a good sense, the Messiah’s sole work of atonement",
+      "holders": [
+       "Adam Clarke",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott and Keil and Delitzsch put the whole slaughter in the past where the received rendering leaves it future"
+   {
+    "voice": "Albert Barnes",
+    "note": "Notes that the word usually rendered “blood” more commonly means splendour or glory."
+   },
+   {
+    "voice": "C.I. Scofield",
+    "note": "Refers the passage to Armageddon and the day of the Lord."
+   }
   ],
   "themes": [
-   "Alone, without servants or allies",
-   "A symbol read in two directions",
-   "A date fixed in the heart",
-   "Textual traces of an irregular verb"
+   "trodden the winepress alone",
+   "day of vengeance",
+   "year of my redeemed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -152,65 +205,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "5": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "5-6",
   "pericope_label": "No helper, and the cup of fury",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB hold the verses to a victor&rsquo;s task with isolation as the theme; Ellicott treats the passion as an application, not the sense."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin teaches trust in God&rsquo;s arm alone; Gill sees the first and latter salvation both as God&rsquo;s sole work."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Poole say God looked to see what men would do for his people."
    }
   ],
   "debates": [
-   "Whether the text reads my fury or my righteousness",
-   "Whether the passage may be applied to the passion of Christ",
-   "Whether the imagery remains that of battle or shifts to the cup"
+   {
+    "question": "Is verse 5 about Christ’s atonement?",
+    "sides": [
+     {
+      "position": "Directly of God’s vengeance, but true also of Christ’s atoning work alone",
+      "holders": [
+       "Albert Barnes",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Of vengeance only; the passion is an application",
+      "holders": [
+       "Charles Ellicott",
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott allows the passion reading only as a remote analogy and denies it is the sense of the passage"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes a manuscript reading “my righteousness” in place of “my fury”."
+   }
   ],
   "themes": [
-   "Deliverance shown to be Gods alone",
-   "Help looked for to test men, not from need",
-   "A liturgical application examined",
-   "Strength brought down to the dust"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "none to help",
+   "mine own arm brought salvation",
+   "the cup of fury"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -228,70 +293,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.75
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "7": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "7-8",
   "pericope_label": "The lovingkindnesses recounted, and a people expected to be true",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB hear the prophet leading a psalm of praise, with &ldquo;he said&rdquo; as the thought of God in choosing Israel."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear the election and covenant of the people as the ground of the blessings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sees God&rsquo;s kindness shown supremely in sending his Son; Poole holds the covenant for the unworthy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley says the Saviour was Christ himself; Clarke follows the Septuagint."
    }
   ],
   "debates": [
-   "Whether the section is a psalm, a prayer, or a formulary of humiliation",
-   "Who the Saviour of the eighth verse is",
-   "What the expectation that they would not lie implies about the covenant"
+   {
+    "question": "Who is the Saviour of verse 8?",
+    "sides": [
+     {
+      "position": "Christ himself",
+      "holders": [
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "God, as Israel’s covenant Lord",
+      "holders": [
+       "John Calvin",
+       "John Gill",
+       "Albert Barnes",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley identifies the Saviour as Christ against the historical deliverers others might name"
+   {
+    "voice": "John Calvin",
+    "note": "Hears in verse 8 the election of the people, who disappointed God’s expectation, a manner of speaking he says Scripture uses to show their ingratitude."
+   }
   ],
   "themes": [
-   "Praise before petition",
-   "Goodness from God and goodness in God",
-   "Mercies of others counted as ones own",
-   "A covenant resting on an expectation"
+   "lovingkindnesses of the Lord",
+   "my people, children that will not lie",
+   "a psalm of thanksgiving"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -309,65 +389,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "9": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "9-10",
   "pericope_label": "The angel of his presence, and the Spirit that was vexed",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch discuss the textual reading and the Angel of the Presence; Barnes hears God&rsquo;s sympathy."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin sees God&rsquo;s accommodation to our manner in speaking of his affliction; Gill sees sympathy, not suffering, in God."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley says the angel is Christ and God carried them in his providence."
    }
   ],
   "debates": [
-   "Whether the text reads he was afflicted or there was no affliction",
-   "Who the angel of his presence is",
-   "Whether the verse distinguishes three persons"
+   {
+    "question": "Who is the angel of his presence?",
+    "sides": [
+     {
+      "position": "The Lord Jesus Christ",
+      "holders": [
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "A foreshadowing of the Trinity, with the Holy Spirit",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is it “he was afflicted” or “no affliction”?",
+    "sides": [
+     {
+      "position": "He was afflicted: God’s sympathy",
+      "holders": [
+       "John Calvin",
+       "John Gill",
+       "Albert Barnes",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "No affliction: the reading of the written text",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley identifies the angel with Christ where Ellicott leaves him an angel of mediation"
+   {
+    "voice": "John Gill",
+    "note": "Says God is impassible, so being afflicted is said after the manner of men."
+   }
   ],
   "themes": [
-   "Sympathy ascribed to God after the manner of men",
-   "Affliction neither by chance nor in wrath",
-   "A Spirit who can be grieved",
-   "Love compelled to show itself as wrath"
+   "in all their affliction he was afflicted",
+   "angel of his presence",
+   "vexed his Holy Spirit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -384,67 +498,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.65
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "11": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "11-14",
   "pericope_label": "The days of old remembered, and the sea led through",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott hear Israel itself remembering and repenting; JFB and Barnes hear a plea based on God&rsquo;s covenant."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin hears chastisement waking the people to remember; Gill hears the Lord remembering his covenant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Poole allow the people or God as the one remembering, and read the sea as a smooth plain by God&rsquo;s wind."
    }
   ],
   "debates": [
-   "Whether God or the people are the ones who remember",
-   "Whether the shepherd is Moses alone or the leaders together",
-   "In whom the holy Spirit was put"
+   {
+    "question": "Who remembered the days of old?",
+    "sides": [
+     {
+      "position": "The people, recalling the days of Moses",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "God, recollecting his covenant",
+      "holders": [
+       "John Gill",
+       "Jamieson, Fausset and Brown",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "Either, or God addressing himself",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill makes God the subject of the remembering where Ellicott and Keil and Delitzsch make it Israel"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads “Moses his servant” and “conducted them” from the Septuagint and Syriac."
+   }
   ],
   "themes": [
-   "Memory as an act of repentance",
-   "Agency placed behind the visible leader",
-   "A sea crossed as easily as a plain",
-   "Description turning into address"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "remembered the days of old",
+   "right hand of Moses",
+   "through the deep",
+   "as a horse in the wilderness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -462,72 +597,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "15": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "15-16",
   "pericope_label": "Look down from heaven, for thou art our father",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch hear Israel looking back to the redemption from Egypt; Ellicott anticipates the New Testament Fatherhood."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin teaches freedom in prayer; Gill and JFB hear a special, electing adoption."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Henry hears an affectionate, pleading prayer for the captivity."
    }
   ],
   "debates": [
-   "Whether the request is for notice or for a special regard",
-   "Whether the mention of Abraham is denial of his help or of his knowledge",
-   "How far the fatherhood claimed here reaches"
+   {
+    "question": "In what sense is God “our Father”?",
+    "sides": [
+     {
+      "position": "By special adoption, beyond creation or national descent",
+      "holders": [
+       "John Gill",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "A national Fatherhood, short of the New Testament sonship",
+      "holders": [
+       "Keil and Delitzsch",
+       "C.I. Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott finds a remonstrance in the address to heaven where Henry finds an encouragement"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Says the Old Testament shows no trace of personal sonship, citing Galatians 4:1-7."
+   }
   ],
   "themes": [
-   "Words given to a people for their time of need",
-   "Holiness and glory as one habitation",
-   "Ancestry set aside for adoption",
-   "A Father who is also Redeemer"
+   "look down from heaven",
+   "where is thy zeal",
+   "thou art our Father",
+   "our Redeemer from everlasting"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -545,64 +690,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "17": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "17-19",
   "pericope_label": "Hardened from thy fear, and sunk to the level of the heathen",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch hear judicial withdrawal of grace; Ellicott hears a plea in the promise and the election of grace."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear the godly confessing, not blaming God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read &ldquo;made us to err&rdquo; as &ldquo;suffered us to err&rdquo;."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says God withdraws his Spirit without forcing sin."
    }
   ],
   "debates": [
-   "Whether God makes men err or permits them to err",
-   "Who possessed the sanctuary for a little while",
-   "Whether the last verse claims covenant standing or laments its loss"
+   {
+    "question": "What does “made us to err” mean?",
+    "sides": [
+     {
+      "position": "Suffered or permitted us to err",
+      "holders": [
+       "Adam Clarke",
+       "John Wesley",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A judicial giving over, as Scripture commonly speaks",
+      "holders": [
+       "John Calvin",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott removes the supplied word thine and reverses the plea that Gill and Wesley build on it"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads verse 19 as Israel sunk to the level of those God never ruled, against the added “Thine”."
+   }
   ],
   "themes": [
-   "Confession that does not shift the blame",
-   "Hardening described as judicial withdrawal",
-   "A promise of for ever measured against centuries",
-   "A people indistinguishable from those who never knew God"
+   "why hast thou made us to err",
+   "hardened our heart",
+   "for thy servants’ sake",
+   "a little while"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -620,8 +787,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  }
