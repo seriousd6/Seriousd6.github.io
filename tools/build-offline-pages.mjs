@@ -21,6 +21,12 @@ const rules = man.groups.flatMap((g) => (g.pages || []).map((p) => [p, g.id])).s
 const out = Object.fromEntries(man.groups.map((g) => [g.id, { pages: [], bytes: 0 }]));
 if (!out.site) out.site = { pages: [], bytes: 0 };
 
+// Which category holds each chapter set's whole files, e.g. data/echoes/ → its id.
+import { CHAPTER_SETS } from './build-chapter-split.mjs';
+const chGroup = Object.fromEntries(Object.entries(CHAPTER_SETS).map(([set, dir]) => {
+  const g = man.groups.find((g) => (g.files || []).some((f) => f.startsWith(dir + '/') && !f.slice(dir.length + 1).includes('/')));
+  return [set, g ? g.id : (out.site ? 'site' : null)];
+}));
 const add = (id, url, file) => { out[id].pages.push(url); out[id].bytes += fs.statSync(file).size; };
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
   const p = path.join(dir, e.name);
@@ -35,7 +41,10 @@ for (const file of walk(DIST)) {
   // Biblepedia's small files: an article's data for a move to it inside the page, the descriptions and other titles by first letters.
   if (out.biblepedia && (/^biblepedia\/[^/]+\/data\.json$/.test(rel) || rel.startsWith('assets/bp-brief/') || rel.startsWith('assets/bp-find/'))) { add('biblepedia', rel, file); continue; }
   // Strong's dictionary in pieces (tools/build-strongs-split.mjs): with the whole files, in "Original languages".
-  if (out.interlinear && rel.startsWith('assets/strongs/')) { add('interlinear', rel, file); continue; }
+  if (out.interlinear && (rel.startsWith('assets/strongs/') || rel.startsWith('assets/ol/'))) { add('interlinear', rel, file); continue; }
+  // The same data a chapter at a time (tools/build-chapter-split.mjs): with the category of its whole files.
+  const chSet = /^assets\/ch\/([^/]+)\//.exec(rel);
+  if (chSet) { const id = chGroup[chSet[1]]; if (id) add(id, rel, file); continue; }
   if (rel.startsWith('assets/search-index/') || /^assets\/[^/]+\.json$/.test(rel)) { if (rel !== 'assets/offline-pages.json') add('site', rel, file); continue; }
   if (!rel.endsWith('.html')) continue;
   const url = rel === 'index.html' ? '' : rel.replace(/(^|\/)index\.html$/, '$1');
@@ -45,6 +54,13 @@ for (const file of walk(DIST)) {
 }
 for (const g of Object.values(out)) g.pages.sort();
 fs.writeFileSync(path.join(DIST, 'assets/offline-pages.json'), JSON.stringify({ groups: out }));
+// What the Settings page shows before anything is downloaded: each category's size and counts (2 KB), so it
+// need not load the lists of files and pages (data/offline-manifest.json and the file above, 337 KB
+// compressed) until a category is downloaded or removed. count and bytes are what settings.js stamps.
+fs.writeFileSync(path.join(DIST, 'assets/offline-summary.json'), JSON.stringify({ groups: man.groups.map((g) => {
+  const p = out[g.id] || { pages: [], bytes: 0 }, files = (g.files || []).length;
+  return { id: g.id, label: g.label, desc: g.desc, files, pages: p.pages.length, count: files + p.pages.length, bytes: (g.bytes || 0) + p.bytes };
+}) }));
 const n = Object.values(out).reduce((s, g) => s + g.pages.length, 0);
 console.log(`[offline-pages] ${n} pages and search files in ${Object.keys(out).length} categories, ` +
   Object.entries(out).filter(([, g]) => g.pages.length).map(([id, g]) => `${id} ${g.pages.length}`).join(', '));

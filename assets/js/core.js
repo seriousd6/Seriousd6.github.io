@@ -1682,6 +1682,59 @@ export function loadInterlinear(bookId) {
     .catch(function () { interlinearCache[bookId] = null; return null; }));
 }
 
+// ── A chapter at a time ───────────────────────────────────────────────────
+// loadChapters(set, bookId, chapters): the interlinear, its alignment, echoes or cross-references of
+// these chapters only, from assets/ch/<set>/<book>/<ch>.json (tools/build-chapter-split.mjs), given back
+// as the book object holding at least them ({ "3": {...} }), or null when the book has none, as the
+// whole-book loaders do. The whole book if it is already here; the whole file if a piece cannot be had.
+// John 3 for Passage Study: 20 KB, where the three whole files were 452 KB.
+var _CH_ROOT = _resolve('../ch/');
+var _chIndex = Object.create(null);    // set → promise of { book: [chapters] }
+var _chParts = Object.create(null);    // set + '/' + book → { ch: data } read so far
+var _chPieces = Object.create(null);   // piece URL → promise
+function _chWhole(set) {
+  return set === 'interlinear' ? [interlinearCache, loadInterlinear] : set === 'echoes' ? [echoesCache, loadEchoes]
+    : set === 'crossrefs' ? [crossRefCache, loadCrossRefs] : [_alignCache, loadAlign];
+}
+export function loadChapters(set, bookId, chapters) {
+  var whole = _chWhole(set), have = whole[0][bookId];
+  if (have !== undefined) return Promise.resolve(have);   // the whole book, or its promise: no need of pieces
+  if (!_chIndex[set]) {
+    _chIndex[set] = fetch(_CH_ROOT + set + '/chapters.json')
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .catch(function (err) { delete _chIndex[set]; throw err; });
+  }
+  return _chIndex[set].then(function (index) {
+    var chs = index[bookId];
+    if (!chs) return null;
+    var key = set + '/' + bookId, part = _chParts[key] || (_chParts[key] = {});
+    var need = (chapters || []).map(function (c) { return parseInt(c, 10); })
+      .filter(function (c, i, all) { return chs.indexOf(c) !== -1 && !(String(c) in part) && all.indexOf(c) === i; });
+    return Promise.all(need.map(function (c) {
+      var url = _CH_ROOT + set + '/' + encodeURIComponent(bookId) + '/' + c + '.json';
+      if (!_chPieces[url]) {
+        _chPieces[url] = fetch(url)
+          .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+          .then(function (d) { part[String(c)] = d; })
+          .catch(function (err) { delete _chPieces[url]; throw err; });
+      }
+      return _chPieces[url];
+    })).then(function () { return part; });
+  }).catch(function () { return whole[1](bookId); });
+}
+// The chapters from..to.
+export function chapterRange(from, to) {
+  var out = [];
+  for (var c = from; c <= (to || from); c++) out.push(c);
+  return out;
+}
+// The chapters from..to and the one either side (a verse bar steps across a chapter's end).
+export function chaptersAround(from, to) {
+  var out = [];
+  for (var c = Math.max(1, from - 1); c <= (to || from) + 1; c++) out.push(c);
+  return out;
+}
+
 // loadAlign: where each interlinear word stands in each version's verse text.
 // { ch: { v: { BSB: [[start, length] | null, …], …, K: [KJV phrase | 0, …] } } }, one entry per word of
 // loadInterlinear's verse. Built by scripts/build-interlinear.py; null when the book has no file.

@@ -8,12 +8,12 @@
  */
 'use strict';
 
-import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadStrongs, loadStrongsBook, loadStrongsCodes, loadBook, ORIGINAL, englishVersion, setVersion, loadCommentary, decorateCatena, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
+import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadChapters, chapterRange, chaptersAround, loadStrongs, loadStrongsBook, loadStrongsCodes, loadBook, ORIGINAL, englishVersion, setVersion, loadCommentary, decorateCatena, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
 import {
   _authorFreqCache, _cognatesFamilies, _cognatesIndex, _culturalCache, _debatesByCode, _idiomsData, _idiomsIndex,
   _literaryCache, _otInNtCache, _particlesCache, _semanticCache, _stContextCache, _synthesisCache,
   _loadParticles, _loadLiterary, _loadDebates, _loadCultural, _loadIdioms, _loadCognates, _loadOTinNT,
-  _loadAuthorFreq, _loadSemanticFields, _loadSTContext, _loadSynthesis } from './ol-data.js';
+  _loadAuthorFreq, _loadSemanticFields, _loadSTContext, _loadSynthesis, _loadWordData } from './ol-data.js';
 import { emitDeskWord } from './desk-frame.js';
 import { wireRefLinks } from './wire.js';
 import { loadParsing, explainParsing } from './parsing.js';
@@ -830,12 +830,11 @@ async function _studyPassage(refStr) {
 
   try {
     const lang = NT_BOOKS.has(parsed.bookId) ? 'greek' : 'hebrew';
-    // The tiles, their banner and the default tab need only these; the word panel's own data
-    // (cognates, quotations, author counts, related words, context: about 300 KB) loads once the
-    // tiles are drawn. The word panel and the Intertextual tab wait for theirs, so a quick tap
-    // still sees everything. Before, the tiles waited for all thirteen files (LCP about 4 s).
+    // The tiles, their banner and the default tab need only these. The word panel loads its own
+    // word's data when a word is opened (_loadWordData: a few KB) and the Intertextual tab its
+    // quotations when chosen. Before, the page loaded all thirteen files first (LCP about 4 s).
     const [interData, strongsDict, particles, bibleBook, , , , , parsing] = await Promise.all([
-      loadInterlinear(parsed.bookId),
+      loadChapters('interlinear', parsed.bookId, chaptersAround(parsed.ch, parsed.endCh)),
       loadStrongsBook(lang, parsed.bookId),
       _loadParticles(lang),
       loadBook(englishVersion(), parsed.bookId).catch(function() { return null; }),
@@ -848,10 +847,7 @@ async function _studyPassage(refStr) {
     _interData = interData;
     _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook, parsing);
     _showPassageExtras();
-    setTimeout(function () {
-      [_loadCognates(lang), _loadOTinNT(), _loadSTContext(), _loadAuthorFreq(lang), _loadSemanticFields(lang)]
-        .forEach(function (p) { Promise.resolve(p).catch(function () {}); });
-    }, 0);
+
   } catch (err) {
     if (tilesEl) tilesEl.innerHTML = '<span class="sw-ptile-loading">Could not load interlinear data.</span>';
     _showPassageExtras();
@@ -1969,7 +1965,7 @@ function _exportStudySheet(parsed, noteKey) {
 // CHANGE? If loadCrossRefs data shape changes from {ch:{v:[[ref,votes],...]}} update accessors.
 // VERIFY: Study Psalm 22:1 → Cross-refs tab → Matt 27:46, Heb 2:12 appear as chips.
 async function _renderCrossRefsTab(parsed, container) {
-  var data = await loadCrossRefs(parsed.bookId);
+  var data = await loadChapters('crossrefs', parsed.bookId, chapterRange(parsed.ch, parsed.endCh));
   if (!data) {
     container.innerHTML = '<p class="sw-tab-stub">No cross-references available for this book.</p>';
     return;
@@ -2471,8 +2467,7 @@ async function _renderWordStudyPanel(code, target) {
     lang === 'hebrew' ? _lxxBridge : {},
     quiet(loadBooks()),
     quiet(_loadParticles(lang)), quiet(_loadDebates()), quiet(_loadIdioms()),
-    quiet(_loadCognates(lang)), quiet(_loadAuthorFreq(lang)), quiet(_loadSTContext()),
-    _depth >= 3 ? quiet(_loadSemanticFields(lang)) : null,
+    quiet(_loadWordData(code)), quiet(_loadSTContext()),
     _studies || (_studies = _fetchJson('../../data/strongs/studies.json', {}))
   ]);
   if (_wordPanelCode !== code || (target && !document.querySelector('.sw-tab-btn--active[data-tab="dossier"]'))) return;   // another word or tab since
@@ -2512,7 +2507,7 @@ async function _renderWordStudyPanel(code, target) {
         return '<button type="button" class="sw-depth-btn' + (_depth === i + 1 ? ' sw-depth-btn--active' : '') + '" data-depth="' + (i + 1) + '" aria-pressed="' + (_depth === i + 1) + '">' + name + '</button>';
       }).join('') + '</span></div>';
 
-  var study = (loaded[11] || {})[code];
+  var study = (loaded[loaded.length - 1] || {})[code];   // studies.json is the last load
   if (study) {
     leftHtml += '<section class="sw-ws-study"><div class="sw-ws-section-head">What it means</div><p>' + _studyProse(study.mean) + '</p>'
       + '<div class="sw-ws-section-head">Good to know</div><p>' + _studyProse(study.note) + '</p>'

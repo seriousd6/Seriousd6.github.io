@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  getVersion, setVersion, loadBook, loadCrossRefs, loadCommentary, parseRef, parseMultiRef,
+  getVersion, setVersion, loadBook, loadCrossRefs, loadChapters, chapterRange, loadCommentary, parseRef, parseMultiRef,
   normalizeBook, metaBooks, metaVersions, bookOrder, READER_URL, SEARCH_URL, MAPS_URL, WORD_URL, escHtml,
   _compareCanonical, parseCrossRefEntry, resolveVerses,
   ATTRIBUTION, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, addCatenaStart, loadMktAll, decorateMkt,
@@ -1153,7 +1153,7 @@ export function injectReaderFootnotes(resultsEl) {
     var bk = metaBooks && metaBooks.find(function (b) { return b.name === bookName || b.id === bookName; });
     if (!bk) return;
 
-    loadCrossRefs(bk.id).then(function (data) {
+    loadChapters('crossrefs', bk.id, [ch]).then(function (data) {
       if (!data) return;
       var chData = data[String(ch)];
       if (!chData) return;
@@ -1727,7 +1727,8 @@ function _loadReaderXrefs(parsed, container) {
   var groups   = window._readerGroups || [];
   var multiPassage = groups.length > 1;
 
-  loadCrossRefs(parsed.bookId).then(function (xdata) {
+  // _buildXrefHtml reads this chapter and, for a range, the next one.
+  loadChapters('crossrefs', parsed.bookId, chapterRange(parsed.ch, Math.min(parsed.endCh || parsed.ch, parsed.ch + 1))).then(function (xdata) {
     if (!xdata) { container.innerHTML = '<p class="reader-xref-empty">No cross-references for this book.</p>'; return; }
 
     var bk     = metaBooks && metaBooks.find(function (b) { return b.id === parsed.bookId; });
@@ -1769,7 +1770,7 @@ function _loadReaderXrefs(parsed, container) {
             c.classList.toggle('reader-xref-chip--active', c === chip);
           });
           // Reload xrefs for selected passage
-          loadCrossRefs(g2.ref.bookId).then(function (xdata2) {
+          loadChapters('crossrefs', g2.ref.bookId, chapterRange(g2.ref.ch, Math.min(g2.ref.endCh || g2.ref.ch, g2.ref.ch + 1))).then(function (xdata2) {
             var bodyEl = container.querySelector('.reader-xref-body');
             if (!bodyEl) return;
             var bkG2  = metaBooks && metaBooks.find(function (b) { return b.id === g2.ref.bookId; });

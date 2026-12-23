@@ -37,7 +37,7 @@
  */
 
 import { _resolve,
-  loadInterlinear, loadStrongsBook, loadStrongsCodes, loadCrossRefs, loadEchoes, loadLexiconCodes, loadCommentary, parseRef, WORD_URL,
+  loadInterlinear, loadChapters, loadStrongsBook, loadStrongsCodes, loadCrossRefs, loadEchoes, loadLexiconCodes, loadCommentary, parseRef, WORD_URL,
   COMMENTARY_SOURCES, getCommentarySource, CATENA_FATHERS, decorateCatena, loadMktAll, decorateMkt, loadBook, MAPS_URL,
   englishVersion
 } from './core.js';
@@ -536,7 +536,7 @@ function _fillKeywords(bookId, ch, key) {
   if (!host) return;
   _lastData.keywords = [];
   host.innerHTML = '<p class="study-empty">Loading…</p>';
-  loadInterlinear(bookId).then(function (data) {
+  loadChapters('interlinear', bookId, [ch]).then(function (data) {
     if (_curKey !== key || !host.isConnected) return;
     var chData = data && data[String(ch)];
     if (!chData) { host.innerHTML = '<p class="study-empty">No original-language data for this book.</p>'; return; }
@@ -907,7 +907,7 @@ function _fillConnections(bookId, bookName, ch, key) {
   if (!host) return;
   _lastData.xrefs = []; _lastData.echoes = [];
   host.innerHTML = '<p class="study-empty">Loading…</p>';
-  Promise.all([loadCrossRefs(bookId), loadEchoes(bookId)]).then(function (res) {
+  Promise.all([loadChapters('crossrefs', bookId, [ch]), loadChapters('echoes', bookId, [ch])]).then(function (res) {
     if (_curKey !== key || !host.isConnected) return;
     var xrefData = res[0], echoData = res[1];
     host.innerHTML = '';
@@ -2347,7 +2347,7 @@ function _renderCrossVersionBlade(params, body) {
   var nav = window._readerNavState || {};
   if (!code || !nav.bookId) { body.innerHTML = '<p class="study-empty">Pick a word first — open one from the Key words section or tap a word in the passage.</p>'; return; }
   body.innerHTML = '<p class="study-empty">Loading…</p>';
-  Promise.all([loadInterlinear(nav.bookId), loadStrongsCodes(lang, [code]).catch(function () { return {}; })]).then(function (res) {
+  Promise.all([loadChapters('interlinear', nav.bookId, [nav.ch]), loadStrongsCodes(lang, [code]).catch(function () { return {}; })]).then(function (res) {
     if (!body.isConnected) return;
     var inter = res[0] || {}, dict = res[1] || {};
     var chData = inter[String(nav.ch)] || {};

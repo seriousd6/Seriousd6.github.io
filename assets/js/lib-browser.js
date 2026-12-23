@@ -96,6 +96,16 @@ export function initLibBrowserPage() {
 
   _initMobileTabs();
 
+  // The full list of works waits until "Browse every work" is open: closed, nothing
+  // on the page needs it, and it is the page's largest file (about 75 KB gzipped).
+  var browse = document.getElementById('browse');
+  if (browse && browse.tagName === 'DETAILS' && !browse.open) {
+    var onToggle = function () { if (!browse.open) return; browse.removeEventListener('toggle', onToggle); _loadBrowserIndex(); };
+    browse.addEventListener('toggle', onToggle);
+  } else _loadBrowserIndex();
+}
+
+function _loadBrowserIndex() {
   fetch(INDEX_URL)
     .then(function(r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function(data) {

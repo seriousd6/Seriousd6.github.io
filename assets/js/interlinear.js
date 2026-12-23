@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  _resolve, getVersion, loadBook, loadInterlinear, loadAlign, loadStrongsBook,
+  _resolve, getVersion, loadBook, loadInterlinear, loadAlign, loadChapters, loadStrongsBook,
   metaBooks, metaVersions, bookOrder, READER_URL, WORD_URL, escHtml, parseRef
 } from './core.js';
 import { emitDeskWord } from './desk-frame.js';
@@ -430,7 +430,7 @@ function _injectInterlinearForVerse(verseEl) {
   row.innerHTML = '<p class="reader-hint">Loading interlinear…</p>';
   verseEl.parentNode.insertBefore(row, verseEl.nextSibling);
 
-  loadInterlinear(bk.id).then(function (data) {
+  loadChapters('interlinear', bk.id, [ch]).then(function (data) {
     if (!data) { row.innerHTML = '<p class="reader-hint">No interlinear data for this book.</p>'; return; }
     var chData = data[String(ch)];
     // UX-15: remove (not blank) the injected row when a verse has no interlinear data, so

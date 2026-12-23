@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  getVersion, resolveVerses, loadCrossRefs, loadCommentary,
+  getVersion, resolveVerses, loadCrossRefs, loadChapters, chapterRange, loadCommentary,
   parseCrossRefEntry, _compareCanonical, parseRef,
   escHtml, READER_URL, COMPARE_URL,
   COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, decorateCatena, buildCatenaFilter, loadMktAll, decorateMkt,
@@ -545,7 +545,7 @@ export function renderModal(parsed, versionId) {
 function _injectModalFootnotes(parsed, bodyEl) {
   if (!parsed || !bodyEl) return;
   var gen = (bodyEl._footnoteGen = (bodyEl._footnoteGen || 0) + 1);
-  loadCrossRefs(parsed.bookId).then(function (data) {
+  loadChapters('crossrefs', parsed.bookId, chapterRange(parsed.ch, parsed.endCh || parsed.ch)).then(function (data) {
     if (bodyEl._footnoteGen !== gen) return;
     if (!data) return;
     var verseEls = bodyEl.querySelectorAll('.bsw-modal__verse[data-ch][data-v]');

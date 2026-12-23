@@ -21,6 +21,7 @@
 
   var MANIFEST_URL = '../data/offline-manifest.json';
   var PAGES_URL = '../assets/offline-pages.json';   // each category's pages, listed by the build (tools/build-offline-pages.mjs)
+  var SUMMARY_URL = '../assets/offline-summary.json';   // each category's counts and size only (the same build), for the list
   var LS_PREFIX = 'bsw_offline_';            // bsw_offline_{group} = what was stored ('count:bytes'; '1' from before 2026-12-20)
   var manifest = null;
   var busy = {};                             // group → true while in flight
@@ -39,7 +40,7 @@
   function isCurrent(id) { var g = groupById(id); return !!g && storedAs(id) === stamp(g); }
   function setStored(id, v) { try { v ? localStorage.setItem(LS_PREFIX + id, stamp(groupById(id))) : localStorage.removeItem(LS_PREFIX + id); } catch (e) {} }
   function sizeText(g) {
-    var n = g.pageCount, f = g.files.length;
+    var n = g.pageCount, f = g.fileCount;
     return fmtBytes(g.bytes) + ' · ' + (n ? n.toLocaleString() + (n === 1 ? ' page' : ' pages') + (f ? ' and ' : '') : '') +
       (f ? f.toLocaleString() + (f === 1 ? ' file' : ' files') : '');
   }
@@ -114,9 +115,9 @@
     if (!g || busy[id]) return;
     busy[id] = true; refreshButtons(id);
     setStatus(id, 'Downloading…', 'set-grp__status--working'); setBar(id, 0);
-    runGroup('OFFLINE_DOWNLOAD', id, g.urls, function (done, total, phase) {
+    urlsOf(g).then(function (urls) { return runGroup('OFFLINE_DOWNLOAD', id, urls, function (done, total, phase) {
       setBar(id, total ? Math.round(done / total * 100) : 100);
-    }).then(function () {
+    }); }).then(function () {
       busy[id] = false; setStored(id, true);
       setStatus(id, 'Downloaded', 'set-grp__status--done'); setBar(id, null);
       refreshButtons(id); refreshStorage();
@@ -128,9 +129,9 @@
     if (!g || busy[id]) return;
     busy[id] = true; refreshButtons(id);
     setStatus(id, 'Removing…', 'set-grp__status--working'); setBar(id, 0);
-    runGroup('OFFLINE_PURGE', id, g.urls, function (done, total, phase) {
+    urlsOf(g).then(function (urls) { return runGroup('OFFLINE_PURGE', id, urls, function (done, total, phase) {
       setBar(id, total ? Math.round(done / total * 100) : 100);
-    }).then(function () {
+    }); }).then(function () {
       busy[id] = false; setStored(id, false);
       setStatus(id, 'Not stored', ''); setBar(id, null);
       refreshButtons(id); refreshStorage();
@@ -203,19 +204,41 @@
 
   // ── init ──────────────────────────────────────────────────────────────────
   // The data files come from data/offline-manifest.json, the pages from the build's list; a category is both.
-  Promise.all([
-    fetch(MANIFEST_URL).then(function (r) { return r.json(); }),
-    fetch(PAGES_URL).then(function (r) { return r.ok ? r.json() : { groups: {} }; }).catch(function () { return { groups: {} }; })
-  ]).then(function (both) {
-    var m = both[0], pg = both[1].groups || {};
-    m.groups.forEach(function (g) {
-      var p = pg[g.id] || { pages: [], bytes: 0 };
-      g.files = g.files || [];
-      g.pageCount = p.pages.length;
-      g.urls = g.files.concat(p.pages);
-      g.count = g.urls.length;
-      g.bytes = (g.bytes || 0) + (p.bytes || 0);
+  // The lists of files and pages (337 KB compressed) are read only when a category is downloaded or
+  // removed; the list here is drawn from the summary (2 KB). Without the summary, from the lists.
+  var _lists = null;
+  function loadLists() {
+    if (!_lists) {
+      _lists = Promise.all([
+        fetch(MANIFEST_URL).then(function (r) { return r.json(); }),
+        fetch(PAGES_URL).then(function (r) { return r.ok ? r.json() : { groups: {} }; }).catch(function () { return { groups: {} }; })
+      ]).then(function (both) {
+        var m = both[0], pg = both[1].groups || {};
+        m.groups.forEach(function (g) {
+          var p = pg[g.id] || { pages: [], bytes: 0 };
+          g.urls = (g.files || []).concat(p.pages);
+          g.fileCount = (g.files || []).length;
+          g.pageCount = p.pages.length;
+          g.count = g.urls.length;
+          g.bytes = (g.bytes || 0) + (p.bytes || 0);
+        });
+        return m;
+      });
+      _lists.catch(function () { _lists = null; });
+    }
+    return _lists;
+  }
+  function urlsOf(g) {
+    if (g.urls) return Promise.resolve(g.urls);
+    return loadLists().then(function (m) {
+      var full = m.groups.filter(function (x) { return x.id === g.id; })[0];
+      return (g.urls = full ? full.urls : []);
     });
+  }
+  fetch(SUMMARY_URL).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (sum) {
+    sum.groups.forEach(function (g) { g.fileCount = g.files; g.pageCount = g.pages; delete g.files; delete g.pages; });
+    return sum;
+  }).catch(function () { return loadLists(); }).then(function (m) {
     manifest = m;
     $('set-total').textContent = fmtBytes(totalBytes());
     renderGroups();

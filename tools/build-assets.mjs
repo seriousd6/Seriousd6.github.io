@@ -403,6 +403,11 @@ await import('./build-site-index.mjs');
 // dist/assets/strongs/{book,part,extra}/ for pages that need a few entries (core.js loadStrongsBook,
 // loadStrongsCodes, loadLexiconCodes). Before build-offline-pages, which lists them.
 (await import('./build-strongs-split.mjs')).buildStrongsSplit();
+// dist/assets/ch/<set>/<book>/<ch>.json: the interlinear, alignment, echoes and cross-references a chapter
+// at a time (core.js loadChapters).
+(await import('./build-chapter-split.mjs')).buildChapterSplit();
+// dist/assets/ol/word/: one word's family, neighbours and authors for the Word Dossier (ol-data.js _loadWordData).
+(await import('./build-word-data.mjs')).buildWordData();
 
 // ── 9. Module preloads ─────────────────────────────────────────────────────
 // Each page names the script files its entry imports, so they load with the page instead of

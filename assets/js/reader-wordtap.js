@@ -15,7 +15,7 @@
  */
 'use strict';
 
-import { loadInterlinear, loadAlign, loadStrongsCodes, getVersion, escHtml, ORIGINAL, originalMarks, thinMarks, cleanOriginalWord, WORD_URL } from './core.js';
+import { loadInterlinear, loadAlign, loadChapters, loadStrongsCodes, getVersion, escHtml, ORIGINAL, originalMarks, thinMarks, cleanOriginalWord, WORD_URL } from './core.js';
 import { loadParsing, explainParsing } from './parsing.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 import { mayBeName } from './name-words.js';
@@ -149,7 +149,7 @@ function _fillLexeme(pop, word, verse, at, shown) {
     done('<span class="bsw-wordtap__dim">No original-language token matched — try the occurrence search.</span>');
   };
   if (!nav || !nav.bookId || !nav.ch || !verse) { fallback(); return; }
-  Promise.all([loadInterlinear(nav.bookId), loadAlign(nav.bookId), loadParsing()]).then(function (got) {
+  Promise.all([loadChapters('interlinear', nav.bookId, [nav.ch]), loadChapters('align', nav.bookId, [nav.ch]), loadParsing()]).then(function (got) {
     var data = got[0], align = got[1];
     var tokens = data && data[String(nav.ch)] && data[String(nav.ch)][String(verse)];
     var places = align && align[String(nav.ch)] && align[String(nav.ch)][String(verse)];

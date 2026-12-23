@@ -242,7 +242,7 @@ export async function _loadIdioms() {
 //   subsequent passages in the same language.
 async function _loadCognates_(lang) {
   var prefix = lang === 'greek' ? 'G' : 'H';
-  if (_cognatesFamilies[prefix] !== null && _cognatesIndex[prefix] !== null) return;
+  if (_cognatesFamilies[prefix] !== null && _cognatesIndex[prefix] !== null && !_wordPartial[lang]) return;
   var langSlug = lang === 'greek' ? 'greek' : 'hebrew';
   try {
     var [famArr, idxObj] = await Promise.all([
@@ -291,7 +291,7 @@ async function _loadOTinNT_() {
 // VERIFY: Click G26 (ἀγάπη) in passage view → Author Frequency section appears at Student depth.
 async function _loadAuthorFreq_(lang) {
   var key = lang === 'greek' ? 'greek' : 'hebrew';
-  if (_authorFreqCache[key] !== null) return;
+  if (_authorFreqCache[key] !== null && !_wordPartial[key]) return;
   try {
     var data = await fetch(_resolve('../../data/grammar/author-freq-' + key + '.json')).then(function(r) { return r.ok ? r.json() : {}; });
     _authorFreqCache[key] = data || {};
@@ -305,7 +305,7 @@ async function _loadAuthorFreq_(lang) {
 // VERIFY: Click H2617 (חֶסֶד) → Semantic Neighborhood shows אֱמֶת and אֱמוּנָה chips.
 async function _loadSemanticFields_(lang) {
   var key = lang === 'greek' ? 'greek' : 'hebrew';
-  if (_semanticCache[key] !== null) return;
+  if (_semanticCache[key] !== null && !_wordPartial[key]) return;
   try {
     var data = await fetch(_resolve('../../data/grammar/semantic-fields-' + key + '.json')).then(function(r) { return r.ok ? r.json() : {}; });
     _semanticCache[key] = data || {};
@@ -365,3 +365,45 @@ export function _loadOTinNT() { return _share('_loadOTinNT', _loadOTinNT_); }
 export function _loadSTContext() { return _share('_loadSTContext', _loadSTContext_); }
 export function _loadAuthorFreq(lang) { return _share('_loadAuthorFreq:' + lang, function () { return _loadAuthorFreq_(lang); }); }
 export function _loadSemanticFields(lang) { return _share('_loadSemanticFields:' + lang, function () { return _loadSemanticFields_(lang); }); }
+
+// ── One word's family, neighbours and authors ──────────────────────────────
+// The Word Dossier shows these for one word; the whole files are 230 KB (Greek) and 370 KB (Hebrew)
+// compressed. tools/build-word-data.mjs writes assets/ol/word/<g|h><n>.json, 25 words to a file, and this
+// puts the word's part into the same caches the whole files fill (so _renderCognateSection and the
+// others read them unchanged). A whole loader called later replaces the partial caches (_wordPartial).
+// If the piece cannot be had, the whole files are loaded instead.
+var _wordPartial = { greek: false, hebrew: false };
+var _wordPieces = {};
+export function _loadWordData(code) {
+  var lang = code && code.charAt(0) === 'H' ? 'hebrew' : 'greek', P = lang === 'greek' ? 'G' : 'H';
+  if (!code) return Promise.resolve();
+  if (!_wordPartial[lang] && _cognatesIndex[P] !== null && _semanticCache[lang] !== null && _authorFreqCache[lang] !== null) return Promise.resolve();   // whole files here
+  var n = parseInt(code.slice(1), 10);
+  if (isNaN(n)) return Promise.resolve();
+  var url = _resolve('../ol/word/' + P.toLowerCase() + Math.floor(n / 25) + '.json');   // 25: PART_SIZE in tools/build-strongs-split.mjs
+  if (!_wordPieces[url]) {
+    _wordPieces[url] = fetch(url).then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); }).then(function (part) {
+      if (_cognatesIndex[P] === null || _semanticCache[lang] === null || _authorFreqCache[lang] === null) {
+        // Nothing whole here yet: start partial caches. Any already whole stays whole.
+        if (_cognatesIndex[P] === null) { _cognatesIndex[P] = {}; _cognatesFamilies[P] = []; }
+        if (_semanticCache[lang] === null) _semanticCache[lang] = {};
+        if (_authorFreqCache[lang] === null) _authorFreqCache[lang] = {};
+        _wordPartial[lang] = true;
+      }
+      if (!_wordPartial[lang]) return;
+      Object.keys(part).forEach(function (c) {
+        var w = part[c];
+        if (w.fam) {
+          _cognatesIndex[P][c] = w.fam.root;
+          if (!_cognatesFamilies[P].some(function (f) { return f.root === w.fam.root; })) _cognatesFamilies[P].push(w.fam);
+        }
+        if (w.sem && !_semanticCache[lang][c]) _semanticCache[lang][c] = w.sem;
+        if (w.freq && !_authorFreqCache[lang][c]) _authorFreqCache[lang][c] = w.freq;
+      });
+    }).catch(function () {
+      delete _wordPieces[url];
+      return Promise.all([_loadCognates(lang), _loadSemanticFields(lang), _loadAuthorFreq(lang)]).then(function () { _wordPartial[lang] = false; });
+    });
+  }
+  return _wordPieces[url];
+}
