@@ -1,11 +1,115 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Gill",
+   "Albert Barnes",
    "Keil and Delitzsch",
-   "Matthew Henry",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
+   "John Gill",
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: the tabernacle as a thing of war, and the temporal dispensation of the Incarnation."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: many falsely claim to be God's people; Gill: the question put in view of the corruption of mankind."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the psalm silent on ritual to rebuke hypocrites; the man is primarily Jesus."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, JFB and Ellicott: the question of who is truly religious; abide and dwell; the occasion in the ark's removal."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the Church militant and triumphant."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the occasion?",
+    "sides": [
+     {
+      "position": "The removal of the ark to Zion",
+      "holders": [
+       "Spurgeon",
+       "Keil and Delitzsch (with the Absalom period possible)"
+      ]
+     },
+     {
+      "position": "Not known; the scope is clear",
+      "holders": [
+       "Poole",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Ellicott",
+    "note": "Suggests Wordsworth's poem of the happy warrior was possibly inspired by this psalm."
+   }
+  ],
+  "themes": [
+   "who shall abide",
+   "holy hill",
+   "the question and answer",
+   "the ark"
+  ],
+  "pericope_label": "LORD, who shall abide in thy tabernacle?",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "Augustine of Hippo",
+   "Keil and Delitzsch",
+   "C.H. Spurgeon",
+   "John Gill",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
    "John Calvin"
   ],
@@ -13,84 +117,277 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine takes a tabernacle in its proper sense as a thing of war, so that the sojourning belongs to the present campaign against the devil and the holy mountain to the eternal habitation; he also notes that the second verse states the proposition which the rest of the psalm unpacks."
+    "summary": "Augustine: truth on the lips but not in the heart."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill rejects both the reading that makes the tabernacle Christ's human nature and the reading that makes it heaven, arguing from the verb, which means to lodge as in an inn and cannot suit a fixed and immovable place, so that the church on earth is meant; Calvin states the condition of the covenant, that God chose the Jews and placed his sanctuary among them on the terms that they live uprightly, and has David address God because the temple was crowded with men professing one religion whom only God could sort."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch tie the psalm to the one before it, weigh the removal of the Ark against the Absolomic exile as its occasion and incline to the latter; Ellicott grants that the verbs properly distinguish guest from resident and then denies the distinction is in use here, paraphrases the question as what constitutes a true citizen of the kingdom of God, and compares Wordsworth's poem on the happy warrior."
+    "summary": "Calvin: the marks of faith taken from the second table; Gill: perfection as sincerity, not sinlessness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the question as asking who by description rather than who by name, and presses that no one is entitled to a place by birth and blood, since not all shall abide in the tabernacle who have Abraham to their father."
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the outward character of the man, the root faith unseen; perfect only in the Man of Sorrows."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, JFB and Ellicott: the Hebrew \"walking perfectly\", complete not absolute."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke sets out four particulars by which the moveable tabernacle answers to the church militant and the fixed temple on Zion to the kingdom of heaven, the two verbs answering to the two buildings."
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: loving God and neighbour in truth; works as duties."
    }
   ],
   "debates": [
    {
-    "question": "Do the two verbs mark two states, the church militant and the church triumphant?",
-    "positions": [
+    "question": "What does \"walketh uprightly\" mean?",
+    "sides": [
      {
-      "voices": [
-       "Adam Clarke",
-       "Augustine of Hippo"
-      ],
-      "summary": "Yes: lodging belongs to the moveable tabernacle and the present warfare, dwelling to the fixed temple on Zion and the eternal rest."
+      "position": "Sincere, complete in all parts, not sinless",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "JFB"
+      ]
      },
      {
-      "voices": [
-       "John Gill"
-      ],
-      "summary": "No: the verb means to lodge as in an inn, which rules out heaven altogether, so both clauses speak of the church on earth."
-     },
-     {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "Neither: the words do properly mean guest and resident, but here they are apparently used as synonyms."
-     }
-    ]
-   },
-   {
-    "question": "What occasion does the psalm belong to?",
-    "positions": [
-     {
-      "voices": [
-       "Keil and Delitzsch"
-      ],
-      "summary": "Probably the Absolomic exile, since Zion is called simply the holy mountain, though the piety of the psalm matches David at the removal of the Ark."
-     },
-     {
-      "voices": [
-       "Adam Clarke"
-      ],
-      "summary": "If it belongs to the return from captivity and the restored temple service, the name of David is improperly prefixed; the subject is of general utility either way."
+      "position": "Loving and serving God and neighbour in truth, constantly",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Spurgeon",
+    "note": "Says the full holiness of this man is found only in the Man of Sorrows, and in a measure in all his people by the Holy Ghost."
+   }
+  ],
   "themes": [
-   "who shall abide in thy tabernacle?",
-   "sojourn and dwell",
-   "the church militant and the holy hill",
-   "a question put to God and not to men",
-   "the condition of the covenant"
+   "walking uprightly",
+   "working righteousness",
+   "truth in the heart",
+   "second table of the law"
+  ],
+  "pericope_label": "He that walketh uprightly, and worketh righteousness",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.17
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Keil and Delitzsch",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "C.H. Spurgeon"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: deceit with the tongue is professing one thing and hiding another; no rash credence given to an accuser."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the vices to be free of; Gill: the backbiter goes from house to house."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the tongue that wounds when the head is turned."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: the Hebrew foot-verb, reproach, and \"neighbour\" for every man."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: not raising or spreading or believing evil of a neighbour; \"foots not upon his tongue\"."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the \"neighbour\"?",
+    "sides": [
+     {
+      "position": "Every man",
+      "holders": [
+       "Augustine",
+       "Poole",
+       "Wesley",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Two words: friend and neighbour",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Ellicott",
+    "note": "Notes the derivation of \"reproach\" from the stripping of the trees of autumn fruit."
+   }
+  ],
+  "themes": [
+   "backbiting",
+   "reproach",
+   "neighbour",
+   "the tongue"
+  ],
+  "pericope_label": "He that backbiteth not with his tongue",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-30",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Charles Ellicott",
+   "John Calvin",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "C.I. Scofield",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: the malicious one brought to nought in his sight is perfection; the fear of the Lord is the beginning of wisdom."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: a free and upright judgment, no flattery of the wicked in authority; Gill: the vile are despised by God's people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: honour to whom honour is due; respect the office, not the man."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Barnes and JFB: the obscure first clause and the oath to one's own hurt."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: judging by fruits; the oath kept to one's hurt."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the first clause mean?",
+    "sides": [
+     {
+      "position": "The vile are contemned; those who fear the Lord honoured",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Spurgeon",
+       "Barnes",
+       "Gill"
+      ]
+     },
+     {
+      "position": "He thinks himself vile and despised",
+      "holders": [
+       "(rejected by Ellicott and Calvin)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Calvin",
+    "note": "Says a free and upright judgment is meant, not humility, with respect for authority but no flattery of the wicked."
+   }
+  ],
+  "themes": [
+   "vile person contemned",
+   "honours those who fear the Lord",
+   "the oath kept to one's hurt"
+  ],
+  "pericope_label": "He that sweareth to his own hurt, and changeth not",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -111,267 +408,89 @@
     "checked_by": "self",
     "expansion": 0.13
    }
-  },
-  "pericope_label": "LORD, who shall abide in thy tabernacle?"
- },
- "2": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "C.H. Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill renders the first clause perfectly and at once limits it to sincerity rather than sinlessness, an Israelite indeed in whom is no guile."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott translates the walk as perfect rectitude and glosses speaking truth in the heart as both thinking and speaking it, with the counsel from Hamlet; Keil and Delitzsch describe the psalm's architecture, an opening distich followed by three tristichs, and read the Hebrew perfects as abstract presents expressing tried qualities."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke fills out the walk with its habits and then organises the working of righteousness into dues owed to God, to neighbours and to oneself, the Hebrew being the language of giving just weight; Wesley compresses it to doing justly and giving every one his due, first to God and then to men."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon makes the metaphor physical, with the man on a high rope or carrying fragile ware on his head who loses all if he loses his perpendicular, and holds that walking is of far more importance than talking."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "he that walketh uprightly",
-   "uprightness as sincerity, not sinlessness",
-   "worketh righteousness",
-   "dues to God, neighbour and self",
-   "speaketh the truth in his heart"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-30",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.47
-   }
-  },
-  "pericope_label": "He that walketh uprightly, and worketh righteousness"
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill derives the word from the root for a foot, takes it of men who go from house to house divulging and misrepresenting the secrets of families, and holds the backbiter unfit for the society of the saints."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gives the literal sense that the tongue kicks about an absent man's character, and takes the English word apart into a treble charge of knavery, cowardice and brutality; Wesley widens the neighbour to any man at all and adds the searching clause, that the man does not believe a reproach without sufficient reason."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders the idiom as footing it on the tongue, recovers the derivation of the word for reproach from the stripping of autumn fruit from trees, distinguishes the two Hebrew words both rendered neighbour, and rejects the marginal reading as quite against the context."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "he that backbiteth not",
-   "footing it on the tongue",
-   "doeth no evil to his neighbour",
-   "taketh up a reproach",
-   "not believing it without reason"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-30",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.49
-   }
-  },
-  "pericope_label": "He that backbiteth not with his tongue",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports both readings of the ambiguous clause and calls the self-despising sense no bad one while preferring the other, and gives Mordecai before Haman and Elisha before Ahab as the pattern of the contempt meant."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke insists the man judges by conduct and tries no one's heart, distinguishes respecting the office from detesting the man, defends popular odium pointed against vice, and quotes Aben Ezra's paraphrase of the other reading with admiration; Wesley takes the oath as promissory and kept at the swearer's own damage, and makes the honouring of those who fear the Lord extend to men who differ in opinions of lesser moment."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott grants the clause obscure but rules the self-despising rendering quite out of keeping with the context, reads the oath as sworn to the man's own hurt, notes the Greek version's transposed reading and the Prayer Book's conflation of the two, and quotes Shakespeare on a man whose oaths are oracles."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is it the vile person who is contemned, or the godly man contemptible in his own eyes?",
-    "positions": [
-     {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "The vile person: the received rendering is right and the self-despising reading is quite out of keeping with the context."
-     },
-     {
-      "voices": [
-       "Adam Clarke"
-      ],
-      "summary": "The vile person, though Aben Ezra’s version of the other reading is beautiful — that a pious man counts all his obedience of no worth beside what he owed his Creator."
-     },
-     {
-      "voices": [
-       "John Gill"
-      ],
-      "summary": "Both are reported; the Targum, Aben Ezra and Kimchi take the self-despising sense, which is no bad sense, though the other is preferred."
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "a vile person is contemned",
-   "he honoureth them that fear the LORD",
-   "respecting the office, detesting the man",
-   "he sweareth to his own hurt",
-   "and changeth not"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-30",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.47
-   }
-  },
-  "pericope_label": "He that sweareth to his own hurt, and changeth not"
+  }
  },
  "5": {
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "Albert Barnes",
    "Charles Ellicott",
-   "John Wesley"
+   "Augustine of Hippo",
+   "John Calvin",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill confines the prohibition to exorbitant lending that destroys the poor man's substance, and holds moderate interest according to the laws of nations no more unlawful than rent for houses and land, since a lender whose money is traded with may justly share the gain."
+    "summary": "Augustine: not lending at interest is no great thing, much less the truth in the heart."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: only usury that robs is condemned, by the rule of equity; Gill: moderate interest is as lawful as rent, extortion on the poor is forbidden."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: sharing gains is fitting, devouring the poor abominable; he shall persevere."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB: the Hebrew word for bite, Torah laws on brethren and strangers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke derives the noun from the root meaning to bite as a serpent and quotes the lexicon's comparison at length, the venom spreading unfelt until it reaches the vitals; he holds that no man who fears God can take interest got from a distressed neighbour's necessity, notes the Roman penalty of fourfold forfeiture, and presses the bribery clause into the case of the lawyer who pleads against a poor man he knows to be in the right; Wesley defines the reward as a bribe for the man with a bad cause and reads the closing promise of both this life and the next."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott argues from the legislation that interest was permitted with foreigners and that the laws aimed at protecting the poor rather than condemning interest as such, limits the sin here to unjust application of the principle because the clause stands next to bribery, and finds the prophets' invectives best illustrated by The Merchant of Venice."
+    "summary": "Wesley and Clarke: usury contrary to God's law, biting usury that devours another's substance."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is lending at interest condemned?",
+    "sides": [
+     {
+      "position": "Only extortionate or oppressive interest, especially on the poor",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Calvin",
+       "JFB",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Interest forbidden to the poor Israelite, allowed of strangers; nothing morally wrong in itself",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
    {
-    "voices": [
-     "Charles Ellicott"
-    ],
-    "summary": "Ellicott alone treats the verse as a question of economic legislation rather than of personal morals, and cites the parable of the talents to show that interest for legitimate trade was not objectionable to the higher Hebrew minds."
+    "voice": "Calvin",
+    "note": "Thinks that all unjust gain is condemned, and Ezekiel against any interest must be read of unjust arts."
    }
   ],
   "themes": [
-   "he that putteth not out his money to usury",
-   "usury that bites like a serpent",
-   "protection of the poor, not a ban on interest",
-   "nor taketh reward against the innocent",
-   "he shall never be moved"
+   "usury",
+   "bribes",
+   "never moved",
+   "perseverance"
   ],
+  "pericope_label": "He that putteth not out his money to usury",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -390,9 +509,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.17
    }
-  },
-  "pericope_label": "He that putteth not out his money to usury"
+  }
  }
 }

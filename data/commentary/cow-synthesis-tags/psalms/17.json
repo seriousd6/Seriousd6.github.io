@@ -1,15 +1,16 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
+   "Albert Barnes",
    "C.H. Spurgeon",
+   "Matthew Poole",
+   "John Calvin",
    "John Gill",
+   "Augustine of Hippo",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-3",
   "pericope_label": "Hear the right, O LORD, attend unto my cry",
@@ -17,80 +18,47 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine: the prayer is Christ's with the Church as his body; tribulation is the fire that proves the heart."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin: a complaint against cruel enemies; innocence vindicated against calumny; Gill: in David's person or the Messiah's and the church's."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole and Spurgeon: a protest of integrity and an appeal to the heart-searching God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: the righteousness of faith; innocent toward men; a heart tried as gold."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: regard my righteous cause; the night as time of free inclination, God trying as goldsmiths try metals."
    }
   ],
   "debates": [
    {
-    "q": "What is the right that God should hear?",
+    "question": "Whose prayer is this?",
     "sides": [
      {
-      "view": "Justice &mdash; the received English has the true sense against the versions",
-      "who": [
-       "Charles Ellicott"
+      "position": "David's own prayer, from a persecuted heart",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Barnes",
+       "Spurgeon"
       ]
      },
      {
-      "view": "His righteous cause, or his prayer in righteousness, or the righteous one himself",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "On one old rendering, the Messiah &mdash; proper enough as a plea whatever its accuracy",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the clause about being purposed belong to?",
-    "sides": [
-     {
-      "view": "To what precedes &mdash; the word is a noun meaning evil counsels, and God found none",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "To what follows &mdash; a deliberate resolve not to wrong Saul even in a word",
-      "who": [
-       "John Wesley"
+      "position": "The Messiah's, with the church, in David's person",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
@@ -98,17 +66,15 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Says God does not hear some professors for the simple reason that they neglect to plead, and that we should fear our own deafness more than his"
+    "voice": "Augustine",
+    "note": "Hears the prayer as the Lord's with the Church his body, and the fire of trial as tribulation that proved him."
    }
   ],
   "themes": [
-   "prayer",
-   "integrity",
-   "the night trial",
-   "sincerity",
-   "persecution",
-   "textual crux"
+   "prayer of David",
+   "righteousness",
+   "sentence from God",
+   "heart proved"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -116,7 +82,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -134,93 +100,73 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
-   "C.H. Spurgeon",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Adam Clarke",
+   "Albert Barnes",
    "Keil and Delitzsch"
   ],
   "range": "4-6",
   "pericope_label": "Concerning the works of men, by the word of thy lips I have kept me from the paths of the destroyer",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine: Christ's mouth speaks only God's glory; the hard ways are human mortality and suffering."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin: right judgment of men's works by the word; committing himself to God for grace to continue; Gill: kept by the Scriptures."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: care in works after words; the candle kept alight amid envious mouths."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes and Keil and Delitzsch: the works of men as sinful practices; the verb as assertion; the petition resumed after the testimony."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke: the care to order one's own actions; no steadiness without divine help."
    }
   ],
   "debates": [
    {
-    "q": "Is the fifth verse a prayer or a claim?",
+    "question": "Is verse 5 an assertion or a prayer?",
     "sides": [
      {
-      "view": "A claim &mdash; the imperative is directly opposed to the context",
-      "who": [
-       "Charles Ellicott"
+      "position": "An assertion: his steps have held to God's tracks",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "A prayer, made from a sense of weakness to keep oneself in God&rsquo;s ways",
-      "who": [
-       "John Gill",
-       "Adam Clarke",
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What are the paths of the destroyer?",
-    "sides": [
-     {
-      "view": "Exceedingly obscure &mdash; some render them hard or difficult paths",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Either the verb bears an unusual sense of guarding against, or the text is in error",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The customs and practices of the violent man, such as Saul",
-      "who": [
-       "John Wesley"
+      "position": "A prayer: hold up my goings",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Calvin",
+       "Barnes",
+       "Poole"
       ]
      }
     ]
@@ -228,22 +174,21 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Quotes Plato&rsquo;s advice to live so that slander is not believed and faults it for not telling us how it is to be done"
+    "voice": "Augustine",
+    "note": "Hears the hard ways as the toilsome ways of human mortality and suffering that Christ kept."
    }
   ],
   "themes": [
-   "integrity",
-   "guidance",
-   "obscurity",
-   "weakness",
-   "prayer",
-   "perseverance"
+   "works of men",
+   "the destroyer",
+   "paths",
+   "steadiness",
+   "calling on God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -261,95 +206,72 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.55
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "7": {
   "voices": [
-   "Matthew Henry",
    "C.H. Spurgeon",
    "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo",
+   "Keil and Delitzsch"
   ],
   "range": "7-9",
   "pericope_label": "Keep me as the apple of the eye, hide me under the shadow of thy wings",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: mercies made marvellous so they are loved; Christ's humanity as the pupil of the eye."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin: separate or make wonderful; God like a hen covering her young; Gill: the loving kindness sovereign, free, distinguishing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: a wonder of mercy and power; enemies who thirst for his blood."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and JFB: the Hebrew separate or distinguish; the little man in the pupil; the covenant bond."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke: David claims no miracle, expects all from lovingkindness; the eye's anatomy as a figure of God's care."
    }
   ],
   "debates": [
    {
-    "q": "Whose wings shelter him?",
+    "question": "What does the Hebrew verb in verse 7 mean?",
     "sides": [
      {
-      "view": "The hen&rsquo;s, gathering her chickens",
-      "who": [
-       "Adam Clarke"
+      "position": "To distinguish or separate his mercies",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "JFB",
+       "Calvin"
       ]
      },
      {
-      "view": "Generally the eagle&rsquo;s or vulture&rsquo;s &mdash; the hen is an English tenderness",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Perhaps the cherubim&rsquo;s, shadowing the mercy-seat",
-      "who": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the verb rendered shew mean?",
-    "sides": [
-     {
-      "view": "To separate, with the added idea of wonder from its use of God&rsquo;s care for Israel",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "To do wonders &mdash; the manuscripts favour it, and the margin beats the text",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "To set apart, and so to distinguish the choicest mercies",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "To make them wonderful, a miracle of mercy",
+      "holders": [
+       "Poole",
+       "Spurgeon",
+       "Ellicott (Septuagint and Vulgate)"
       ]
      }
     ]
@@ -357,17 +279,15 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Argues providence from the anatomy of the eye &mdash; entrenched in the skull, ramparted by the cheek-bones, defended by brow and lashes"
+    "voice": "Augustine",
+    "note": "Takes the apple of the eye as the figure of Christ's humanity, by which the divinity of the Judgment divides the righteous from sinners."
    }
   ],
   "themes": [
    "lovingkindness",
-   "protection",
-   "the eye",
+   "apple of the eye",
    "wings",
-   "pursuit",
-   "textual variants"
+   "enemies compassing"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -375,7 +295,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -393,90 +313,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "10": {
   "voices": [
+   "C.H. Spurgeon",
    "John Gill",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
+   "Augustine of Hippo",
+   "John Calvin",
    "Keil and Delitzsch"
   ],
   "range": "10-12",
   "pericope_label": "They are inclosed in their own fat: with their mouth they speak proudly",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine: covered with their own gross joy, their mouth spoke pride; taken like the adversary walking about."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: in whatever way he turned they followed; Gill: the fat as pride of wealth and power, Saul as the lion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: splendour while he suffers; Satan the lion, with a wise and strong shepherd."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and JFB: fat as the figure of prosperous conceit; the compassing pursuit; the lurking lion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke: prosperity while David is troubled; the net closed upon him; Saul in his rapacity."
    }
   ],
   "debates": [
    {
-    "q": "Are they enclosed in fat or in a net?",
+    "question": "Who is the lion of verse 12?",
     "sides": [
      {
-      "view": "In a net &mdash; an emendation of two letters that continues the hunting metaphor",
-      "who": [
-       "Adam Clarke"
+      "position": "Saul, or each of the persecutors",
+      "holders": [
+       "Gill",
+       "Clarke"
       ]
      },
      {
-      "view": "In fat, but figuratively: in their conceit they shut their mouth",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "In their own fat, of eye or heart, meaning wealth that made them senseless",
-      "who": [
-       "John Gill",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What are the eyes bowing to the earth doing?",
-    "sides": [
-     {
-      "view": "Looking for the track of the hart&rsquo;s foot &mdash; a metaphor all the critics have missed",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The text is confused; best conjecture is that they aim to shed blood on the earth",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Couching down to watch the fittest opportunity to surprise us",
-      "who": [
-       "John Wesley"
+      "position": "Satan and his helpers",
+      "holders": [
+       "Spurgeon",
+       "Augustine"
       ]
      }
     ]
@@ -484,22 +384,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Declares that all the commentators and critics have missed the metaphor here, and corrects two named scholars on the huntsmen&rsquo;s attitude"
+    "voice": "Clarke",
+    "note": "Follows Kennicott and Horsley in reading they have closed their net upon me, the metaphor of the hunter."
    }
   ],
   "themes": [
-   "prosperity",
+   "enclosed in fat",
+   "pride",
    "pursuit",
-   "hunting",
-   "the lion",
-   "emendation",
-   "pride"
+   "the lion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -517,104 +415,74 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.54
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "13": {
   "voices": [
    "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Augustine of Hippo"
   ],
   "range": "13-15",
   "pericope_label": "Arise, O Lord, disappoint him, cast him down: deliver my soul from the wicked",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine: deliver my soul by restoring it after the death inflicted; satiated when God's glory is manifested."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin: awaking as respite from sorrow, God seen face to face in time; Gill: the resurrection morn."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the hope of the resurrection; sleep awhile, wake at the trumpet."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: the vision of God in righteousness; waking from the sleep of death."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke: raised from the dead in the image of God; only God satisfies an immortal spirit."
    }
   ],
   "debates": [
    {
-    "q": "In what sense is the wicked man thy sword?",
+    "question": "What is the waking of verse 15?",
     "sides": [
      {
-      "view": "The phrase is arbitrarily introduced by the Authorised Version; translate with thy sword",
-      "who": [
-       "Charles Ellicott"
+      "position": "The resurrection from the sleep of death",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "Keil and Delitzsch",
+       "Wesley",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Either the civil power entrusted to Saul, or a plea for deliverance by God&rsquo;s sword",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The wicked is God&rsquo;s instrument of vengeance, a rod to be spared",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "A sword in the divine hand, powerless unless wielded",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the waking of the last verse?",
-    "sides": [
-     {
-      "view": "Not the resurrection of the body but of the soul in this life, regaining the image Adam lost",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Rising from the dead, at the sound of the trumpet",
-      "who": [
-       "John Wesley",
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "The literal night of the psalm&rsquo;s opening, not a figure for trouble or grace",
-      "who": [
-       "Charles Ellicott"
+      "position": "Respite from sorrow, or the morning waking, or the breaking of grace",
+      "holders": [
+       "Calvin",
+       "Ellicott"
       ]
      }
     ]
@@ -622,17 +490,16 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Sends the reader to a scarce hunting manual, by chapter and page, for a woodcut of a huntsman bowing to the earth over three slots"
+    "voice": "Calvin",
+    "note": "Refers the awaking to David as respite from his sorrow rather than to the resurrection."
    }
   ],
   "themes": [
-   "petition",
-   "the sword",
+   "disappoint him",
+   "sword",
    "men of the world",
-   "posterity",
-   "the vision of God",
-   "awaking"
+   "awake",
+   "likeness of God"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -640,7 +507,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -658,8 +525,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  }

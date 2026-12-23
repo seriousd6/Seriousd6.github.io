@@ -1,59 +1,89 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Augustine of Hippo",
    "John Calvin",
-   "C.H. Spurgeon"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine takes the turning away of the face as an accommodation, since God neither forgets nor turns away but Scripture speaks after our manner; and he reads the counsel placed in the soul as a mark of adversity, counsel being needed in no other condition."
+    "summary": "Augustine reads the forgetting as Scripture speaking after our manner, and the end as Christ, the Wisdom of God."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill denies the premise outright - God never does nor can forget his people, for whom a book of remembrance is written - so the complaint holds only in their apprehension and their enemies' opinion. Calvin makes the complaint its own refutation: judging by his affairs the man seemed forsaken, but faith penetrated to a grace hidden in darkness, or he could never have prayed at all; and he reports a dating that puts the psalm under Absalom rather than Saul."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott judges the Authorised Version's double question unnecessary and prefers 'how long wilt thou continue to forget me'. Keil and Delitzsch give the shape of the whole - three strophes of decreasing magnitude, the song casting up constantly lessening waves until it grows still as a mirror-smooth sea - and report the dating to the time when Saul posted watchers to hunt David."
+    "summary": "Calvin: calamities pressing David to God as his one remedy, and anxious counsel in adversity; Gill: counsel of oneself casts a man down."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry allows the feeling and then names it a peevish expression of prevailing fear, which yet, springing from a high esteem of God's favour, shall be pardoned, because the second thought will retract it. Spurgeon will not pretend the tone is patient, asking whether the oft-repeated cry does not become a very howling."
+    "summary": "Poole and Spurgeon: God's neglect felt in distress; the occasion unknown."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Barnes: the Hebrew question, the parallel cries and the plans formed in the soul."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke counts the fourfold 'how long' as marking great dejection and extreme earnestness at once, and supposes the psalm written during the captivity, the prayers of Israelites worn out with a long bondage."
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: perplexity of mind; the soul's schemes of self-recovery useless without God."
    }
   ],
   "debates": [
-   "When the psalm was written: under the persecution by Saul, under the conspiracy of Absalom, or during the captivity",
-   "Whether the complaint that God has forgotten is a real fear, a peevish infirmity, or evidence of the faith it seems to deny"
+   {
+    "question": "What is the occasion of the psalm?",
+    "sides": [
+     {
+      "position": "The flight from Absalom",
+      "holders": [
+       "Theodoret, as reported by Gill"
+      ]
+     },
+     {
+      "position": "The captivity",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "No particular event; the trials of God's people",
+      "holders": [
+       "Spurgeon",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch's description of the psalm as waves growing constantly smaller until only the ripple of calm repose is left"
+   {
+    "voice": "Augustine",
+    "note": "Says God does not forget or turn his face away; Scripture speaks after our manner."
+   }
   ],
   "themes": [
-   "how long, asked four times",
-   "God does not forget",
-   "counsel placed in the soul",
-   "three strophes of decreasing magnitude"
+   "how long",
+   "forgotten",
+   "taking counsel in the soul",
+   "sorrow in the heart"
   ],
+  "range": "1-2",
+  "pericope_label": "How long, O LORD? wilt thou forget me for ever?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -72,60 +102,97 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.08
    }
-  },
-  "range": "1-2",
-  "pericope_label": "How long, O LORD? wilt thou forget me for ever?"
+  }
  },
  "3": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
+   "John Calvin",
+   "John Gill",
+   "C.H. Spurgeon",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "John Wesley",
-   "C.H. Spurgeon"
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill takes the counsel for the anxiety of a man at his wits' end rather than for bad advice, and grounds the petition in the psalmist's interest in God as his covenant God, which continued through all his darkness and desertion."
+    "summary": "Augustine reads the eyes as the eyes of the heart, and the enemy's triumph as the devil's mockery, as with Job."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: God's accommodation to our sense, and his honour in not abandoning his servant; Gill: the enemy as corruption or Satan."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: God's honour as the plea; prayer as the watchman's daybreak."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch set each petition against the complaint it answers and explain the lightening of dimmed eyes as the imparting of new life, the light being the light of love from the divine countenance. Ellicott renders the clause 'how long shall I form plans AGAINST my soul' and thinks the next verse confirms that suicide had been in the psalmist's mind."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB: the three parallel pleas; sleeping the death; the eyes dim."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads a soul continually framing schemes of self-recovery that come to naught, since none but God can speak peace to a guilty conscience, and presses the tempter's method on the reader: excite strongly to sin, blind the understanding, inflame the passions, then triumph by insults. Wesley reduces the complaint to perplexity, not knowing what course to take."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon marks the turn of the psalm here, prayer lifting up her voice like the watchman who proclaims the daybreak, the mercy-seat being the life of hope and the death of despair; and he takes 'lighten mine eyes' three ways, of faith, of watchfulness and of understanding."
+    "summary": "Wesley and Clarke: revive from the darkness of death; Satan insults the fallen."
    }
   ],
   "debates": [
-   "Whether 'take counsel in my soul' means perplexity, self-reliance, or plans formed against the psalmist's own life",
-   "Whether 'lighten mine eyes' asks for life, for understanding, or for the cheering of the spirits"
+   {
+    "question": "What is \"lighten mine eyes\"?",
+    "sides": [
+     {
+      "position": "Revive, as from the sleep of death",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Enlighten the mind with God's guidance",
+      "holders": [
+       "Poole (first reading)"
+      ]
+     },
+     {
+      "position": "The eyes of the heart, not closed by sin",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's reading that the psalmist had contemplated suicide, which no other voice in the catena entertains"
+   {
+    "voice": "Gill",
+    "note": "Reports the Chaldee reading of the enemy as the evil imagination or corruption of nature."
+   }
   ],
   "themes": [
-   "plans that turn to sorrow",
-   "consider and hear me",
-   "lest I sleep the sleep of death",
-   "lest mine enemy say I have prevailed"
+   "consider and hear",
+   "lighten mine eyes",
+   "the enemy prevailing",
+   "God's honour"
   ],
+  "range": "3-4",
+  "pericope_label": "Consider and hear me, O LORD my God: lighten mine eyes",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -144,54 +211,92 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.55
+    "expansion": 0.15
    }
-  },
-  "range": "3-4",
-  "pericope_label": "Consider and hear me, O LORD my God: lighten mine eyes"
+  }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Augustine of Hippo",
+   "Adam Clarke",
+   "Albert Barnes",
+   "C.H. Spurgeon",
    "John Wesley"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill maps the progress in three steps, from complaining to praying and from praying to believing, and is careful that the trust rests not on bare absolute mercy but on grace as displayed in the plenteous redemption that is by Christ."
+    "summary": "Augustine: do not take credit for not being moved; salvation is in Christ the Wisdom of God; singing with the heart and chanting with works."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: hope as a shield against despair; Gill: trust in mercy as shown in redemption through Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: confidence unshaken; the psalm closes in song and retracts the charge of forgetfulness."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears the change in the sound, the emphatic pronoun and a Hebrew rhythm with a dying fall, and notes a closing clause in the Greek and Latin found in no manuscript. Keil and Delitzsch count three lines of joyous anticipation after five of lament and four of prayer, and find in the last two iambics the point where the song sinks to rest and peace reigns in the depth."
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Barnes: the emphatic \"but I\", the Hebrew verbs of trusting, and the meaning of \"dealt bountifully\"."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sets the account as a bargain, the sorrows deep and long continued but life in God's favour, so that a moment of such joy is worth a year of sorrow; and he prints a long extract from a four-hundred-year-old Scottish Psalter whose author reads the opening cry as the yearning of holy men for the coming of Christ. Wesley explains the past tense as the prophets' way of speaking of deliverances still to come."
+    "summary": "Wesley and Clarke: future deliverance spoken of as already come; joy of the heart when guilt is taken away."
    }
   ],
   "debates": [
-   "Whether the closing song records a deliverance received or anticipates one still to come",
-   "Whether the additional clause in the Greek and Latin belongs to the text"
+   {
+    "question": "Is the bountiful dealing past or promised?",
+    "sides": [
+     {
+      "position": "Already granted",
+      "holders": [
+       "Barnes",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Promised and spoken of as if done",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "The medieval Scottish Psalter Clarke prints, which makes the psalm's complaint the Church's longing for Christ's coming"
+   {
+    "voice": "Ellicott",
+    "note": "Notes that the Septuagint and Vulgate carry a further clause not found in any Hebrew manuscript."
+   }
   ],
   "themes": [
-   "but I have trusted in thy mercy",
-   "from complaining to believing",
-   "the song sinks to rest",
-   "he hath dealt bountifully with me"
+   "but I have trusted",
+   "my heart shall rejoice",
+   "I will sing",
+   "dealt bountifully"
+  ],
+  "range": "5-6",
+  "pericope_label": "But I have trusted in thy mercy: I will sing unto the LORD",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -210,13 +315,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.19
    }
-  },
-  "range": "5-6",
-  "pericope_label": "But I have trusted in thy mercy: I will sing unto the LORD",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  }
 }

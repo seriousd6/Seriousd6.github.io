@@ -1,96 +1,88 @@
 {
  "1": {
   "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
+   "Augustine of Hippo",
    "John Gill",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Adam Clarke",
    "John Wesley",
-   "Matthew Henry",
-   "John Calvin",
-   "Augustine",
-   "C.H. Spurgeon"
+   "John Calvin"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott holds the text of the second verse exceedingly corrupt, prefers the ancient versions' first person, and denies that the thought of merit could have been the original sense, since the good in question means happiness and not conduct; Keil and Delitzsch find a writer in danger of death whose cry for help is swallowed up by a settled calm and a bright hope."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke is convinced that every verse of the psalm belongs to Jesus Christ and none other, reads the opening as the prayer of the man Christ Jesus in the garden, and notes that the name used is the one signifying the strong God; Wesley takes the second verse to mean that God is not capable of any advantage from our service."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: Christ speaks in the human nature he assumed; God requires not our goods."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reports the Jewish expositors divided over the title, between a psalm fit to be written in letters of gold and one fit to be engraven on a durable pillar; Gill takes the prayer as proper to Christ as man and defends the supplied words of the address from the Targum and the Jewish commentators."
+    "summary": "Calvin: no service can merit God's favour; Gill: Christ addresses his own soul."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry takes the golden sense of the title because the psalm speaks so plainly of Christ and his resurrection, and reads David first with Christ by application; Spurgeon presses the second verse to its limit, that God would have been inconceivably glorious had the race perished and no atonement been offered."
+    "summary": "Poole and Spurgeon: whose person speaks is a great question; Jesus vowed allegiance in his heart."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads the whole as the words of our King, speaking in the character of the human nature he assumed."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: a prayer of trust; the text of verse 2 corrupt and variously rendered."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: God has no need of our service; the Messiah speaks, as man supported by the Divinity within."
    }
   ],
   "debates": [
    {
-    "issue": "Whose voice speaks in the psalm",
-    "positions": [
+    "question": "In whose person does the psalm speak?",
+    "sides": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke holds that every verse belongs to Jesus Christ and none other, some parts never having applied to David."
+      "position": "Christ, in the human nature he assumed, from the opening",
+      "holders": [
+       "Augustine",
+       "Gill",
+       "Clarke",
+       "Spurgeon"
+      ]
      },
      {
-      "school": "latin-fathers",
-      "view": "Augustine has our King speak throughout in the character of the human nature he assumed."
-     },
-     {
-      "school": "puritan-evangelical",
-      "view": "Henry reads David first and Christ by application, noting at each turn where the verse is applicable to him."
-     },
-     {
-      "school": "grammatical-historical",
-      "view": "Keil and Delitzsch keep to David throughout, a friend of God in danger of death whose confidence is unshaken."
-     }
-    ]
-   },
-   {
-    "issue": "Whether the clause about goodness not extending to God can bear the sense given it",
-    "positions": [
-     {
-      "school": "puritan-evangelical",
-      "view": "Henry and Spurgeon build on it the doctrine that God has no need of our services and is happy without us, so that we can merit nothing."
-     },
-     {
-      "school": "grammatical-historical",
-      "view": "Ellicott holds the text corrupt, the words about the soul a mere gloss, and the thought of merit impossible in the original, since the good meant is happiness and not conduct."
+      "position": "David, rising later to speak of Christ",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Keil and Delitzsch"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "view": "That the title's meaning is genuinely undecided among the Jewish expositors, between letters of gold and an inscription on a pillar, and need not be settled to read the psalm."
+    "voice": "Ellicott",
+    "note": "Holds that the text of verses 2-3 is exceedingly corrupt and follows the versions in reading \"I said\"."
    }
   ],
   "themes": [
-   "the title Michtam",
-   "preserve me, O God",
-   "David or Christ as the speaker",
-   "my goodness extendeth not to thee",
-   "the corruption of the text"
+   "michtam",
+   "whose person speaks",
+   "merit of service",
+   "refuge in God"
   ],
+  "range": "1-2",
+  "pericope_label": "Preserve me, O God: thou art my Lord, my goodness extendeth not to thee",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -109,75 +101,85 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.04
    }
-  },
-  "range": "1-2",
-  "pericope_label": "Preserve me, O God: thou art my Lord, my goodness extendeth not to thee"
+  }
  },
  "3": {
   "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Augustine"
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the saints those set apart by the Father, expiated by the blood of Christ and sanctified by the Spirit, and explains the phrase about the earth as marking the place of their abode rather than distinguishing them from the saints in heaven."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes it a standing requirement that saints on earth we must be or we shall never be saints in heaven, and holds the paradox that the excellent ones are sometimes so poor that they need our goodness extended to them; he also supplies the epigram that whoever thinks one God too little will find two too many and yet hundreds not enough."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke suggests the apostles, or even the angels, and applies the multiplied sorrows to those still seeking another Messiah; Wesley refuses the Christological reference at this verse, since the goodness of Christ was principally designed for sinners."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott calls the verse unintelligible as it stands, proposes an emendation making the saints themselves the excellent, renders the next verse of those who change to another god, and finds in the libations of blood the rites of Moloch and Chemosh."
-   },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine reads the earth of the citizens of the heavenly Jerusalem, whose conversation is fixed by the anchor of hope in that country although they are as yet conversant in the flesh here."
+    "summary": "Augustine: the multiplied infirmities lead them to the Physician; the assemblies become spiritual, not by blood of cattle."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: charity to saints in God's place; separation from idolatry; Gill: the saints sanctified by election, redemption and calling."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: kindness to the saints for God's sake; the sorrow of idolatry; abhor false rites."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: antithesis of saints and idolaters; sorrows or idols; blood offerings."
    }
   ],
   "debates": [
    {
-    "issue": "Whether this verse speaks of Christ or of David",
-    "positions": [
+    "question": "Whose goodness reaches the saints?",
+    "sides": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Wesley grants the sense but refuses the reference, since it agrees more properly with David than with Christ, whose goodness was imparted to sinners."
+      "position": "David's goodness, shown in kindness to the saints for God's sake",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Barnes"
+      ]
      },
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke keeps the Messianic reading and makes the saints the first planters of Christianity, with the angels perhaps included."
+      "position": "Christ's goodness, shed on the saints he has set apart",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Augustine"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "the saints that are in the earth",
-   "the excellent ones",
-   "hastening after another god",
-   "drink offerings of blood",
-   "refusing to name the gods"
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "Reads the multiplied infirmities as turning the people toward the Physician, not as punishment."
+   }
   ],
+  "themes": [
+   "saints",
+   "idolatry",
+   "sorrows",
+   "separation from false worship"
+  ],
+  "range": "3-4",
+  "pericope_label": "The saints that are in the earth: their sorrows shall be multiplied that hasten after another god",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -196,72 +198,96 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.61
+    "expansion": 0.07
    }
-  },
-  "range": "3-4",
-  "pericope_label": "The saints that are in the earth: their sorrows shall be multiplied that hasten after another god"
+  }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
    "John Wesley",
-   "Keil and Delitzsch",
-   "C.H. Spurgeon"
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "Adam Clarke",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill reads the portion against the Levitical priests who had no inheritance in Canaan but had the Lord for their part, and argues that the pleasant places are persons rather than places, the chosen ones given to Christ as his portion."
+    "summary": "Augustine: the Lord is the portion of the saints, and the Church is included in the Head's inheritance."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: resting in the only true God, despising what the world counts excellent; Gill: Christ as priest, the church his lot."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry draws the rule that gracious persons, though they still covet more of God, never covet more than God, and that those whose lot is cast in a land of light may say the lines have fallen pleasantly, much more those who have Immanuel's love and not only Immanuel's land; Spurgeon finds that obedience itself led into pleasant places, the joy set before Christ sending its splendour down the rugged way of the cross."
+    "summary": "Poole and Spurgeon: God as the portion; the pleasant lines of obedience and the knowledge of the true God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: the Levitical portion; the measuring lines of the land."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes the lot given the Messiah the redemption of mankind, the cup a cup of suffering drunk for their sake through which he imparts the cup of consolation, and the heritage an inheritance of immortal spirits; Wesley keeps the plainer image of a feast where each guest had his portion allotted him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott imagines the poet exiled from his inheritance and consoled by a better part that cannot be taken from him, and explains that God does not merely cast a man's lot but holds it fast; Keil and Delitzsch make the charming district into which the lines fall the fellowship of God itself."
+    "summary": "Wesley and Clarke: the cup and lot of the feast; the Messiah's inheritance of immortal spirits."
    }
   ],
   "debates": [
    {
-    "issue": "Whether the pleasant places are places or persons",
-    "positions": [
+    "question": "Whose portion is the Lord?",
+    "sides": [
      {
-      "school": "reformed",
-      "view": "Gill argues for persons, the lines marking out the chosen ones given to Christ, and notes that the word for places is a supplement made by two Jewish commentators."
+      "position": "The psalmist's, in contrast to idols",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Barnes",
+       "Ellicott"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott and Keil and Delitzsch keep the land, the measuring cords falling because the measured portions were distributed by lot."
+      "position": "Christ's as priest and Messiah, with his people included",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Augustine",
+       "Spurgeon"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "the Lord as portion and cup",
-   "the Levitical inheritance",
-   "thou maintainest my lot",
-   "the lines fallen in pleasant places",
-   "a goodly heritage"
+  "outliers": [
+   {
+    "voice": "Clarke",
+    "note": "Hears the cup as the cup of suffering that Christ drank, through which the cup of consolation is imparted."
+   }
   ],
+  "themes": [
+   "portion",
+   "Levites",
+   "cup",
+   "lines",
+   "pleasant places"
+  ],
+  "range": "5-6",
+  "pericope_label": "The Lord is the portion of mine inheritance: I have a goodly heritage",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -279,71 +305,92 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.12
    }
-  },
-  "range": "5-6",
-  "pericope_label": "The Lord is the portion of mine inheritance: I have a goodly heritage"
+  }
  },
  "7": {
   "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
+   "C.H. Spurgeon",
    "John Wesley",
-   "Keil and Delitzsch",
-   "C.H. Spurgeon"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill assigns thanksgiving to Christ as man and Mediator, and guards the object of the setting, which is not the fear of God only nor the book of the law but the Lord himself."
+    "summary": "Augustine: Christ, passing through things temporal, kept his eye on the eternal Lord; death instructs the assumed flesh."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: set God before us, all senses captive to him; grace received by faith; Gill: Christ keeps God before him."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry makes conscience the instructor of the night season, admonishing a man about the duties arising from his choice, and records that the apostle's use of these verses lets them be applied to all Christians; Spurgeon adds that the fear of death once cast its shadow over the Redeemer, who was strengthened by an angel and stayed not his hand until it was finished."
+    "summary": "Poole and Spurgeon: David as a type of Christ; Christ's fear of death and its hope."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB: right hand as honour and defence; the reins as heart and thought."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke dwells on the kidneys, hidden in fat and burnt in sacrifice to signify that the soul's most secret purposes are to be devoted to God, and takes the night seasons for the time of the passion; Wesley marks this verse as the point where David is carried above himself to speak as a type of Christ."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott prefers to render the verb as warning rather than instructing, conscience echoing the voice of God with a root that carries obligation; Keil and Delitzsch find in heart, glory and flesh the spirit, soul and body of the apostle's prayer, expressed here as confident expectation."
+    "summary": "Wesley and Clarke: David carried above himself by prophecy; Peter applies it to Christ's death and resurrection."
    }
   ],
   "debates": [
    {
-    "issue": "Where the psalm becomes messianic",
-    "positions": [
+    "question": "Who is the speaker of verse 8?",
+    "sides": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Wesley locates the turn here, since hitherto David seems to have spoken of himself but is now transported by the spirit of prophecy."
+      "position": "David, then carried above himself to speak as a type of Christ",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
      },
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke recognises no turn, having held from the first that the whole psalm belongs to Christ alone."
+      "position": "Christ as man, applied by Peter",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Spurgeon",
+       "Augustine"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "blessing the Lord for counsel",
-   "the reins instructing in the night season",
-   "I have set the Lord always before me",
-   "at my right hand",
-   "the apostle's use of these verses"
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "Reads even unto night as the experience of death by the assumed flesh."
+   }
   ],
+  "themes": [
+   "counsel",
+   "reins",
+   "the Lord before me",
+   "right hand",
+   "type of Christ"
+  ],
+  "range": "7-8",
+  "pericope_label": "I will bless the Lord, who hath given me counsel: I have set the Lord always before me",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -362,82 +409,125 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.11
    }
-  },
-  "range": "7-8",
-  "pericope_label": "I will bless the Lord, who hath given me counsel: I have set the Lord always before me"
+  }
  },
  "9": {
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "John Wesley"
+   "Augustine of Hippo",
+   "C.I. Scofield",
+   "John Calvin",
+   "Albert Barnes",
+   "C.H. Spurgeon"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill rules out the place of the damned, where Christ never went, concludes that the word is best read of the grave, and takes the path of life for the resurrection shown to Christ by his being raised, the firstfruits of them that slept."
+    "summary": "Augustine: Christ's flesh sleeps in hope; not given to the parts below; the paths of humiliation lead back to life."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: David spoke by prophecy of Christ, whose body saw no corruption; the path of life is blessed immortality; Gill: Christ's soul in paradise, not the place of the damned."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the grave and state of the dead; Christ the first begotten from the dead; the path to everlasting life."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: soul as self, Sheol as the region of death; hope of not dying; a larger hope."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke states that there is no sense in which these words can be spoken of David, holds that the rest in the grave was long enough to prove the death real but too short for corruption, argues from the versions and the manuscripts that the plural of the holy ones is a corruption, and reads the pleasures as an eternal progression; Wesley sets our momentary pleasures against the pleasures of immortal souls enjoying an eternal God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders the word usually given as corruption by a pit, making the clauses synonyms for dying, warns against seeing a conscious reference to immortality here, and yet finds the first faint scintillation of that light, which justifies the use made of the passage in the New Testament."
+    "summary": "Wesley and Clarke: raised from the grave to everlasting felicity; the first out of the regions of death."
    }
   ],
   "debates": [
    {
-    "issue": "Whether the closing verses can be spoken of David at all",
-    "positions": [
+    "question": "Of whom is verse 10 said?",
+    "sides": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke denies it flatly, and rests the resurrection argument on the word for corruption."
+      "position": "David himself, as the hope of not dying",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott renders that word a pit, so that the verse only says God will not abandon his beloved to death, while granting that a larger hope is stirring in it."
+      "position": "David in part, Christ ultimately",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Christ alone, by prophecy, as Peter and Paul apply it",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Spurgeon"
+      ]
      }
     ]
    },
    {
-    "issue": "Whether the holy one of the tenth verse is singular or plural",
-    "positions": [
+    "question": "What does hell mean in verse 10?",
+    "sides": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke finds the singular in several ancient editions and many collated manuscripts and twice in the apostle's quotation, and takes the plural for a corruption or an emphatic singular."
+      "position": "The grave or state of the dead, not the place of the damned",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "JFB"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott adds that the received text's own margin calls the sign of the plural superfluous, and finds the weight of authority for the singular."
+      "position": "Possession by the parts below; the Fathers read it of the soul brought back from hell",
+      "holders": [
+       "Augustine",
+       "Calvin (reporting the Fathers)"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "view": "That the psalmist had no conscious doctrine of immortality here, and that the New Testament use of the passage is nevertheless justified by the larger hope stirring in it."
+    "voice": "Keil and Delitzsch",
+    "note": "Holds that David means himself by thy holy one and that the hope expressed is not dying."
    }
   ],
   "themes": [
-   "my flesh shall rest in hope",
-   "thou wilt not leave my soul in hell",
-   "thine Holy One and corruption",
-   "the path of life",
-   "pleasures for evermore"
+   "glory is the tongue",
+   "resurrection",
+   "sheol",
+   "corruption",
+   "path of life"
+  ],
+  "range": "9-11",
+  "pericope_label": "My flesh shall rest in hope: thou wilt shew me the path of life",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -455,13 +545,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.05
    }
-  },
-  "range": "9-11",
-  "pericope_label": "My flesh shall rest in hope: thou wilt shew me the path of life",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  }
 }

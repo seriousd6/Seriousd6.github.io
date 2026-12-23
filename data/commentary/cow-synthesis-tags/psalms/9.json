@@ -3,104 +3,319 @@
   "range": "1-2",
   "pericope_label": "I will praise thee, O Lord, with my whole heart: the vow of praise, and the riddle of the title",
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "Matthew Henry",
-   "John Calvin",
-   "Adam Clarke",
-   "Charles Ellicott",
    "Keil and Delitzsch",
-   "C.H. Spurgeon"
+   "John Calvin",
+   "C.H. Spurgeon",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Matthew Henry",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Charles Ellicott"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the title as the hidden things of the only-begotten Son, and the gladness as rest in him alone."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill insists the verb means to confess and declare openly in the congregation, so that this is vocal singing with the heart joining rather than mental singing, and lists what the rejoicing is not in; Calvin takes the whole heart for an upright heart against a double one, turns it into an indictment of men who acknowledge God once and then sing triumphs to their own valour, and argues that the psalm as a whole is a prayer that recalls many past deliverances rather than a thanksgiving for one victory."
+    "summary": "Calvin reads the psalm as prayer built on past deliverances; Gill takes the joy to rest in the Lord and in Christ's righteousness."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry calls the title a very uncertain sound, inclines to read it as a tune, and has the joy pass through whatever occasions it and terminate in God rather than the gift; Spurgeon puts the argument in four words, that half heart is no heart, and holds that gratitude for one mercy refreshes the memory as to thousands of others."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke gathers the ancient versions on the title, reports Houbigant’s re-division of the Hebrew into a word for hidden things, notes that several of the fathers took the phrase of the incarnation, and thinks it as painful as useless to follow every conjecture through."
+    "summary": "Poole, Henry, Spurgeon and Scofield leave the title unsolved or read it of the death of the Son; Spurgeon stresses holy mirth."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott notes only that the alphabetic arrangement begins in its completest form, every clause of the first stanza opening with Aleph; Delitzsch rules out both the Greek rendering and Luther’s bolder one on the ground that the preposition occurs once in the text, and traces the Nabal reading revived by Hengstenberg to the same erroneous idea."
+    "summary": "Keil and Delitzsch, Ellicott and Barnes treat the title as a tune and note the alphabetic form."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke rejoices in God as his portion."
    }
   ],
   "debates": [
    {
-    "question": "What does the title of the psalm mean?",
+    "question": "What does the title Muth-labben mean?",
     "sides": [
      {
-      "position": "a tune or an instrument, the occasion being the nations that opposed David’s settlement on the throne",
+      "position": "A tune or the first words of a known song",
       "holders": [
-       "Matthew Henry"
+       "Keil and Delitzsch",
+       "Calvin",
+       "Henry"
       ]
      },
      {
-      "position": "the opening of a well-known song to whose tune the psalm was set",
+      "position": "The death of a champion or of the Son, read as the psalm's subject",
       "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "the death of the strong man who went out between the camps, that is Goliath",
-      "holders": [
-       "the Chaldee, reported by Adam Clarke"
-      ]
-     },
-     {
-      "position": "the secrets or the infancy of the Son, read by some of the fathers of the incarnation",
-      "holders": [
-       "the ancient versions and Houbigant, reported by Adam Clarke"
-      ]
-     },
-     {
-      "position": "all such conceits rest on an erroneous idea, the Nabal transposition included",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is the psalm a thanksgiving for one victory?",
-    "sides": [
-     {
-      "position": "no: the greater part is praise, but the whole ought to be considered a prayer, in which many deliverances are recalled to open the gate of prayer for the trouble now upon him",
-      "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "it is a triumph in the defeat of the nations that opposed his settlement on the throne",
-      "holders": [
-       "Matthew Henry"
+       "Spurgeon",
+       "Scofield",
+       "Augustine"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Calvin alone turns the whole heart into a charge against victorious generals, who had solemn thanksgivings decreed in their names and abused them under a false pretence to get an opportunity for boasting.",
-   "Gill alone notes that the Chaldee makes the object of the rejoicing the Word."
+   {
+    "voice": "Augustine",
+    "note": "Reads the title wholly of Christ, the only-begotten Son, and reasons from the absence of \"his\" and the many words about the Gentiles."
+   }
   ],
   "themes": [
-   "a title nobody can read",
-   "a heart undivided or not a heart at all",
-   "praise that must be told to others",
-   "joy that stops at the giver"
+   "title Muth-labben",
+   "alphabetic psalm",
+   "whole heart",
+   "joy in God alone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "3": {
+  "range": "3-6",
+  "pericope_label": "Thou hast rebuked the heathen, thou hast destroyed the wicked: cities whose very memory is perished",
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "C.H. Spurgeon",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the verses said to Christ and reads the enemy as the devil."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin credits victory to God's free favour; Gill reads enemies turned back, even at Christ's arrest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole identifies the nations as Philistines and others and sets out readings of verse 6; Spurgeon hears the Redeemer's triumph."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch work on the Hebrew: stumbling, blotting out, the missing daleth stanza."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke takes the heathen of the Canaanite nations and the fall of enemies as a figure of sin losing its power."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the heathen of verse 5?",
+    "sides": [
+     {
+      "position": "Philistines and neighbouring nations of David's time",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Barnes (those named as enemies)"
+      ]
+     },
+     {
+      "position": "Canaanite nations",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Those who resisted the apostles' preaching, said to Christ",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is verse 6 to be read?",
+    "sides": [
+     {
+      "position": "The enemy's ruin is finished for ever",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Sarcasm, or a recital of what the enemy once did",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The devil, whose swords are false opinions",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "Reads verses 5 and 6 of Christ, the apostles and the devil, not of David's wars."
+   }
+  ],
+  "themes": [
+   "enemies turned back",
+   "righteous judge",
+   "the heathen rebuked",
+   "name put out",
+   "Daleth stanza"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "7": {
+  "range": "7-10",
+  "pericope_label": "But the Lord shall endure for ever: a throne prepared for judgment and a refuge for the oppressed",
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Gill",
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Adam Clarke",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine ties the throne to Christ judged and returning to judge, and reads the poor as those who love nothing perishable."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin answers the temptation of the weak at God's delay; Gill takes the judgment as universal and the name as gospel grace in Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon draw comfort from God's eternal throne, the refuge city and the knowledge of his name."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Barnes explain the Hebrew words for enthroned, refuge, trouble and seek."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke ground trust in the name in God's faithfulness known by experience."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the Lord's throne here?",
+    "sides": [
+     {
+      "position": "God's eternal rule, a comfort in the ruin of enemies",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Barnes",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Christ judged and returning in judgment",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "Reads the poor as those who choose poverty; the name as known only when he is known whose name it is."
+   }
+  ],
+  "themes": [
+   "eternal throne",
+   "universal judgment",
+   "refuge",
+   "knowing the name"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -123,327 +338,88 @@
    }
   }
  },
- "3": {
-  "range": "3-6",
-  "pericope_label": "Thou hast rebuked the heathen, thou hast destroyed the wicked: cities whose very memory is perished",
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fills the clauses with instances, from the Philistines turning back at their champion’s death to the retreat of sin and Satan and antichrist, reports the Targum and Kimchi and Jarchi on who is meant by the heathen and the enemy, and settles on antichrist rather than Satan for the one addressed."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke turns the turning back inward, as the sign of a nearly approaching conquest over sin, guesses the Canaanitish nations for the blotted-out heathen, and argues from the extinct Hivites and Perizzites that for ever and ever here has its proper sense of endless."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott works the stanza as grammar and text, allowing the opening clause to be temporal or causal or both, preferring stumble through weakness to fall, reading blotted out as a name erased from the civil roll, refusing the vocative in the last verse as unintelligible, and noting that the Daleth stanza is missing; Delitzsch reads the strophe letters structurally, takes the thanksgiving as the sum of many judgments rather than one, follows Hengstenberg in seeing the Amalekites beside the Ammonites, and makes the contrast with the abiding throne the strophe’s point."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who are the heathen whose cities are blotted out?",
-    "sides": [
-     {
-      "position": "the Canaanitish nations, whose extinction proves the phrase for ever and ever means endless",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "not the Philistines of the Targum and Kimchi, nor Jarchi’s Esau, nor Amalek, but antichrist and the antichristian states",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "the Ammonites, and at the same time the Amalekites, threatened since the time of Moses with a blotting out of their remembrance",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "no particular nation: the point is the evanishment of great cities from history, as with Sodom and Gomorrha",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is the last verse of the stanza addressed to the enemy?",
-    "sides": [
-     {
-      "position": "no, the vocative gives no intelligible meaning; render it as a statement, the enemy is made an utter wreck and perpetual ruin",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "the verse is better re-rendered to the same effect, the enemy desolated for ever and his cities destroyed",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "the address stands, and the question is only who is addressed",
-      "holders": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "Ellicott alone reaches outside the commentators for illustration, citing Shakespeare on the Judge whom no king can corrupt and Browning on a city turned overnight to ashes.",
-   "Ellicott alone records that the Greek and the Latin read with a sound in the last verse, which he takes for the crash of falling cities."
-  ],
-  "themes": [
-   "enemies who stumble as they retreat",
-   "a throne occupied while cities fall",
-   "a name struck off a register",
-   "a missing letter in the acrostic"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.43
-   }
-  }
- },
- "7": {
-  "range": "7-10",
-  "pericope_label": "But the Lord shall endure for ever: a throne prepared for judgment and a refuge for the oppressed",
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "C.H. Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the enthronement as the unchangeableness and power of God and applies it to Christ, who sits King until his enemies are made his footstool, fixes the scope of the judgment from Ben Melech’s note that the word means the whole habitable earth, catalogues the oppressions the crushed must carry, and requires a knowledge of the name that is affectionate and experimental rather than notional."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon argues from the past to the future, since the same Almighty fills the throne, takes the throne prepared for judgment as a promise about the swiftness of divine justice in a court where no suitor is worn out by waiting, and compresses the refuge into a line, that there were cities of refuge under the law and God is our refuge-city under the gospel."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes providence as a whole founded in righteousness and truth, and wants the knowledge of God experimental rather than reported; Wesley sets the abiding Lord against perishing cities and peoples, and takes the name for infinite power and wisdom and faithfulness and goodness, with the experience of past faithfulness as the ground of confidence."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the line as enthronement rather than endurance, marks the emphatic pronoun, calls the refuge a citadel into which the persecuted retreat, and derives the verb for seeking from a root meaning to frequent a place, possibly the Temple courts; Delitzsch glosses the refuge as a high steep place out of reach of danger, a figure David knew from his time of persecution, and the oppressed as those broken in pieces and completely crushed."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the line say that the Lord endures or that he sits enthroned?",
-    "sides": [
-     {
-      "position": "enthroned: the clause is in close parallelism with the next, that judgment has erected his throne",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "he shall sit for ever, which a Jewish writer paraphrases as sitting in rest and quiet, and which the Chaldee refers to the Word of the Lord",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "the point is simply that cities and people may perish while the Lord abides",
-      "holders": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does a throne prepared for judgment imply?",
-    "sides": [
-     {
-      "position": "the swiftness and impartiality of divine justice, a court with no delays and no respect of persons",
-      "holders": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "position": "the universality of the judgment, since the word for world covers every country of the habitable earth",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "that all the dispensations of providence are founded in righteousness and truth",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "Gill alone presses the distinction between knowing God notionally or professionally and knowing him affectionately, spiritually and experimentally.",
-   "Delitzsch alone derives the word for the oppressed from a root meaning to pulverise, so that the sufferer is overwhelmed to the point of being completely crushed."
-  ],
-  "themes": [
-   "a throne that outlasts cities",
-   "a court without delays",
-   "a citadel for the crushed",
-   "a name that works as a watchword"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.42
-   }
-  }
- },
  "11": {
   "range": "11-12",
   "pericope_label": "Sing praises to the Lord, which dwelleth in Zion: he maketh inquisition for blood and forgetteth not the cry",
   "voices": [
-   "John Gill",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
    "Matthew Henry",
+   "John Gill",
+   "C.H. Spurgeon",
    "Adam Clarke",
+   "Augustine of Hippo",
    "Charles Ellicott",
-   "John Wesley"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry reads the turn to others as characteristic of praise itself, makes the dwelling in Zion the hinge since the special residence of grace is the church of which Zion was a type, hears the summons running both to David’s subjects and to his neighbours, and expounds the inquisition as a remembering of every drop of innocent blood, with the cry of the humble sealed up among God’s treasures."
+    "summary": "Augustine reads Zion as the Church that watches, and verse 12 of martyrs and the last judgment."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill allows praise by celebrating God’s perfections and by living to his glory but insists the word here means praise sung in musical notes and sung by the saints in concert, and prefers to read God as searching out the privily shed blood of his saints rather than, with the Arabic, remembering the man who sheds it."
+    "prevalence": "several",
+    "summary": "Calvin and Gill: God's deeds are to be told beyond Judea; he seeks out his saints' blood."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole, Henry and Spurgeon: Zion as the place of his grace; praise is contagious; the martyrs' blood remembered."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB: the Hebrew titles and the avenger of blood."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the summons into a rebuke of professing Christians who seldom speak about God because they have nothing to say, and widens the inquisition from the neighbours of Israel to every nation that has made destructive wars for territory or commerce; Wesley identifies Zion as the place of the gracious presence and the people as the heathen nations, and grants the delay while denying the forgetfulness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads the clause as a reason rather than a condition, identifies the figure as the goel bound by custom to avenge a murdered kinsman, puts the verbs in the past, and prefers the afflicted to the humble while denying that the two forms of the root carry the ethical and physical distinction usually alleged."
+    "summary": "Wesley and Clarke: the heathen nations are to be told; the duty to recommend God."
    }
   ],
   "debates": [
    {
-    "question": "Whose blood is sought, and by whom?",
+    "question": "Who is the \"them\" God remembers in verse 12?",
     "sides": [
      {
-      "position": "God seeks the blood of his saints, searching out what was privily shed as he searched out Abel’s",
+      "position": "The humble and oppressed",
       "holders": [
-       "John Gill"
+       "Poole",
+       "Wesley",
+       "Barnes"
       ]
      },
      {
-      "position": "God remembers the man who seeks their blood",
+      "position": "The bloodshed itself, as an inquest",
       "holders": [
-       "the Arabic version, reported by John Gill"
-      ]
-     },
-     {
-      "position": "God acts as the goel, the nearest relative bound by custom to avenge the murdered",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who is called to account for shed blood?",
-    "sides": [
-     {
-      "position": "the wicked neighbours of Israel, who used them barbarously and gave no quarter",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "every nation that has made destructive wars to enlarge its territory or extend its commerce",
-      "holders": [
-       "Adam Clarke"
+       "Gill (first reading)",
+       "Calvin (in the Hebrew order)"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Clarke alone turns the verse on his own readers, observing that Christians so called seldom speak about God when they meet, because they have nothing to say.",
-   "Gill alone argues from the word itself that the praise meant is sung, the same term being used of the singing of birds."
+   {
+    "voice": "Clarke",
+    "note": "Laments that Christians who meet seldom speak of God, because they have nothing to say."
+   }
   ],
   "themes": [
-   "praise recruited rather than performed alone",
-   "a God who inhabits a hill",
-   "blood searched for rather than reported",
-   "a cry kept among treasures"
+   "praise among the nations",
+   "Zion",
+   "avenger of blood",
+   "martyrs"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -462,7 +438,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.07
    }
   }
  },
@@ -470,85 +446,105 @@
   "range": "13-14",
   "pericope_label": "Have mercy upon me, O Lord: lifted from the gates of death to praise in the gates of the daughter of Zion",
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "John Calvin",
    "Keil and Delitzsch",
-   "C.H. Spurgeon"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Spurgeon traces the turn to petition through memory and confidence, admires the prayer as a model that breathes humility and appeals to the right attributes, calls the sentence a little prayer-book holding the soul and marrow of prayer, borrows Trapp on God reserving his hand for a dead lift, and insists the stated object is God’s glory and not relief."
+    "summary": "Augustine reads the singular \"me\" of the one who intercedes for the saints and the gates allegorically."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill draws the doctrine that a man already called by grace still needs fresh discoveries of pardoning mercy and flees to God rather than the creature, pleading neither dignity nor righteousness nor merit, and measures the promise honestly, since all thy praise can only mean as much of God’s goodness as one man had experience of and could observe."
+    "prevalence": "several",
+    "summary": "Calvin takes the verse as the second part, prayer following thanksgiving; Gill reads the gates of Zion as the church's ordinances."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the brink of the grave, and mercy sought so that God may be praised."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Barnes and JFB: the gates of the realm of the dead and the Hebrew form of the plea."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sets the verse in the psalm’s argument, where David claims his own part in the maxims he has laid down, and keeps the two sets of gates in one sentence, the open grave against the ordinances by which a soul is helped forward; Wesley reads the second gates as the great assemblies and explains the daughter as the people who meet in the city, cities being as it were mothers to their people."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Delitzsch states the reversal that makes praise possible, that the church has been rescued from death while those who wanted death to overtake it have fallen a prey to death themselves."
+    "summary": "Wesley and Clarke: the gates of Zion as the great assemblies; rescue to show forth praise."
    }
   ],
   "debates": [
    {
-    "question": "What are the gates of the daughter of Zion?",
+    "question": "Is verse 13 a present prayer or a recalled one?",
     "sides": [
      {
-      "position": "all the ordinances of God by which the soul is helped forward to heaven, set against the open grave",
+      "position": "A present prayer after thanksgiving",
       "holders": [
-       "Adam Clarke"
+       "Calvin",
+       "Spurgeon"
       ]
      },
      {
-      "position": "the great assemblies, the daughter being the people who live and meet together in the city",
+      "position": "The cry of the afflicted recalled, as already answered",
       "holders": [
-       "John Wesley"
+       "Keil and Delitzsch"
       ]
      }
     ]
    },
    {
-    "question": "Why is the mercy asked for?",
+    "question": "What are the gates of the daughter of Zion?",
     "sides": [
      {
-      "position": "for God’s glory, not for relief: the saints want mercy’s diamond so that others may see it flash and admire the giver",
+      "position": "Great public assemblies of the people",
       "holders": [
-       "C.H. Spurgeon"
+       "Poole",
+       "Wesley"
       ]
      },
      {
-      "position": "because a man called by grace still needs fresh pardon, supply, support and deliverance from enemies inward and outward",
+      "position": "The church and its public ordinances",
       "holders": [
-       "John Gill"
+       "Gill"
+      ]
+     },
+     {
+      "position": "The highest purposes, or the sacraments and the beginnings of faith",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Spurgeon alone divides the psalmist’s whole time between praising and praying, and asks how it could have been spent more profitably.",
-   "Gill alone qualifies the vow, since the instances of divine grace are too many to be reckoned up in order in the present state of things."
+   {
+    "voice": "Augustine",
+    "note": "Gives an allegorical reading of the gates of death and of Zion, and takes the singular \"me\" of the one who intercedes."
+   }
   ],
   "themes": [
-   "a prayer short enough to be a book",
-   "a dead lift out of a gateway",
-   "two sets of gates compared",
-   "mercy wanted for someone else to see"
+   "mercy",
+   "gates of death",
+   "gates of Zion",
+   "praise"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -566,7 +562,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.7
+    "expansion": 0.12
    }
   }
  },
@@ -575,104 +571,90 @@
   "pericope_label": "The heathen are sunk down in the pit that they made: the Lord is known by the judgment which he executeth",
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Augustine of Hippo",
+   "C.H. Spurgeon",
    "John Wesley",
-   "C.H. Spurgeon"
+   "Charles Ellicott"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill marks this as the praise he had promised, occasioned by the destruction of God’s enemies, refuses Kimchi’s Philistines in favour of the antichristian states to be destroyed at Armageddon, traces the metaphor to hunters digging pits for wild beasts, and reads the coming judgment as a retaliation measured out in kind."
+    "summary": "Augustine: punishment from the sinner's own works; the foot is love, the snare crafty devising."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the judgment so plain it cannot be ascribed to nature or fortune; Gill: the heathen as nations of the earth prophetically."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon finds the justice of the judgment in its economy, since God makes the wicked their own executioners and a snare laboriously made catches its own maker, argues that the punishment of sin is required by what God is and that a ruler who winked at evil would be known to be evil himself, and treats the two untranslated words as a summons to the reader to pause and adjust his heart."
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the wicked fall in their own destruction; Higgaion Selah a call to meditate."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Keil and Delitzsch and Ellicott: \"the nations\", the verb for sinking, Higgaion and the reading of the verb."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke cautions that not every casualty can properly be called a judgment, since judgment is God’s strange work and leaves no natural causes to which the calamity could legally be attributed, adds that nothing a wicked man does is not against his own interest, and reports the view that the closing words direct the players; Wesley leaves the first of them open between a musical term and a note of attention."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott recasts the line as two finished clauses, Jehovah hath made himself known, he hath executed judgment, and counts the occurrences of the first untranslated word, which is rendered elsewhere as meditation and as solemn sound, concluding that it probably marks a change in the music or a direction to one part of the orchestra."
+    "summary": "Clarke and Wesley: self-inflicted harm of the wicked; Higgaion as meditation or a note of attention."
    }
   ],
   "debates": [
    {
-    "question": "Are the two untranslated words a musical direction or a call to meditate?",
+    "question": "What do Higgaion and Selah mark?",
     "sides": [
      {
-      "position": "probably a change in the music, or with the second word a direction to one part of the orchestra, though both senses are etymologically possible",
+      "position": "A call to meditate and pause",
       "holders": [
-       "Charles Ellicott"
+       "Spurgeon",
+       "JFB",
+       "Clarke"
       ]
      },
      {
-      "position": "either a musical term or a note of attention, the matter deserving consideration",
+      "position": "A change of music or direction to the orchestra",
       "holders": [
-       "John Wesley"
+       "Ellicott"
       ]
      },
      {
-      "position": "both: meditate on this and mark it well, though some take the words for a direction to the players",
+      "position": "A musical term or a note of attention",
       "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "a summons to the reader to pause, consider and tune his instrument",
-      "holders": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why is God known by the judgment he executes?",
-    "sides": [
-     {
-      "position": "because his holiness and abhorrence of sin are displayed in judging, as a ruler reveals his nature by what he punishes",
-      "holders": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "position": "because the judgment on antichrist will make his name and perfections known in all the earth",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "because when judgment is executed there are no natural causes to which such calamities can be attributed, so his mind is plainly seen",
-      "holders": [
-       "Adam Clarke"
+       "Wesley",
+       "Poole"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Spurgeon alone lists the self-destructions that parallel the pit, with drunkards killing themselves, prodigals beggaring themselves and the envious eating their own hearts.",
-   "Clarke alone notes that the wicked man takes more pains to destroy his soul than the righteous man takes to have his saved."
+   {
+    "voice": "Clarke",
+    "note": "Says judgment is God's strange work and not every casualty is rightly called a judgment of God."
+   }
   ],
   "themes": [
-   "a hunter in his own pitfall",
-   "judgment as self-disclosure",
-   "two words left untranslated",
-   "a retaliation measured in kind"
+   "wicked caught in own snare",
+   "Higgaion",
+   "God known by judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -691,7 +673,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.49
+    "expansion": 0.14
    }
   }
  },
@@ -699,97 +681,90 @@
   "range": "17-18",
   "pericope_label": "The wicked shall be turned into hell: yet the needy shall not alway be forgotten",
   "voices": [
-   "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley",
    "Keil and Delitzsch",
-   "C.H. Spurgeon"
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "C.H. Spurgeon",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill rejects the rendering return to the dust on the ground that it is common to the righteous as well, takes the place named for the place of torment to which the wicked go at once and are remanded in soul and body after the judgment, and keeps both halves of the promise to the needy, who are never forgotten yet may seem so for a long time."
+    "summary": "Augustine reads the verse as a handing over to their own desires and the poor man's patience that does not perish."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: a statement of the end of the wicked; Gill: Sheol as the place of torment; the poor engraven on God's hands."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon spells out who is caught by the warning, the moral who are not devout and the honest who are not prayerful among them, holds that forgetfulness looks a small sin yet brings eternal wrath, and answers the fear of the needy by setting divine assurance against Satan’s word that their hope shall perish."
+    "prevalence": "several",
+    "summary": "Poole sets out grave or perdition; Spurgeon warns of the forgetters of God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Barnes and JFB press the Hebrew: return to Sheol, Sheol as grave and then place of punishment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps the traditional sense of the verb and presses its emphasis, distinguishes forgetting from ignorance and turns the warning on his own reader, and accounts for delayed deliverance by the greater confusion of enemies and the greater manifestation of mercy; Wesley defines forgetting as not regarding God nor his precepts nor his threatenings."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the received rendering most unfortunate, since the verb is to return and the destination the grave or the unseen world, ties the verse to the previous one because the wicked bring about their own destruction, and notes that the negative in the next verse stands emphatically at the head and governs both clauses; Delitzsch reads the prayer as growing more confident because an act of judgment has already been witnessed."
+    "summary": "Wesley and Clarke: forgetting God; delayed deliverance of the needy."
    }
   ],
   "debates": [
    {
-    "question": "Where do the wicked go?",
+    "question": "What does Sheol mean in verse 17?",
     "sides": [
      {
-      "position": "they return to the grave, that is to dust or to the unseen world; the received rendering is most unfortunate and the verbs may even be imperative",
+      "position": "The grave, a return to dust",
       "holders": [
-       "Charles Ellicott"
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Calvin (the grave)"
       ]
      },
      {
-      "position": "to the place of torment where devils and damned spirits are, since returning to dust is common to righteous and wicked alike",
+      "position": "The place of the wicked, of punishment",
       "holders": [
-       "John Gill"
+       "Gill",
+       "Poole (preferred)",
+       "Barnes"
       ]
      },
      {
-      "position": "headlong into hell, down into hell, the original being very emphatic",
+      "position": "A handing over to their own desires",
       "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who are the forgetters of God?",
-    "sides": [
-     {
-      "position": "nations and individuals who know God and are nevertheless unmindful of him in their designs and works",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "those who do not regard God, nor his precepts, nor his threatenings",
-      "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "the moral who are not devout, the honest who are not prayerful, the benevolent who are not believing, the amiable who are not converted — far more numerous than the profligate",
-      "holders": [
-       "C.H. Spurgeon"
+       "Augustine"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Clarke alone breaks off to address his reader directly, asking whether he is forgetful of his Maker and of him who died for him.",
-   "Gill alone measures the seeming forgetfulness by the periods of the holy city trodden under foot and the witnesses prophesying in sackcloth."
+   {
+    "voice": "Spurgeon",
+    "note": "Names the moral, the honest and the amiable who are not converted among the forgetters of God."
+   }
   ],
   "themes": [
-   "a verb that decides a doctrine",
-   "forgetting counted as wickedness",
-   "a negative that governs two clauses",
-   "waiting that is not in vain"
+   "Sheol",
+   "forgetting God",
+   "the needy not forgotten",
+   "patience of the poor"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -808,7 +783,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.56
+    "expansion": 0.15
    }
   }
  },
@@ -816,89 +791,82 @@
   "range": "19-20",
   "pericope_label": "Arise, O Lord; let not man prevail: that the nations may know themselves to be but men",
   "voices": [
-   "John Gill",
-   "Adam Clarke",
+   "John Calvin",
+   "Keil and Delitzsch",
    "Charles Ellicott",
+   "Adam Clarke",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "C.H. Spurgeon"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the prayer of the future judgment and the lawgiver as Antichrist, the nations as men set free by the Son of Man."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the summons as double, to the destruction of the enemies and the salvation of the people, and keeps the received reading of the last petition, praying that fear be injected into a bold and fearless generation who neither fear God nor regard men, as it will be at the destruction of Babylon."
+    "summary": "Calvin: God arises when his judgment is seen; fear subdues the reprobate by force and the chosen willingly."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon makes prayer the believer’s weapon of war and God the ally who lies in ambush until faith cries Arise, warns that he who is now all tenderness will show no compassion to those who had no tears of repentance, finds it astonishing that men grow vain enough to deny being men, and closes by recommending the psalm be read again as the triumphal hymn of the Redeemer."
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: proud spirits must learn they are but men."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB: the verb for defiance, enosh, and the reading of morah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke renders the last petition as a prayer for a teacher to be placed among them, citing the versions and two older English renderings against the reading fear, makes the lesson evangelical so that the Gentiles learn by preaching that they need the salvation Christ provided, and closes by quoting Horsley’s three-part division of the psalm."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott sharpens the petition to let not mere man be defiant, states the textual difficulty in the last verse, reports that the Greek and the Latin and the Syriac read place a lawgiver over them and that Hitzig conjectured set a guard upon them, and takes the received text to mean put a terror upon them."
+    "summary": "Clarke reads \"teacher\" and prays for deliverance now."
    }
   ],
   "debates": [
    {
-    "question": "What is asked for in the final petition?",
+    "question": "What is put over the nations in verse 20?",
     "sides": [
      {
-      "position": "a teacher or legislator placed among them, which is the reading of every version but one and was caught by two older English renderings",
+      "position": "Fear or dread",
       "holders": [
-       "Adam Clarke"
+       "Calvin",
+       "Ellicott",
+       "Poole",
+       "Barnes"
       ]
      },
      {
-      "position": "a terror put upon them, that is, such a proof of power as to trouble and subdue them, though the Greek, Latin and Syriac read lawgiver and Hitzig conjectured a guard",
+      "position": "A teacher, or a lawgiver",
       "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "fear injected into a fearless generation, as at the destruction of Babylon",
-      "holders": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How is the psalm put together?",
-    "sides": [
-     {
-      "position": "in three parts of falling temperature: a prophetic song of victory, then triumph mixed with supplication, then cool assertion and prayer",
-      "holders": [
-       "Horsley, quoted by Adam Clarke"
-      ]
-     },
-     {
-      "position": "as the triumphal hymn of the Redeemer, laying the glory of his victories at his Father’s feet",
-      "holders": [
-       "C.H. Spurgeon"
+       "Clarke",
+       "Augustine (lawgiver, read of Antichrist)"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Spurgeon alone piles up the instances that leave a man only a man, the wealth of Croesus and the wisdom of Solon and the power of Alexander together.",
-   "Clarke alone reports the older English renderings that set a schoolmaster over the nations and a bringer of law above them."
+   {
+    "voice": "Augustine",
+    "note": "Reads the lawgiver as Antichrist."
+   }
   ],
   "themes": [
-   "prayer used as a weapon",
-   "a lawgiver or a terror",
-   "crowns that leave their wearers men",
-   "a psalm that cools as it ends"
+   "Arise, O Lord",
+   "frail man",
+   "fear on the nations",
+   "judged in his sight"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -917,7 +885,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.35
+    "expansion": 0.15
    }
   }
  }

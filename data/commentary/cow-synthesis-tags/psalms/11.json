@@ -1,59 +1,85 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
    "John Calvin",
-   "C.H. Spurgeon"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Gill",
+   "C.I. Scofield",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine reads the whole verse allegorically against the heretics: the mountains are proud men offering rival Christs, and though he would need to be a sparrow winged with God's commandments, those very commandments keep him from flying to such mountains, the sparrow having found her a house already."
+    "summary": "Augustine reads the psalm against heretics who tempt believers away from the one Church, and the foundations as the praise from babes."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reads the tense closely, that the man does not say he has trusted or will, but that he does, at all times. Calvin resolves the plural verb by the sense: those who counselled flight meant David to go with all the attendants in the same danger, so that addressing him they included his companions."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott states the grammatical crux, a plural verb with a singular noun which reading the verb as singular will not fix, and offers either a supplied comparison or a collective flock; on the foundations he canvasses the Greek and Latin reading and then an emendation of a letter or two - if the foundations be destroyed, what will become of the tower? Keil and Delitzsch place the scene when Absolom's rebellion was secretly preparing."
+    "summary": "Calvin: trust fortified against the weakness of the flesh; Gill: trust in the Lord alone, at all times, and the foundations as order in church and state."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry sets the resolution down before the temptation, as the thing he would live and die by, and gives both readings of 'flee' - timorous friends' advice, or an enemy's taunt; he makes the foundations the principles of religion, to persuade good people against which is to break their hearts. Spurgeon finds the trap once laid for Nehemiah, and the rule that when the tempter cannot overthrow by presumption he employs our dearest friends."
+    "summary": "Poole and Spurgeon: the foundations of piety and justice overthrown under Saul, and David refusing flight."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB: the advisers' words, the Hebrew of the bird and the mountain, and the foundations as the principles of morality."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke takes the bow and the shaken foundations for more of the advisers' words, the arrow already on the string, and keeps the foundations political: if the king who is God's vicegerent regards neither truth nor justice, a righteous man has no security."
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the foundations of a kingdom, and Saul the viceregent who has cast off fear."
    }
   ],
   "debates": [
-   "Whether 'flee as a bird' is the sincere counsel of frightened friends or the taunt of enemies mocking his professed trust",
-   "What 'the foundations' are: the laws of government, the principles of morality, or the principles of religion - and whether the clause should read 'what will become of the tower?'"
+   {
+    "question": "Who speaks verses 2 and 3?",
+    "sides": [
+     {
+      "position": "David's advisers, giving reasons to flee",
+      "holders": [
+       "Clarke",
+       "Barnes",
+       "Spurgeon",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "David, turning to God to complain",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Augustine's allegorical reading of the mountains as the heretics' pretended holiness, which Clarke's medieval paraphrase independently matches at v.7"
+   {
+    "voice": "Augustine",
+    "note": "Reads the psalm throughout as against heretics who tempt believers from the Church."
+   }
   ],
   "themes": [
-   "trust fixed before temptation",
-   "flee as a bird to your mountain",
-   "the bow already bent",
-   "if the foundations be destroyed"
+   "trust in the Lord",
+   "flee as a bird",
+   "foundations destroyed"
   ],
+  "range": "1-3",
+  "pericope_label": "In the LORD put I my trust: how say ye, Flee as a bird to your mountain?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -72,60 +98,99 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.05
    }
-  },
-  "range": "1-3",
-  "pericope_label": "In the LORD put I my trust: how say ye, Flee as a bird to your mountain?"
+  }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "John Wesley",
-   "C.H. Spurgeon"
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
+   "John Calvin",
+   "C.H. Spurgeon",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill rules out the Jerusalem temple, not yet built, and the temple of Christ's human nature, settling for heaven itself; and he takes the trying from metal, the righteous proved by afflictive providences, so that God's suffering the wicked to go great lengths should not weaken confidence, since he loves them even when he chastises."
+    "summary": "Augustine reads the temple as the Church of many members whose unity is violated by separation."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: providence as light from heaven, God's tribunal firm; Gill: the temple as the church and trial as gold in fire."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry joins residence to government, that the Lord has not only his dwelling but his throne in heaven and has set its dominion in the earth, and that we need not ask who shall go up to fetch us a God to trust in. Spurgeon answers the advice to flee with questions: the God of the believer is not merely God of the mountain fastnesses but of the dangerous valleys and battle plains."
+    "summary": "Poole and Spurgeon: the sovereign God is near; trial refines the precious."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB: the heavenly temple and the all-seeing eye; the trying of the righteous."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps the earthly sanctuary in view and gets the chapter's sharpest line from it - though the priests be destroyed, the God they served still lives and is found in his temple, so he may expect God's presence there, who never promised to meet him in the mountain; and he will not soften the hatred of the violent man, every perfection of the divine nature holding such in abomination. Wesley reads the throne as the seat of judgment and the trying as the vindication of slandered innocence."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott argues from the parallelism that the temple is not an earthly building but the heavenly palace of the divine King, and that one thought of God's righteousness above earth's anarchy is enough to reassure the psalmist."
+    "summary": "Wesley and Clarke: chastening that is love, and the temple in heaven."
    }
   ],
   "debates": [
-   "Whether the holy temple is heaven, the church, or the earthly sanctuary where God registered his name",
-   "Whether the trying of the righteous is proof of faithfulness, discipline for their good, or vindication against slander"
+   {
+    "question": "What is the temple of verse 4?",
+    "sides": [
+     {
+      "position": "Heaven, God's palace",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "JFB",
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The church",
+      "holders": [
+       "Gill",
+       "Augustine (the Church as his temple)"
+      ]
+     },
+     {
+      "position": "Tabernacle or heaven",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke's retort that God promised to meet him in the temple and not in the mountain, which answers the counsel of vv.1-3 directly"
+   {
+    "voice": "Augustine",
+    "note": "Takes the temple as the Church and warns against separating from its unity."
+   }
   ],
   "themes": [
-   "the LORD in his holy temple",
-   "his throne in the heavens",
-   "his eyelids try the children of men",
-   "the violent man his soul hateth"
+   "the Lord in his holy temple",
+   "providence",
+   "trial of the righteous",
+   "God sees"
   ],
+  "range": "4-5",
+  "pericope_label": "The LORD is in his holy temple: his eyes behold, his eyelids try the children of men",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -144,53 +209,94 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.09
    }
-  },
-  "range": "4-5",
-  "pericope_label": "The LORD is in his holy temple: his eyes behold, his eyelids try the children of men"
+  }
  },
  "6": {
   "voices": [
-   "John Gill",
    "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "John Wesley"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "C.H. Spurgeon",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill alone reads the wicked as a single figure, the man of sin with all who worship the beast, before widening to persecutors generally; and he grounds the last verse in the divine nature, righteousness being loved by God as agreeable to what he is, both in punishing the wicked and in maintaining his people's cause."
+    "summary": "Augustine takes the rain of snares of prophets, and the plural righteousnesses of the righteous sharing one righteousness."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: vengeance certain though delayed, and God loves righteousness by nature; Gill: Sodom as emblem of eternal fire."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: swift judgment; God sees his own image in the upright."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and JFB: Ewald's coals of fire, the cup, and the countenance beheld."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke finds a manifest allusion to Sodom, renders the tempest 'the spirit of terrors' and suggests the suffocating desert wind, measures the cup as a quantity of misery with a heathen parallel of two urns by the throne of Zeus, and prints a medieval English paraphrase that reads 'flee as a bird' as heresy's invitation to the true Church. Wesley takes the judgments as eternal rather than present, the portion appointed them by God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott calls raining nooses an extraordinary figure and prefers an emendation giving coals of fire with brimstone and a glowing blast; he reads the tempest as a wind of heats, probably the simoom, and turns the last clause round so that the upright shall behold God's countenance - a hope whose highest expression is the beatitude on the pure in heart."
+    "summary": "Wesley and Clarke: the Sodom allusion and the plenteous, sudden rain; the open face of God."
    }
   ],
   "debates": [
-   "Whether 'he shall rain snares' stands as written or should be emended to 'coals of fire'",
-   "Whether the horrible tempest is the hot desert wind, a reminiscence of Sodom, or a figure for eternal punishment"
+   {
+    "question": "What does the upright see in verse 7?",
+    "sides": [
+     {
+      "position": "The face of God, as the vision of the pure in heart",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "God's open favour",
+      "holders": [
+       "Clarke",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Equity seen in the knowledge of him",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "The medieval paraphrase Clarke prints, which makes the psalm's opening the voice of heresy and concedes that those reckoned heretics lived the holier life"
+   {
+    "voice": "JFB",
+    "note": "Reads the plural \"faces\" as possibly a reference to the trinity of persons."
+   }
   ],
   "themes": [
-   "snares, fire and brimstone",
-   "the portion of their cup",
-   "the righteous LORD loveth righteousness",
-   "the upright shall behold his face"
+   "rain on the wicked",
+   "Sodom",
+   "righteous Lord loves righteousness",
+   "his countenance"
   ],
+  "range": "6-7",
+  "pericope_label": "Upon the wicked he shall rain snares: the righteous LORD loveth righteousness",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -209,10 +315,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.1
    }
-  },
-  "range": "6-7",
-  "pericope_label": "Upon the wicked he shall rain snares: the righteous LORD loveth righteousness"
+  }
  }
 }
