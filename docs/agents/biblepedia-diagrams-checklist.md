@@ -123,7 +123,11 @@ to add to our diagrams library". Smallest first; doctrine goes to N - theology.
 - [x] Cross-reference explorer (029c3fe26): `/biblepedia/crossrefs/` and a page a book (`src/pages/biblepedia/crossrefs/`,
   `src/lib/crossrefs-pages.mjs`, `assets/js/crossref-explorer.js`, `assets/css/crossrefs.css`). Canvas, not SVG (David: "laggy");
   a tapped line shows both verses (David). Ways in: infographic Go deeper, reader cross-references, arcs and poster feet
-- [ ] People: split the same-named people (Joseph, John, Mary, James, Judas, Simon, Zechariah, ...), person by person
+- [x] People: split the same-named people (Joseph, John, Mary, James, Judas, Simon, Zechariah, ...), person by person:
+  112 names into 641 people in `data/biblepedia/people-split.json` (guide `docs/agents/people-split-guide.md`, tools in
+  `scripts/people/`); the people web and the posters use it. People who share a name on the web carry their whole label
+  ("Joseph, husband of Mary"); one alone keeps the short name. The web went from 266 to 237 people: names that had merged
+  several men (Azariah, Shemaiah, ...) fell below 12 verses or 2 ties once split, which is the honest count
 - [ ] People web explorer at `/biblepedia/people/web/`, on top of the name split
 - [x] Survey of teaching drawings for the library: `docs/plans/article-visualizations/teaching-drawings.md` (64 candidates)
 - [x] **Build every teaching drawing in the survey, then more.** Built: 52 live (110dbd0de), then 17 more, `reformation-era` and `weights-and-measures`; the survey's "More" section says what was skipped and why. Each drawing is a file in `scripts/diagrams/teaching/`, checked by `teach-check.py`; N - theology read the first 52 on 2026-12-22 and their fixes are in. David 2026-12-22: "all of th eteachign drawings, and do more please".

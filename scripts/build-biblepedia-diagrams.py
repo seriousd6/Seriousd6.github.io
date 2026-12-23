@@ -4183,17 +4183,38 @@ def _pn_expand(ref):
             for v in range(v1 if c == c1 else 1, (int(v2) if c == int(x) else _pn_len[(b, c)]) + 1)]
 _pn_people, _pn_inv = {}, collections.defaultdict(set)
 _pn_term, _pn_inv_all = {}, collections.defaultdict(set)
+# People who share a name (Joseph, John, Mary, ...) come split person by person from data/biblepedia/people-split.json
+# (docs/agents/people-split-guide.md): a person with an article joins that article; one without becomes a person of their
+# own, keyed by its split key, labelled by its label, and linking to the name's article (_pn_link).
+_PN_SPLIT_PATH = os.path.join(ROOT, "data", "biblepedia", "people-split.json")
+_PN_SPLIT = json.load(open(_PN_SPLIT_PATH, encoding="utf8"))["names"] if os.path.exists(_PN_SPLIT_PATH) else {}
+_pn_link = {}
+_pn_vs = collections.defaultdict(set)
+_pn_arts = {}
 for _f in sorted(os.listdir(os.path.join(ROOT, "data", "biblepedia", "articles"))):
     _d = json.load(open(os.path.join(ROOT, "data", "biblepedia", "articles", _f), encoding="utf8"))
     if _d.get("category") != "people" or _d["id"] in _PN_GROUPS or _d["id"].endswith(("ites", "ite")): continue
+    _pn_arts[_d["id"]] = _d["term"]
+    if _d["id"] in _PN_SPLIT: continue
     _ns = _d.get("nave_slugs") or []
     if isinstance(_ns, str): _ns = ast.literal_eval(_ns)
-    _vs = {v for s in _ns for r in _pn_nave.get(s, []) for v in _pn_expand(r)}
-    _pn_term[_d["id"]] = _d["term"]                                    # every person, for the book posters (section 70)
-    for _v in _vs: _pn_inv_all[_v].add(_d["id"])
+    _pn_vs[_d["id"]] |= {v for s in _ns for r in _pn_nave.get(s, []) for v in _pn_expand(r)}
+    if _ns: _pn_term.setdefault(_d["id"], _d["term"])                 # "judas" has no verses: the split names it Judas Iscariot
+for _name, _sp in _PN_SPLIT.items():
+    _sv = [(_p, _p.get("node") or (_p.get("article") if _p.get("article") in _pn_arts else _p["key"]),
+            {v for r in _p["verses"] for v in _pn_expand(r)}) for _p in _sp["people"]]
+    _big = sum(len(_vs) >= 12 for _p, _id, _vs in _sv)                 # how many of the name reach the web and posters
+    for _p, _id, _vs in _sv:
+        # one of the name: the label's head ("Jacob", "Judas Iscariot"); several: the whole label ("Joseph, husband of Mary")
+        if not (_id != _name and _id in _PN_SPLIT):                  # Hoshea's Joshua is named under "joshua", not here
+            _pn_term.setdefault(_id, re.sub(r"\s*\([^)]*\)", "", _p["label"].split(",")[0]).strip() if _big <= 1 else _p["label"])
+        if _id not in _pn_arts: _pn_link.setdefault(_id, _name)        # the first heading it comes under
+        _pn_vs[_id] |= _vs
+for _id, _vs in sorted(_pn_vs.items()):
+    for _v in _vs: _pn_inv_all[_v].add(_id)                            # every person, for the book posters (section 70)
     if len(_vs) < 12: continue
-    _pn_people[_d["id"]] = (_d["term"], len(_vs))
-    for _v in _vs: _pn_inv[_v].add(_d["id"])
+    _pn_people[_id] = (_pn_term[_id], len(_vs))
+    for _v in _vs: _pn_inv[_v].add(_id)
 _pn_pair = collections.Counter()
 for _ps in _pn_inv.values():
     if len(_ps) > 40: continue
@@ -4205,6 +4226,7 @@ for (_a, _b), _w in _pn_pair.items():
     if _w >= 3: _pn_links[_a].append((_w, _b)); _pn_links[_b].append((_w, _a))
 _pn_ids = sorted((p for p in _pn_people if len(_pn_links[p]) >= 2), key=lambda p: -_pn_people[p][1])
 _pn_at = {p: i for i, p in enumerate(_pn_ids)}
+import os as _o
 people_network = {
     "id": "people-network", "kind": "network",
     "title": "Who appears with whom",
@@ -4212,13 +4234,13 @@ people_network = {
                "The verses are those Nave's Topical Bible lists under each person, so a link means the two are named or spoken of in the same "
                "passages, not that they met. Lists that name many people at once, like genealogies, are left out. Choose a person, or open "
                "the drawing on a person's page to see that person.",
-    "people": [[p, _pn_people[p][0], _pn_people[p][1]] for p in _pn_ids],
+    "people": [[p, _pn_people[p][0], _pn_people[p][1]] + ([_pn_link[p]] if p in _pn_link else []) for p in _pn_ids],
     "ties": [[[_pn_at[b], w] for w, b in sorted(_pn_links[p], reverse=True) if b in _pn_at][:12] for p in _pn_ids],
     "start": _pn_at.get("paul", 0),
     "refs": ["Hebrews 12:1", "Romans 16:1-16"],
     "articles": [],
     "first_on": [],
-    "members": [p for p in _pn_ids if has(p)],
+    "members": [p for p in _pn_ids if has(p)] + sorted({_pn_link[p] for p in _pn_ids if p in _pn_link and has(_pn_link[p])} - set(_pn_ids)),
 }
 
 # ── 70. Book posters: each book in the whole Bible (its inside is on its zoom) ─────────────────────
@@ -4244,7 +4266,8 @@ def _ps_people(book, want, drop):
     tie = collections.Counter(x for ps in vs if who in ps for x in ps if x != who and x not in drop)
     nb = sorted(((w, x) for x, w in tie.items() if w >= 2), key=lambda t: (-t[0], t[1]))[:8]   # ties by name: the same every build
     assert len(nb) >= 2, f"poster {book}: too few people with {who}"
-    return {"people": [[who, _pn_term[who], cnt[who]]] + [[x, _pn_term[x], cnt[x]] for _, x in nb],
+    _l = lambda x: [_pn_link[x]] if x in _pn_link else []                  # a split person without an article links to the name's
+    return {"people": [[who, _pn_term[who], cnt[who]] + _l(who)] + [[x, _pn_term[x], cnt[x]] + _l(x) for _, x in nb],
             "ties": [[[k + 1, w] for k, (w, _) in enumerate(nb)]], "start": 0}
 _PS_GOSPELS = {"Matthew", "Mark", "Luke", "John"}
 POSTERS = []

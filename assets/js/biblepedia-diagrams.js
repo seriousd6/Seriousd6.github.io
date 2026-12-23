@@ -1838,7 +1838,8 @@ function _posterHtml(d) {
 }
 
 // ── Network (one person in the middle, the people who share the most verses with them around) ──
-// d.people: [[id, name, verses]]; d.ties[i]: [[j, shared], ...] strongest first; d.start: who to show first.
+// d.people: [[id, name, verses, link?]]: link, when there, is the article a person without one of their own links to (people-split.json);
+// d.ties[i]: [[j, shared], ...] strongest first; d.start: who to show first.
 function _netSvg(d, i, link) {
   var C = 290, R = 200, out = [], L = d.ties[i] || [], max = L.length ? L[0][1] : 1, me = d.people[i];
   L.forEach(function (l, k) {
@@ -1852,7 +1853,7 @@ function _netSvg(d, i, link) {
     if (anchor === 'middle') ly += Math.sin(t) > 0 ? 10 : -6;
     var node = '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="9"/><text class="bp-dg-net-label" x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) +
       '" text-anchor="' + anchor + '">' + _e(p[1]) + ' <tspan class="bp-dg-net-n">' + l[1] + '</tspan></text>';
-    out.push(link ? '<a class="bp-dg-net-node" href="' + _e(_href(p[0])) + '" aria-label="' + _e(p[1] + ', ' + l[1] + ' shared verses') + '">' + node + '</a>'
+    out.push(link ? '<a class="bp-dg-net-node" href="' + _e(_href(p[3] || p[0])) + '" aria-label="' + _e(p[1] + ', ' + l[1] + ' shared verses') + '">' + node + '</a>'
       : '<g class="bp-dg-net-node" data-i="' + l[0] + '" tabindex="0" role="button" aria-label="' + _e(p[1] + ', ' + l[1] + ' shared verses; show their links') + '">' + node + '</g>');
   });
   var mw = 9.6 * me[1].length + 30;
@@ -1862,12 +1863,14 @@ function _netSvg(d, i, link) {
 }
 function _netList(d, i) {
   var me = d.people[i];
-  return '<p class="bp-dg-net-words"><a class="wiki-link" href="' + _e(_href(me[0])) + '">' + _e(me[1]) + '</a> (' + me[2] + ' verses) shares the most with ' +
-    (d.ties[i] || []).map(function (l) { var p = d.people[l[0]]; return '<a class="wiki-link" href="' + _e(_href(p[0])) + '">' + _e(p[1]) + '</a> (' + l[1] + ')'; }).join(', ') + '.</p>';
+  return '<p class="bp-dg-net-words"><a class="wiki-link" href="' + _e(_href(me[3] || me[0])) + '">' + _e(me[1]) + '</a> (' + me[2] + ' verses) shares the most with ' +
+    (d.ties[i] || []).map(function (l) { var p = d.people[l[0]]; return '<a class="wiki-link" href="' + _e(_href(p[3] || p[0])) + '">' + _e(p[1]) + '</a> (' + l[1] + ')'; }).join(', ') + '.</p>';
 }
 function _netHtml(d, slug) {
   var at = d.start;
-  d.people.forEach(function (p, k) { if (p[0] === slug) at = k; });
+  var own = -1, named = -1;                // the person the page is, else the first split person who links to it (the John page)
+  d.people.forEach(function (p, k) { if (p[0] === slug) own = k; else if (named < 0 && p[3] === slug) named = k; });
+  if (own >= 0) at = own; else if (named >= 0) at = named;
   var order = d.people.map(function (p, k) { return k; }).sort(function (a, b) { return d.people[a][1].localeCompare(d.people[b][1]); });
   var opts = order.map(function (k) { return '<option value="' + k + '"' + (k === at ? ' selected' : '') + '>' + _e(d.people[k][1]) + '</option>'; }).join('');
   return '<p class="bp-dg-arcs-pick"><label>Person <select class="bp-dg-net-select">' + opts + '</select></label></p>' +
