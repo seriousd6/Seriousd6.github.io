@@ -105,6 +105,13 @@ export function createSiteSearch(getJson) {
     return base().then(function (h) { return h && kinds(list ? list.filter(function (k) { return h.ranges[k]; }) : Object.keys(h.ranges)); });
   }
 
+  // Forms a stem cannot join to the word the pages use: "when was jesus born" asks for the Birth of Jesus.
+  var FORMS = { born: ['birth'], die: ['death', 'martyrdom'], died: ['death', 'martyrdom'], dies: ['death', 'martyrdom'],
+    ladder: ['stairway'], weed: ['marijuana'], cannabis: ['marijuana'] };
+  // Words that name a kind of page: "ephesians study guide", "greek alphabet lesson". With other words beside
+  // them, they are not searched for; that kind's rows holding the other words come first.
+  var KIND_WORDS = { study: 's', studies: 's', guide: 's', guides: 's', lesson: 'g', lessons: 'g' };
+
   function search(query, opt) {
     opt = opt || {};
     var raw = String(query || '').trim(), partial = !!opt.typing && !/\s$/.test(raw);
@@ -112,13 +119,29 @@ export function createSiteSearch(getJson) {
     var content = words.filter(function (w, i) { return !STOP.has(w) && words.indexOf(w) === i; });
     if (!content.length) content = words.filter(function (w, i) { return words.indexOf(w) === i; });
     if (!content.length) return Promise.resolve([]);
+    var named = content.filter(function (w) { return KIND_WORDS[w]; }), wanted = null;
+    if (named.length && named.length < content.length) {
+      wanted = new Set(named.map(function (w) { return KIND_WORDS[w]; }));
+      content = content.filter(function (w) { return !KIND_WORDS[w]; });
+    }
     var keep = opt.kinds ? new Set(opt.kinds) : null;
     return base().then(function (h) {
       if (!h) return null;
       var last = content[content.length - 1], ks = Object.keys(h.ranges).filter(function (k) { return !keep || keep.has(k); });
       return Promise.all([kinds(ks), Promise.all(content.map(function (w) {
         var part = partial && w === last && words[words.length - 1] === w;
-        return postings(stemWord(w), part).then(function (p) { return p || (part ? null : postings(w, false)); });
+        var p1 = postings(stemWord(w), part).then(function (p) { return p || (part ? null : postings(w, false)); });
+        if (!FORMS[w]) return p1;
+        // The form's documents join the word's, a little lower: one word of the query, found by either.
+        return Promise.all([p1].concat(FORMS[w].map(function (f) { return postings(stemWord(f), false); }))).then(function (all) {
+          var a = all[0] || { df: 0, map: {} }, map = Object.assign({}, a.map), df = a.df;
+          all.slice(1).forEach(function (b) {
+            if (!b) return;
+            for (var id in b.map) map[id] = Math.max(map[id] || 0, 0.9 * b.map[id]);
+            df = Math.max(df, b.df);
+          });
+          return df ? { df: df, map: map } : null;
+        });
       }))]).then(function (got) {
         var have = got[0].filter(Boolean), ps = got[1], byK = Object.create(null);
         have.forEach(function (x) { byK[x.k] = x; });
@@ -128,26 +151,59 @@ export function createSiteSearch(getJson) {
           var idf = Math.log(1 + total / (p.df + 1));
           for (var id in p.map) { score[id] = (score[id] || 0) + idf * p.map[id]; hits[id] = (hits[id] || 0) + 1; }
         });
-        var q = fold(content.join(' ')), qAll = fold(raw.replace(/["“”]/g, ''));
+        var q = fold(content.join(' ')), qAll = wanted ? q : fold(raw.replace(/["“”]/g, ''));
         // A title holding every word of the query, by its letters: each word begins a word of the title, and only a
         // part-typed last word may stop short ("nicene cr" holds in "Nicene Creed", whose "creed" the index's few
         // commonest "cr" words left out).
         var esc = function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
-        var wordRes = content.map(function (w) { return new RegExp('(^|[^a-z0-9])' + esc(fold(w))); });
-        function titleWeight(t) {
-          if (t === qAll || t === q) return 3;
-          if (t.indexOf(qAll) === 0 || t.indexOf(q) === 0) return 2;
-          if (t.indexOf(q) !== -1 || wordRes.every(function (re) { return re.test(t); })) return 1.5;
+        // A word of the title begins with the typed word, or is its stem (four letters or more) with a plain ending
+        // ("griev" of "grieving" in "grieve", not "memor" of "memorize" in "memorial"), or one of its forms.
+        var wordRes = content.map(function (w) {
+          var st = fold(stemWord(w)), alts = [esc(fold(w))].concat(st.length >= 4 && st !== fold(w) ? [esc(st) + '(?:e|es|ed|ing|s|er|ers)?(?![a-z0-9])'] : [], FORMS[w] || []);
+          return new RegExp('(^|[^a-z0-9])(' + alts.join('|') + ')');
+        });
+        // A Library work's author, shown beneath its title, counts with it for holding every word: "calvin institutes".
+        // Only a work's: a passage's work ("The Life and Times of Jesus the Messiah") would lift its every passage that
+        // holds one more word of the query.
+        var worksLow = Object.create(null);
+        function under(x, j) { var w = x.k === 'w' ? x.d[j][2] : null; return w == null ? '' : (worksLow[w] != null ? worksLow[w] : (worksLow[w] = fold(h.works[w]))); }
+        // A site page named by what is typed ("verse of the day"), or by its start when three words or more are typed
+        // ("read the bible"): as if its title.
+        // Not when a page's title begins with what was typed: "church history" is the Church History Timeline's, not the
+        // History page's, whose description lists it among its tabs.
+        var many = qAll.split(' ').length, titled = null;
+        function named(x, j) {
+          var ns = x.d[j][3]; if (!ns || many < 2) return false;
+          if (titled == null) titled = have.some(function (y) { return y.low.some(function (t) { return t.indexOf(qAll) === 0; }); });
+          if (titled) return false;
+          for (var i = 0; i < ns.length; i++) if (ns[i] === qAll || (many >= 3 && ns[i].indexOf(qAll + ' ') === 0)) return true;
+          return false;
+        }
+        // A title that is, or begins, what was typed less its little words ("day" of "verse of the day") is one step
+        // short of one that is all of it.
+        var cut = q !== qAll;
+        function titleWeight(t, u) {
+          if (t === qAll) return 3;
+          if (t === q) return cut ? 2 : 3;
+          if (t.indexOf(qAll) === 0) return 2;
+          if (t.indexOf(q) === 0) return cut ? 1.5 : 2;
+          var tu = u ? t + ' ' + u : t;   // the title itself holds one word at least: "confessions" alone lifts no passage of it
+          if (t.indexOf(q) !== -1 || (wordRes.every(function (re) { return re.test(tu); }) && wordRes.some(function (re) { return re.test(t); }))) return 1.5;
           return 1;
         }
         function row(x, j, s, all) {
           var doc = x.d[j];
-          return { id: x.first + j, k: x.k, kind: h.kinds[x.k][0], title: doc[0], url: doc[1], work: doc[2] != null ? h.works[doc[2]] : '', score: s, all: all };
+          return { id: x.first + j, k: x.k, kind: h.kinds[x.k][0], title: doc[0], url: doc[1], work: doc[2] != null ? h.works[doc[2]] : '', score: s, all: all,
+            asked: !!(all && wanted && wanted.has(x.k)) };
         }
         var out = [];
         for (var id in score) {
           var x = byK[kindOf(+id)]; if (!x) continue;   // a kind not kept, or not read
-          var j = id - x.first, tw = titleWeight(x.low[j]), s = score[id] * (0.35 + 0.65 * Math.pow(hits[id] / n, 2)) * tw;
+          var j = id - x.first, tw = named(x, j) ? 3 : titleWeight(x.low[j], under(x, j)), s = score[id] * (0.35 + 0.65 * Math.pow(hits[id] / n, 2)) * tw;
+          // A title short of the whole query still counts for the words it holds: "Jerusalem Falls" for "when did
+          // jerusalem fall to babylon" before the article on Babylon.
+          // Not a heading the length of a paragraph, which holds some word of nearly anything.
+          if (tw === 1 && n > 1 && x.low[j].length <= 80) { var inT = wordRes.filter(function (re) { return re.test(x.low[j]); }).length; s *= 1 + inT / n; }
           out.push(row(x, j, tw > 1 ? 2 * tw + s : s, hits[id] === n || tw > 1));   // a title match first, then by its words
         }
         // Titles that hold what is typed but whose words the index cut differently, found by their letters.
@@ -155,12 +211,12 @@ export function createSiteSearch(getJson) {
           have.forEach(function (x) {
             for (var j = 0; j < x.low.length; j++) {
               if (score[x.first + j] != null) continue;
-              var w2 = titleWeight(x.low[j]);
+              var w2 = named(x, j) ? 3 : titleWeight(x.low[j], under(x, j));
               if (w2 > 1) out.push(row(x, j, 2 * w2, true));
             }
           });
         }
-        out.sort(function (a, b) { return (b.all - a.all) || b.score - a.score || a.title.length - b.title.length; });
+        out.sort(function (a, b) { return (b.asked - a.asked) || (b.all - a.all) || b.score - a.score || a.title.length - b.title.length; });
         if (newer > stamp && !opt.again) {
           // head.json was older than the files it led to: start again from the current one, once.
           forceV = newer; newer = 0; cache = Object.create(null); head = null; kd = Object.create(null);

@@ -7,7 +7,8 @@
  * Output: dist/assets/search-index/site/
  *   head.json        { kinds: {code: [label, plural]}, works: [title…], ranges: {code: [first id, count]},
  *                      split: [every prefix whose word piece was cut again] }: small, read first by every search
- *   d/<code>.json    one kind's documents, ids first … first+count-1: { d: [[title, address, work?], …] }.
+ *   d/<code>.json    one kind's documents, ids first … first+count-1: { d: [[title, address, work?, names?], …] }; a
+ *                    site page's names are the phrases of its description, matched whole or as their start.
  *                    The documents are sorted by kind, so a search kept to some kinds reads only theirs
  *                    (Biblepedia's a + b: about 45 KB compressed of the whole site's 220).
  *   ds/<n>.json      the descriptions of documents n*100 … n*100+99: { d: [text…] }; a window of results reads
@@ -50,7 +51,10 @@ function add(k, t, u, d, fields, work) {
   // A section's text often begins with its own heading: the line about it starts after that.
   let about = String(d || '').trim();
   if (title.length > 2 && about.toLowerCase().startsWith(title.toLowerCase())) about = about.slice(title.length).replace(/^[\s.,:;—–-]+/, '');
-  docs.push({ k, t: title, u, d: clip(about), work, title: fields.title || t, head: fields.head || '', body: fields.body || '' });
+  // A tool page's other names, the phrases of its description ("verse of the day"), go with its title in d/x.json:
+  // a phrase made of stop words ("verse", "bible") is found only whole.
+  const names = fields.lead ? String(fields.lead).toLowerCase().split(/\s*[,.;:—–]\s*/).map((x) => x.replace(/^(and|or) /, '').trim()).filter((x) => x.split(' ').length >= 2) : null;
+  docs.push({ k, t: title, u, d: clip(about), work, title: fields.title || t, head: fields.head || '', body: fields.body || '', lead: fields.lead || '', names: names && names.length ? names : null });
 }
 function text(html) {
   return String(html || '').replace(/<(script|style|nav|aside|footer|header)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ')
@@ -77,7 +81,8 @@ function walk(dir, out = []) {
   }
   return out;
 }
-const SKIP_PAGE = /^\/(biblepedia|library|ol|translation|dictionary|offline|404|design|study\/passage|wordcloud\/|read\/|bookmarks)/;
+// The word cloud, the reader and bookmarks are found by their own pages, not by what each of them opens.
+const SKIP_PAGE = /^\/(biblepedia|library|ol|translation|dictionary|offline|404|design|study\/passage|wordcloud\/.|read\/.)/;
 for (const file of walk(DIST)) {
   const u = '/' + path.relative(DIST, path.dirname(file)).split(path.sep).join('/') + (path.dirname(file) === DIST ? '' : '/');
   if (SKIP_PAGE.test(u) && u !== '/library/' && u !== '/biblepedia/' && !/^\/biblepedia\/q\//.test(u)) continue;
@@ -97,7 +102,7 @@ for (const file of walk(DIST)) {
   // the guide it belongs to, which is shown beneath it.
   const parts = p.title.split(' — '), own = parts[0], parent = parts.slice(1).filter((x) => !/^(Study Guide|A Comprehensive Study Guide|Biblepedia)$/.test(x)).join(' — ');
   const shown = own && (!p.h1 || own.indexOf(p.h1) === 0 || /^Leader/.test(own)) ? own : name;
-  add(kind, shown, u, p.desc || text(p.main), { title: shown + ' ' + name + ' ' + parent, head: p.heads, body: text(p.main) }, parent ? parentOf(parent) : undefined);
+  add(kind, shown, u, p.desc || text(p.main), { title: shown + ' ' + name + ' ' + parent, head: p.heads, body: text(p.main), lead: kind === 'x' ? p.desc : '' }, parent ? parentOf(parent) : undefined);
 }
 
 /* ── Biblepedia: from its articles, whose page draws part of the text after loading ── */
@@ -107,7 +112,9 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/biblepedia/articles'))) {
   const a = read('data/biblepedia/articles/' + f);
   if (!bpLive.has(a.id)) continue;
   const secs = Array.isArray(a.sections) ? a.sections : [];
-  const head = secs.map((s) => s.title || s.heading || '').join(' ') + ' ' + (a.aliases || []).join(' ');
+  // Its first sentence says who or what it is ("…the wife of Moses"): it counts with the headings.
+  const first = text(a.intro).split(/(?<=[.!?])\s/)[0].slice(0, 300);
+  const head = secs.map((s) => s.title || s.heading || '').join(' ') + ' ' + (a.aliases || []).join(' ') + ' ' + first;
   const body = [a.intro, ...secs.map((s) => s.html || s.text || s.body || '')].map(text).join(' ');
   add('b', a.term, '/biblepedia/' + a.id + '/', a.intro, { title: a.term + ' ' + (a.hitchcock_meaning || ''), head, body });
 }
@@ -115,7 +122,11 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/biblepedia/articles'))) {
 /* ── The Library: each work, and each of its sections with the whole of its text ── */
 for (const w of read('data/library/index.json')) {
   workIdx.set(w.id, parentOf(w.title));
-  add('w', w.title, '/library/read/?doc=' + w.id, w.desc || '', { title: w.title + ' ' + (w.abbrev || ''), head: [w.type, w.tradition, w.era].join(' ') });
+  // Its author beneath its title (as a study guide's name is beneath its pages), and with its words, so "augustine
+  // confessions" or "calvin institutes" finds the work; not when the title names the author already ("Augustine of
+  // Hippo — Overview"), which would count the name twice and lift the overview over the article on the man.
+  const by = w.author && !w.title.toLowerCase().includes(w.author.toLowerCase()) ? w.author : '';
+  add('w', w.title, '/library/read/?doc=' + w.id, w.desc || '', { title: [w.title, w.abbrev].filter(Boolean).join(' '), head: [by, w.type, w.tradition, w.era, w.series_title].filter(Boolean).join(' ') }, by ? parentOf(by) : undefined);
   const htmlFile = path.join(ROOT, 'data/library/html', w.id + '.html'), docFile = path.join(ROOT, 'data/library/docs', w.id + '.json');
   let sections = [];
   if (fs.existsSync(htmlFile)) {
@@ -141,7 +152,14 @@ for (const p of read('data/maps/places.json')) {
 }
 for (const lang of ['greek', 'hebrew', 'aramaic']) {
   const L = read('data/lessons/' + lang + '.json'), name = lang[0].toUpperCase() + lang.slice(1);
-  (L.lessons || []).forEach((l) => add('g', name + ' ' + (l.n ? l.n + ': ' : '') + l.title, '/learn/' + lang + '/#' + l.id, l.title, { title: name + ' ' + l.title, body: text(l.html || l.intro || '') }));
+  // A lesson's own words: its line, its idea, its reading and story; the letter lessons also by "alphabet" and the
+  // letters' names, which is how a reader asks for them.
+  const md = (x) => (Array.isArray(x) ? x.join(' ') : String(x || '')).replace(/\*\*?|__?/g, '');
+  (L.lessons || []).forEach((l) => add('g', name + ' ' + (l.n ? l.n + ': ' : '') + l.title, '/learn/' + lang + '/#' + l.id, l.sub || l.title, {
+    title: name + ' ' + l.title,
+    head: [l.sub, l.letters ? name + ' alphabet letters ' + l.letters.map((x) => x[2]).join(' ') : '', l.story && l.story.en].filter(Boolean).join(' '),
+    body: [md(l.idea), l.readIntro, l.story && l.story.note].filter(Boolean).map(text).join(' '),
+  }));
 }
 
 /* ── The word index ── */
@@ -160,6 +178,8 @@ docs.forEach((d, id) => {
   const norm = 1.2 * (0.25 + 0.75 * lens[id] / avg);
   for (const [s, n] of tf) w.set(s, 2.2 * n / (n + norm));
   count(d.head, 1.5);
+  // A tool page's description is how a reader names it ("verse of the day" is Today): nearly a title.
+  count(d.lead, 4);
   count(d.title, 6);
   for (const [s, x] of w) { let m = terms.get(s); if (!m) terms.set(s, (m = new Map())); m.set(id, x); }
 });
@@ -195,7 +215,7 @@ fs.writeFileSync(path.join(OUT, 'head.json'), JSON.stringify({ _v: V, kinds: KIN
 let docBytes = 0;
 for (const k in ranges) {
   const [first, n] = ranges[k];
-  const json = JSON.stringify({ _v: V, d: docs.slice(first, first + n).map((d) => d.work == null ? [d.t, d.u] : [d.t, d.u, d.work]) });
+  const json = JSON.stringify({ _v: V, d: docs.slice(first, first + n).map((d) => d.names ? [d.t, d.u, d.work == null ? null : d.work, d.names] : d.work == null ? [d.t, d.u] : [d.t, d.u, d.work]) });
   fs.writeFileSync(path.join(OUT, 'd', k + '.json'), json); docBytes += json.length;
 }
 for (let i = 0; i * 100 < docs.length; i++) fs.writeFileSync(path.join(OUT, 'ds', i + '.json'), JSON.stringify({ _v: V, d: docs.slice(i * 100, i * 100 + 100).map((d) => d.d) }));

@@ -137,7 +137,9 @@ Library each have their own, which search only themselves, in their own way.
    answer's text, an article's text, a Library passage, an event, a place, a tool) join the file; and the page checks
    time a search and count what it fetches, so it cannot quietly slow down again. *Begun 2026-12-23:* a check counts
    what a Biblepedia search window reads; the timing itself is measured by hand (a throttled timing in the page
-   checks would fail at random).
+   checks would fail at random). *Questions added 2026-12-23:* 64 whole-site questions in
+   `tools/search-questions-site.json` (sets `site` and `site-held`), asked in the search window as on /about/; right when
+   a named page is in the first three rows. Floor `SITE_LEAST` 61 of 64 (first measured 26 of 34).
 
 Each step is pushed when it passes its checks; B - Mgr refreshes the box after each.
 

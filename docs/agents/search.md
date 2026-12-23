@@ -83,6 +83,7 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
 | `assets/js/quick-search.js` | The search window every page opens; `core-boot.js` (`buildSearchNav`) loads it on first use |
 | `src/lib/verse-weight.mjs` | How well known each verse is, which breaks ties |
 | `tools/search-questions.json` | The 100 questions and their right answers, in two sets: tuning and held back |
+| `tools/search-questions-site.json` | 64 whole-site questions for the search window (sets `site` and `site-held`); a page is named by its `?event=`/`?doc=`, address, address#part, last address part, or `title:` and its title. `node tools/check-pages.mjs --site` prints the misses |
 | `src/pages/start/`, `src/pages/404.astro` | Start here (three doors) and the page-not-found page |
 
 ## How to make one change, start to finish
@@ -107,7 +108,8 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
 5. Validate the usual way: `bash scripts/validate-local.sh` (the steps of validate.yml), `node tools/check-bible-versions.mjs` and
    `node tools/check-pages.mjs`. The page check fails if the search score is under
    `SEARCH_LEAST` (94 since 2026-12-22, when the score was 97) in check-pages.mjs. Raise that number when the search improves; **never
-   lower it** to let a change through.
+   lower it** to let a change through. The same holds for `SITE_LEAST` (61 of 64 since 2026-12-23), the whole-site questions
+   asked in the search window.
 6. Commit by path, push master, and send B - Mgr the commit for the box. Update the checklist.
 
 ## Gotchas

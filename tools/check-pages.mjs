@@ -1076,6 +1076,39 @@ async function measureSearch() {
 }
 if (process.argv.includes('--search')) { console.log(`Total: ${await measureSearch()} right in the first three`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
 
+/* ── The whole site: questions whose answer is a page, not a verse ──
+   tools/search-questions-site.json: Library works and passages, history events, map places, lessons, studies, Questions,
+   articles found by their text, and the site's tools. Asked in the search window (whole site, as on /about/); right when
+   one of the first three rows is a page the list names. A page is named by any of: its ?event= or ?doc=, its address,
+   its address with #part, its last address part, or "title:" and its title (map places share one address). */
+const SITE_LEAST = 61;   // of 64; 26 of 34 when first measured (2026-12-23); raise it when the search improves, never lower it to let a change through
+async function measureSite() {
+  const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/search-questions-site.json'), 'utf8'));
+  await send('Page.navigate', { url: SITE + '/about/' });
+  for (let i = 0; i < 40; i++) { await sleep(250); if (await run("document.readyState === 'complete' && !!window.BibleUI")) break; }
+  await sleep(800);
+  const score = {}, lines = [];
+  for (const q of questions) {
+    const rows = await run(`(async () => {
+      let qs = document.querySelector('.qs'); if (!qs || qs.hidden) { document.body.dispatchEvent(new KeyboardEvent('keydown', { key: '/', bubbles: true })); await new Promise(r => setTimeout(r, 400)); }
+      const i = document.querySelector('.qs__input'); if (!i) return null;
+      i.value = ${JSON.stringify(q.q)}; i.dispatchEvent(new Event('input'));
+      for (let n = 0; n < 100; n++) { await new Promise(r => setTimeout(r, 100)); const l = document.querySelector('.qs__list'); if (l && l.dataset.q === ${JSON.stringify(q.q)}) break; }
+      return [...document.querySelectorAll('.qs__row:not(.qs__row--go) a')].slice(0, 6).map(a => {
+        const u = new URL(a.href), t = a.querySelector('.qs__title').textContent, last = u.pathname.split('/').filter(Boolean).pop() || '/';
+        return { t, keys: [u.searchParams.get('event'), u.searchParams.get('doc'), u.pathname, u.pathname + u.hash, last, 'title:' + t.toLowerCase()].filter(Boolean) };
+      }); })()`) || [];
+    const at = rows.findIndex((r) => r.keys.some((k) => q.pages.includes(k))) + 1;
+    const s = (score[q.set] ||= { n: 0, top3: 0 });
+    s.n++; s.top3 += at > 0 && at <= 3;
+    if (process.argv.includes('--all') || !(at > 0 && at <= 3)) lines.push(`${at || '-'}\t${q.set}\t${q.q}\t${rows.slice(0, 3).map((r) => r.t).join(' | ')}`);
+  }
+  console.log(lines.join('\n'));
+  for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three rows of the search window`);
+  return { found: Object.values(score).reduce((a, s) => a + s.top3, 0), n: questions.length };
+}
+if (process.argv.includes('--site')) { const r = await measureSite(); console.log(`Total: ${r.found} of ${r.n}`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
+
 /* ── No note may be lost ──────────────────────────────────────
    Puts old notes in the browser the way earlier versions of the site stored them, then follows them through loading,
    a cleared localStorage, a full one, a backup and restore, a sync folder (a stand-in for it) and a browser with no database. */
@@ -1522,6 +1555,7 @@ const checkPage = async (t, c) => {
 // both, because the offline check stops the server.
 await send('Emulation.clearDeviceMetricsOverride'); await send('Emulation.setEmulatedMedia', { features: [] });
 const searchDone = only ? null : measureSearch();
+const siteDone = only ? null : searchDone.then(() => measureSite());
 const tabs = await Promise.all(Array.from({ length: TABS }, openTab));
 const results = new Array(CHECKS.length);
 let next = 0, shown = 0;
@@ -1536,6 +1570,9 @@ if (!only) {
   const found = await searchDone, good = found >= SEARCH_LEAST;
   console.log(`${good ? 'ok    ' : 'FAIL  '}Search: ${found} of 100 questions find a right answer in the first three results (at least ${SEARCH_LEAST})`);
   failed += good ? 0 : 1;
+  const site = await siteDone, siteGood = site.found >= SITE_LEAST;
+  console.log(`${siteGood ? 'ok    ' : 'FAIL  '}Search window: ${site.found} of ${site.n} whole-site questions find their page in the first three rows (at least ${SITE_LEAST})`);
+  failed += siteGood ? 0 : 1;
 }
 if (!only) { failed += await reportNotes(); failed += await reportOffline(); }
 ws.close(); chrome.kill(); server.close();
