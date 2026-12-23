@@ -1794,6 +1794,56 @@ function _wireArcs(fig, d) {
   });
 }
 
+// ── Network (one person in the middle, the people who share the most verses with them around) ──
+// d.people: [[id, name, verses]]; d.ties[i]: [[j, shared], ...] strongest first; d.start: who to show first.
+function _netSvg(d, i) {
+  var C = 290, R = 200, out = [], L = d.ties[i] || [], max = L.length ? L[0][1] : 1, me = d.people[i];
+  L.forEach(function (l, k) {
+    var t = -Math.PI / 2 + 2 * Math.PI * k / L.length, x = C + R * Math.cos(t), y = C + R * Math.sin(t);
+    out.push('<line class="bp-dg-net-line" x1="' + C + '" y1="' + C + '" x2="' + x.toFixed(1) + '" y2="' + y.toFixed(1) +
+      '" stroke-width="' + (1 + 6 * l[1] / max).toFixed(1) + '"/>');
+  });
+  L.forEach(function (l, k) {
+    var p = d.people[l[0]], t = -Math.PI / 2 + 2 * Math.PI * k / L.length, x = C + R * Math.cos(t), y = C + R * Math.sin(t);
+    var lx = C + (R + 16) * Math.cos(t), ly = C + (R + 16) * Math.sin(t) + 4, anchor = Math.cos(t) > 0.2 ? 'start' : Math.cos(t) < -0.2 ? 'end' : 'middle';
+    if (anchor === 'middle') ly += Math.sin(t) > 0 ? 10 : -6;
+    out.push('<g class="bp-dg-net-node" data-i="' + l[0] + '" tabindex="0" role="button" aria-label="' + _e(p[1] + ', ' + l[1] + ' shared verses; show their links') + '">' +
+      '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="9"/><text class="bp-dg-net-label" x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) +
+      '" text-anchor="' + anchor + '">' + _e(p[1]) + ' <tspan class="bp-dg-net-n">' + l[1] + '</tspan></text></g>');
+  });
+  var mw = 9.6 * me[1].length + 30;
+  out.push('<rect class="bp-dg-net-me" x="' + (C - mw / 2).toFixed(1) + '" y="' + (C - 20) + '" width="' + mw.toFixed(1) + '" height="40" rx="20"/><text class="bp-dg-net-mename" x="' + C + '" y="' + (C + 5) + '" text-anchor="middle">' + _e(me[1]) + '</text>');
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--net" viewBox="-70 0 720 580" width="720" height="580" role="img" aria-label="' +
+    _e(me[1] + ' shares the most verses with ' + L.map(function (l) { return d.people[l[0]][1] + ' (' + l[1] + ')'; }).join(', ')) + '">' + out.join('') + '</svg>';
+}
+function _netList(d, i) {
+  var me = d.people[i];
+  return '<p class="bp-dg-net-words"><a class="wiki-link" href="' + _e(_href(me[0])) + '">' + _e(me[1]) + '</a> (' + me[2] + ' verses) shares the most with ' +
+    (d.ties[i] || []).map(function (l) { var p = d.people[l[0]]; return '<a class="wiki-link" href="' + _e(_href(p[0])) + '">' + _e(p[1]) + '</a> (' + l[1] + ')'; }).join(', ') + '.</p>';
+}
+function _netHtml(d, slug) {
+  var at = d.start;
+  d.people.forEach(function (p, k) { if (p[0] === slug) at = k; });
+  var order = d.people.map(function (p, k) { return k; }).sort(function (a, b) { return d.people[a][1].localeCompare(d.people[b][1]); });
+  var opts = order.map(function (k) { return '<option value="' + k + '"' + (k === at ? ' selected' : '') + '>' + _e(d.people[k][1]) + '</option>'; }).join('');
+  return '<p class="bp-dg-arcs-pick"><label>Person <select class="bp-dg-net-select">' + opts + '</select></label></p>' +
+    '<div class="bp-diagram__scroll bp-dg-net-box" tabindex="0">' + _netSvg(d, at) + '</div><div class="bp-dg-net-listbox">' + _netList(d, at) + '</div>';
+}
+function _wireNet(fig, d) {
+  if (!fig) return;
+  var sel = fig.querySelector('.bp-dg-net-select'), box = fig.querySelector('.bp-dg-net-box'), list = fig.querySelector('.bp-dg-net-listbox');
+  var set = function (i) {
+    sel.value = String(i); box.innerHTML = _netSvg(d, i); list.innerHTML = _netList(d, i); wireRefLinks(list);
+    box.querySelectorAll('.bp-dg-net-node').forEach(function (g) {
+      var go = function () { set(+g.getAttribute('data-i')); };
+      g.addEventListener('click', go);
+      g.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); go(); } });
+    });
+  };
+  sel.addEventListener('change', function () { set(+sel.value); });
+  set(+sel.value);
+}
+
 function _chiasmHtml(d, slug) {
   var ABC = 'ABCDEFGHIJ';
   return '<div class="bp-dg-chiasms">' + d.figures.map(function (f) {
@@ -1872,6 +1922,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'measures' ? _measuresHtml(d, slug)
            : d.kind === 'chiasm' ? _chiasmHtml(d, slug)
            : d.kind === 'arcs' ? _arcsHtml(d, slug)
+           : d.kind === 'network' ? _netHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
            : d.kind === 'zoom' ? '<div class="bp-diagram__scroll" tabindex="0">' + _zoomSvg(d) + '</div>' + _zoomList(d)
            : d.kind === 'shapes' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shapesSvg(d, slug) + '</div>' + _shapesList(d, slug)
@@ -1967,6 +2018,7 @@ function _mount(mount, ds, slug) {
       ds.forEach(function (x) {
         if (x[0].kind === 'plan' || x[0].kind === 'wheel') _wirePlan(mount.querySelector('#diagram-' + x[0].id), x[0]);
         if (x[0].kind === 'arcs') _wireArcs(mount.querySelector('#diagram-' + x[0].id), x[0]);
+        if (x[0].kind === 'network') _wireNet(mount.querySelector('#diagram-' + x[0].id), x[0]);
       });
       wireRefLinks(mount);
       // a folded diagram opened later: bring the marked member into view inside its scroller

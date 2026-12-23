@@ -2,7 +2,7 @@
  "id": "church-family-tree",
  "kind": "tree",
  "title": "The family tree of the churches",
- "caption": "Where the main Christian traditions came from, and when each parted from the others, by the dates the churches themselves give. The lines show descent and nothing more: each tradition tells its own history, and the Catholic and the Orthodox Church each hold that it is the one church continuing from the apostles. Not every church is drawn, and each branch has divided further. Only churches that hold the faith of the historic creeds are drawn.",
+ "caption": "Where the main Christian traditions came from, and when each parted from the others, by the dates the churches themselves give. The lines show descent and nothing more: each tradition tells its own history, and the Catholic and the Orthodox Church each hold that it is the one church continuing from the apostles; Lutheran and Anglican churches hold that they are the church of the West reformed, not new churches (Augsburg Confession, conclusion of part 1). Not every church is drawn, and each branch has divided further. Only churches that hold the faith of the historic creeds are drawn.",
  "unit": [
   166,
   96
@@ -60,7 +60,7 @@
     "did not receive Chalcedon",
     "451; Coptic, Syriac, others"
    ],
-   "note": "These churches did not receive the wording of Chalcedon (451) and confess Christ as one nature from two. Since the 1960s they have said with Catholic and Orthodox leaders that the faith in Christ is the same, in different words."
+   "note": "These churches did not receive the wording of Chalcedon (451) and confess Christ as one nature from two. Since the 1960s and 1970s (with Rome from 1973) they have said with Catholic and Orthodox leaders that the faith in Christ is the same, in different words."
   },
   {
    "k": "chalcedon",
@@ -99,7 +99,7 @@
     "with the bishop of Rome",
     "from 1054"
    ],
-   "note": "The churches of the West in communion with the bishop of Rome, with Eastern Catholic churches that joined it later. The Catholic Church holds that it is the one church continuing from the apostles."
+   "note": "The churches of the West in communion with the bishop of Rome, with the Eastern Catholic churches, most of which entered communion with Rome later (the Maronites hold that they never left it). The Catholic Church holds that it is the one church continuing from the apostles."
   },
   {
    "k": "lutheran",
@@ -137,20 +137,20 @@
    "sub": [
     "England, 1534"
    ],
-   "note": "The Church of England separated from Rome under Henry VIII (Act of Supremacy, 1534); its Prayer Book and Articles took shape under Edward VI and Elizabeth I."
+   "note": "The Church of England separated from Rome under Henry VIII (Act of Supremacy, 1534); its Prayer Book and Articles took shape under Edward VI and Elizabeth I. Anglicans hold that the English church continued, reformed, rather than began anew."
   },
   {
    "k": "anabaptist",
    "label": "Anabaptist",
-   "x": 6.45,
-   "y": 4,
+   "x": 3.6,
+   "y": 5,
    "ref": "",
    "a": null,
    "sub": [
     "Zurich, 1525",
     "believers' baptism"
    ],
-   "note": "Believers who in 1525 began to baptise only those who professed faith. Mennonites, the Amish and the Hutterites come from them."
+   "note": "Conrad Grebel, Felix Manz and others, who had followed Zwingli's reform at Zurich, broke with him over infant baptism and in January 1525 began to baptise only those who professed faith. Mennonites, the Amish and the Hutterites come from them."
   },
   {
    "k": "baptist",
@@ -162,7 +162,7 @@
    "sub": [
     "Amsterdam, 1609"
    ],
-   "note": "John Smyth's congregation of English exiles in Amsterdam began believers' baptism in 1609; English Particular Baptists followed in the 1630s-1640s. Historians differ on how far Anabaptists shaped them."
+   "note": "Baptists began among English Separatists who had left the Church of England: John Smyth's congregation of exiles in Amsterdam began believers' baptism in 1609; English Particular Baptists followed in the 1630s-1640s. Historians differ on how far Anabaptists shaped them."
   },
   {
    "k": "methodist",
@@ -186,7 +186,7 @@
    "sub": [
     "Azusa Street, 1906"
    ],
-   "note": "A movement that began in the Holiness churches, which came from Methodism, with the revival at Azusa Street in Los Angeles (1906), teaching a baptism in the Spirit with speaking in tongues (Acts 2:4). The charismatic renewal later carried this into many other churches."
+   "note": "A movement that began in the Holiness churches, which came from Methodism, with the revival at Azusa Street in Los Angeles (1906), after Charles Parham's teaching at Topeka (1901), teaching a baptism in the Spirit with speaking in tongues (Acts 2:4). The charismatic renewal later carried this into many other churches."
   }
  ],
  "families": [
@@ -216,7 +216,12 @@
    "to": [
     "lutheran",
     "reformed",
-    "anglican",
+    "anglican"
+   ]
+  },
+  {
+   "from": "reformed",
+   "to": [
     "anabaptist"
    ]
   },

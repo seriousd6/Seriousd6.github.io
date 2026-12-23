@@ -2875,7 +2875,7 @@ n("east", "Church of the East", 0, 2, "", a="council-of-ephesus", sub=["did not 
   note="The church beyond Rome's eastern border did not receive the Council of Ephesus (431). It took the gospel across Asia to India and China; "
        "in 1994 it confessed a common faith in Christ with the Catholic Church.")
 n("oriental", "Oriental Orthodox", 1.15, 2, "", a="", sub=["did not receive Chalcedon", "451; Coptic, Syriac, others"],
-  note="These churches did not receive the wording of Chalcedon (451) and confess Christ as one nature from two. Since the 1960s they have said "
+  note="These churches did not receive the wording of Chalcedon (451) and confess Christ as one nature from two. Since the 1960s and 1970s (with Rome from 1973) they have said "
        "with Catholic and Orthodox leaders that the faith in Christ is the same, in different words.")
 n("chalcedon", "East and West together", 3.4, 2, "", a="", sub=["one communion", "until 1054"],
   note="The Greek East and the Latin West stayed in one communion for centuries, while differences grew: language, the pope's authority, and the "
@@ -2885,7 +2885,7 @@ n("orthodox", "Eastern Orthodox", 2.3, 3, "", a="", sub=["Greek, Russian and oth
        "usual date of the split, though it grew over centuries; the two churches lifted the excommunications in 1965. The Orthodox Church holds "
        "that it is the one church continuing from the apostles.")
 n("catholic", "Catholic", 4.5, 3, "", a="", sub=["with the bishop of Rome", "from 1054"],
-  note="The churches of the West in communion with the bishop of Rome, with Eastern Catholic churches that joined it later. The Catholic Church "
+  note="The churches of the West in communion with the bishop of Rome, with the Eastern Catholic churches, most of which entered communion with Rome later (the Maronites hold that they never left it). The Catholic Church "
        "holds that it is the one church continuing from the apostles.")
 n("lutheran", "Lutheran", 3.0, 4, "", a="martin-luther", sub=["Wittenberg, 1517", "Augsburg, 1530"],
   note="From Martin Luther's teaching in Wittenberg; the Augsburg Confession (1530) and the Book of Concord (1580) state its faith.")
@@ -2894,30 +2894,30 @@ n("reformed", "Reformed and Presbyterian", 4.15, 4, "", a="john-calvin", sub=["Z
        "(1619) and the Westminster Confession (1646). Presbyterian and many Congregational churches belong to this family.")
 n("anglican", "Anglican", 5.3, 4, "", a="", sub=["England, 1534"],
   note="The Church of England separated from Rome under Henry VIII (Act of Supremacy, 1534); its Prayer Book and Articles took shape under "
-       "Edward VI and Elizabeth I.")
-n("anabaptist", "Anabaptist", 6.45, 4, "", a="", sub=["Zurich, 1525", "believers' baptism"],
-  note="Believers who in 1525 began to baptise only those who professed faith. Mennonites, the Amish and the Hutterites come from them.")
+       "Edward VI and Elizabeth I. Anglicans hold that the English church continued, reformed, rather than began anew.")
+n("anabaptist", "Anabaptist", 3.6, 5, "", a="", sub=["Zurich, 1525", "believers' baptism"],
+  note="Conrad Grebel, Felix Manz and others, who had followed Zwingli's reform at Zurich, broke with him over infant baptism and in January 1525 began to baptise only those who professed faith. Mennonites, the Amish and the Hutterites come from them.")
 n("baptist", "Baptist", 4.75, 5, "", a="", sub=["Amsterdam, 1609"],
-  note="John Smyth's congregation of English exiles in Amsterdam began believers' baptism in 1609; English Particular Baptists followed in the "
+  note="Baptists began among English Separatists who had left the Church of England: John Smyth's congregation of exiles in Amsterdam began believers' baptism in 1609; English Particular Baptists followed in the "
        "1630s-1640s. Historians differ on how far Anabaptists shaped them.")
 n("methodist", "Methodist", 5.9, 5, "", a="", sub=["the Wesleys, from 1739"],
   note="A revival led by John and Charles Wesley within the Church of England; American Methodists organised as a church in 1784, and British "
        "Methodists separated after John Wesley's death (1791).")
 n("pentecostal", "Pentecostal", 5.9, 6, "", a="pentecost", sub=["Azusa Street, 1906"],
   note="A movement that began in the Holiness churches, which came from Methodism, with the revival at Azusa Street in Los Angeles (1906), "
-       "teaching a baptism in the Spirit with speaking in tongues (Acts 2:4). The charismatic renewal later carried this into many other churches.")
+       "after Charles Parham's teaching at Topeka (1901), teaching a baptism in the Spirit with speaking in tongues (Acts 2:4). The charismatic renewal later carried this into many other churches.")
 church_tree = {
     "id": "church-family-tree", "kind": "tree",
     "title": "The family tree of the churches",
     "caption": "Where the main Christian traditions came from, and when each parted from the others, by the dates the churches themselves give. "
                "The lines show descent and nothing more: each tradition tells its own history, and the Catholic and the Orthodox Church each hold that "
-               "it is the one church continuing from the apostles. Not every church is drawn, and each branch has divided further. Only churches "
+               "it is the one church continuing from the apostles; Lutheran and Anglican churches hold that they are the church of the West reformed, not new churches (Augsburg Confession, conclusion of part 1). Not every church is drawn, and each branch has divided further. Only churches "
                "that hold the faith of the historic creeds are drawn.",
     "unit": [166, 96], "box": [160, 72],
     "nodes": N,
     "families": [{"from": "apostles", "to": ["councils"]}, {"from": "councils", "to": ["east", "oriental", "chalcedon"]},
                  {"from": "chalcedon", "to": ["orthodox", "catholic"]},
-                 {"from": "catholic", "to": ["lutheran", "reformed", "anglican", "anabaptist"]},
+                 {"from": "catholic", "to": ["lutheran", "reformed", "anglican"]}, {"from": "reformed", "to": ["anabaptist"]},
                  {"from": "anglican", "to": ["baptist", "methodist"]}, {"from": "methodist", "to": ["pentecostal"]}],
     "marriages": [],
     "refs": ["Acts 2:41-47", "John 17:20-23", "Ephesians 4:3-6"],
@@ -4142,6 +4142,64 @@ cross_arcs = {
     "members": [b["a"] for b in SHELF_OT + SHELF_NT if b["a"] and has(b["a"])],
 }
 
+# ── 69. Who appears with whom: people sharing verses in Nave's Topical Bible ─────────────────
+# Each person article's Nave headings give its verses (ranges and whole chapters expanded); two people are linked by the verses both
+# headings hold. Verses that more than 40 people share (genealogies, lists) are left out, and so are headings for whole peoples.
+import ast
+_PN_GROUPS = {"israel", "philistines", "apostles", "levites", "pharisees", "sadducees", "gentiles", "jews", "edomites", "egyptians",
+              "assyrians", "babylonians", "amalekites", "ammonites", "moabites", "canaanites", "hittites", "samaritans", "disciples", "priests",
+              "prophets", "prophetesses", "scribes", "saints", "kings", "angels", "elders", "judges"}
+_pn_nave = {x["slug"]: x["verses"] for x in json.load(open(os.path.join(ROOT, "data", "topical", "nave.json"), encoding="utf8"))}
+_pn_len = {k: (_BC_START[_xr_keys[i + 1]] if i + 1 < len(_xr_keys) else _BC_TOTAL) - _BC_START[k] for i, k in enumerate(_xr_keys)}
+def _pn_expand(ref):
+    m = re.match(r"^(.+?) (\d+)(?::(\d+))?(?:-(\d+)(?::(\d+))?)?$", ref.strip())
+    if not m: return []
+    b, c1, v1, x, v2 = m.groups(); b = _XR_ALIAS.get(b, b); c1 = int(c1)
+    if (b, c1) not in _pn_len: return []
+    if v1 is None:
+        return [(b, c, v) for c in range(c1, (int(x) if x else c1) + 1) if (b, c) in _pn_len for v in range(1, _pn_len[(b, c)] + 1)]
+    v1 = int(v1)
+    if x is None: return [(b, c1, v1)]
+    if v2 is None: return [(b, c1, v) for v in range(v1, int(x) + 1)]
+    return [(b, c, v) for c in range(c1, int(x) + 1) if (b, c) in _pn_len
+            for v in range(v1 if c == c1 else 1, (int(v2) if c == int(x) else _pn_len[(b, c)]) + 1)]
+_pn_people, _pn_inv = {}, collections.defaultdict(set)
+for _f in sorted(os.listdir(os.path.join(ROOT, "data", "biblepedia", "articles"))):
+    _d = json.load(open(os.path.join(ROOT, "data", "biblepedia", "articles", _f), encoding="utf8"))
+    if _d.get("category") != "people" or _d["id"] in _PN_GROUPS or _d["id"].endswith("ites"): continue
+    _ns = _d.get("nave_slugs") or []
+    if isinstance(_ns, str): _ns = ast.literal_eval(_ns)
+    _vs = {v for s in _ns for r in _pn_nave.get(s, []) for v in _pn_expand(r)}
+    if len(_vs) < 12: continue
+    _pn_people[_d["id"]] = (_d["term"], len(_vs))
+    for _v in _vs: _pn_inv[_v].add(_d["id"])
+_pn_pair = collections.Counter()
+for _ps in _pn_inv.values():
+    if len(_ps) > 40: continue
+    _ps = sorted(_ps)
+    for _i in range(len(_ps)):
+        for _j in range(_i + 1, len(_ps)): _pn_pair[(_ps[_i], _ps[_j])] += 1
+_pn_links = collections.defaultdict(list)
+for (_a, _b), _w in _pn_pair.items():
+    if _w >= 3: _pn_links[_a].append((_w, _b)); _pn_links[_b].append((_w, _a))
+_pn_ids = sorted((p for p in _pn_people if len(_pn_links[p]) >= 2), key=lambda p: -_pn_people[p][1])
+_pn_at = {p: i for i, p in enumerate(_pn_ids)}
+people_network = {
+    "id": "people-network", "kind": "network",
+    "title": "Who appears with whom",
+    "caption": "A person in the middle, and around them the people who share the most verses with them, the thicker the line the more verses. "
+               "The verses are those Nave's Topical Bible lists under each person, so a link means the two are named or spoken of in the same "
+               "passages, not that they met. Lists that name many people at once, like genealogies, are left out. Choose a person, or open "
+               "the drawing on a person's page to see that person.",
+    "people": [[p, _pn_people[p][0], _pn_people[p][1]] for p in _pn_ids],
+    "ties": [[[_pn_at[b], w] for w, b in sorted(_pn_links[p], reverse=True) if b in _pn_at][:12] for p in _pn_ids],
+    "start": _pn_at.get("paul", 0),
+    "refs": ["Hebrews 12:1", "Romans 16:1-16"],
+    "articles": [],
+    "first_on": [],
+    "members": [p for p in _pn_ids if has(p)],
+}
+
 # ── 57. Contemporaries: the prophets beside the kings of the nations, 800-560 BC ──────────────
 # Israel's and Judah's kings and the prophets come from kings-and-prophets (Thiele), so the two drawings agree;
 # the nations' kings from their own king lists. The exile diagram carries the story on from 605.
@@ -4286,7 +4344,7 @@ book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by it
                               "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
                "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
                "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era, word_redeem, word_peace, word_mercy, word_light, chiasms, church_tree, cross_arcs) + tuple(t[2] for t in TEACH)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era, word_redeem, word_peace, word_mercy, word_light, chiasms, church_tree, cross_arcs, people_network) + tuple(t[2] for t in TEACH)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4304,7 +4362,7 @@ def _items(d):   # every linked person, event or part in a diagram
         return out
     if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn", "barcode"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
-    if d["kind"] in ("chiasm", "arcs"):
+    if d["kind"] in ("chiasm", "arcs", "network"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "measures":
         return [r for L in d["ladders"] for r in L["rows"] if r.get("a")] + [{"a": a} for a in d.get("members", []) if has(a)]
@@ -4347,7 +4405,7 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step", "chiasm": "Mirror pattern", "arcs": "Links as arcs"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step", "chiasm": "Mirror pattern", "arcs": "Links as arcs", "network": "People linked"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "tabernacle-walk": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
@@ -4362,7 +4420,7 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "alive-in-jesus-day", "herods-temple", "jewish-parties", "money-in-wages", "weights-and-measures"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes", "cross-reference-arcs", "chiasms"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes", "cross-reference-arcs", "people-network", "chiasms"]),
     ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory", "word-redeem", "word-peace", "word-mercy", "word-light"]),
@@ -4387,7 +4445,7 @@ PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
 FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
           "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan", "cards": "compare",
           "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
-          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel", "chiasm": "compare", "arcs": "compare"}
+          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel", "chiasm": "compare", "arcs": "compare", "network": "tree"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
 BOOK_NAMES = [b["n"] for b in SHELF_OT + SHELF_NT]
 _BOOK_ALIAS = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}
@@ -4452,6 +4510,7 @@ BLURB = {
     "word-light": "Every verse with or or phos, the Bible's words for light, from Genesis 1 to Revelation 22.",
     "church-family-tree": "Where the main Christian traditions came from and when each parted from the others, from the apostles to Pentecostals; descent, not judgement.",
     "cross-reference-arcs": "The strongest 5,000 links between chapters as arcs over the books laid end to end; pick a book to see where its cross-references run.",
+    "people-network": "Pick a person and see who shares the most verses with them, from Nave's Topical Bible; tap a name to move them to the middle.",
     "chiasms": "Passages that mirror themselves, A B C then C B A: two plain in the text, three scholars' proposals with who made them.",
     "weights-and-measures": "The Bible's measures of length, grain, oil and distance as ladders, each unit cut into the next, marking which steps Scripture itself gives.",
     "reformation-era": "Three centuries around the Reformation to scale: Wycliffe to Westminster, the Bibles printed, and the councils and confessions, dates only.",
@@ -4499,6 +4558,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures", "chiasm", "arcs") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures", "chiasm", "arcs", "network") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

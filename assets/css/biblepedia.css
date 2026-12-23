@@ -2879,3 +2879,18 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 .bp-dg-arcs-pick { margin: .5rem 1rem 0; font-size: .9rem; }
 .bp-dg-arcs-select { margin-left: .4rem; font: inherit; }
 .bp-dg-arcs-list { columns: 2 22rem; font-size: .85rem; margin: .4rem 1rem; padding-left: 1rem; }
+
+/* ── Network: one person and those who share most verses with them ── */
+.bp-dg--net .bp-dg-net-line { stroke: #b7791f; stroke-opacity: .45; stroke-linecap: round; }
+.bp-dg--net .bp-dg-net-node { cursor: pointer; }
+.bp-dg--net .bp-dg-net-node circle { fill: var(--color-surface, #fff); stroke: #b7791f; stroke-width: 2; }
+.bp-dg--net .bp-dg-net-node:hover circle, .bp-dg--net .bp-dg-net-node:focus circle { fill: #b7791f; }
+.bp-dg--net .bp-dg-net-label { font: 15px system-ui, sans-serif; fill: var(--color-text, #222); }
+.bp-dg--net .bp-dg-net-n { fill: var(--color-text-muted, #777); font-size: 12px; }
+.bp-dg--net .bp-dg-net-me { fill: #b7791f; }
+.bp-dg--net .bp-dg-net-mename { font: 600 16px system-ui, sans-serif; fill: #fff; }
+[data-theme="dark"] .bp-dg--net .bp-dg-net-line, [data-theme="dark"] .bp-dg--net .bp-dg-net-node circle { stroke: #e0a84a; }
+[data-theme="dark"] .bp-dg--net .bp-dg-net-me { fill: #e0a84a; }
+[data-theme="dark"] .bp-dg--net .bp-dg-net-mename { fill: #1b1b1b; }
+.bp-dg-net-words { margin: .3rem 1rem .6rem; font-size: .88rem; }
+.bp-dg-net-box svg.bp-dg--net { width: 100%; min-width: 440px; max-width: 720px; height: auto; display: block; margin: 0 auto; }
