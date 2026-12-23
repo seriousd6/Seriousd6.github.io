@@ -32,8 +32,8 @@ for (const file of walk(DIST)) {
   if (rel.startsWith('data/')) continue;                       // the deploy copies data/ in; the manifest lists it
   // The verses' text a chapter at a time is for a first visit only; offline the search reads the stored books.
   if (rel.startsWith('assets/search-index/text/')) continue;
-  // Biblepedia's small files: an article's data for a move to it inside the page, the descriptions by first letters.
-  if (out.biblepedia && (/^biblepedia\/[^/]+\/data\.json$/.test(rel) || rel.startsWith('assets/bp-brief/'))) { add('biblepedia', rel, file); continue; }
+  // Biblepedia's small files: an article's data for a move to it inside the page, the descriptions and other titles by first letters.
+  if (out.biblepedia && (/^biblepedia\/[^/]+\/data\.json$/.test(rel) || rel.startsWith('assets/bp-brief/') || rel.startsWith('assets/bp-find/'))) { add('biblepedia', rel, file); continue; }
   if (rel.startsWith('assets/search-index/') || /^assets\/[^/]+\.json$/.test(rel)) { if (rel !== 'assets/offline-pages.json') add('site', rel, file); continue; }
   if (!rel.endsWith('.html')) continue;
   const url = rel === 'index.html' ? '' : rel.replace(/(^|\/)index\.html$/, '$1');

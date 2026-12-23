@@ -221,6 +221,23 @@ const CHECKS = [
   { name: 'Biblepedia search bar on a Question', url: '/biblepedia/q/trinity/', ready: `document.readyState === 'complete'`,
     test: `(() => { const f = document.querySelector('form.bp-bar'), i = document.getElementById('bp-bar-q');
       return f && i && i.name === 'q' && /\\/biblepedia\\/$/.test(f.action) && i.getBoundingClientRect().height > 30 ? [] : ['no search bar to /biblepedia/ on the Question page']; })()` },
+  // The rest of Biblepedia by title (assets/js/bp-find.js): encyclopedias, Nave's and Torrey's topics, diagrams, from one
+  // small file per query; the five encyclopedia indexes (about 560 KB compressed) are not read.
+  { name: 'Biblepedia search covers the encyclopedias, topics and diagrams', url: '/biblepedia/?q=athanasius', ready: `!!document.querySelector('.bp-results-header')`,
+    test: `(async () => { const bad = [], encIx = () => performance.getEntriesByType('resource').map(r => r.name).filter(n => /\\/data\\/encyclopedia\\/[a-z]+\\/index\\.json/.test(n));
+      const enc = [...document.querySelectorAll('.bp-enc-list a')].map(a => a.textContent);
+      if (!enc.some(t => /^Athanasius, archbishop of Alexandria/.test(t))) bad.push('no Wace article on Athanasius: ' + enc.slice(0, 4).join('; '));
+      const i = document.getElementById('bp-bar-q'); i.focus(); i.value = 'forgiveness'; i.dispatchEvent(new Event('input', { bubbles: true }));
+      for (let n = 0; n < 100 && !(document.querySelector('.bp-bar .bp-search-dropdown') && !document.querySelector('.bp-drop-pending')); n++) await new Promise(r => setTimeout(r, 100));
+      const more = [...document.querySelectorAll('.bp-drop-item--more')];
+      if (!more.some(a => /Nave/.test(a.textContent) && /Forgiveness/.test(a.textContent))) bad.push('the dropdown does not offer Nave\\'s "Forgiveness": ' + more.map(a => a.textContent).slice(0, 4).join('; '));
+      i.value = 'synoptic gospels'; i.dispatchEvent(new Event('input', { bubbles: true }));
+      for (let n = 0; n < 100 && !(document.querySelector('.bp-drop-item--more') && /ynoptic/.test(document.querySelector('.bp-search-dropdown')?.textContent || '')); n++) await new Promise(r => setTimeout(r, 100));
+      const d = [...document.querySelectorAll('.bp-drop-item--more')].find(a => /Diagram/.test(a.textContent));
+      if (!d) bad.push('no diagram for "synoptic gospels"');
+      else { d.click(); for (let n = 0; n < 100 && !/[?&]d=/.test(location.search); n++) await new Promise(r => setTimeout(r, 100)); if (!/cat=diagrams/.test(location.search)) bad.push('the diagram opened ' + location.search); }
+      if (encIx().length) bad.push('read ' + encIx().join(', '));
+      return bad; })()` },
   { name: 'An article carries its question', url: '/biblepedia/trinity/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,
     test: `document.querySelector('#bp-article-body a.bp-qcard[href$="/biblepedia/q/trinity/"] .bp-qcard__a')?.textContent.length > 40 ? [] : ['the Trinity card has no short answer']` },
   { name: 'An article with several questions lists them', url: '/biblepedia/creation/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,

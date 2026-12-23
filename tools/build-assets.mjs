@@ -35,6 +35,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { foldTarget } from '../src/lib/topic-fold.mjs';   // reads ./data: the build runs from the site's folder
+import { buildFind } from '../assets/js/bp-find.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -221,6 +222,31 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
   for (const e of lite) if (e.brief) (briefs[e.id.slice(0, 2).padEnd(2, '_')] ||= {})[e.id] = e.brief;
   for (const [k, v] of Object.entries(briefs)) fs.writeFileSync(path.join(briefDir, `${k}.json`), JSON.stringify(v));
   console.log(`[build-assets] bp-brief: ${Object.keys(briefs).length} files`);
+
+  // bp-find/<key>.json + split.json: the titles of the rest of Biblepedia (the reference encyclopedias, Nave's and
+  // Torrey's topics, the diagrams), found by their words in Biblepedia's search (assets/js/bp-find.js). Before, its
+  // results page read all five encyclopedia indexes (about 560 KB compressed) and the dropdown none of these.
+  const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+  const findEntries = [];
+  // A Nave's topic opens where its verses are now (N - Bible Study's order, plan Step 14): its Question, else the
+  // Verses section of the article it folded into (src/lib/topic-fold.mjs), else its own topic page when it was built,
+  // else nothing here and the page opens ?nave=<slug> (biblepedia.js _bpFindHref).
+  const writtenSlugs = new Set(readJson('data/answers/written.json').answers.map((a) => a.slug));
+  const naveHref = (slug) => writtenSlugs.has(slug) ? `/biblepedia/q/${slug}/`
+    : foldTarget(slug) || (fs.existsSync(path.join(DIST, 'answers', slug, 'index.html')) ? `/answers/${slug}/` : null);
+  for (const t of readJson('data/topical/nave.json')) { const h = naveHref(t.slug); findEntries.push(h ? ['n', t.title, t.slug, h] : ['n', t.title, t.slug]); }
+  for (const t of readJson('data/torrey/torrey.json')) findEntries.push(['t', t.title, t.slug]);
+  for (const c of readJson('data/biblepedia/diagrams/index.json').catalog || []) findEntries.push(['d', c.title, c.id]);
+  for (const w of readJson('data/encyclopedia/index.json')) {
+    for (const e of readJson(`data/encyclopedia/${w.code}/index.json`)) findEntries.push(['e' + w.code, e.term, e.id]);
+  }
+  const find = buildFind(findEntries);
+  const findDir = path.join(DIST, 'assets', 'bp-find');
+  fs.rmSync(findDir, { recursive: true, force: true });
+  fs.mkdirSync(findDir, { recursive: true });
+  for (const [k, v] of Object.entries(find.files)) fs.writeFileSync(path.join(findDir, `${k}.json`), JSON.stringify(v));
+  fs.writeFileSync(path.join(findDir, 'split.json'), JSON.stringify(find.split));
+  console.log(`[build-assets] bp-find: ${findEntries.length} titles in ${Object.keys(find.files).length} files`);
 }
 
 // ── 6.4 Echo counts ─────────────────────────────────────────────────────────

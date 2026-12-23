@@ -236,34 +236,6 @@ export function fillEncycHome(el) {
   });
 }
 
-// ── Biblepedia search: titles from every encyclopedia ─────────────────────────
-export function encycSearchHtml(query) {
-  var q = _norm(query);
-  if (q.length < 2) return Promise.resolve('');
-  return encLoadRegistry().then(function (reg) {
-    return Promise.all(reg.map(function (w) {
-      return encLoad(w.code).then(function (st) { return { w: w, hits: _match(st.data, q) }; },
-                                  function () { return { w: w, hits: [] }; });
-    }));
-  }).then(function (groups) {
-    groups = groups.filter(function (g) { return g.hits.length; });
-    if (!groups.length) return '';
-    var n = groups.reduce(function (t, g) { return t + g.hits.length; }, 0);
-    return '<div class="bp-enc-results">' +
-      '<h3 class="bp-results-group-head">In the reference encyclopedias ' +
-        '<span class="bp-results-group-count">(' + n + ')</span></h3>' +
-      groups.map(function (g) {
-        return '<div class="bp-enc-results__work">' + _badge(g.w) +
-          '<span class="bp-enc-results__name">' + escHtml(g.w.meta) + '</span></div>' +
-          '<ul class="bp-enc-list">' + g.hits.slice(0, 25).map(function (e) {
-            return '<li><a href="' + escHtml(encHref(g.w.code, e.id)) + '">' + escHtml(e.term) + '</a></li>';
-          }).join('') +
-          (g.hits.length > 25 ? '<li class="bp-enc-more"><a href="' + escHtml(encHref(g.w.code)) + '">' +
-            (g.hits.length - 25) + ' more in this work</a></li>' : '') + '</ul>';
-      }).join('') + '</div>';
-  });
-}
-
 // ── On an article: the same subject in the encyclopedias, on request ──────────
 // Matches the whole title, or the name before a comma or bracket ("Origenes, known as Origen").
 export function encycLookup(el, term, exceptCode) {

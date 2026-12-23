@@ -432,6 +432,7 @@
   flex-wrap: wrap;
 }
 
+.bp-results-header h1,
 .bp-results-header h2 {
   font-size: 1rem;
   font-weight: 700;
@@ -2924,3 +2925,8 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 .bp-dg-pst-line { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .45rem; margin: .4rem 0 0; }
 .bp-dg-pst-line span { background: rgba(183, 121, 31, .14); border-radius: 1rem; padding: .15rem .65rem; }
 .bp-dg-pst-line i { font-style: normal; color: #b7791f; }
+/* Biblepedia search: a topic, diagram or encyclopedia title (biblepedia.js _bpFindBadge), and dropdown rows that are links. */
+a.bp-drop-item { text-decoration: none; }
+.bp-find-badge { flex: none; font-size: .72rem; font-weight: 700; letter-spacing: .02em; padding: .1rem .4rem; border-radius: 4px;
+  border: 1px solid var(--color-border, #ccc); color: var(--color-text); background: var(--color-surface, #f7f4ef); }
+.bp-result-item__head .bp-find-badge, .bp-result-item__head .bp-enc-badge { margin-right: .1rem; }

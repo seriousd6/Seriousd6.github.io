@@ -35,6 +35,16 @@
   font-display: swap;
   unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
 }
+/* Georgia shaped to Literata's measurements (from the font files: ascent 1.177, descent 0.308, no line gap; the
+   overrides are those divided by size-adjust). size-adjust 105.5% was measured: a Biblepedia article's text, as tall
+   in this face as in Literata within 0.5% on a phone and on desktop (the letter widths alone suggest 108.5%). Text drawn before Literata arrives takes the room Literata will: before, the swap moved
+   every line under a title (a layout shift of 0.19 on a Biblepedia article on desktop). Change these with the font. */
+@font-face { font-family: 'Literata Fallback'; src: local('Georgia'); font-weight: 200 500; font-style: normal;
+  size-adjust: 105.5%; ascent-override: 111.56%; descent-override: 29.19%; line-gap-override: 0%; }
+@font-face { font-family: 'Literata Fallback'; src: local('Georgia Bold'), local('Georgia-Bold'); font-weight: 600 900; font-style: normal;
+  size-adjust: 105.5%; ascent-override: 111.56%; descent-override: 29.19%; line-gap-override: 0%; }
+@font-face { font-family: 'Literata Fallback'; src: local('Georgia Italic'), local('Georgia-Italic'); font-weight: 200 500; font-style: italic;
+  size-adjust: 105.5%; ascent-override: 111.56%; descent-override: 29.19%; line-gap-override: 0%; }
 @font-face {
   font-family: 'Literata Variable';
   src: url('../fonts/literata-latin-wght-normal.woff2') format('woff2-variations');
@@ -155,7 +165,7 @@
   /* Typography — Daylight pair. Scripture and long-form prose inherit
      --font-body (Literata); every piece of UI chrome opts into --font-ui
      (Archivo). --font-serif is an alias some feature CSS references. */
-  --font-body:    'Literata Variable', Georgia, 'Times New Roman', serif;
+  --font-body:    'Literata Variable', 'Literata Fallback', Georgia, 'Times New Roman', serif;
   --font-serif:   var(--font-body);
   --font-ui:      'Archivo Variable', system-ui, sans-serif;
   --font-mono:    'Courier New', monospace;
