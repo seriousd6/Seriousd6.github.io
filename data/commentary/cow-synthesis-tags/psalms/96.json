@@ -2,120 +2,62 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
-  "range": "1-3",
-  "pericope_label": "O sing unto the LORD a new song: sing unto the LORD, all the earth",
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the call as the building of God's house among the nations from day to day."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch compare the Chronicles song and the post-exilic setting."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin and Gill read the psalm of Christ's kingdom and the call of all nations."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Poole, Henry and Spurgeon read the Messiah's time and a Trinitarian song."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley refers the new song to the coming of the Messiah."
    }
   ],
   "debates": [
    {
-    "q": "Which came first, this psalm or the longer song in Chronicles?",
+    "question": "Whose song is it, and when?",
     "sides": [
      {
-      "view": "A section lifted from the Chronicles ode and adapted for the second temple",
-      "who": [
-       "Adam Clarke",
-       "John Calvin"
+      "position": "David's, at the ark, reaching to the Messiah",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "Wesley"
       ]
      },
      {
-      "view": "The reverse &mdash; the chronicler took this psalm up almost entire, and the coarse seams show it",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "A lyric cry of the Restoration",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The occasion is not the ark at all but the coming of the Messiah",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What makes the song new?",
-    "sides": [
-     {
-      "view": "New affections and new expressions; a New Testament song that never wears out",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "New means of peculiar excellence, as the word is used elsewhere",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Not new absolutely, but adapted to a new purpose and an unlooked-for mercy",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "New because the benefit of redemption is newly obtained",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Newness is moral: the flesh sings the old song, and the singing itself is the building",
-      "who": [
-       "Augustine of Hippo"
+      "position": "A post-exilic song, from the Septuagint's title",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      }
     ]
@@ -123,22 +65,23 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Reads the summons as a silencing of pagan music, naming the deities of Greece, Rome, India and Canaan whose hymns are hushed"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the psalm as the building of the Lord's house among the heathen, with the wood of idols cleared."
    }
   ],
   "themes": [
    "a new song",
-   "authorship",
-   "the second temple",
-   "the calling of the Gentiles",
-   "the Trinity",
-   "preaching"
+   "sing unto the Lord",
+   "salvation from day to day",
+   "the heathen",
+   "the Trinity"
   ],
+  "range": "1-3",
+  "pericope_label": "O sing unto the LORD a new song: sing unto the LORD, all the earth",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -156,106 +99,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
-  "range": "4-9",
-  "pericope_label": "For the LORD is great, and greatly to be praised: he is to be feared above all gods",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Augustine takes the great Lord as Christ and the beauty as confession of sins."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch work on 'nothings', the sanctuary and the holy attire."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Calvin reads the offering as the whole worship; Gill reads Christ in the glory."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the sanctuary, the families and the beauty of holiness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley follows Poole on the beauty as gifts and graces."
    }
   ],
   "debates": [
    {
-    "q": "Are the gods of the fourth verse false gods?",
+    "question": "Who are 'the gods' to be feared?",
     "sides": [
      {
-      "view": "No &mdash; the plural name of God is never fairly applied to idols; only the contracted form in the next verse is",
-      "who": [
-       "Adam Clarke"
+      "position": "The heathen deities, which are nothings",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Spurgeon",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Yes, and the wordplay proves they are heathen deities rather than angels",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Deified princes, or rather idols &mdash; nothings",
-      "who": [
-       "Matthew Henry",
-       "John Gill",
-       "John Wesley"
+      "position": "Angels, magistrates and false gods together",
+      "holders": [
+       "Gill"
       ]
      }
     ]
    },
    {
-    "q": "What is the beauty of holiness?",
+    "question": "What is the 'beauty of holiness'?",
     "sides": [
      {
-      "view": "Holy ornaments &mdash; the high priest&rsquo;s vestments, put on for the ministration",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Holy attire, though the Greek and Latin support the marginal reading",
-      "who": [
-       "Charles Ellicott",
+      "position": "Holy attire or priestly garments",
+      "holders": [
+       "Clarke",
+       "Ellicott",
        "Keil and Delitzsch"
       ]
      },
      {
-      "view": "The gifts and graces necessary in worship",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The eastern ceremonial of approaching a king with presents and prostration",
-      "who": [
-       "John Gill"
+      "position": "A holy place, or gifts and graces",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Spurgeon"
       ]
      }
     ]
@@ -263,22 +189,24 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Asks whether the honour and majesty are the cloud of glory that went before the ark, on the ground that the vocabulary here is used of the ark elsewhere"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the confession and beauty as the confession of sins that makes the sinner fair."
    }
   ],
   "themes": [
-   "idolatry",
-   "the sanctuary",
-   "vestments",
-   "the offering",
-   "the chronicler&rsquo;s changes",
-   "the Gentiles"
+   "great above all gods",
+   "idols are nothings",
+   "honour and majesty",
+   "kindreds of the people",
+   "an offering",
+   "beauty of holiness"
   ],
+  "range": "4-9",
+  "pericope_label": "For the LORD is great, and greatly to be praised: he is to be feared above all gods",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -296,97 +224,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.43
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "10": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "10-13",
-  "pericope_label": "Say among the heathen that the LORD reigneth: the world also shall be established",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Augustine reads 'from the wood' of the cross, and the trees of the woods as the heathen engrafted into Christ."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch compare the Chronicles text and report the Hebrew and Greek readings."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Calvin and Gill read the world's establishment under Christ's rule and the two comings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon draw gospel preaching and the Judge's coming from the psalm."
    }
   ],
   "debates": [
    {
-    "q": "Did the tenth verse once read that the Lord reigns from the wood?",
+    "question": "Does the verse read 'from the tree'?",
     "sides": [
      {
-      "view": "Anciently quoted by Justin Martyr and many Latin fathers and still in the old Roman Psalter &mdash; but in no Hebrew copy or version, and unmentioned by the two who wrote on the Psalms",
-      "who": [
-       "Adam Clarke"
+      "position": "Yes, in some Greek and Old Latin copies, taken of the cross (not in the Hebrew)",
+      "holders": [
+       "Augustine",
+       "Clarke (reporting)",
+       "Henry (reporting)"
       ]
      },
      {
-      "view": "A gloss the ancients added that by degrees crept into the text",
-      "who": [
-       "Matthew Henry"
+      "position": "It is a gloss that crept in",
+      "holders": [
+       "Henry"
       ]
      }
     ]
    },
    {
-    "q": "Is the rejoicing creation figure or allegory?",
+    "question": "What is 'the world established'?",
     "sides": [
      {
-      "view": "Allegory &mdash; heavens, field and trees are classes of men and of the church",
-      "who": [
-       "John Gill"
+      "position": "The order of nature and mankind under Christ",
+      "holders": [
+       "Henry",
+       "Calvin"
       ]
      },
      {
-      "view": "The old allegory is recorded but declined; this is poetry giving life to universal nature",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A figure borrowed from Isaiah, where the trees clap their hands",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "The plain approach of their Lord and Maker",
-      "who": [
-       "John Wesley"
+      "position": "The Church",
+      "holders": [
+       "Gill",
+       "Clarke (reporting others)"
       ]
      }
     ]
@@ -394,22 +305,24 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Sets out the whole history of the from the wood reading, naming its patristic witnesses and then dismantling it on manuscript grounds"
+    "voice": "Augustine of Hippo",
+    "note": "Reads 'the Lord reigned from the wood' of the cross, and the trees of the woods as the heathen engrafted into Christ."
    }
   ],
   "themes": [
-   "the reign of Christ",
-   "textual criticism",
-   "the cross",
-   "the chronicler&rsquo;s changes",
-   "creation rejoicing",
-   "judgment"
+   "say among the heathen",
+   "the Lord reigneth",
+   "from the tree",
+   "the world established",
+   "trees of the wood",
+   "he cometh to judge"
   ],
+  "range": "10-13",
+  "pericope_label": "Say among the heathen that the LORD reigneth: the world also shall be established",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -427,8 +340,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }

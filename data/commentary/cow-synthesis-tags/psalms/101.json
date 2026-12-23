@@ -1,15 +1,17 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
+   "Keil and Delitzsch",
    "John Calvin",
    "Matthew Henry",
    "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Augustine of Hippo",
+   "Albert Barnes"
   ],
   "range": "1-2",
   "pericope_label": "I will sing of mercy and judgment: unto thee, O LORD, will I sing",
@@ -17,98 +19,56 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads mercy and judgment as the present season and the future one."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin and Gill take it of the king's own administration, Gill also of Christ and of God's dealings."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry, Poole and Spurgeon take it of God's mixed providences and of the king's imitation of them."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley read mercy and judgment as a king's attributes and the prayer as a cry for grace."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes and Ellicott work from the Hebrew words and the Obed-edom setting."
    }
   ],
   "debates": [
    {
-    "q": "What are the mercy and judgment sung of?",
+    "question": "Whose mercy and judgment does David sing?",
     "sides": [
      {
-      "view": "God&rsquo;s own, which he never loses in each other; mercy is named first because it goes before",
-      "who": [
-       "Augustine of Hippo"
+      "position": "God's, in his dealings with David",
+      "holders": [
+       "Henry",
+       "Spurgeon",
+       "Gill",
+       "Augustine"
       ]
      },
      {
-      "view": "Not praise of God at all but a vow of what kind of king he will be",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "The requisite attributes of a good monarch, seen first in the divine King",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Both are to be blessed alike &mdash; as much love in the blows as in the kisses",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the clause asking when God will come?",
-    "sides": [
-     {
-      "view": "An echo of David&rsquo;s words when he dared not bring the ark to his house",
-      "who": [
+      "position": "David's own, as a just and merciful king",
+      "holders": [
+       "Calvin",
+       "Clarke",
        "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Far-fetched, and the clause so awkward that some call it spurious; read it of the perfect way coming to him",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "A confession of dependence &mdash; he cannot walk the way unless God comes by grace",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "God is said to come to men when he fulfils a promise",
-      "who": [
-       "John Wesley"
+      "position": "Both together",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Wesley"
       ]
      }
     ]
@@ -116,26 +76,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Turns the vow about the household into a test, observing how many men are as meek as lambs abroad and wasps or tigers at home"
-   },
-   {
-    "who": "John Calvin",
-    "view": "Names Augustine&rsquo;s reading of the opening verse and rejects it, in a chapter where Augustine&rsquo;s own comment stands beside his"
+    "voice": "Augustine of Hippo",
+    "note": "Reads mercy and judgment as the present and the coming seasons, and the house as the Church or the heart."
    }
   ],
   "themes": [
    "mercy and judgment",
-   "kingship",
-   "the perfect way",
-   "the household",
-   "textual doubt",
-   "imitation of God"
+   "a prince's mirror",
+   "a perfect way",
+   "piety at home",
+   "when wilt thou come"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -153,87 +108,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "John Gill",
+   "John Calvin",
+   "Augustine of Hippo",
+   "John Wesley"
   ],
   "range": "3-5",
   "pericope_label": "I will set no wicked thing before mine eyes: I hate the work of them that turn aside",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch work from the Hebrew phrases."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin limits the cutting off of evildoers to public authority; Gill widens the thought to Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon apply the vow to rulers and households."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley apply it to a king's court and counsel."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine sees the persecuted slanderer as persecution of the sin, not the man."
    }
   ],
   "debates": [
    {
-    "q": "How specific are these resolutions meant to be?",
+    "question": "Is the froward heart the king's own or his courtiers'?",
     "sides": [
      {
-      "view": "A programme of government &mdash; no unjust wars, no sinful alliances, no oppressive taxation",
-      "who": [
-       "Adam Clarke"
+      "position": "His own inward nature",
+      "holders": [
+       "Calvin",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "The vow of a despotic monarch, who need only look with desire to have his way",
-      "who": [
-       "Charles Ellicott"
+      "position": "Persons he will turn out of his court",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
       ]
      },
      {
-      "view": "A rule for the eyes of body and mind, fulfilled only in Christ",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the private slanderer?",
-    "sides": [
-     {
-      "view": "A man with a triple tongue, who kills the slandered, the hearer and himself",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The informer, a familiar figure of the eastern court, matched by the haughty favourite",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "One to be excluded from all conversation &mdash; a rule David himself broke",
-      "who": [
-       "John Gill"
+      "position": "Both",
+      "holders": [
+       "Barnes",
+       "Spurgeon"
       ]
      }
     ]
@@ -241,29 +188,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Passes on the Chaldee image of the slanderer&rsquo;s triple tongue and its three deadly wounds, with a patristic parallel"
-   },
-   {
-    "who": "John Gill",
-    "view": "Points out that David failed his own resolution, having listened to the slanders brought against Mephibosheth"
+    "voice": "Augustine of Hippo",
+    "note": "Takes the persecuted slanderer as the sin pursued, and the proud heart as one that feeds on others' evils."
    }
   ],
   "themes": [
-   "resolutions",
-   "government",
-   "frowardness",
+   "no wicked thing",
+   "a froward heart",
    "slander",
    "pride",
-   "inconsistency"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a king's court"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -281,88 +220,73 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.48
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "6": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Augustine of Hippo",
    "Charles Ellicott"
   ],
   "range": "6-8",
   "pericope_label": "Mine eyes shall be upon the faithful of the land, that they may dwell with me",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Poole work from the Hebrew words and the Eastern court."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the prince chooses faithful servants and judges without anger; Gill hears Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon apply it to households and to the final Day."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the faithful as the king's counsellors."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads it of Christ, the seated saints and the dawn of judgment."
    }
   ],
   "debates": [
    {
-    "q": "What does the word rendered early mean?",
+    "question": "Who are the faithful, and what is the morning?",
     "sides": [
      {
-      "view": "In the morning &mdash; the eastern hour for holding courts of law",
-      "who": [
-       "Charles Ellicott"
+      "position": "Trustworthy servants, a king's counsellors; each morning at court",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Calvin",
+       "Clarke",
+       "Ellicott"
       ]
      },
      {
-      "view": "Every morning, constantly and continually, in a general reformation",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Speedily, as soon as he is on the throne",
-      "who": [
-       "John Wesley",
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who is admitted to the house?",
-    "sides": [
-     {
-      "view": "The truly religious, as privy counsellors and chief officers of state",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Those fit to stand as courtiers in the royal presence",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The faithful ministers and members on whom Christ&rsquo;s eyes rest",
-      "who": [
-       "John Gill"
+      "position": "Christ's own faithful, and the morning of final judgment",
+      "holders": [
+       "Augustine",
+       "Gill",
+       "Henry",
+       "Spurgeon"
       ]
      }
     ]
@@ -370,22 +294,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Contrasts two Roman emperors on the treatment of flatterers, one who encouraged them and one who burned, banished and enslaved them"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the whole psalm of Christ and of the Day, sparing now and judging then."
    }
   ],
   "themes": [
-   "faithfulness",
-   "the court",
-   "deceit",
-   "flattery",
-   "morning justice",
-   "reformation"
+   "the faithful of the land",
+   "deceit and lies",
+   "early destruction of the wicked",
+   "the city of the Lord",
+   "a prince's counsellors"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -403,8 +326,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

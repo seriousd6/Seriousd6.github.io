@@ -2,63 +2,112 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
-  "range": "1-5",
-  "pericope_label": "The Lord reigneth: clouds and darkness round about him, and the hills melting like wax",
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine refers the restored land of the title to the resurrection of the flesh, after which all that the psalm sings was done."
+    "summary": "Augustine refers the psalm to Christ, the clouds to unbelievers and the lightning to the apostles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch work on the date, the Sinai imagery and the sense of the darkness."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin argues that the psalm cannot describe the kingdom under the Law and must predict the kingdom of the gospel, and takes the clouds plainly as a symbol meant to impress reverence, refusing the refined reading that makes them a check on curiosity; Gill reports a Jewish reading of the melting hills as the kings of the wicked."
+    "summary": "Calvin and Gill read a prediction of Christ's kingdom, Gill of both his comings."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry allows that the dispensations are unaccountable while holding that a golden thread of justice runs through the whole web of the administration, and applies the isles to his own country; Spurgeon notes how many victories of the faith have been won on actual islands and observes that a land isolated by the sea is spared desolation."
+    "summary": "Poole, Henry and Spurgeon read the fire, lightning and melting hills of the gospel's power and Christ's judgments."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke leaves the authorship open after reviewing the versions, gives in full the refined reading of the clouds that Calvin rejects, builds the opening proposition on three divine names, and points out that the passage animates the throne and the elements alike; Wesley keeps the isles to the Gentile nations."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott dates the psalm from its westward geography and traces the clouds to the theophany on the mountain, finding in them not fear but a sense of safety; Keil and Delitzsch dismiss the ascription to David, call the psalm mosaic-work out of older psalms and prophets, and list its echoes verse by verse."
+    "prevalence": "single",
+    "summary": "Wesley takes the isles of the Gentile nations."
    }
   ],
   "debates": [
-   "When and by whom was the psalm written? Keil and Delitzsch call the ascription to David worthless and the psalm post-exilic mosaic-work made out of earlier psalms and prophets, nothing but echoes of the older literature; Ellicott reaches the same date from the wide westward glance at the isles, characteristic of post-exile writing; Clarke reviews the versions and the manuscripts and leaves the author uncertain, noting that the psalm is much in the spirit of David finest compositions while many learned men refer it to the restoration; Calvin and Augustine refer the whole to the kingdom of Christ.",
-   "What do the clouds and darkness signify? Calvin takes them plainly, as a symbol meant to impress reverence, and expressly rejects as a refinement the reading that makes them a check on presumptuous curiosity, though he grants that reading a useful lesson; Clarke gives precisely that reading in full, since God is infinite and there must be an impenetrable obscurity round about him; Ellicott traces the imagery to the mountain and holds that its immediate effect on the Hebrew mind was not fear but a sublime sense of safety in the established right of God; Henry keeps the unaccountable dispensations and the golden thread of justice together."
+   {
+    "question": "What do the clouds and darkness mean?",
+    "sides": [
+     {
+      "position": "The majesty of Sinai, not mystery",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The incomprehensibility of God's government",
+      "holders": [
+       "Clarke",
+       "Henry",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Unbelievers' lack of understanding of Christ",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Do the lightnings enlighten or terrify?",
+    "sides": [
+     {
+      "position": "They signify the apostles and the gospel",
+      "holders": [
+       "Augustine",
+       "Gill",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "They signify terror and judgments",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke builds the opening proposition on three divine names, one for infinite being and universal government, one for the Director and Judge who shows men good and evil, and one for the God who enters into a gracious covenant to help our infirmity.",
-   "Spurgeon observes that some of the greatest victories of the faith have been won upon actual islands, instancing Polynesia and the kingdom of Madagascar, and remarks that many a land owes its peace to the sea, since if it had not been isolated it would have been desolated."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the clouds as the preachers and the lightning as the apostles, and the fire as one that goes before the judgment."
+   }
   ],
   "themes": [
-   "a reign announced as the theme",
-   "majesty veiled in cloud",
-   "justice as the foundation of the throne",
-   "fire and lightning as attendants",
-   "the isles called to rejoice"
+   "the Lord reigneth",
+   "isles be glad",
+   "clouds and darkness",
+   "righteousness and judgment",
+   "fire and lightning",
+   "hills melt like wax"
   ],
+  "range": "1-5",
+  "pericope_label": "The Lord reigneth: clouds and darkness round about him, and the hills melting like wax",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -76,67 +125,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "6-9",
-  "pericope_label": "The heavens declare his righteousness: the confusion of idolaters and the gladness of Zion",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Spurgeon holds the shame of idolaters certain and summons the heathen deities by name to lay down their emblems at the cross; Henry likens the kingdom to the pillar of cloud and fire, dark on one side and bright on the other, and observes that though all the earth was bidden rejoice, only Zion does."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill leaves the seventh verse between a prayer and a prophecy, and offers three senses for the heavens that declare, the tokens of wrath, the inhabitants of heaven, and the ministers of the gospel."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke identifies the one to be worshipped as Jesus on the apostle authority and the gods as his angels, notices a wordplay describing idolaters as moving like madmen, and makes the heavens intelligent beings whose order proclaims their maker; Wesley keeps the verse as a wish and the daughters of Judah as the people to whom the King came."
+    "summary": "Augustine reads the heavens as the apostles, and the idols as the devils behind them."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch weigh the heavens, the verbs and the angels of Hebrews 1:6."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott denies that the word means angels and traces the quotation in the epistle to the law rather than to this psalm, doubts that the verbs are imperatives, and corrects the number of the peoples who at length see what Israel had seen through the cloud; Keil and Delitzsch agree on the source of the quotation and hold the verb a perfect of what actually takes place."
+    "summary": "Calvin sees spiritual righteousness under Christ's reign; Gill the gospel ministers and the angels worshipping Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the heavens, idols and gods of the Messiah's triumph."
    }
   ],
   "debates": [
-   "Whom does the seventh verse summon, and where does the epistle take its quotation from? Clarke answers that the one worshipped is Jesus on the apostle authority and that the gods are his angels, as the old Greek renders and the apostle quotes; Ellicott denies both, holding that the word is not angels but the very agencies the heathen worshipped as deities, and that the quotation in the epistle comes from the Greek of a passage in the law; Keil and Delitzsch agree with Ellicott on both points.",
-   "Do the verbs of the seventh verse command or report? Keil and Delitzsch hold the verb no imperative at all, since as a command the clause would be abrupt and inconsequential, but the perfect of what actually takes place; Ellicott doubts the imperative more cautiously and thinks a fact is stated; Gill leaves it between a prayer and a prophecy; Wesley keeps the wish and Spurgeon the certainty."
+   {
+    "question": "Who are 'all ye gods' in verse 7?",
+    "sides": [
+     {
+      "position": "Angels, as in the Septuagint and Hebrews 1:6",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The false gods of the nations, with the angels",
+      "holders": [
+       "Calvin",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What do the heavens declare?",
+    "sides": [
+     {
+      "position": "God's wisdom and power in creation",
+      "holders": [
+       "Clarke",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "His justice, or the gospel's righteousness",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke notices a play on the letters by which those who boast of idols are described as moving like madmen, and refers it to the violent gestures practised in idolatrous rites.",
-   "Spurgeon summons the heathen deities by name to do homage, bidding one lay down his hammer at the foot of the cross and another remove his blood-stained car out of the road."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the heavens as the holy persons who are God's seat, and the idols as devils."
+   }
   ],
   "themes": [
-   "righteousness proclaimed by the sky",
-   "idolatry shamed by a manifestation",
-   "a summons that may be a statement",
-   "one event dark to some and bright to others",
-   "joy confined to those who welcome the reign"
+   "the heavens declare his righteousness",
+   "graven images",
+   "all ye gods",
+   "Zion rejoices",
+   "far above all gods"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "6-9",
+  "pericope_label": "The heavens declare his righteousness: the confusion of idolaters and the gladness of Zion",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -154,64 +244,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "10": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "10-12",
-  "pericope_label": "Ye that love the Lord, hate evil: light sown for the righteous, and gladness for the upright",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Spurgeon holds that we cannot love God without hating what he hates and must be in arms against evil, and turns the sown light into a morning advancing with rosy steps."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports the ancient versions which render that light is risen rather than sown, cites an old poet for light as a figure of gladness, and extends the hatred of evil from sin to the conduct of evil men."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the light and the gladness seeds requiring cultivation, holds that God will not give more grace until we improve what we have, calls all other joy the mirth of fools, and leaves the reader free to take the whole psalm of Christ and the last judgment; Wesley reduces the sowing to a laying up in store."
+    "summary": "Augustine ties love to hatred of what God hates, and joy to the Lord himself."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch weigh the verb, the sowing and the holiness."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott defends the psalmist against the charge of compiling and calls him at the close a true poet, prefers to point the opening words as a statement rather than a command, and cites a heathen dialogue on the common root of love and hate; Keil and Delitzsch allow this strophe alone to be original while suspecting it a later addition, and correct the ancient versions on the sowing of light."
+    "summary": "Calvin and Gill read God's preserving and the light sown in his purposes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon draw holy living and joy from the preserved saints."
    }
   ],
   "debates": [
-   "Is the psalm a compilation or a poem? Keil and Delitzsch, having called the earlier verses nothing but echoes of the older literature, allow only this closing strophe to be original and suspect even that of being a later addition; Ellicott answers that notwithstanding the points of similarity with earlier psalms the writer shows himself at the close more than a compiler, a true poet.",
-   "Is the light sown or risen? Keil and Delitzsch hold that the ancient versions misapprehended the figure in reading a rising where the text has a sowing, and explain the sowing as a strewing along the man way so that he advances step by step in the light; Gill reports those same versions and the paraphrase without objection; Clarke keeps the sowing and makes light and gladness seeds that must be cultivated; Wesley reduces it to a laying up in store."
+   {
+    "question": "How is the light 'sown'?",
+    "sides": [
+     {
+      "position": "Scattered like seed, with a harvest to follow",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Strewn along the way, with no harvest implied",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Laid up in God's purposes and covenant",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott supports the duty of hating evil from a heathen dialogue in which Philosophy says that love and hate spring from the same source, and the writer answers that his own business is to hate the bad and to love and commend the good, and that he sticks to it.",
-   "Clarke ends by noting that the whole psalm has been understood by several of the ancient fathers of Christ and the last judgment, and leaves the reader free to take it in either sense."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the light sown as the true light, to be kept at the cost of the visible light."
+   }
   ],
   "themes": [
-   "love of God measured by hatred of evil",
-   "souls preserved though bodies are not",
-   "light strewn along a way rather than risen",
-   "grace multiplied by cultivation",
-   "joy that is not the mirth of fools"
+   "hate evil",
+   "he preserveth his saints",
+   "light is sown",
+   "rejoice in the Lord",
+   "the remembrance of his holiness"
   ],
+  "range": "10-12",
+  "pericope_label": "Ye that love the Lord, hate evil: light sown for the righteous, and gladness for the upright",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -228,8 +349,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

@@ -2,103 +2,77 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "1-4",
-  "pericope_label": "Lord, thou hast been our dwelling place in all generations",
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the two generations as the old and new covenants and warns against counting the years."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch work on authorship, the Hebrew words and the contrast of God's eternity with man's dust."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin and Gill: the opening grace to Israel; God unchangeable in providence."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole, Henry and Spurgeon: God as the believer's home, and man's mortality as the sentence on sin."
    }
   ],
   "debates": [
    {
-    "q": "Can the psalm really be Moses&rsquo;?",
+    "question": "Did Moses write the psalm?",
     "sides": [
      {
-      "view": "No &mdash; men then lived far beyond the seventy years the psalm names as the limit",
-      "who": [
-       "Adam Clarke"
+      "position": "Moses",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Barnes",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Yes &mdash; scarcely any ancient memorial so brilliantly justifies its own tradition",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "The name is taken as given, and read of the minister of the old covenant",
-      "who": [
-       "Augustine of Hippo",
-       "John Calvin"
+      "position": "Some later writer, or not wholly Moses",
+      "holders": [
+       "Clarke",
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "What does the thousand years teach?",
+    "question": "What does \"Return, ye children of men\" say?",
     "sides": [
      {
-      "view": "That length of time in the grave is no objection to the resurrection",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
+      "position": "Return to the dust",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Poole",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Nothing arithmetical; the verse contrasts divine unchangeableness with human brevity",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "That time seems long to come and very short when past",
-      "who": [
-       "John Wesley"
+      "position": "A promise of the resurrection",
+      "holders": [
+       "Clarke",
+       "Gill"
       ]
      }
     ]
@@ -106,26 +80,23 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Argues against the psalm&rsquo;s own title from the recorded ages of Moses and his contemporaries"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Notes that the verse was already being used for millenarian computation in apostolic times, and declines that use"
+    "voice": "Adam Clarke",
+    "note": "Dates the psalm to the captivity and the rebuilding of the temple."
    }
   ],
   "themes": [
-   "authorship",
-   "a dwelling place",
-   "eternity",
-   "mortality",
-   "resurrection",
-   "the reckoning of time"
+   "dwelling place in all generations",
+   "before the mountains",
+   "from everlasting to everlasting",
+   "return to dust",
+   "a thousand years as yesterday"
   ],
+  "range": "1-4",
+  "pericope_label": "Lord, thou hast been our dwelling place in all generations",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -143,97 +114,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "5": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "5-8",
-  "pericope_label": "Thou carriest them away as with a flood; they are as a sleep",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Augustine reads the years as things that are not before they come and soon are not."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch read the verses of mortality and of Israel's loss in the wilderness."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the anger is just; saints are not consumed in wrath."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon: death is the debt of sin, but its sting is gone for believers."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley glosses the verses as God not suffering us to live so long as we might by nature and calling us to account."
    }
   ],
   "debates": [
    {
-    "q": "Is the consumption universal or national?",
+    "question": "To whom do the verses apply?",
     "sides": [
      {
-      "view": "National &mdash; the change to the plural makes it a dirge over the departed glory of Israel",
-      "who": [
-       "Charles Ellicott"
+      "position": "Israel in the wilderness first, mankind by extension",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Spurgeon",
+       "Gill",
+       "Ellicott"
       ]
      },
      {
-      "view": "National, a confession of the sentence Israel lay under in a special manner",
-      "who": [
-       "Matthew Henry",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Universal &mdash; death entered because men fell, and disease proves the defection",
-      "who": [
-       "Adam Clarke"
+      "position": "Mankind in general",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Poole"
       ]
      }
     ]
    },
    {
-    "q": "What is the light of the divine countenance here?",
+    "question": "What are the \"secret sins\"?",
     "sides": [
      {
-      "view": "Not favour but a body of light &mdash; the sun, or eye, of his countenance",
-      "who": [
-       "Charles Ellicott"
+      "position": "Sins hidden in the heart",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin",
+       "Spurgeon"
       ]
      },
      {
-      "view": "A candle carried into a dark place, discovering what is hidden",
-      "who": [
-       "Adam Clarke"
+      "position": "Possibly original sin, among others",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "The judgments by which secret sins are brought to light",
-      "who": [
-       "John Wesley",
-       "John Gill"
+      "position": "Sins of youth",
+      "holders": [
+       "Calvin (rejected)"
       ]
      }
     ]
@@ -241,26 +211,22 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Assembles the whole passage into one system of figures &mdash; life a stream, youth morning, age evening, death sleep, resurrection the spring flowers"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Would render the phrase our secret character rather than our secret sins, keeping the singular of the original"
+    "voice": "Matthew Henry",
+    "note": "Says the rebukes of sinners, and of good men for their sins, come from anger, while the afflictions of saints often come from love."
    }
   ],
   "themes": [
-   "transience",
+   "carried away as a flood",
    "grass",
-   "the flood",
-   "anger",
-   "secret sins",
-   "the divine face"
+   "consumed by thine anger",
+   "secret sins in the light of thy countenance"
   ],
+  "range": "5-8",
+  "pericope_label": "Thou carriest them away as with a flood; they are as a sleep",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -278,98 +244,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "9": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "9-12",
-  "pericope_label": "For all our days are passed away in thy wrath: we spend our years as a tale that is told",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Augustine reads the numbers in verse 10 as seven and eight, and the right hand of God as Christ."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch work on the Hebrew of the span and of verses 11 and 12."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the prayer is for a teaching that only the Spirit gives."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon: number the days so as to prepare for death and apply the heart to wisdom."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley glosses verse 12 as a prayer to consider the shortness of life and devote ourselves to wisdom."
    }
   ],
   "debates": [
    {
-    "q": "What do we spend our years as?",
+    "question": "What does verse 11 mean?",
     "sides": [
      {
-      "view": "Like a groan &mdash; the versions have spider, but no Hebrew copy supports it",
-      "who": [
-       "Adam Clarke"
+      "position": "The fear of God makes us feel his anger",
+      "holders": [
+       "Calvin",
+       "Ellicott"
       ]
      },
      {
-      "view": "A murmur, or moan of sadness; some render it thought",
-      "who": [
-       "Charles Ellicott"
+      "position": "Who can measure it",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "God sometimes spares the wicked in heavier anger",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "What is asked in teach us to number our days?",
+    "question": "Who is the reckoner in verse 12?",
     "sides": [
      {
-      "view": "Nothing of the kind &mdash; God is the reckoner, and the received rendering is unsupportable",
-      "who": [
-       "Charles Ellicott"
+      "position": "We number our days",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "view": "Not arithmetic but numbering them as if the present were the last",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "A child&rsquo;s exercise for which the best of men still need teaching",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "An excellent art, and a consideration of the speediness of death",
-      "who": [
-       "Matthew Henry",
-       "John Wesley"
+      "position": "God allots our days",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -377,26 +339,23 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Renders the clause we consume our years like a groan, and reports a mediaeval paraphrase that makes them the spider&rsquo;s vain webs"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Rejects the rendering on which the whole devotional tradition of the verse rests, calling it neither intelligible nor supportable"
+    "voice": "Augustine of Hippo",
+    "note": "Reads seventy and eighty years as seven and eight, and \"Thy right hand\" as Christ."
    }
   ],
   "themes": [
-   "brevity",
-   "the spider",
-   "old age",
-   "the fear of God",
-   "numbering days",
-   "wisdom"
+   "days passed in thy wrath",
+   "threescore years and ten",
+   "who knoweth the power of thine anger",
+   "number our days",
+   "a heart of wisdom"
   ],
+  "range": "9-12",
+  "pericope_label": "For all our days are passed away in thy wrath: we spend our years as a tale that is told",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -414,57 +373,124 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
-  "range": "13-17",
-  "pericope_label": "Return, O Lord: the prayer for mercy, for gladness proportioned to the affliction, and for the establishing of the work of their hands",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill reads the closing petitions doctrinally, taking the morning of mercy as the gospel dispensation and Christ himself, and the work to be shown as providence, redemption, or the inward work of grace."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sets the prayer in the return from captivity and the rebuilding of the temple, and notes the textual state of the closing repetition; Wesley reduces the petitions to their plainest sense and asks that God work in his people as well as for them."
+    "summary": "Augustine reads the morning as the end of the age and the works of our hands as one work of love."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch fix the plea in Israel's wilderness years, a plague or the return."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: God's work is the blessing of protection and the redemption by the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon: plead mercy only, ask God to work in us and to establish our work."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Ellicott renders turn rather than return and have pity rather than repent, and reads the close as a prayer of a particular epoch for the suffering community rather than for the poet himself."
+    "summary": "Wesley glosses the beauty as his gracious influence and glorious presence, in us as well as for us."
    }
   ],
   "debates": [
-   "What does satisfying us early ask for? Gill takes the morning as the morning of the gospel dispensation and of Christ, the mercy promised to the fathers, while Ellicott keeps it to the morning of new hope after a night of affliction, Clarke to a mercy shining now, and Wesley to a single word, speedily.",
-   "What occasion does the closing prayer belong to? Clarke dates it to seventy years of captivity and the rebuilding of the temple against Samaritan obstruction, and Ellicott to some particular epoch of national suffering, while Gill reads the same petitions as providence, redemption and the inward work of grace without an occasion."
+   {
+    "question": "What is the work of God in verse 16?",
+    "sides": [
+     {
+      "position": "The deliverance and bringing into Canaan",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Messiah's redemption and the work of grace",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The servants themselves, God's workmanship",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the work of our hands?",
+    "sides": [
+     {
+      "position": "The rebuilding of the temple",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The people's undertakings",
+      "holders": [
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The tabernacle, or works of duty",
+      "holders": [
+       "Gill (citing Jarchi)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott observes that the poet, unlike Hezekiah, does not turn his meditation on the shortness of life into a prayer for his own lengthened days but into a prayer for the community.",
-   "Clarke leaves the text of the last clause open, reporting that the repetition is absent from three of Kennicott&rsquo;s manuscripts and from the Targum, the Septuagint and the Ethiopic."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the closing verses of the rebuilding of the temple after the captivity."
+   }
   ],
   "themes": [
-   "prayer for God to turn and have pity",
-   "the morning of mercy after a night of affliction",
-   "gladness measured against the days of affliction",
-   "the work of God made visible to servants and children",
-   "the establishing of the work of human hands"
+   "return, O Lord, how long",
+   "satisfy us early",
+   "gladness for affliction",
+   "let thy work appear",
+   "establish the work of our hands"
   ],
+  "range": "13-17",
+  "pericope_label": "Return, O Lord: the prayer for mercy, for gladness proportioned to the affliction, and for the establishing of the work of their hands",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -481,8 +507,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }
