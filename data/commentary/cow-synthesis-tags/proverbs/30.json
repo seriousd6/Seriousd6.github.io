@@ -1,68 +1,104 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "The title disputed and the sage abased",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: Agur a good man, not Solomon; the burden an inspired instruction; Ithiel and Ucal either disciples or the Messiah; brutish by the fall."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry: Agur a name, not only a gatherer; Ithiel and Ucal pupils or the Messiah; before he speaks of the Saviour he needs a Saviour. Poole: pupils, not Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch: Massa an Ishmaelite people; a confession 'I have troubled myself, O God'; the holy One. Ellicott: the Massan, weary, the Holy One. JFB: the burden."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: Agur a rustic taught by inspiration, real persons; Wesley: Agur lived in Solomon's time or after, modest ignorance."
    }
   ],
   "debates": [
-   "Whether Agur is Solomon under another name",
-   "Whether Ithiel and Ucal are persons or a description of God",
-   "Whether the holy means holy men or the Holy One"
+   {
+    "question": "Who are Ithiel and Ucal (30:1)?",
+    "sides": [
+     {
+      "position": "Pupils, children or companions of Agur",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Ellicott",
+       "Henry",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Titles of God, or the Messiah",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Not the Messiah: the names are obscure and the chapter says little of Christ",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is 'the prophecy' a title or a place (30:1)?",
+    "sides": [
+     {
+      "position": "A burden, an inspired utterance",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The name of a people, Massa",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott and Clarke reject the Solomonic authorship that the older tradition assumed"
-  ],
+  "outliers": [],
   "themes": [
-   "A title that resists translation",
-   "Self-knowledge as the beginning of wisdom",
-   "Inspiration without schooling",
-   "Collecting as a use of one talent"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Agur",
+   "the burden",
+   "Ithiel and Ucal",
+   "brutish and humble",
+   "the knowledge of the Holy One"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,18 +116,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "4-6",
   "pericope_label": "The unanswerable questions and the pure word",
@@ -99,46 +137,85 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: the ascent is Christ's alone; 'his son' proves the eternal Son; every word of God free from error; Jewish tradition, Catholic traditions and enthusiasts add to it."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole: no mere man; Christ applies it to himself; second sense, any man or his posterity; only adding is forbidden. Henry: God's works or Christ; the word sure and sufficient."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch: a being above creatures, his Son the Wisdom of chapter 8; Jewish readings; the Jewish traditional law added. Ellicott: Wisdom in Proverbs 8."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the Trinity is true but this text is a poor proof; the Apocrypha added; Wesley: no mere man."
    }
   ],
   "debates": [
-   "Whether the son named in the fourth verse proves the doctrine of the Trinity",
-   "Whether the knowledge disclaimed is ordinary law or the secret counsel of God",
-   "Whether tradition may stand beside the written word"
+   {
+    "question": "Who is the 'son' whose name is asked (30:4)?",
+    "sides": [
+     {
+      "position": "The Son of God, Christ, in his person distinct from the Father",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Keil and Delitzsch",
+       "Poole (applied by Christ)"
+      ]
+     },
+     {
+      "position": "Any man's son or posterity, the challenge being to name him",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Possibly the Trinity, but not a safe text for proof",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'add thou not' forbid (30:6)?",
+    "sides": [
+     {
+      "position": "Tradition set beside the word, Jewish and Catholic, and the Apocrypha",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The Jewish traditional law claiming equal authority",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke warns against resting a great doctrine on an obscure text that others cite for it"
-  ],
+  "outliers": [],
   "themes": [
-   "The nothingness of man before the Creator",
-   "Revelation given because nature is not enough",
-   "Scripture tried like metal",
-   "Nothing to be added"
+   "who ascended",
+   "the name of his son",
+   "the pure word",
+   "add not",
+   "sufficiency of Scripture"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -155,8 +232,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -164,64 +241,79 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "7-9",
   "pericope_label": "Two requests: grace sufficient and bread apportioned",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry: grace sufficient and food convenient; the Lord's Prayer; Jacob's vow; lest I be rich and sin or poor and sin. Poole: false opinions or vain life; moderate estate."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: sin in general and error; the golden mean; food of allowance; riches deny providence; poverty swears falsely."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: idolatrous thought, bread of my portion, kafar; Ellicott: the daily bread; JFB: violent hold on God's name."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke: idolatry and false worship; give me as prey my statute bread; Wesley: vain conversation and false oaths."
    }
   ],
   "debates": [
-   "Whether vanity and lies mean sin in general or idolatry in particular",
-   "Whether the prayer condemns wealth or only its temptation",
-   "What it is to take the name of God in vain here"
+   {
+    "question": "What is 'take the name of my God in vain' (30:9)?",
+    "sides": [
+     {
+      "position": "False swearing to clear himself, or to oblige others",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Henry (one reading)"
+      ]
+     },
+     {
+      "position": "Handling God's name roughly, finding fault with providence",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Blasphemy or murmuring",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke narrows the first petition to idolatry where the others read it broadly"
-  ],
+  "outliers": [],
   "themes": [
-   "Praying with death in view",
-   "A middle state desired",
-   "Bread apportioned rather than earned",
-   "Opposite dangers of fulness and want"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a prayer before death",
+   "vanity and lies",
+   "neither poverty nor riches",
+   "daily bread",
+   "the temptations of wealth and want"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -239,8 +331,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -248,63 +340,50 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "10-14",
   "pericope_label": "The servant defended and four generations described",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry: do not hurt a servant with the tongue; the four generations; swept and garnished but not washed. Poole: a charge may be a duty; unnatural monsters; extortioners."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill: Doeg and David; the self-righteous need the blood of the Lamb; the lofty and the holier-than-thou."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch: calumny, four vices, a portrait of the times without national stamp; Ellicott: a slave; the last days; JFB: four hateful kinds."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: four evils of the time, do not meddle with other men's servants; Wesley: accuse not without cause."
    }
   ],
-  "debates": [
-   "Whether accusing a servant is ever a duty",
-   "What the missing predicate of the four generations is",
-   "Whether the last generation devours by violence or by slander"
-  ],
-  "outliers": [
-   "Keil and Delitzsch reject the renderings that make the servant the slanderer rather than the slandered"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Protecting those who cannot answer back",
-   "A form whose point is left unspoken",
-   "Purity in ones own eyes",
-   "Contempt seated in the eyebrows"
+   "accusing a servant",
+   "cursing parents",
+   "pure in their own eyes",
+   "lofty eyes",
+   "devouring the poor"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -322,75 +401,97 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "15": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "15-17",
   "pericope_label": "The leech, the four insatiable things, and the mocking eye",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Hippolytus: the leech is sin, three daughters fornication, murder and idolatry, the fourth universal lust; the unclean spirits pluck the mocking eye."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: cruelty and covetousness; Poole: the following things; the unburied mocker."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill: things like the leech; grave, womb, earth, fire; the ravens and the devils of the air."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch: the leech as greed, sheol and the closed womb; obedience; Ellicott: the words 'Give, give'; JFB: a vampire."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: Calmet's avarice and ambition, or a woman named Alukah; Wesley: the mocking look."
    }
   ],
   "debates": [
-   "Whether the leech is an emblem, an allegory, or a proper name",
-   "What the two daughters stand for",
-   "Why an eye is named rather than eyes"
+   {
+    "question": "Who are the leech's two daughters (30:15)?",
+    "sides": [
+     {
+      "position": "The things that follow, three and four",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Cruelty and covetousness, or avarice and ambition",
+      "holders": [
+       "Henry",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Sheol and the closed womb",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Fornication, murder and idolatry",
+      "holders": [
+       "Hippolytus"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke prefers his own conjecture of a proper name to every allegorical reading on offer"
-  ],
+  "outliers": [],
   "themes": [
-   "Greed that never says enough",
-   "The grave as the pattern of covetousness",
-   "Scorn read in a look",
-   "Punishment fitted to the offending member"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the leech",
+   "the four insatiable things",
+   "sin that is never satisfied",
+   "the mocking eye"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -408,73 +509,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "18": {
   "voices": [
    "Matthew Henry",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "18-20",
   "pericope_label": "Four ways that leave no trace",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Hippolytus: eagle, the ascension; serpent, no sin found in Christ; ship, the Church; the man in youth, born of the Spirit and the Virgin; the adulteress the Church cleansed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: three natural wonders illustrate the fourth, a mystery of iniquity; Poole: the arts of seduction or the secret impure woman."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill: the man with a maid, honourable or deceitful; Ambrose's Christ reading; the better reading the incarnation."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch: tracelessness of the carnal act; Ellicott: no trace; JFB: hypocrisy concealed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the adulteress's wiles, 'in his youth'; Wesley: the way I cannot trace."
    }
   ],
   "debates": [
-   "Whether the three natural wonders illustrate the fourth or stand alone",
-   "Whether the fourth clause reads with a maid or in his youth",
-   "Whether the wonder is the absence of a track or the absence of proof"
+   {
+    "question": "What is 'the way of a man with a maid' (30:19)?",
+    "sides": [
+     {
+      "position": "The arts of seduction, honourable or deceitful, or secret fornication",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The incarnation of Christ, or the ways of Christ in his youth",
+      "holders": [
+       "Gill (the better)",
+       "Hippolytus",
+       "Ambrose (per Gill)"
+      ]
+     },
+     {
+      "position": "The ways of a man in his youth, with the versions",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke prefers a variant reading of the fourth clause that the other voices do not entertain"
-  ],
+  "outliers": [],
   "themes": [
-   "A list whose weight falls on its last item",
-   "Concealment as the art in question",
-   "Denial made to the world and to the conscience",
-   "Calling evil good"
+   "things too wonderful",
+   "the way of a man with a maid",
+   "hypocrisy concealed",
+   "the adulteress",
+   "Christ the eagle, the serpent, the ship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -491,8 +614,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -500,63 +623,77 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "21-23",
   "pericope_label": "Four the earth cannot bear",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Hippolytus: the earth moved by Father, Son and Holy Spirit; the fourth is Christ coming as Judge; sin the slave who reigned at the flood and in Sodom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the low-born raised to power are tyrants; Tobiah; watch pride; Poole: the unfit ruler, the rich fool, the odious wife."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: servant, Nabal, odious wife, Hagar as a type of the law of works."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: earth for inhabitants; heiress not supplanter; Ellicott: favourites; JFB: undue exaltation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke: four insupportable persons; Wesley: the odious wife displays her ill humours."
    }
   ],
   "debates": [
-   "Whether the fault lies in the person or in the sudden elevation",
-   "Whether odious describes appearance or disposition"
+   {
+    "question": "Who is the 'odious' woman (30:23)?",
+    "sides": [
+     {
+      "position": "One who hides her ill qualities until she marries",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "An old spinster no one desired",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott explains the last two cases by resentment and insecurity where the others read plain bad temper"
-  ],
+  "outliers": [],
   "themes": [
-   "Power without training",
-   "Sudden advancement as a test",
-   "Grievances of the household",
-   "A warning for those raised from low beginnings"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the earth disquieted",
+   "the servant who reigns",
+   "the fool who is full",
+   "the odious wife and the handmaid heir",
+   "the coming Judge"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -574,8 +711,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.54
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -583,66 +720,86 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "24-28",
   "pericope_label": "Four small creatures exceeding wise",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Hippolytus: ants and conies the Gentiles built on Christ; the spider's hands the thief on the cross, dwelling in Paradise."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: four lessons; ants, conies, locusts, spider; Poole: three uses."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill: wise by instinct and providence; the conies a figure of God's people in Christ the Rock; the spider diligence or the hypocrite's hope."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch: the hyrax; the lizard in palaces; Ellicott: coney is the hyrax; JFB: diligence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the daman, the locust, the spider; Wesley: legs called hands."
    }
   ],
   "debates": [
-   "Whether the second creature is a rabbit, a rock-dwelling hyrax, or a mountain mouse",
-   "Whether the last is a spider or a lizard",
-   "Whether the wisdom praised is instinct or a pattern for men"
+   {
+    "question": "What is the creature that takes hold with its hands (30:28)?",
+    "sides": [
+     {
+      "position": "The spider",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The lizard",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Gill (noted)"
+      ]
+     },
+     {
+      "position": "The ape",
+      "holders": [
+       "Aben Ezra (per Gill)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott rejects the received rendering of both the second and the fourth creature"
-  ],
+  "outliers": [],
   "themes": [
-   "Greatness in miniature",
-   "Provision made in season",
-   "Order kept without a ruler",
-   "Persistence rewarded with access"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "little yet wise",
+   "the ants",
+   "the conies on the rock",
+   "the locusts in order",
+   "the spider in palaces"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -660,8 +817,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -669,64 +826,114 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "29-31",
   "pericope_label": "Four that are comely in going",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Hippolytus: three, angels, saints and the righteous dead; the fourth, the Word incarnate; lion Christ, cock Paul, goat the sacrifice, king Christ speaking by prophets."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: lion, greyhound or horse, goat, king; courage, speed, leading, restraint; Poole: the horse or greyhound; the king and his people."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill: the lion, the horse likelier, the goat, the lawful king not resisted, and Christ the King."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch: the greyhound; alkum the summons of the host; Ellicott: the animal doubtful; a king marching with force."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: lion, greyhound, goat, King Alkum; Wesley: the goat and the king with his people."
    }
   ],
   "debates": [
-   "What creature is meant by the one girt in the loins",
-   "Whether the last clause means a king none can resist or a king whose people are with him",
-   "Whether the final word is a description or a proper name"
+   {
+    "question": "What is the animal 'girt in the loins' (30:31)?",
+    "sides": [
+     {
+      "position": "The greyhound",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The war-horse",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Doubtful, or the cock",
+      "holders": [
+       "Ellicott",
+       "Hippolytus (cock, Paul)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is 'a king, against whom there is no rising up' (30:31)?",
+    "sides": [
+     {
+      "position": "A king whom none can resist",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A king with his people or host",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Wesley",
+       "Gill (Pococke)"
+      ]
+     },
+     {
+      "position": "A proper name, Alkum",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke floats a proper name where every other voice reads a description"
-  ],
+  "outliers": [],
   "themes": [
-   "Bearing as a kind of excellence",
-   "Strength that gives precedence among beasts but should not among men",
-   "Leading from the front",
-   "Emblems turned into instruction"
+   "the lion",
+   "the greyhound",
+   "the he-goat",
+   "the king with no rising up",
+   "the procession of the Word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -743,64 +950,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "32": {
   "voices": [
+   "Charles Ellicott",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "range": "32-33",
   "pericope_label": "Hand on the mouth, and the pressure that draws blood",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: arrogance and malice; the same word thrice; Keil and Delitzsch: the Hebrew sense; JFB: strife from devising evil."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: lifting up against a king or self-praise; the hand on the mouth three ways."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: rebellion, anger or pride; silence and repentance; Henry: humble yourself, keep thoughts from speech; forced wrath wastes the spirit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: do not excuse it but repent; Clarke: like the leper, God will blot out the offence."
    }
   ],
   "debates": [
-   "Whether the folly is rebellion, boasting, or private malice",
-   "Whether the last clause warns against long speech or against pressing an angry man"
+   {
+    "question": "What does 'lifting up thyself' refer to (30:32)?",
+    "sides": [
+     {
+      "position": "Rebellion against the king, or pride or self-commendation",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Anger, or exalting oneself in general",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott makes the three English verbs one Hebrew word where the others treat them separately"
-  ],
+  "outliers": [],
   "themes": [
-   "Silence as repentance",
-   "Mercy that covers what men will not",
-   "One figure pressed three ways",
-   "Provocation as the cause of quarrels"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "folly and pride",
+   "the hand on the mouth",
+   "churning milk and wringing the nose",
+   "forcing wrath"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -818,8 +1040,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }
