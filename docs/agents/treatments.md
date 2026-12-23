@@ -51,6 +51,11 @@ Per book, in `data/commentary/exposition/<book>/`:
   each teacher drawn on, `{voice, tradition, point}`.
 - **Name traditions plainly.** Never carry a voice's party names (‘Popish’, ‘Papist’, ‘Romish’), even quoted:
   reword (‘the Catholic theologians of his day’). Give a confession or Catechism number only when sure of it.
+- **Seats and links.** A doctrine is set out in full once per book (in John: the extent of the atonement at 3:16, grace
+  and the will at 5:40, election at 6:37, perseverance at 6:39, the Jewish people at 8:44, absolution at 11:44, the
+  filioque at 15:26); later places point back. A link written ‘v.N’ points only into the same chapter; a link
+  elsewhere shows ‘C:N’ (check.py enforces it). Chalcedon is for the two natures; the two wills are the Third
+  Council of Constantinople (681).
 - **External scholarship** (modern commentators not in the catena): optional, at most two per section, only for a
   position the scholar is widely known to hold, stated generally and paraphrased, never quoted. Leave `external`
   empty rather than guess.
@@ -71,8 +76,8 @@ PYTHONUTF8=1 python scripts/treatments/check.py <book> <ch> [<ch> ...]
 ```
 
 It runs validate-commentary.py (sections, every verse once, links, `_source`) and also checks that every curly
-quotation is BSB wording, that every listed witness is in the chapter's catena, and that no instruction text leaked
-into the prose. Fix until it prints `ok`. Helpers do not commit; they report the files written and anything unsure.
+quotation is BSB wording, that every listed witness is in the chapter's catena, that no ‘v.N’ link points into another
+chapter, and that no instruction text leaked into the prose. Fix until it prints `ok`. Helpers do not commit; they report the files written and anything unsure.
 
 ## Wiring a finished book (N - Bible Study)
 

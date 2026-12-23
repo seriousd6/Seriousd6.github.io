@@ -83,6 +83,18 @@ def check_text(name, data):
     return quotes
 
 
+VLINK = re.compile(r'<a class="ref" data-ref="([^"]+?) (\d+):[^"]*">(vv?\.\s?\d[^<]*)</a>')
+
+
+def check_links(book, ch, data):
+    # A link written "v.N" must point into this same chapter; elsewhere its text is "C:N" (or "Book C:N").
+    for where, t in strings(data):
+        for m in VLINK.finditer(t):
+            same_book = re.sub(r'[^a-z0-9]', '', m.group(1).lower()) == re.sub(r'[^a-z0-9]', '', book.lower())
+            if not same_book or m.group(2) != str(ch):
+                problems.append(f'{book} {ch}: {where}: link text "{m.group(3)}" points to {m.group(1)} {m.group(2)}; write the chapter, not "v."')
+
+
 def check_voices(book, ch, data):
     src = ''
     for tree in ('cow', 'cow-synthesis'):
@@ -121,6 +133,7 @@ def main():
         data = json.load(open(p, encoding='utf-8'))
         n = check_text(f'{book} {ch}', data)
         check_voices(book, ch, data)
+        check_links(book, ch, data)
         w = sum(len(re.sub(r'<[^>]+>', ' ', t).split()) for _, t in strings(data))
         words += w
         print(f'  {book} {ch}: {w} words, {n} quotations')
