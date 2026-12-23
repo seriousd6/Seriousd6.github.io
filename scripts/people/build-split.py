@@ -21,7 +21,10 @@ for f in sorted(os.listdir(outd)):
     out = json.load(open(os.path.join(outd, f), encoding="utf8"))
     errs, _ = cs.check(inp, out)
     if errs: bad.append(n); continue
-    merged[n] = {k: out.get(k, []) for k in ("people", "not_people", "unsure", "disputed")}
+    for x in out.get("shared", []):                     # a verse naming two of the name goes to each of them
+        for p in out["people"]:
+            if p["key"] in x["keys"] and x["ref"] not in p["verses"]: p["verses"].append(x["ref"])
+    merged[n] = {k: out.get(k, []) for k in ("people", "not_people", "unsure", "shared", "disputed")}
 if bad:
     print("not merged, failing checks:", " ".join(bad)); sys.exit(1)
 
@@ -42,6 +45,12 @@ for k, t in ALSO.items():
         if t[1:] not in keys: print(f"ALSO: no person {t[1:]}"); sys.exit(1)
     elif t not in ARTICLES: print(f"ALSO: no article {t}"); sys.exit(1)
     elif keys[k].get("article") is None: keys[k]["article"] = t
+# Nave's one-chapter books (Jude, Obadiah, Philemon, 2 and 3 John) all read "1:1" in data/topical/nave.json; where the
+# verse is plain, put it right here: (name, ref) -> ref.
+FIX = {("michael", "Jude 1:1"): "Jude 1:9", ("moses", "Jude 1:1"): "Jude 1:9"}   # the archangel disputing about Moses' body
+for (n, r), t in FIX.items():
+    for p in merged[n]["people"]:
+        p["verses"] = [t if x == r else x for x in p["verses"]]
 for v in merged.values():                               # node: the article, or the person's own key, or the person they are
     for p in v["people"]:
         t = ALSO.get(p["key"], "")

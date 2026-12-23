@@ -3,7 +3,7 @@
     python -X utf8 scripts/people/check-split.py IN_DIR OUT_DIR [--names]
 
 IN_DIR holds the input files, one a name: {id, verses: [{ref, text}], other_articles: [{id}]}.
-OUT_DIR holds the splits, one a name: {id, people: [{key, label, article, verses}], not_people, unsure, disputed}.
+OUT_DIR holds the splits, one a name: {id, people: [{key, label, article, verses}], not_people, unsure, shared, disputed}.
 Exit code 1 if any file breaks a rule. With --names, also list the verses whose text lacks the person's name.
 """
 import json, os, re, sys
@@ -34,6 +34,11 @@ def check(inp, out):
         placed += [(r, k) for r in p.get("verses", [])]
     placed += [(x.get("ref"), "not_people") for x in out.get("not_people", [])]
     placed += [(x.get("ref"), "unsure") for x in out.get("unsure", [])]
+    for x in out.get("shared", []):                      # a verse that names two of the name (Acts 1:13: both Jameses)
+        ks = x.get("keys", [])
+        if len(ks) < 2 or any(k not in keys for k in ks): errs.append(f"shared {x.get('ref')}: needs two or more known keys")
+        if not x.get("why"): errs.append(f"shared {x.get('ref')}: no 'why'")
+        placed.append((x.get("ref"), ks[0] if ks else "shared"))
     for x in out.get("not_people", []):
         if not x.get("what"): errs.append(f"not_people {x.get('ref')}: no 'what'")
     for x in out.get("unsure", []):

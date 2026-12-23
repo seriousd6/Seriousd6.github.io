@@ -25,13 +25,14 @@ One file a name, `<id>.json`, where `<id>` is the article that carries the Nave 
   ],
   "not_people": [{"ref": "Numbers 26:28-37", "what": "the tribe of Joseph"}],
   "unsure": [{"ref": "Luke 3:26", "why": "the text gives only the name in a genealogy"}],
+  "shared": [{"ref": "Acts 1:13", "keys": ["james-son-of-zebedee", "james-son-of-alphaeus"], "why": "the verse names both"}],
   "disputed": [{"keys": ["mary-magdalene", "mary-of-bethany"], "note": "Smith: some have held them to be one woman"}]
 }
 ```
 
 Rules:
 
-1. **Every reference in the input's `verses` appears exactly once** in `people[].verses`, `not_people` or `unsure`, spelled
+1. **Every reference in the input's `verses` appears exactly once** in `people[].verses`, `not_people`, `unsure` or `shared`, spelled
    exactly as given. Do not split, merge or rewrite references.
 2. **One entry for each distinct person the verses show.** Use the dictionaries' numbered entries to tell them apart. Use
    the verse text and its book and context to place each verse. A verse can name the person outright or sit in that
@@ -50,6 +51,8 @@ Rules:
 6. **`not_people`**: a tribe, a people, a place, a book or a title named after the person ("the tribe of Dan", "the city of
    Dan", "the house of Joseph"). The web is people. If the verse is about the person, it is a person.
 7. **`unsure`**: only when the text and the dictionaries cannot tell which person it is. Say why in a few words.
+7b. **`shared`**: a verse that names two people of the name (Acts 1:13 names both Jameses) is listed once here with both keys,
+   not in either person's verses; the merge gives it to each.
 8. **`disputed`**: when the dictionaries say some readers hold two of your people to be one person (Mary Magdalene and
    Mary of Bethany; James the Lord's brother and James son of Alphaeus), keep them as separate people. Add an entry
    with the two keys and a short note that says only what the dictionary says, and which dictionary says it. Don't
