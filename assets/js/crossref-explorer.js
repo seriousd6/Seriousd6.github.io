@@ -28,7 +28,7 @@ var REF = /^(.+?) (\d+):(\d+)(?:-(\d+))?$/;
 var KINDS = ['law', 'history', 'wisdom', 'major', 'minor', 'gospel', 'paul', 'general', 'prophecy'];
 // Kinds of link, in the order they are named: code, the menu's word, the chip's word
 var LK = [['q', 'Quotations', 'Quotation'], ['w', 'Same words (five or more in a row)', 'Same words'], ['f', 'Prophecy and fulfilment', 'Prophecy and fulfilment'],
-  ['t', 'Types (a pattern pointing ahead)', 'Type'], ['a', 'Allusions', 'Allusion'], ['h', 'Shared themes', 'Shared theme'],
+  ['t', 'Types (a person, event or rite that points ahead)', 'Type'], ['a', 'Allusions', 'Allusion'], ['h', 'Shared themes', 'Shared theme'],
   ['p', 'Parallel accounts', 'Parallel account']];
 var LKN = {}; LK.forEach(function (k) { LKN[k[0]] = k[2]; });
 var WAYS_ROOT = CROSSREFS_ROOT.replace(/crossrefs\/?$/, 'crossrefs-ways');
@@ -408,7 +408,7 @@ export function mountExplorer(root) {
       card.innerHTML = '<button type="button" class="xr-card-x" aria-label="Close">×</button>' +
         '<p class="xr-card-v"><a class="ref" data-ref="' + esc(ra) + '">' + esc(ra) + '</a> ' + (ta ? esc(ta) : '<span class="xr-wait">…</span>') + '</p>' +
         '<p class="xr-card-v"><a class="ref" data-ref="' + esc(rb) + '">' + esc(rb) + '</a> ' + (tb ? esc(tb) : '<span class="xr-wait">…</span>') + '</p>' +
-        (l.k ? '<p class="xr-card-kind">' + chips(l) + ' <span class="src-badge src-badge--ai">AI-assisted</span></p>' +
+        (l.k ? '<p class="xr-card-kind">The study notes read this as ' + chips(l) + ' <span class="src-badge src-badge--ai">AI-assisted</span></p>' +
           (notes && notes.length ? notes.slice(0, 2).map(function (n) { return '<p class="xr-card-note">' + esc(n) + '</p>'; }).join('') : '') : '') +
         '<p class="xr-card-foot">' + esc(votesWords(l)) + ' · <a href="/read/?ref=' + encodeURIComponent(ra + '; ' + rb) + '">Read both in the reader</a>' +
         (l.bi !== A ? ' · <a href="/biblepedia/crossrefs/' + AX[l.bi].id + '/?ch=' + l.bc + '&amp;v=' + l.bv + '">Its links</a>' : '') + '</p>';

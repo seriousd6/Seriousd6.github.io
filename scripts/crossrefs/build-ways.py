@@ -118,6 +118,15 @@ for folder, table, key in (("echoes", EC, "target"), ("parallels", PA, None)):
                     for t in ([it.get(key)] if key else [r.get("passage") for r in it.get("refs", [])]):
                         if t: kind(here, parse(t), c)
 
+# Kinds put right by hand after a read (N - theology): (book, ch, v) pairs, either order -> codes, "" to drop the kind.
+FIX = {(("proverbs", 7, 22), ("isaiah", 53, 7)): ""}   # the young man "as an ox to the slaughter" is no type of the Servant
+for (x, y), codes in FIX.items():
+    for a, b in ((x, y), (y, x)):
+        d = kinds[a[0]][a[1]][a[2]]
+        for r in [r for r in d if parse(r)[:3] == b]:
+            if codes: d[r] = codes
+            else: del d[r]
+
 # Any other kinded pair that shares the words (the echoes call Acts 8:32-33 a fulfilment of Isaiah 53:7-8; it quotes it)
 # is marked w, "same words": the test cannot tell a quotation from a shared saying ("like sheep without a shepherd"), so
 # it does not say "quotation". Parallel accounts are left out: they tell the same events in the same words.
