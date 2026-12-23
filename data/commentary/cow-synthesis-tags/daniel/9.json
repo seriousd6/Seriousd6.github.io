@@ -1,72 +1,78 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Calvin",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "1-2",
   "pericope_label": "In the first year of Darius the son of Ahasuerus, of the seed of the Medes, which was made king over the realm of the Chaldeans",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown, Ellicott, Barnes and Keil and Delitzsch read the year, the books of Jeremiah and the plan of the chapter."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry stress that God records the periods of his church and that Daniel prays for the church; Scofield cross-refers to Jeremiah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke identify Darius the Mede and give the seventy weeks as 490 years from the edict."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Calvin makes prayer the chief exercise of faith; Gill gives the chapter's plan."
    }
   ],
   "debates": [
-   "Which Darius is meant, and what hangs on the answer",
-   "From what date the seventy years are to be counted",
-   "Whether a promise already given makes prayer needless"
+   {
+    "question": "Which Darius is meant?",
+    "sides": [
+     {
+      "position": "Darius the Mede, who lived in Daniel's time, not Darius the Persian",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Cyaxares II, in whose name Cyrus took Babylon",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott lays out three separate seventy-year spans that can be marked off in the captivity, and says Daniel could not be sure which was his",
-   "Clarke argues from Daniel possessing the scroll that the prophecies had already been collected and preserved as inspired",
-   "Keil and Delitzsch reports the modern verdict that the prayer is assembled out of older prayers"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes the uncertainty in Haggai and Zechariah about when the seventy years were reckoned from."
+   }
   ],
   "themes": [
-   "A prime minister who still had time for his Bible",
-   "A window still turned toward a ruined city",
-   "A promise read as a summons to pray harder",
-   "One word carried over from an older scroll"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Darius the Mede",
+   "Jeremiah's seventy years",
+   "prayer as the exercise of faith",
+   "the plan of the chapter"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -84,18 +90,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Keil and Delitzsch"
   ],
   "range": "3-4",
@@ -104,54 +113,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill: fasting is a help to prayer, not a way to appease God; the intensity of Daniel's prayer."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry: humiliation, and confession of faith and dependence as well as of sin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown: the setting of the face, the parallels with Ezra and Nehemiah, Daniel as representative priest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke: Daniel prays as Solomon prescribed."
    }
   ],
   "debates": [
-   "Whether setting the face means turning toward Jerusalem or simply looking to God",
-   "Why a confession of sin has to come before a request for pardon",
-   "How the dreadfulness of God and the nearness of the covenant stand together"
+   {
+    "question": "Is a decree of God an excuse from prayer?",
+    "sides": [
+     {
+      "position": "No: promises and threats carry a tacit condition and call for prayer",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The prophecies of Jeremiah are absolute (the objection of Calovius, as reported by Poole)",
+      "holders": [
+       "Poole (reporting)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the earlier turning toward Jerusalem was a claim of possession on the holy land, not a way of praying",
-   "Ellicott finds the closest parallel to this prayer outside the canon rather than in Ezra or Nehemiah",
-   "Calvin observes that the opening title puts an obstacle in the suppliant own way"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Answer the critics who find Daniel's prayer modelled on Nehemiah 9 and Ezra 9 by pointing to the same phrases in the Psalms and Jeremiah."
+   }
   ],
   "themes": [
-   "A window habit kept when the penalty was death",
-   "An exile claiming his land by a gesture",
-   "Mercy kept beyond what the covenant required",
-   "A God whose holiness drives back the one who names it"
+   "setting the face to God",
+   "fasting, sackcloth and ashes",
+   "Daniel as representative priest",
+   "decrees and prayer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -169,17 +184,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin"
   ],
   "range": "5-6",
   "pericope_label": "We have sinned, and have committed iniquity, and have done wickedly, and have rebelled, even by departing from thy precepts and from thy judgments",
@@ -187,40 +204,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the gradation of sins; confession as criminals relying on mercy."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Barnes: four words for sin, a climax, and the prophets' unheeded warnings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: full and naked confession, with the penitent counted among the greatest sinners."
    }
   ],
   "debates": [
-   "How the four verbs of confession divide, if they divide at all",
-   "Who is covered by the list of those the prophets addressed",
-   "Whether the pairing of commandments and judgments is mere repetition"
+   {
+    "question": "What do the four words for sin mean?",
+    "sides": [
+     {
+      "position": "A gradation from error through infirmity and malice to open rebellion",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Sins of deed, word and thought, with rebellion marking the person offended",
+      "holders": [
+       "Ellicott",
+       "Gill (citing Jacchiades)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch shews three of the four words already fixed as a formula by Solomon and the psalmist, with Daniel adding the fourth",
-   "Calvin refuses to divide the verbs and reads the pile-up as a goad to a penitence that comes hard",
-   "Calvin says the law leaves the offender no defence though he had the eloquence of all the rhetoricians"
+   {
+    "voice": "Matthew Poole",
+    "note": "Makes the sending of prophets the highest favour shown to the people, so that rejecting them aggravated the sin."
+   }
   ],
   "themes": [
-   "A confession made in the plural by a man who had earned none of it",
-   "Sins recalled but their weight quietly reduced",
-   "Stumbling at noon with the lamp still lit",
-   "Warnings sent to kings and to the whole land alike"
+   "the heap of words for sin",
+   "confession without cloaking",
+   "Daniel in the number of the sinners",
+   "the prophets unheard"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -238,18 +271,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "7-8",
   "pericope_label": "O Lord, righteousness belongeth unto thee, but unto us confusion of faces, as at this day",
@@ -257,47 +292,41 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: God's righteousness unquestioned, and men's mouths stopped."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown: no complaint against God; the contrast of righteousness and mercy; Israel near and far."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the penitent sits in judgment on himself."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke: Daniel prays for Judah and for the more dispersed Israel."
    }
   ],
-  "debates": [
-   "Whether the word means Gods righteous cause or his righteousness itself",
-   "Whether guilt can be measured by the severity of the punishment",
-   "Why the confession of shame is repeated a second time"
-  ],
+  "debates": [],
   "outliers": [
-   "Keil and Delitzsch rejects the softened rendering thine was the righteous cause as an arbitrary interpolation",
-   "Ellicott hears the prophet drift unconsciously toward the promise of the root of Jesse while still confessing",
-   "Calvin says those God punished least were not the least guilty"
+   {
+    "voice": "John Gill",
+    "note": "Hears in the verse the righteousness wrought out by the Son and imputed without works, beside the punitive justice of God."
+   }
   ],
   "themes": [
-   "Shame that shews itself in the face",
-   "Glory that only appears when every mouth is stopped",
-   "A lighter hand that is no acquittal",
-   "Kings who exempt themselves from ordinary law"
+   "God's righteousness and our shame",
+   "mouths stopped",
+   "Israel near and far",
+   "judging ourselves"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -315,18 +344,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "Charles Ellicott"
   ],
   "range": "9-11",
   "pericope_label": "To the Lord our God belong mercies and forgivenesses, though we have rebelled against him",
@@ -334,47 +365,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: mercy and forgiveness as God's own and the only hope of the confessing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Ellicott: 'though' or 'for', the plural mercies, the curse of the law poured out."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: how God shows mercy in severe punishment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke: mercies and forgivenesses; the melted-metal image."
    }
   ],
   "debates": [
-   "Whether the curse is poured like rain or like molten metal on a condemned man",
-   "Whether the word for law here means the law of Moses or teaching at large",
-   "Why a confession of sin is useless without the hope of pardon"
+   {
+    "question": "Does 'though we have rebelled' mean 'although' or 'because'?",
+    "sides": [
+     {
+      "position": "Either: although we have rebelled, or because we have, mercy being our only hope",
+      "holders": [
+       "Barnes",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Since we have rebelled, punishment does not contradict his mercies",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reads the verb from a method of execution, pouring molten metal on the criminal",
-   "Calvin names two opposite dangers, torpid security and a sorrow that absorbs the mind, and says both come from the same quarter",
-   "Ellicott says the threatenings had already been partly fulfilled once, and that Daniel is seeing the whole of them"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads 'poured out' as the melting and pouring of metal on criminals."
+   }
   ],
   "themes": [
-   "A fountain with many streams running from it",
-   "Confession that ends in an abyss for want of hope",
-   "Faults in a neighbour that are crimes in a son",
-   "A curse falling like rain and burning like silver in the fire"
+   "mercies and forgivenesses",
+   "a sacred asylum",
+   "confession needs hope of pardon",
+   "the curse poured out"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -392,19 +436,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "12-14",
   "pericope_label": "And he hath confirmed his words, which he spake against us, and against our judges that judged us, by bringing upon us a great evil",
@@ -412,51 +458,41 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: God has made his words good, in threat as in promise."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Ellicott: formal prayer without turning; God's watchfulness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: the failure of judges; God watching for the time to punish."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: sin in a privileged place is punished to the height."
    }
   ],
-  "debates": [
-   "Whether watched means hastened, waited for an opening, or kept a standing guard",
-   "Who the judges are, and whether the failure was theirs or the people",
-   "Why a punishment that fell exactly as foretold changed nobody"
-  ],
+  "debates": [],
   "outliers": [
-   "Calvin explicitly rejects the reading that makes the verb mean haste, and takes it of a sentry on duty night and day",
-   "Gill reports the almond tree as named from the same root, because it blossoms before the other trees",
-   "Ellicott turns the verb into the ground of the petition, since the same prophet who foretold the curse promised the release"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Links the watching to Jeremiah 1:12 and the hoped release to the same prophet."
+   }
   ],
   "themes": [
-   "Threats that turn out not to have been scarecrows",
-   "A word borne aloft over a people lying flat",
-   "Prayer offered in quantity and refused for formality",
-   "A sentence held in suspense so that it may not have to fall"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "God has confirmed his words",
+   "failure of the judges",
+   "prayer without turning",
+   "God watching upon the evil"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -474,17 +510,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes"
   ],
   "range": "15-16",
   "pericope_label": "And now, O Lord our God, that hast brought thy people forth out of the land of Egypt with a mighty hand, and hast gotten thee renown",
@@ -492,40 +530,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the Egyptian deliverance as a pledge of adoption and as a plea for the promised return."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Barnes: righteousness as faithfulness; the plea for God's name; Zion; arguments in prayer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the Egypt deliverance pleaded; mercy as the other part of righteousness."
    }
   ],
-  "debates": [
-   "Whether the righteousness appealed to is justice, faithfulness or plain kindness",
-   "Why the deliverance from Egypt is the ground of a request about a later exile",
-   "What the word all is doing in the appeal"
-  ],
+  "debates": [],
   "outliers": [
-   "Calvin says those who read the word as judgment are inexperienced interpreters, since they set Gods justice against his pity",
-   "Keil and Delitzsch refuses to let the same word soften into grace, and keeps it as proofs of righteousness",
-   "Keil and Delitzsch quotes Jerome approvingly and then says the remark does not go deep enough"
+   {
+    "voice": "Albert Barnes",
+    "note": "Lists the arguments proper in prayer, among them the great sacrifice made for sin."
+   }
   ],
   "themes": [
-   "An old rescue treated as a standing undertaking",
-   "A shield the faithful reach for when they fear abandonment",
-   "A plea that names no merit at all",
-   "Sins enough to drown a people, set against mercies"
+   "the Egypt deliverance as a plea",
+   "God's righteousness as faithfulness",
+   "God's name among the nations",
+   "no merit pleaded"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -543,19 +577,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "17-19",
   "pericope_label": "Now therefore, O our God, hear the prayer of thy servant, and his supplications, and cause thy face to shine upon thy sanctuary that is desolate",
@@ -563,48 +599,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: for Christ's sake or the Mediator; mercy and not merit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the Lord is Christ, the Messiah, with five reasons."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: for the sake of the Messiah; the pleading words."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Barnes and Ellicott: for God's own sake; prayer at its height appeals to his sovereignty."
    }
   ],
   "debates": [
-   "Whether for the Lord sake means for the Messiah or because God is Lord",
-   "Why the answer was withheld through seventy years of asking",
-   "What it means for a name to be named over a city"
+   {
+    "question": "Who is the Lord of whose sake Daniel prays?",
+    "sides": [
+     {
+      "position": "The Messiah, the Lord Christ",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "God himself, for his own glory and mercy",
+      "holders": [
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reads the piled-up petitions as fervour rather than eloquence, and distinguishes them from the heaped words of hypocrites",
-   "Keil and Delitzsch refuses the rendering named after thy name as enfeebling the expression",
-   "Calvin says the delay is caused at our end, our coldness interposing between us and the ear of God"
+   {
+    "voice": "Matthew Poole",
+    "note": "Supports the Messianic reading with the synod of Sardis and the plurality of persons in the Hebrew."
+   }
   ],
   "themes": [
-   "Doubt that shuts a door already open",
-   "Words that seemed for seventy years to be spoken to the deaf",
-   "A private prayer deliberately made public",
-   "A ruin that argues for its own repair"
+   "for the Lord's sake",
+   "doubt in prayer",
+   "mercy not merit",
+   "defer not"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -622,19 +673,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "John Calvin",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
   "range": "20-21",
   "pericope_label": "And whiles I was speaking, and praying, and confessing my sin and the sin of my people Israel",
@@ -642,58 +697,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the vocal confession; Gabriel as a minister of grace to the church."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown: Gabriel the man of the earlier vision; the swift flight; the evening hour."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole: the answer before the prayer ends, and the angels as ministering spirits."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke: the evening sacrifice as a type; Gabriel sent with speed."
    }
   ],
   "debates": [
-   "Whether the angel was made to fly swiftly or came in weariness",
-   "How a man who had seen no altar for seventy years still reckons by the evening sacrifice",
-   "Why this prayer was answered before it was finished"
+   {
+    "question": "How are the words 'caused to fly swiftly' to be taken?",
+    "sides": [
+     {
+      "position": "Flying swiftly, with the angels' flight implied in the Old Testament",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "With weariness, as the margin has it",
+      "holders": [
+       "Ellicott (reporting its supporters)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reports a marginal rendering that would refer the weariness to Daniel own body rather than to the angel flight",
-   "Calvin says we should not be surprised at unanswered prayer, since our best praying has a hundredth of this zeal",
-   "Calvin makes the ruined altar an argument for keeping a sacrament in mind when it cannot be received"
+   {
+    "voice": "John Wesley",
+    "note": "Reads the hour of the evening sacrifice as a type of Christ's great sacrifice, in virtue of which the prayer was accepted."
+   }
   ],
   "themes": [
-   "An answer that arrives before the knees are off the ground",
-   "A great man still with sins of his own to name",
-   "An hour kept by men who had no altar",
-   "A daybreak measured against a morning star"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "answered before the prayer ends",
+   "the man Gabriel",
+   "the evening oblation",
+   "ministering angels"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -711,17 +769,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "22": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole"
   ],
   "range": "22-23",
   "pericope_label": "And he informed me, and talked with me, and said, O Daniel, I am now come forth to give thee skill and understanding",
@@ -729,41 +790,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: Gabriel sent to teach; teachers sent from God to interpret Scripture."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Jamieson, Fausset and Brown and Barnes: the word that follows; direct information in place of symbol; the man of desires."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: decreed in God's counsel, divulged when Daniel petitioned."
    }
   ],
   "debates": [
-   "What the perplexity was that the angel came to relieve",
-   "Whether the commandment that went forth looks back to a decree or forward to the revelation",
-   "How a decree already fixed can still be granted in answer to prayer"
+   {
+    "question": "What is 'the commandment' that came forth?",
+    "sides": [
+     {
+      "position": "The revelation of verses 24 to 27",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A decree in heaven, issued at the start of Daniel's prayer",
+      "holders": [
+       "Barnes",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott states the hinge plainly, that the seventy in question are weeks to come rather than the years already spent",
-   "Calvin says the decree went forth as a prince decree does, being published rather than made",
-   "Gill notes that more was revealed than had been asked for, and none of it owed to the merit of the asking"
+   {
+    "voice": "John Gill",
+    "note": "Says the time of Christ's coming was unknown even to the angels until revealed."
+   }
   ],
   "themes": [
-   "An angel assigned as a private tutor",
-   "A heart opened by the making known of secrets",
-   "A decree issued the moment the praying stopped",
-   "A title of love given to one man and matched in another"
+   "the angel sent to teach",
+   "the word at the start of prayer",
+   "a man of desires",
+   "understanding in place of symbol"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -780,66 +858,120 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.42
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "24": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Julius Africanus"
   ],
   "range": "24",
   "pericope_label": "Seventy weeks are determined upon thy people and upon thy holy city, to finish the transgression, and to make an end of sins",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown set out the three classes of reading and the weeks as heptads."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin on the obscurity of the passage; Gill on the weeks of years and the satisfaction for his people's transgression."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: disease and cure in six clauses; the end of sin-offerings."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: the cure in three words; the weeks to Christ and the seventieth after the Church age."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Africanus counts from Artaxerxes' twentieth year to Christ and reads the clauses as fulfilled at his coming."
    }
   ],
   "debates": [
-   "Whether the weeks are weeks of days or of years, and why the figure is used at all",
-   "Whether sealing up vision means fulfilling prophecy or ending it",
-   "Whether the most Holy is a place, a thing, or a person"
+   {
+    "question": "How are the seventy weeks to be read?",
+    "sides": [
+     {
+      "position": "Unbroken to Christ's death and the fall of Jerusalem",
+      "holders": [
+       "Africanus",
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "To the consummation of the world, the numbers being measures and not dates",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The seventieth week still to come, after a gap",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is 'thy people' Israel or the Church?",
+    "sides": [
+     {
+      "position": "The nation of Israel",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Daniel's people also in a spiritual sense",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says no one on his own side has explained why years are counted in weeks, and answers that it sets seventy weeks against seventy years",
-   "Ellicott judges the marginal readings of the first and fifth clauses to be conjectures of early critics rather than original text",
-   "Clarke notes the answer given is not the answer asked for, the captivity in question being a different one"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Take the six clauses to find their full end at the consummation and the 'most holy' to be the new sanctuary of Revelation 21."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Treats the marginal 'restrain' and 'seal up' as early conjectures rather than the original text."
+   }
   ],
   "themes": [
-   "A number cut out of time and set aside",
-   "Seventy years of darkness answered by seven times as long of light",
-   "Prophecy sealed up because it has nothing left to say",
-   "A holiness that turns out to be a person"
+   "seventy sevens",
+   "six things to be done",
+   "the most holy anointed",
+   "disease and cure of sin",
+   "readings of the weeks"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -857,69 +989,124 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  },
  "25": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Julius Africanus",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes"
   ],
   "range": "25",
   "pericope_label": "Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Jamieson, Fausset and Brown and Barnes: the edict, the Anointed Prince, and the division of the weeks."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: Artaxerxes' twentieth year (Gill), the edict after Cambyses and the baptism (Calvin); Calvin on the Prince."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: Cyrus or Darius (Wesley); Ezra's commission in Nisan 458 BC (Clarke)."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Scofield: the seven weeks of building; three or four decrees and the twentieth year."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Africanus: Artaxerxes' twentieth year."
    }
   ],
   "debates": [
-   "Where the sentence divides, and whether the accent after seven weeks is to be trusted",
-   "Which decree the reckoning starts from",
-   "Whether the anointed prince is a person of that day or the Messiah"
+   {
+    "question": "From which command do the weeks run?",
+    "sides": [
+     {
+      "position": "The edict of Cyrus",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin (edict of liberty)",
+       "Wesley (Cyrus or Darius)",
+       "Poole (Cyrus or Darius)"
+      ]
+     },
+     {
+      "position": "Ezra's commission, Artaxerxes' seventh year",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Artaxerxes' twentieth year, for the city and the wall",
+      "holders": [
+       "Gill",
+       "Africanus",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Left open between Cyrus and Artaxerxes",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Where does the sixty-two weeks' period belong in the verse?",
+    "sides": [
+     {
+      "position": "It runs on to the Anointed One; the building was in the first seven weeks",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Separated from the seven, the building belonging to the sixty-two weeks",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott rejects the received Hebrew accentuation here; Keil and Delitzsch defends the same accents as right",
-   "Clarke counts the four hundred and ninety years backwards from the death of Christ to find the decree",
-   "Ellicott says the word rendered wall cannot be made out at all, and reports only what its etymology suggests"
+   {
+    "voice": "Albert Barnes",
+    "note": "Ends the first seven weeks with Nehemiah's last acts of restoration, about 408 BC, and the sixty-two with the baptism of Christ."
+   }
   ],
   "themes": [
-   "Seven weeks cut off before sixty-two are counted",
-   "A number counted backwards to find its own beginning",
-   "A title of leader that neither adds nor takes away a crown",
-   "Walls raised in one long tale of opposition"
+   "the going forth of the commandment",
+   "Messiah the Prince",
+   "seven weeks and sixty-two weeks",
+   "troublous times"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -936,19 +1123,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  },
  "26": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "C.I. Scofield",
+   "Adam Clarke"
   ],
   "range": "26",
   "pericope_label": "And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary",
@@ -956,52 +1147,97 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the Messiah cut off, to nothing; not Onias, Hyrcanus or Agrippa."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: the capital sense of 'cut off'; the crucifixion first, then AD 70, then the gap."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: for our sakes and for our salvation; Titus and the Romans."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch: after the sixty-two weeks; nothing to him; the prince to come."
    }
   ],
   "debates": [
-   "What the words but not for himself actually say",
-   "Who the coming prince is, and whether he has appeared earlier in the book",
-   "Whether the cutting off begins the seventieth week or merely falls within it"
+   {
+    "question": "What does 'but not for himself' mean?",
+    "sides": [
+     {
+      "position": "Not for his own sake, but for ours",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "There shall be nothing to him, his earthly kingdom for the present coming to naught",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Calvin (reduced to nothing)"
+      ]
+     },
+     {
+      "position": "He has not: no more a people, or no further office",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the prince that shall come?",
+    "sides": [
+     {
+      "position": "Titus, with the Romans as his people",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The Antichrist of Daniel 7",
+      "holders": [
+       "Keil and Delitzsch",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "A typical prince, neither Antiochus nor Antichrist himself",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott says the destruction is laid to the people and not to the prince at all",
-   "Calvin lists three readings of the obscure clause and calls them all too frigid before giving his own",
-   "Ellicott reports a reading in which what is cut off is not a person but an unction"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Hold the verb cut off does not by itself prove a violent death, though they take the whole connection to bear that sense."
+   }
   ],
   "themes": [
-   "A number that resolves into seven, sixty-two and one",
-   "A clause that says only he has not, and stops",
-   "Troubled times that spill past the years assigned them",
-   "A destruction credited to an army rather than its general"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Messiah cut off",
+   "not for himself",
+   "the people of the prince",
+   "a flood and desolations",
+   "the Roman destruction as an event"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1018,69 +1254,121 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "27": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "Albert Barnes"
   ],
   "range": "27",
   "pericope_label": "And he shall confirm the covenant with many for one week: and in the midst of the week he shall cause the sacrifice and the oblation to cease",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Poole and Scofield: the Messiah confirms the covenant (Poole); the prince's covenant and the gap (Scofield)."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: Christ confirms the covenant; the seven years of John and Christ; the abomination in the temple."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: Christ confirms the covenant by his death (Calvin); the Roman people confirm a covenant with nations (Gill)."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown, Ellicott, Keil and Delitzsch and Barnes: the subject of the verb; the sacrifice ceasing; the wing of abominations."
    }
   ],
   "debates": [
-   "Who confirms the covenant, and whether the subject is a person, a week, or the covenant itself",
-   "Whether the received Hebrew text of the abomination clause can be construed at all",
-   "What the wing of abominations means"
+   {
+    "question": "Who confirms the covenant?",
+    "sides": [
+     {
+      "position": "The Messiah",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin",
+       "Clarke",
+       "Ellicott",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The Roman people, in alliance with many nations",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The prince who is to come, the Antichrist",
+      "holders": [
+       "Keil and Delitzsch",
+       "Scofield"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the seventieth week past or still to come?",
+    "sides": [
+     {
+      "position": "Past: the ministry of Christ and its close",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Still to come, after the Church age",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill refuses the messianic reading on a purely chronological ground, that the covenant of grace is not confirmed for a week but for ever",
-   "Clarke rests the clause on a thirteenth-century manuscript reading that removes the difficulty altogether",
-   "Ellicott says the familiar Greek sense cannot be got from the Hebrew without dropping a letter and changing a vowel"
+   {
+    "voice": "John Gill",
+    "note": "Makes the Roman people, not the Messiah, the one who confirms a covenant for one week."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Prefers a Hebrew manuscript reading, 'and in the temple there shall be abomination'."
+   }
   ],
   "themes": [
-   "A subject the grammar declines to name",
-   "A covenant written on flesh instead of stone",
-   "A desolator riding on wings as God rides on the wind",
-   "One letter standing between two readings of a prophecy"
+   "confirming the covenant",
+   "one week",
+   "the sacrifice made to cease",
+   "the overspreading of abominations",
+   "the consolation of the measure"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1097,8 +1385,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  }

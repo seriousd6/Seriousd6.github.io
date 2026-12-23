@@ -1,68 +1,79 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Henry",
+   "John Calvin",
+   "John Wesley",
+   "C.I. Scofield",
+   "Charles Ellicott"
   ],
   "range": "1-2",
   "pericope_label": "Behold, there shall stand up yet three kings in Persia; and the fourth shall be far richer than they all",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott: the angel's help at the fall of Babylon; three Persian kings and Xerxes the fourth."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Henry and Scofield: the chapter's opening, Darius, the Persian kings."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley: the chapter as the explanation of chapter 8; Xerxes the fourth."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill and Calvin: Seleucidae and Lagidae; the Michael reading called forced."
    }
   ],
   "debates": [
-   "Whose words the opening verse is, and where it belongs",
-   "Which four kings are counted",
-   "Whether the chapter is history foretold or a pattern still awaiting fulfilment"
+   {
+    "question": "Who is the \"him\" the angel stood to strengthen?",
+    "sides": [
+     {
+      "position": "Michael, the angel-prince, helped by the Angel of the Lord",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Darius the Mede",
+      "holders": [
+       "Barnes",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the reading that refers the opening to the help of another angel, and takes the words as an argument from the greater to the less spoken in the person of God",
-   "Ellicott questions the interpretation customary since Jerome, holding that similarity to past events is not enough to confine the prophecy to them"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the reading of the Ptolemies and Seleucidae has real difficulties."
+   }
   ],
   "themes": [
-   "An angel standing as a strength and fortress to a king he had set on his throne",
-   "Rivers dried up by an army whose wealth was still unexhausted",
-   "A prophecy that reads like a history written before the events",
-   "History repeating itself, so that one persecutor becomes the type of another"
+   "the scripture of truth",
+   "I stood to confirm him",
+   "the three kings of Persia",
+   "the fourth richer than all"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,20 +91,24 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "John Calvin",
    "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "3-5",
   "pericope_label": "And a mighty king shall stand up, that shall rule with great dominion, and do according to his will",
@@ -101,54 +116,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: Alexander; the Persian kings passed over; the Jews' terror."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott: Alexander and the divided kingdom; Ellicott leaves the king unidentified."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: Alexander; the captains; the tragic end of his house."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole, Henry and Scofield: Alexander; Ptolemy Lagus and Seleucus."
    }
   ],
   "debates": [
-   "Whether the mighty king is Alexander or an unnamed autocrat still to come",
-   "How the empire came to be broken so soon",
-   "What the phrase about one of his princes means"
+   {
+    "question": "Is the mighty king Alexander?",
+    "sides": [
+     {
+      "position": "Alexander the Great, to whom alone the description applies",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Scofield",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The text gives no clue; some autocrat of the latter times may be meant",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott declines every identification here, holding that no clue is given as to the nation this king rules and that some later autocrat may answer the description better",
-   "Calvin takes the conjunction in the fifth verse as adversative, so that the northern king is set against the southern, where others read the two clauses together"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Finds no clue in the text that the mighty king is Alexander."
+   }
   ],
   "themes": [
-   "A king whose rising and whose breaking are stated as one moment",
-   "A conqueror seized with disease amidst his own cups",
-   "Generals tearing the spoils from the body of their master",
-   "A family in which not one was left alive within fifteen years"
+   "the mighty king",
+   "the kingdom divided to the four winds",
+   "not to his posterity",
+   "the king of the south"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -166,70 +192,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "6": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "C.I. Scofield",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "6-8",
   "pericope_label": "For the king daughter of the south shall come to the king of the north to make an agreement: but she shall not retain the power of the arm",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley: the marriage of Berenice; Laodice's revenge; Euergetes the avenger."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott: the marriage; the successors; the roots as her parents; the genuineness argument; the difficulty in Ellicott."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Scofield: the marriage of Berenice and Antiochus Theos; Euergetes the branch."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: Philadelphus and Theos; the right things as a mutual peace."
    }
   ],
   "debates": [
-   "Whether the marriage described answers to the one usually named",
-   "What the roots are from which the avenger springs",
-   "What the last clause about continuing means"
+   {
+    "question": "Does the marriage of Berenice fulfil verse 6?",
+    "sides": [
+     {
+      "position": "Yes, the marriage and the murder of Berenice and Antiochus by Laodice",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Gill",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "History is irreconcilable with it, and the language fits the last empire",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds history irreconcilable with the prophecy on the received identification, objecting that the marriage touched the Jewish people no more than any other and that fifty years lie between the two verses",
-   "Ellicott reads the closing preposition as standing with rather than outliving, making the southern king an ally of the northern for some years"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Finds the history irreconcilable with the prophecy on the usual reading."
+   }
   ],
   "themes": [
-   "A dowry of gold and silver brought to a frontier city",
-   "A wife recalled, a husband poisoned, a queen murdered",
-   "A branch from the same roots rising to avenge a sister",
-   "Images of gods carried home and set again in their proper temples"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the king's daughter of the south",
+   "she shall not retain the power of her arm",
+   "a branch of her roots",
+   "an undesigned proof of genuineness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -247,71 +291,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "9-12",
   "pericope_label": "And the king of the south shall be moved with choler, and shall come forth and fight with him, even with the king of the north",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley: Euergetes; the sons of Callinicus; Raphia and the pride of Philopator."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: the booty of forty thousand talents; Antiochus the Great; Palestine the battleground."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Ellicott and Keil and Delitzsch: the sons of the king of the north; the Hebrew construction of the first words."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin: the safe return; the emphatic words."
    }
   ],
   "debates": [
-   "Which king comes into whose kingdom and returns",
-   "Whose sons are stirred up",
-   "Which king the pronouns of the battle verses refer to"
+   {
+    "question": "Who comes into whose kingdom in verse 9?",
+    "sides": [
+     {
+      "position": "The king of the south into the kingdom of the north, and back to Egypt",
+      "holders": [
+       "Clarke",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The king of the north into the southern king's kingdom, and back without advantage",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reads the ninth verse in the genitive, reversing the direction of the march that the other voices all take one way",
-   "Keil and Delitzsch single out one interpreter who refers the sons to the southern king and hold his reading shattered by the verse that follows"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the Hebrew genitive: the northern king enters the south and returns apparently without gaining anything."
+   }
   ],
   "themes": [
-   "A conqueror recalled home by a sedition behind him",
-   "A brother poisoned by his own generals for want of pay to his troops",
-   "A title meaning lover of his father, given as a mark of disgrace",
-   "A victory not followed up, and a kingdom no stronger for it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the king of the south comes into his kingdom",
+   "the sons of the king of the north",
+   "Raphia",
+   "his heart lifted up"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -328,8 +386,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -337,58 +395,74 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "John Wesley"
   ],
   "range": "13-16",
   "pericope_label": "Also the robbers of thy people shall exalt themselves to establish the vision; but they shall fall",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley: Antiochus after fourteen years; the Jews who joined Ptolemy and then Antiochus; the glorious land."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the league with Philip; the embassy to Rome and the battle with Scopas."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott: the return in 203 BC; the train; the factious Jews."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Scofield: Antiochus the Great; fenced cities; the glorious land."
    }
   ],
   "debates": [
-   "Who the robbers of the people are and what vision they establish",
-   "Whether the northern king ruined the land or favoured it",
-   "Why nothing is said of the sufferings of the people in this period"
+   {
+    "question": "What is the robbers' \"establishing of the vision\"?",
+    "sides": [
+     {
+      "position": "Building a temple in Egypt to fulfil Isaiah",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Unconsciously fulfilling the trials God appointed for Judea",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott presses it as an argument against the received reading that the persecutions of this very period go unmentioned, though the prophecy is supposed to have been written for the comfort of those who suffered them",
-   "Clarke and Wesley read the closing clause as favour rather than destruction, where Ellicott renders it literally as destruction being in his hand"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that the Jewish persecution under Philopator in the Third Book of Maccabees is not alluded to."
+   }
   ],
   "themes": [
-   "A child of five on a throne, and two kings dividing his kingdom on paper",
-   "A senate eager to be involved in all the business of the world",
-   "Factious men who broke the one thing that could have kept a small people standing",
-   "A land excellent by no natural advantage but by the choice of God"
+   "the king of the north shall return",
+   "the robbers of thy people",
+   "to establish the vision",
+   "the glorious land"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -406,70 +480,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "17": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "C.I. Scofield"
   ],
   "range": "17-20",
   "pericope_label": "And he shall give him the daughter of women, corrupting her: but she shall not stand on his side, neither be for him",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley: the marriage as a snare; the upright ones as religious Jews; Scipio; Seleucus Philopator."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: Cleopatra and Ptolemy; the dowry; Scipio and the raiser of taxes."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown and Ellicott: the plan turned from assault to wile; the upright ones; the obscurity of the verse."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the isles; the faithful wife."
    }
   ],
   "debates": [
-   "What the upright ones are that come with the king",
-   "Who the prince is that turns the reproach back",
-   "What the raiser of taxes is"
+   {
+    "question": "Who are the upright ones with Antiochus?",
+    "sides": [
+     {
+      "position": "Religious Jews who joined with him",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Israel as a people, used as a rebuke to those who joined in violence",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott concludes the first part of the chapter by arguing that its plain sense knows only two southern kings and one northern, and that the whole is eschatological rather than historical",
-   "Calvin rejects the reading which takes the upright ones for the Jews honoured by that title, holding it too forced"
+   {
+    "voice": "Adam Clarke",
+    "note": "Cites the Septuagint reading that he will make all things straight with him."
+   }
   ],
   "themes": [
-   "A daughter given in marriage as a snare, who kept faith with her husband",
-   "Islands counted so by a people not skilled in navigation",
-   "A tribute of fifteen thousand talents paid by instalments over twelve years",
-   "A taskmaster who drives a people as cattle through the richest parts of a kingdom"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the daughter of women",
+   "upright ones with him",
+   "a prince shall turn his reproach",
+   "a raiser of taxes"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -487,75 +573,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Charles Ellicott",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
    "Keil and Delitzsch"
   ],
   "range": "21",
   "pericope_label": "And in his estate shall stand up a vile person, to whom they shall not give the honour of the kingdom",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry and Poole: the little horn of chapter 8; infamous and base, the type of antichrist."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the vile person, a hostage at Rome, crafty and cruel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Ellicott and Keil and Delitzsch: Epimanes; the flatteries; the two stages of the description."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke: he crept in by flatteries; Eumenes and Attalus."
    }
   ],
   "debates": [
-   "What makes the man vile",
-   "How he obtained a kingdom that was not given him",
-   "Whether the description fits the persecutor usually named"
+   {
+    "question": "Does the description pass from Antiochus to a final enemy?",
+    "sides": [
+     {
+      "position": "Antiochus is the type of a final enemy who begins to fill the picture at verse 36",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Antiochus Epiphanes throughout the section",
+      "holders": [
+       "Barnes",
+       "Gill (to verse 35)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott doubts that the man usually identified here took the kingdom by the craft and flattery the verse describes, though he grants that the rest of the description agrees closely",
-   "Henry explains why these troubles are foretold in such detail, namely that prophecy would cease before they came and the people would need the written word"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads \"peaceably\" as \"unexpectedly\", as the Septuagint does."
+   }
   ],
   "themes": [
-   "A surname meaning the Illustrious turned into a nickname meaning the Madman",
-   "A king who drank in common taverns and threw stones at those who followed him",
-   "A kingdom obtained by flattering everyone who could give it",
-   "A persecutor read as the type of a greater one still to come"
+   "a vile person",
+   "Epiphanes and Epimanes",
+   "the kingdom by flatteries",
+   "the type of the final enemy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -573,67 +670,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "22": {
   "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "Albert Barnes",
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "22-25",
   "pericope_label": "And after the league made with him he shall work deceitfully: for he shall come up, and shall become strong with a small people",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Barnes, Jamieson, Fausset and Brown: the flood as armies; the prince of the covenant as a general term or as Ptolemy Philometor."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: the high priest Onias; the passes and the treasures."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Scofield: Pelusium; Onias; the south as Egypt."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: Eumenes and Attalus; the tumults in Syria."
    }
   ],
   "debates": [
-   "Who the prince of the covenant is",
-   "What the scattering of prey and spoil and riches means",
-   "Why the southern king failed to stand"
+   {
+    "question": "Who is the prince of the covenant?",
+    "sides": [
+     {
+      "position": "Onias, the high priest Antiochus deposed",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A general term, those at peace with him",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Ptolemy Philometor, joined in covenant with Antiochus",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch and Ellicott both deny that the prince of the covenant is the murdered high priest, the one on historical grounds and the other because no high priest ever bore such a title",
-   "Calvin prefers the reading that makes the scattering a robbery rather than a distribution to soldiers, where Ellicott prefers the opposite"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Take the prince of the covenant as Ptolemy Philometor, the king's nephew."
+   }
   ],
   "themes": [
-   "Armies overflowing a land and swept away by stronger armies still",
-   "A friendship kept until the moment it is most useful to break",
-   "Handfuls of money thrown in the street for whoever fortune sends them to",
-   "A king who could have stood, had his own ministers not been bought"
+   "the arms of a flood",
+   "the prince of the covenant",
+   "a small people",
+   "the fattest places of the province"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -651,19 +774,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "26": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "C.I. Scofield"
   ],
   "range": "26-29",
   "pericope_label": "And both these kings hearts shall be to do mischief, and they shall speak lies at one table; but it shall not prosper",
@@ -671,47 +798,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the household treachery; the army overflowing; the dishonour of eating at his table."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown, Barnes, Ellicott and Keil and Delitzsch: the intimates' betrayal; the two kings of verse 27 as the north and the south."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: the battle near Pelusium; lies at one table; Antiochus's return."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke: Antiochus and Philometor at Memphis; the time appointed."
    }
   ],
   "debates": [
-   "Who betrays the southern king",
-   "How many kings are meant by the two who lie at one table",
-   "What the holy covenant is that the returning king sets his heart against"
+   {
+    "question": "Who are the two kings who speak lies at one table?",
+    "sides": [
+     {
+      "position": "Antiochus and Ptolemy Philometor, his nephew",
+      "holders": [
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The kings of the north and the south, with a third king unknown to Daniel",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch refuse to admit a third king into the passage and call every such pairing arbitrary, citing Jerome that it cannot be demonstrated from history",
-   "Keil and Delitzsch adopt Calvin reading of the holy covenant as the institution rather than the people, and quote him by name in doing so"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says history is silent of any treachery against Physcon."
+   }
   ],
   "themes": [
-   "Men who ate at a table and broke the man who set it",
-   "Two kings speaking lies to each other over one board",
-   "A king who would have stripped the whole temple and was restrained",
-   "A fleet from the west, and an embassy that ordered a king home"
+   "they that feed of his meat",
+   "speak lies at one table",
+   "at the time appointed",
+   "the second expedition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -729,78 +870,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "30": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "Matthew Henry"
   ],
   "range": "30-31",
   "pericope_label": "And arms shall stand on his part, and they shall pollute the sanctuary of strength, and shall take away the daily sacrifice",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley: the Roman embassy and the circle; the statue of Jupiter."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the Romans as Chittim; Newton's reading of the Romans."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown, Barnes and Keil and Delitzsch: the apostates; the arms from the king; the language reaching to Antichrist."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole, Scofield and Henry: the rancour turned on Judea; the abomination historic; the difficulty acknowledged."
    }
   ],
   "debates": [
-   "Who the ships from the west belong to",
-   "Whose arms stand up to pollute the sanctuary",
-   "Why the temple is called the sanctuary of strength"
+   {
+    "question": "Does the abomination of verse 31 stop with Antiochus?",
+    "sides": [
+     {
+      "position": "It is Antiochus's act, and Matthew 24:15 points to Daniel 12:11",
+      "holders": [
+       "Scofield",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The language reaches beyond him, the type, to the final Antichrist",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke takes the arms for the Romans and reads the narrative as leaving the Greek kings behind at this verse, dating the abomination centuries later; Gill, Calvin, Wesley and Ellicott all keep it with the reigning king and his apostate party",
-   "Calvin rejects the reading that makes the arms the garrison set over the city, and refers them to the forsakers of the Law instead"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says commentators differ much about the rest of this prophecy."
+   }
   ],
   "themes": [
-   "A circle drawn in the sand round a king, who dared not step out of it",
-   "A king naturally servile abroad and beyond all bounds at home",
-   "A party at home that prostituted itself to a foreign will",
-   "A sanctuary called strong to assure the faithful that its owner had not been overcome"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the ships of Chittim",
+   "the circle on the sand",
+   "intelligence with them that forsake the covenant",
+   "the abomination that maketh desolate"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -818,18 +967,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "32": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "John Calvin",
+   "Adam Clarke"
   ],
   "range": "32-33",
   "pericope_label": "But the people that do know their God shall be strong, and do exploits",
@@ -837,46 +990,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the apostates corrupted; the people who know their God hold firm."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown: the Hellenizers; the Maccabees and the faithful remnant; those who understand."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: gifts and promises; the Maccabees; Eleazar."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke: the early Christians under the Roman power; the apostles who understood."
    }
   ],
   "debates": [
-   "What the phrase about doing wickedly against the covenant means",
-   "Whether those who understand are teachers or simply the pious",
-   "Who falls by the sword and flame"
+   {
+    "question": "Who are the people that know their God and do exploits?",
+    "sides": [
+     {
+      "position": "The Maccabees and their followers",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Scofield",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A faithful remnant in every persecution",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The genuine Christians under the Roman power",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke transfers the whole passage to a later age, reading the corrupted as those pressed to sacrifice to imperial statues and the strong as Christians under persecution",
-   "Keil and Delitzsch deny that those who understand are teachers, making their example rather than their instruction the thing that moves the multitude, against Calvin who insists on the plain transitive sense"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the verse of the early Christians persecuted by the Roman power."
+   }
   ],
   "themes": [
-   "Men who began in indifference to religion and ended intolerant of it",
-   "Apostates serving as the arms of a foreign tyrant",
-   "A remnant that confirms the covenant, however small",
-   "Wise men raised up in the worst times of apostasy"
+   "corrupted by flatteries",
+   "the people that know their God",
+   "they that understand shall instruct many",
+   "they shall fall by the sword and by flame"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -894,18 +1068,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "34": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "34-35",
   "pericope_label": "And some of them of understanding shall fall, to try them, and to purge, and to make them white, even to the time of the end",
@@ -913,46 +1091,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the Maccabees as a small help; the merit of the saints."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown: the little help compared with the final deliverance; many cleaving with flatteries."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: the Maccabees; the refining trial; the overleap to the time of the end."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke: Diocletian and Constantine; the disputes within the Church."
    }
   ],
   "debates": [
-   "What the little help is and why it is called little",
-   "Who the many are that cleave with flatteries",
-   "Why those who understand are allowed to fall"
+   {
+    "question": "What is the \"little help\"?",
+    "sides": [
+     {
+      "position": "The Maccabees",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Barnes",
+       "Poole",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Constantine's relief of the Church after Diocletian",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke transfers the little help to a Christian emperor who ended persecution, and reads the flatterers as men who took the faith because the throne had; Gill reports the same view without adopting it",
-   "Keil and Delitzsch deny that the word little is contemptuous, taking it as small only beside the full deliverance still to come"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the little help of Constantine after the tenth persecution."
+   }
   ],
   "themes": [
-   "A handful of men who could not restore a land but kept its worship alive",
-   "Adherents gained by a cause as soon as its prospects brighten",
-   "Metal refined by fire, and cloth made white",
-   "The flower of a church perishing while its refuse flies off"
+   "a little help",
+   "many shall cleave with flatteries",
+   "to try them and to purge",
+   "the time of the end"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -970,70 +1166,127 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "36": {
   "voices": [
+   "Albert Barnes",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "36-37",
   "pericope_label": "And the king shall do according to his will; and he shall exalt himself, and magnify himself above every god",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott: Antiochus as type; the final Antichrist; the desire of women variously."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: Antiochus the type; the antichristian power in the Church."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill and Calvin: the Roman power; Calvin declines the papal and Mohammed reading."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: the Roman government; the Beast."
    }
   ],
   "debates": [
-   "Whether the king described here can still be the king of the earlier verses",
-   "What the desire of women means",
-   "What god of forces the king honours instead"
+   {
+    "question": "Who is the wilful king of verse 36?",
+    "sides": [
+     {
+      "position": "Antiochus Epiphanes throughout",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Antiochus as type, the final Antichrist as the one mainly meant",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The Roman power, with a papal application",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Roman power, but not the Pope nor Mohammed",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the desire of women?",
+    "sides": [
+     {
+      "position": "Marriage, which priests are forbidden",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Human affection or what women prize",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Messiah, as the antitypical reference",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley holds that the words principally refer to the earlier king and were primarily accomplished in him, against every other voice here, all of whom find the description no longer fits",
-   "Ellicott denies that the god honoured in place of the rejected one is a name at all, reading it as fortresses, so that the religion of this king is war itself"
+   {
+    "voice": "John Calvin",
+    "note": "Says neither the Pope nor Mohammed is meant by the love of women."
+   }
   ],
   "themes": [
-   "A portrait from which the features of a known man gradually fade",
-   "A king who casts aside even the worship handed down to him",
-   "Marriage trodden under foot, whether by licence or by prohibition",
-   "War honoured as a god, and all a treasury spent upon it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the king shall do according to his will",
+   "magnify himself above every god",
+   "the God of his fathers",
+   "the desire of women"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1051,67 +1304,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "38": {
   "voices": [
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "38-39",
   "pericope_label": "But in his estate shall he honour the God of forces: and a god whom his fathers knew not shall he honour with gold, and silver",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Jamieson, Fausset and Brown and Ellicott: war personified, or Jupiter; the strange god not his fathers'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Mars, or the saints and angels as tutelar gods (Mede)."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: Jupiter Olympius; Mauzzim as guardians."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill and Calvin: Mahuzzim as saints and the god of the Roman power."
    }
   ],
   "debates": [
-   "Whether the god of forces is a proper name and which deity it is",
-   "How a king who despises all gods can honour one",
-   "Who is given rule over many and what land is divided"
+   {
+    "question": "What is the god of forces?",
+    "sides": [
+     {
+      "position": "A pagan deity, Mars or Jupiter",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "War itself, personified",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Saints and angels honoured as protectors",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole (reporting Mede)"
+      ]
+     },
+     {
+      "position": "The Roman Jupiter, the god of the Roman power",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch dismiss every proposed identification of this god by the clause that follows, since none of the candidates could be called unknown to his fathers",
-   "Calvin refers the contradiction to a people who kept the appearance of piety while holding their own gods in contempt, valuing only the one bound by title to themselves"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Take the god of fortresses as war personified."
+   }
   ],
   "themes": [
-   "A god named from towers and fortresses",
-   "A supreme deity who was nobody at all without his local title",
-   "Shrines decked with gold, silver and precious stones",
-   "Conquered land parcelled out as the wages of assistance"
+   "the god of forces",
+   "Mahuzzim",
+   "a god whom his fathers knew not",
+   "gold and silver and precious stones"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1129,70 +1414,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "40": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "John Calvin"
   ],
   "range": "40-42",
   "pericope_label": "And at the time of the end shall the king of the south push at him: and the king of the north shall come against him like a whirlwind",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown: the portrait of Antiochus fading, or Porphyry's report; the last expedition."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the end of the world; the Saracens and the Turks (Mede)."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the Saracen reading; the Roman victories."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley: the Saracens and the Turks; Ammon spared."
    }
   ],
   "debates": [
-   "Who the two kings are at the time of the end",
-   "Why three peoples escape while others fall",
-   "What is meant by the time of the end"
+   {
+    "question": "Does verse 40 describe a last expedition of Antiochus?",
+    "sides": [
+     {
+      "position": "Yes, as Porphyry reports, since the language corresponds with history",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "No; no such expedition is recorded and the portrait of Antiochus has faded",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "It recapitulates earlier invasions of Egypt and Judea",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the kings of the south and north?",
+    "sides": [
+     {
+      "position": "The Saracen and the Turkish powers",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Egypt and Syria in their position to Judea, and the Roman victories",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Four different schemes are proposed for the closing war: a last campaign by the earlier king, a later pair of powers, the Romans, and an end-time conflict, and each voice rejects the others",
-   "Wesley alone explains the escape of the three peoples by their having helped the invader against the people of God, where the usual answer is that they lay off his route"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the verses of the Roman conquests over Egypt and Syria."
+   }
   ],
   "themes": [
-   "A portrait from which the last line of a known face has gone",
-   "A whirlwind of chariots, horsemen and many ships",
-   "Peoples who kept their deserts and were paid to let the caravans pass",
-   "A land under divine protection left open to robbery on every side"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the time of the end",
+   "the king of the south push at him",
+   "Porphyry's report",
+   "the last expedition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1210,19 +1533,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "43": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "43-45",
   "pericope_label": "And he shall plant the tabernacles of his palace between the seas in the glorious holy mountain; yet he shall come to his end, and none shall help him",
@@ -1230,47 +1557,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the treasures of Egypt; the Roman conquests."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch: the end in Palestine, not in Persia; the tent; Barnes on Antiochus and Porphyry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: Libya and Ethiopia; the holy mountain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley: unfulfilled; none shall help him."
    }
   ],
   "debates": [
-   "What the tidings from east and north are",
-   "What the tents of his palace are",
-   "Which seas the king pitches between"
+   {
+    "question": "Where does the northern king meet his end?",
+    "sides": [
+     {
+      "position": "In Palestine, near Jerusalem, so not Antiochus",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "In Persia at Tabes, after the tidings from east and north",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott gives three reasons of geography and history why the death described cannot be that of the king usually named, and Keil and Delitzsch agree that the account contradicts the facts",
-   "Calvin reads the tents as the deliberate policy of a power that would let no place grow dignified enough to rebel, rather than as the ordinary camp of an army"
+   {
+    "voice": "Adam Clarke",
+    "note": "Calls this part of the prophecy yet unfulfilled."
+   }
   ],
   "themes": [
-   "A conqueror to whom every fortified city lies open",
-   "News from two quarters that turns a victor back in fury",
-   "A palace-tent whose poles are driven deep, ringed by the tents of servants",
-   "A king who comes to his end with none to help him"
+   "the treasures of Egypt",
+   "tidings out of the east and the north",
+   "his palace tents between the seas",
+   "none shall help him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1288,8 +1629,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }
