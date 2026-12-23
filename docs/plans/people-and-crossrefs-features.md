@@ -14,7 +14,7 @@ version of each on every book poster.
   Simeon, Shemaiah, Joshua, ...), so a web built on names mixes different people. Every book poster already works round
   this with hand drop-lists; a full feature cannot.
 
-## 1. Cross-reference explorer: `/biblepedia/crossrefs/` (ready to build)
+## 1. Cross-reference explorer: `/biblepedia/crossrefs/` (built 2026-12-23, 029c3fe26)
 
 - A whole-Bible arc view, like today's, that zooms: Bible → book → chapter → verse. At verse level, the arcs are the
   verse's own cross-references, thickness by votes, each a link that opens the verse.
@@ -35,7 +35,7 @@ version of each on every book poster.
 - On every person article, a small web (today's people-network figure) that links into the explorer.
 - Later, with family ties: a family-tree view generated from the same data (the house of David, the patriarchs).
 
-## Order proposed
+## Order (David chose it 2026-12-23)
 
 1. The cross-reference explorer: the data is clean and the picture already works.
 2. The people name split, checked person by person.

@@ -118,7 +118,13 @@ to add to our diagrams library". Smallest first; doctrine goes to N - theology.
 - [x] "Where readers differ" (`data/books/differ.json`, 153 points, guide `docs/agents/book-differ-guide.md`): drafted by two
   Sonnet helpers, numbered citations checked, views against a book's own claims dropped; N - theology read all 153 and their
   fixes are in (74a1b2c33).
-- [ ] People web and cross-references as full features: proposal in `docs/plans/people-and-crossrefs-features.md`, waiting on David
+- [x] People web and cross-references as full features: proposal in `docs/plans/people-and-crossrefs-features.md`; David
+  2026-12-23 chose the order: cross-reference explorer, then the name split, then the people web
+- [x] Cross-reference explorer (029c3fe26): `/biblepedia/crossrefs/` and a page a book (`src/pages/biblepedia/crossrefs/`,
+  `src/lib/crossrefs-pages.mjs`, `assets/js/crossref-explorer.js`, `assets/css/crossrefs.css`). Canvas, not SVG (David: "laggy");
+  a tapped line shows both verses (David). Ways in: infographic Go deeper, reader cross-references, arcs and poster feet
+- [ ] People: split the same-named people (Joseph, John, Mary, James, Judas, Simon, Zechariah, ...), person by person
+- [ ] People web explorer at `/biblepedia/people/web/`, on top of the name split
 - [x] Survey of teaching drawings for the library: `docs/plans/article-visualizations/teaching-drawings.md` (64 candidates)
 - [x] **Build every teaching drawing in the survey, then more.** Built: 52 live (110dbd0de), then 17 more, `reformation-era` and `weights-and-measures`; the survey's "More" section says what was skipped and why. Each drawing is a file in `scripts/diagrams/teaching/`, checked by `teach-check.py`; N - theology read the first 52 on 2026-12-22 and their fixes are in. David 2026-12-22: "all of th eteachign drawings, and do more please".
   Order: the survey's top 12, then the rest by group (A-F), then new ideas added to the survey's end under "More". Keep the survey's
