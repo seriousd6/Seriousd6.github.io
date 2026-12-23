@@ -19,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../../../layouts/Base.astro';
 import BpSearchBar from '../../../components/BpSearchBar.astro';
-import { questionUrl, questionsAbout, rewriteLinks } from '../../../lib/questions.mjs';
+import { questionUrl, rewriteLinks } from '../../../lib/questions.mjs';
 import { biblepediaPages } from '../../../lib/biblepedia-pages.mjs';
 import { versesHtml } from '../../../../assets/js/bp-verses.js';
 
@@ -27,11 +27,8 @@ export async function getStaticPaths() {
   const written = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8')).answers;
   // The page data (index entry, link-graph row, Nave's topics) is also served as [slug]/data.json.
   return biblepediaPages().map(({ e, article, pageData }) => {
-      // The Questions whose subject this article is (plan Step 14): one gets a card with its short answer, several a list.
-      const about = questionsAbout(e.id);
-      const lead = about.find(a => a.slug === e.id) || (about.length === 1 ? about[0] : null);
-      const qcard = lead ? { one: { slug: lead.slug, question: lead.question, short: lead.short } }
-        : about.length ? { many: about.map(a => ({ slug: a.slug, question: a.question })) } : null;
+      // The Question card (one question with its short answer, or a list): src/lib/biblepedia-pages.mjs.
+      const qcard = pageData.qcard || null;
       return { params: { slug: e.id }, props: { meta: e, article, pageData, qcard, asked: written.filter(a => (a.read || []).some(r => r[1] === `/biblepedia/${e.id}/`)) } };
     });
 }

@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { versesFor } from './topic-verses.mjs';
+import { questionsAbout } from './questions.mjs';
 
 let _pages = null;
 export function biblepediaPages() {
@@ -27,6 +28,14 @@ export function biblepediaPages() {
       const pageData = { entry: e, links: links[e.id] || null, nave: naveSlugs.map(s => naveBySlug.get(s)).filter(Boolean) };
       const verses = versesFor(e.id);
       if (verses) pageData.verses = verses;
+      // The Questions whose subject this article is (plan Step 14): one gets a card with its short answer, several a
+      // list. In the page data so an article drawn in an open Biblepedia page shows the card with its text, as the
+      // built page does, instead of after two more requests (it pushed the text down).
+      const about = questionsAbout(e.id);
+      const lead = about.find(a => a.slug === e.id) || (about.length === 1 ? about[0] : null);
+      const qcard = lead ? { one: { slug: lead.slug, question: lead.question, short: lead.short } }
+        : about.length ? { many: about.map(a => ({ slug: a.slug, question: a.question })) } : null;
+      if (qcard) pageData.qcard = qcard;
       return { e, article, pageData };
     });
   return _pages;

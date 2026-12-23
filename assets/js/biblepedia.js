@@ -1411,7 +1411,14 @@ function _showArticle(container, slug) {
         if (!prerendered) { _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx); _bpHoldSidebar(container); }
         return Promise.all([get(_dictLoadEntry, sid.easton), get(_smithLoadEntry, sid.smith), get(_isbeLoadEntry, sid.isbe)])
           .then(function (b) {
-            if (prerendered) _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
+            if (prerendered) {
+              var builtSide = container.querySelector('.bp-article__sidebar'), builtCard = container.querySelector('.bp-qcard');
+              _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
+              _bpHoldSidebar(container, builtSide);
+              // The built page's Question card stays where it is (drawn again later, it pushed the text down).
+              var newBody = container.querySelector('#bp-article-body');
+              if (builtCard && newBody) newBody.insertBefore(builtCard, newBody.firstChild);
+            }
             var tiers = _populateArticleBody(container, s, term, b[0], b[1], b[2], hitch, file, bpIdx);
             if (anchor) _openFacet(container, anchor);
             tiers.then(function (still) { if (still) _loadConnections(container, s, [b[0], b[1], b[2], file]); });
@@ -1576,19 +1583,28 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
   _bpWireLinks(container.querySelector('.bp-breadcrumb'), 'a', container);
 }
 
-// An article drawn in the page (?a=, no built page) starts its side column as "Loading…" lines; Quick Info,
-// the location panel and Connections then fill in one after another, each pushing the next down (a layout
-// shift of up to 0.14). The column stays invisible until Connections, the last of them, has changed, then
-// shows whole; never longer than 2.5 s.
-function _bpHoldSidebar(container) {
+// The side column starts as "Loading…" lines; Quick Info, the location panel and Connections then fill in one
+// after another, each pushing the next down (a layout shift of up to 0.14). The column stays invisible until
+// Connections, the last of them, has changed, then shows whole; never longer than 2.5 s. On a built page
+// (`keep`: the simpler column it arrived with) that one stays in view in the same place meanwhile, and the
+// two change over in one frame (biblepedia.css .bp-side-old, .bp-side-next).
+function _bpHoldSidebar(container, keep) {
   var aside = container.querySelector('.bp-article__sidebar'), rel = container.querySelector('#bp-related-body');
-  if (!aside || !rel) return;
+  if (!aside || !rel) { if (keep) keep.remove(); return; }
   aside.classList.add('bp-wait');
+  if (keep && keep !== aside) {
+    keep.classList.add('bp-side-old');
+    aside.classList.add('bp-side-next');
+    aside.parentNode.insertBefore(keep, aside);
+  } else keep = null;
   var mo = null, timer = null;
   var show = function () {
     if (mo) mo.disconnect();
     clearTimeout(timer);
-    requestAnimationFrame(function () { aside.classList.remove('bp-wait'); });
+    requestAnimationFrame(function () {
+      if (keep) keep.remove();
+      aside.classList.remove('bp-wait', 'bp-side-next');
+    });
   };
   if ('MutationObserver' in window) { mo = new MutationObserver(show); mo.observe(rel, { childList: true }); }
   timer = setTimeout(show, 2500);
@@ -1724,8 +1740,12 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   }
 
   // Tier 1: the text. A region's map frame sits above the verses, so it is started now, as before (its
-  // map is drawn in tier 4), and the #verses jump (wireVerses) lands right.
+  // map is drawn in tier 4), and the #verses jump (wireVerses) lands right. A Question card already in
+  // place (the built page's) is kept at the top.
+  var keptCard = bodyEl.querySelector(':scope > .bp-qcard'), pageCard = _bpPageData(slug) && _bpPageData(slug).qcard;
   bodyEl.innerHTML = html;
+  if (keptCard) bodyEl.insertBefore(keptCard, bodyEl.firstChild);
+  else if (pageCard) bodyEl.insertAdjacentHTML('afterbegin', _qcardHtml(pageCard));
   if (cat === 'regions') _renderRegionMap(container, slug, term);
 
   // Tier 2: verse links and article links in the text, diagrams and pictures.
@@ -2128,6 +2148,16 @@ function _renderLibraryPanel(container, bpArticle) {
 // (search-index/asked/<slug>.json), several get a list (the same rule as src/pages/biblepedia/[slug]). Links in the
 // article text to a moved /answers/<slug>/ address are pointed at the Question.
 function _qUrl(s) { return _resolve('../../biblepedia/q/' + s + '/'); }
+// The Question card from the page data (src/lib/biblepedia-pages.mjs qcard); the same markup as the built page's.
+function _qcardHtml(q) {
+  if (q.one) return '<a class="bp-qcard" href="' + escHtml(_qUrl(q.one.slug)) + '"><span class="bp-qcard__head">' +
+    '<span class="bp-cat-badge bp-cat-badge--question">Question</span><span class="bp-qcard__q">' + escHtml(q.one.question) + '</span></span>' +
+    '<span class="bp-qcard__a">' + escHtml(q.one.short || '') + '</span><span class="bp-qcard__go">The full answer →</span></a>';
+  return '<div class="bp-qcard"><span class="bp-qcard__head"><span class="bp-cat-badge bp-cat-badge--question">Questions</span>' +
+    '<span class="bp-qcard__q">Asked about this</span></span><ul class="bp-q-list">' + (q.many || []).map(function (a) {
+      return '<li><a href="' + escHtml(_qUrl(a.slug)) + '">' + escHtml(a.question) + '</a></li>';
+    }).join('') + '</ul></div>';
+}
 function _renderAskedPanel(container, slug) {
   return fetch(BP_ANSWERS_URL).then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
     var moved = all._moved || [];

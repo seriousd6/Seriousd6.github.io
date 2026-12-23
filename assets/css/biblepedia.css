@@ -2909,6 +2909,13 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 html:has(#bp-container) { scrollbar-gutter: stable; }
 /* An article drawn in the page holds its side column until the panels are in (_bpHoldSidebar). */
 .bp-article__sidebar.bp-wait { visibility: hidden; }
+/* A built article page keeps the side column it arrived with in view while the full one fills in under it, in
+   the same grid cell; on a phone the column is under the article, and the old one simply goes. */
+@media (min-width: 861px) {
+  .bp-article__layout > .bp-article__main { grid-column: 1; grid-row: 1; }
+  .bp-article__layout > .bp-side-old, .bp-article__layout > .bp-side-next { grid-column: 2; grid-row: 1; }
+}
+@media (max-width: 860px) { .bp-article__layout > .bp-side-old { display: none; } }
 
 /* Arcs: the picked book's arcs are links to the verse at their far end (a wide clear stroke makes them easy to tap) */
 .bp-dg--arcs .bp-dg-arc-hit { fill: none; stroke: transparent; stroke-width: 8; pointer-events: stroke; }
