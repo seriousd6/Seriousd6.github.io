@@ -256,6 +256,147 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
   the author of sin (Catechism 311-312; Westminster Confession 5.4; Confession of Dositheus 4; Augsburg Confession 19).
   Elsewhere, point to Genesis 45:5.
 
+**Standard sentences for the second synthesis refresh: Revelation and the Old Testament** (N - theology,
+2026-12-23). Same rules as above: one full seat per topic, a bare pointer elsewhere ("The historic churches’
+teaching on X is set out at Y."), and a pointer only after a disputed claim in the voices. Topics marked "no
+seat" are readings among the voices rather than church positions: give the readings where the verse raises them.
+
+- *The millennium* (seat: Revelation 20:4). Firm: Christ reigns now (Matthew 28:18; Ephesians 1:20-22); he will
+  return visibly in glory, raise the dead and judge the living and the dead, and "his kingdom will have no end"
+  (Nicene Creed). The readings: amillennial, the thousand years are the present reign of Christ and his saints
+  between his two comings (Augustine, City of God 20.7-9; Andrew of Caesarea), the common teaching of the
+  Catholic, Orthodox and Lutheran churches and of many Reformed (Catechism 676 rejects millenarianism; Augsburg
+  Confession 17 rejects an earthly reign of the godly before the resurrection); postmillennial, the gospel will
+  bring a long age of faith and peace before Christ returns (many Puritans, Jonathan Edwards, Charles Hodge);
+  historic premillennial, Christ returns before a thousand-year reign on earth (Papias, Justin, Dialogue 80-81,
+  who adds that many true Christians think otherwise; Irenaeus, Against Heresies 5.32-36; many Baptists and
+  evangelicals today); dispensational premillennial, Christ first takes his church to himself, then after a
+  tribulation returns to reign on earth, fulfilling the promises to Israel (Darby in the 1830s; the Scofield
+  Reference Bible, 1909). Ezekiel 40-48: a temple still to be built in that reign (Scofield) or a vision of
+  God's dwelling with his people, fulfilled in Christ and the new creation (most Fathers and Reformers; Revelation
+  21:22). Give Scofield in the voices like any other; take no side.
+- *The rapture* (seat: Revelation 3:10). Firm for all: at Christ's coming the dead in Christ rise and the living
+  are caught up to meet the Lord (1 Thessalonians 4:16-17). A coming of Christ for his church before the
+  tribulation, apart from his visible return, is the reading of dispensational teachers (Darby; Scofield) and many
+  evangelicals; others place it in the middle or at the end of the tribulation. The Catholic, Orthodox, Lutheran
+  and Reformed churches, and many evangelicals, read 1 Thessalonians 4:17 of the one visible return at the end.
+- *Babylon, the beast and the papal reading* (seat: Revelation 17:5; for the Antichrist, point to 2 Thessalonians
+  2:3). Firm: Babylon is the world's power set against God, and it will fall (Revelation 18:2); the Lamb overcomes
+  the beast (17:14). The readings: pagan Rome of John's day (many Fathers; "Babylon" for Rome in 1 Peter 5:13; most
+  modern scholars, many reading 666 as Nero's name in Hebrew letters); a world power or city still to come
+  (Irenaeus, Against Heresies 5.30, who would not name him); the whole worldly system in every age; and the papacy
+  (Luther and many Reformation writers, Gill, Henry, Clarke, Barnes). At the seat, set out the papal reading once,
+  attributed, and add: "Catholic teaching holds the Church of Rome to be the Church Christ built on Peter, and the
+  Antichrist a final deceiver still to come (Catechism 675-676)." Everywhere else cut papal asides; give a bare
+  pointer only where the verse's voices argue the identification. Never apply Babylon, the beast or the harlot to
+  any people, nation or church today.
+- *The seven churches* (no seat). Firm: seven real congregations in Asia (Revelation 1:11), and every word is for
+  all the churches (2:7). Some voices (Scofield, and some older Protestant writers) also read them as seven ages of
+  church history ending in Laodicea; most read them as real churches whose states recur in every age. Attribute the
+  ages reading. Where an age is tied to a church (Thyatira as the papal church), cut it as a papal aside.
+- *Prayers of the saints* (Revelation 5:8; 8:3-4): point to 1 Timothy 2:5. *The souls under the altar* (6:9-10):
+  firm, the soul is conscious after death. *Everlasting punishment* (14:11; 20:10): firm, see the Hell ruling.
+  *Adding to this book* (22:18-19): the words guard this prophecy; if a voice uses them against tradition, point to
+  2 Thessalonians 2:13. *The Lord's day* (1:10): point to Hebrews 4:9. *The woman of Revelation 12*: the people of God
+  (Israel, then the Church) for most; Catholic teaching also Mary, in whom the Church is pictured (Pius X, Ad diem
+  illum, 1904; the liturgy of the Assumption); some Orthodox writers too (Andrew of Caesarea mentions it). *The
+  144,000 and the two witnesses*: attribute every identification.
+- *Daniel: date and author* (seat: Daniel 1:1). Christ calls him "Daniel the prophet" (Matthew 24:15), and the
+  churches and the synagogue received the book as his. Porphyry in the third century, and most critical scholars
+  since the nineteenth, date it to about 165 BC under Antiochus IV; Jerome answered Porphyry (Commentary on Daniel,
+  prologue), and many conservative scholars hold that Daniel wrote it in the sixth century BC. Attribute critical
+  datings, never state them as fact, and never present prophecy as impossible (Daniel 2:28). The Greek additions
+  (the Song of the Three, Susanna, Bel and the Dragon) are Scripture for Catholics and the Orthodox and apocrypha for
+  Protestants: point to Hebrews 11:35. The four kingdoms (2; 7): Babylon, Medo-Persia, Greece and Rome (Jerome,
+  most Fathers and Reformers), or Babylon, Media, Persia and Greece (most critical scholars); attribute both.
+- *The seventy weeks* (seat: Daniel 9:24). Firm for all the churches: the Anointed One "cut off" is Christ (Daniel
+  9:26). Readings: the weeks run unbroken to Christ's death and the fall of Jerusalem (most Fathers and Reformers);
+  the seventieth week is still to come, after a gap (dispensational teachers; Scofield); the weeks end in the time
+  of Antiochus, the anointed one being the high priest Onias III (most critical scholars). Jewish interpreters read
+  the anointed of a king or priest of Israel. Attribute each.
+- *Who wrote the Pentateuch* (seat: Exodus 24:4). Christ and the apostles call the Law Moses' (Mark 12:26; John
+  5:46), and the churches and the synagogue received it as his. Jewish tradition gives the last verses on his death
+  to Joshua (Talmud, Bava Batra 14b-15a), and many hold that Moses wrote the books in substance, with small later
+  notes. Since the nineteenth century most critical scholars hold that the books were joined from several sources
+  or grew over centuries (the documentary hypothesis, Wellhausen). Catholic teaching once required substantial
+  Mosaic authorship (Pontifical Biblical Commission, 1906) and since 1948 has left the question of sources open
+  (letter to Cardinal Suhard). Attribute; never state a source theory as fact, and never set scholars against
+  Christ's words.
+- *Ecclesiastes and the Song: author* (seats: Ecclesiastes 1:1; Song 1:1). Jewish and Christian tradition long held
+  Solomon the writer (Ecclesiastes 1:1; Song 1:1). Luther doubted it for Ecclesiastes, and many scholars since,
+  conservative ones among them (Delitzsch in Keil and Delitzsch), date it after the exile from its Hebrew and read
+  "the Preacher" as speaking in Solomon's person. No church defines it. Attribute each; the book is Scripture
+  either way.
+- *Jonah and Job as history* (seat: Jonah 1:17). Firm: Christ makes Jonah's three days in the fish a sign of his own
+  death and resurrection, and says the men of Nineveh will rise at the judgment (Matthew 12:40-41). The Fathers and
+  most of the churches have read the book as history; some modern scholars, Catholic and Protestant, read it as a
+  teaching story. Never present the miracle as impossible; attribute the story reading. Job is named with Noah and
+  Daniel (Ezekiel 14:14) and for his patience (James 5:11); most read him as a real man, some read the book as a
+  poem built on his life.
+- *The conquest and the ban (herem)* (seat: Deuteronomy 7:2). Firm: God is holy and just; the judgment fell on
+  Canaan's sins (Genesis 15:16; Leviticus 18:24-25; Deuteronomy 9:5), it was a command for that time and place, and
+  it is never a pattern for any people or any war today. The readings: God's just judgment carried out by his
+  appointed people (Augustine; Calvin); the language of total destruction as the war speech of the age, since the
+  same peoples remain afterward (Joshua 15:63; Judges 1); and the Fathers' spiritual reading of the wars as the war
+  against sin (Origen, Homilies on Joshua). Mercy runs through it: Rahab (Joshua 2; Hebrews 11:31). Never apply
+  Canaan or Amalek to any people today, and cut any line that does.
+- *The ceremonial law and the Christian* (seat: Exodus 12:14). Firm: Christ fulfilled the law (Matthew 5:17); the
+  sacrifices, priesthood, feasts and food laws were shadows of him and do not bind Christians as rites (Acts 15;
+  Colossians 2:16-17; Hebrews 10:1); the moral law, summed up in the two great commandments, still binds (Romans
+  13:8-10). Many teach a threefold division, moral, ceremonial and civil (Aquinas, Summa I-II q. 99; Calvin;
+  Westminster Confession 19.3-5); Lutherans speak of law and gospel and the uses of the law (Formula of Concord 6);
+  dispensational teachers hold that the Law of Moses as a whole was given to Israel and that its moral content binds
+  Christians as restated in the New Testament (Scofield). On "a statute for ever": the voices read it as for the
+  whole age of that covenant, or fulfilled for ever in Christ. For the Sabbath, point to Hebrews 4:9.
+- *The atonement* (seat: Exodus 12:13). Firm: Christ died for our sins as the one sacrifice, the righteous for the
+  unrighteous (1 Corinthians 15:3; 1 Peter 3:18; Hebrews 9:26), and the Passover lamb and the sacrifices point to him
+  (1 Corinthians 5:7; John 1:29). Reformed and Lutheran teaching: Christ bore the penalty of our sins in our place
+  and satisfied God's justice (Westminster Confession 8.5; Formula of Concord 3). Catholic teaching: Christ's
+  sacrifice, offered in love and obedience, is atonement and satisfaction for our sins (Catechism 615-616). The
+  Orthodox speak most of Christ's victory over death and the devil and the healing of our nature (Athanasius, On the
+  Incarnation 8-10), and also of sacrifice. Many on every side hold several of these together. For the extent of
+  the atonement, point to 1 Timothy 2:5; for the Lord's Supper as the new Passover, point to 1 Corinthians 10:16.
+- *Numbering the Commandments* (seat: Exodus 20:3). Catholics and Lutherans, after Augustine, count "no other gods"
+  and "no images" as one commandment and divide coveting into two; the Orthodox, Reformed and Anglicans, after Philo,
+  Josephus and Origen, count them as two; Jewish tradition counts "I am the LORD your God" as the first word. For
+  images and the golden calf, point to Hebrews 11:20.
+- *The tithe* (seat: Deuteronomy 14:22). Firm: Christians are to give generously and gladly, as each is able (2
+  Corinthians 9:7; 1 Corinthians 16:2), and those who preach the gospel are to be supported (1 Corinthians 9:14).
+  Many churches teach the tenth as the standard for Christians; others hold it a guide fulfilled in Christ and not a
+  binding law; Catholic teaching binds the faithful to provide for the needs of the Church according to their
+  means, without a fixed tenth (Catechism 2043). Malachi 3:10 and Genesis 14:20 point here.
+- *Wisdom in Proverbs 8* (seat: Proverbs 8:22). Firm: the Son is eternal, begotten not made (Nicene Creed). The Arians
+  used the Greek "the Lord created me" of the Son; Athanasius read it of the Son's human nature or of his ordering of
+  creation (Against the Arians 2.44-82); many read Wisdom as God's wisdom personified, fulfilled in Christ (1
+  Corinthians 1:24; Colossians 2:3). Never present Christ as created.
+- *Israel, the Church and the new covenant* (seat: Jeremiah 31:31). Firm: the new covenant is in Christ's blood (Luke
+  22:20; Hebrews 8:8-13), and God has not cast away his people (Romans 11:1). Covenant teaching (Westminster
+  Confession 7.5-6) holds one people of God under one covenant of grace, the promises fulfilled in Christ and his
+  Church; dispensational teaching holds Israel and the Church distinct, with promises to national Israel still to be
+  fulfilled (Scofield); Catholic teaching: "Although the Church is the new people of God, the Jews should not be
+  presented as rejected or accursed by God" (Nostra Aetate 4; Catechism 839). Use the *Jewish people* sentence; take
+  no side on any modern state or its politics.
+- *Parallel accounts* (Samuel-Kings and Chronicles; no seat). Give the voices' harmonies. A voice's view that a number
+  or name was miscopied in transmission may be given, attributed, as Augustine allowed (Letter 82.3); never say that
+  Scripture as given erred.
+- *Polygamy and slavery in the Old Testament* (no seat). Firm: marriage is one man and one woman (point to Genesis
+  1:26); the Old Testament records the patriarchs' many wives without approving them (Matthew 19:4-8). Man-stealing is
+  condemned (Exodus 21:16; 1 Timothy 1:10), and the law limited the servitude it found (Exodus 21:2, 26-27;
+  Deuteronomy 23:15-16). Cut any voice's defence of slavery.
+- *Ezra 9-10 and Nehemiah 13* (no seat). The danger named is turning from the LORD to the peoples' gods (Ezra 9:1-2;
+  Deuteronomy 7:3-4), not race: Rahab and Ruth are received (Ruth 4:13-17; Matthew 1:5). For marriage, point to Genesis
+  1:26. Cut any line that turns it into a rule about peoples.
+- *Smaller readings* (no seat; attribute each). The Angel of the LORD: the Son before the incarnation (Justin,
+  Dialogue 56-61; many Reformers), or a created angel speaking in God's name (Augustine, On the Trinity 3). Jephthah's
+  daughter (Judges 11): most ancient readers, Jewish and Christian, an actual sacrifice, condemned; Kimchi and many
+  later readers a life of virginity; never present human sacrifice as approved. The medium of Endor (1 Samuel 28): the
+  real Samuel (Sirach 46:20; Justin; Origen) or a demon in his form (Tertullian; Luther; Calvin). Ezekiel 28 and the
+  king of Tyre: many Fathers read Satan's fall, others the king alone. Ezekiel 44:2, the shut gate: Ambrose, Jerome
+  and Augustine read it of Mary's lasting virginity, Protestants of the Lord's glory; point to Galatians 1:19 if the
+  voices argue it. The hardening of Pharaoh's heart: point to Genesis 45:5. Ezekiel 18 and inherited guilt: point to
+  Romans 5:12. Esther's Greek additions: point to Hebrews 11:35. Job 19:25: firm, the resurrection of the body;
+  Jewish interpreters read vindication in this life.
+
 ## 3. Reviewing a batch (N - theology)
 
 When a helper reports, delete its `assigned` note in `step8-batches.json`. Then, from the repo root:
