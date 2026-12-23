@@ -1,63 +1,75 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "1-3",
   "pericope_label": "Now it came to pass in the fourteenth year of king Hezekiah, that Sennacherib king of Assyria came up against all the defenced cities of Judah ... and the king of Assyria sent Rabshakeh from Lachish to Jerusalem",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch set the chapter as the historical appendix to the Assyrian prophecies; Ellicott and Keil and Delitzsch set the campaign against the Assyrian inscriptions."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the invasion as a just punishment tempered by God, and the date as the text gives it; Gill cites Herodotus, Josephus and Berosus for Sennacherib."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "minority",
+    "summary": "Henry draws lessons from the invasion: a people may do their duty and still be afflicted, and wickedness cannot prosper always."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke says the history is inserted because it throws light on the earlier prophecies about Assyria."
    }
   ],
   "debates": [
-   "The date of the campaign: Ellicott reports that the Assyrian inscriptions push it to the twenty-seventh year of the king of Judah and explains the received figure as an editorial reckoning, while one scholar he cites keeps the received sequence by lengthening the reign.",
-   "Whether the narrative keeps chronological order, since all the cities are said to be taken before an envoy is sent from a city still under siege."
+   {
+    "question": "How does the \"fourteenth year\" relate to the date of Sennacherib's campaign in the Assyrian records?",
+    "sides": [
+     {
+      "position": "The text's date stands, with the order of the narrative possibly rearranged",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The inscriptions place the campaign in Sennacherib's third year, B.C. 700, which Ellicott says falls in Hezekiah's twenty-seventh year",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke holds that the parallel account in Kings and this one are two copies of a single narration whose differences are largely copyists&rsquo; mistakes, so that each corrects the other."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reports the view of most Assyriologists on the date and Lenormant's proposal of a forty-one-year reign with Manasseh as co-regent."
+   }
   ],
   "themes": [
-   "The history as the seal of the prophecy",
-   "Trouble meeting a people in the way of their duty",
-   "The embassy and the threatened water supply"
+   "the historical appendix",
+   "Sennacherib's invasion",
+   "Rabshakeh at Lachish",
+   "Eliakim replaces Shebna"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -75,60 +87,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Matthew Henry"
   ],
   "range": "4-7",
   "pericope_label": "Thus saith the great king, the king of Assyria, What confidence is this wherein thou trustest? ... thou trustest in the staff of this broken reed, on Egypt ... but if thou say to me, We trust in the Lord our God",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB and Ellicott read the speech against the background of Assyrian titles, the Egyptian alliance and Rabshakeh's misreading of Hezekiah's reforms."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin divides the argument into three parts and reads it as an effort to shake the people; Gill reads the reed as the Nile cane."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry draw lessons about those who forsake God forfeiting his protection and about assaults on trust."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke notes textual readings of verse 5 and Egypt taking subsidy after subsidy."
    }
   ],
   "debates": [
-   "What the word of the lips means: Gill reports a reading that makes it prayer, on Kimchi&rsquo;s authority, and another that makes it the king&rsquo;s eloquence; Calvin rejects the first as far-fetched and takes the second.",
-   "Whether the charge of trusting Egypt is true: Calvin holds it a slander against the king personally, while granting that the people had earned the reproach."
+   {
+    "question": "What is Rabshakeh's mistake about the high places?",
+    "sides": [
+     {
+      "position": "He took Hezekiah's removal of the high places and altars as an insult to Jehovah, reasoning as a polytheist that a god is honoured by many sanctuaries",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "His charge has a specious colour, since some high places may have been Jehovah's but worshipped under images, and the bronze serpent was set up at God's command",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports fourteen manuscripts and the parallel copy putting the opening verb in the second person, and two ancient manuscripts with three versions giving a plural in the last verse."
+   {
+    "voice": "Albert Barnes",
+    "note": "Notes that Sennacherib may have heard of the attempt to win Egypt's help."
+   }
   ],
   "themes": [
-   "The summons of the great king",
-   "The broken reed of Egypt",
-   "The reformation turned into an accusation"
+   "the great king",
+   "a word of the lips",
+   "the broken reed",
+   "the high places and the altars"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -146,55 +182,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "8-10",
   "pericope_label": "Now therefore give pledges to my master the king of Assyria, and I will give thee two thousand horses ... am I now come up without the Lord against this land to destroy it?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB read verse 8 as a taunt or wager and verse 10 as a boast that may rest on a rumour of Isaiah's teaching."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads verse 10 as the persecutor's claim that the saints fight against God, and Hezekiah's answer as acting by the word of God; Gill says Rabshakeh spoke truth in part."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads verse 10 as the persecutor's pretended commission; Henry reads the speech as the world's false promise."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke conjectures an apostate Israelite priest as the source of the claim."
    }
   ],
   "debates": [
-   "Whether the opening means give pledges or make a wager: Gill keeps the pledges and offers three senses, Ellicott reads a wager interpolated into the official message, Calvin reads the whole offer as irony.",
-   "Where the claim of a divine commission comes from: Clarke supposes an apostate priest suggested it, Ellicott offers an empty boast, a leaked prophecy, or a claimed dream."
+   {
+    "question": "Where does Rabshakeh's claim of a commission from the LORD come from?",
+    "sides": [
+     {
+      "position": "A rumour of Isaiah's teaching that God would bring Assyria on Judah",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A dream, an empty boast, or a priestly informant",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A claim true only in part: the LORD willed to chastise, not to destroy",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill rejects the reading that makes the envoy speak of himself as the least of the captains, on the ground that so imperious a speaker would not."
+   {
+    "voice": "Adam Clarke",
+    "note": "Suggests an apostate Israelite priest encouraged Sennacherib with a commission from Jehovah."
+   }
   ],
   "themes": [
-   "The jeer at a kingdom without cavalry",
-   "A commission claimed in God&rsquo;s name",
-   "Slander borne by an upright conscience"
+   "the wager of horses",
+   "the commission of the LORD",
+   "the persecutor's pretence",
+   "Hezekiah's defence"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -202,7 +268,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -220,70 +286,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "11": {
   "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "11-13",
   "pericope_label": "Then said Eliakim ... Speak, I pray thee, unto thy servants in the Syrian language ... but Rabshakeh said, Hath my master sent me to thy master and to thee to speak these words? ... then Rabshakeh stood, and cried with a loud voice in the Jews language",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB explain the request for Aramaic and the coarse reply by the circumstances of the siege."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Hezekiah's distress and Satan's exaggeration of the enemy's power; Gill says one of the three spoke for them."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "minority",
+    "summary": "Henry draws lessons about appealing to the people and about proud scorners."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke notes the Syriac reading of verse 12."
    }
   ],
   "debates": [
-   "What the Jews language means: Ellicott weighs simple Hebrew, which the prophet elsewhere calls the language of Canaan, against a dialect of Judah, and finds the narrower sense elsewhere only after the exile."
+   {
+    "question": "Why did the ministers ask for Aramaic?",
+    "sides": [
+     {
+      "position": "So that the people on the wall would not understand and lose courage",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     },
+     {
+      "position": "To spare the king's public matters being exposed to the people (reasons of state)",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports an old version reading a negative, that they may not eat, and thinks it perhaps right; a large body of manuscripts substitutes the water, with a modest marginal circumlocution.",
-   "Ellicott finds the coarseness of the reply almost without parallel in history until a statesman of his own century."
+   {
+    "voice": "Matthew Henry",
+    "note": "Argues that reasons of state ought to be kept from the people and that to incense subjects by base insinuations is unfair."
+   }
   ],
   "themes": [
-   "A king humbled to entreaty",
-   "An appeal over the rulers heads to the people",
-   "The holy tongue turned to blasphemy"
+   "speak in Aramaic",
+   "to eat their own dung",
+   "the loud voice at the wall",
+   "Satan's exaggeration of danger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -301,8 +381,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -310,38 +390,74 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "Adam Clarke"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "14-17",
   "pericope_label": "Thus saith the king, Let not Hezekiah deceive you ... make an agreement with me by a present, and come out to me ... until I come and take you away to a land like your own land",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Barnes, JFB and Keil and Delitzsch explain the offer of peace, the phrase \"make a blessing\" and the promised exile."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the calumny against Hezekiah and the demand for exile as an assault on the worship of God; Gill reports Jerome and Maimonides on the land of exile."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "minority",
+    "summary": "Henry reads the offer as the voice of the world and the flesh, promising liberty and leading to slavery."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke renders \"make a blessing\" as \"Give me a ransom for the city\"."
    }
   ],
   "debates": [
-   "What land is promised: Gill reports one opinion naming a region resembling Judea and another naming Africa, and answers that no land was named because none could be named like Canaan."
+   {
+    "question": "What does \"make an agreement\" (literally \"a blessing\") mean?",
+    "sides": [
+     {
+      "position": "Make peace and enter a relation of mutual good wishes",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Give a ransom or tribute for the city",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Do homage, or accept being blessed by the king",
+      "holders": [
+       "JFB",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reads the word for agreement as a blessing, that is a ransom for the city and the yearly tribute already promised; Calvin takes it figuratively for a present and reports an old version rendering it simply as making peace.",
-   "Clarke notes that the parallel copy adds a clause about a land of oil-olive and of honey."
+   {
+    "voice": "John Gill",
+    "note": "Reports Jerome and Maimonides on which land Rabshakeh meant: Media, or Africa."
+   }
   ],
   "themes": [
-   "Trust in God attacked as imposture",
-   "A certain good offered against an unseen hope",
-   "Banishment veiled as a fertile land"
+   "let not Hezekiah deceive you",
+   "make a blessing with me",
+   "every one his vine and fig tree",
+   "a land like your own land"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -349,7 +465,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -367,61 +483,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
+   "Albert Barnes",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Matthew Henry"
   ],
   "range": "18-20",
   "pericope_label": "Beware lest Hezekiah persuade you ... hath any of the gods of the nations delivered his land out of the hand of the king of Assyria? Where are the gods of Hamath and Arphad?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and JFB read the boast as the language of polytheism, with the fate of Hamath, Arphad and Sepharvaim as trophies of Assyrian victory."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Assyria as the rod of God's anger who exalts himself above God, and holds that God punishes by wicked instruments; Gill calls the boast blasphemy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "minority",
+    "summary": "Henry says it is absurd to compare God with idols, and that the potsherd must not strive with the potter."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke notes the added names Henah and Ivah in the Kings text."
    }
   ],
   "debates": [
-   "How the closing clause should be pointed: Calvin declines to make it a question and reads it as irony, that your God should deliver you as the gods of the nations delivered theirs.",
-   "Whether the speaker is merely exposing the weakness of idols: Ellicott takes him to be speaking the ordinary language of polytheism, Calvin holds that in the idols he pours contempt on the power of God himself."
+   {
+    "question": "What lies behind Rabshakeh's claim that no god has delivered his land?",
+    "sides": [
+     {
+      "position": "The natural language of polytheism, in which the god of a conquered nation is a defeated deity",
+      "holders": [
+       "Ellicott",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "A just retribution on a people that served the gods of Sepharvaim",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "The arrogance of an instrument of God's anger who does not know what he is",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott answers the taunt from the practice of the invaders: the gods of the fallen cities were to be seen in the temples of Assyria as trophies.",
-   "Clarke reports many manuscripts adding a conjunction, two further names in the parallel copy, and a conjecture reading the copulative as an interrogative particle."
+   {
+    "voice": "John Calvin",
+    "note": "Reads the Assyrian's inference from victory to superiority as the arrogance of the executioner of God's anger."
+   }
   ],
   "themes": [
-   "Blasphemy that levels God with the idols",
-   "Conquest mistaken for superiority over God",
-   "The rod that thought not so"
+   "the gods of the nations",
+   "trophies of victory",
+   "Assyria the rod of anger",
+   "the potsherd and the potter"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -439,56 +581,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Albert Barnes",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Henry"
   ],
   "range": "21-22",
   "pericope_label": "But they held their peace, and answered him not a word: for the king&rsquo;s commandment was, saying, Answer him not. Then came Eliakim ... to Hezekiah with their clothes rent, and told him the words of Rabshakeh",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Keil and Delitzsch, Ellicott and JFB read the silence as the king's command to the three ministers and the torn clothes as horror at the blasphemy."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin argues the silence was not assent and that we must still show displeasure at blasphemy; Gill says they could have answered."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "minority",
+    "summary": "Henry draws lessons about not answering a fool and about holy zeal for God's name."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke notes the word \"the people\" supplied from the Kings text."
    }
   ],
   "debates": [
-   "Who held their peace: Clarke reports that the people is supplied from the parallel copy, and Calvin decides for the men on the wall rather than the ambassadors.",
-   "Whether silence under blasphemy can be justified: Calvin puts the objection against himself and answers that the silence was not consent, since the torn garments testified what no words could safely say."
+   {
+    "question": "Who held their peace, the three ministers or the people on the wall?",
+    "sides": [
+     {
+      "position": "The three ministers, by the king's command",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Probably those guarding the walls, though the text is uncertain",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The people, as the Kings text reads",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin excepts one of the three from the sincerity of the mourning, judging him destitute of piety and moved only by shame.",
-   "Calvin attributes the custom of rending garments to the warmer temperament of eastern nations, contrasted with the inhabitants of cold countries."
+   {
+    "voice": "John Calvin",
+    "note": "Argues that silence under blasphemy has no excuse unless we show in some way that it displeases us."
+   }
   ],
   "themes": [
-   "Silence commanded and obeyed",
-   "A protest made without words",
-   "Zeal measured by what offends us"
+   "the king's command to be silent",
+   "torn clothes",
+   "holy zeal for God's name",
+   "do not answer a fool"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -496,7 +667,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -514,8 +685,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.3
    }
   }
  }

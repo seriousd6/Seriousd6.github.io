@@ -1,64 +1,73 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "Matthew Henry",
-   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke"
   ],
   "range": "1-3",
   "pericope_label": "Woe to them that go down to Egypt for help, and stay on horses ... yet he also is wise, and will bring evil ... now the Egyptians are men, and not God; and their horses flesh, and not spirit",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, Ellicott, JFB and Barnes: the Egyptian alliance condemned; horses and chariots as flesh not spirit."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole: trust in the creature breeds distrust of God."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: men know it and yet act otherwise; Gill: the Lord wise, powerful, unchangeable."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley follows Poole on the Lord's wisdom and strength."
    }
   ],
   "debates": [
-   "How far lawful means may be used: Calvin insists that God does not disapprove of customary and lawful remedies, and locates the fault in an attachment to them that leaves God unsought.",
-   "What tone the second verse carries: Ellicott hears sarcasm allowing the counsellors their worldly wisdom, Gill and Wesley take it as a plain comparison of wisdom and strength."
+   {
+    "question": "Is \"Yet he also is wise\" sarcasm?",
+    "sides": [
+     {
+      "position": "Yes, irony against the counsellors",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A plain contrast of God's wisdom with theirs",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke reports a singular reading, his word, in two manuscripts and two versions, and one manuscript giving his ways.",
-   "Clarke identifies the helper as Egypt and the helped as Israel, both falling together."
-  ],
+  "outliers": [],
   "themes": [
-   "Trust divided between God and creatures",
-   "The wisdom that takes the wise in their craftiness",
-   "Flesh and not spirit"
+   "woe to those who go down to Egypt",
+   "horses and chariots",
+   "yet he also is wise",
+   "flesh and not spirit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -76,69 +85,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "4-5",
   "pericope_label": "Like as the lion and the young lion roaring on his prey ... so shall the Lord of hosts come down to fight for mount Zion ... as birds flying, so will the Lord of hosts defend Jerusalem",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, Ellicott, Barnes and JFB: the lion unafraid of the shepherds; the birds defending their young."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the Lord promises help so we have no excuse; Gill: the word the prophet received."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: help given of grace though undeserved; the \"for\" as \"against\" noted."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: undeserved help; birds engage resolutely."
    }
   ],
   "debates": [
-   "Whether the Lord comes down for Zion or against it: Ellicott lays out both renderings of the preposition, with the lion either defending its own or claiming its prey, and leans to protection because of the verse that follows.",
-   "What the closing verb means: Clarke rejects the received notion of skipping over the marked houses and argues for a springing forward to cover the door against the destroyer, while Ellicott and Keil and Delitzsch note only the link to the festival."
+   {
+    "question": "Does the lion protect or fight against Jerusalem?",
+    "sides": [
+     {
+      "position": "He protects his own",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "He uses Assyria against it so that Egypt cannot interfere",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke prints a passage of Homer beside the lion simile and another beside the bird simile, and reports a Greek manuscript reading that gives going about he shall protect.",
-   "Gill hears the bird image sharpened by the invader&rsquo;s own boast of having found the riches of the peoples like a nest."
-  ],
+  "outliers": [],
   "themes": [
-   "The lion that will not give up its own",
-   "Fierceness turned to maternal care",
-   "A deliverance repeating the passover"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the lion over his prey",
+   "not afraid of the shepherds",
+   "birds flying",
+   "the Lord passing over"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -155,70 +175,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke"
   ],
   "range": "6-7",
   "pericope_label": "Turn ye unto him from whom the children of Israel have deeply revolted. For in that day every man shall cast away his idols of silver, and his idols of gold, which your own hands have made unto you for a sin",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, Ellicott, JFB and Barnes: the call to return; idols cast away from repentance, not despair."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the depth of the revolt does not close the door; Gill: return speedily and heartily."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Henry and Poole: fitted for deliverance by repentance; the revolt deep in dissimulation."
    }
   ],
   "debates": [
-   "How the first clause construes: Calvin rejects the reading that makes the depth of the revolt a reason for returning and takes it as a measure, return according as you have deeply revolted.",
-   "Whether the casting away of idols is a promise of sincere reformation or only a prediction that men will discard what has failed them: Henry reports both and takes the first."
+   {
+    "question": "What is the sin the hands have made?",
+    "sides": [
+     {
+      "position": "The idols themselves as the sin by eminence",
+      "holders": [
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Idols made to commit sin and repent",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "\"your sinful hands\"",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke notes that all the ancient versions put the verb of revolting in the second person, and reports the last word omitted by the Greek, supplied from other copies, and taken by one scholar as an epithet giving your sinful hands."
-  ],
+  "outliers": [],
   "themes": [
-   "Conversion as the sum of the prophet&rsquo;s teaching",
-   "Guilt pressed home without despair",
-   "Repentance known by its fruits"
+   "turn to him",
+   "deeply revolted",
+   "idols cast away",
+   "the sin your hands made"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -236,65 +265,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "8": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Charles Ellicott",
    "John Gill",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "8-9",
   "pericope_label": "Then shall the Assyrian fall with the sword, not of a mighty man ... and he shall pass over to his strong hold for fear ... saith the Lord, whose fire is in Zion, and his furnace in Jerusalem",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, Ellicott, Barnes and JFB: the Assyrian struck by a sword not of man; his rock and princes undone."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: our obstinacy brings more strokes; the church's deliverance is God's own work; Gill: the angel's sword."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: fulfilled in Hezekiah's repentance."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: the angel's sword; the Lord's fire in Zion."
    }
   ],
   "debates": [
-   "What the sword of no mighty and no mean man means: Ellicott, Wesley and Keil and Delitzsch take it of a stroke wholly divine, while Clarke reads it historically of the king killed by his own sons, who were no soldiers but were princes.",
-   "How the opening of the last verse construes: Gill offers both the king passing over to his stronghold and his rock passing away for fear, and Ellicott rules for the second on the laws of parallelism.",
-   "What the fire in Zion is: Ellicott and Wesley take it for the divine glory that warms the faithful and burns the evil, Calvin renders it that God shall be a fire to the Assyrian and rejects the reading that refers it to the sacrifices."
+   {
+    "question": "What is the \"sword not of man\"?",
+    "sides": [
+     {
+      "position": "The angel of the Lord",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The divine judgment, perhaps the angel of pestilence",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A sword drawn with no human hand",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch reject the old Greek and Latin rendering that reads a negative with the fleeing, and note the article withheld from the sword to suggest something unbounded."
-  ],
+  "outliers": [],
   "themes": [
-   "A deliverance with no human instrument",
-   "Repentance as the turn of the siege",
-   "Fire kindled in the midst of the people"
+   "a sword not of man",
+   "he shall flee",
+   "his rock shall pass away",
+   "fire in Zion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -312,8 +363,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

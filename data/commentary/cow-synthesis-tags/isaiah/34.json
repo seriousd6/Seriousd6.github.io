@@ -1,62 +1,79 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Come near, ye nations, to hear; and hearken, ye people: let the earth hear, and all that is therein; the world, and all things that come forth of it. For the indignation of the LORD is upon all nations, and his fury upon all their armies: he hath utterly destroyed them, he hath delivered them to the slaughter. Their slain also shall be cast out, and their stink shall come up out of their carcases",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch place the chapter as the close of the first part of Isaiah, with Edom the representative enemy and the judgment on all who fight against God."
+   },
+   {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Calvin reads the nations as those hostile to and contiguous to Judah."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read a summons to all nations on a controversy so just that the world may be appealed to."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read a judgment on all enemies of God's people, not the Assyrians alone."
    }
   ],
   "debates": [
-   "How far the prophecy reaches: Clarke holds the images cannot be confined to any calamity yet suffered and makes Edom a type of the last adversary, with the prophecy still to be accomplished; Ellicott sets the chapter in a definite reign with the Assyrian attack in the background and reads Edom as a representative instance; Keil and Delitzsch call it an apocalyptic finale carrying us away from the stage of history.",
-   "Who is being summoned: Gill clears away a reading that makes it the Jews and another that makes it a call to hear the Gospel, since bad news and not good is announced, while Calvin says the address is to the Gentiles but the prophet has his eye principally on the Church."
+   {
+    "question": "Which nations does the judgment of verses 2 and 3 reach?",
+    "sides": [
+     {
+      "position": "The nations hostile to and contiguous to Judah",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "All nations in their relation to the congregation of Jehovah",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The world, with a final desolation at the day of judgment",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch report that the different impression these chapters make has raised doubts about their authenticity, and answer that the relation later prophets stand in to them is enough to drive the doubts away.",
-   "Calvin notices that the prophet speaks of future events in the past tense, to set them immediately before the eyes of people lying low under adversity.",
-   "Henry says the inanimate products of the earth are summoned as more likely to hearken than sinners, whose hearts are hardened against the calls of God."
+   {
+    "voice": "Matthew Henry",
+    "note": "Adds that the chapter describes also the final desolation of the world, reserved for fire at the day of judgment."
+   }
   ],
   "themes": [
-   "A summons to all nations",
-   "Armies as stubble before fire",
-   "Slaughter beyond burying"
+   "summons to the nations",
+   "Edom as representative enemy",
+   "unburied slain",
+   "judgment on all who fight against God"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -64,7 +81,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -82,66 +99,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "4-6",
   "pericope_label": "And all the host of heaven shall be dissolved, and the heavens shall be rolled together as a scroll ... For my sword shall be bathed in heaven: behold, it shall come down upon Idumea, and upon the people of my curse, to judgment. The sword of the LORD is filled with blood ... for the LORD hath a sacrifice in Bozrah, and a great slaughter in the land of Idumea",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the dissolving heavens as the last things with Edom the representative of hostile powers; JFB as images of changes in human affairs and literally at the end; Barnes of kings and princes."
+   },
+   {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin reads exaggeration answering to men's apprehension, and the sword as God's secret decree already in force."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Poole and Henry read calamities in the language of judgment, the sword bathed in God's counsel and decree."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the same language for calamity, and Clarke finds a difficulty with the sword in heaven."
    }
   ],
   "debates": [
-   "Why the sword is bathed in heaven: Clarke calls the received reading improper, since the sword was only prepared for slaughter there, rejects one proposed emendation as premature, and follows the sense of an old version without knowing its reading; Ellicott suggests the dipping by which steel was tempered; Calvin answers instead from the secret decree, by which the sword is already bloody in God&rsquo;s sight while the wicked are untouched."
+   {
+    "question": "What do the dissolving heavens mean?",
+    "sides": [
+     {
+      "position": "The end of the world, with Edom representing hostile powers",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Great calamity in the human world, and literally at the end",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "The great calamity described in the language of the day of judgment",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Kings and princes brought down",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin insists the dissolving of the heavens relates to men&rsquo;s apprehension, since heaven is not moved out of its place, and that men who fear no God are justly left to tremble at the rustling of a falling leaf.",
-   "Wesley states a rule of reading, that prophetic writers describe great calamities in words belonging to the day of judgment and deliverances in words belonging to the resurrection.",
-   "Calvin does not pretend the sacrifice is a comfortable figure, granting that the taking of life, the reeking blood and the stench of the smoke might repel a spectator, and that this slaughter too was hideous to behold.",
-   "Clarke traces a line of dependence from this passage to a later prophet who imitated it, and from that prophet to a later vision still."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests the \"bathing\" of the sword is the tempering of steel, as in Greek poets."
+   }
   ],
   "themes": [
-   "Heavens folded like a scroll",
-   "A sword prepared before it falls",
-   "Slaughter offered as sacrifice"
+   "heavens rolled up",
+   "sword bathed in heaven",
+   "Idumea",
+   "Bozrah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -159,69 +206,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Henry"
   ],
   "range": "7-10",
   "pericope_label": "And the unicorns shall come down with them, and the bullocks with the bulls; and their land shall be soaked with blood ... For it is the day of the LORD&rsquo;s vengeance, and the year of recompences for the controversy of Zion. And the streams thereof shall be turned into pitch ... It shall not be quenched night nor day; the smoke thereof shall go up for ever",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes and Keil and Delitzsch read the day of vengeance as repayment of Edom's hostility to Zion, with Keil and Delitzsch taking the unquenchable fire as the end of all things."
+   },
+   {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Calvin reads the severity as God defending his people, and the endless fire as the cutting off of hope of pardon for the Edomites."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read a spectacle of vengeance and a fixed time for the church's deliverance."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke follows the Syriac for the year of recompense to the defender of Zion and prefers the rhinoceros for the beast."
    }
   ],
   "debates": [
-   "What animal is named in the seventh verse: Gill offers the rhinoceros or the buffalo and denies there is any such creature as the unicorn, Clarke reports wild goats and prefers the rhinoceros, Ellicott prefers the aurochs and lists the buffalo, an antelope and a species of wild ox proposed from Assyrian inscriptions, and Wesley leaves it at a beast of great strength.",
-   "Who is recompensed in the eighth verse: Clarke re-derives the noun and renders it the year of recompense to the defender of the cause of Zion, reporting an old version that has simply the Judge of Zion."
+   {
+    "question": "What do the unquenchable fire and unending smoke signify?",
+    "sides": [
+     {
+      "position": "The complete and lasting ruin of the land of Edom",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A figure that points to the end of all things",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry takes the burning country three ways at once and marks his own uncertainty about the third, saying the earth will, for aught he knows, be turned into a hell to those who set their affections on earthly things.",
-   "Calvin defends the hyperbole, saying the Lord is compelled to speak so because plain words would make no impression, and that the prophets treated of things generally thought incredible, so that many supposed they spoke at random.",
-   "Calvin notices what the passage does not say, that the unquenched fire cuts off all hope of pardon and the contrast must be supplied by the reader, since some mitigation is always held out to the people of God."
+   {
+    "voice": "Albert Barnes",
+    "note": "Cites the travellers' reports of deserted towns south-east of the Dead Sea as confirmation."
+   }
   ],
   "themes": [
-   "Every rank brought down together",
-   "A quarrel at last brought to judgment",
-   "A land left burning"
+   "wild oxen to the slaughter",
+   "day of vengeance",
+   "controversy of Zion",
+   "pitch and brimstone"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -229,7 +286,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -247,61 +304,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "11": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "11-15",
   "pericope_label": "But the cormorant and the bittern shall possess it; the owl also and the raven shall dwell in it: and he shall stretch out upon it the line of confusion, and the stones of emptiness. They shall call the nobles thereof to the kingdom, but none shall be there ... The wild beasts of the desert shall also meet with the wild beasts of the island, and the satyr shall cry to his fellow",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the creatures as the desolation of Edom and the electoral monarchy collapsing; JFB and Barnes say the night-spectre is superstition, not asserted."
+   },
+   {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin reads the desert as just reward of ambition and cruelty, the empty cord applying to Edom, not to Judah."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Poole and Henry read the creatures as the possessors of an emptied land, Henry drawing lessons on desolation and sin."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke identifies the Hebrew names of the creatures and quotes Shaw on the ostrich."
    }
   ],
   "debates": [
-   "What the creatures are: Clarke names every one and gives derivations, Ellicott reports the naturalists on the first four and takes the later names into mythical zoology, identifying the screech owl with the night-demon of Jewish legend, while Calvin says twice that the commentators are not agreed and that it would serve no purpose to be uneasy about the exact meanings.",
-   "Whether the twelfth verse can be construed at all: Clarke says one word attached to it makes it inexplicable, that he knows of no tolerable explanation yet given, and moves the word to the previous verse with a letter or two supplied."
+   {
+    "question": "How should the \"satyr\" and the night-creature be read?",
+    "sides": [
+     {
+      "position": "As the haunting of waste places by demon-brutes",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "As superstition the text does not assert, but a place that superstition would people",
+      "holders": [
+       "JFB",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reports that some give the measuring line an opposite sense and apply it to the Jews, prefers to keep it with the Edomites, and supports himself from a later prophet whose passage he calls an approbation of this prophecy.",
-   "Ellicott observes that the kingship of Edom seems to have been elective and that no chief in the recorded list is the son of his predecessor, so that the prophecy leaves neither electors nor anyone to elect.",
-   "Calvin says palaces built so that the memory of their builders might be handed down become, when men are banished and beasts move in, monuments of foolish ambition instead of trophies of a name."
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws lessons about solitary creatures and about what sin does to a fruitful land."
+   }
   ],
   "themes": [
-   "A land given over to wild creatures",
-   "A plumb-line used for pulling down",
-   "Nobles with nothing left to rule"
+   "wild creatures possess the land",
+   "the line of confusion",
+   "nobles without a kingdom",
+   "the night-creature"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -309,7 +383,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -327,66 +401,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "16": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "16-17",
   "pericope_label": "Seek ye out of the book of the LORD, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them. And he hath cast the lot for them, and his hand hath divided it unto them by line: they shall possess it for ever, from generation to generation shall they dwell therein",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, JFB and Ellicott read the book of the LORD as Isaiah's own writings against which to test the fulfilment; Ellicott weighs the evidence of travellers."
+   },
+   {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin takes the book of the LORD as the Law, to which the prophet brings the people back."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Poole and Henry read the exact accomplishment and the call to search the book of the prophets."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke follows manuscripts and the Septuagint for \"the mouth of Jehovah.\""
    }
   ],
   "debates": [
-   "What the book of the Lord is: Gill lays out four answers, the book of the law, the book of Genesis, the book of God&rsquo;s decrees and this prophecy itself, and chooses the last, with Keil and Delitzsch agreeing; Calvin calls the decree reading ingenious but not sufficiently natural and settles instead on the Law; Ellicott leaves the choice open between this section and the whole collection."
+   {
+    "question": "What is \"the book of the LORD\"?",
+    "sides": [
+     {
+      "position": "Isaiah's own prophecies, or this section",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Law, which the prophets drew on",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The growing collection of the prophets and other Scripture",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott cautions that the decay of the country was very gradual, the ruins of its chief cities being of Roman origin and indicating a period of culture and prosperity reaching far into the history of the Empire.",
-   "Gill draws a corollary from the title, that the book being called the book of the Lord shows it was written by divine inspiration.",
-   "Clarke lists manuscript variants and ends by admitting that to see their importance the Hebrew must be consulted.",
-   "Calvin infers that no one may promise himself a permanent abode except by lot and on condition of leaving it when God calls, and then turns it to comfort, that if God keeps wild beasts in their allotted possession he will much more preserve men."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Cautions that the decay of Edom was gradual and that the ruins of Petra are Roman in origin."
+   }
   ],
   "themes": [
-   "A prophecy left to be checked",
-   "Creatures gathered by instinct",
-   "A ruin held by lot"
+   "the book of the LORD",
+   "not one shall fail",
+   "none without her mate",
+   "the lot cast for them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -404,8 +502,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }
