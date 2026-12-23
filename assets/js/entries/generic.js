@@ -27,6 +27,14 @@ if (dgOnes.length) {
   }).catch(function () { dgOnes.forEach(function (el) { el.remove(); }); });
 }
 
+// The cross-reference explorer (/biblepedia/crossrefs/<book>/) draws into its mount; the written-out links below it
+// stay for print and for a reader without the script.
+var xrMount = document.querySelector('.xr[data-book]');
+if (xrMount) {
+  import('../crossref-explorer.js').then(function (m) { m.mountExplorer(xrMount); })
+    .catch(function () { xrMount.innerHTML = '<p class="xr-status">The drawing could not load. The strongest links are written out below.</p>'; });
+}
+
 // A Question page (/biblepedia/q/<slug>/) shows what a linked Biblepedia page is while the pointer rests on it.
 var qMain = document.querySelector('main[data-question]');
 if (qMain && document.getElementById('bp-peek-data')) {

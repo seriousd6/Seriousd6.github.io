@@ -1754,7 +1754,10 @@ function _loadReaderXrefs(parsed, container) {
     var bodyHtml = _buildXrefHtml(xdata, parsed);
     if (!bodyHtml) bodyHtml = '<p class="reader-xref-empty">No cross-references for this passage.</p>';
 
-    container.innerHTML = noteHtml + chipsHtml + '<div class="reader-xref-body">' + bodyHtml + '</div>';
+    // The cross-reference explorer draws this chapter's links (B - Visuals, /biblepedia/crossrefs/<book>/).
+    var drawnHtml = '<p class="reader-xref-drawn"><a href="' + escHtml(_resolve('../../biblepedia/crossrefs/' + parsed.bookId + '/') +
+      '?ch=' + parsed.ch + (parsed.v && !parsed.wholeChapter && (!parsed.endV || parsed.endV === parsed.v) ? '&v=' + parsed.v : '')) + '">See these links drawn →</a></p>';
+    container.innerHTML = noteHtml + chipsHtml + '<div class="reader-xref-body">' + bodyHtml + '</div>' + drawnHtml;
     wireRefLinks(container);
 
     // Wire chip clicks to reload refs for the selected passage

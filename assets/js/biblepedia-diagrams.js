@@ -1954,10 +1954,17 @@ function _cardsHtml(d, slug) {
 
 // A book's zoom and poster lead to the book's infographic (/biblepedia/books/<book>/), except on that page itself.
 function _bookPageLink(d) {
-  if (!d.book || !(d.kind === 'poster' || /^zoom-/.test(d.id))) return '';
-  if (typeof location !== 'undefined' && /\/biblepedia\/books\//.test(location.pathname)) return '';
+  var path = typeof location !== 'undefined' ? location.pathname : '';
+  // the cross-reference drawings lead to the explorer (/biblepedia/crossrefs/), except on its own pages
+  var xr = '';
+  if (!/\/biblepedia\/crossrefs\//.test(path)) {
+    if (d.id === 'cross-reference-arcs') xr = '<a class="bp-dg-bookpage" href="' + _e(BIBLEPEDIA_URL + 'crossrefs/') + '">Explore every cross-reference, down to the verse</a> · ';
+    if (d.kind === 'poster' && d.book) xr = '<a class="bp-dg-bookpage" href="' + _e(BIBLEPEDIA_URL + 'crossrefs/' + String(d.book).toLowerCase().replace(/[^a-z0-9]/g, '') + '/') + '">' + _e(d.book) + '\u2019s cross-references, drawn</a> · ';
+  }
+  if (!d.book || !(d.kind === 'poster' || /^zoom-/.test(d.id))) return xr;
+  if (/\/biblepedia\/books\//.test(path)) return xr;
   var id = String(d.book).toLowerCase().replace(/[^a-z0-9]/g, '');
-  return '<a class="bp-dg-bookpage" href="' + _e(BIBLEPEDIA_URL + 'books/' + id + '/') + '">' + _e(d.book) + ' on one page (infographic)</a> · ';
+  return '<a class="bp-dg-bookpage" href="' + _e(BIBLEPEDIA_URL + 'books/' + id + '/') + '">' + _e(d.book) + ' on one page (infographic)</a> · ' + xr;
 }
 
 function _figureHtml(d, open, slug) {

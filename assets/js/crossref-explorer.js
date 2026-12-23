@@ -1,0 +1,519 @@
+// crossref-explorer.js — the cross-reference explorer on /biblepedia/crossrefs/<book>/.
+//
+// INTENT: one book's cross-references drawn as lines from the book (top) to the rest of the Bible (bottom). A reader
+//   zooms book → chapter → verse along the top, narrows the bottom to one book (two-book view) and then to one of its
+//   chapters, sets how strong a link must be (readers' votes), and taps a line to read both verses side by side.
+// Speed (David 2026-12-23, "it is quite laggy"): the lines are drawn on a canvas, once a view, in a few batched
+//   strokes; the hover highlight is a second, small canvas. Finding the line under the pointer is arithmetic, not
+//   hit-testing: every line runs top to bottom with y linear in t, so its x at the pointer's height is
+//   x1 + (x2 - x1) * s(t), s = t²(3 - 2t). No SVG with thousands of paths, no per-line DOM.
+// CHANGE? The page: src/pages/biblepedia/crossrefs/[book]/index.astro (it holds the axis JSON in #xr-axis and the
+//   written-out strongest links for print and no-script). Data: data/crossrefs/<book>.json via loadCrossRefs.
+//   Look: assets/css/crossrefs.css (the shelf colours --sh-* are read from .xr at draw time).
+// VERIFY: /biblepedia/crossrefs/isaiah/?ch=53&v=5 — Isaiah 53 along the top, verse 5's links bright, 1 Peter 2:24 among
+//   them in the list with both verses written out; tap a line and the card shows both verses; the strength slider
+//   changes the count in the status line; ?with=romans draws Romans by chapter along the bottom.
+import { loadCrossRefs, loadBook } from './core.js';
+import { wireRefLinks } from './wire.js';
+
+var STEPS = [0, 1, 2, 3, 5, 8, 12, 20, 30, 50, 80, 120, 200, 400];
+var AUTO_MAX = 900;           // the default strength is the lowest that draws at most this many lines
+var LIST_MAX = 15, AUTO_BOOKS = 6;
+var REF = /^(.+?) (\d+):(\d+)(?:-(\d+))?$/;
+var KINDS = ['law', 'history', 'wisdom', 'major', 'minor', 'gospel', 'paul', 'general', 'prophecy'];
+
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+var NF = new Intl.NumberFormat('en');
+function num(n) { return NF.format(n); }
+
+export function mountExplorer(root) {
+  var axisEl = document.getElementById('xr-axis');
+  if (!root || !axisEl) return;
+  var AX = JSON.parse(axisEl.textContent);
+  var byName = {}, byId = {}, TOTAL = 0;
+  AX.forEach(function (b, i) {
+    byName[b.n] = i; byId[b.id] = i;
+    b.at = TOTAL; b.cs = [0];
+    b.ch.forEach(function (n) { b.cs.push(b.cs[b.cs.length - 1] + n); });
+    b.v = b.cs[b.cs.length - 1];
+    TOTAL += b.v;
+  });
+
+  var q = new URLSearchParams(location.search);
+  var A = byId[root.getAttribute('data-book')];
+  var S = {
+    ch: +q.get('ch') || (AX[A].ch.length === 1 ? 1 : 0),
+    v: +q.get('v') || 0,
+    b: q.get('with') && byId[q.get('with')] !== undefined ? byId[q.get('with')] : -1,
+    bch: +q.get('bch') || 0,
+    step: -1                    // -1: automatic
+  };
+  if (q.get('min') && STEPS.indexOf(+q.get('min')) >= 0) S.step = STEPS.indexOf(+q.get('min'));
+  if (!S.ch) S.v = 0;
+  if (S.b < 0) S.bch = 0;
+
+  // ── Markup ──
+  var bookOpts = AX.map(function (b, i) { return '<option value="' + i + '">' + esc(b.n) + '</option>'; }).join('');
+  root.innerHTML =
+    '<div class="xr-controls">' +
+      '<label>From <select class="xr-a">' + bookOpts + '</select></label>' +
+      '<label><span class="xr-sr">Chapter</span><select class="xr-ch"></select></label>' +
+      '<label><span class="xr-sr">Verse</span><select class="xr-v"></select></label>' +
+      '<label>to <select class="xr-b"><option value="-1">the whole Bible</option>' + bookOpts + '</select></label>' +
+      '<label class="xr-bch-wrap"><span class="xr-sr">Its chapter</span><select class="xr-bch"></select></label>' +
+      '<button type="button" class="xr-swap">Swap the two</button>' +
+      '<label class="xr-strength">Strength <input type="range" class="xr-step" min="0" max="' + (STEPS.length - 1) + '" step="1"></label>' +
+    '</div>' +
+    '<nav class="xr-crumbs" aria-label="Where you are"></nav>' +
+    '<p class="xr-status" aria-live="polite"></p>' +
+    '<div class="xr-stage"><canvas class="xr-base" role="img"></canvas><canvas class="xr-over" aria-hidden="true"></canvas>' +
+      '<div class="xr-card" hidden></div><div class="xr-tip" hidden></div></div>' +
+    '<p class="xr-help">Tap a chapter along the top to zoom in, then a verse to see its links. Tap a book along the bottom to see only the links to it. Tap a line to read both verses.</p>' +
+    '<div class="xr-list"></div>';
+  var $ = function (s) { return root.querySelector(s); };
+  var selA = $('.xr-a'), selCh = $('.xr-ch'), selV = $('.xr-v'), selB = $('.xr-b'), selBch = $('.xr-bch'), swap = $('.xr-swap'),
+    range = $('.xr-step'), crumbs = $('.xr-crumbs'), status = $('.xr-status'), stage = $('.xr-stage'),
+    cBase = $('.xr-base'), cOver = $('.xr-over'), card = $('.xr-card'), tip = $('.xr-tip'), listEl = $('.xr-list');
+  selA.value = String(A);
+
+  // ── Data ──
+  var parsed = {};            // book index → its links, [{ac, av, bi, bc, bv, bv2, votes}]
+  function linksOf(bi) {
+    if (parsed[bi]) return Promise.resolve(parsed[bi]);
+    return loadCrossRefs(AX[bi].id).then(function (data) {
+      var out = [];
+      Object.keys(data || {}).forEach(function (ch) {
+        Object.keys(data[ch]).forEach(function (v) {
+          data[ch][v].forEach(function (x) {
+            var m = REF.exec(x[0]);
+            if (!m) return;
+            var ti = byName[m[1]];
+            if (ti === undefined) return;
+            out.push({ ac: +ch, av: +v, bi: ti, bc: +m[2], bv: +m[3], bv2: +(m[4] || m[3]), votes: +x[1] || 0 });
+          });
+        });
+      });
+      parsed[bi] = out;
+      return out;
+    });
+  }
+  var pairCache = {};         // the two-book view: links both ways, A's side on top
+  function linksFor() {
+    if (S.b < 0) return linksOf(A);
+    if (pairCache[S.b]) return Promise.resolve(pairCache[S.b]);
+    return Promise.all([linksOf(A), linksOf(S.b)]).then(function (r) {
+      var seen = {}, out = [];
+      var add = function (l) {
+        var k = l.ac + ':' + l.av + '|' + l.bc + ':' + l.bv;
+        if (seen[k]) { if (l.votes > seen[k].votes) seen[k].votes = l.votes; return; }
+        seen[k] = l; out.push(l);
+      };
+      r[0].forEach(function (l) { if (l.bi === S.b) add(l); });
+      r[1].forEach(function (l) { if (l.bi === A) add({ ac: l.bc, av: l.bv, bi: S.b, bc: l.ac, bv: l.av, bv2: l.av, votes: l.votes }); });
+      pairCache[S.b] = out;
+      return out;
+    });
+  }
+
+  var texts = {}, textWait = {};
+  function loadText(bi) {
+    if (texts[bi]) return Promise.resolve(texts[bi]);
+    if (!textWait[bi]) textWait[bi] = loadBook('BSB', AX[bi].id).then(function (c) { texts[bi] = c || {}; return texts[bi]; })
+      .catch(function () { texts[bi] = {}; return texts[bi]; });
+    return textWait[bi];
+  }
+  function textOf(bi, ch, v, v2) {
+    var c = texts[bi] && texts[bi][ch];
+    if (!c) return null;
+    var out = [];
+    for (var i = v; i <= Math.min(v2 || v, v + 2); i++) if (c[i]) out.push(String(c[i]).replace(/<[^>]+>/g, ''));
+    return out.length ? out.join(' ') + ((v2 || v) > v + 2 ? ' …' : '') : null;
+  }
+  function refOf(bi, ch, v, v2) { return AX[bi].n + ' ' + ch + ':' + v + (v2 && v2 !== v ? '-' + v2 : ''); }
+
+  // ── View ──
+  var all = [], view = [], drawn = [], hi = [], X1, X2, HX1, HX2, maxVotes = 1;
+  var W = 0, H = 0, dpr = 1, PAD = 10, TY0 = 26, TY1 = 42, YT = 44, YB = 0, BY0 = 0, BY1 = 0;
+  var colors = {};
+
+  function readColors() {
+    var cs = getComputedStyle(root);
+    KINDS.forEach(function (k) { colors[k] = cs.getPropertyValue('--sh-' + k).trim() || '#777'; });
+    colors.text = cs.getPropertyValue('--color-text').trim() || '#222';
+    colors.muted = cs.getPropertyValue('--color-muted').trim() || '#777';
+    colors.band = cs.getPropertyValue('--xr-band').trim() || '#ddd';
+    colors.band2 = cs.getPropertyValue('--xr-band2').trim() || '#ccc';
+    colors.hi = cs.getPropertyValue('--xr-hi').trim() || '#b7791f';
+    colors.font = getComputedStyle(document.body).fontFamily || 'sans-serif';
+  }
+
+  function filterView() {
+    view = all.filter(function (l) { return (!S.ch || l.ac === S.ch) && (!S.bch || l.bc === S.bch); });
+    var auto = 0;
+    if (S.step < 0) {
+      var sorted = view.map(function (l) { return l.votes; }).sort(function (a, b) { return b - a; });
+      for (auto = 0; auto < STEPS.length - 1; auto++) {
+        // the count with at least STEPS[auto] votes
+        var lo = 0, hiI = sorted.length;
+        while (lo < hiI) { var mid = (lo + hiI) >> 1; if (sorted[mid] >= STEPS[auto]) lo = mid + 1; else hiI = mid; }
+        if (lo <= AUTO_MAX) break;
+      }
+    }
+    var step = S.step < 0 ? auto : S.step, min = STEPS[step];
+    range.value = String(step);
+    drawn = view.filter(function (l) { return l.votes >= min; }).sort(function (a, b) { return a.votes - b.votes; });
+    hi = S.v ? view.filter(function (l) { return l.av === S.v; }).sort(function (a, b) { return a.votes - b.votes; }) : [];
+    maxVotes = 1;
+    drawn.forEach(function (l) { if (l.votes > maxVotes) maxVotes = l.votes; });
+    hi.forEach(function (l) { if (l.votes > maxVotes) maxVotes = l.votes; });
+    return min;
+  }
+
+  function xTop(l) {
+    var b = AX[A];
+    if (S.ch) return PAD + (l.av - 0.5) / b.ch[S.ch - 1] * (W - 2 * PAD);
+    return PAD + (b.cs[l.ac - 1] + l.av - 0.5) / b.v * (W - 2 * PAD);
+  }
+  function xBot(l) {
+    var b = AX[l.bi];
+    if (S.b < 0) return PAD + (b.at + b.cs[l.bc - 1] + l.bv - 0.5) / TOTAL * (W - 2 * PAD);
+    return PAD + (b.cs[l.bc - 1] + l.bv - 0.5) / b.v * (W - 2 * PAD);
+  }
+  function units(top) {      // [{x0, x1, label, n}] along the top or bottom band
+    var span = W - 2 * PAD, out = [];
+    if (top) {
+      var b = AX[A];
+      if (S.ch) { var n = b.ch[S.ch - 1]; for (var v = 1; v <= n; v++) out.push({ x0: PAD + (v - 1) / n * span, x1: PAD + v / n * span, label: String(v), n: v }); }
+      else b.ch.forEach(function (c, i) { out.push({ x0: PAD + b.cs[i] / b.v * span, x1: PAD + b.cs[i + 1] / b.v * span, label: String(i + 1), n: i + 1 }); });
+    } else if (S.b < 0) {
+      AX.forEach(function (b, i) { out.push({ x0: PAD + b.at / TOTAL * span, x1: PAD + (b.at + b.v) / TOTAL * span, label: b.s, n: i, k: b.k }); });
+    } else {
+      var bb = AX[S.b];
+      bb.ch.forEach(function (c, i) { out.push({ x0: PAD + bb.cs[i] / bb.v * span, x1: PAD + bb.cs[i + 1] / bb.v * span, label: String(i + 1), n: i + 1 }); });
+    }
+    return out;
+  }
+
+  function size() {
+    W = stage.clientWidth; H = stage.clientHeight; dpr = window.devicePixelRatio || 1;
+    YB = H - 46; BY0 = H - 44; BY1 = H - 30;
+    [cBase, cOver].forEach(function (c) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); c.style.width = W + 'px'; c.style.height = H + 'px'; });
+  }
+  function curve(ctx, a, b) {
+    var y1 = YT + (YB - YT) / 3, y2 = YT + 2 * (YB - YT) / 3;
+    ctx.moveTo(a, YT); ctx.bezierCurveTo(a, y1, b, y2, b, YB);
+  }
+  function alphaOf(v) { return 0.12 + 0.6 * Math.log(1 + v) / Math.log(1 + maxVotes); }
+  function kindOf(l) { return AX[l.bi].k; }
+
+  function draw() {
+    if (!W) return;
+    var ctx = cBase.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    // lines, batched by colour and five strengths
+    X1 = new Float32Array(drawn.length); X2 = new Float32Array(drawn.length);
+    var batches = {}, fade = S.v ? 0.3 : 1;
+    drawn.forEach(function (l, i) {
+      X1[i] = xTop(l); X2[i] = xBot(l);
+      var key = kindOf(l) + '|' + Math.min(4, Math.floor(alphaOf(l.votes) / 0.73 * 5));
+      (batches[key] || (batches[key] = [])).push(i);
+    });
+    ctx.lineWidth = 1;
+    Object.keys(batches).forEach(function (key) {
+      var p = key.split('|');
+      ctx.strokeStyle = colors[p[0]] || colors.muted;
+      ctx.globalAlpha = (0.12 + (+p[1] + 0.5) / 5 * 0.6) * fade;
+      ctx.beginPath();
+      batches[key].forEach(function (i) { curve(ctx, X1[i], X2[i]); });
+      ctx.stroke();
+    });
+    // the chosen verse's links, bright
+    HX1 = new Float32Array(hi.length); HX2 = new Float32Array(hi.length);
+    if (hi.length) {
+      ctx.strokeStyle = colors.hi;
+      hi.forEach(function (l, i) {
+        HX1[i] = xTop(l); HX2[i] = xBot(l);
+        ctx.globalAlpha = 0.35 + 0.65 * Math.log(1 + l.votes) / Math.log(1 + maxVotes);
+        ctx.lineWidth = 1 + 1.6 * Math.log(1 + l.votes) / Math.log(1 + maxVotes);
+        ctx.beginPath(); curve(ctx, HX1[i], HX2[i]); ctx.stroke();
+      });
+      ctx.lineWidth = 1;
+    }
+    ctx.globalAlpha = 1;
+    drawBand(ctx, true); drawBand(ctx, false);
+    cBase.setAttribute('aria-label', status.textContent + ' The lists below give the links in words.');
+    clearOver();
+  }
+  function drawBand(ctx, top) {
+    var us = units(top), y0 = top ? TY0 : BY0, y1 = top ? TY1 : BY1;
+    ctx.font = '11px ' + colors.font; ctx.textAlign = 'center'; ctx.textBaseline = top ? 'alphabetic' : 'top';
+    var avg = (W - 2 * PAD) / us.length, every = avg < 7 ? 10 : avg < 16 ? 5 : avg < 22 ? 2 : 1;   // numbered units: label every n-th
+    us.forEach(function (u, i) {
+      ctx.fillStyle = u.k ? colors[u.k] : (i % 2 ? colors.band2 : colors.band);
+      if ((top && S.ch && u.n === S.v) || (!top && S.b >= 0 && u.n === S.bch)) ctx.fillStyle = colors.hi;
+      ctx.fillRect(u.x0, y0, Math.max(0.6, u.x1 - u.x0 - (u.x1 - u.x0 > 3 ? 0.5 : 0)), y1 - y0);
+      var w = u.x1 - u.x0;
+      ctx.fillStyle = colors.muted;
+      if (u.k) { if (ctx.measureText(u.label).width + 4 <= w) ctx.fillText(u.label, (u.x0 + u.x1) / 2, y1 + 4); }
+      else if (u.n === 1 || u.n % every === 0) ctx.fillText(u.label, (u.x0 + u.x1) / 2, top ? y0 - 4 : y1 + 4);
+    });
+    if (!top && S.b < 0) {
+      var nt = AX[byId.matthew].at / TOTAL * (W - 2 * PAD) + PAD;
+      ctx.fillStyle = colors.muted; ctx.font = '600 11px ' + colors.font;
+      ctx.fillText('Old Testament', (PAD + nt) / 2, y1 + 17); ctx.fillText('New Testament', (nt + W - PAD) / 2, y1 + 17);
+    }
+  }
+  function clearOver() { var c = cOver.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); }
+
+  // ── Finding what is under the pointer ──
+  function lineAt(px, py) {
+    if (py < YT || py > YB) return null;
+    var t = (py - YT) / (YB - YT), s = t * t * (3 - 2 * t), best = null, bd = 7;
+    var scan = function (list, x1, x2) {
+      for (var i = list.length - 1; i >= 0; i--) {
+        var d = Math.abs(x1[i] + (x2[i] - x1[i]) * s - px);
+        if (d < bd) { bd = d; best = { l: list[i], x1: x1[i], x2: x2[i] }; }
+      }
+    };
+    if (hi.length) scan(hi, HX1, HX2);
+    if (!best) scan(drawn, X1, X2);
+    return best;
+  }
+  function unitAt(px, py) {
+    var top = py >= TY0 - 14 && py <= TY1 + 2, bot = py >= BY0 - 2 && py <= BY1 + 14;
+    if (!top && !bot) return null;
+    var us = units(top);
+    for (var i = 0; i < us.length; i++) if (px >= us[i].x0 && px < us[i].x1) return { top: top, u: us[i] };
+    return null;
+  }
+  function pos(e) { var r = cOver.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+
+  var pend = null;
+  cOver.addEventListener('pointermove', function (e) {
+    var p = pos(e);
+    if (pend) return;
+    pend = requestAnimationFrame(function () { pend = null; hover(p[0], p[1]); });
+  });
+  cOver.addEventListener('pointerleave', function () { clearOver(); tip.hidden = true; cOver.style.cursor = ''; });
+  cOver.addEventListener('click', function (e) {
+    var p = pos(e), u = unitAt(p[0], p[1]);
+    if (u) { pickUnit(u); return; }
+    var hit = lineAt(p[0], p[1]);
+    if (hit) showCard(hit.l, p[0], p[1]);
+    else card.hidden = true;
+  });
+  function hover(px, py) {
+    var c = cOver.getContext('2d');
+    c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+    var u = unitAt(px, py);
+    if (u) {
+      cOver.style.cursor = 'pointer';
+      c.fillStyle = colors.hi; c.globalAlpha = 0.5;
+      c.fillRect(u.u.x0, u.top ? TY0 : BY0, Math.max(2, u.u.x1 - u.u.x0), (u.top ? TY1 - TY0 : BY1 - BY0));
+      c.globalAlpha = 1;
+      tipAt(px, py, unitLabel(u));
+      return;
+    }
+    var hit = lineAt(px, py);
+    if (!hit) { cOver.style.cursor = ''; tip.hidden = true; return; }
+    cOver.style.cursor = 'pointer';
+    c.strokeStyle = colors.hi; c.lineWidth = 3; c.beginPath(); curve(c, hit.x1, hit.x2); c.stroke();
+    var l = hit.l;
+    tipAt(px, py, refOf(A, l.ac, l.av) + ' and ' + refOf(l.bi, l.bc, l.bv, l.bv2) + ' · ' + num(l.votes) + ' votes. Tap to read both.');
+  }
+  function unitLabel(u) {
+    if (u.top) return S.ch ? refOf(A, S.ch, u.u.n) + ': tap to see its links' : AX[A].n + ' ' + u.u.n + ': tap to zoom in';
+    if (S.b < 0) return AX[u.u.n].n + ': tap to see only the links to it';
+    return AX[S.b].n + ' ' + u.u.n + ': tap to see only the links to it';
+  }
+  function tipAt(px, py, text) {
+    tip.textContent = text; tip.hidden = false;
+    var w = tip.offsetWidth;
+    tip.style.left = Math.max(4, Math.min(W - w - 4, px - w / 2)) + 'px';
+    tip.style.top = (py > H / 2 ? py - tip.offsetHeight - 12 : py + 16) + 'px';
+  }
+  function pickUnit(u) {
+    card.hidden = true;
+    if (u.top) { if (!S.ch) { S.ch = u.u.n; S.v = 0; } else S.v = S.v === u.u.n ? 0 : u.u.n; }
+    else if (S.b < 0) { S.b = u.u.n; S.bch = 0; }
+    else S.bch = S.bch === u.u.n ? 0 : u.u.n;
+    S.step = -1;
+    update();
+  }
+
+  // ── The card: both verses of a line ──
+  function showCard(l, px, py) {
+    var ra = refOf(A, l.ac, l.av), rb = refOf(l.bi, l.bc, l.bv, l.bv2);
+    var fill = function () {
+      var ta = textOf(A, l.ac, l.av), tb = textOf(l.bi, l.bc, l.bv, l.bv2);
+      card.innerHTML = '<button type="button" class="xr-card-x" aria-label="Close">×</button>' +
+        '<p class="xr-card-v"><a class="ref" data-ref="' + esc(ra) + '">' + esc(ra) + '</a> ' + (ta ? esc(ta) : '<span class="xr-wait">…</span>') + '</p>' +
+        '<p class="xr-card-v"><a class="ref" data-ref="' + esc(rb) + '">' + esc(rb) + '</a> ' + (tb ? esc(tb) : '<span class="xr-wait">…</span>') + '</p>' +
+        '<p class="xr-card-foot">' + num(l.votes) + ' readers\u2019 votes · <a href="/read/?ref=' + encodeURIComponent(ra + '; ' + rb) + '">Read both in the reader</a>' +
+        (l.bi !== A ? ' · <a href="/biblepedia/crossrefs/' + AX[l.bi].id + '/?ch=' + l.bc + '&amp;v=' + l.bv + '">Its links</a>' : '') + '</p>';
+      wireRefLinks(card);
+      card.querySelector('.xr-card-x').addEventListener('click', function () { card.hidden = true; });
+    };
+    fill();
+    card.hidden = false;
+    var w = card.offsetWidth;
+    card.style.left = Math.max(4, Math.min(W - w - 4, px - w / 2)) + 'px';
+    card.style.top = Math.max(4, Math.min(H - card.offsetHeight - 4, py > H / 2 ? py - card.offsetHeight - 14 : py + 14)) + 'px';
+    tip.hidden = true;
+    Promise.all([loadText(A), loadText(l.bi)]).then(function () { if (!card.hidden) { fill(); } });
+  }
+
+  // ── Words: the list under the drawing ──
+  function renderList() {
+    var rows = [], head = '';
+    if (S.v) {
+      var vt = textOf(A, S.ch, S.v);
+      head = '<h3>' + esc(refOf(A, S.ch, S.v)) + '</h3><p class="xr-verse">' + (vt ? esc(vt) : '<span class="xr-t" data-t="' + A + '|' + S.ch + '|' + S.v + '|' + S.v + '"></span>') + '</p>' +
+        '<h3>Its ' + num(hi.length) + ' link' + (hi.length === 1 ? '' : 's') + (S.b >= 0 ? ' with ' + esc(AX[S.b].n) : '') + ', strongest first</h3>';
+      rows = hi.slice().reverse();
+    } else {
+      rows = drawn.slice(-LIST_MAX).reverse();
+      head = '<h3>The strongest links in this view</h3>';
+    }
+    if (!rows.length) { listEl.innerHTML = head + '<p class="xr-none">No links here at this strength. Move the strength slider to the left.</p>'; return; }
+    var more = S.v && rows.length > 60;
+    if (more) rows = rows.slice(0, 60);
+    listEl.innerHTML = head + '<ol class="xr-rows' + (S.v ? ' is-one' : '') + '">' + rows.map(function (l) {
+      var ra = refOf(A, l.ac, l.av), rb = refOf(l.bi, l.bc, l.bv, l.bv2);
+      var side = function (bi, ch, v, v2, r) {
+        return '<div class="xr-side"><a class="ref" data-ref="' + esc(r) + '">' + esc(r) + '</a> <span class="xr-t" data-t="' + bi + '|' + ch + '|' + v + '|' + v2 + '"></span></div>';
+      };
+      return '<li>' + (S.v ? '' : side(A, l.ac, l.av, l.av, ra)) + side(l.bi, l.bc, l.bv, l.bv2, rb) +
+        '<span class="xr-votes">' + num(l.votes) + ' votes</span></li>';
+    }).join('') + '</ol>' + (more ? '<p class="xr-none">The 60 strongest are listed; the drawing shows them all.</p>' : '');
+    wireRefLinks(listEl);
+    fillTexts();
+  }
+  // The verses' text: what is already loaded goes in at once; the first few other books load together, once a list;
+  // the rest wait for a "Show the verse" tap, so a list never pulls in dozens of books.
+  var listGen = 0;
+  function fillFromCache() {
+    var missing = [];
+    listEl.querySelectorAll('.xr-t:not(.is-on)').forEach(function (s) {
+      var p = s.getAttribute('data-t').split('|').map(Number), t = textOf(p[0], p[1], p[2], p[3]);
+      if (t) { s.textContent = t; s.classList.add('is-on'); }
+      else if (missing.indexOf(p[0]) < 0) missing.push(p[0]);
+    });
+    return missing;
+  }
+  function offerButtons(missing) {
+    missing.forEach(function (bi) {
+      listEl.querySelectorAll('.xr-t[data-t^="' + bi + '|"]:not(.is-on):empty').forEach(function (s) {
+        s.innerHTML = '<button type="button" class="xr-show">Show the verse</button>';
+        s.firstChild.addEventListener('click', function () {
+          s.firstChild.disabled = true;
+          loadText(bi).then(function () { listEl.querySelectorAll('.xr-t[data-t^="' + bi + '|"]:not(.is-on)').forEach(function (x) { x.textContent = ''; }); offerButtons(fillFromCache()); });
+        });
+      });
+    });
+  }
+  function fillTexts() {
+    var my = ++listGen, missing = fillFromCache();
+    if (!missing.length) return;
+    var first = missing.filter(function (bi) { return bi === A || bi === S.b; }).concat(missing.filter(function (bi) { return bi !== A && bi !== S.b; }));
+    var auto = first.slice(0, AUTO_BOOKS);
+    offerButtons(first.slice(AUTO_BOOKS));
+    Promise.all(auto.map(loadText)).then(function () {
+      if (my !== listGen) return;
+      offerButtons(fillFromCache());
+    });
+  }
+
+  // ── Controls, crumbs, the address ──
+  function chOpts(sel, bi, label, val) {
+    var o = '<option value="0">' + label + '</option>';
+    for (var i = 1; i <= AX[bi].ch.length; i++) o += '<option value="' + i + '">Chapter ' + i + '</option>';
+    sel.innerHTML = o; sel.value = String(val);
+  }
+  function syncControls(min) {
+    chOpts(selCh, A, 'Whole book', S.ch);
+    selCh.parentNode.hidden = AX[A].ch.length === 1;
+    if (S.ch) {
+      var n = AX[A].ch[S.ch - 1], o = '<option value="0">Whole chapter</option>';
+      for (var v = 1; v <= n; v++) o += '<option value="' + v + '">Verse ' + v + '</option>';
+      selV.innerHTML = o; selV.value = String(S.v);
+    }
+    selV.parentNode.hidden = !S.ch;
+    selB.value = String(S.b);
+    if (S.b >= 0) chOpts(selBch, S.b, 'All its chapters', S.bch);
+    selBch.parentNode.hidden = S.b < 0 || AX[S.b].ch.length === 1;
+    swap.hidden = S.b < 0;
+    var c = ['<a href="/biblepedia/crossrefs/">Whole Bible</a>'], one = AX[A].ch.length === 1;
+    if (one) c.push(S.v ? '<button type="button" data-go="ch">' + esc(AX[A].n) + '</button>' : '<b>' + esc(AX[A].n) + '</b>');
+    else c.push(S.ch ? '<button type="button" data-go="book">' + esc(AX[A].n) + '</button>' : '<b>' + esc(AX[A].n) + '</b>');
+    if (S.ch && !one) c.push(S.v ? '<button type="button" data-go="ch">' + esc(AX[A].n + ' ' + S.ch) + '</button>' : '<b>' + esc(AX[A].n + ' ' + S.ch) + '</b>');
+    if (S.v) c.push('<b>' + esc(refOf(A, S.ch, S.v)) + '</b>');
+    if (S.b >= 0) c.push('<span>with</span> ' + (S.bch ? '<button type="button" data-go="bbook">' + esc(AX[S.b].n) + '</button> <b>' + esc(AX[S.b].n + ' ' + S.bch) + '</b>' : '<b>' + esc(AX[S.b].n) + '</b>') +
+      ' <button type="button" data-go="bible" class="xr-x" aria-label="Back to the whole Bible">×</button>');
+    crumbs.innerHTML = c.join(' <span class="xr-sep">›</span> ');
+    var where = S.ch && !one ? AX[A].n + ' ' + S.ch : AX[A].n;
+    var to = S.b < 0 ? 'the whole Bible' : (S.bch ? AX[S.b].n + ' ' + S.bch : AX[S.b].n);
+    status.textContent = 'Showing ' + num(drawn.length) + ' of the ' + num(view.length) + ' links between ' + where + ' and ' + to +
+      (min > 0 ? ', those with at least ' + num(min) + ' readers\u2019 vote' + (min === 1 ? '' : 's') : '') + '.' +
+      (S.v ? ' ' + refOf(A, S.ch, S.v) + '\u2019s ' + num(hi.length) + ' are bright.' : '');
+    var p = new URLSearchParams();
+    if (S.ch && AX[A].ch.length > 1) p.set('ch', S.ch);
+    if (S.ch && AX[A].ch.length === 1 && S.v) p.set('ch', 1);
+    if (S.v) p.set('v', S.v);
+    if (S.b >= 0) p.set('with', AX[S.b].id);
+    if (S.bch) p.set('bch', S.bch);
+    if (S.step >= 0) p.set('min', STEPS[S.step]);
+    var qs = p.toString();
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+  }
+  crumbs.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-go]');
+    if (!b) return;
+    var g = b.getAttribute('data-go');
+    if (g === 'book') { S.ch = AX[A].ch.length === 1 ? 1 : 0; S.v = 0; }
+    if (g === 'ch') S.v = 0;
+    if (g === 'bbook') S.bch = 0;
+    if (g === 'bible') { S.b = -1; S.bch = 0; }
+    S.step = -1; card.hidden = true; update();
+  });
+  selA.addEventListener('change', function () {
+    var p = new URLSearchParams();
+    if (S.b >= 0) p.set('with', AX[S.b].id);
+    location.href = '/biblepedia/crossrefs/' + AX[+selA.value].id + '/' + (p.toString() ? '?' + p : '');
+  });
+  selCh.addEventListener('change', function () { S.ch = +selCh.value; S.v = 0; S.step = -1; card.hidden = true; update(); });
+  selV.addEventListener('change', function () { S.v = +selV.value; card.hidden = true; update(); });
+  selB.addEventListener('change', function () { S.b = +selB.value; S.bch = 0; S.step = -1; card.hidden = true; update(); });
+  selBch.addEventListener('change', function () { S.bch = +selBch.value; S.step = -1; card.hidden = true; update(); });
+  swap.addEventListener('click', function () {
+    var p = new URLSearchParams();
+    p.set('with', AX[A].id);
+    if (S.bch) p.set('ch', S.bch);
+    location.href = '/biblepedia/crossrefs/' + AX[S.b].id + '/?' + p;
+  });
+  range.addEventListener('input', function () {
+    S.step = +range.value;
+    var min = filterView(); syncControls(min); draw();
+  });
+  range.addEventListener('change', function () { renderList(); });
+
+  var gen = 0;
+  function update() {
+    var my = ++gen;
+    status.textContent = 'Loading the links…';
+    linksFor().then(function (links) {
+      if (my !== gen) return;
+      all = links;
+      var min = filterView();
+      syncControls(min);
+      draw();
+      renderList();
+    }).catch(function () { status.textContent = 'Could not load the cross-references. The strongest links are written out below.'; });
+  }
+
+  readColors(); size();
+  new ResizeObserver(function () { var w = stage.clientWidth; if (w && w !== W) { size(); draw(); } }).observe(stage);
+  new MutationObserver(function () { readColors(); draw(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  update();
+}

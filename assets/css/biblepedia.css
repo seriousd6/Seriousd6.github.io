@@ -2868,7 +2868,7 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 .bp-dg-chi__note { margin: .35rem 0 0; font-size: .82rem; font-style: italic; color: var(--color-text-muted, #666); }
 
 /* ── Arcs: cross-references between chapters ── */
-.bp-dg--arcs .bp-dg-arc { fill: none; stroke: var(--color-text, #222); stroke-width: .6; }
+.bp-dg--arcs .bp-dg-arc { fill: none; stroke: var(--color-text, #222); stroke-width: .6; pointer-events: none; }  /* thousands of arcs: never hit-tested on pointer moves */
 .bp-dg--arcs .bp-dg-arc.is-w0 { stroke-opacity: .05; }
 .bp-dg--arcs .bp-dg-arc.is-w1 { stroke-opacity: .1; }
 .bp-dg--arcs .bp-dg-arc.is-w2 { stroke-opacity: .2; }

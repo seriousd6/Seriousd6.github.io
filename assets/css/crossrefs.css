@@ -1,0 +1,72 @@
+/* The cross-reference explorer: /biblepedia/crossrefs/ and /biblepedia/crossrefs/<book>/.
+   Used with biblepedia.css and book-infographic.css. The drawing: assets/js/crossref-explorer.js, which reads the
+   shelf colours (--sh-*), --xr-band, --xr-band2 and --xr-hi from .xr when it draws. */
+
+.xr { --sh-law: #7a4b1e; --sh-history: #2f6f4f; --sh-wisdom: #6a4c9c; --sh-major: #a23b3b; --sh-minor: #b0532a;
+  --sh-gospel: #86640e; --sh-paul: #24628a; --sh-general: #2f7777; --sh-prophecy: #8e2f52;
+  --xr-band: #e4ddd0; --xr-band2: #cfc6b5; --xr-hi: #c47a10; }
+[data-theme="dark"] .xr { --sh-law: #b07a45; --sh-history: #4fa077; --sh-wisdom: #9a7fd0; --sh-major: #cf6262; --sh-minor: #d4784a;
+  --sh-gospel: #c09a2a; --sh-paul: #4592c4; --sh-general: #4aa9a8; --sh-prophecy: #c25182;
+  --xr-band: #3a372f; --xr-band2: #4b473c; --xr-hi: #f0b450; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .xr { --sh-law: #b07a45; --sh-history: #4fa077; --sh-wisdom: #9a7fd0;
+  --sh-major: #cf6262; --sh-minor: #d4784a; --sh-gospel: #c09a2a; --sh-paul: #4592c4; --sh-general: #4aa9a8; --sh-prophecy: #c25182;
+  --xr-band: #3a372f; --xr-band2: #4b473c; --xr-hi: #f0b450; } }
+
+.xr { font-family: var(--font-ui); }
+.xr-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin: 0 0 .5rem; font-size: .92rem; }
+.xr-controls label { display: inline-flex; align-items: center; gap: .35rem; }
+.xr-controls label[hidden], .xr-controls button[hidden] { display: none; }
+.xr-controls select, .xr-controls button, .xr-pair-pick select, .xr-pair-pick button { font: inherit; min-height: 32px; padding: .15rem .4rem; }
+.xr-controls input[type="range"] { width: 9rem; }
+.xr-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.xr-crumbs { font-size: .92rem; margin: .2rem 0 .2rem; display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .35rem; }
+.xr-crumbs button { font: inherit; background: none; border: 0; padding: .1rem .2rem; color: var(--color-link, var(--color-accent)); text-decoration: underline; cursor: pointer; min-height: 24px; }
+.xr-crumbs .xr-x { text-decoration: none; font-size: 1.1rem; line-height: 1; }
+.xr-sep { color: var(--color-muted); }
+.xr-status { font-size: .88rem; color: var(--color-muted); margin: 0 0 .4rem; min-height: 1.3em; }
+
+.xr-stage { position: relative; height: 460px; border: 1px solid var(--color-border); border-radius: var(--radius-card, 12px); background: var(--color-surface); overflow: hidden; touch-action: manipulation; }
+@media (max-width: 640px) { .xr-stage { height: 380px; } }
+.xr-stage canvas { position: absolute; inset: 0; display: block; }
+.xr-tip { position: absolute; z-index: 2; pointer-events: none; max-width: 22rem; font-size: .8rem; line-height: 1.35; padding: .3rem .5rem;
+  background: var(--color-text); color: var(--color-bg, #fff); border-radius: 6px; }
+.xr-card { position: absolute; z-index: 3; width: min(26rem, calc(100% - 8px)); max-height: calc(100% - 8px); overflow: auto; padding: .7rem .9rem .6rem;
+  background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; box-shadow: 0 6px 24px rgba(0, 0, 0, .18);
+  font-family: var(--font-body); font-size: .95rem; line-height: 1.55; }
+.xr-card-v { margin: 0 1.4rem .55rem 0; }
+.xr-card-v .ref { font-family: var(--font-ui); font-weight: 700; margin-right: .25rem; }
+.xr-card-foot { margin: 0; font-family: var(--font-ui); font-size: .82rem; color: var(--color-muted); }
+.xr-card-x { position: absolute; top: .3rem; right: .4rem; font-size: 1.3rem; line-height: 1; background: none; border: 0; cursor: pointer; color: var(--color-muted); min-width: 28px; min-height: 28px; }
+.xr-wait { color: var(--color-muted); }
+.xr-help { font-size: .84rem; color: var(--color-muted); margin: .45rem 0 1rem; }
+
+.xr-list h3 { font-family: var(--font-ui); font-size: 1rem; font-weight: 750; margin: .8rem 0 .4rem; }
+.xr-verse { font-family: var(--font-body); font-size: 1.05rem; line-height: 1.65; margin: 0 0 .6rem; max-width: 75ch; }
+.xr-rows, .xr-pairs { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.xr-rows li, .xr-pairs li { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem 1.2rem; align-items: start;
+  background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; padding: .6rem .85rem; }
+.xr-rows.is-one li { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 640px) { .xr-rows li, .xr-pairs li { grid-template-columns: minmax(0, 1fr); } }
+.xr-side { font-family: var(--font-body); font-size: .95rem; line-height: 1.55; }
+.xr-side .ref { font-family: var(--font-ui); font-weight: 700; margin-right: .2rem; }
+.xr-votes { grid-column: 1 / -1; font-size: .78rem; color: var(--color-muted); }
+.xr-t { color: var(--color-text-soft, var(--color-text)); }
+.xr-show { font: inherit; font-family: var(--font-ui); font-size: .8rem; padding: .1rem .45rem; min-height: 26px; cursor: pointer; }
+.xr-none { font-size: .9rem; color: var(--color-muted); }
+
+.xr-most { list-style: none; margin: 0; padding: 0; display: grid; gap: .3rem; max-width: 46rem; }
+.xr-most li { display: grid; grid-template-columns: 9.5rem 1fr 4rem; align-items: center; gap: .6rem; font-size: .92rem; }
+.xr-most a { font-weight: 700; min-height: 24px; display: inline-flex; align-items: center; }
+.xr-bar { height: .7rem; border-radius: 3px; background: var(--bk-gold); opacity: .75; }
+.xr-n { text-align: right; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+
+.xr-shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .45rem; }
+.xr-shelf a { display: block; padding: .5rem .7rem; border: 1px solid var(--color-border); border-radius: 10px; background: var(--color-surface); text-decoration: none; font-family: var(--font-ui); }
+.xr-shelf b { display: block; }
+.xr-shelf span { font-size: .8rem; color: var(--color-muted); }
+.xr-pair-pick { display: flex; flex-wrap: wrap; gap: .5rem .9rem; align-items: center; font-family: var(--font-ui); }
+
+@media print {
+  .xr-controls, .xr-crumbs, .xr-stage, .xr-help, .xr-list, .xr-pair-pick { display: none; }
+  .xr-pairs li { break-inside: avoid; }
+}

@@ -1,0 +1,97 @@
+---
+// /biblepedia/crossrefs/<book>/ — the cross-reference explorer for one book.
+//
+// INTENT: every cross-reference from one book drawn as lines to the rest of the Bible, zooming to a chapter and a
+//   verse, narrowing to a second book, and showing both verses of any line (assets/js/crossref-explorer.js, loaded by
+//   assets/js/entries/generic.js into .xr[data-book]). Below the drawing, written out at build time so it prints and
+//   reads without the script: the books it is most linked with and its strongest links, both verses side by side.
+// CHANGE? Build-time data: src/lib/crossrefs-pages.mjs. Look: assets/css/crossrefs.css (with book-infographic.css).
+// VERIFY: /biblepedia/crossrefs/isaiah/ — the drawing with Isaiah's chapters on top and the 66 books below; Psalms and
+//   Jeremiah first under "Most linked with"; each strongest link shows both verses.
+import Base from '../../../../layouts/Base.astro';
+import BpSearchBar from '../../../../components/BpSearchBar.astro';
+import { crossrefPages, explorerAxis } from '../../../../lib/crossrefs-pages.mjs';
+
+export async function getStaticPaths() {
+  return crossrefPages().map((p) => ({ params: { book: p.book.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const b = p.book;
+const axis = JSON.stringify(explorerAxis());
+const top = p.most.length ? p.most[0].n : 1;
+const readHref = (r) => `/read/?ref=${encodeURIComponent(r)}`;
+const desc = `Every cross-reference from ${b.name} to the rest of the Bible, drawn and written out: ${p.total.toLocaleString('en')} links, weighed by readers' votes.`;
+---
+
+<Base entry="generic" title={`${b.name}: its cross-references — Biblepedia — Kingdom Bible Study`} description={desc}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/book-infographic.css"><link rel="stylesheet" href="/assets/css/crossrefs.css">
+</Fragment>
+<main class="bk-ig xr-page">
+  <BpSearchBar />
+  <div class="container bp-page">
+    <nav class="bp-breadcrumb">
+      <a href="/biblepedia/">Biblepedia</a>
+      <span class="bp-breadcrumb__sep">›</span>
+      <a href="/biblepedia/crossrefs/">Cross-references</a>
+      <span class="bp-breadcrumb__sep">›</span>
+      <span>{b.name}</span>
+    </nav>
+
+    <header class="bk-ig-head">
+      <p class="bk-ig-kicker">Cross-references · {b.testament === 'OT' ? 'Old' : 'New'} Testament</p>
+      <h1>{b.name}</h1>
+      <p class="bk-ig-lede">Every place where readers have found {b.name} pointing to another passage, or another passage pointing back to it, drawn as lines. Thicker and darker lines have more readers' votes.</p>
+      <p class="bk-ig-stats">
+        <span><b>{p.total.toLocaleString('en')}</b> links listed</span>
+        <span><b>{p.books}</b> books it links to</span>
+        <span><b>{b.chapters}</b> chapter{b.chapters > 1 ? 's' : ''}</span>
+      </p>
+    </header>
+
+    <section class="bk-ig-part" aria-label="The drawing">
+      <div class="xr" data-book={b.id}>
+        <p class="xr-status">The drawing needs the page's script. The strongest links are written out below.</p>
+      </div>
+      <script type="application/json" id="xr-axis" set:html={axis}></script>
+    </section>
+
+    <section class="bk-ig-part">
+      <h2>Most linked with</h2>
+      <ul class="xr-most">
+        {p.most.map((m) => (
+          <li><a href={`/biblepedia/crossrefs/${b.id}/?with=${m.id}`}>{m.name}</a><span class="xr-bar" style={`width:${Math.max(2, Math.round(m.n / top * 100))}%`}></span><span class="xr-n">{m.n.toLocaleString('en')}</span></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="bk-ig-part">
+      <h2>The strongest links, written out</h2>
+      <p class="bk-ig-lead">At most three to any one book, so the list shows how widely {b.name} reaches. Votes are from the readers of OpenBible.info.</p>
+      <ol class="xr-pairs">
+        {p.strongest.map((s) => (
+          <li>
+            <div class="xr-side"><a class="ref" href={readHref(s.from)} data-ref={s.from}>{s.from}</a> {s.a}</div>
+            <div class="xr-side"><a class="ref" href={readHref(s.to)} data-ref={s.to}>{s.to}</a> {s.t}</div>
+            <span class="xr-votes">{s.votes.toLocaleString('en')} votes</span>
+          </li>
+        ))}
+      </ol>
+      <p class="bk-ig-small">Cross-references from OpenBible.info (CC BY 4.0), which starts from the Treasury of Scripture Knowledge and lets readers vote on each link. Verse text: Berean Standard Bible.</p>
+    </section>
+
+    <section class="bk-ig-part">
+      <ul class="bk-ig-links">
+        <li><a href={readHref(`${b.name} 1`)}>Read {b.name}</a><span>the reader lists each verse's cross-references beside it</span></li>
+        <li><a href={`/biblepedia/books/${b.id}/`}>{b.name} on one page</a><span>the book's infographic</span></li>
+        <li><a href="/biblepedia/crossrefs/">The whole Bible</a><span>every book's links at once</span></li>
+      </ul>
+      <nav class="bk-ig-turn" aria-label="Other books">
+        {p.prev ? <a href={`/biblepedia/crossrefs/${p.prev.id}/`}>← {p.prev.name}</a> : <span></span>}
+        <a href="/biblepedia/crossrefs/">All 66 books</a>
+        {p.next ? <a href={`/biblepedia/crossrefs/${p.next.id}/`}>{p.next.name} →</a> : <span></span>}
+      </nav>
+    </section>
+  </div>
+</main>
+</Base>

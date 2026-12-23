@@ -185,6 +185,7 @@ const verses = p.stats[1], minutes = p.stats[2];
         {p.guides.map((g) => <li><a href={'/' + g.url.replace(/^\//, '').replace(/index\.html$/, '')}>Group guide</a><span>{g.sessions} sessions{g.covers ? ' · ' + g.covers : ''}</span></li>)}
         {p.treatment && <li><a href={'/' + p.treatment.url.replace(/^\//, '').replace(/index\.html$/, '')}>Full Treatment</a><span>the book chapter by chapter</span></li>}
         {p.article && <li><a href={`/biblepedia/${p.article.id}/`}>{p.article.title}</a><span>the Biblepedia article, with its drawings{p.diagrams.length ? ` (${p.diagrams.length} more)` : ''}</span></li>}
+        <li><a href={`/biblepedia/crossrefs/${b.id}/`}>Its cross-references, drawn</a><span>every link from {b.name} to the rest of the Bible, down to the verse</span></li>
         <li><a href={`/study/passage/?ref=${encodeURIComponent(b.name + ' 1')}`}>Passage Study</a><span>words, people, places and voices for any chapter</span></li>
       </ul>
       <nav class="bk-ig-turn" aria-label="Other books">

@@ -1,0 +1,68 @@
+---
+// /biblepedia/crossrefs/ — the way in to the cross-reference explorer.
+// INTENT: the whole Bible's strongest chapter links as arcs (the cross-reference-arcs diagram, drawn by
+//   biblepedia-diagrams.js into .bp-diagrams[data-diagram]), then a shelf of the 66 books, each opening its explorer
+//   page (src/pages/biblepedia/crossrefs/[book]/index.astro), and a two-book picker.
+// VERIFY: 66 book links with their link counts; the picker with Isaiah and Romans opens /biblepedia/crossrefs/isaiah/?with=romans.
+import Base from '../../../layouts/Base.astro';
+import BpSearchBar from '../../../components/BpSearchBar.astro';
+import { crossrefPages } from '../../../lib/crossrefs-pages.mjs';
+
+const all = crossrefPages();
+const total = all.reduce((n, p) => n + p.total, 0);
+const shelves = [['Old Testament', all.filter((p) => p.book.testament === 'OT')], ['New Testament', all.filter((p) => p.book.testament === 'NT')]];
+const opts = all.map((p) => ({ id: p.book.id, name: p.book.name }));
+---
+
+<Base entry="generic" title="Cross-references — Biblepedia — Kingdom Bible Study" description={`Every cross-reference in the Bible, drawn: ${total.toLocaleString('en')} links between verses, by book, chapter and verse.`}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/book-infographic.css"><link rel="stylesheet" href="/assets/css/crossrefs.css">
+</Fragment>
+<main class="bk-ig xr-page">
+  <BpSearchBar />
+  <div class="container bp-page">
+    <nav class="bp-breadcrumb"><a href="/biblepedia/">Biblepedia</a><span class="bp-breadcrumb__sep">›</span><span>Cross-references</span></nav>
+    <header class="bk-ig-head">
+      <p class="bk-ig-kicker">Explorer</p>
+      <h1>Cross-references</h1>
+      <p class="bk-ig-lede">Scripture explains Scripture. These are the {total.toLocaleString('en')} places where readers have found one verse pointing to another, weighed by their votes. Pick a book to see its links drawn, down to a single verse, with both verses side by side.</p>
+    </header>
+
+    <section class="bk-ig-part">
+      <h2>Two books together</h2>
+      <form class="xr-pair-pick" action="/biblepedia/crossrefs/" method="get">
+        <label>From <select name="a">{opts.map((o) => <option value={o.id} selected={o.id === 'isaiah'}>{o.name}</option>)}</select></label>
+        <label>with <select name="with">{opts.map((o) => <option value={o.id} selected={o.id === 'romans'}>{o.name}</option>)}</select></label>
+        <button type="submit">Show their links</button>
+      </form>
+      <script is:inline>
+        (function () {
+          var f = document.querySelector('.xr-pair-pick');
+          f.addEventListener('submit', function (e) {
+            e.preventDefault();
+            location.href = '/biblepedia/crossrefs/' + f.a.value + '/?with=' + f.with.value;
+          });
+          // A reader who came by the form without the script lands here with ?a=: send them on.
+          var q = new URLSearchParams(location.search);
+          if (q.get('a')) location.replace('/biblepedia/crossrefs/' + q.get('a') + '/' + (q.get('with') ? '?with=' + q.get('with') : ''));
+        })();
+      </script>
+    </section>
+
+    {shelves.map(([name, list]) => (
+      <section class="bk-ig-part">
+        <h2>{name}</h2>
+        <ul class="xr-shelf">
+          {list.map((p) => <li><a href={`/biblepedia/crossrefs/${p.book.id}/`}><b>{p.book.name}</b><span>{p.total.toLocaleString('en')} links</span></a></li>)}
+        </ul>
+      </section>
+    ))}
+
+    <section class="bk-ig-part">
+      <h2>The whole Bible at once</h2>
+      <p class="bk-ig-lead">The strongest links between chapters, as arcs over the books laid end to end. Pick a book to see where its links run, and tap an arc to read its verse.</p>
+      <div class="bp-diagrams" data-diagram="cross-reference-arcs"></div>
+    </section>
+  </div>
+</main>
+</Base>
