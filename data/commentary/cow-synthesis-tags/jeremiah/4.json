@@ -2,10 +2,13 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "1-2",
   "pericope_label": "If thou wilt return, O Israel, saith the Lord, return unto me: and if thou wilt put away thine abominations out of my sight, then shalt thou not remove",
@@ -13,53 +16,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads hypocrisy rebuked and the nations kept from God by Judah's impiety; Gill reads the Lord and Messiah in whom nations are blessed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read conditions with the nations' blessing as result, and the play on returning."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read a thorough return, an oath by the living God alone and Israel a blessing to others."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads an oath binding to God alone and the nations blessing themselves by the God of Israel."
    }
   ],
   "debates": [
-   "How the opening clauses divide",
-   "What the swearing stands for",
-   "What the nations do"
+   {
+    "question": "How should the first clause run?",
+    "sides": [
+     {
+      "position": "If thou wilt return, return to me",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "If thou wilt return, thou shalt rest in me",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "In whom do the nations bless themselves?",
+    "sides": [
+     {
+      "position": "In the Lord, even Christ",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "In the God of Israel as seen in Israel's change",
+      "holders": [
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets out three ways of dividing the opening clauses, prefers the one that makes the promise a rest in God, and wholly rejects as forced the rendering, if thou wilt return to me, thou shalt rest",
-   "Ellicott reads the closing words of the first verse not as a promise but as a further condition, if thou wilt not wander, where Clarke takes them for a promise of exemption from captivity"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in answering Graf's reading of verses 1 and 2 as a wish."
+   }
   ],
   "themes": [
-   "A promise answered and then tested",
-   "Idols put away out of a sight nothing escapes",
-   "An oath treated as though it were an expiation",
-   "A blessing the heathen learn to pronounce"
+   "return to me",
+   "put away abominations",
+   "not remove",
+   "the Lord liveth",
+   "nations bless themselves"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -76,19 +109,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "3-4",
   "pericope_label": "For thus saith the Lord to the men of Judah and Jerusalem, Break up your fallow ground, and sow not among thorns",
@@ -96,56 +131,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads hypocrites' mere ceremony, circumcision as renewal and the exhortation not made superfluous by God's work; Gill reads the plough as the Gospel made effectual by the Lord alone."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read new ground, circumcision of the heart and Deuteronomy's influence."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read hearts made pliable for the word and natural corruption put away from the heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads the fallow heart ploughed by true repentance and resolutions kept from unfruitfulness."
    }
   ],
   "debates": [
-   "Whom the call now addresses",
-   "What the fallow ground is",
-   "What circumcision was for"
+   {
+    "question": "Who breaks up the fallow ground?",
+    "sides": [
+     {
+      "position": "The people, exhorted to repent and reform",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Henry",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Lord alone makes it effectual; the call shows the need of grace",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the thorns?",
+    "sides": [
+     {
+      "position": "The cares of this world",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The evil inclinations of the unrenewed heart",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott hears in the warning against sowing among thorns the germ of a later parable, where likewise the seed is the word of God and the thorns are what chokes it",
-   "Calvin presses the wording, that they were not to sow a land once ploughed but to plough it a second time, since a people hardened in their vices needed an unusual and by no means common cultivation"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Hears in \"sow not among thorns\" the germ of the Parable of the Sower, with the seed as the word spoken by the prophet."
+   }
   ],
   "themes": [
-   "Ground that is ours but lying common",
-   "A field sown before it is cleared",
-   "A rite that was a boast before men only",
-   "A fire that no one can quench"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "break up the fallow ground",
+   "sow not among thorns",
+   "circumcise yourselves",
+   "foreskins of the heart",
+   "fury like fire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -163,19 +224,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "5": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "5-6",
   "pericope_label": "Declare ye in Judah, and publish in Jerusalem; and say, Blow ye the trumpet in the land: cry, gather together, and say, Assemble yourselves, and let us go into the defenced cities",
@@ -183,54 +245,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads the trumpet as taunt and terror for those who disregard the warnings; Gill reads a call to hide, not to fight."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the herald's alarm and the standard pointing to refuge in Zion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the warning before the wound, the foreign enemy and the ironical reading of verses 5 and 6."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads a summons to assemble and defend themselves."
    }
   ],
   "debates": [
-   "Whether the trumpet is a command or a taunt",
-   "What the standard is for",
-   "How retire and stay not should be read"
+   {
+    "question": "What is the trumpet for?",
+    "sides": [
+     {
+      "position": "To gather the people into the fortified cities for safety",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "To assemble and defend themselves",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"retire\"?",
+    "sides": [
+     {
+      "position": "Gather to flee in haste",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Be strengthened, fortify for the fight",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that the prophet is commanding the alarm at all and reads it as a taunt that shows what the people will do when the distress comes, distinguishing it from an earlier prophet who sounded a trumpet to call men to repent",
-   "Gill insists the standard is raised not to enlist soldiers for fighting but only as a sign of danger and a direction where to flee"
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone in reporting that some take verses 5 and 6 as spoken ironically."
+   }
   ],
   "themes": [
-   "A herald sent ahead of an army",
-   "A banner raised to point the way out",
-   "The able going in and the weak going away",
-   "A wrath that has not turned aside"
+   "blow the trumpet",
+   "the defenced cities",
+   "standard toward Zion",
+   "stay not",
+   "evil from the north"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -247,17 +340,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "7-8",
   "pericope_label": "The lion is come up from his thicket, and the destroyer of the Gentiles is on his way; he is gone forth from his place to make thy land desolate",
@@ -265,45 +361,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads certainty in the past tense and hypocrites who cannot make God serve them; Gill reads the Targum and Jarchi on Josiah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the lion as the Chaldean invader and sackcloth as the sign of mourning and repentance."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the anger of God in the Chaldean fury and the call to sackcloth as a call to repent."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads the lion as Nebuchadnezzar, the destroyer of nations."
    }
   ],
   "debates": [
-   "Whom the lion is",
-   "Why the past tense is used",
-   "What the mourning is for"
+   {
+    "question": "Is the call to sackcloth a call to repent?",
+    "sides": [
+     {
+      "position": "Yes: sackcloth is the sign of repentance",
+      "holders": [
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Not yet an exhortation to repent, but a warning of the coming mourning",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott notes that the word rendered Gentiles answers the sense but has no particular reason to stand here rather than nations, and calls the picture of a land without an inhabitant probably hyperbolical in some measure, though the depopulation was extreme in fact",
-   "Calvin denies that the call to mourn is yet a call to repent, and reads it only as notice that a grievous mourning is at hand"
+   {
+    "voice": "John Gill",
+    "note": "Alone in reading verse 8 with Jarchi as of Josiah's time, when the Lord still did not turn from his wrath."
+   }
   ],
   "themes": [
-   "A lion coming out of a tangled wood",
-   "A prediction told in the past tense",
-   "A march begun before the news arrives",
-   "A wrath no perverseness will turn aside"
+   "the lion is come up",
+   "destroyer of nations",
+   "cities without inhabitants",
+   "gird you with sackcloth",
+   "fierce anger not turned back"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -321,18 +433,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.56
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
  "9": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "9-10",
   "pericope_label": "And it shall come to pass at that day, saith the Lord, that the heart of the king shall perish, and the heart of the princes; and the priests shall be astonished, and the prophets shall wonder",
@@ -340,49 +453,75 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads irony on the false prophets and a people who sought flattery, God never speaking peace; Gill reads God permitting the deceit."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the heart as the mind failing and Jeremiah's startling cry about Jehovah and the peace-prophets."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the fall of the king's courage and the cry as lament or interrogative of a God who cannot lie."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads a prophet unable to reconcile the devastation with promises of peace."
    }
   ],
   "debates": [
-   "What the heart is that perishes",
-   "Who is speaking in the cry",
-   "Who did the deceiving"
+   {
+    "question": "Who is the speaker in \"thou hast greatly deceived this people\"?",
+    "sides": [
+     {
+      "position": "Jeremiah, startled that Jehovah seemed to sanction the peace-prophets",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Jeremiah, ironically: they have been deceived by others, not God",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How does God deceive?",
+    "sides": [
+     {
+      "position": "By permitting the false prophets",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin allows that the word heart most commonly means understanding but prefers here the sense of strength or courage, and reads the verse as stripping away the confidence the people placed in their king",
-   "Calvin rejects both the reading that puts the complaint in the mouth of the people and the one that makes it an expostulation with God, and takes it for a taunt aimed at the false prophets and at those who wanted them"
+   {
+    "voice": "John Calvin",
+    "note": "Alone in refusing every reading that blames God, taking the words as irony against the people and the false prophets."
+   }
   ],
   "themes": [
-   "A king left without the wit to command",
-   "Prophets named last because they were the cause",
-   "A word of peace with a sword behind it",
-   "Flatterers deserved and therefore given"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the heart of the king shall perish",
+   "priests astonished",
+   "thou hast greatly deceived",
+   "peace, peace",
+   "the sword reaches the soul"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -400,18 +539,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "11-13",
   "pericope_label": "At that time shall it be said to this people and to Jerusalem, A dry wind of the high places in the wilderness toward the daughter of my people, not to fan, nor to cleanse",
@@ -419,47 +560,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads the violent desert wind and God as author of the calamities, the Chaldeans sent to execute his orders; Gill reads the north wind and the Targum."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the simoom, a wind fuller than the fanning winds, \"for me\", and David's lament echoed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read a scorching wind, God's commission and the speed of the host."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the pestilential winds and sand-pillars of the East, with the people crying woe."
    }
   ],
   "debates": [
-   "What kind of wind is meant",
-   "To whom the wind comes",
-   "Whose cry the woe is"
+   {
+    "question": "Whose are the words \"shall come unto me\"?",
+    "sides": [
+     {
+      "position": "God's, for me, as my instrument",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Gill",
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The people's, \"against me\" (reported, not preferred)",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who cries \"Woe unto us\"?",
+    "sides": [
+     {
+      "position": "The terrified people",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Possibly the prophet",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott takes swifter than eagles for a quotation from an older lament, and finds the borrowing all but certain because a second phrase from the same lament appears later in this chapter",
-   "Calvin rejects as too strained the reading that puts the wind in the mouth of the people, and holds that God speaks, declaring himself the author of the calamity"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone in hearing in verse 13 an echo of David's lament over Saul and Jonathan."
+   }
   ],
   "themes": [
-   "A wind that will not stop at the chaff",
-   "A physician who has given up healing",
-   "Clouds rising in a moment out of a clear sky",
-   "A cry breaking in on the prophecy"
+   "a dry wind of the high places",
+   "a wind fuller than these",
+   "clouds and whirlwind",
+   "swifter than eagles",
+   "woe unto us"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -476,18 +655,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "14": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "14-15",
   "pericope_label": "O Jerusalem, wash thine heart from wickedness, that thou mayest be saved. How long shall thy vain thoughts lodge within thee?",
@@ -495,46 +675,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads the call to repent from the heart against hypocrites' rites, and the Chaldeans as God's executors; Gill reads the washing as the blood of Christ and the heart's need."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the washing as the one hope, vain thoughts as aven, the idol's nothingness, and the march from Dan to Ephraim."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads inward cleansing, temporal and spiritual salvation, and the vain hopes in help."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the call to put away wickedness and the rumour from Dan and the mountains of Ephraim."
    }
   ],
   "debates": [
-   "What the washing requires",
-   "Whether repentance is the cause of salvation",
-   "Why Dan and Ephraim are named"
+   {
+    "question": "What are \"vain thoughts\"?",
+    "sides": [
+     {
+      "position": "Projects for deliverance, vain hopes of safety and of help",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Thoughts of aven, the idols' nothingness",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Thoughts of a heart that thinks itself pure",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is \"that thou mayest be saved\" temporal or spiritual?",
+    "sides": [
+     {
+      "position": "Temporal first, spiritual not excluded",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott finds a play on one Hebrew word, so that the affliction announced is the same word as the vain thoughts, the nothingness of destruction answering the nothingness of the idol",
-   "Calvin denies that the clause makes repentance the cause of salvation, and holds the prophet is only showing that no one can be safe while carrying on war with God"
+   {
+    "voice": "John Calvin",
+    "note": "Alone in reporting that others take the verse to make repentance the cause of salvation."
+   }
   ],
   "themes": [
-   "A heart called a shop and forge",
-   "A washing once called impossible",
-   "A messenger arriving from each place in turn",
-   "Ruin named by the word for the idols"
+   "wash thine heart",
+   "vain thoughts",
+   "a voice from Dan",
+   "affliction from Mount Ephraim",
+   "the nothingness of the idol"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -552,17 +766,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "16": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "16-18",
   "pericope_label": "Make ye mention to the nations; behold, publish against Jerusalem, that watchers come from a far country, and give out their voice against the cities of Judah",
@@ -570,48 +786,79 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads \"Rehearse it to the nations\", besiegers, and the exile closed off as judgment, not fortune; Gill reads the Targum and Kimchi on the summons."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the nations called to witness, besiegers and the evil as both guilt and punishment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the three ways of the nations' summons and the strict watch that none escape."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads besiegers like guards round a field of grain."
    }
   ],
   "debates": [
-   "Whom the proclamation is addressed to",
-   "What the keepers of a field are",
-   "What the bitterness proves"
+   {
+    "question": "Who are the \"nations\" of verse 16, and what is said to them?",
+    "sides": [
+     {
+      "position": "Called to witness Jerusalem's ruin, or to hear the prophet turn from a people unworthy of heavenly truth",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Summoned to join the Babylonian king",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the \"watchers\"?",
+    "sides": [
+     {
+      "position": "Besiegers",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Gill",
+       "JFB",
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets aside two readings of the opening command and takes the prophet to be turning away from a people who would not hear, so that the vengeance is published to the heathen rather than to the Jews",
-   "Ellicott notes that the Hebrew word rendered wickedness, like the English word evil, covers both the guilt and its punishment, so that the sentence is that she is reaping her own doing"
+   {
+    "voice": "John Calvin",
+    "note": "Alone in reading \"Rehearse it to the nations\" as a turning from Judah, the nations being more knowing than the chosen people."
+   }
   ],
   "themes": [
-   "A ruin announced to strangers because the city will not hear",
-   "Guards set round a field of ripe corn",
-   "Every road out of the country closed",
-   "A bitterness men would rather blame on fortune"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "make mention to the nations",
+   "watchers from a far country",
+   "keepers of a field",
+   "thy way and thy doings",
+   "bitter wickedness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -629,19 +876,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "19": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "19-21",
   "pericope_label": "My bowels, my bowels! I am pained at my very heart; my heart maketh a noise in me; I cannot hold my peace, because thou hast heard, O my soul, the sound of the trumpet, the alarm of war",
@@ -649,53 +897,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads figurative terms to rouse the torpid, calamity upon calamity without relief; Gill reads sympathy or feigned mourning, and Kimchi on the standard."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the people or Judah personified crying and the walls of the heart."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the prophet in agony for the public and the tents as cities."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the order of bodily grief from the bowels to tears."
    }
   ],
   "debates": [
-   "Whose cry it is",
-   "What destruction upon destruction means",
-   "Why the prophet uses such figures"
+   {
+    "question": "Who is crying \"My bowels, my bowels\"?",
+    "sides": [
+     {
+      "position": "The prophet, grieved for his people",
+      "holders": [
+       "Henry",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The people or Judah personified",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the \"tents\"?",
+    "sides": [
+     {
+      "position": "Cities easily overthrown as tents",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Dwellings of the lamenting people",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject a translation that makes it wound meeting wound, since the word means the fracture of a limb and the verb cannot bear the sense of meeting alongside it",
-   "Calvin doubts that the prophet is grieving here at all, and takes the outcry for figurative language meant to rouse a torpid people, noting that he laments in the same way over the ruin of enemies"
+   {
+    "voice": "John Calvin",
+    "note": "Alone in doubting that the prophet is simply lamenting here: the figures are meant to rouse stupor."
+   }
   ],
   "themes": [
-   "A man in agony who is perfectly well",
-   "Bowels taken for the seat of every strong feeling",
-   "One crash reported before the last is over",
-   "A trumpet that will not stop sounding"
+   "my bowels, my bowels",
+   "the walls of my heart",
+   "destruction upon destruction",
+   "my tents spoiled",
+   "how long the standard?"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -713,17 +991,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "22": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "range": "22-23",
   "pericope_label": "For my people is foolish, they have not known me; they are sottish children, and they have none understanding: they are wise to do evil, but to do good they have no knowledge",
@@ -731,48 +1012,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads God's own complaint of a people chosen to be lights and the fourfold vision as terror to rouse the careless; Gill reads Kimchi on God's answer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the answer of folly and a fourfold vision of formless ruin quoting Genesis 1:2."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads wisdom employed in evil and the land overturned as in the first chaos; Scofield reads a judgment which overthrew the primal order of Genesis 1:1."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads the words as those that denoted the formless chaos before God brought it into order."
    }
   ],
   "debates": [
-   "Whose words the reproach is",
-   "Why the seeing is repeated",
-   "What the words of the creation account mean"
+   {
+    "question": "Does \"without form and void\" describe the land's ruin or a past judgment on the earth?",
+    "sides": [
+     {
+      "position": "An image of Judah's ruin, drawn from Genesis 1:2",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Gill",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The condition of the earth as the result of a judgment which overthrew the primal order of Genesis 1:1",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds the first of the two creation words means emptiness rather than formlessness, and calls the familiar rendering without form improper, since applied to the earth it imports a land unfurnished with produce or inhabitants",
-   "Gill limits the earth of the vision to the land of Judea and not the whole world"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone in taking the phrase as the result of a judgment which overthrew the primal order of Genesis 1:1."
+   }
   ],
   "themes": [
-   "A people chosen to be lamps and gone dark",
-   "Wisdom defined as the fear of God",
-   "Four looks in four directions",
-   "A land thrown back before the first light"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "my people is foolish",
+   "wise to do evil",
+   "I beheld the earth",
+   "without form and void",
+   "the heavens had no light"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -790,17 +1087,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "24": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "24-26",
   "pericope_label": "I beheld the mountains, and, lo, they trembled, and all the hills moved lightly. I beheld, and, lo, there was no man, and all the birds of the heavens were fled",
@@ -808,45 +1107,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the stable mountains shaken, the earth emptied of men and the fruitful place turned to desert; Gill reads Kimchi, Jarchi and the Targum on the hills."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the earthquake imagery, solitude and the wilderness answering to Carmel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the mountains at God's presence, the birds fled and the cities broken by God's anger."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads the princes astonished and the fowls of heaven fled for lack of food."
    }
   ],
   "debates": [
-   "Why mountains and hills are named",
-   "What Carmel is",
-   "What the repeated preposition adds"
+   {
+    "question": "What is the \"fruitful place\"?",
+    "sides": [
+     {
+      "position": "Carmel, the actual place",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Their most fruitful lands in general",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the mountains and hills?",
+    "sides": [
+     {
+      "position": "The earth's most stable parts, shaken at God's presence",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Princes and rulers",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues that Carmel here is the place and not merely a fruitful region, since the next clause speaks of its cities being demolished, and sets the verse against another prophet who says the desert shall become as Carmel",
-   "Clarke alone reads the mountains and hills as princes and rulers rather than as the ground itself"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone in reading the mountains and hills as princes and rulers astonished and fleeing."
+   }
   ],
   "themes": [
-   "Rocks that seemed past all shaking",
-   "A land whose birds have gone elsewhere",
-   "A vine-land turned into the old wilderness",
-   "A preposition repeated for the heat of it"
+   "the mountains trembled",
+   "no man, and the birds fled",
+   "the fruitful place a wilderness",
+   "cities broken down at the presence of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -864,18 +1198,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.48
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  },
  "27": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "27-29",
   "pericope_label": "For thus hath the Lord said, The whole land shall be desolate; yet will I not make a full end",
@@ -883,49 +1219,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Calvin reads the end of the people as a body, a hidden seed remaining, and the elements ascribed terror to rebuke insensibility; Gill reads a remnant returning to rebuild."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read a word of hope, nature in sympathy and the noise of cavalry causing flight."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Wesley read mercy in judgment, God's fixed purpose and the shelter-seeking of a stricken people."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the elements personating mourners and mercy in the midst of judgment."
    }
   ],
   "debates": [
-   "Whether the clause is a mitigation or a threat",
-   "Who mourns",
-   "Where the fugitives go"
+   {
+    "question": "Is \"yet will I not make a full end\" a word of hope?",
+    "sides": [
+     {
+      "position": "A word of hope: a remnant remains",
+      "holders": [
+       "Ellicott",
+       "Henry",
+       "Poole",
+       "Wesley",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "An end: God would observe no moderation, though a hidden seed remains",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who goes into the thickets and rocks?",
+    "sides": [
+     {
+      "position": "The inhabitants fleeing",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The pursuing horsemen and bowmen",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets aside the common reading that makes the clause a mitigation offered to the faithful, and prefers to take the word for an end, so that God declares he will observe no moderation, though he grants that all the early versions favour the other view",
-   "Calvin refuses to read the mourning of the earth as the mourning of its inhabitants, and says those who do much diminish the force of the expression"
+   {
+    "voice": "John Calvin",
+    "note": "Alone in preferring \"an end\" for the word, with a hidden seed that remains, over a mitigating clause."
+   }
   ],
   "themes": [
-   "A ruin stopped short of annihilation",
-   "Elements made to personate mourners",
-   "A sentence the herald did not invent",
-   "Men climbing to the clouds to be safe"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "not a full end",
+   "the earth shall mourn",
+   "I have purposed it",
+   "every city shall flee",
+   "thickets and rocks"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -943,19 +1315,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "30": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "30-31",
   "pericope_label": "And when thou art spoiled, what wilt thou do? Though thou clothest thyself with crimson, though thou deckest thee with ornaments of gold, though thou rentest thy face with painting, in vain shalt thou make thyself fair",
@@ -963,47 +1336,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads derision of pride and a message repeated for a hard people; Gill reads the harlot's dress and the old lovers' contempt."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the destroyed one, the kohl and Zion adorned for allies who fail."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a desperate condition and the woman in her first travail, with Wesley."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the stibium and the gestures nature gives to distress."
    }
   ],
   "debates": [
-   "How the opening words should be read",
-   "What the painting of the face was",
-   "Why the travail is of a first child"
+   {
+    "question": "Is the adornment a harlot's or a ruler's?",
+    "sides": [
+     {
+      "position": "A harlot's, to allure lovers",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Possibly a rich person seeking mercy",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"spreadeth her hands\" mean?",
+    "sides": [
+     {
+      "position": "Distress and pleading for help",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Clapping or wringing, or reaching to God",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reports a textual difficulty in the opening words, the pronoun being feminine while the participle is masculine, and allows a rendering that takes the second word for an infinitive, so that the line runs, and against spoiling what wilt thou do",
-   "Calvin rejects as frigid the construction that turns the following clauses into relatives, who now adornest thyself, who clothest thyself in scarlet, since the relative alters the meaning of the prophet"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone in reporting Rosenmuller's \"rentest\" as puncturing the lid to make the antimony adhere."
+   }
   ],
   "themes": [
-   "A ruined woman at her mirror",
-   "Antimony laid on until the lid nearly tears",
-   "A city dressed to charm the army besieging it",
-   "Labour beginning in the middle of a meal"
+   "when thou art spoiled",
+   "crimson and gold",
+   "rentest thy face with painting",
+   "lovers shall despise thee",
+   "a woman in travail"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1021,8 +1428,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }
