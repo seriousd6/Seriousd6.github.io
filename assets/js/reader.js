@@ -1958,7 +1958,10 @@ function _renderIntroInReader(el, d, bookId, bookName, maxCh) {
   body += '<div class="ri-meta">' +
     '<span><strong>Author:</strong> ' + escHtml(d.author || '—') + '</span>' +
     '<span><strong>Date:</strong> '   + escHtml(d.date   || '—') + '</span>' +
-    '</div>';
+    '</div>' +
+    // The book's infographic: the same book on one page, with its drawings, places and time (/biblepedia/books/<book>/).
+    '<p class="ri-infographic"><a class="ri-map-chip" href="' + escHtml(_resolve('../../biblepedia/books/' + bookId + '/')) + '">' +
+      escHtml(d.title) + ' on one page: infographic →</a></p>';
 
   var kvFeat     = (d.key_verses && d.key_verses.length) ? d.key_verses[0] : null;
   var kvFeatRef  = kvFeat ? kvFeat.ref  : (d.key_verse  || null);

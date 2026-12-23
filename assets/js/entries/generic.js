@@ -17,6 +17,16 @@ if (dgMount) {
     .catch(function () { dgMount.remove(); });
 }
 
+// A book's infographic (/biblepedia/books/<book>/) draws its zoom and its poster, each into its own mount.
+var dgOnes = document.querySelectorAll('.bp-diagrams[data-diagram]');
+if (dgOnes.length) {
+  import('../biblepedia-diagrams.js').then(function (m) {
+    dgOnes.forEach(function (el) {
+      m.renderDiagram(el, el.getAttribute('data-diagram')).then(function (ok) { if (!ok) el.remove(); });
+    });
+  }).catch(function () { dgOnes.forEach(function (el) { el.remove(); }); });
+}
+
 // A Question page (/biblepedia/q/<slug>/) shows what a linked Biblepedia page is while the pointer rests on it.
 var qMain = document.querySelector('main[data-question]');
 if (qMain && document.getElementById('bp-peek-data')) {

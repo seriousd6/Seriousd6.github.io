@@ -1,0 +1,198 @@
+---
+// /biblepedia/books/<book>/ — the book's infographic: one book on one page.
+//
+// INTENT: a reader opens one book and sees, in order, who wrote it and why, the key passages, its shape, its place in
+//   the whole Bible, how the rest of Scripture uses it, its places and its time, where readers differ, and where to
+//   go deeper. Static, so it prints and opens offline; only the two diagrams (the zoom and the poster) draw in the
+//   browser, into .bp-diagrams[data-diagram] (assets/js/entries/generic.js).
+// CHANGE? The cards' data: src/lib/book-infographic.mjs (it names each card's source). The look:
+//   assets/css/book-infographic.css. Where readers differ: data/books/differ.json (N - theology reads it).
+// VERIFY: /biblepedia/books/ruth/ — Moab and Bethlehem on the map, Matthew 1:5 under the rest of Scripture, the zoom
+//   and the poster drawn, the poster's own numbers hidden (the header has them). Print preview shows every card.
+import Base from '../../../../layouts/Base.astro';
+import BpSearchBar from '../../../../components/BpSearchBar.astro';
+import { bookInfographics } from '../../../../lib/book-infographic.mjs';
+
+export async function getStaticPaths() {
+  return bookInfographics().map((p) => ({ params: { book: p.book.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const b = p.book, I = p.intro, c = p.ctx, m = p.map;
+const readHref = (r) => `/read/?ref=${encodeURIComponent(r)}`;
+const ot = b.testament === 'OT';
+const where = c.writtenWhere && c.writtenWhere.name ? c.writtenWhere.name + (c.whereConfidence && c.whereConfidence !== 'explicit' ? ` (${c.whereConfidence})` : '') : null;
+const sentTo = (c.sentTo || []).map((s) => s.name).join(', ');
+const TYPE = { quote: 'quotations', fulfillment: 'fulfilments', type: 'types', parallel: 'parallels', allusion: 'allusions', theme: 'shared themes' };
+const TYPE1 = { quote: 'quotes', fulfillment: 'fulfils', type: 'type', parallel: 'parallel', allusion: 'allusion', theme: 'theme' };
+const countLine = Object.entries(p.counts).sort((x, y) => y[1] - x[1]).map(([k, n]) => `${n} ${TYPE[k] || k}`).join(', ');
+const desc = `${b.name} on one page: who wrote it and when, key passages, its shape, its links across the Bible, its places and time, and where to go deeper.`;
+const tl = I.timeline || {};
+const verses = p.stats[1], minutes = p.stats[2];
+---
+
+<Base entry="generic" title={`${b.name}: the book on one page — Biblepedia — Kingdom Bible Study`} description={desc}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/book-infographic.css">
+</Fragment>
+<main class="bk-ig" data-book={b.id}>
+  <BpSearchBar />
+  <div class="container bp-page">
+    <nav class="bp-breadcrumb">
+      <a href="/biblepedia/">Biblepedia</a>
+      <span class="bp-breadcrumb__sep">›</span>
+      <a href="/biblepedia/books/">Books on one page</a>
+      <span class="bp-breadcrumb__sep">›</span>
+      <span>{b.name}</span>
+    </nav>
+
+    <header class="bk-ig-head">
+      <p class="bk-ig-kicker">Infographic · {ot ? 'Old' : 'New'} Testament · {b.genre}</p>
+      <h1>{b.name}</h1>
+      <p class="bk-ig-lede">{I.setting}</p>
+      <p class="bk-ig-stats">
+        <span><b>{b.chapters}</b> chapter{b.chapters > 1 ? 's' : ''}</span>
+        {verses && <span><b>{verses.toLocaleString('en')}</b> verses</span>}
+        {minutes && <span><b>{minutes}</b> to read aloud</span>}
+        {p.total > 0 && <span><b>{p.total.toLocaleString('en')}</b> links noted to other books</span>}
+      </p>
+      <nav class="bk-ig-nav" aria-label="On this page">
+        <a href="#setting">Setting</a><a href="#key">Key passages</a><a href="#shape">Shape</a><a href="#whole">In the whole Bible</a>
+        <a href="#uses">Across Scripture</a><a href="#places">Places and time</a>{p.differ && <a href="#differ">Where readers differ</a>}<a href="#deeper">Go deeper</a>
+      </nav>
+    </header>
+
+    <section id="setting" class="bk-ig-part">
+      <h2>The setting</h2>
+      <div class="bk-ig-facts">
+        <div><span>Who wrote it</span><b>{I.author}</b></div>
+        <div><span>When</span><b>{I.date}</b></div>
+        {where && <div><span>Where it was written</span><b>{where}</b></div>}
+        {sentTo && <div><span>Written to</span><b>{sentTo}</b></div>}
+        {c.settingEra && <div><span>Its time in the story</span><b>{c.settingEra}</b></div>}
+      </div>
+      <div class="bk-ig-grid">
+        <div class="bk-ig-card"><h3>Why it was written</h3><p>{I.purpose}</p></div>
+        {I.context && <div class="bk-ig-card"><h3>Its world</h3><p>{I.context}</p></div>}
+        {(I.key_people || []).length > 0 && <div class="bk-ig-card"><h3>Its people</h3>
+          <dl class="bk-ig-people">{I.key_people.map((k) => <><dt>{k.name}</dt><dd>{k.role}</dd></>)}</dl></div>}
+        {(I.themes || []).length > 0 && <div class="bk-ig-card"><h3>Its themes</h3><ul>{I.themes.map((t) => <li>{t}</li>)}</ul></div>}
+      </div>
+    </section>
+
+    <section id="key" class="bk-ig-part">
+      <h2>Key passages</h2>
+      <div class="bk-ig-grid">
+        {p.keys.map((k) => (
+          <figure class="bk-ig-card bk-ig-verse">
+            {k.text && <blockquote>{k.text}</blockquote>}
+            <figcaption><a class="ref" data-ref={k.ref} href={readHref(k.ref)}>{k.ref}</a> {k.text && <span class="bk-ig-bsb">BSB</span>}</figcaption>
+            {k.note && <p>{k.note}</p>}
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <section id="shape" class="bk-ig-part">
+      <h2>The shape of the book</h2>
+      <div class="bp-diagrams" data-diagram={p.zoomId}><p class="bk-ig-wait">The drawing of the book’s shape loads here.</p></div>
+      {(I.outline || []).length > 0 && <>
+        <h3>The outline in words</h3>
+        <ol class="bk-ig-outline">
+          {I.outline.map((o) => <li><a class="ref" data-ref={o.ref} href={readHref(o.ref)}>{o.chapters ? `${b.chapters > 1 ? 'Chapter' : 'Verse'}${/[–,-]/.test(o.chapters) ? 's' : ''} ${o.chapters}` : o.ref}</a> <span>{o.label}</span></li>)}
+        </ol>
+      </>}
+    </section>
+
+    <section id="whole" class="bk-ig-part">
+      <h2>{b.name} in the whole Bible</h2>
+      <div class="bp-diagrams" data-diagram={p.posterId}><p class="bk-ig-wait">The drawing of the book’s links loads here.</p></div>
+    </section>
+
+    <section id="uses" class="bk-ig-part">
+      <h2>{ot ? `How the rest of Scripture uses ${b.name}` : `How ${b.name} uses the Old Testament`}</h2>
+      <p class="bk-ig-lead">{p.total > 0 && <>The site’s notes link {b.name} to other books {p.total.toLocaleString('en')} times: {countLine}. Most often to {p.topBooks.map(([n, k], i) => <>{i > 0 && (i === p.topBooks.length - 1 ? ' and ' : ', ')}{n} ({k})</>)}. </>}{p.quoted.length === 0 && (ot ? `Among the main quotations the site lists, the New Testament does not quote ${b.name} word for word; it echoes it.` : `Among the main quotations the site lists, ${b.name} quotes no Old Testament passage word for word; it echoes many.`)}</p>
+      {(p.quoted.length > 0 || I.christ_connection) && <div class="bk-ig-grid">
+        {p.quoted.length > 0 && <div class="bk-ig-card">
+          <h3>{ot ? 'Quoted in the New Testament' : 'Where it quotes the Old Testament'}</h3>
+          <ul class="bk-ig-pairs">{p.quoted.slice(0, 12).map((q) => <li><a class="ref" data-ref={ot ? q.there : q.here} href={readHref(ot ? q.there : q.here)}>{ot ? q.there : q.here}</a> quotes <a class="ref" data-ref={ot ? q.here : q.there.split(';')[0]} href={readHref(ot ? q.here : q.there.split(';')[0])}>{ot ? q.here : q.there}</a>{q.marker && <span> — “{q.marker}”</span>}</li>)}</ul>
+          {p.quoted.length > 12 && <p class="bk-ig-small">And {p.quoted.length - 12} more.</p>}
+        </div>}
+        {I.christ_connection && <div class="bk-ig-card"><h3>Pointing to Christ</h3><p>{I.christ_connection}</p></div>}
+      </div>}
+      {p.pick.length > 0 && <div class="bk-ig-card bk-ig-echoes">
+        <h3>{ot ? 'Echoed in the New Testament' : 'Echoes of the Old Testament'}</h3>
+        <ul class="bk-ig-pairs">{p.pick.map((x) => <li><a class="ref" data-ref={x.from} href={readHref(x.from)}>{x.from}</a> and <a class="ref" data-ref={x.to} href={readHref(x.to)}>{x.to}</a> <span class="bk-ig-tag">{TYPE1[x.type] || x.type}</span>{x.note && <p>{x.note.length > 200 ? x.note.slice(0, 197).replace(/\s+\S*$/, '') + '…' : x.note}</p>}</li>)}</ul>
+      </div>}
+    </section>
+
+    <section id="places" class="bk-ig-part">
+      <h2>Places and time</h2>
+      <div class="bk-ig-grid bk-ig-grid--wide">
+        <div class="bk-ig-card">
+          <h3>Where it happens</h3>
+          {m ? <>
+            <svg class="bk-ig-map" viewBox={`0 0 ${m.W} ${m.H}`} role="img" aria-label={`Map of the places named in ${b.name}: ${p.places.map((x) => x.name).join(', ')}`}>
+              <rect class="bk-ig-map-bg" width={m.W} height={m.H} />
+              <path class="bk-ig-map-coast" d={m.coast} />
+              <path class="bk-ig-map-lake" d={m.lakes} />
+              <path class="bk-ig-map-river" d={m.rivers} />
+              {m.labels.map((l) => <text class="bk-ig-map-sea" x={l.x} y={l.y} text-anchor="middle">{l.t}</text>)}
+              {m.extra.map((x) => <g class={`bk-ig-map-${x.kind}`}><rect x={x.x - 5} y={x.y - 5} width="10" height="10" transform={`rotate(45 ${x.x} ${x.y})`} /></g>)}
+              {m.marks.map((x) => (
+                <a href={x.page ? `/biblepedia/${x.id}/` : undefined} aria-label={`${x.name}, named ${x.count} times`}>
+                  <circle class={x.conf === 'disputed' ? 'bk-ig-map-dot is-unsure' : 'bk-ig-map-dot'} cx={x.x} cy={x.y} r={Math.min(9, 3.5 + Math.sqrt(x.count))} />
+                  {x.lx != null && <text class="bk-ig-map-name" x={x.lx} y={x.ly} text-anchor={x.anchor}>{x.name}</text>}
+                </a>
+              ))}
+            </svg>
+            <p class="bk-ig-small">Dots: the places {b.name} names most, larger for more mentions; a hollow dot is a site that is not certain. Names that would crowd are in the list below.{m.extra.some((x) => x.kind === 'from') && ' A filled diamond: where it was written.'}{m.extra.some((x) => x.kind === 'to') && ' An open diamond: where it was sent.'}</p>
+            <p class="bk-ig-placelist">{p.places.map((x, i) => <>{i > 0 && ' · '}{x.page ? <a href={`/biblepedia/${x.id}/`}>{x.name}</a> : x.name} <span>{x.count}</span></>)}</p>
+          </> : <p>{b.name} names no place on the site’s map{where ? `; it was written in ${where}` : ''}{sentTo ? `, to ${sentTo}` : ''}.</p>}
+        </div>
+        <div class="bk-ig-card">
+          <h3>When it happens</h3>
+          <ol class="bk-ig-time">
+            {(tl.before || []).map((t) => <li class="is-before"><span>{t.year}</span><a class="ref" data-ref={t.ref} href={readHref(t.ref)}>{t.label}</a></li>)}
+            <li class="is-now"><span>{tl.date || I.date}</span><b>{b.name}</b>{c.settingEra && <em>{c.settingEra}</em>}</li>
+            {(tl.after || []).map((t) => <li class="is-after"><span>{t.year}</span><a class="ref" data-ref={t.ref} href={readHref(t.ref)}>{t.label}</a></li>)}
+          </ol>
+          <p class="bk-ig-small">Dates are approximate, and scholars date many of them differently. <a href={`/timeline/`}>The whole timeline →</a></p>
+        </div>
+      </div>
+    </section>
+
+    {p.differ && (
+      <section id="differ" class="bk-ig-part">
+        <h2>Where readers differ</h2>
+        {p.differ.intro && <p class="bk-ig-lead">{p.differ.intro}</p>}
+        <div class="bk-ig-grid">
+          {p.differ.points.map((d) => (
+            <div class="bk-ig-card">
+              <h3>{d.q}</h3>
+              {d.common && <p><b>Common ground.</b> {d.common}</p>}
+              <ul class="bk-ig-views">{d.views.map((v) => <li><b>{v.who}</b> {v.say}</li>)}</ul>
+              {(d.refs || []).length > 0 && <p class="bk-ig-small">{d.refs.map((r, i) => <>{i > 0 && ' · '}<a class="ref" data-ref={r} href={readHref(r)}>{r}</a></>)}</p>}
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section id="deeper" class="bk-ig-part">
+      <h2>Go deeper</h2>
+      <ul class="bk-ig-links">
+        <li><a href={readHref(`${b.name} 1`)}>Read {b.name}</a><span>in the reader, with notes on every verse</span></li>
+        {p.guides.map((g) => <li><a href={'/' + g.url.replace(/^\//, '').replace(/index\.html$/, '')}>Group guide</a><span>{g.sessions} sessions{g.covers ? ' · ' + g.covers : ''}</span></li>)}
+        {p.treatment && <li><a href={'/' + p.treatment.url.replace(/^\//, '').replace(/index\.html$/, '')}>Full Treatment</a><span>the book chapter by chapter</span></li>}
+        {p.article && <li><a href={`/biblepedia/${p.article.id}/`}>{p.article.title}</a><span>the Biblepedia article, with its drawings{p.diagrams.length ? ` (${p.diagrams.length} more)` : ''}</span></li>}
+        <li><a href={`/study/passage/?ref=${encodeURIComponent(b.name + ' 1')}`}>Passage Study</a><span>words, people, places and voices for any chapter</span></li>
+      </ul>
+      <nav class="bk-ig-turn" aria-label="Other books">
+        {p.prev ? <a href={`/biblepedia/books/${p.prev.id}/`}>← {p.prev.name}</a> : <span></span>}
+        <a href="/biblepedia/books/">All 66 books</a>
+        {p.next ? <a href={`/biblepedia/books/${p.next.id}/`}>{p.next.name} →</a> : <span></span>}
+      </nav>
+    </section>
+  </div>
+</main>
+</Base>

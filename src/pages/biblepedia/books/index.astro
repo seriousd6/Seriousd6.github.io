@@ -1,0 +1,36 @@
+---
+// /biblepedia/books/ — every book's infographic, in Bible order.
+// INTENT: the way in to the 66 one-page books (src/pages/biblepedia/books/[book]/index.astro).
+// VERIFY: 39 Old Testament and 27 New Testament books, each a link with its chapters and its setting in a line.
+import Base from '../../../layouts/Base.astro';
+import BpSearchBar from '../../../components/BpSearchBar.astro';
+import { bookInfographics } from '../../../lib/book-infographic.mjs';
+
+const all = bookInfographics();
+const shelves = [['Old Testament', all.filter((p) => p.book.testament === 'OT')], ['New Testament', all.filter((p) => p.book.testament === 'NT')]];
+const short = (s) => (s.length > 120 ? s.slice(0, 117).replace(/\s+\S*$/, '') + '…' : s);
+---
+
+<Base entry="generic" title="Books on one page — Biblepedia — Kingdom Bible Study" description="Every book of the Bible on one page: its setting, key passages, shape, links across Scripture, places and time.">
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/book-infographic.css">
+</Fragment>
+<main class="bk-ig">
+  <BpSearchBar />
+  <div class="container bp-page">
+    <nav class="bp-breadcrumb"><a href="/biblepedia/">Biblepedia</a><span class="bp-breadcrumb__sep">›</span><span>Books on one page</span></nav>
+    <header class="bk-ig-head">
+      <h1>Books on one page</h1>
+      <p class="bk-ig-lede">Each book of the Bible as an infographic: who wrote it and when, its key passages, its shape, how the rest of Scripture uses it, its places and its time.</p>
+    </header>
+    {shelves.map(([name, list]) => (
+      <section class="bk-ig-part">
+        <h2>{name}</h2>
+        <ul class="bk-ig-shelf">
+          {list.map((p) => <li><a href={`/biblepedia/books/${p.book.id}/`}><b>{p.book.name}</b><span>{p.book.chapters} ch · {p.intro.date}</span></a><p>{short(p.intro.setting || '')}</p></li>)}
+        </ul>
+      </section>
+    ))}
+  </div>
+</main>
+</Base>

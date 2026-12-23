@@ -1952,6 +1952,14 @@ function _cardsHtml(d, slug) {
   }).join('') + '</p>' : '');
 }
 
+// A book's zoom and poster lead to the book's infographic (/biblepedia/books/<book>/), except on that page itself.
+function _bookPageLink(d) {
+  if (!d.book || !(d.kind === 'poster' || /^zoom-/.test(d.id))) return '';
+  if (typeof location !== 'undefined' && /\/biblepedia\/books\//.test(location.pathname)) return '';
+  var id = String(d.book).toLowerCase().replace(/[^a-z0-9]/g, '');
+  return '<a class="bp-dg-bookpage" href="' + _e(BIBLEPEDIA_URL + 'books/' + id + '/') + '">' + _e(d.book) + ' on one page (infographic)</a> · ';
+}
+
 function _figureHtml(d, open, slug) {
   if (d.kind === 'shapes') d = _shapesFor(d, slug);
   var svg = d.kind === 'tree' ? _treeSvg(d, slug) : d.kind === 'lanes' ? _lanesSvg(d, slug) : d.kind === 'plan' ? _planSvg(d, slug)
@@ -2004,7 +2012,7 @@ function _figureHtml(d, open, slug) {
     (d.kind === 'wheel' && d.also ? '<p class="bp-diagram__caption">' + _e(d.also) + '</p>' : '') +
     (d.kind === 'weeks' ? _weeksNotes(d) : '') +
     (d.kind === 'days' ? '' : '<p class="bp-diagram__caption">' + _e(d.caption) + '</p>') +
-    '<p class="bp-diagram__foot">' + (refs ? 'Read: ' + refs + ' · ' : '') + (links ? links + ' · ' : '') +
+    '<p class="bp-diagram__foot">' + _bookPageLink(d) + (refs ? 'Read: ' + refs + ' · ' : '') + (links ? links + ' · ' : '') +
       '<a href="' + _e(BIBLEPEDIA_URL + '?cat=diagrams') + '">All diagrams</a></p>' +
     '</details>';
 }
