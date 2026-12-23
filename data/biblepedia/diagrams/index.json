@@ -790,7 +790,8 @@
    "one-another"
   ],
   "mercy": [
-   "word-love"
+   "word-love",
+   "word-mercy"
   ],
   "grace": [
    "word-grace-and-faith",
@@ -1139,6 +1140,34 @@
   "john-calvin": [
    "reformation-era"
   ],
+  "redemption": [
+   "word-redeem",
+   "bible-story-arc"
+  ],
+  "redeemer": [
+   "word-redeem"
+  ],
+  "goel": [
+   "word-redeem"
+  ],
+  "ransom": [
+   "word-redeem"
+  ],
+  "peace": [
+   "word-peace"
+  ],
+  "compassion": [
+   "word-mercy"
+  ],
+  "light": [
+   "word-light"
+  ],
+  "poetry-hebrew": [
+   "chiasms"
+  ],
+  "poetry": [
+   "chiasms"
+  ],
   "i-am-that-i-am": [
    "i-am-sayings"
   ],
@@ -1265,9 +1294,6 @@
   "fall-of-man": [
    "bible-story-arc",
    "two-adams"
-  ],
-  "redemption": [
-   "bible-story-arc"
   ],
   "church": [
    "one-another",
@@ -1657,7 +1683,8 @@
   "amos": [
    "kings-and-prophets",
    "canon-bookshelf",
-   "prophets-and-empires"
+   "prophets-and-empires",
+   "chiasms"
   ],
   "hosea": [
    "kings-and-prophets",
@@ -1700,6 +1727,7 @@
    "seventy-weeks",
    "exile",
    "prophets-and-empires",
+   "chiasms",
    "prayers-in-the-bible"
   ],
   "ezekiel": [
@@ -1788,6 +1816,7 @@
   "noah": [
    "genealogy-of-jesus",
    "lifespans-adam-to-abraham",
+   "chiasms",
    "hall-of-faith",
    "covenant-signs"
   ],
@@ -2789,7 +2818,8 @@
    "table-of-nations"
   ],
   "flood": [
-   "lifespans-adam-to-abraham"
+   "lifespans-adam-to-abraham",
+   "chiasms"
   ],
   "persia": [
    "between-the-testaments"
@@ -5496,6 +5526,26 @@
   {
    "section": "Across Scripture",
    "period": "The Bible as a whole",
+   "id": "chiasms",
+   "title": "Chiasms: passages that mirror themselves",
+   "kind": "Mirror pattern",
+   "family": "compare",
+   "books": [
+    "Genesis",
+    "Isaiah",
+    "Daniel",
+    "Amos"
+   ],
+   "thumb": true,
+   "blurb": "Passages that mirror themselves, A B C then C B A: two plain in the text, three scholars' proposals with who made them.",
+   "articles": [
+    "poetry-hebrew",
+    "poetry"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "The Bible as a whole",
    "id": "bible-story-arc",
    "title": "The Bible's story in acts",
    "kind": "Teaching picture",
@@ -6875,6 +6925,66 @@
    "blurb": "Every verse with kavod or doxa, marked along the whole Bible.",
    "articles": [
     "glory"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Key words across the Bible",
+   "id": "word-redeem",
+   "title": "Where \"redeem\" falls across the Bible",
+   "kind": "Where a word falls",
+   "family": "compare",
+   "books": [],
+   "thumb": true,
+   "blurb": "Every verse with the Bible's words for redeem and ransom, Hebrew ga'al and padah and Greek lutroo and its kin, book by book.",
+   "articles": [
+    "redemption",
+    "redeemer",
+    "goel",
+    "ransom"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Key words across the Bible",
+   "id": "word-peace",
+   "title": "Where \"peace\" falls across the Bible",
+   "kind": "Where a word falls",
+   "family": "compare",
+   "books": [],
+   "thumb": true,
+   "blurb": "Every verse with shalom or eirene, the Bible's words for peace, book by book.",
+   "articles": [
+    "peace"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Key words across the Bible",
+   "id": "word-mercy",
+   "title": "Where \"mercy\" falls across the Bible",
+   "kind": "Where a word falls",
+   "family": "compare",
+   "books": [],
+   "thumb": true,
+   "blurb": "Every verse with the Bible's words for mercy and compassion, racham, chanan, eleos, book by book; chesed is on the chart for love.",
+   "articles": [
+    "mercy",
+    "compassion"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Key words across the Bible",
+   "id": "word-light",
+   "title": "Where \"light\" falls across the Bible",
+   "kind": "Where a word falls",
+   "family": "compare",
+   "books": [],
+   "thumb": true,
+   "blurb": "Every verse with or or phos, the Bible's words for light, from Genesis 1 to Revelation 22.",
+   "articles": [
+    "light"
    ]
   },
   {

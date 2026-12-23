@@ -2804,6 +2804,66 @@ reformation_era = {
     "members": ["versions-authorized"],
 }
 
+# ── 66. Chiasms: passages whose parts mirror each other ─────────────────────────────────────
+def cl(k, t, ref=None): return {"k": k, "t": t, **({"ref": ref} if ref else {})}
+chiasms = {
+    "id": "chiasms", "kind": "chiasm",
+    "title": "Chiasms: passages that mirror themselves",
+    "caption": "A chiasm (from the Greek letter chi, X) sets parts in a mirror: A B C, then C B A, often with the weight at the turn. The "
+               "first two are plain in any translation. The longer three are scholars' proposals, each named with who made it; they are argued, "
+               "not settled, and other readers outline the same passages differently.",
+    "figures": [
+        {"title": "Life for life", "ref": "Genesis 9:6", "by": "Plain in the verse; in Hebrew the six words mirror exactly.", "lines": [
+            cl("A", "Whoever sheds"), cl("B", "the blood"), cl("C", "of man,"), cl("C'", "by man"), cl("B'", "his blood"), cl("A'", "will be shed"),
+        ], "note": "The reason follows: \"for in His own image God has made mankind\" (Genesis 9:6)."},
+        {"title": "Hearts, ears, eyes", "ref": "Isaiah 6:10", "by": "Plain in the verse; Jesus quotes it in Matthew 13:15.", "lines": [
+            cl("A", "Make the hearts of this people calloused;"), cl("B", "deafen their ears"), cl("C", "and close their eyes."),
+            cl("C'", "Otherwise they might see with their eyes,"), cl("B'", "hear with their ears,"), cl("A'", "understand with their hearts, and turn and be healed."),
+        ]},
+        {"title": "The flood", "ref": "Genesis 6:10-9:19", "by": "Proposed by Gordon Wenham (1978); shortened here.", "lines": [
+            cl("A", "Noah and his three sons", "Genesis 6:10"),
+            cl("B", "God will establish His covenant; the ark", "Genesis 6:18"),
+            cl("C", "Food gathered for the ark", "Genesis 6:21"),
+            cl("D", "Seven days, then forty days of rain", "Genesis 7:4"),
+            cl("E", "The waters cover the mountaintops", "Genesis 7:20"),
+            cl("F", "The waters prevail 150 days", "Genesis 7:24"),
+            cl("X", "\"But God remembered Noah\"", "Genesis 8:1"),
+            cl("F'", "After 150 days the waters go down", "Genesis 8:3"),
+            cl("E'", "The tops of the mountains are seen", "Genesis 8:5"),
+            cl("D'", "Forty days, then waiting seven days", "Genesis 8:6-12"),
+            cl("C'", "All things given as food", "Genesis 9:3"),
+            cl("B'", "God establishes His covenant", "Genesis 9:9"),
+            cl("A'", "Noah's three sons come out of the ark", "Genesis 9:18-19"),
+        ], "note": "The days are told twice: as a mirror here, and as a calendar of months and days through the year of the flood."},
+        {"title": "Seek Me and live", "ref": "Amos 5:1-17", "by": "Proposed by Jan de Waard (1977).", "lines": [
+            cl("A", "A lament over Israel", "Amos 5:1-3"),
+            cl("B", "\"Seek Me and live!\"", "Amos 5:4-6"),
+            cl("C", "They turn justice into wormwood", "Amos 5:7"),
+            cl("X", "The Maker of the stars and the sea: \"the LORD is His name\"", "Amos 5:8-9"),
+            cl("C'", "They hate the one who speaks with integrity", "Amos 5:10-13"),
+            cl("B'", "\"Seek good, not evil, so that you may live.\"", "Amos 5:14-15"),
+            cl("A'", "Wailing in all the squares", "Amos 5:16-17"),
+        ]},
+        {"title": "Daniel's Aramaic chapters", "ref": "Daniel 2-7", "by": "Proposed by Adrien Lenglet (1972); the Aramaic runs from Daniel 2:4 to the end of chapter 7.", "lines": [
+            cl("A", "Four kingdoms, then God's kingdom that \"will never be destroyed\"", "Daniel 2:44"),
+            cl("B", "Three men kept alive in the fiery furnace", "Daniel 3"),
+            cl("C", "A proud king humbled: Nebuchadnezzar", "Daniel 4"),
+            cl("C'", "A proud king judged: Belshazzar", "Daniel 5"),
+            cl("B'", "Daniel kept alive in the lions' den", "Daniel 6"),
+            cl("A'", "Four beasts, then the kingdom \"that will never be destroyed\"", "Daniel 7:14"),
+        ]},
+    ],
+    "views": [{"title": "Seen or made?",
+               "text": "Some mirrors are beyond doubt, like Genesis 9:6. Longer proposals are harder to judge, because with enough freedom a pattern can be "
+                       "found almost anywhere. Scholars test them by asking whether the matching parts use the same words, whether the centre is "
+                       "the passage's point, and whether the outline leaves nothing out. Readers who doubt a proposal still find that it points to "
+                       "real echoes in the text."}],
+    "refs": ["Genesis 9:6", "Isaiah 6:9-10", "Genesis 6-9", "Amos 5:1-17", "Daniel 2-7"],
+    "articles": ["poetry-hebrew", "poetry"],
+    "first_on": [],
+    "members": ["flood", "noah", "amos", "daniel"],
+}
+
 # ── 44. Nehemiah's gates ────────────────────────────────────────────────────────────────────
 # Nehemiah 3 in order round the wall, from the Sheep Gate west, south, and up the east side.
 def wg(n, label, a, builders, mark=False):
@@ -3957,6 +4017,19 @@ word_right = barcode("word-righteousness", "Where \"righteousness\" falls across
     "Hebrew tsedaqah and tsedeq, and Greek dikaiosune.", ["H6666", "H6664", "G1343"], ["righteousness"])
 word_glory = barcode("word-glory", "Where \"glory\" falls across the Bible",
     "Hebrew kavod and Greek doxa.", ["H3519", "G1391"], ["glory"])
+word_redeem = barcode("word-redeem", "Where \"redeem\" falls across the Bible",
+    "Hebrew ga'al (to redeem as next of kin) and padah (to ransom), and Greek lutroo and apolutrosis (to ransom, redemption) and exagorazo (to buy out).",
+    ["H1350", "H6299", "G3084", "G629", "G1805"], ["redemption", "redeemer", "goel", "ransom"],
+    "Ga'al also names the avenger of blood, the next of kin who answered for a death (Numbers 35:19), so not every mark is about buying back.")
+word_peace = barcode("word-peace", "Where \"peace\" falls across the Bible",
+    "Hebrew shalom and Greek eirene.", ["H7965", "G1515"], ["peace"],
+    "Shalom is wider than the absence of war: the BSB also renders it safely, prosperity and well-being.")
+word_mercy = barcode("word-mercy", "Where \"mercy\" falls across the Bible",
+    "Hebrew racham, the noun and the verb (compassion, a word close to the word for womb), and chanan (to be gracious), and Greek eleos and eleeo (mercy, to show mercy).",
+    ["H7356", "H7355", "H2603", "G1656", "G1653"], ["mercy", "compassion"],
+    "Chesed, which older Bibles often render mercy, is on the chart for love.")
+word_light = barcode("word-light", "Where \"light\" falls across the Bible",
+    "Hebrew or and Greek phos.", ["H216", "G5457"], ["light"])
 assert _BC_TOTAL > 31000
 
 # ── 57. Contemporaries: the prophets beside the kings of the nations, 800-560 BC ──────────────
@@ -4049,6 +4122,12 @@ for _dg in (tabernacle_walk, alive_in_jesus_day):
     cardlib.check_quotes(_dg["caption"], _dg["id"])
     for _v in _dg.get("views", []): cardlib.check_quotes(_v["text"], _dg["id"])
     for _x in _dg.get("shapes", []): cardlib.check_quotes(_x.get("note"), _dg["id"] + " " + _x["k"])
+for _f in chiasms["figures"]:                     # a line with no ref of its own is the verse's own words; quoted words in a line are checked at its ref
+    cardlib.check_quotes(_f.get("note"), "chiasms")
+    for _l in _f["lines"]:
+        if "ref" not in _l: cardlib.check_quote(_l["t"], _f["ref"], "chiasms " + _f["title"])
+        for _q in re.findall(r'"([^"]+)"', _l["t"]): cardlib.check_quote(_q, _l["ref"], "chiasms " + _f["title"])
+for _v in chiasms["views"]: cardlib.check_quotes(_v["text"], "chiasms")
 
 # ── 60. Every book by its shape: the zooms' rows as one line a book, books built alike side by side ───
 # David chose this 2026-12-22 (option C of the book-line mockups) in place of the outline bands. Each line is built
@@ -4097,7 +4176,7 @@ book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by it
                               "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
                "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
                "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era) + tuple(t[2] for t in TEACH)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era, word_redeem, word_peace, word_mercy, word_light, chiasms) + tuple(t[2] for t in TEACH)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4114,6 +4193,8 @@ def _items(d):   # every linked person, event or part in a diagram
             for k in ("shared", "left", "right"): out += [x for x in s.get(k, []) if "n" in x]
         return out
     if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn", "barcode"):
+        return [{"a": a} for a in d.get("members", []) if has(a)]
+    if d["kind"] == "chiasm":
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "measures":
         return [r for L in d["ladders"] for r in L["rows"] if r.get("a")] + [{"a": a} for a in d.get("members", []) if has(a)]
@@ -4156,7 +4237,7 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step", "chiasm": "Mirror pattern"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "tabernacle-walk": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
@@ -4171,10 +4252,10 @@ PERIODS = [
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
     ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "alive-in-jesus-day", "herods-temple", "jewish-parties", "money-in-wages", "weights-and-measures"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes"]),
+    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes", "chiasms"]),
     ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
-                                                       "word-covenant", "word-righteousness", "word-glory"]),
+                                                       "word-covenant", "word-righteousness", "word-glory", "word-redeem", "word-peace", "word-mercy", "word-light"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "reformation-era", "baptism-views", "lords-supper-views", "order-of-salvation"]),
     ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
     ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
@@ -4196,7 +4277,7 @@ PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
 FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
           "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan", "cards": "compare",
           "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
-          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel"}
+          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel", "chiasm": "compare"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
 BOOK_NAMES = [b["n"] for b in SHELF_OT + SHELF_NT]
 _BOOK_ALIAS = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}
@@ -4255,6 +4336,11 @@ BLURB = {
     "jerusalem-growing": "How the city grew: David's town on the eastern ridge, Solomon's temple, Hezekiah's western hill, Nehemiah's wall and the walls of Jesus' day.",
     "canon-bookshelf": "All 66 books on a shelf, coloured by kind (law, history, wisdom, prophets, gospels, letters), each spine as tall as the book is long.",
     "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",
+    "word-redeem": "Every verse with the Bible's words for redeem and ransom, Hebrew ga'al and padah and Greek lutroo and its kin, book by book.",
+    "word-peace": "Every verse with shalom or eirene, the Bible's words for peace, book by book.",
+    "word-mercy": "Every verse with the Bible's words for mercy and compassion, racham, chanan, eleos, book by book; chesed is on the chart for love.",
+    "word-light": "Every verse with or or phos, the Bible's words for light, from Genesis 1 to Revelation 22.",
+    "chiasms": "Passages that mirror themselves, A B C then C B A: two plain in the text, three scholars' proposals with who made them.",
     "weights-and-measures": "The Bible's measures of length, grain, oil and distance as ladders, each unit cut into the next, marking which steps Scripture itself gives.",
     "reformation-era": "Three centuries around the Reformation to scale: Wycliffe to Westminster, the Bibles printed, and the councils and confessions, dates only.",
     "money-in-wages": "Every coin and sum in the New Testament measured in days' wages, from the widow's mite to ten thousand talents, and the Old Testament weights.",
@@ -4301,6 +4387,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures", "chiasm") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

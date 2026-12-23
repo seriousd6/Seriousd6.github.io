@@ -1731,6 +1731,23 @@ function _glyph(g) {
 }
 // ── Measures (ladders of units: each bar one unit, cut into the next smaller one) ───────────
 // d.ladders: [{title, sub?, rows: [{unit, size, ref, src: 'text'|'later', parts?, of?, a?, note?}]}]
+// ── Chiasm (a passage whose parts mirror each other: A B C ... C' B' A', set in by depth) ───
+// d.figures: [{title, ref, by, note?, lines: [{k: 'A' | "A'" | 'X', t, ref?}]}]; X is the centre.
+function _chiasmHtml(d, slug) {
+  var ABC = 'ABCDEFGHIJ';
+  return '<div class="bp-dg-chiasms">' + d.figures.map(function (f) {
+    var lines = f.lines.map(function (l) {
+      var mid = l.k === 'X', depth = mid ? f.lines.length : ABC.indexOf(l.k.charAt(0));
+      if (mid) depth = Math.max.apply(null, f.lines.filter(function (x) { return x.k !== 'X'; }).map(function (x) { return ABC.indexOf(x.k.charAt(0)); })) + 1;
+      return '<li class="bp-dg-chi__line' + (mid ? ' is-mid' : '') + ' is-t' + (depth % 5) + '" style="--d:' + depth + '">' +
+        '<b class="bp-dg-chi__k">' + (mid ? '&#9733;' : _e(l.k)) + '</b> <span>' + _e(l.t) + '</span>' + (l.ref ? ' ' + _refSpan(l.ref) : '') + '</li>';
+    }).join('');
+    return '<section class="bp-dg-chi"><h4 class="bp-dg-chi__title">' + _e(f.title) + ' ' + _refSpan(f.ref) + '</h4>' +
+      '<p class="bp-dg-chi__by">' + _e(f.by) + '</p><ol class="bp-dg-chi__lines">' + lines + '</ol>' +
+      (f.note ? '<p class="bp-dg-chi__note">' + _e(f.note) + '</p>' : '') + '</section>';
+  }).join('') + '</div>';
+}
+
 function _measuresHtml(d, slug) {
   var lad = d.ladders.map(function (L) {
     var rows = L.rows.map(function (r) {
@@ -1792,6 +1809,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'compare' ? _compareHtml(d, slug)
            : d.kind === 'cards' ? _cardsHtml(d, slug)
            : d.kind === 'measures' ? _measuresHtml(d, slug)
+           : d.kind === 'chiasm' ? _chiasmHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
            : d.kind === 'zoom' ? '<div class="bp-diagram__scroll" tabindex="0">' + _zoomSvg(d) + '</div>' + _zoomList(d)
            : d.kind === 'shapes' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shapesSvg(d, slug) + '</div>' + _shapesList(d, slug)
