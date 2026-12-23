@@ -2,6 +2,8 @@
 // /answers/reasons-for-faith/ — the front door to the apologetics answers (Step 13, Phase 1).
 import Base from '../../../layouts/Base.astro';
 import { hub } from '../../../lib/apologetics-hub.mjs';
+import AnswerFind from '../../../components/AnswerFind.astro';
+import { answerFindKey } from '../../../lib/answers-topics.mjs';
 import { answerDiagrams } from '../../../lib/answer-diagrams.mjs';
 const dgIds = answerDiagrams('reasons-for-faith');
 const groups = hub();
@@ -26,13 +28,14 @@ const groups = hub();
     <p class="rff-eyebrow"><a href="/answers/">Answers</a> · Reasons for faith</p>
     <h1>Reasons for faith</h1>
     <p class="rff-lead">“Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect” (<a class="ref" data-ref="1 Peter 3:15" href="/read/?ref=1%20Peter%203%3A15">1 Peter 3:15</a>). Start with the question you are asking. Each answer gives the plain answer first, then the evidence, and the strongest objection with the church’s reply.</p>
+    <AnswerFind scope=".rff" placeholder="Search these answers: resurrection, evil, science…" />
     {groups.map(g => (
       <section>
         <h2>{g.q}</h2>
-        <ul>{g.list.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
+        <ul>{g.list.map(a => <li data-k={answerFindKey(a)} data-kind="answer"><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
       </section>
     ))}
-    {dgIds.length > 0 && <div class="bp-diagrams ans-diagrams" data-answer="reasons-for-faith" style="margin-top:2rem"></div>}
+    {dgIds.length > 0 && <div data-find-hide class="bp-diagrams ans-diagrams" data-answer="reasons-for-faith" style="margin-top:2rem"></div>}
     <div class="rff-more">
       <a href="/answers/teachings/">Teachings and movements →</a>
       <a href="/library/subjects/doubts/">Reasons to believe in the Library →</a>

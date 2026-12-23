@@ -3,6 +3,8 @@
 // It lists only answers that are live; the full list it will grow into is docs/plans/apologetics-pages.md.
 import Base from '../../../layouts/Base.astro';
 import { teachings } from '../../../lib/apologetics-hub.mjs';
+import AnswerFind from '../../../components/AnswerFind.astro';
+import { answerFindKey } from '../../../lib/answers-topics.mjs';
 import { answerDiagrams } from '../../../lib/answer-diagrams.mjs';
 const dgIds = answerDiagrams('teachings');
 const { own, early } = teachings();
@@ -27,19 +29,20 @@ const { own, early } = teachings();
     <p class="tmv-eyebrow"><a href="/answers/">Answers</a> · Teachings and movements</p>
     <h1>Teachings and movements</h1>
     <p class="tmv-lead">What other groups and faiths teach, stated first from their own sources; where it parts from what the church has always confessed; and the answer from Scripture. These pages answer teachings, not people, and speak to the reader who belongs to one of these groups with respect.</p>
+    <AnswerFind scope=".tmv" placeholder="Search these teachings: Mormons, Islam, Arius…" />
     {own.length > 0 && (
       <section>
         <h2>A to Z</h2>
-        <ul>{own.map(a => <li><a href={`/answers/${a.slug}/`}>{a.title}</a></li>)}</ul>
+        <ul>{own.map(a => <li data-k={answerFindKey(a)} data-kind="answer"><a href={`/answers/${a.slug}/`}>{a.title}</a></li>)}</ul>
       </section>
     )}
     {early.length > 0 && (
       <section>
         <h2>{own.length ? 'Shorter answers' : 'Answers so far'}</h2>
-        <ul>{early.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
+        <ul>{early.map(a => <li data-k={answerFindKey(a)} data-kind="answer"><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
       </section>
     )}
-    {dgIds.length > 0 && <div class="bp-diagrams ans-diagrams" data-answer="teachings" style="margin-top:2rem"></div>}
+    {dgIds.length > 0 && <div data-find-hide class="bp-diagrams ans-diagrams" data-answer="teachings" style="margin-top:2rem"></div>}
     <div class="tmv-more">
       <a href="/answers/reasons-for-faith/">Reasons for faith →</a>
       <a href="/library/subjects/islam/">Answering Islam in the Library →</a>

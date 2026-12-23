@@ -64,6 +64,10 @@ const ADDED = {
 const WRITTEN = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8'));
 export const writtenGroups = WRITTEN.groups;
 export const writtenOrder = WRITTEN.answers.map(a => a.slug);
+// What the search box on an answers list matches (src/components/AnswerFind.astro): a written answer's question, title and
+// Asked phrasings; for a topic, its title.
+export const findKey = (...parts) => parts.flat().filter(Boolean).join(' | ').toLowerCase().replace(/[’‘]/g, "'");
+export const answerFindKey = (a) => findKey(a.question, a.title, a.asked);
 const siteRef = (r) => r.replace(/^Psalm /, 'Psalms ');
 for (const a of WRITTEN.answers) PINNED[a.slug] = a.keys.map(siteRef);
 const firstVerse = (r) => r.replace(/-[\d:]+$/, '');

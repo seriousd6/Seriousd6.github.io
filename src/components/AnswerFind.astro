@@ -1,0 +1,79 @@
+---
+// A search box that filters the answer list on its page as you type; Enter (or the button) searches the whole site.
+// Mark each item it should match with data-k={findKey(...)} and data-kind="answer" or "topic". Inside `scope`, a
+// <section> or <details> with no matching item is hidden while a search is typed, and so is anything marked data-find-hide.
+// Used by /answers/, /answers/reasons-for-faith/ and /answers/teachings/.
+interface Props { scope: string; placeholder: string; label?: string }
+const { scope, placeholder, label = 'Search the answers' } = Astro.props;
+---
+<form class="ans-find" action="/search/" method="get" role="search">
+  <input id="ans-find-q" name="q" type="search" autocomplete="off" aria-label={label} aria-describedby="ans-find-count" placeholder={placeholder} />
+  <button type="submit">Search</button>
+</form>
+<p class="ans-find-count" id="ans-find-count" aria-live="polite"></p>
+<style is:inline>
+  .ans-find { display: flex; gap: 0.5rem; margin: 0 0 0.5rem; }
+  .ans-find input { flex: 1; min-width: 0; font: inherit; font-family: var(--font-ui); font-size: 1rem; padding: 0.6rem 0.8rem; border: 1px solid var(--color-border); border-radius: 8px; background: var(--color-bg, #fff); color: inherit; }
+  .ans-find button { font-family: var(--font-ui); font-size: 0.95rem; font-weight: 600; padding: 0.6rem 1rem; border: 1px solid var(--color-border); border-radius: 8px; background: none; color: inherit; cursor: pointer; }
+  .ans-find-count { font-family: var(--font-ui); color: var(--color-muted); font-size: 0.88rem; margin: 0 0 1.2rem; min-height: 1.2em; }
+  [data-k][hidden], .ans-find-hidden { display: none !important; }
+</style>
+<script is:inline define:vars={{ scope }}>
+  (function () {
+    var box = document.getElementById('ans-find-q'), count = document.getElementById('ans-find-count');
+    if (!box) return;
+    // This script runs above the list it filters, so it gathers the list at the first search, once the page is there.
+    var items, keys, parts, extra;
+    function gather() {
+      var root = document.querySelector(scope);
+      items = root ? Array.prototype.slice.call(root.querySelectorAll('[data-k]')) : [];
+      keys = items.map(function (el) { return ' ' + el.getAttribute('data-k').replace(/[^a-z0-9']+/g, ' '); });
+      parts = root ? Array.prototype.slice.call(root.querySelectorAll('section, details')).filter(function (el) { return el.querySelector('[data-k]'); }) : [];
+      extra = root ? Array.prototype.slice.call(root.querySelectorAll('[data-find-hide]')) : [];
+    }
+    var STOP = /^(a|an|the|is|are|was|be|do|does|did|i|my|me|we|to|of|in|on|at|and|or|for|it|what|why|how|who|when|should|can|about|bible|say|says)$/;
+    var hit = function (k, w) { return k.indexOf(' ' + w) !== -1; };
+    function words(q) {
+      return q.toLowerCase().replace(/[’‘]/g, "'").split(/[^a-z0-9']+/).map(function (w) { return w.replace(/'s$|^'+|'+$/g, ''); })
+        .filter(function (w) { return w && !STOP.test(w); });
+    }
+    function plural(n, one) { return n + ' ' + one + (n === 1 ? '' : 's'); }
+    function run() {
+      if (!items || !items.length) gather();
+      var ws = words(box.value);
+      if (!ws.length) {
+        items.forEach(function (el) { el.hidden = false; });
+        parts.forEach(function (el) { el.classList.remove('ans-find-hidden'); if (el.tagName === 'DETAILS') el.open = false; });
+        extra.forEach(function (el) { el.classList.remove('ans-find-hidden'); });
+        count.textContent = box.value.trim() ? 'Type a word to look for.' : '';
+        return;
+      }
+      // A word matches where a word in the key starts with it. Show what matches every word; if nothing does,
+      // leave out the commonest words one at a time ("is it ok to be gay" → "gay"), and say so.
+      var use = ws.filter(function (w) { return keys.some(function (k) { return hit(k, w); }); })
+        .sort(function (a, b) { return keys.filter(function (k) { return hit(k, a); }).length - keys.filter(function (k) { return hit(k, b); }).length; });
+      var show = function (k) { return use.length && use.every(function (w) { return hit(k, w); }); };
+      while (use.length > 1 && !keys.some(show)) use.pop();
+      // Count pages, not links: an answer may be listed twice on a page.
+      var n = { answer: 0, topic: 0 }, seen = {};
+      items.forEach(function (el, i) {
+        var ok = show(keys[i]), a = el.getAttribute('href') ? el : el.querySelector('a'), href = a ? a.getAttribute('href') : i;
+        el.hidden = !ok;
+        if (ok && !seen[href]) { seen[href] = 1; n[el.getAttribute('data-kind') || 'answer']++; }
+      });
+      parts.forEach(function (el) {
+        var any = el.querySelector('[data-k]:not([hidden])');
+        el.classList.toggle('ans-find-hidden', !any);
+        if (el.tagName === 'DETAILS') el.open = !!any;
+      });
+      extra.forEach(function (el) { el.classList.add('ans-find-hidden'); });
+      var found = [n.answer ? plural(n.answer, 'answer') : '', n.topic ? plural(n.topic, 'topic') : ''].filter(Boolean).join(' and ');
+      count.textContent = found
+        ? (use.length < ws.length ? 'Nothing matches every word. Closest, for “' + use.join(' ') + '”: ' : '') + found + (n.answer + n.topic === 1 ? ' matches' : ' match') + '. Press Enter to search the whole site.'
+        : 'Nothing here matches. Press Enter to search the whole site.';
+    }
+    box.addEventListener('input', run);
+    // A value the browser kept (Back after a search) is filtered once the list has loaded.
+    document.addEventListener('DOMContentLoaded', function () { if (box.value) run(); });
+  })();
+</script>

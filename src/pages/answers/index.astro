@@ -1,7 +1,8 @@
 ---
 // /answers/ — index of the topical answer pages, grouped by letter.
 import Base from '../../layouts/Base.astro';
-import { buildAnswerTopics, writtenGroups, writtenOrder, topicsByNeed } from '../../lib/answers-topics.mjs';
+import AnswerFind from '../../components/AnswerFind.astro';
+import { buildAnswerTopics, writtenGroups, writtenOrder, topicsByNeed, findKey, answerFindKey } from '../../lib/answers-topics.mjs';
 
 const TC_SMALL = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'a', 'an', 'or']);
 const titleCase = (t) => t.toLowerCase().replace(/(^|[\s(-])([a-z][a-z']*)/g,
@@ -22,6 +23,7 @@ for (const e of entries) {
   (byLetter[L] = byLetter[L] || []).push(e);
 }
 const letters = Object.keys(byLetter).sort();
+const writtenKey = Object.fromEntries(topics.filter(e => e.written).map(e => [e.slug, answerFindKey(e.written)]));
 ---
 
 <Base entry="generic" title={"What does the Bible say about…? — Kingdom Bible Study"} description={`Topical Bible answers — ${entries.length} topics, each with key verses and full references.`}>
@@ -48,25 +50,26 @@ const letters = Object.keys(byLetter).sort();
   <div class="ansx">
     <h1>Questions people ask</h1>
     <p class="ansx-sub">A plain answer from Scripture and the historic teaching of the church, then the passages it rests on.</p>
-    <p class="ansx-sub">Asking whether Christianity is true? Start at <a href="/answers/reasons-for-faith/">Reasons for faith</a>, or see <a href="/answers/teachings/">Teachings and movements</a>.</p>
+    <AnswerFind scope=".ansx" placeholder="Search the answers: suffering, hell, baptism…" />
+    <p class="ansx-sub" data-find-hide>Asking whether Christianity is true? Start at <a href="/answers/reasons-for-faith/">Reasons for faith</a>, or see <a href="/answers/teachings/">Teachings and movements</a>.</p>
     {groups.map(g => (
       <section>
         <h2>{g.name}</h2>
-        <ul class="ansx-q">{g.list.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
+        <ul class="ansx-q">{g.list.map(a => <li data-k={writtenKey[a.slug]} data-kind="answer"><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
       </section>
     ))}
-    <h2 id="by-need">Topics by need</h2>
-    <p class="ansx-sub">Where to begin: what the whole Bible says on each, the main passages first.</p>
+    <h2 id="by-need" data-find-hide>Topics by need</h2>
+    <p class="ansx-sub" data-find-hide>Where to begin: what the whole Bible says on each, the main passages first.</p>
     <div class="ansx-need">
       {needs.map(g => (
         <section>
           <h3>{g.name}</h3>
-          <ul>{g.list.map(e => <li><a href={`/answers/${e.slug}/`}>{e.title}</a></li>)}</ul>
+          <ul>{g.list.map(e => <li data-k={writtenKey[e.slug] || findKey(e.title)} data-kind="answer"><a href={`/answers/${e.slug}/`}>{e.title}</a></li>)}</ul>
         </section>
       ))}
     </div>
-    <h2>What does the Bible say about…</h2>
-    <p class="ansx-sub">{entries.length} topics — from Nave's Topical Bible (1896), filled out with
+    <h2 data-find-hide>What does the Bible say about…</h2>
+    <p class="ansx-sub" data-find-hide>{entries.length} topics — from Nave's Topical Bible (1896), filled out with
     text matches from the Berean Standard Bible — each with key verses, the full
     reference list, and links deeper into the site. Or just type your question into
     <a href="/search/">Search</a>. People and places the Bible names only once ({handed} of them) are in
@@ -75,7 +78,7 @@ const letters = Object.keys(byLetter).sort();
       <details>
         <summary>{L} <span style="color:var(--color-muted); font-weight:400">· {byLetter[L].length}</span></summary>
         <div class="ansx-list">
-          {byLetter[L].map(e => <a href={`/answers/${e.slug}/`}>{e.title} <b>({e.n})</b></a>)}
+          {byLetter[L].map(e => <a data-k={writtenKey[e.slug] || findKey(e.title)} data-kind="topic" href={`/answers/${e.slug}/`}>{e.title} <b>({e.n})</b></a>)}
         </div>
       </details>
     ))}
