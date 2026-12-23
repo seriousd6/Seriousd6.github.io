@@ -79,6 +79,11 @@ It runs validate-commentary.py (sections, every verse once, links, `_source`) an
 quotation is BSB wording, that every listed witness is in the chapter's catena, that no ‘v.N’ link points into another
 chapter, and that no instruction text leaked into the prose. Fix until it prints `ok`. Helpers do not commit; they report the files written and anything unsure.
 
+**Drafts live outside the repo** (from Mark on). A helper writes to a drafts folder in N - Bible Study's scratch space and checks
+with `TREATMENT_DIR=<drafts folder> python scripts/treatments/check.py <book>`; the book is copied into
+`data/commentary/exposition/` only when N - theology has read it. Untracked drafts in the tree would block a clean-tree
+push and enter the offline manifest, and the commentary page would publish any book that has a `_book.json`.
+
 ## Wiring a finished book (N - Bible Study)
 
 1. Read every chapter. Fix framing in place; send N - theology the book's disputed places, quoted.

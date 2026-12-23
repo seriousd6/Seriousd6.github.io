@@ -10,6 +10,7 @@ INTENT: a Full Treatment chapter is long prose written by helpers; this catches 
   * no straight double quotes in prose, no leaked instructions ("your brief", "as an AI", "TODO").
 USE: PYTHONUTF8=1 python scripts/treatments/check.py john            # _book.json and every chapter present
      PYTHONUTF8=1 python scripts/treatments/check.py john 1 2 3      # those chapters (and _book.json if present)
+     TREATMENT_DIR=<drafts folder> PYTHONUTF8=1 python scripts/treatments/check.py mark   # drafts kept outside the repo
 VERIFY: exits 0 and prints "ok" per file on a good book (romans); exits 1 naming the file and the phrase on a bad one.
 """
 import importlib.util
@@ -24,6 +25,11 @@ EXPO = os.path.join(ROOT, 'data/commentary/exposition')
 spec = importlib.util.spec_from_file_location('vc', os.path.join(ROOT, 'scripts/validate-commentary.py'))
 vc = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(vc)
+
+# Drafts may live outside the repo, so unfinished books never sit untracked in the tree (they would block a
+# clean-tree push and enter the offline manifest): TREATMENT_DIR=<folder holding <book>/ folders>.
+if os.environ.get('TREATMENT_DIR'):
+    EXPO = vc.EXPO = os.path.abspath(os.environ['TREATMENT_DIR'])
 
 
 def norm(s):
