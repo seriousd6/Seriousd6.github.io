@@ -110,9 +110,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 86 | genesis 45 (7); genesis 46 (4); genesis 47 (5); genesis 48 (5); genesis 49 (15); genesis 50 (9) | 45 | live | 1ace8a17f |
 | 87 | psalms 1 (3); psalms 2 (4); psalms 3 (2); psalms 4 (8); psalms 5 (12); psalms 6 (3); psalms 7 (5); psalms 8 (3) | 40 | live | 1ace8a17f |
 | 88 | psalms 9 (8); psalms 10 (4); psalms 11 (3); psalms 12 (2); psalms 13 (3); psalms 14 (2); psalms 15 (5); psalms 16 (5); psalms 17 (5) | 37 | live | efe950a29 |
-| 89 | psalms 18 (8); psalms 19 (6); psalms 20 (6); psalms 21 (3); psalms 22 (6); psalms 23 (3); psalms 24 (3); psalms 25 (4) | 39 | live | this push |
+| 89 | psalms 18 (8); psalms 19 (6); psalms 20 (6); psalms 21 (3); psalms 22 (6); psalms 23 (3); psalms 24 (3); psalms 25 (4) | 39 | live | 7d5e37192 |
 | 90 | psalms 26 (3); psalms 27 (3); psalms 28 (4); psalms 29 (2); psalms 30 (5); psalms 31 (4); psalms 32 (5); psalms 33 (5); psalms 34 (4); psalms 35 (4) | 39 | live | c7fcb3434 |
-| 91 | psalms 36 (5); psalms 37 (7); psalms 38 (4); psalms 39 (3); psalms 40 (4); psalms 41 (3); psalms 42 (4); psalms 43 (2); psalms 44 (6) | 38 | live | this push |
+| 91 | psalms 36 (5); psalms 37 (7); psalms 38 (4); psalms 39 (3); psalms 40 (4); psalms 41 (3); psalms 42 (4); psalms 43 (2); psalms 44 (6) | 38 | live | 7d5e37192 |
 | 92 | psalms 45 (4); psalms 46 (5); psalms 47 (3); psalms 48 (5); psalms 49 (5); psalms 50 (4); psalms 51 (5); psalms 52 (3); psalms 53 (2); psalms 54 (3) | 39 | assigned | B - Reader helper, 2026-12-22 |
 | 93 | psalms 55 (9); psalms 56 (3); psalms 57 (3); psalms 58 (5); psalms 59 (5); psalms 60 (5); psalms 61 (4); psalms 62 (3); psalms 63 (3) | 40 | assigned | B - Reader helper, 2026-12-22 |
 | 94 | psalms 64 (3); psalms 65 (4); psalms 66 (4); psalms 67 (3); psalms 68 (14); psalms 69 (6); psalms 70 (2) | 36 | assigned | B - Reader helper, 2026-12-22 |
