@@ -1,55 +1,51 @@
 {
  "1": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
   "range": "1-2",
   "pericope_label": "Bezaleel, Aholiab and every wise hearted man begin the work; Moses calls them, and every one whose heart stirred him up comes to do it",
+  "voices": [
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the exact repetition as teaching complete obedience; Jamieson, Fausset and Brown read the motives as obedience, zeal and love; Keil and Delitzsch read those whose hearts lifted them up."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin defends the repetition as allowing an actual comparison of work with pattern, since nothing human was to enter the structure and no workman might give scope to his own inventions, and argues from the Spirit-given skill against those who cite such passages for free will; Gill supposes a particular workshop where the craftsmen were ranged by trade, and holds that a call from the Lord and from the church is needed as well as fitness."
+    "summary": "Calvin reads the repetition as showing nothing human was added and the skill as the Spirit's gift; Gill reads the call as from the Lord and the church."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the prompt beginning as a lesson that talents are to be traded with rather than laid up, and insists that even the qualified must wait for a regular call."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the need for a call beyond qualification, and ability and willingness in ministers."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues that the first verse belongs to the preceding chapter and reads its opening verb as a future by the conversive force of the Hebrew conjunction; Wesley reproduces Henry&rsquo;s judgment on the call and concludes that ability and willingness together qualify a man for the work."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott takes the verse as introductory to a section reaching to the end of the thirty-ninth chapter, grants that it is little more than a repetition of the earlier chapters, and finds the exactness deliberate, teaching that obedience must be complete down to the smallest point; he also lists the materials handed over at the summons."
+    "summary": "Wesley reads the call as extraordinary or ordinary beyond being qualified."
    }
   ],
-  "debates": [
-   "Where the verse belongs and how the section should be read. Clarke would attach it to the preceding chapter and change the tense of its verb to make the sense run; Ellicott keeps it here as the introduction to the whole execution narrative."
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "calling",
-   "gifts and their source",
-   "exact obedience",
-   "repetition as record"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "then wrought Bezaleel and Aholiab",
+   "according to all that the Lord had commanded",
+   "Moses called Bezaleel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -66,227 +62,51 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "3": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "John Calvin",
-   "Keil and Delitzsch"
-  ],
   "range": "3",
   "pericope_label": "And they received of Moses all the offering which the children of Israel had brought for the work of the service of the sanctuary; and they brought yet unto him free offerings every morning",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill follows the materials into the workshop, distributed as each man&rsquo;s task required, and notes that Moses gave out faithfully all he received and kept back nothing for himself; Calvin finds prudence in the distribution, diligence in beginning before the materials sufficed, and integrity in stopping the offerings, and contrasts the people&rsquo;s liberality out of small means with the idolatry that soon followed, concluding that the zeal came from the Spirit and that all our best feelings vanish without the gift of steadfastness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott follows the second clause, a liberality that continued morning after morning until the workmen had more than enough, and sets beside it the giving under David and at the rearing of the second temple; Keil and Delitzsch paraphrase the workmen&rsquo;s report, note the comparative force of the preposition, and describe the proclamation that stopped further giving."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "liberality",
-   "faithful stewardship",
-   "zeal and its source",
-   "steadfastness"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.67
-   }
-  }
- },
- "4": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "4-7",
-  "pericope_label": "The wise men leave their work to tell Moses the people bring more than enough; he has it proclaimed through the camp that none bring more, and the stuff is sufficient and too much",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the men who came as the craftsmen employed on the several parts, has one speak for the rest, and keeps to the plain sense that what had already been brought in sufficed for everything ordered."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke argues from the proclamation to the character of Moses, who could have encouraged the flow and enriched himself and did not, and generalises that a people whose hearts are in the worship of God will provide for it cheerfully."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch attend to the wording of the proclamation and to the word for sufficiency with its literal remainder, and read the liberality as the people proving their willingness to uphold the covenant; Ellicott infers from the verb &ldquo;make&rdquo; that the surplus was chiefly things produced by labour, so that the humblest contributors were the most zealous, and asks when Christian liberality will need restraining."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Clarke leaves the episode to argue that the national clergy of his own country should be supported by some method other than tithes."
-  ],
-  "themes": [
-   "liberality restrained",
-   "disinterested leadership",
-   "willing contribution",
-   "sufficiency"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.73
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "range": "8-9",
-  "pericope_label": "Every wise hearted man among them made ten curtains of fine twined linen, blue, purple and scarlet, with cherubims of cunning work, all of one size",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill marks the change of subject and refers the reader to his comments on the earlier chapter, notes that each man did the part he was fittest for and that the curtains which were properly the tabernacle came first, and raises the question whom the repeated singular verb refers to."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the curtained house as a type of the church in this world, standing on the earth but not founded in it, mean and mutable and militant like the tents of shepherds and soldiers, yet embroidered as the church is adorned with the gifts of the Spirit, and coupled into one as believers are."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke takes the word rendered cherubim to mean figures of any kind, woven, embroidered, carved or engraved, and reports that able critics have contended for that sense, while granting that elsewhere it seems restricted to one well-known figure."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch answer that the verbs are third person singular with an indefinite subject, like the German man or the French on, and set out the structure of the section against the corresponding parts of the earlier instructions."
-   }
-  ],
-  "debates": [
-   "Whom the repeated singular verb refers to. Gill offers Moses, Bezaleel or each craftsman severally; Keil and Delitzsch settle it grammatically, the singular being impersonal with an indefinite subject.",
-   "What the cherubim were. Clarke argues the word means figures of any kind produced by loom, needle or graving tool, while allowing that in some places it denotes a particular figure then well known."
-  ],
-  "outliers": [],
-  "themes": [
-   "the curtained house",
-   "impersonal narration",
-   "the church as tabernacle",
-   "figures and their making"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.59
-   }
-  }
- },
- "14": {
-  "voices": [
+   "Keil and Delitzsch",
    "Matthew Poole",
-   "John Gill",
+   "C.I. Scofield",
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "majority",
-    "summary": "Poole gives the curtain's function as the outward covering; Henry reads the coverings as the church's shelter and the boards and bars as its strength through union."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads Moses distributing faithfully and keeping nothing back; Calvin reads prudence, diligence and integrity, and zeal that needs steadfastness."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill treats verses 8-38 as one account of the tabernacle made exactly as ordered, the work ascribed to Moses, Bezaleel or each artificer."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the materials as figure of souls built into the gospel tabernacle; Poole reads the morning as the best part of the day."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads continued liberality with Temple parallels; Jamieson, Fausset and Brown read steady progress and Moses' morning levees; Keil and Delitzsch read the heave-offering handed over."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the tabernacle coverings",
-   "the protection of the church",
-   "the unity of the church"
+   "all the offering",
+   "free offerings every morning"
   ],
-  "range": "14",
-  "pericope_label": "And he made curtains of goats&rsquo; hair for the tent over the tabernacle",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -303,46 +123,249 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Thin per-verse source (Henry, Poole, Gill's cross-reference); Gill's view is drawn from his note on verse 8, which he says covers verses 8-38.",
-    "expansion": 1.63
+    "expansion": 0.22
+   }
+  }
+ },
+ "4": {
+  "range": "4-7",
+  "pericope_label": "The wise men leave their work to tell Moses the people bring more than enough; he has it proclaimed through the camp that none bring more, and the stuff is sufficient and too much",
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the workmen's honesty and the people's liberality as equally wonderful and the surplus probably laid up."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads workmen and Moses as knowing when they had enough and as examples for public trusts."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the humblest class most zealous; Keil and Delitzsch read the proclamation and the people's covenant willingness; Jamieson, Fausset and Brown read the workmen's integrity."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads Moses' lack of secular gain as proof of inspiration."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the people bring much more than enough",
+   "let neither man nor woman make any more work",
+   "too much"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.45
+   }
+  }
+ },
+ "8": {
+  "range": "8-9",
+  "pericope_label": "Every wise hearted man among them made ten curtains of fine twined linen, blue, purple and scarlet, with cherubims of cunning work, all of one size",
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the work as the tabernacle's curtains made first and carried out exactly as ordered."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the house of curtains as a type of the church, earthly yet not of this world, embroidered and one; Poole's outline names the curtains of cherubim."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch set out the order of the work and the indefinite subject of the verbs."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the cherubim as figures of cunning work, woven, embroidered or carved."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "every wise hearted man",
+   "ten curtains",
+   "cherubims of cunning work"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.65
+   }
+  }
+ },
+ "14": {
+  "range": "14",
+  "pericope_label": "And he made curtains of goats&rsquo; hair for the tent over the tabernacle",
+  "voices": [
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole names the outward covering; Henry reads the coverings as the church's shelter and the boards and bars as its strength and union."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the two outer coverings as exactly matching Exodus 26:14; Keil and Delitzsch set the verses with Exodus 26:1-14."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill explains tabernacle and tent and the third person of the verbs; Calvin reads exact conformity to the pattern."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "curtains of goats' hair",
+   "the covering of rams' skins",
+   "the outward covering of the tabernacle"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.54
    }
   }
  },
  "30": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
   "range": "30-32",
   "pericope_label": "Two sockets under every board; and for the sides of the tabernacle westward he made six boards",
+  "voices": [
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Henry"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads two sockets under each board with the repeated words fallen out of the text and the back westward; Keil and Delitzsch set the verses with Exodus 26:15-30."
+   },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke does no more than refer the reader back to his comment on the making of the bars."
+    "summary": "Clarke refers the boards and bars to Exodus 26 and says the record shows the pattern was followed."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the account as the making exactly as ordered, not varying in the smallest thread."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott holds that &ldquo;under every board two sockets&rdquo; is the true meaning but cannot be got from the present text, the Hebrew phrase having accidentally dropped out in one of the two places where the parallel passage repeats it; he also corrects &ldquo;the sides westward&rdquo; to the back of the tabernacle westward."
+    "summary": "Henry reads the boards and bars as the church's strength and union."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "textual loss",
-   "rendering",
-   "the boards",
-   "parallel passages"
+   "two sockets under every board",
+   "six boards westward"
   ],
-  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -360,106 +383,115 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.41
+    "expansion": 3.31
    }
   }
  },
  "35": {
-  "voices": [
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley"
-  ],
   "range": "35",
   "pericope_label": "And he made a veil of blue, and purple, and scarlet, and fine twined linen: with cherubims made he it of cunning work",
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry gives the inner veil a double sense, the darkness and distance of the older dispensation against a New Testament that shows God&rsquo;s glory more clearly, and the darkness and distance of the present state against heaven; and reads the outer curtain as the place where a people forbidden to enter still assembled, since we must get as near to God as we can."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "majority",
-    "summary": "Wesley takes over the first of those two senses almost word for word and stops there; Clarke adds only a pointer back to his note on the veil in the earlier chapter."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "veil and partition",
-   "two dispensations",
-   "access to God",
-   "nearness"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.41
-   }
-  }
- },
- "37": {
   "voices": [
-   "Adam Clarke",
-   "Matthew Poole",
    "Jamieson, Fausset and Brown",
-   "John Gill"
+   "Matthew Poole",
+   "John Gill",
+   "John Wesley",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Calvin"
   ],
   "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke glosses the hooks as capitals and explains why the execution narrative repeats the instructions: to show the work was done according to the pattern."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole places the door between holy place and court and explains the gilding of the pillars as synecdoche, the later account explaining the earlier."
-   },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown read the second, inner veil embroidered with cherubim; Ellicott reads exact obedience."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "JFB compares the needlework hangings of nomad sheiks' tents and Persian buildings, and draws a lesson on liberality in worship."
+    "summary": "Wesley reads the veil as the darkness and distance of that dispensation and of our present state."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry joins Wesley; Poole identifies it as the second veil."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill treats the hanging and pillars within his single note on verses 8-38, made exactly as ordered."
+    "summary": "Calvin reads the heavenly pattern's mysteries awaiting full manifestation."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "obedience to the pattern",
-   "the tabernacle door",
-   "liberality in worship"
+   "a veil of blue",
+   "the holy of holies",
+   "the darkness and distance of that dispensation"
   ],
-  "range": "37-38",
-  "pericope_label": "And he made a hanging for the tabernacle door, and the five pillars of it with their hooks",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.16
+   }
+  }
+ },
+ "37": {
+  "range": "37-38",
+  "pericope_label": "And he made a hanging for the tabernacle door, and the five pillars of it with their hooks",
+  "voices": [
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the door hanging dividing the holy place from the court and the pillars gold-covered by synecdoche; Henry reads the people drawing as near as they might."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown compare the door curtain to eastern tent doors and the first donations to later Christian giving."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the record as showing the work was executed according to the pattern."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "a hanging for the tabernacle door",
+   "five pillars",
+   "hooks"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -478,7 +510,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.11
+    "expansion": 0.88
    }
   }
  }

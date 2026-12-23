@@ -2,47 +2,70 @@
  "1": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
    "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin"
   ],
   "range": "1",
   "pericope_label": "The consecration: its shape and its principle",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill states the object in a word, to hallow and set apart; Calvin declines a full treatment here, promising it at Leviticus, disclaims inventing mysteries out of vague speculations, and compresses his reading into one line — because every man's uncleanness bars his access to God, the priests are washed first, from which he gathers that the purity only typified under the law is found in Christ alone."
+    "prevalence": "single",
+    "summary": "Gill summarises the sequence of the rite; Calvin gives a short summary, refuses to invent mysteries, and finds true purity in Christ alone."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the solemnity as aimed at priests and people alike, works the Hebrew idiom of filling the hand into two things about ministers — their hands are full, and their hands must be filled from above — and finds the door of the tent a fitting place for men who were to be doorkeepers."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke gives the sequence as a table of contents and enters the chronological caution that the consecration did not take place until after the tabernacle was erected."
+    "summary": "Henry explains each ceremony, reads filling the hand as ministers&rsquo; need of God&rsquo;s supply, and sees Christ and all believers in it."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott sets out the rite as five acts — ablution, investiture, anointing, sacrifice, filling of the hand — each symbolical, so that the whole forms an acted parable."
+    "prevalence": "several",
+    "summary": "Ellicott counts five parts and reads them as an acted parable; Keil defers to Leviticus 8; JFB and Scofield give the purpose and the order."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What do the ceremonies of consecration teach?",
+    "sides": [
+     {
+      "position": "An acted parable of cleansing, clothing with holiness and grace",
+      "holders": [
+       "Ellicott",
+       "Henry",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Only a brief summary, without invented mysteries; true purity is in Christ alone",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Declines to build mysteries on the details and keeps to a brief summary."
+   }
+  ],
   "themes": [
-   "five acts of consecration",
+   "consecration of the priests",
    "filling the hand",
-   "called of God, not self-glorified",
-   "a promise to say more later"
+   "washing, garments, oil, sacrifice",
+   "door of the tabernacle",
+   "type of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -61,7 +84,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.15
    }
   }
  },
@@ -70,7 +93,8 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "range": "2-3",
   "pericope_label": "The bread, the flour and the basket",
@@ -78,31 +102,61 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill records the wheaten flour and the single basket in which everything was carried."
+    "summary": "Gill describes the three kinds of bread, reads the absence of leaven as sincerity and the basket as the gospel carrying Christ the bread of life."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the unleavened bread as freedom from malice and hypocrisy, in the priests and in Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke counts three kinds of bread and distinguishes them by their Hebrew names and forms — the general unleavened, the pricked or perforated cake, and the wafer from a root meaning to be made thin."
+    "summary": "Clarke names the three kinds of bread and reads the waving as acknowledging that bread and mercy come from God alone."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott explains the requirement of unleavened bread as purity, fermentation being viewed as a species of corruption, renders 'without blemish' more strictly as perfect, and distinguishes a thick cake with oil poured over it from a biscuit extremely thin and unsubstantial; Keil and Delitzsch list the same three with the material and the carriage."
+    "summary": "Ellicott takes unleavened bread as purer because fermentation was thought a corruption and describes the cakes and wafers; Scofield refers to his notes on the cakes."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why was the bread unleavened?",
+    "sides": [
+     {
+      "position": "Fermentation was viewed as a corruption, so unleavened was purer",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A sign of freedom from malice and hypocrisy, in the priests and in Christ",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone reads the one basket as an emblem of the gospel carrying Christ the bread of life."
+   }
+  ],
   "themes": [
-   "why unleavened",
-   "three kinds of cake",
-   "poured over or anointed with",
-   "carried in one basket"
+   "unleavened bread, cakes, wafers",
+   "wheaten flour",
+   "no leaven: sincerity",
+   "the basket",
+   "bread of life"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -121,7 +175,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.71
+    "expansion": 0.64
    }
   }
  },
@@ -129,11 +183,11 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
-   "Charles Ellicott"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "range": "4-9",
   "pericope_label": "Washing, robing, anointing",
@@ -141,403 +195,53 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the girding for its moral, Aaron with the girdle of the ephod and his sons with common girdles, all showing what strength, diligence and expedition the office required."
+    "summary": "Gill takes the washing as the purity of Christ, the unction as his investiture and the gift of the Spirit, and the statute as lasting until the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the washing as a type of washing by Christ&rsquo;s blood and Spirit and reconciles the two accounts of the anointing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke derives 'invest' from the vesting itself, and makes anointing the mark of the Spirit's gifts at the installing of prophets, priests and kings — from which he argues that since no man held all three offices, none but Jesus ever bore the title of the Anointed One. Wesley gives each act its meaning as it comes: washed because they must be clean, clothed because the graces of the Spirit must be put on, girded as men strengthened for work, robed and crowned as men who counted their office their honour."
+    "summary": "Wesley and Clarke read the door and the washing as the priests&rsquo; mediation and purity; Clarke notes that only Jesus is the Anointed One."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott treats this as the first religious ablution in Scripture, canvasses its parallels in Egypt, Persia, Greece and Italy, and answers the objection they raise — Sinai was not meant to annul natural religion but to improve it; he counts nine distinct acts in the investiture and thinks directions this minute justify the equally minute ones of the English Ordinal."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the first religious ablution",
-   "nine acts of investiture",
-   "the Anointed One",
-   "oil poured on the head"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.35
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "range": "10-14",
-  "pericope_label": "The bullock for a sin offering",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the parts burnt and reads the burning outside the camp as representing a whole Christ under all his sufferings and the shame he underwent in them."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke describes the laying on of hands as consecrating the animal and transferring the offerer's forfeited life to it, and records the later form of confession spoken over the victim; Wesley grounds the whole offering in the priests' own infirmity — they must offer for their own sin first — and reads the burning outside the camp as signifying the imperfection of the legal dispensation, since a better high priest had to be looked for."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott states the transfer starkly: the offerer identified himself with the animal, the animal became accursed, its death paid the penalty and the guilty went free, as Christ was made a curse for us; he gives the fixed rule for blood on the horns and at the base, explains why fat was thought fitting for the altar, and notes that a sin offering was reckoned too impure for any part to be human food."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "hands on the head",
-   "blood on the horns",
-   "why the fat",
-   "burnt outside the camp"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.54
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "range": "15-18",
-  "pericope_label": "The ram for a burnt offering",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin, treating the consecration as a whole, states the principle that the priest must be sprinkled with blood in order to conciliate God's favour for the purpose of intercession, and answers the objection that only the right members were smeared by holding that in the one part the other is comprehended; he reads the ear for obedience and the hands and feet for the whole course of a life, and denies that the tongue is in view since intercession, not teaching, is the office concerned. Gill notes the parts laid in order because the whole was to be burnt."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley fixes the order — sin offering first, since until guilt is removed no acceptable service can be performed — and reads the ram wholly burnt as the men's dedication of themselves, living sacrifices ascending in the flame of holy love; Clarke marks it simply as a burnt offering."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott explains why the whole might be consumed here where only parts of a sin offering could be, corrects 'sprinkle' to 'scatter' and describes the casting of blood on two corners so as to wet all four sides, and refuses to let 'a sweet savour' be read as the heathen notion that gods are pleased by odour."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "self-sacrifice wholly consumed",
-   "scattered, not sprinkled",
-   "why the ear first",
-   "a metaphor, not an odour"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.43
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "range": "19-21",
-  "pericope_label": "The ram of consecration, and blood on ear, thumb and toe",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill is careful about the mechanics, the blood taken being what stood in the basin rather than what had been thrown against the altar."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke explains the name as the ram of filling up, carries the custom sideways into the Eastern present brought to a superior and into the Bible placed in an English priest's hands at ordination, and reads the three members as dedicating all their faculties while teaching that none of them could hear, work or walk acceptably without the blood; Wesley makes it a peace offering in which they had the comfort of the priesthood, the blood divided between God and them as a mutual covenant, and the extremities marked so that the whole man was taken in."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott calls this by far the most peculiar part of the ceremony and the act that actually imparted the priestly character; he begins from blood as the life, given back by God to consecrate his ministers, and reads the twofold sprinkling of blood and oil as justification and sanctification together."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the ram of filling up",
-   "ear, thumb and toe",
-   "the life given back",
-   "blood and oil together"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.55
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "range": "22-25",
-  "pericope_label": "The wave offering",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the filled hands forward to the antitype, all things relative to God's glory and his people's good being in Christ's hands, so that he too has somewhat to offer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supplies Ludolf's account of the fat-tailed sheep and the little cart its owners tie behind it, treats Aaron and his sons at this point as still private persons offering through a priest, and relays Houbigant's conjecture — with an apology for its boldness — that the waving and heaving traced the figure of the cross; he notes with some relish that Moses, never consecrated himself, here acts as high priest and takes the priest's portion. Wesley describes the waving and burning as God admitting them to wait at his table."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott would read the offerings placed on their hands rather than in them, with Moses' hands beneath, so that Aaron and his sons performed their first priestly act as passive instruments moved by his muscular energy — which is what completed their priestly character."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the fat tail and the cart",
-   "on the hands, not in them",
-   "a first act performed passively",
-   "a conjecture about the cross"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.41
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "range": "26-34",
-  "pericope_label": "The perpetual due, the succession, and the seven days",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill grounds the two portions in the high priest's dress, the shoulder because he bore the tribes' names on his shoulders and the breast because he bore them on his heart, and records the Targum's insistence that the successor be of Aaron's own family; Calvin reads every restriction — strangers barred, place fixed, remainder burnt — as guarding one thing, that no corruption creep in to pollute the service or render it contemptible, and calls the whole a childish rudiment suited to that people's infirmity."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke turns the seven days into an excursus on the number itself, from the Hebrew number of perfection through the Essene formula preserved by Philo and Josephus to the Pythagorean triangle and square, and ends by leaving the ancient philosophers to judge their own meaning. Wesley reads the eating as friendship, God supping with them and they with him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott accounts for Moses receiving the breast by the general law of wave offerings, which assigned it to whoever officiated."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "shoulder and breast, and why",
-   "holiness guarded by distance",
-   "servants called friends",
-   "seven as a number of perfection"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.28
-   }
-  }
- },
- "35": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "35-37",
-  "pericope_label": "Seven days, and the altar sanctified",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the sevenfold repetition as figuring the full expiation these offerings could not themselves obtain; Calvin faces the difficulty that an altar typifying Christ should need cleansing, and answers with his rule that no similitude is identical with the reality, the likeness holding where it matters — that God could be propitiated only by an expiation made with blood."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley explains why a rite performed in one day took seven to complete, as putting a distance between the old state and the new and obliging the men to pause over the weight of the work; he reads the daily sin offering as teaching that atonement made does not end penitence, and that sacrifices repeated daily could not perfect the comers, so a better hope had to be looked for. Clarke reads the closing clause as property, whatever was laid on the altar becoming the Lord's."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott takes seven as the number used under the old covenant wherever acts reach their result by repetition, would render 'by' making atonement rather than 'when', and turns the last clause into a prohibition — nothing unholy must touch the altar, the future carrying the force of an imperative."
+    "summary": "Ellicott treats the washing as natural religion improved and the anointing as grace poured out; JFB give the symbolism; Scofield reads the washing as regeneration."
    }
   ],
   "debates": [
    {
-    "question": "What does \"whatsoever toucheth the altar shall be holy\" mean?",
+    "question": "Who was anointed: the high priest alone, or all the priests?",
     "sides": [
      {
-      "position": "the altar sanctifies the victims laid on it",
+      "position": "The oil was poured on the high priest’s head and only sprinkled on the others",
       "holders": [
-       "Calvin"
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How long does the “perpetual statute” last?",
+    "sides": [
+     {
+      "position": "Until the Messiah puts an end to the Aaronic priesthood by fulfilling it",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "position": "whatever was laid on it became the Lord's property, devoted to sacred use",
+      "position": "So long as the Jewish pedagogy and policy lasts",
       "holders": [
-       "Clarke"
+       "Poole"
       ]
      },
      {
-      "position": "it is an imperative — nothing that is not holy may touch it",
+      "position": "The office descends to their posterity",
       "holders": [
        "Ellicott"
       ]
@@ -545,17 +249,23 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads Aaron’s washing as regeneration, which Aaron needed and Christ did not."
+   }
+  ],
   "themes": [
-   "why seven days",
-   "atonement made, penitence continued",
-   "an altar that needed cleansing",
-   "what may touch it"
+   "washing at the door",
+   "investiture",
+   "holy crown",
+   "anointing oil",
+   "perpetual statute"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -574,21 +284,582 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.4
+    "expansion": 0.17
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "range": "10-14",
+  "pericope_label": "The bullock for a sin offering",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the blood as Christ&rsquo;s applied by the Spirit and the burning outside the camp as Christ&rsquo;s suffering outside the gate."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the hands as confession and faith in Christ&rsquo;s future sacrifice, and argues which altar&rsquo;s horns received the blood."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley notes that priests with infirmity offered for themselves first and that the burning showed the imperfection of the law; Clarke reads the hands as consecration and atonement for their lives."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the hands as transfer of guilt, the horns as the altar&rsquo;s virtue, and the burning outside the camp as the impurity of the whole; JFB and Scofield describe the rite."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which altar’s horns received the blood?",
+    "sides": [
+     {
+      "position": "The altar of burnt-offerings",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why was the sin-offering burned and not eaten?",
+    "sides": [
+     {
+      "position": "The whole animal was too impure for food",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The priests’ own sins could not be taken away by it, showing the law’s imperfection",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone argues which altar’s horns were meant and explains the apparent exception to the eating of sin-offerings."
+   }
+  ],
+  "themes": [
+   "bullock for a sin-offering",
+   "laying on of hands",
+   "blood on the horns",
+   "burnt outside the camp",
+   "vicarious atonement"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.24
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "John Calvin"
+  ],
+  "range": "15-18",
+  "pericope_label": "The ram for a burnt offering",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the ram&rsquo;s blood as Christ&rsquo;s, its sweet savour as God&rsquo;s rest in his sacrifice; Calvin reads the blood on ear, thumb and toe as obedience and the whole life consecrated, and Christ&rsquo;s consecration as for the church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says our persons, altars and services need Christ&rsquo;s blood, and that God accepts the priests&rsquo; offerings in the sacrifice Christ offered."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the burnt-offering as dedication of themselves to God in holy love, offered after the sin-offering."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the hands as the priests offering themselves, scatters the blood, and takes the sweet savour as metaphor."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does “a sweet savour” mean?",
+    "sides": [
+     {
+      "position": "A smell of rest, in which God delights, applied to Christ’s sacrifice",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A metaphor, not a coarse materialistic notion of the gods’ pleasure",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone reads at verse 16 the blood on the right ear, thumb and toe as obedience, the foundation of well-doing."
+   }
+  ],
+  "themes": [
+   "ram for a burnt offering",
+   "whole burnt",
+   "sweet savour",
+   "blood on the altar",
+   "obedience"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "range": "19-21",
+  "pericope_label": "The ram of consecration, and blood on ear, thumb and toe",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the ear, thumb and toe of the walk and life of the priests, imperfect and needing the blood of the Lamb, and the blood and oil as justification and sanctification."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the ear, hand and foot as standing for the whole person and showing the necessity of Christ&rsquo;s blood."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the filling of the hands and the three members as dedication to God; Wesley reads the blood as applying the expiation in a mutual covenant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the blood as the life given back to consecrate the ministers and the two sprinklings as justification and sanctification."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What do the blood on ear, thumb and toe teach?",
+    "sides": [
+     {
+      "position": "Dedication of the faculties: hearing, work and walk",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone links the filling of the hands to the Church of England’s giving of a Bible to a priest at ordination and to Eastern presents to a superior."
+   }
+  ],
+  "themes": [
+   "ram of consecration",
+   "filling the hand",
+   "blood on ear, thumb and toe",
+   "blood and oil",
+   "justification and sanctification"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.37
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "range": "22-25",
+  "pericope_label": "The wave offering",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the filling of the hand as investiture and as Christ holding all things for God&rsquo;s glory and his people&rsquo;s good."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole offers two senses for the waving, giving all to God or showing his dominion over all places, and the reach of the great sacrifice."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the waving as offering to the ever-present God and Aaron&rsquo;s sons as waiting at his table; Clarke reads Moses as minister presenting their offerings and the bread as acknowledgment of providence."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott explains the parts burnt, the meat-offering, and Moses&rsquo; hands beneath Aaron&rsquo;s as the first priestly act."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was the waving?",
+    "sides": [
+     {
+      "position": "Tossing from hand to hand, giving all to God",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Shaking toward the world’s quarters, showing God’s dominion and the great sacrifice’s reach",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes Ethiopian sheep carrying their tails on little carts and explains the bread as grateful acknowledgment of providence."
+   }
+  ],
+  "themes": [
+   "fat and rump",
+   "filling the hand",
+   "wave offering",
+   "Moses’ hands under Aaron’s",
+   "God’s table"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.37
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "C.I. Scofield"
+  ],
+  "range": "26-34",
+  "pericope_label": "The perpetual due, the succession, and the seven days",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the portions and the eating as Christ and the faith that feeds on him; Calvin reads the rules on strangers and leftovers as guarding the dignity of holy things."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole explains why Moses received the breast alone and that the stranger is one not of the priestly race."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the priests&rsquo; eating as friendship and communion with God; Clarke reads the seven days as perfect consecration and Moses&rsquo; authority as extraordinary."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Scofield reads kaphar as covering, the sacrifices covering sin in anticipation of Christ&rsquo;s sacrifice."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did Moses receive the breast only?",
+    "sides": [
+     {
+      "position": "Moses was not a proper priest but appointed for the occasion",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "There were two priests, one consecrating and one consecrated",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "He acted as priest, an extraordinary messenger directly from God",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone compares the number seven with Pythagorean and Greek ideas and reports Houbigant’s reading of wave and heave as adumbrating the cross."
+   }
+  ],
+  "themes": [
+   "wave breast and heave shoulder",
+   "priests’ portion",
+   "seven days",
+   "eating the atonement",
+   "kaphar to cover"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "35": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Calvin",
+   "Matthew Poole"
+  ],
+  "range": "35-37",
+  "pericope_label": "Seven days, and the altar sanctified",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the altar as Christ, who bore his people&rsquo;s guilt and was justified, and the touch of the altar as sanctifying gifts; Calvin answers the question of an altar that needs atonement and says Christ&rsquo;s sacrificed body washes away all our uncleanness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the atonement was for the priests and the altar alike, and that the altar is greater than its gifts."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says consecration was not complete until the seven days ended and gave time to consider its weight."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott explains seven as ideal completeness and the future as an imperative; JFB reads the seven days as an interval for reflection."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does “whatsoever toucheth the altar shall be holy” mean persons or things?",
+    "sides": [
+     {
+      "position": "Things: the victims and gifts laid on it",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Persons: the priests who by anointing could approach",
+      "holders": [
+       "Targum of Jonathan (as reported by Gill)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone answers why an altar that types Christ needs expiation: no similitude is identical with the reality."
+   }
+  ],
+  "themes": [
+   "seven days",
+   "atonement for the altar",
+   "most holy altar",
+   "whatever touches it",
+   "Christ altar and sacrifice"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "38": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
-   "Adam Clarke",
    "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Adam Clarke",
+   "John Calvin"
   ],
   "range": "38-42",
   "pericope_label": "The continual burnt offering",
@@ -596,36 +867,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin gives the daily sacrifice first place among all offerings, explains why a daily victim was needed alongside the yearly entry into the holiest, refuses to let the oil and wine be read as flavouring — God was not gratified by their savour, nor did he wish to make epicures of the priests under colour of religion — and takes 'continual' as temporary on Daniel's authority, ceasing at the coming of Christ. Gill marks the same terminus."
+    "summary": "Gill reads the lamb as Christ and the hours of the crucifixion as the daily offering fulfilled; Calvin reads the daily lamb as a reminder of need of reconciliation and the oil and wine as pointing beyond the figures."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notes that whatever else might be offered, these two were sure to be offered at the public charge, for the daily sins and the daily mercies of all Israel."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the daily offering as continual intercession and the need of daily pardon and daily worship."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the ordinance from the settlement in Canaan to the destruction of Jerusalem by the Romans; Wesley reads the two lambs as typifying Christ's continual intercession, so that one offering made once for all becomes continual, and draws the practical lesson of prayer morning and evening."
+    "summary": "Wesley follows Henry on the continual offering and daily prayer; Clarke reports the Jewish view of the morning and evening atonements."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch supply the measures and are candid about their uncertainty, Bertheau and Thenius differing by nearly half and the Rabbins reckoning by hen's eggs."
+    "prevalence": "several",
+    "summary": "Keil gives the measures and reads the offering as Israel consecrating its daily life; JFB read it as the worship the altar served."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What did the daily lamb teach?",
+    "sides": [
+     {
+      "position": "Daily need of pardon and daily worship",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The continual intercession of Christ, one offering made continual",
+      "holders": [
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Christ the Lamb, fulfilled in the hours of the crucifixion",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone turns the passage at verse 42 to a charge against priests who claim to offer Christ."
+   }
+  ],
   "themes": [
-   "a sacrifice for every day",
-   "oil and wine not for savour",
-   "continual, yet temporary",
-   "measures nobody agrees on"
+   "two lambs daily",
+   "meat and drink offering",
+   "morning and evening",
+   "continual intercession",
+   "Lamb of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -644,48 +947,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.13
    }
   }
  },
  "43": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole"
   ],
   "range": "43-46",
   "pericope_label": "I will dwell among them",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin settles the name of the tent by philology, the root meaning to contract or meet for mutual business, so that it is the place God appointed for himself and his people to come together; he presses that God alone sanctifies place, offerings and men, and turns that against those who claim more than God has conferred. Gill describes the dwelling in practice, God residing in the tent set in the middle of the camp like a king in his palace."
+    "prevalence": "single",
+    "summary": "Gill reads the meeting as God&rsquo;s gracious presence with the people and the sanctification of the priests as ceremonial, internal grace belonging to all God&rsquo;s royal priesthood."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes &ldquo;sanctified by my glory&rdquo; of the tabernacle and the dwelling as special grace and blessing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke infers from the promise to sanctify that Moses' consecration was only symbolical and that no designation by man can qualify anyone for holy things, calls the indwelling the great charter of God's people under both Testaments, and reads 'know' as acknowledge."
+    "summary": "Clarke calls the dwelling the charter of God&rsquo;s people under both covenants, and holds that man&rsquo;s ordination can never substitute for God&rsquo;s sanctifying."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott extends the sanctifying past the ceremony to God's continual presence with the priesthood in their ministerial acts and daily walk, and warns against reducing the indwelling to the presence of the cloud, since it pledged a perpetual supervision and protection the nation's history bears out."
+    "prevalence": "several",
+    "summary": "Keil argues that Israel, not the altar, is sanctified by God&rsquo;s glory; Ellicott reads God&rsquo;s dwelling as perpetual care and sanctification as the Spirit&rsquo;s presence."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What is sanctified by God’s glory in verse 43?",
+    "sides": [
+     {
+      "position": "The tabernacle, by the divine presence",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Israel regarded as a nation, not the altar",
+      "holders": [
+       "Keil"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone draws from the sanctifying of Aaron the lesson that human designation is never enough to qualify a minister."
+   }
+  ],
   "themes": [
-   "the tent of meeting, so named",
-   "God alone sanctifies",
-   "more than a cloud in a tent",
-   "the end the whole rite served"
+   "I will meet with the children of Israel",
+   "sanctified by my glory",
+   "I will dwell among them",
+   "they shall know that I am the LORD",
+   "the charter of God’s people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -704,7 +1038,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.26
    }
   }
  }

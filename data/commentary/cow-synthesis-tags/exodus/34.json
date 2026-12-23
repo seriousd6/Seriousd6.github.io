@@ -1,56 +1,119 @@
 {
  "1": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
   "range": "1-4",
   "pericope_label": "The second tables hewn and carried up",
+  "voices": [
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the renewed tables as forgiveness with a memento of the rupture and the same words written again."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads a scar of punishment left after the wound is healed; Gill takes the hewing as the ministry of men."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley holds that the renewal of the tables shows the moral law still binds believers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry joins Wesley on the moral law and adds that the writing of the law on the heart is the evidence of pardon; Poole reads the ban on the flocks as a check on presumption."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "hew thee two tables",
+   "like unto the first",
+   "I will write upon these tables",
+   "no man shall come up with thee"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Matthew Henry",
+   "John Wesley",
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds that God would leave some trace of the punishment behind, like a scar remaining after the wound has healed, the people being humbled by this one mark, that the stones which carried the covenant were not fashioned by his hand nor quarried from the sacred mount; he will not guess why no witness was admitted, but sees what the arrangement gained, since God left room for faith by using a man's hand, and the proof stood anyway, the people having watched Moses carry the tables up blank. Gill reads the exclusion as discipline, those who had sinned in the calf being shut out and Joshua with them."
+    "summary": "Calvin reads the descent as a sign adapted to men's perception and God's titles as the support of faith; Gill reads the proclamation as God's own."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the change into a history of revelation: when the law was first written on the heart of man both tables and writing were God's work, and only when that was broken did God take up the ministry of men, the prophets and apostles hewing the tables while the writing stayed his own; he notes that God did not alter his measures although the last long absence had produced the calf, and that Moses rose early, the morning being as good a friend to the graces as it is to the muses."
+    "prevalence": "several",
+    "summary": "Henry reads the descent as condescension and the cloud as awe with concealment; Poole places the cloud and the cleft."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke faces the apparent contradiction between this chapter and Deuteronomy over who wrote the second tables, and answers it by distinguishing two documents, God engraving the commandments on the tables laid up in the ark while Moses wrote a copy for the congregation, authenticated under God's direction; Wesley follows Henry closely."
+    "prevalence": "single",
+    "summary": "Wesley reads a sensible token of God's presence in the pillar of cloud."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott puts the loss as a maxim, that something is always lost by sin even when it is forgiven, insists the second tables were inscribed by the finger of God as the first were, and marks how new the stringency of the solitude was, connecting it with the glory Moses had been promised he should see; Keil and Delitzsch explain the change from tables of stone to tables of stones by the plain fact that Moses cut his from two separate blocks."
+    "summary": "Ellicott follows the cloud's return to Sinai; Jamieson, Fausset and Brown read the cloud as awe-inspiring concealment."
    }
   ],
   "debates": [
    {
-    "question": "Who wrote the words on the second tables?",
+    "question": "Who proclaimed the name?",
     "sides": [
      {
-      "position": "God, exactly as on the first — the idiom permits it and Deuteronomy requires it",
+      "position": "The Lord himself, from the cloud",
       "holders": [
-       "Ellicott",
-       "Keil and Delitzsch"
+       "Gill",
+       "Calvin"
       ]
      },
      {
-      "position": "both, of different documents — God the tables laid up in the ark, Moses the copy given to the people",
+      "position": "Possibly Moses, calling on the name in prayer",
       "holders": [
-       "Clarke"
+       "Calvin"
       ]
      }
     ]
@@ -58,15 +121,493 @@
   ],
   "outliers": [],
   "themes": [
-   "hew thee two tables of stone",
-   "I will write upon these tables",
-   "no man shall come up with thee",
-   "Moses rose up early in the morning"
+   "the Lord descended in the cloud",
+   "stood with him there",
+   "proclaimed the name of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "6": {
+  "range": "6-7",
+  "pericope_label": "The name proclaimed",
+  "voices": [
+   "John Wesley",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the names in the light of election, Christ the mercy seat and satisfaction to justice; Calvin reads the clause as severity against the obstinate."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the goodness and truth as goodness to the promises and sets out two readings of the clause; Henry reads God's right to visit iniquity."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the clause as the impenitent not cleared without satisfaction; Clarke reads the verse as God's own interpretation of the name Jehovah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads a description of God's nature through epithets and mercy now made known; Jamieson, Fausset and Brown read the proclamation as the preface to the renewed law."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How is 'will by no means clear the guilty' read?",
+    "sides": [
+     {
+      "position": "A title of justice: God will not clear the impenitent or the guilty without satisfaction",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A mitigation: 'in destroying he will not utterly destroy'",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the Lord, the Lord God",
+   "merciful and gracious",
+   "forgiving iniquity",
+   "will by no means clear the guilty"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "8": {
+  "range": "8-9",
+  "pericope_label": "Moses worships and prays",
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads Moses pleading the proclamation just given; Calvin reads the continuing need of pardon for God to possess his people."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads reverence, joy and submission, and a strange plea turned on the people's stiff neck; Clarke reads Adonai as the Messiah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads reverence and the indirect answer in the renewed covenant; Keil and Delitzsch read Moses speaking collectively and the verb as making Israel Jehovah's possession."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads Moses as satisfied with the proclamation; Poole sets out the sense 'though it be a stiff-necked people'."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How is 'for it is a stiff-necked people' to be read?",
+    "sides": [
+     {
+      "position": "As a reason: the worse they are, the more they need his presence",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Concessive: though they are stiff-necked",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Moses made haste, and bowed his head",
+   "go among us",
+   "pardon our iniquity and our sin",
+   "take us for thine inheritance"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.28
+   }
+  }
+ },
+ "10": {
+  "range": "10-13",
+  "pericope_label": "The covenant renewed and the leagues forbidden",
+  "voices": [
+   "Matthew Henry",
+   "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry joins Wesley on God making the covenant; Poole reads 'covenant' as a solemn promise and 'terrible' as among the people."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill lists the later marvels; Calvin reads the remedy against pollution and limits its application today."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the Jordan, the sun and Jericho as the marvels."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the terms laid down afresh and the destruction of altars and groves added after the calf."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the 'terrible thing' God will do?",
+    "sides": [
+     {
+      "position": "Marvels done among the people, striking terror on the nations",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Something done through Moses, such as his shining face",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "I make a covenant",
+   "before all thy people I will do marvels",
+   "observe thou that which I command thee",
+   "destroy their altars"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "14": {
+  "range": "14-20",
+  "pericope_label": "Jealousy, molten gods, and the feasts",
+  "voices": [
+   "Matthew Poole",
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Wesley",
+   "John Calvin",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads idolatry as spiritual adultery; Calvin reads the second commandment's sum as no corporeal image and the firstborn redeemed because Levi was chosen."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read jealousy as God's sole claim; Henry reads the feasts as given so the people would not need the calf's."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott defends divine jealousy and reads the molten-image law as closing a loophole after the calf."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley holds with Henry that the true God is not to be worshipped by images."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "no other god",
+   "a jealous God",
+   "no molten gods",
+   "none shall appear before me empty"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "21": {
+  "range": "21-27",
+  "pericope_label": "The sabbath in harvest and the three appearances",
+  "voices": [
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the sabbath as fundamental to the whole polity and the repetition as writing the law on the conscience."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the sabbath repeated to fix it in memory, God turning the hearts of neighbours, and the book of the covenant renewed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the harvest temptation to profit and the trust in God for what is left at home."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke press the sabbath in harvest and call the protection of the land a standing miracle."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "six days shalt thou work",
+   "in earing time and in harvest",
+   "thrice in the year",
+   "write thou these words"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "28": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill counts three forty-day stays and says God wrote the stone; Calvin reads the fast as a special privilege that gave the second tables full credit."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the stay as intercession, the fast as miraculous, and Jehovah as the writer; Keil and Delitzsch and Jamieson, Fausset and Brown agree on the same length as before."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads God's power and Moses' communion as the sustenance of the fast; Poole counts two fasts and Jehovah as the writer."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who wrote the words on the second tables?",
+    "sides": [
+     {
+      "position": "Jehovah wrote the ten words; Moses wrote the other precepts in a book",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "forty days and forty nights",
+   "neither eat bread nor drink water",
+   "he wrote upon the tables"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -89,110 +630,50 @@
    }
   }
  },
- "5": {
+ "29": {
+  "range": "29-30",
+  "pericope_label": "The shining of Moses' face",
   "voices": [
-   "Charles Ellicott",
-   "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the reflected glory as proof of Moses' standing and a pledge of the people's glory; Ellicott reads a real physical radiance and Moses' authority supported."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says the people watched the cloud take Moses into it, so that after forty days out of the common life of men he might come forth like a new man, warns against pressing the word descended since God fills heaven and earth and does not shift his position, and allows that the phrase about calling on the name may be read either of God proclaiming his own titles or of Moses professing his piety; Gill identifies the cloud with the pillar that had gone before Israel."
+    "summary": "Gill reads the glory left from the passing and the fear as the law's terror; Calvin reads the word as rays and the people humbled."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads credentials in his countenance and the people unsure of God's favour; Clarke reads horns as rays and the fear as guilt."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the descent as condescension, God humbling himself to notice a man who had humbled himself to walk with him, and thinks the cloud was meant to keep awe alive lest familiarity breed contempt; he notes the proclamation was made in passing and draws a rule from it, that fixed views of God are reserved for the future state, sets the disclosure at the bush against this one as self-existence against grace, and insists that greatness and goodness set each other off, since we are told how good God is lest his greatness make us afraid and how great he is lest we presume on his goodness."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley identifies the cloud with the same pillar that had met Moses at the tent door the day before."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott follows the cloud's movement closely, since it withdrew from the tent door when Moses left off communing there and seemed to vanish, then became visible again at the summit and came down where he stood."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Lord descended in the cloud",
-   "stood with him there",
-   "proclaimed the name of the Lord",
-   "merciful and gracious, longsuffering"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  }
- },
- "6": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley"
-  ],
-  "range": "6-7",
-  "pericope_label": "The name proclaimed",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill finds the largeness of the grace written into the page itself, reporting that the first letter of the word for keeping is drawn longer than usual in the Hebrew text, which the Jews took for a sign of how far this mercy extends."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke treats the verse as God's own definition of his name, is impatient with the long history of guessing at it — some holding it inexplicable, some parcelling its letters among the persons of the Trinity — and asks how strange it is that none of these learned men noticed that God interprets it here himself; he then counts eleven titles and glosses each, and sets the versions of the closing clause side by side, the Samaritan changing one letter to get with whom the innocent shall be innocent, the Vulgate paraphrasing it that no man is innocent of himself before God. Wesley dwells on the abundance, that there is mercy enough for all, enough for each, enough for ever, and narrows the last clause to the impenitently guilty."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott says this new name is not a name as we use the word but a description by accumulated epithets, arranges the three great disclosures in order — self-existence at the bush, terribleness in the descent on Sinai, mercy in the act of pardoning — and gives the reason the clause about the guilty is there at all, to prevent the fatal misapprehension that God is a being of pure and mere benevolence."
+    "summary": "Poole reads a glimpse of the glory and added honour for Moses and the law after the calf."
    }
   ],
   "debates": [
    {
-    "question": "How should the clause about not clearing the guilty be rendered?",
+    "question": "What does the Hebrew word for 'shone' mean?",
     "sides": [
      {
-      "position": "the versions differ widely — the Samaritan gives with whom the innocent shall be innocent, the Vulgate that no man is innocent of himself",
+      "position": "Rays shining out like horns, a luminous face",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "it means the impenitently guilty, and those who would be cleared without satisfaction to justice",
-      "holders": [
-       "Wesley"
+       "Clarke",
+       "Calvin"
       ]
      }
     ]
@@ -200,395 +681,14 @@
   ],
   "outliers": [],
   "themes": [
-   "abundant in goodness and truth",
-   "keeping mercy for thousands",
-   "forgiving iniquity, transgression and sin",
-   "that will by no means clear the guilty"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  }
- },
- "8": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "8-9",
-  "pericope_label": "Moses worships and prays",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin reads the haste as astonishment, since God when he reveals himself so ravishes the godly with admiration that they have no leisure to deliberate but are struck down at once, and takes the last petition causally, as though God could not enjoy the inheritance he had chosen except by pardoning their sins — which he applies beyond that generation, our own progress in grace being nothing but a continual reconciling. Gill has Moses hurry because he perceived the voice ceasing and feared to lose the opportunity, and reads the opening words as certainty rather than doubt."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke observes that the title Moses uses here is not Jehovah but Adonai, which he takes to point to the Angel of the Covenant; Wesley states the paradox of the plea, that God had given their stiff neck as his reason for not going with them and Moses answers that the worse they are the more they need him, and notes that the whole prayer asks for nothing God had not already promised, Moses praying not from doubt of the grant but from anxiety to have it ratified."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott admires the combination in him, an ardent desire to look into the things of God joined with a reverence that would not look until the glory had gone by, lists what was asked, and notes that no direct answer is given to any of it, the prayer being accepted indirectly by the renewal of the covenant."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Moses made haste and bowed his head",
-   "let my Lord go among us",
-   "it is a stiffnecked people",
-   "take us for thine inheritance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.42
-   }
-  }
- },
- "10": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "range": "10-13",
-  "pericope_label": "The covenant renewed and the leagues forbidden",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin notes that the text does not say with whom the covenant is made and thinks the sense the same either way, since Moses stipulated for all; on the leagues he grants that the command to destroy cannot be pressed on us as it stood, since God does not now bid us put the wicked to death, yet insists the case has reference to us, and draws the distinction that we cannot escape the ordinary dealings of life with unbelievers without going out of the world, while closer ties open the door to Satan. Gill points out that the caution is addressed not to Moses but to the people, against the day they should possess the land."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks who is speaking, since when the covenant was broken it was Israel that broke it and now that it is renewed it is God who makes it, so that if there are quarrels we bear all the blame and if there is peace God has all the glory; he treats the two great precepts as fences round each other and presses the reasonableness of the ban, that if God makes war with the Canaanites Israel should not make peace with them, adding that such is the corruption of nature that the bad are likelier to debauch the good than the good to reform the bad."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley both read the promised marvels forward into Joshua, the drying up of Jordan, the fall of Jericho and the sun standing still."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott spells out the terms as a bargain on both sides and notes that the command given takes in the ten words and a summary of the older book of the covenant, which is thereby republished; Keil and Delitzsch describe the structure, the Lord repeating two leading points which are the main pillars meant to carry the renewed covenant."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "behold, I make a covenant",
-   "I will do marvels",
-   "make no covenant with the inhabitants",
-   "ye shall destroy their altars"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.15
-   }
-  }
- },
- "14": {
-  "voices": [
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "range": "14-20",
-  "pericope_label": "Jealousy, molten gods, and the feasts",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin takes the prohibition to its root, since when statues and pictures are called gods the sum of the second commandment appears, that God is insulted when he is clothed in a corporeal image; he is careful about what the heathen actually believed, that they did not suppose the deity shut up in matter but imagined it nearer if some earthly symbol stood before their eyes, and notes that gold is no more abominable to God than wood, molten gods being condemned by name because superstition is the more inflamed by a costly material. Gill reads the word as a part standing for the whole, though he thinks molten images named because the calf had been one."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sees why the feasts are repeated here, since the people had proclaimed a feast in honour of the calf and are now charged with keeping the feasts God appointed; he draws the lesson that nobody need be drawn from religion by the promise of mirth, presses the weekly rest in its hardest case, that it holds in ploughing and harvest and that harvest will prosper the better for it, and answers the objection that a country emptied of its men three times a year lay open, since God can restrain not only men's actions but their wishes."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott defends the divine jealousy against those who find it unworthy of God, since indifference to idolatry would mean he cared little for his creatures, like the god of Epicurus who having once made the world paid it no attention, and suggests that the makers of the calf may have supposed themselves clear of a commandment forbidding only graven images; Keil and Delitzsch set out the whole calendar in order."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Lord, whose name is Jealous",
-   "thou shalt make thee no molten gods",
-   "the feast of unleavened bread",
-   "neither shall any man desire thy land"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  }
- },
- "21": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "21-27",
-  "pericope_label": "The sabbath in harvest and the three appearances",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes that the law of the seventh day is repeated here to fix it in their minds, takes the first of the appended rules to mean that the passover was not to be killed while any leaven remained in the houses, and does no more with the last two than point back to where they stood before."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke presses the temptation the verse is aimed at, since many break the sabbath on a plea of necessity, reckoning that if the weather has been bad through harvest and the sabbath comes fine, the fineness of the day is a providential indication that it should be used — and he adds that he has known the law often broken on that pretence and never found such men prosper one whit better than their more conscientious neighbours; on the three appearances he treats the safety of the emptied country as a standing proof of the divine origin of the religion and a barrier no deistical mind can get over. Wesley says the people were kept not merely from invading but from so much as thinking of it."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott observes how often the sabbath law comes round in this book, appearing in every section of the legislation, glosses earing time as ploughing time from an old English verb, finds a partial parallel to the festival truce in the unwritten law of the Greeks though the promise here goes far beyond it, and traces a double promise and a double fulfilment in the enlarging of the borders."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "in earing time and in harvest thou shalt rest",
-   "thrice in the year shall all your men children appear",
-   "I will enlarge thy borders",
-   "the firstfruits and the kid"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.32
-   }
-  }
- },
- "28": {
-  "voices": [
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin explains why the number had to be the same, since a stay of a few days would not have ratified Moses' authority by any conspicuous miracle, and is careful about the kind of fast it was — no fast of temperance but a special privilege, an exemption from the infirmity of the flesh, so that he felt no hunger and wanted food no more than an angel; from this he turns on the annual fast of the Church as a gross error, men setting themselves to rival the Son of God as though a new promulgation of the gospel had been entrusted to them. Gill reckons this a third period of forty days rather than a repetition of the first."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the forty days as communion rather than endurance, since Moses did not think it long, and gives two reasons why he needed nothing, that the power of God supported him and that his communion with God entertained him, so that he had meat to eat which the world knew not of; he adds one comparison that keeps the honour in proportion, that our Lord's face shone as the sun and his clothing with it, yet coming down from his mountain he laid that glory aside."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds the length surprising at first sight, there being no fresh instructions to give, and takes the answer from Deuteronomy, that the time went in a long intercession which at last prevailed; he notes that fasts of this duration are recorded only of Moses, Elijah and our Lord, and insists with Keil and Delitzsch that the subject of the verb wrote is God and not Moses, the Hebrew idiom permitting it and the rest of Scripture requiring it."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "forty days and forty nights",
-   "he did neither eat bread nor drink water",
-   "he wrote upon the tables",
-   "the words of the covenant"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
- "29": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "range": "29-30",
-  "pericope_label": "The shining of Moses' face",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin thinks the shining was hidden from Moses for a time on purpose, so that he might come down freely and the miracle be the more evident when seen close at hand, and turns the people's fear into a rebuke, since they were branded with that mark of disgrace to make them confess how far their ingratitude had carried them from God, Moses coming down securely from speaking with him while they shrank from the sight of a mortal. Gill limits who saw it to the princes who met him at the foot of the mountain."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the most of the strange verb, which means to send out horns and so is used of rays darting from a polished surface, blames the Latin version for the horned face and asks why the painters gave him only two, and traces the halo of art to this verse; on the people's fear he says the sight alarmed them because their consciences were still guilty and they had not yet received the atonement. Wesley takes the shining as an honour done to the man, so that his mission might never be questioned again, and thinks the people could not tell whether the light was a token of favour or of displeasure."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott insists the phenomenon was physical and not figurative, reports the view that such radiance once belonged to man as part of the image of God and is restored now and then to particular saints, and would render the phrase not while he talked with him but through his talking with him; Keil and Delitzsch state the fact simply, that the sight of the glory, though only of its reflection, so wrought on the skin of his face that it shone without his observing it."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
    "the skin of his face shone",
-   "Moses wist not that it shone",
-   "they were afraid to come nigh him",
-   "the horns of the Vulgate"
+   "he wist not",
+   "they were afraid to come nigh him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -607,53 +707,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.16
    }
   }
  },
  "31": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
   "range": "31-35",
   "pericope_label": "The veil",
+  "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
+  ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch read the veil put on after speaking and worn in ordinary dealings; Jamieson, Fausset and Brown read it as the shadowy dispensation."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes our version as it stands and will not have the Greek reading that Moses veiled himself when he had finished, since on that reading there would have been no occasion for the veil at all; he holds that Moses covered his face as soon as he perceived the glory the people could not bear, and notes at the close that nobody can say how long the shining lasted, though one rabbi held it never left him to the day of his death."
+    "prevalence": "several",
+    "summary": "Gill reads the veil as the obscurity of the law and the removal as conversion; Calvin refers the veil to the first address."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke builds the whole contrast of the two dispensations on the veil, since as the glory of Moses' face was swallowed up in the splendour of God when he entered the tabernacle, so the brightness of the law is eclipsed by the gospel — the one showing sin in its exceeding sinfulness but making no provision for pardon, the other exhibiting the Lamb of God putting away sin by the sacrifice of himself; he reads the veil twice over as a figure, of the ceremonies each covering a spiritual meaning and of the darkness that came on the nation, and finds a survival of it in the tasselled cloth a Jew still draws over his head to read the law. Wesley reads it as the darkness of that dispensation, beauty veiled, gold in the mine, a pearl in the shell."
+    "summary": "Wesley reads beauty veiled and the gospel removing it; Clarke reads the glory of the dispensation eclipsed by the Gospel."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott says flatly that the English exactly inverts the sense, the veil going on when the speaking was over; on his reading it became part of Moses' ordinary dress, laid aside only when he went in alone to God and when he came out with a message, which he authenticated by uncovering and letting the brightness be seen."
+    "summary": "Poole reads the veil as condescension to the people's weakness."
    }
   ],
   "debates": [
    {
-    "question": "When did Moses put the veil on?",
+    "question": "When did Moses wear the veil?",
     "sides": [
      {
-      "position": "while he spoke, as soon as he saw the people could not bear the brightness — the Greek reading leaves no occasion for a veil at all",
+      "position": "After he finished speaking, and in ordinary dealings",
       "holders": [
-       "Gill"
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Calvin"
       ]
      },
      {
-      "position": "when the speaking was over; the English rendering exactly inverts the sense",
+      "position": "While he spoke in public",
       "holders": [
-       "Ellicott"
+       "Gill",
+       "Clarke"
       ]
      }
     ]
@@ -661,16 +770,15 @@
   ],
   "outliers": [],
   "themes": [
-   "he put a vail on his face",
-   "when he went in before the Lord he took it off",
-   "the veil and the two dispensations",
-   "how long the shining lasted"
+   "Moses put a veil upon his face",
+   "the veil was taken off",
+   "the skin of Moses' face shone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -688,7 +796,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.25
    }
   }
  }

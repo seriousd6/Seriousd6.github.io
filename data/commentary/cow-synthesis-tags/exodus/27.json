@@ -1,60 +1,103 @@
 {
  "1": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
+   "Charles Ellicott",
+   "Adam Clarke",
    "John Calvin",
    "Matthew Henry",
-   "Adam Clarke",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-5",
   "pericope_label": "The altar of burnt offering; its horns, vessels and grating",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Resolve the conflict with the earlier altar law by making this a bronze-plated case filled with earth at each halt; deny that horned altars were common outside Israel; trace the horns from ornament to essential; and refuse to decide where the grating stood."
+    "summary": "Calvin and Gill read the altar as Christ’s offering of himself; Gill excludes the Lord’s table and the heart as its type."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Scofield read it as the type of Christ dying, the brass guarding the wood from the fire."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Answer the same question about horns from numismatic evidence for horned heathen altars; reconstruct the altar and grating from Calmet while admitting the variety of opinion; and compute the dimensions in feet and inches."
+    "summary": "Wesley and Clarke follow Henry on the type and give the utensils and size."
    },
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Rule out the usual devotional identifications of the altar — the heart, the communion table — and build the type instead on the burnt offering’s name, which means mounting upward, and on the Spirit as the fire by which flesh is made an acceptable victim."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Place the altar in the court as the meeting-point of a settled communion, where the people bring what the priests offer and the altar sanctifies the gift."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB describe the altar-case, horns and vessels."
    }
   ],
   "debates": [
-   "Whether horns were peculiar to Israelite altars (Ellicott, against Kalisch) or common among the heathen (Clarke, from coin reverses).",
-   "Where the grating stood: from mid-altar down, shielding the sides from the priests’ feet, or around the top, catching fallen pieces — Ellicott says the data cannot decide; Wesley, Clarke and Gill each reconstruct it differently.",
-   "How an altar of wood stands with the command that altars be of earth or unhewn stone — Ellicott and Keil both answer that the wood was only a case for earth.",
-   "What the altar typifies: not the heart and not the Lord’s table (Gill, explicitly), but the offering of flesh through the Spirit (Calvin)."
+   {
+    "question": "What is the altar a type of?",
+    "sides": [
+     {
+      "position": "Christ’s human nature as sacrifice and his divine nature as altar",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Christ dying to atone, brass guarding the wood",
+      "holders": [
+       "Henry",
+       "Wesley",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The flesh of Christ made a perfect victim by the Spirit",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Were the flesh-hooks for the altar?",
+    "sides": [
+     {
+      "position": "Yes, three-pronged forks",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Not for boiling flesh, which was not done on the altar",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone adduces Roman coinage as evidence about altar design.",
-   "Gill alone spends his comment ruling out identifications rather than proposing one.",
-   "Ellicott alone explains the avoidance of curved lines in Hebrew furniture as a matter of difficulty rather than doctrine."
+   {
+    "voice": "John Gill",
+    "note": "Alone in denying that the Lord’s table is typified by the altar, and so answered by the Mass teaching."
+   }
   ],
   "themes": [
-   "Sacrifice",
-   "Atonement",
-   "Typology",
-   "Tabernacle",
-   "Ancient Near East"
+   "altar of burnt offering",
+   "altar-case of shittim wood",
+   "horns of the altar",
+   "type of Christ dying",
+   "Lord’s table and altar"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -72,17 +115,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "6-8",
   "pericope_label": "The staves; hollow with boards",
@@ -90,37 +135,64 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Insist the altar was genuinely hollow and reject the rabbinic reconstruction that fills it with earth; make the hollowness a figure of Christ’s self-emptying; and give the grate and the altar separate sets of rings."
+    "summary": "Gill reads the staves as ministers bearing Christ’s name and the hollow as Christ’s self-emptying."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB describe the rings, the frame and its filling with earth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole explains the hollow frame as easy to carry."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Take the altar for a framework with nothing solid inside, covered only by the grating, and explain the arrangement by portability."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Report the carrying arrangements as the text gives them, and refer back rather than repeat."
+    "summary": "Clarke takes the altar as a light frame covered at the top with the grating."
    }
   ],
   "debates": [
-   "Whether the hollow was left empty (Gill, Clarke) or filled with earth at each halt (the Targum of Jonathan and other Jewish writers, reported and rejected by Gill; assumed by Keil and by Ellicott earlier in the chapter). The two readings are incompatible and the chapter’s commentators are evenly split.",
-   "Whether the staves passed through the rings of the grate (Jarchi), through rings projecting from the frame so as to bind grate and altar together (Lightfoot, reported by Gill), or through rings belonging to the altar alone (Gill’s own view)."
+   {
+    "question": "What filled the hollow?",
+    "sides": [
+     {
+      "position": "Earth, gravel and stones when in use",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Dust and earth, as Jewish writers say",
+      "holders": [
+       "Gill (reporting, and rejecting)"
+      ]
+     },
+     {
+      "position": "Nothing but the grate",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Gill alone reads the hollowness of the altar as a figure of the self-emptying of Christ."
-  ],
+  "outliers": [],
   "themes": [
-   "Tabernacle",
-   "Sacrifice",
-   "Typology",
-   "Incarnation"
+   "staves of acacia overlaid with brass",
+   "hollow frame",
+   "carried by the Levites",
+   "pattern shown in the mount"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -137,61 +209,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.68
+    "checked_by": "self",
+    "expansion": 0.57
    }
   }
  },
  "9": {
   "voices": [
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Gill",
    "John Calvin",
    "Matthew Henry",
-   "Adam Clarke",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "range": "9-15",
   "pericope_label": "The court of the tabernacle; its hangings, pillars and sockets",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Read the court as the church, its pillars its stability and its linen the righteousness of saints, and rejoice that the enclosure is now taken down so that men may pray everywhere."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Read the same enclosure as the visible church, mixed of saints and hypocrites because every sort of Israelite entered it; take the pillars for gospel ministers; and find in the people’s exclusion from the sanctuary both the condition of mankind and the assurance that unworthy outcasts are received."
+    "summary": "Calvin and Gill read the court of the people as where Israel was reconciled to God and as the visible church."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Correct the renderings — sail-cloth rather than hangings, multi-strand thread rather than fine linen, connecting-rods rather than fillets — argue against a modern that the pillars were bronze, and defend the eastward orientation against any charge of sun-worship."
+    "summary": "Henry, Poole and Scofield read the court as the church or as the righteousness God demands of those who approach."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Compute the court’s dimensions and note that its low walls left the tabernacle visible from outside."
+    "summary": "Wesley and Clarke follow Henry on the court as the church, and describe its size."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Clarke describe the hangings and pillars."
    }
   ],
   "debates": [
-   "What the court typifies: the church of the righteous, whose enclosure the gospel has removed (Henry, Wesley), or the visible church containing saints and hypocrites together (Gill).",
-   "What the pillars were made of: cedar (Philo), shittim wood (most), or bronze like their sockets (Gill, with Josephus and the plain text) — while Ellicott has to argue the same point against Kalisch.",
-   "Whether the hangings were opaque or open enough to see through — Ellicott argues from the rare word for a woven sail-cloth that the court was visible within."
+   {
+    "question": "What were the court’s pillars made of?",
+    "sides": [
+     {
+      "position": "Acacia wood with brass sockets",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Bronze",
+      "holders": [
+       "Ellicott",
+       "Gill (the plain text)"
+      ]
+     },
+     {
+      "position": "Cedar",
+      "holders": [
+       "Gill (reporting Philo)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the court a type of?",
+    "sides": [
+     {
+      "position": "The visible church, good and bad together",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The righteousness God demands of any who approach",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone anticipates the charge that an eastward-facing sanctuary implies sun-worship, and denies it.",
-   "Gill alone reasons from the number of pillars to the spacing between them.",
-   "Wesley’s comment here is Henry’s, reproduced almost entire."
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone in tying the court hangings to Christ’s teaching in Luke 10."
+   }
   ],
   "themes": [
-   "The church",
-   "Worship",
-   "Tabernacle",
-   "Ministry",
-   "Access to God"
+   "court of the tabernacle",
+   "hangings of fine twined linen",
+   "pillars and sockets",
+   "the court as the church",
+   "open to all Israelites"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -199,7 +314,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -217,50 +332,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "16-19",
   "pericope_label": "The gate of the court; the pillars filleted; all the vessels of brass",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Identify the gate hanging with the covering of the dwelling’s entrance and note how its colour marked the way in; correct <em>filleted</em> to <em>united by rods</em>; observe that every measurement of the structure is five cubits or a multiple; take the brass vessels for erection tools; and trace the court itself to the nation’s exclusion from immediate access."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Explain the repetition of the silver fillets as covering the two ends omitted earlier, and prefer the erection-tools reading of the brass vessels on the ground that sanctuary vessels were gold or silver."
+    "summary": "Gill reads the gate as Christ the door into the church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield: all-silver hooks; the court’s hangings as the law’s demand, the gate as Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Match the gate hanging to the tabernacle’s coverings and veils, and read the brass vessels as altar instruments, the cheaper metal chosen because precious ones would soon be worn out by hard service."
+    "summary": "Clarke says the altar’s tools were brass because precious metals would wear out."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch give the measures, the gate and the symbolism of the court."
    }
   ],
   "debates": [
-   "What the brass vessels were: the tools for pitching and striking the tabernacle (Keil, and Gill after weighing both) or the instruments used about the altar (Clarke).",
-   "Why brass rather than a precious metal: because true sanctuary vessels were gold or silver, so these must be something else (Gill), or because precious metal would not have survived the service (Clarke).",
-   "Why the silver fillets are specified a second time — answered only by Gill, and as a matter of drafting rather than of substance."
+   {
+    "question": "What are the “vessels of the tabernacle”?",
+    "sides": [
+     {
+      "position": "The tools for setting up and taking down the tabernacle",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "All vessels not already of richer metal",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone notices that every measurement of the tabernacle and court, as against its furniture, is five cubits or a multiple, and names the single exception."
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone in reading the brass sockets as redemption vindicating God’s righteousness."
+   }
   ],
   "themes": [
-   "Tabernacle",
-   "Access to God",
-   "Worship",
-   "Measurement"
+   "gate of the court",
+   "hangings of blue, purple and scarlet",
+   "pillars filleted with silver",
+   "brass vessels and pins",
+   "court as the kingdom"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -268,8 +410,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -286,66 +428,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.53
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Wesley",
+   "John Calvin",
+   "C.I. Scofield"
   ],
   "range": "20-21",
   "pericope_label": "The pure beaten oil; the lamps ordered from evening to morning",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Take the lamps as burning day and night; read the pure oil as the graces of the Spirit received from Christ the good olive; draw the maintenance of ministers from the people’s providing it; and make the tending of the lamps the ministry of the word."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the lamp as the light of the word and Spirit; Calvin takes “for ever” as lasting until the reality came."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Restrict the burning to the hours of darkness against Josephus, arguing both from the daylight the curtain admitted and from the texts on lighting and extinction; specify what beaten oil was and note the new particularity of the requirement; and take the tent’s name from God’s meeting with his people."
+    "summary": "Henry, Poole and Scofield read the oil as the Spirit and give the lamps’ timing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Agree that the lamps were extinguished by morning, describe the mother drop from a Roman authority on husbandry, extend the emblem to the devotion of true worshippers, and derive the tent’s name from the assembling of the congregation."
+    "summary": "Wesley and Clarke follow Henry on the oil and ministers; Clarke argues the lamps were put out by morning."
    },
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Rest on the purity of the oil rather than its substance, since any fault would have detracted from the dignity of the mystery; and press the perpetual flame, since it is not enough to be enlightened by puffs."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB give the pure oil and the lighting of the lamps."
    }
   ],
   "debates": [
-   "Whether the lamps burned continually or only from evening to morning: day and night (Henry, Wesley), night only (Ellicott, Clarke, Keil), or three of the seven kept alight by day (Josephus, reported and rejected by both Ellicott and Clarke).",
-   "Why the tent is called the tabernacle of the congregation: because Israel assembled there (Clarke), because God met Moses there (Keil, Ellicott), or — Gill, rejecting both — because Israel assembled at its door and God met them there.",
-   "Whether the daylight entering through the linen curtain made lamps unnecessary by day, which Ellicott makes an argument and no one else raises."
+   {
+    "question": "Did the lamps burn by day?",
+    "sides": [
+     {
+      "position": "Only at night, lit at evening",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Three by day and the rest at night",
+      "holders": [
+       "Gill (Josephus)",
+       "Poole (granted)"
+      ]
+     },
+     {
+      "position": "By day too because the tabernacle had no windows",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill alone declares the usual explanations of the sanctuary’s name untenable and offers a third.",
-   "Clarke alone cites a Roman writer on husbandry for the quality of unpressed oil, and alone suggests the perpetual fire of Vesta was modelled on this rite.",
-   "Calvin alone insists that intermittent illumination is no illumination — that it is not enough to be enlightened by puffs."
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone in reading the lamp as two lights, Christ and the shekinah."
+   }
   ],
   "themes": [
-   "The Holy Spirit",
-   "Ministry",
-   "Worship",
-   "Light",
-   "Tabernacle"
+   "pure beaten olive oil",
+   "lamp burning always",
+   "the oil as the Spirit",
+   "the lamps lit at evening",
+   "statute for ever"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -363,8 +532,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }

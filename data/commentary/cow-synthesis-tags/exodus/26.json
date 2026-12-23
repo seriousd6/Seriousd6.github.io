@@ -2,11 +2,14 @@
  "1": {
   "voices": [
    "John Gill",
-   "John Calvin",
-   "Matthew Henry",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Matthew Henry",
    "John Wesley",
-   "Charles Ellicott"
+   "John Calvin"
   ],
   "range": "1",
   "pericope_label": "The dwelling, and the ten curtains",
@@ -14,41 +17,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reads the tabernacle as a type twice over, of Christ's human nature and of the church; Calvin grants that the richness taught how precious the worship of God is, then sets a limit against the whole allegorising method — God did not intend mysteries in every hook and loop, and it is better to confess ignorance than indulge conjecture, the writer to the Hebrews being his model of restraint."
+    "summary": "Gill takes the tabernacle as type of Christ’s human nature and the church; Calvin reads the ornaments as signs of spiritual gifts and refuses to find a mystery in every detail."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch describe the curtains and the woven cherubim."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the choice of a tent as suited both to a people in the wilderness and to a church that has no continuing city, and warns that church privileges are movable goods and a candlestick in a tent easily taken away."
+    "prevalence": "several",
+    "summary": "Henry reads the tent as the church’s tabernacle-state and the cherubim as angels around it; Poole defines the work; Scofield gives the types."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke pictures Jehovah as a king with his pavilion among his people, distinguishes the loom-work from the needlework, converts the measurements, and asks where such work was done — probably brought from Egypt, looms and all, since the ornamental arts had reached a considerable pitch among both peoples. Wesley joins Henry on the cherubim and on the many churches made one."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders the name literally as 'the dwelling', explains fine twined linen as thread of several strands after the Egyptian manner, and contrasts inwoven patterning with embroidery, noting that inweaving figures was well understood in Egypt."
+    "summary": "Wesley repeats Henry; Clarke calls the tabernacle the dwelling of Jehovah, a king in his camp."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Was the cunning work woven or embroidered?",
+    "sides": [
+     {
+      "position": "Woven, with the figures seen on both sides",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Woven or rather needle-wrought",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Must every detail carry a mystery?",
+    "sides": [
+     {
+      "position": "No, not every hook and loop",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Colours and linen are each types",
+      "holders": [
+       "Scofield",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "claim": "no one in his senses will admit that every part of the tabernacle carried a mystical meaning; frivolous conjecture is worse than confessed ignorance"
+    "voice": "John Calvin",
+    "note": "Alone in using the curtains to argue about images in churches and in refusing a mystery in every detail."
    }
   ],
   "themes": [
-   "a movable dwelling",
-   "inwoven or embroidered",
-   "cherubim round the tent",
-   "a warning against conceits"
+   "ten curtains",
+   "fine twined linen",
+   "cherubim woven in",
+   "tent and tabernacle",
+   "images"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -67,186 +110,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.15
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
   "range": "2-6",
   "pericope_label": "Measurements, loops and golden clasps",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill canvasses what the fastenings were called — buttons by some, hooks by others — and settles on clasps."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Ellicott reports Fergusson's demonstration that a twenty-cubit span roofed at a right angle needs a cloth of almost exactly twenty-eight cubits, explains the division into two curtains by portability, flags an anomalous article, corrects 'take hold' to 'correspond', and reads the closing clause as guarding the tabernacle's unity against a roof made in two pieces; Keil and Delitzsch give the sewing and the fifty hyacinth loops, and follow Bähr in concluding that the cloth hung down the walls outside the framework, leaving the gilded beams visible within."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "why twenty-eight cubits",
-   "two pieces for portability",
-   "loops that correspond",
-   "so the dwelling shall be one"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.44
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "7-14",
-  "pericope_label": "The goats' hair tent and the outer coverings",
-  "schools": [
+    "summary": "Ellicott, Keil and Delitzsch and JFB give the measures, the purpose of two curtains and how they hung."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill describes the material as the finer down of goats spun by women into a stuff like camlet, and leaves open whether the rams' skins covered the whole or only the roof, reporting Jarchi for the roof and preferring the whole."
+    "summary": "Gill says the loops answered one another and were joined by the clasps, and sets the cubit against Cumberland’s."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the layering morally and takes care which way it runs — the outside coarse and the beauty within, so that those in whom God dwells must labour to be better than they seem, where hypocrites put the best side outward; he notes that the clasps here were brass where the inner ones were gold, and that the bonds of unity may be as strong between curtains of goats' hair as between purple and scarlet."
+    "summary": "Poole says loops and taches were convenient for taking down and setting up."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke counts four coverings, admits that why there should be four does not appear, and guesses at respect, the desert sand and the heat that would otherwise destroy the woodwork; Wesley will not defend the usual rendering of the outermost skin, preferring some strong but very fine leather."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch note that Bedouin tents are still woven from black goats' hair by the women, and describe the sixth breadth folded double into a kind of gable; Ellicott corrects 'covering' to 'tent', traces the half-breadth left hanging at the back, and argues from the function of keeping out rain that the outer coverings must have reached over the whole dwelling."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a tent over the dwelling",
-   "the eleventh breadth",
-   "brass clasps and golden ones",
-   "four coverings, reason unknown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.25
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "15-21",
-  "pericope_label": "The boards, the tenons and the silver sockets",
-  "schools": [
-   {
-    "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill calls the boards properly the walls, without which the curtains would be blown about by every wind, and describes the sockets as the foundation of the whole, each a talent of silver from the offering at the numbering of the people."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the boards into the figure he wants, a heart established with grace supporting a profession that will not otherwise hold out; he reads the splendour as fitted to the church's infancy and sets against it the gospel builders who had no silver or gold, and notices that no orders are given about the floor."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke asks where sawyers and joiners got their tools, and answers that the Israelites, as the general workmen of Egypt, each carried off the implements of his trade; Wesley repeats Henry's account of the tenons, rings and bars almost word for word."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch decline both extremes on the thickness — not Josephus' four fingers, but still less a cubit, which would make boards no acacia could yield and no desert road could carry — and read the tenons as pegs joined by a dovetailed fastening rather than pegged into one another; Ellicott does the arithmetic of forty sockets for twenty boards."
+    "summary": "Clarke gives the size of the inner curtains."
    }
   ],
   "debates": [
    {
-    "question": "How thick were the boards?",
+    "question": "How did the inner curtains hang?",
     "sides": [
      {
-      "position": "about four fingers",
+      "position": "As a roof only, with a ceiling effect",
       "holders": [
-       "Josephus"
+       "Ellicott"
       ]
      },
      {
-      "position": "a full cubit",
-      "holders": [
-       "Rashi",
-       "Bähr"
-      ]
-     },
-     {
-      "position": "neither — a cubit would make blocks no acacia could yield and no desert road could carry",
+      "position": "Over the ceiling and down the inside walls, leaving the gilded boards uncovered",
       "holders": [
        "Keil and Delitzsch"
       ]
@@ -254,78 +166,23 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in arguing from the name “the dwelling” that the inner cloth hung down the walls."
+   }
+  ],
   "themes": [
-   "walls against the wind",
-   "how thick were the boards",
-   "where the tools came from",
-   "a floor not mentioned"
+   "curtains of twenty-eight cubits",
+   "loops of blue",
+   "golden clasps",
+   "one tabernacle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "22-30",
-  "pericope_label": "The back, the corner boards, the bars, and the pattern",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports Lightfoot's reconstruction of the corner planks, has the bars keep the boards tight and firm, notes the difficulty that only the middle bar is said to reach from end to end, and observes that plating the boards with gold would take a great quantity and make them heavy, so that some have thought them merely gilt."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reasons the same way about the gold: how thick it was is not stated, and the plates must have been very thin — something like gold leaf — or the boards would have been insupportably heavy."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott corrects the compass, the west being 'behind' to Orientals, shows that six boards fall a cubit short of the ten wanted so that the corner boards must make up the difference, counts fifteen bars and distinguishes the middle one, and admits that however minute — even tediously minute — the description, a multitude of particulars could not be put in words and had to come from the pattern Moses saw; Keil and Delitzsch record the coupling of the corner boards into one ring and insist that even the setting up was prescribed."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the back, not the side",
-   "a cubit unaccounted for",
-   "the middle bar from end to end",
-   "what words could not convey"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -347,15 +204,331 @@
    }
   }
  },
+ "7": {
+  "voices": [
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Adam Clarke",
+   "C.I. Scofield"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "7-14",
+  "pericope_label": "The goats' hair tent and the outer coverings",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry describe the goats’ hair covering and draw the lesson of hidden beauty within; Scofield reads it as atonement."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch give the arrangement of the eleven curtains and the outer coverings."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the Jewish accounts and reads the curtains as Christ’s outward lowliness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes four coverings and gives reasons for them in the desert."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What were the four coverings for?",
+    "sides": [
+     {
+      "position": "Rain and weather",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Dust, sand and the sun’s heat; rain was rarely seen",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How many outer coverings?",
+    "sides": [
+     {
+      "position": "Two, rams’ skins above and badgers’ skins above that",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Possibly one, half of each",
+      "holders": [
+       "Gill (R. Judah)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone in tying the goats’ hair to the two goats of the Day of Atonement."
+   }
+  ],
+  "themes": [
+   "curtains of goats’ hair",
+   "rams’ skins and badgers’ skins",
+   "outward coarseness, inward glory",
+   "bonds of unity"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "Matthew Henry",
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.I. Scofield"
+  ],
+  "range": "15-21",
+  "pericope_label": "The boards, the tenons and the silver sockets",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the strong boards as the heart established with grace; Poole explains the tenons as hands; Scofield gives the typology of the boards."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the boards as pillars in God’s house and the silver sockets as the foundation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch give the dimensions and the construction of the frame."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How thick were the boards?",
+    "sides": [
+     {
+      "position": "A cubit (Rashi, Bähr)",
+      "holders": [
+       "Keil and Delitzsch (rejecting)"
+      ]
+     },
+     {
+      "position": "Two or three planks joined to the width",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who wrote the verse’s “south”?",
+    "sides": [
+     {
+      "position": "Not a Palestinian, but Moses in the desert",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in arguing from the Hebrew word for south that Moses wrote it in the desert."
+   }
+  ],
+  "themes": [
+   "boards of acacia",
+   "silver sockets",
+   "tenons",
+   "strong as well as fine",
+   "who wrote the Pentateuch"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.23
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke"
+  ],
+  "range": "22-30",
+  "pericope_label": "The back, the corner boards, the bars, and the pattern",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch explain the corner boards, bars and the setting up by the pattern."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill describes the corners with Lightfoot and reads the sockets as the foundation of the church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues for single bars and for a middle bar along the boards’ length."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the gold on the boards was thin plate like gold leaf."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Where did the middle bar run?",
+    "sides": [
+     {
+      "position": "Along the length of the boards, in rings, midway in height",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Through the thickness of the boards (Jewish writers)",
+      "holders": [
+       "Gill (reporting)",
+       "Poole (rejecting)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the pattern shown Moses?",
+    "sides": [
+     {
+      "position": "A visible representation, or a mental vision impressed on his imagination",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone in arguing the middle bar lay along the boards and not through them."
+   }
+  ],
+  "themes": [
+   "corner boards",
+   "bars through rings",
+   "gold overlay",
+   "after the pattern shewed in the mount"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
  "31": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Calvin",
+   "John Gill",
+   "Adam Clarke",
    "Matthew Henry",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "range": "31-32",
   "pericope_label": "The veil between the holy and the most holy",
@@ -363,92 +536,49 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill offers three readings of what the veil signified and settles on the last — man's sin, or the obscurity of the legal dispensation, or rather the human nature of Christ, the veil of his flesh; Calvin makes the obscurity the principal thing, the veil telling Israel that full revelation had not yet come so that their faith might stretch forward to the Messiah, and adds that two veils together taught them not to break boldly in upon sacred things."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the partition through the Epistle to the Hebrews — the way into the holiest was not made manifest while the first tabernacle stood — and draws the consequence that we now enter with boldness, but a boldness obliging reverence and a humble sense of distance."
+    "summary": "Calvin and Gill read the vail as the obscurity of the shadows of the law, ended when it was rent; Gill also reads it as Christ’s flesh."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues the typology from the root meaning to rend, so that the veil answered to the body rent upon the cross; and he relays Calmet's objection to the rabbinic four fingers' thickness, since a tabernacle with no window needed no such barrier to sight. Wesley follows Henry closely."
+    "summary": "Clarke, Wesley and Henry read the vail from Hebrews: grace veiled under the old covenant, now open to enter."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes an inner and an outer sanctuary of the essence of the dwelling; Keil and Delitzsch give the word its sense of division and set the curtain on four gilded pillars in silver sockets, parting the dwelling into ten cubits and twenty."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "what the veil concealed",
-   "the veil of his flesh",
-   "four fingers thick, or not",
-   "boldness with reverence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
-   }
-  }
- },
- "33": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "33-35",
-  "pericope_label": "Where the veil hung, and what stood on either side",
-  "schools": [
-   {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill fixes the veil at the point where the two great pieces of tapestry were clasped together, citing Lightfoot that the division of the curtains answered the division of the house, and reads the mercy seat with its cherubim as a representation of salvation published in the gospel by its ministers."
+    "summary": "Scofield reads the inner vail as Christ’s body, rent at his death as the end of legality."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Ellicott resists letting the arithmetic follow too quickly: if 'under the taches' means directly under them the dwelling divides into equal halves, but the preposition may be vague, and the innermost chamber may have been half the size of the outer as it was in the Temple; Keil and Delitzsch give the proportion as ten cubits and twenty, and set the candlestick opposite the table, one on the south side and one on the north."
+    "summary": "Ellicott, Keil and Delitzsch and Poole give the construction and the division of the dwelling."
    }
   ],
   "debates": [
    {
-    "question": "Were the two chambers of equal size?",
+    "question": "What does the vail signify?",
     "sides": [
      {
-      "position": "ten cubits and twenty — the curtain hung where the clasps fell",
+      "position": "The obscurity of the legal dispensation",
       "holders": [
-       "Keil and Delitzsch"
+       "Calvin",
+       "Gill",
+       "Henry",
+       "Wesley"
       ]
      },
      {
-      "position": "possibly equal, if 'under the taches' is exact — or half and half as in the Temple, if the word is used loosely",
+      "position": "The flesh of Christ",
       "holders": [
-       "Ellicott"
+       "Gill",
+       "Clarke",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The sin that separates God and man",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -456,15 +586,16 @@
   ],
   "outliers": [],
   "themes": [
-   "the veil under the clasps",
-   "equal halves or not",
-   "food and light in the outer room",
-   "the line the whole chapter makes"
+   "the veil",
+   "four pillars of acacia",
+   "rent veil of Matthew 27:51",
+   "vail of his flesh",
+   "ceremonies abolished"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -483,16 +614,104 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.7
+    "expansion": 0.17
+   }
+  }
+ },
+ "33": {
+  "voices": [
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill"
+  ],
+  "range": "33-35",
+  "pericope_label": "Where the veil hung, and what stood on either side",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Poole, Ellicott and Keil and Delitzsch fix where the vail hung and what lay on either side of it."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the ark as the law fulfilled in Christ, the holy place as the church on earth and the most holy as heaven."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Were the two chambers equal?",
+    "sides": [
+     {
+      "position": "Yes, if the vail hung directly under the clasps",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "No, the Holy of Holies perhaps half the size as in the Temple",
+      "holders": [
+       "Ellicott (the alternative)"
+      ]
+     },
+     {
+      "position": "Ten yards for the holy place and five for the most holy",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone in reading the holy place as the church on earth and the most holy as heaven."
+   }
+  ],
+  "themes": [
+   "ark under the vail",
+   "division of holy and most holy",
+   "table and candlestick",
+   "the law fulfilled in Christ"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.67
    }
   }
  },
  "36": {
   "voices": [
-   "John Gill",
    "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -501,51 +720,79 @@
   "pericope_label": "The hanging for the door",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB explain the entrance hanging, the five pillars and the tent form."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill accounts for the five pillars as one at each corner of the entrance and three between, leaving four ways for the priests to enter, and explains the plating rather than gilding by the wear of continual passing, the overlay covering the heads and fillets while the wood showed in places."
+    "summary": "Gill reports the Jewish accounts of the work and the metals."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke orders the three coverings by their distance from the world, this being the first veil and the partition the second, and closes the chapter by reversing its arrangement — under the gospel everything the tabernacle hid is laid open, the way into the holiest made manifest and the awful distance abolished."
+    "prevalence": "several",
+    "summary": "Clarke, Wesley and Henry draw lessons from the hanging as a defence and from the tabernacle’s outward shape."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott explains the odd number of pillars by the tent-pole a gable end requires, and makes that fifth pillar the solid basis of Fergusson's tent theory; Keil and Delitzsch deny that the term means embroidery at all, holding it to mean work in stripes or checks — and name the authorities they contradict, including themselves in an earlier book."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole fixes the hanging at the door of the holy place."
    }
   ],
   "debates": [
    {
-    "question": "Does the word describe embroidery or weaving in mixed colours?",
+    "question": "What kind of work was the hanging?",
     "sides": [
      {
-      "position": "embroidery with the needle, contrasted with inwoven patterning",
+      "position": "Needlework, embroidered",
       "holders": [
-       "Ellicott"
+       "Gill (the Mishnah account)"
       ]
      },
      {
-      "position": "neither figures nor needlework but stripes or checks woven in mixed colours — a position Keil adopts against the Rabbins, Gesenius, Bähr and his own earlier book",
+      "position": "Mixed colours woven in stripes or checks, not embroidery",
       "holders": [
        "Keil and Delitzsch"
       ]
      }
     ]
+   },
+   {
+    "question": "Why five pillars?",
+    "sides": [
+     {
+      "position": "A tent has a middle pillar at its gable end",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Four ways of entry for the priests",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in setting out the whole symbolism of the dwelling as the cosmos and the kingdom of God."
+   }
+  ],
   "themes": [
-   "the first veil",
-   "why five pillars",
-   "brass sockets, not silver",
-   "a retraction in a footnote"
+   "the door hanging",
+   "five pillars",
+   "needlework or weaving",
+   "the tent form",
+   "the symbolism of the dwelling"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -564,7 +811,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.24
    }
   }
  }
