@@ -1,68 +1,97 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Matthew Henry",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "John Gill",
+   "Albert Barnes",
+   "John Calvin"
   ],
   "range": "1-2",
   "pericope_label": "Bel boweth down, Nebo stoopeth: the gods of Babylon go into captivity on the backs of weary beasts",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes, Clarke and Keil and Delitzsch identify Bel and Nebo, the carriages and Cyrus's inscription."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole on the two deified idols and the help neither could give."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: the idols broken and carried into Persia."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the taking of Babylon and the ridicule of gods that must be carried."
    }
   ],
   "debates": [
-   "Whether Bel and Nebo were deified men or gods of another kind",
-   "What the word rendered carriages means",
-   "How the inscription naming the conqueror as a worshipper of Bel is to be reconciled with the prophecy"
+   {
+    "question": "Who are \"they\" that stoop and cannot deliver?",
+    "sides": [
+     {
+      "position": "The idols, distinguished from their images",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Babylonians together with their idols",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The beasts under their burden",
+      "holders": [
+       "Gill (one reading)",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How does Cyrus's own inscription stand beside the prophecy?",
+    "sides": [
+     {
+      "position": "The monotheistic element dominant toward the Jews, the Babylonian gods recognised after submission",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott makes Bel a form of Marduk and Nabu an Assyrian Hermes, where Gill, Henry and Wesley all make them deified men"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sets the inscription of Cyrus beside the prophecy and weighs how the two fit."
+   }
   ],
   "themes": [
-   "Gods that must be carried by the beasts they were meant to protect",
-   "A conqueror who plunders temples for their metal",
-   "Idols reckoned as lumber rather than treasure",
-   "A prophecy dated by what it does not know"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Bel and Nebo",
+   "your carriages",
+   "gods carried into captivity",
+   "the trilogy on Babylon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -80,65 +109,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "John Wesley",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Keil and Delitzsch"
   ],
   "range": "3-4",
   "pericope_label": "Hearken unto me: borne from the belly, carried to hoar hairs by the God who does not need carrying",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Clarke, Barnes and Keil and Delitzsch develop the contrast of carried gods and the carrying God."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill: God a mother and unchanging guardian; the remnant of grace."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: nourished since Egypt as tenderly as parents bring up children."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole: both a remnant of the tribes and a promise of care to the end."
    }
   ],
   "debates": [
-   "How far the figure of bearing from the womb may be pressed",
-   "Whether the emphatic word means simply he or means the same",
-   "Whether it is fitting that grown men should still need carrying"
+   {
+    "question": "Who is the \"remnant of the house of Israel\"?",
+    "sides": [
+     {
+      "position": "The remnant of the ten tribes, and spiritually the Israelites indeed",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Of all the tribes, or of those who returned from Babylon",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin makes the image maternal where Clarke and Wesley make it that of a father and of parents generally"
+   {
+    "voice": "John Gill",
+    "note": "Hears the unchanging \"I am he\" as God's sameness in love, power and promise from conversion to the last days."
+   }
   ],
   "themes": [
-   "A god carried against a God who carries",
-   "Care that outlasts the care of a mother",
-   "A remnant small enough that a hearing must be demanded of it",
-   "Grace measured from the womb rather than from merit"
+   "I will bear and carry",
+   "borne from the womb",
+   "even to hoar hairs",
+   "tenderness of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -155,72 +202,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "5-7",
   "pericope_label": "To whom will ye liken me: gold weighed out, a god hired from a goldsmith, and a procession that carries what cannot walk",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: an invitation to compare God with any idol, and the cost of idolatry set beside the cost of religion."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Gill and Calvin: the unlikeness of God and idols; Calvin's root of superstition."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB, Keil and Delitzsch and Clarke work the satire on the carrying and the gold."
    }
   ],
   "debates": [
-   "Whether the reproof reaches only those who worship wood and stone",
-   "What the word rendered show yourselves men means",
-   "Whether any likeness of God could lawfully be made"
+   {
+    "question": "What does \"to whom will ye liken me\" rebuke?",
+    "sides": [
+     {
+      "position": "Worshipping Jehovah as the heathen worship idols",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Doubting his power when the Babylonians prosper",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Making any image or comparison of the infinite Spirit",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says many commentators absurdly weaken the passage by confining it to crude image-worship"
+   {
+    "voice": "John Gill",
+    "note": "Compares the carrying of the idol with the carrying of the host in procession."
+   }
   ],
   "themes": [
-   "A god that must be fastened down so it can be found again",
-   "Two fathers of one idol, the purse and the workman",
-   "Covetousness reckoned the same sin indoors",
-   "Prosperity mistaken for divine approval"
+   "to whom will ye liken me",
+   "lavishing gold out of the bag",
+   "carried on the shoulder",
+   "a god that cannot move"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -238,70 +297,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "8-11",
   "pericope_label": "Remember this and shew yourselves men: the end declared from the beginning, and a ravenous bird called from the east",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes, Clarke and Keil and Delitzsch: the word \"shew yourselves men,\" the former things and the bird of prey."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill: the proofs from history and the counsel that shall stand."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: act as men, remember the former proofs."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: foretelling from the beginning of the world to its end; the swift and fierce bird."
    }
   ],
   "debates": [
-   "What the word rendered shew yourselves men means",
-   "Whether the eighth verse addresses the Jews or the whole human race",
-   "Who the ravenous bird is, and whether the word means a bird at all"
+   {
+    "question": "Who is the ravenous bird?",
+    "sides": [
+     {
+      "position": "Cyrus, swift from the east",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB",
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Abraham",
+      "holders": [
+       "Jarchi (as reported by Gill)"
+      ]
+     },
+     {
+      "position": "The Messiah",
+      "holders": [
+       "Kimchi's father (as reported by Clarke)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"shew yourselves men\" say?",
+    "sides": [
+     {
+      "position": "Act as reasoning men, not brutes",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Perhaps \"be ashamed\"",
+      "holders": [
+       "Ellicott (conjecture)",
+       "Clarke (Vulgate reading)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin renders the word for the bird as thought or decree, against the greater part of interpreters and against his own admission that bird of prey is its true signification",
-   "Gill reports and rejects two older identifications of the bird, one making it Abraham and one Nebuchadnezzar"
+   {
+    "voice": "Matthew Henry",
+    "note": "Turns the call to be men into an appeal to sinners to use the powers of their nature aright."
+   }
   ],
   "themes": [
-   "A verb that appears once and cannot be pinned down",
-   "Memory prescribed as the cure for idolatry",
-   "A conqueror under the ensign of an eagle",
-   "Auguries answered by a bird nobody watched for"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "shew yourselves men",
+   "remember the former things",
+   "the end from the beginning",
+   "my counsel shall stand",
+   "a ravenous bird from the east"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -319,65 +423,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "12-13",
   "pericope_label": "Hearken unto me, ye stouthearted: righteousness brought near, and salvation placed in Zion for Israel",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Clarke, Barnes, JFB, Ellicott and Keil and Delitzsch weigh the addressees and the sense of \"righteousness.\""
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the stouthearted among God's people and the righteousness of Christ brought near."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: promise made good after seventy years though they are unrighteous."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: the righteousness of God in keeping the promise."
    }
   ],
   "debates": [
-   "Who the stouthearted are",
-   "Whether far from righteousness means incapable of grace or abandoned to crime",
-   "What the righteousness brought near is"
+   {
+    "question": "To whom is \"ye stouthearted\" addressed?",
+    "sides": [
+     {
+      "position": "The Babylonians",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The doubters among Israel",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Either",
+      "holders": [
+       "Poole (considered both)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"my righteousness\" brought near?",
+    "sides": [
+     {
+      "position": "God's faithfulness in his promise and deliverance",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The righteousness of Christ",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke makes the stouthearted the Babylonians, a reading Gill attributes to Kimchi and rejects outright in favour of the Jews themselves",
-   "Gill takes the righteousness to be the imputed righteousness of Christ where Calvin and Wesley take it to be the promised deliverance"
+   {
+    "voice": "John Gill",
+    "note": "Prefers the righteousness of Christ itself, which the Father may call his, among four readings."
+   }
   ],
   "themes": [
-   "A rebuke aimed at the afflicted rather than the comfortable",
-   "Unbelief as an obstacle that cannot finally obstruct",
-   "Salvation and glory tied in one knot",
-   "Nearness offered to men who will not come near"
+   "ye stouthearted",
+   "far from righteousness",
+   "I bring near my righteousness",
+   "salvation in Zion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -395,8 +545,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }

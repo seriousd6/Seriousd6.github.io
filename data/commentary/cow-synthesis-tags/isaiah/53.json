@@ -1,200 +1,86 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "John Calvin",
    "Keil and Delitzsch",
-   "John Wesley"
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "1-3",
   "pericope_label": "Who hath believed our report: he is despised and rejected of men, a man of sorrows",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Works the crux of the pronoun and the tenses, fixing the watching eye on Jehovah, contrasting the frail sapling with the vigorous shoot from David's root, and correcting the second verb to forsaken while insisting that the words for sorrow imply bodily disease."
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Makes the report the gospel itself, prefers the figure of a sucker from which nothing is hoped, and reads the growing up as a mean entrance into the world rather than a rise from low estate to high."
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the report as the gospel, the arm as the Spirit's gift or Christ, and Calvin finds in the few believers the secret election of God."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Identifies the arm with the Messiah in whom the power of God was seated, refers the growth to the unbelieving Jews who witnessed his mean original, and presses the received text at one point to the length of rewriting it."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB weigh who speaks the \"we\" and read the plant as a sucker from the decayed house of David, \"forsaken\" and bodily sorrow."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry make the arm the word or the Messiah and the unbelief a matter for lament, with the three expectations unmet."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Laments that of the many who hear so few believe, and supplies the social history of the humiliation, a royal family sunk, a carpenter for a supposed father, and a face worn beyond its years with grief."
+    "summary": "Wesley and Clarke read the arm as the Messiah and the report as that of the prophets, John the Baptist and Christ himself."
    }
   ],
   "debates": [
    {
-    "question": "Before whom did the servant grow up?",
+    "question": "Who is the \"we\" of the report?",
     "positions": [
      {
-      "view": "before Jehovah, who is named immediately before, so that the growth went on under his eye though men did not observe it",
+      "view": "the prophet with the other prophets",
+      "held_by": [
+       "Albert Barnes",
+       "Charles Ellicott",
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "Israel of the last times confessing, in a prophecy of its future conversion",
       "held_by": [
        "Keil and Delitzsch",
-       "Charles Ellicott",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "before the unbelieving Jews of the preceding verse, who were witnesses of his mean original and despised him for it",
-      "held_by": [
-       "John Wesley"
+       "Jamieson, Fausset and Brown (reporting Horsley)"
       ]
      }
     ]
    },
    {
-    "question": "What is the arm of the Lord that was not revealed?",
+    "question": "What is the arm of the Lord?",
     "positions": [
      {
-      "view": "the divine power accompanying the word, made bare in the miracles that confirmed the doctrine and in its force upon the conscience, unperceived by those who had forfeited grace",
+      "view": "the gospel or the word as the power of God",
       "held_by": [
-       "Matthew Henry"
+       "John Gill",
+       "Matthew Poole",
+       "John Calvin"
       ]
      },
      {
-      "view": "the Messiah himself, so called because the almighty power of God was seated in him, revealed inwardly and with power",
+      "view": "Christ the power of God",
       "held_by": [
+       "John Gill",
+       "Matthew Poole",
        "John Wesley"
       ]
      },
      {
-      "view": "not the arm at all, since no arm can be said to grow up; the word differs by a letter from the one meaning seed, and should be read of Christ alone",
+      "view": "the Spirit's powerful grace, not Christ",
       "held_by": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "reading": "Alone takes up the question whether the servant's body could be subject to disease, calls the a priori denial idle, and answers that such subjection was an essential condition of his fellowship with our humanity."
-   },
-   {
-    "voice": "Matthew Henry",
-    "reading": "Alone reports the tradition that he was never seen to laugh, and that grief so wore him that at little over thirty he was taken for nearly fifty."
-   }
-  ],
-  "themes": [
-   "Who hath believed our report? and to whom is the arm of the Lord revealed?",
-   "For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him.",
-   "He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.13
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "range": "4-6",
-  "pericope_label": "Surely he hath borne our griefs: the LORD hath laid on him the iniquity of us all",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Settles the particle, the tense and the case: the opening word is affirmative because the verse's own halves carry the contrast, the passives show that the wounding describes a death rather than a life, and the nouns mean sickness and pain."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Reads the confession as that of the elect, Jew and Gentile, sheep unable to return until they are brought back, and traces the griefs to the sinless infirmities Christ took with the nature."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "States the false verdict of the onlookers plainly and the substitution vividly, the burden made to meet on him as rivers meet in the sea, or as rays deflected from every quarter converge in one focus."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Unfolds why men inferred divine anger from the suffering, and presses the healing beyond pardon, sin being a disease of the soul for which the stripes purchased the grace that mortifies it."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who are the all we that went astray like sheep?",
-    "positions": [
-     {
-      "view": "the elect of God, Jew and Gentile alike, compared to sheep for their stupidity and their inability to return of themselves",
-      "held_by": [
+       "John Calvin",
        "John Gill"
-      ]
-     },
-     {
-      "view": "all mankind, turned in general to the way of sin and in particular to the several paths different men choose",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "restored Israel looking back on the exile, the final state of punishment before deliverance, a scattered flock that had lost the way",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "both at once, the confession of repentant Israel and of repentant humanity",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What are the griefs and sorrows he bore?",
-    "positions": [
-     {
-      "view": "sickness and pain, so that the evangelist's use of the verse for bodily healings is entirely legitimate",
-      "held_by": [
-       "Keil and Delitzsch",
-       "Charles Ellicott",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "readable also as our sins, following the Greek and the apostle who quotes it, since our griefs are owing to our sins and deserved by them",
-      "held_by": [
-       "Matthew Henry"
       ]
      }
     ]
@@ -203,22 +89,20 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "reading": "Alone gives the substitution an optical figure, the fiery rays that should have fallen on all mankind deflected from east, west, north and south and converged upon one focal point."
-   },
-   {
-    "voice": "Matthew Henry",
-    "reading": "Alone sets beside the false verdict the friends of a much earlier sufferer, who likewise esteemed him smitten of God because there was something uncommon in his affliction."
+    "note": "Takes \"the arm\" as a word for seed and so for Christ himself, the promised Seed."
    }
   ],
   "themes": [
-   "Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted.",
-   "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
-   "All we like sheep have gone astray; we have turned every one to his own way; and the Lord hath laid on him the iniquity of us all."
+   "who hath believed",
+   "the arm of the Lord",
+   "a tender plant",
+   "no form nor comeliness",
+   "a man of sorrows"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -237,86 +121,91 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.04
    }
   }
  },
- "7": {
+ "4": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
+   "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
-  "range": "7-9",
-  "pericope_label": "He opened not his mouth: cut off out of the land of the living, and with the rich in his death",
+  "range": "4-6",
+  "pericope_label": "Surely he hath borne our griefs: the LORD hath laid on him the iniquity of us all",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Takes the verbs at their strongest, hard pressed and hunted, hurried out of the midst of suffering rather than away from it, and reads the burial clause by the law of parallelism against the traditional application."
+    "summary": "Calvin and Gill read the bearing as substitution, the chastisement as the price of peace and reconciliation, and Calvin answers satisfaction by merits."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Barnes and Ellicott weigh the Hebrew verbs of bearing and Matthew's use of them for bodily and spiritual healing."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Turns the opening into a legal transaction, satisfaction exacted and answered by the surety, and keeps the burial as commonly told, noting that the clauses fit exactly if transposed."
+    "summary": "Poole reads the chastisement as the punishment purchasing reconciliation, laid on Christ by God's justice with his own consent."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Supports its readings from custom and antiquity, the crier who invited witnesses to a condemned man's innocence and the heaped mound that made a tomb a high place, and keeps the silence and the yielding voluntary."
+    "prevalence": "single",
+    "summary": "Wesley takes the sheep as all mankind and the stripes as the sufferings by which we are saved from our sins."
    }
   ],
   "debates": [
    {
-    "question": "What does it mean that he made his grave with the wicked and with the rich in his death?",
+    "question": "How does Matthew 8:17 stand to the bearing of griefs?",
     "positions": [
      {
-      "view": "the familiar fulfilment, crucified between thieves and buried in a rich man's tomb; the clauses fit exactly if transposed, or else both rich and wicked were concerned about the grave",
+      "view": "he bore sins and sufferings vicariously, with the bodily healing the sign of it",
       "held_by": [
+       "John Calvin",
        "John Gill"
       ]
      },
      {
-      "view": "not an honourable burial at all: parallelism requires the rich to answer the wicked and so to mean the wrongfully rich, so that men assigned him an oppressor's grave, whom nobody lamented",
+      "view": "the bodily healing grounded in his sharing our infirmities, and the soul's in vicarious suffering",
       "held_by": [
-       "Charles Ellicott"
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "the disputed word is a noun meaning heights, since old tombs were heaped mounds set on eminences, so that his high place is simply his tomb",
+      "view": "Matthew uses Isaiah in the true sense of infirmities and sorrows, not as proof that he bore sins",
       "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "with the wicked denotes sameness of condition rather than of place, and he made his grave because the yielding was his own act",
-      "held_by": [
-       "John Wesley"
+       "Albert Barnes"
       ]
      }
     ]
    },
    {
-    "question": "Who shall declare his generation?",
+    "question": "For whom were the iniquities laid on him?",
     "positions": [
      {
-      "view": "his contemporaries: as to that generation, who will consider rightly, since what follows names the very fact they failed to consider",
+      "view": "the elect of God",
       "held_by": [
-       "Charles Ellicott"
+       "John Gill"
       ]
      },
      {
-      "view": "his posterity, the numberless multitude who would believe, promised him as the reward of his willingness to be cut off",
+      "view": "all mankind, Jews and Gentiles",
       "held_by": [
+       "Matthew Poole",
        "John Wesley"
       ]
      },
      {
-      "view": "his manner of life, which the rule required a crier to invite witnesses to defend, a benefit nobody offered at this trial",
+      "view": "every one, none excepted",
       "held_by": [
-       "Adam Clarke"
+       "John Calvin"
       ]
      }
     ]
@@ -324,23 +213,21 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "reading": "Alone doubts that a clandestine funeral without public lamentation could be an adequate recognition of the victim's holiness, and reads the concessive clause as although rather than because."
-   },
-   {
-    "voice": "John Gill",
-    "reading": "Alone renders the opening clause as an exaction answered, the surety called on for the debt and paying it to the last farthing before the bond was cancelled."
+    "voice": "Adam Clarke",
+    "note": "Pictures the rays of divine justice from every side converging on him as at a focus."
    }
   ],
   "themes": [
-   "He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth.",
-   "He was taken from prison and from judgment: and who shall declare his generation? for he was cut off out of the land of the living: for the transgression of my people was he stricken.",
-   "And he made his grave with the wicked, and with the rich in his death; because he had done no violence, neither was any deceit in his mouth."
+   "borne our griefs",
+   "wounded for our transgressions",
+   "the chastisement of our peace",
+   "by his stripes we are healed",
+   "all we like sheep"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -359,92 +246,259 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.03
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Wesley",
+   "Adam Clarke"
+  ],
+  "range": "7-9",
+  "pericope_label": "He opened not his mouth: cut off out of the land of the living, and with the rich in his death",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads his silence as the obedience that satisfied, v.8 as the resurrection, and Gill as his answering for his people's debt and acquittal from the prison of the grave."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the surety who answered and the cheerful compliance, and divide over the rich of the burial."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB weigh the Hebrew of \"was exacted\", \"from prison\", \"generation\" and \"the rich\"."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes his generation as his posterity and the grave with the wicked as sameness of condition."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"from prison and from judgment\" mean?",
+    "positions": [
+     {
+      "view": "taken away by oppression and an unjust judicial sentence",
+      "held_by": [
+       "Matthew Poole",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "taken up from the grave and condemnation to glory",
+      "held_by": [
+       "John Calvin",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are \"the rich\" of verse 9?",
+    "positions": [
+     {
+      "view": "Joseph of Arimathea and Nicodemus, honouring him at his death",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the wicked oppressors, in parallel to the wicked",
+      "held_by": [
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is his \"generation\"?",
+    "positions": [
+     {
+      "view": "his age, endless",
+      "held_by": [
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "his posterity",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "his contemporaries",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Brings the Mishna's custom of a herald calling for witnesses to innocence to explain the generation."
+   }
+  ],
+  "themes": [
+   "as a lamb to the slaughter",
+   "he opened not his mouth",
+   "taken from prison and judgment",
+   "who shall declare his generation",
+   "his grave with the wicked and the rich"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
+   "John Calvin",
+   "Albert Barnes",
    "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "10-12",
   "pericope_label": "It pleased the LORD to bruise him: he shall see of the travail of his soul and be satisfied",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Refers the bruising to the Father's good pleasure rather than to chance or the persecutors, insists on the trespass offering as a satisfaction proportioned to the sin, and welcomes a phrase for knowledge that carries both its senses at once."
+    "summary": "Calvin and Gill read the pleasure of the Lord as the Father's purpose, the offering as expiation, and justification as forensic on Christ's righteousness, Gill limiting the many to those ordained to life."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Speaks most strongly of what the bruising involved, the wrath of God coming upon him for the sins laid on him, and keeps both the satisfaction and the promised portion personal to the servant."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB read the trespass offering, the knowledge of him or his own, and the many."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the bruising as the Father's doing and the justifying as meritorious, Poole restricting it to those who believe."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Divides the causes of the suffering, weighs the textual witnesses, and reads the promised length of days of the spiritual progeny, adding a historical claim about the growth of the faith since."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Draws a careful line at the wrath of God, which it says scripture nowhere ascribes to these sufferings, and keeps the household image, a father who will not commit so numerous a family to another."
+    "summary": "Wesley and Clarke read the many as an innumerable company of all nations, Clarke as the whole human race."
    }
   ],
   "debates": [
    {
-    "question": "How far may it be pressed that it pleased the Lord to bruise him?",
+    "question": "Who are the \"many\" whose sin he bare?",
     "positions": [
      {
-      "view": "to its full extent: when the sins of his people were laid on him the wrath of God came upon him for them, and the sufferings were predetermined and in a manner delighted in",
+      "view": "those ordained to eternal life, for whom he gave his life a ransom",
       "held_by": [
        "John Gill"
       ]
      },
      {
-      "view": "not so far: scripture nowhere says Christ underwent the wrath of God, only that the Lord bruised him, awakened his own sword and put the bitter cup into his hand",
+      "view": "only those who believe and obey, from all nations",
       "held_by": [
-       "Matthew Henry"
+       "Matthew Poole"
       ]
      },
      {
-      "view": "God was the principal cause of the sufferings though men's sins were the deserving cause",
+      "view": "an innumerable company of all nations",
       "held_by": [
        "John Wesley"
       ]
      },
      {
-      "view": "the sufferings are referred not to chance or fate or the wickedness of persecutors but to the absolute good pleasure of the Father, fullest in the hour of apparent failure",
+      "view": "the whole human race, for all that have sinned",
       "held_by": [
-       "Charles Ellicott"
+       "Adam Clarke"
       ]
      }
     ]
    },
    {
-    "question": "Who prolongs his days?",
+    "question": "In what sense does the Servant \"justify\"?",
     "positions": [
      {
-      "view": "the servant himself, who unlike men content to depart when they see their children's children will not commit so numerous a household to another",
+      "view": "forensically, on the ground of his righteousness imputed, not inherent righteousness",
+      "held_by": [
+       "John Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "by faith as the knowledge of him, set against the Law",
+      "held_by": [
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "by knowledge of him or by his own knowledge, both true",
+      "held_by": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did Christ undergo the wrath of God?",
+    "positions": [
+     {
+      "view": "the wrath of God came on him as our surety",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the scripture does not say he underwent the wrath of God, but that the Lord bruised him",
       "held_by": [
        "Matthew Henry"
-      ]
-     },
-     {
-      "view": "the servant, in that he shall live and reign with God for ever",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "the spiritual progeny rather than the person, the promise being that Christianity shall endure to the end of time",
-      "held_by": [
-       "Adam Clarke"
       ]
      }
     ]
@@ -452,24 +506,22 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "reading": "Alone adds a historical claim of his own to the exposition, that every succeeding century has so far witnessed more Christianity in the world than the one before it."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "reading": "Alone insists on the technical distinction between the trespass offering and the sin offering, so that the death carries the idea not of atonement only but of a satisfaction proportioned to the sin."
+    "voice": "Matthew Henry",
+    "note": "Says the scripture nowhere says that Christ in his sufferings underwent the wrath of God."
    }
   ],
   "themes": [
-   "Yet it pleased the Lord to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days, and the pleasure of the Lord shall prosper in his hand.",
-   "He shall see of the travail of his soul, and shall be satisfied: by his knowledge shall my righteous servant justify many; for he shall bear their iniquities.",
-   "Therefore will I divide him a portion with the great, and he shall divide the spoil with the strong; because he hath poured out his soul unto death: and he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors."
+   "it pleased the Lord to bruise him",
+   "an offering for sin",
+   "he shall see his seed",
+   "by his knowledge shall he justify many",
+   "bare the sin of many"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -487,7 +539,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.03
    }
   }
  }

@@ -1,68 +1,93 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Albert Barnes"
   ],
   "range": "1-4",
   "pericope_label": "Fear not, my servant, for I will pour water",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole hear the covenant relations and the water of the Spirit; Scofield glosses Jeshurun."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the forming of Israel as God shaping a people; Clarke gives the word study and the textual note."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read \"formed from the womb\" of the new creation of the elect."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Barnes and Ellicott work from the Hebrew word and the context of promise after judgment."
    }
   ],
   "debates": [
-   "Whether the forming from the womb is natural or spiritual",
-   "Whether the water means the Spirit of regeneration only or a wider renewal",
-   "Whether the text of the fourth verse needs reconstructing"
+   {
+    "question": "What does \"formed thee from the womb\" mean?",
+    "sides": [
+     {
+      "position": "Israel shaped as a people by laws and corrections",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The new creation and regeneration of the elect",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is it \"him that is thirsty\" or the thirsty land?",
+    "sides": [
+     {
+      "position": "The thirsty land, a figure for those who thirst after righteousness",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Grotius (as reported by Clarke)",
+    "note": "Takes Jeshurun as a diminutive of Israel, \"little Israel,\" against the derivation from upright."
+   }
+  ],
   "themes": [
-   "Mercy after threatening",
-   "Election before service",
-   "Symbol and reality",
-   "Water making things grow"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Yet now",
+   "formed from the womb",
+   "Jeshurun",
+   "water and the Spirit",
+   "willows by the watercourses"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -80,19 +105,24 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "5": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "5-6",
   "pericope_label": "Enrolment among the people, and the first and the last",
@@ -100,46 +130,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the verse of the Church gathered from every nation and take the first and last of the eternal God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry see Gentile accession and covenant renewal."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: Gentiles joining Israel; Clarke on the marks on the hand."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes explain the four forms of adhesion."
    }
   ],
   "debates": [
-   "Whether the second clause is active or passive",
-   "Whether the two clauses of the fifth verse name two classes or one",
-   "Whether first and last asserts eternity or constancy"
+   {
+    "question": "Whom does verse 5 describe?",
+    "sides": [
+     {
+      "position": "The Gentiles joining Israel, through the apostles' ministry and the Church",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Henry",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Proselytes first, in and after the return from exile",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"subscribe with his hand\"?",
+    "sides": [
+     {
+      "position": "A public covenant signature",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "A mark of ownership on the hand, as of a soldier or slave",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "JFB (alternative)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies the phrase asserts eternity, taking it of Gods unchanging sameness toward his people"
+   {
+    "voice": "John Gill",
+    "note": "Hears in \"the first and the last\" the cause and end of all things, and applies the divine names to the Son and Spirit with the Father."
+   }
   ],
   "themes": [
-   "Proselytes enrolling themselves",
-   "Marks of ownership",
-   "King and Redeemer together",
-   "Faith rising out of despair"
+   "I am the Lord's",
+   "the name of Jacob",
+   "mark on the hand",
+   "Gentiles added",
+   "the first and the last"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -157,17 +226,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
@@ -177,46 +248,88 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill draw the comfort of God's government and of the church chosen from the foundation of the world."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads \"the ancient people\" as the human race from its making and \"call\" as both power and foreknowledge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole supplies the Genesis 15 prediction as Israel's evidence."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch argue the sense of \"call,\" of the ancient people and of \"rock.\""
    }
   ],
   "debates": [
-   "Whether the verb rendered call means foreknowledge or action",
-   "Who the ancient people are",
-   "Whether the text reads unto them, unto us, or unto you"
+   {
+    "question": "Who is \"the ancient people\"?",
+    "sides": [
+     {
+      "position": "Israel",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Humanity from the beginning",
+      "holders": [
+       "Keil and Delitzsch",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The church of the firstborn chosen from the foundation of the world",
+      "holders": [
+       "Gill (preferred)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does \"call\" mean foretell or command to happen?",
+    "sides": [
+     {
+      "position": "Both together",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Chiefly act: raise up and appoint",
+      "holders": [
+       "Calvin",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects both the reading that makes the ancient people all nations and the one that makes them all creatures"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Refuse to refer \"ancient people\" to Israel at all."
+   }
   ],
   "themes": [
-   "Prophecy as proof of deity",
-   "Antiquity measured by election",
-   "Knowledge useless without care",
-   "Rock as a divine name"
+   "who as I shall call",
+   "the ancient people",
+   "ye are my witnesses",
+   "is there a rock",
+   "the appeal to prophecy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -234,77 +347,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Albert Barnes"
   ],
   "range": "9-11",
   "pericope_label": "The makers of images and their witnesses",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole give the four uses and the sense of \"vanity.\""
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke on the witnesses and the textual note."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill press the folly of making a god; Calvin applies it to images."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Keil and Delitzsch and Barnes work through the Hebrew words and the guild of idol-makers."
    }
   ],
   "debates": [
-   "Whether the witnesses are the idols or their worshippers",
-   "Whether the ninth and tenth verses should be joined and the interrogative dropped",
-   "What sense the clause about the workmen bears"
+   {
+    "question": "Whose witnesses are meant in \"they are their own witnesses\"?",
+    "sides": [
+     {
+      "position": "The idols and makers witness against themselves",
+      "holders": [
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The worshippers, who see not and know not",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Should verses 9 and 10 be joined?",
+    "sides": [
+     {
+      "position": "Yes, reading \"for\" for \"who\"",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "No, keep the sarcastic question",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Barnes",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the reading that makes the idols witnesses against themselves, which Keil and Delitzsch float"
+   {
+    "voice": "Adam Clarke",
+    "note": "Offers a conjecture that the last clause reads \"red with shame.\""
+   }
   ],
   "themes": [
-   "Four uses of the satire",
-   "Making what must be its maker",
-   "Guilds of idol-makers",
-   "Boldness that fails on reflection"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "all of them vanity",
+   "the guild of idol-makers",
+   "Who hath formed a god",
+   "images and their use",
+   "the four uses of the satire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -322,68 +465,106 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "John Calvin",
+   "Albert Barnes",
+   "Adam Clarke"
   ],
   "range": "12-15",
   "pericope_label": "The smith, the carpenter, and the tree that serves both fire and god",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes follow the workshop and the Hebrew nouns for the tools."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Poole and Henry give the two readings of the smith's hunger and press the affront of an idol grown by God's rain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke on zeal, shape and the force of the passage."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill takes the smith's tool as an axe; Calvin draws the lesson of zeal for believers."
    }
   ],
   "debates": [
-   "Whether the smiths tool is tongs, a chisel, an axe, or a cutting action",
-   "Whether the finished image stands in a temple or the makers own house",
-   "Whether the satire outdoes or falls short of the heathen poets"
+   {
+    "question": "What does the smith make?",
+    "sides": [
+     {
+      "position": "An axe for the carpenter",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Metal images, as some were of brass and iron",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why is the smith hungry and faint?",
+    "sides": [
+     {
+      "position": "Zeal and industry in the work",
+      "holders": [
+       "Wesley",
+       "Poole (second reading)"
+      ]
+     },
+     {
+      "position": "Proof that the idol cannot relieve its workman",
+      "holders": [
+       "Poole (first reading)",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Sets the incarnation beside the heathen wish for a god of human shape, as God condescending in order to lift thoughts to the Spirit."
+   }
+  ],
   "themes": [
-   "Length of the description defended",
-   "Tracing the idol backward",
-   "Zeal that shames the worshipper of God",
-   "Fire and god from one log"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the smith and the carpenter",
+   "the beauty of a man",
+   "the tree and the rain",
+   "the irony of the passage",
+   "zeal of idolaters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -400,64 +581,106 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "Adam Clarke",
+   "John Wesley",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
   "range": "16-20",
   "pericope_label": "Half burnt, half worshipped, and a lie in the right hand",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch work the grammar of verse 20 and the nature of the blinding."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole separates moral inability from impossibility and gives the cause as want of consideration."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: the idolater lacks a man's understanding; the ashes proverb."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill and Calvin press the wilful ignorance and the absence of excuse."
    }
   ],
   "debates": [
-   "Who has shut the idolaters eyes",
-   "Whether the verb means to feed on or to follow after",
-   "Whether the closing verse is one sentence or two clauses"
+   {
+    "question": "How does God \"shut their eyes\"?",
+    "sides": [
+     {
+      "position": "Permits and overrules wickedness; not as if he made men wicked",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A judgment on self-hardening, hardness of heart and a reprobate mind",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"feeding on ashes\"?",
+    "sides": [
+     {
+      "position": "Delighting in or striving after what is vain",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Following after, with feeding more vivid",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Albert Barnes",
+    "note": "Lists Jerome, the Chaldee and the Septuagint, who render the clause of half the god being ashes or the heart being ashes."
+   }
+  ],
   "themes": [
-   "Same wood, two uses",
-   "Blindness judicial and self-inflicted",
-   "Careful in trade, blind in worship",
-   "Feeding on what cannot nourish"
+   "half burnt and half worshipped",
+   "a lie in my right hand",
+   "judicial blindness",
+   "neglect of consideration",
+   "feeding on ashes"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -475,77 +698,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "21": {
   "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes"
   ],
   "range": "21-22",
   "pericope_label": "Remember and return, for I have blotted out thy sins",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry and Poole: remember and return; the cloud of sin scattered through Christ."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin: the grace that turned them, and the Father who forgives his children."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke give the warning from idolaters and the sacrificial smoke."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes work the grammar of \"forgotten\" and the figure of the cloud."
    }
   ],
   "debates": [
-   "Whether the verb means thou shalt not forget me or thou shalt not be forgotten",
-   "Whether the word means thick cloud or mist",
-   "Whether the closing summons calls for repentance or promises deliverance"
+   {
+    "question": "Is it \"thou shalt not be forgotten\" or \"do not forget me\"?",
+    "sides": [
+     {
+      "position": "Passive: God will not forget Israel",
+      "holders": [
+       "Ellicott",
+       "Poole (first)",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Active: Israel must not forget God",
+      "holders": [
+       "Poole (ancient interpreters)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"these\" refer to?",
+    "sides": [
+     {
+      "position": "The whole argument against idolatry",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The idolaters themselves, or their stupidity",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott denies that the cloud is what hides the sins from view, against the sense the received version suggests"
+   {
+    "voice": "Matthew Henry",
+    "note": "Reads the pardoned cloud through the Sun of righteousness and Christ as the only pardon."
+   }
   ],
   "themes": [
-   "Get good by affliction first",
-   "Forgetfulness as the root of apostasy",
-   "Guilt and punishment remitted together",
-   "Clear shining after rain"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "remember and return",
+   "thou shalt not be forgotten",
+   "blotted out as a cloud",
+   "redemption before repentance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -563,19 +814,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "23": {
   "voices": [
    "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Albert Barnes"
   ],
   "range": "23-25",
   "pericope_label": "Heavens singing, and the diviners frustrated",
@@ -583,46 +837,77 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill: the promise treated as accomplished; the Redeemer who made all things; the astrologers confounded."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: creation sharing the joy of redemption; providence a continued creation."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: the invitation shows the greatness of the mercy; the Chaldean magicians foretold prosperity."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes explain the lower parts of the earth and the tokens of the liars."
    }
   ],
   "debates": [
-   "Whether the lower parts of the earth mean the world of the dead or the earths interior",
-   "Whether the verb is absolute or takes the redemption as its object",
-   "Whether all astrology is condemned or only its abuse"
+   {
+    "question": "What are \"the lower parts of the earth\"?",
+    "sides": [
+     {
+      "position": "Sheol and the depths below",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The earth as low in comparison with the heavens",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who speaks in verse 24?",
+    "sides": [
+     {
+      "position": "The Son of God, the Redeemer",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Jehovah who first formed Israel",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch deny Ellicotts identification of the lower parts with the world of the dead"
+   {
+    "voice": "John Calvin",
+    "note": "Takes occasion to condemn judicial astrology as a bastard art that still leads astray."
+   }
   ],
   "themes": [
-   "Praise commanded before deliverance",
-   "Goodness embraced before majesty",
-   "Judicial astrology distinguished from astronomy",
-   "Predictions disappointed"
+   "sing, O ye heavens",
+   "lower parts of the earth",
+   "the astrologers of Babylon",
+   "providence a continued creation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -640,67 +925,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "26": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "26-28",
   "pericope_label": "The word confirmed, the river dried, and the shepherd named",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Keil and Delitzsch and Ellicott set out the servant, the deep, and how Cyrus came to be named."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill argue the naming of Cyrus as proof of divine foreknowledge and God's rule over pagan kings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the confirmed word as the evidence of the book's divine origin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke: a time-span of two hundred years; the stratagem of the Euphrates."
    }
   ],
   "debates": [
-   "Whether the servant is a prophet or Israel as the ideal servant",
-   "Whether the drying of the deep is limited to Babylon",
-   "How a deliverer could be named before his birth"
+   {
+    "question": "Who is \"his servant\"?",
+    "sides": [
+     {
+      "position": "The prophets collectively",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Israel as the bearer of the prophetic word",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Ultimately Messiah",
+      "holders": [
+       "JFB (antitype)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the deep\" to be dried up?",
+    "sides": [
+     {
+      "position": "The Euphrates at the taking of Babylon",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Clarke",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Red Sea and Jordan, or any great change",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott prefers a natural horizon for the name where Calvin and Gill argue from bare prediction"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sets out three accounts of how Cyrus came to be named and prefers the third."
+   }
   ],
   "themes": [
-   "Revealed counsel distinguished from secret purpose",
-   "Jerusalem standing for the whole Church",
-   "Prophecy tested by fulfilment",
-   "Foundation laid but building deferred"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the word confirmed",
+   "the deep dried",
+   "Cyrus named",
+   "my shepherd",
+   "the foundation of the temple"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -718,8 +1051,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

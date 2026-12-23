@@ -1,68 +1,86 @@
 {
  "1": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-2",
   "pericope_label": "Thus saith the Lord, Keep ye judgment, and do justice: for my salvation is near to come, and my righteousness to be revealed",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads judgment and righteousness as the second table and the Sabbath as the whole of worship, with salvation offered freely and not anticipated by our merits; Gill takes works as the fruit and evidence of faith."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the command as the way to meet the coming salvation, and Henry warns against turning grace into wantonness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the salvation as that by the Messiah, and the Sabbath as put for all worship."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB read the command in the covenant or historical setting, with the Sabbath as the first table and doing no evil as the second."
    }
   ],
   "debates": [
-   "When this section was written",
-   "Who the blessed man is",
-   "What the sabbath stands for here"
+   {
+    "question": "What does the Sabbath stand for in verse 2?",
+    "positions": [
+     {
+      "view": "the whole worship of God, put for the part",
+      "held_by": [
+       "John Calvin",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "all the ordinances of worship under the gospel, and still binding in spirit",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "the weekly rest observed in Hezekiah's time and neglected in Manasseh's",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott disputes the critical dating that places the writer long after the reign of Hezekiah, and finds an occasion in the closing years of the life of the prophet, against the counsellors of the young Manasseh",
-   "Wesley takes the sabbath as put here, like sacrifice elsewhere, for the whole worship of God",
-   "Keil and Delitzsch read the beatitude as deliberately extended to those who might think they had no right to console themselves with it",
-   "Gill insists that works of righteousness are not to be depended on for justification but are the fruits and evidences of faith and repentance"
+   {
+    "voice": "Adam Clarke",
+    "note": "Gives Kimchi's note that the Sabbath is sanctified when distinguished in dignity, and the rabbis' saying that Jerusalem fell for profaning it."
+   }
   ],
   "themes": [
-   "Jerusalem said never to have fallen had its sabbaths not been profaned",
-   "Sabbath sanctity described in terms of clean clothing and emptied occupation",
-   "A prophet learning from the books of another when a deliverance would fall due",
-   "Blessings said to be as large as the human race"
+   "keep judgment and do justice",
+   "my salvation is near",
+   "blessed is the man",
+   "the Sabbath not polluted",
+   "keep the hand from evil"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -80,78 +98,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "3-5",
   "pericope_label": "Even unto them will I give in mine house and within my walls a place and a name better than of sons and of daughters: I will give them an everlasting name",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin extends the promise to Gentiles and the restored alike, limits it to those joined to the Lord, and sees the name as the dignity of believers under Christ."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole, Wesley and Henry take the two instances as standing for all excluded by birth or ceremony, so that the door is open to all true believers."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB read the foreigner and eunuch against Deuteronomy 23 and the Manasseh or exile setting, with prophecy breaking through the limits of the law."
    }
   ],
   "debates": [
-   "Whether the eunuchs are Israelites or proselytes",
-   "What the place and the name promised are",
-   "What conditions the promise carries"
+   {
+    "question": "Who are the eunuchs?",
+    "positions": [
+     {
+      "view": "Israelites mutilated against their will to serve foreign courts",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "a sub-section of the proselytes taken into the king's household",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "all excluded by birth or ceremonial pollution, as an instance",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the promise reach every foreigner?",
+    "positions": [
+     {
+      "view": "Gentiles and those temporarily put in a like condition alike",
+      "held_by": [
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "all true believers without restriction",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch decide for eunuchs of Israelitish descent, since the attributive clause used of the foreigner is not repeated in their case",
-   "Ellicott knows he stands against most commentators in making the eunuchs a sub-section of the proselytes, doubting that the royal household would have held home-born eunuchs",
-   "Ellicott suggests the promise refers primarily to the memorial tablets set up in eastern temples and later synagogues for distinguished benefactors",
-   "Clarke notes that the singular pronoun should be read as a plural, as four ancient versions do"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that the versions read \"them\" rather than \"him\" in verse 5."
+   }
   ],
   "themes": [
-   "A memorial described as an index lifted up to arrest the eye",
-   "Ministers told to answer fears they consider unreasonable",
-   "Catholicity said to be substituted for rubrics of exclusion",
-   "A man calling himself a dry tree, as others called him"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the foreigner and the eunuch",
+   "a dry tree",
+   "a place and a name",
+   "better than sons and daughters",
+   "hold fast my covenant"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -169,67 +213,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "6": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "6-8",
   "pericope_label": "Even them will I bring to my holy mountain, and make them joyful in my house of prayer: for mine house shall be called an house of prayer for all people",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the sacrifices as spiritual worship accepted only through Christ the altar, and the temple extended through the whole world."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Wesley, Poole and Gill read the house of prayer and the gathering of others as gospel worship open to all nations."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke takes the strangers as entering the Christian covenant by baptism and faith, the Sabbath as a type of the rest that remains."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the privileges as the breaking down of the middle wall, spiritual sacrifices, and the cross as the altar."
    }
   ],
   "debates": [
-   "What the phrase to serve him covers",
-   "Who the outcasts of Israel are",
-   "Why the closing oracle carries a solemn formula"
+   {
+    "question": "What does the Sabbath mean in verse 6?",
+    "positions": [
+     {
+      "view": "the whole worship of God, put for the part",
+      "held_by": [
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "a type of the rest that remains for the people of God",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "gospel worship, spoken in terms of the prophet's day",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott rejects the reading that refers the serving to menial offices like those of the temple servants, since the usage of the word limits it to honourable functions",
-   "Keil and Delitzsch take the solemn formula as proof that the declaration is not only great but strange and needs confirmation on that account",
-   "Gill reads the outcasts as the spiritual Israel whose names men cast out as evil, rather than the captives in Babylon",
-   "Wesley cautions that evangelical worship is described here in expressions which suited the worship then in use"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that \"to serve him\" is not a menial office but an honourable function."
+   }
   ],
   "themes": [
-   "A word said to have dropped from the text and supplied from an ancient version",
-   "A formula found at the head of a sentence in only one other place",
-   "One of a city and two of a family",
-   "Worship separated at last from any building"
+   "sons of the stranger",
+   "a house of prayer for all peoples",
+   "spiritual sacrifices",
+   "the altar",
+   "others besides those gathered"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -247,78 +314,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.41
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "9": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "9-12",
   "pericope_label": "His watchmen are blind: they are all ignorant, they are all dumb dogs, they cannot bark; sleeping, lying down, loving to slumber",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin explains the sudden turn as a warning to believers and a removal of false boasting from hypocrites, and Gill takes the beasts as nations, with the watchmen the later rulers of the church."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole, Henry and Wesley read the beasts as cruel enemies used by God and the watchmen as negligent teachers."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Barnes and JFB read a new section naming invaders and leaders, with the Manasseh or Chaldean setting."
    }
   ],
   "debates": [
-   "Whether the word rendered sleeping means dreamers or seers",
-   "Whether the beasts summoned are literal or figurative",
-   "Who the watchmen are"
+   {
+    "question": "Who are the beasts of the field?",
+    "positions": [
+     {
+      "view": "the Chaldeans or Babylonians, possibly the Romans later",
+      "held_by": [
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "barbarian nations entering the Christian empire, though corrupted",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "Israel's enemies in general",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports eleven manuscripts and four editions reading seers against the dreamers of an ancient version, and explains a second variant as a misread letter",
-   "Ellicott takes the same pair as deliberate, the prophet with scornful irony substituting dreamers for seers",
-   "Gill offers both a literal reading of beasts called to devour the slain and a figurative one of nations comparable to beasts",
-   "Ellicott corrects the English to remove an apparent change of figure, the sense being that prophets unfit to be watch-dogs assume the office of shepherds"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes three manuscripts reading \"forest\" without the preposition."
+   }
   ],
   "themes": [
-   "A dog that will not bark while the beasts come",
-   "A letter misread in manuscripts, as the commentator has often seen",
-   "Men counting on long years of pleasure and unfurnished for the world to come",
-   "Ignorance called most shameful in teachers"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "beasts of the field",
+   "blind watchmen",
+   "dumb dogs that cannot bark",
+   "greedy shepherds",
+   "tomorrow as today"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -336,8 +413,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  }

@@ -1,65 +1,77 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "John Calvin",
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole"
   ],
   "range": "1-2",
   "pericope_label": "Come down and sit in the dust, O virgin daughter of Babylon",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Keil and Delitzsch, Clarke and Barnes take Babylon as a delicate woman brought to slavery."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill on the great reversal as a display of God's wrath."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: the empire passes to the Persians; the dress details explained."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole: grinding as the basest slavery."
    }
   ],
   "debates": [
-   "Why the city is called a virgin",
-   "Whether the oracle is a warning or a sentence already passed",
-   "Whether the chapter speaks of literal Babylon only or of a later antitype"
+   {
+    "question": "What do \"uncover thy locks\" and \"make bare the leg\" mean?",
+    "sides": [
+     {
+      "position": "Take off the veil and lift the train for wading",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Remove the ornaments and gird the garments for travel",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Symbolic of shame, not literal",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin denies the moral sense of virgin that the word would naturally carry, referring it only to a city never yet forced"
-  ],
+  "outliers": [],
   "themes": [
-   "A command issued as though from the judgment-seat",
-   "Luxury named as the ground of the reversal",
-   "The captor made to do the captive work",
-   "An empire treated as a woman stripped of rank"
+   "virgin daughter of Babylon",
+   "the mill",
+   "delicate and tender",
+   "from throne to dust"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -77,64 +89,117 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "3-5",
   "pericope_label": "Thy nakedness uncovered; sit thou silent",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Clarke and JFB on the nakedness, the hard clause and the interjected praise."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the faith of God's people, and the end of the monarchy placed before their eyes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the shame as just recompense; the verse as reason the judgment is sure."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: moderation as the mercy of men, silence as mourners' grief."
    }
   ],
   "debates": [
-   "How the clause I will not meet thee as a man should be rendered",
-   "Whether the verse about the Redeemer is original or an intrusion into the text",
-   "Whether the silence commanded marks shame or subjection"
+   {
+    "question": "What does \"I will not meet thee as a man\" mean?",
+    "sides": [
+     {
+      "position": "I will not meet a man: none will oppose me or intercede",
+      "holders": [
+       "Ellicott",
+       "JFB (Horsley)",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "I will not make peace with any man until all are destroyed",
+      "holders": [
+       "JFB (Maurer)"
+      ]
+     },
+     {
+      "position": "I will not meet thee with the moderation of men",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who speaks in verse 4?",
+    "sides": [
+     {
+      "position": "A chorus or Israel's song of praise",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "JFB (Lowth)",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The words of the Lord's people expressing faith",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "\"Thus saith our Redeemer\"",
+      "holders": [
+       "JFB (Maurer)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott raises the possibility that the Redeemer verse began as a marginal note, a suggestion none of the others entertain"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Notes only that \"redeemer\" is the Hebrew goel, the kinsman type."
+   }
   ],
   "themes": [
-   "Prosperity as a veil over old crimes",
-   "A judgment that admits no intercession",
-   "A song of praise breaking into an oracle of doom",
-   "Loudness answered by enforced silence"
+   "nakedness uncovered",
+   "I will not meet thee as a man",
+   "our Redeemer",
+   "lady of kingdoms"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -152,77 +217,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Charles Ellicott",
    "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "6-8",
   "pericope_label": "I shall be a lady for ever; I am, and none else beside me",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke, Barnes and JFB on commission exceeded, pride and self-deification."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: God's wrath and covenant, and the executioner who abuses his office."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole: the pollution as casting away, and the claim that belongs to God alone."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: the Chaldeans' arts and the claim to independence."
    }
   ],
   "debates": [
-   "Whether an instrument of judgment is guilty for executing it",
-   "What the boast I am and none else beside me claims",
-   "Whether two verses here belong to the original text"
+   {
+    "question": "Who are \"the ancient\" on whom the yoke was laid?",
+    "sides": [
+     {
+      "position": "The aged among the captives",
+      "holders": [
+       "Ellicott",
+       "JFB (Rosenmuller)"
+      ]
+     },
+     {
+      "position": "Israel itself, worn out with calamities",
+      "holders": [
+       "JFB (alternative)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How far does \"I have polluted mine inheritance\" go?",
+    "sides": [
+     {
+      "position": "God cast them away as unclean and banished them to a polluted land",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Covenant never broken: the anger is not a change in God",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke reports one of his oldest manuscripts as lacking both the sixth and seventh verses, a textual doubt none of the others raise"
-  ],
+  "outliers": [],
   "themes": [
-   "A commission exceeded by the one who held it",
-   "Reverence for age as the measure of cruelty",
-   "Prosperity mistaken for exemption from the common lot",
-   "A creature borrowing the language of the Creator"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "I was wroth with my people",
+   "thou didst show them no mercy",
+   "I shall be a lady for ever",
+   "I am, and none else beside me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -240,64 +322,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
+   "C.I. Scofield"
   ],
   "range": "9-10",
   "pericope_label": "Two things in one day: loss of children and widowhood",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke, Barnes and JFB on the sudden fall, the sorceries clause and the wisdom of Babylon."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: wicked schemes and great kingdoms as robberies."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: counsels deeply laid, wisdom that perverts."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: perfection as highest degree; self-confidence repeated."
    }
   ],
   "debates": [
-   "Which siege of Babylon fulfilled the prophecy",
-   "Whether the phrase means in their completeness or suddenly",
-   "Whether the sorceries are a cause of the ruin or something powerless to prevent it"
+   {
+    "question": "\"For the multitude of thy sorceries\" or \"in spite of\"?",
+    "sides": [
+     {
+      "position": "Because of: sorceries a cause of the judgment",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Notwithstanding: they could not save",
+      "holders": [
+       "JFB (Lowth)",
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"in their perfection\" mean?",
+    "sides": [
+     {
+      "position": "In the highest degree or completeness",
+      "holders": [
+       "Wesley",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Read \"suddenly\" on the Septuagint and Syriac",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke sets aside the received reading in favour of one attested only by two ancient translations"
+   {
+    "voice": "John Calvin",
+    "note": "Extends the censure to kingdoms in general, as great robberies by which dominions are enlarged."
+   }
   ],
   "themes": [
-   "Boasted security answered by simultaneous loss",
-   "Empire described as robbery on a large scale",
-   "Wickedness renamed to make it presentable",
-   "A conscience silenced by refusing to look"
+   "loss of children and widowhood",
+   "in a moment, in one day",
+   "trusted in thy wickedness",
+   "none seeth me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -315,69 +438,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "11": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Albert Barnes"
   ],
   "range": "11-13",
   "pericope_label": "Stand now with thine enchantments; let the astrologers save thee",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Clarke and Barnes on the Hebrew of verse 11 and the astrologers."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: the sudden day and the vanity of astrology."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: \"when it shall come\" and the stance of the diviners."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: surprise in deep security; the Chaldeans' arts."
    }
   ],
   "debates": [
-   "Whether a phrase has dropped out of the eleventh verse",
-   "Whether the challenge means come near or persevere",
-   "What the three titles for the astrologers denote"
+   {
+    "question": "What is \"from whence it riseth\"?",
+    "sides": [
+     {
+      "position": "The quarter or time it rises (its morning)",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB (Rosenmuller)"
+      ]
+     },
+     {
+      "position": "No dawn of relief will come",
+      "holders": [
+       "JFB (Maurer)",
+       "Ellicott (first reading)"
+      ]
+     },
+     {
+      "position": "Not able to deprecate it",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the Hebrew of verse 11 whole?",
+    "sides": [
+     {
+      "position": "A phrase appears lost at the end of the clause",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues a phrase is lost from the text although no ancient version preserves a trace of it, and declines to conjecture a replacement"
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that a phrase has been lost from the text, and leaves the gap unfilled."
+   }
   ],
   "themes": [
-   "A calamity that cannot be foreseen or charmed away",
-   "Irony as the form the sentence takes",
-   "Counsel multiplied into weariness",
-   "Sky-watching answered by a fire that leaves no coal"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "evil shall come upon thee",
+   "thou shalt not know",
+   "stand now with thine enchantments",
+   "astrologers and star-gazers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -395,64 +550,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Adam Clarke"
   ],
   "range": "14-15",
   "pericope_label": "As stubble the fire shall burn; none shall save thee",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes and Clarke on the stubble and on the merchants."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin: astrology takes the fear of God away; the diviners are as stubble."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: two readings of the merchants."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: a transposition in the clause."
    }
   ],
   "debates": [
-   "Whether the merchants are literal traders, allies, or the diviners under a contemptuous name",
-   "Whether the final verse should be read as one statement or two",
-   "What the last phrase of the chapter means"
+   {
+    "question": "Who are \"thy merchants, from thy youth\"?",
+    "sides": [
+     {
+      "position": "The foreign traders in Babylon",
+      "holders": [
+       "Barnes (cited by JFB)",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The astrologers, with whom she had so many dealings",
+      "holders": [
+       "JFB (Horsley)",
+       "Poole (second reading)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley rearranges the clauses of the final verse to make sorcerers and merchants two separate subjects, where the others read one"
+   {
+    "voice": "John Calvin",
+    "note": "Reasons that astrologers take the fear of God from men by ascribing all to the stars."
+   }
   ],
   "themes": [
-   "Stubble chosen over wood as the image of uselessness",
-   "Astrology as a way of emptying providence of God",
-   "A fire that gives no warmth",
-   "Every helper departing on his own road"
+   "as stubble",
+   "no coal to warm at",
+   "thy merchants from thy youth",
+   "none shall save thee"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -470,8 +644,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  }

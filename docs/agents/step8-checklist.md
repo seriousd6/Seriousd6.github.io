@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**109 of 112 batches live, 0 written and awaiting review, 3 assigned, 0 open; 3769 of 3890 keys live.**
+**111 of 112 batches live, 0 written and awaiting review, 1 assigned, 0 open; 3847 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -131,6 +131,6 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 107 | isaiah 26 (8); isaiah 27 (4); isaiah 28 (6); isaiah 29 (6); isaiah 30 (9); isaiah 31 (4) | 37 | live | c1f17c0da |
 | 108 | isaiah 32 (5); isaiah 33 (6); isaiah 34 (5); isaiah 35 (3); isaiah 36 (7); isaiah 37 (7) | 33 | live | c1f17c0da |
 | 109 | isaiah 38 (9); isaiah 39 (2); isaiah 40 (7); isaiah 41 (5); isaiah 42 (9); isaiah 43 (5) | 37 | live | c1f17c0da |
-| 110 | isaiah 44 (9); isaiah 45 (7); isaiah 46 (5); isaiah 47 (6); isaiah 48 (6); isaiah 49 (4); isaiah 50 (2) | 39 | assigned | B - Reader helper, 2026-12-22 |
-| 111 | isaiah 51 (3); isaiah 52 (3); isaiah 53 (4); isaiah 54 (7); isaiah 55 (3); isaiah 56 (4); isaiah 57 (4); isaiah 58 (3); isaiah 59 (8) | 39 | assigned | B - Reader helper, 2026-12-22 |
+| 110 | isaiah 44 (9); isaiah 45 (7); isaiah 46 (5); isaiah 47 (6); isaiah 48 (6); isaiah 49 (4); isaiah 50 (2) | 39 | live | this push |
+| 111 | isaiah 51 (3); isaiah 52 (3); isaiah 53 (4); isaiah 54 (7); isaiah 55 (3); isaiah 56 (4); isaiah 57 (4); isaiah 58 (3); isaiah 59 (8) | 39 | live | this push |
 | 112 | isaiah 60 (4); isaiah 61 (5); isaiah 62 (2); isaiah 63 (8); isaiah 64 (5); isaiah 65 (9); isaiah 66 (10) | 43 | assigned | B - Reader helper, 2026-12-22 |

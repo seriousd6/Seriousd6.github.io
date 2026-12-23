@@ -1,63 +1,69 @@
 {
  "1": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-3",
   "pericope_label": "The LORD&rsquo;s hand is not shortened; your iniquities have separated",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Gill reads the chapter as the sins that prevail before the spiritual reign of Christ, with God's presence withdrawn from a professing people through their own sin."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Wesley and Henry say God is as able to help as ever and sin alone has separated."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read the verses as an answer to the complaint of delay, with the iniquities a party-wall."
    }
   ],
   "debates": [
-   "Whether the chapter is spoken by God or by the prophet",
-   "What the omission of idolatry from the list of sins implies",
-   "Whether the noun should read the face or his face"
+   {
+    "question": "What does verse 1 answer?",
+    "positions": [
+     {
+      "view": "the complaint that the promised deliverance had not come",
+      "held_by": [
+       "Charles Ellicott",
+       "Matthew Henry",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "a double cavil that God could not help or would not hear",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke holds the divine speech closed with the previous chapter, against a scholar he cites who reads the pronoun as making God the speaker here"
-  ],
+  "outliers": [],
   "themes": [
-   "Delay in deliverance traced to the hearers rather than to God",
-   "Sin described as a wall rather than a distance",
-   "A chapter praised for the exactness of its construction",
-   "An old indictment repeated word for word"
+   "the Lord's hand is not shortened",
+   "iniquities have separated",
+   "hands defiled with blood",
+   "lips that speak lies",
+   "sin as a party-wall"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -75,64 +81,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "4-6",
   "pericope_label": "They hatch cockatrice eggs and weave the spider&rsquo;s web",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says silence is a sort of consent, and Gill reads the justice not called for as the righteousness of Christ."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Wesley say none seeks redress and every scheme is woven into nets that come to nothing."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB read unjust suits, false witness, and the basilisk eggs and spiders' webs as figures of vain, poisonous schemes."
    }
   ],
   "debates": [
-   "Whether the opening clause is about public testimony or about legal process",
-   "Whether the images describe false doctrine or violent scheming",
-   "What the crushing of the egg represents"
+   {
+    "question": "What is \"none calleth for justice\"?",
+    "positions": [
+     {
+      "view": "no one pleads a just cause in court or opposes the injustice of the strong",
+      "held_by": [
+       "John Calvin",
+       "Matthew Poole",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Albert Barnes",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "no one calls for or preaches the righteousness of Christ",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reads the whole passage of false teaching where the others read it of injustice and violence"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Refers to his note on Psalm 2:12 for the word trust."
+   }
   ],
   "themes": [
-   "Justice failing at the point where it is pleaded",
-   "Schemes potent for harm and useless for good",
-   "A covering that cannot in fact cover",
-   "Conduct pictured as a road walked in haste"
+   "none calleth for justice",
+   "conceive mischief and bring forth iniquity",
+   "cockatrice eggs",
+   "spider's web",
+   "not garments"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -150,75 +177,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "7-9",
   "pericope_label": "Their feet run to evil; therefore is judgment far from us",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the feet as completing the picture of extreme wickedness, and Gill cites Paul as proving the general corruption of mankind."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole, Wesley and Henry read the wasting as a torrent of ruin and the confession as God justly dealing with sin."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the verses as the persecution in the exile and the confession on the people's behalf."
    }
   ],
   "debates": [
-   "Who speaks from the ninth verse onward",
-   "What peace they are said not to know",
-   "Whether a pronoun in the eighth verse should be singular or plural"
+   {
+    "question": "Who speaks in verse 9?",
+    "positions": [
+     {
+      "view": "the prophet on the people's behalf",
+      "held_by": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "the people, condemned from their own mouth",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill limits the confession to the few godly of the time, where Keil and Delitzsch have the prophet speaking for the nation as a whole"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that the versions read \"them\" in verse 8."
+   }
   ],
   "themes": [
-   "Conduct described entirely in terms of roads",
-   "Peace withheld from those who make the paths crooked",
-   "Accusation answered by confession rather than defence",
-   "A guilt the better part of the nation cannot stand outside"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "their feet run to evil",
+   "innocent blood",
+   "the way of peace they know not",
+   "we wait for light",
+   "sin the mischief-maker"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -236,64 +269,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "10-12",
   "pericope_label": "We grope for the wall like the blind; our transgressions are multiplied",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says the confession admits the cause as deserved, and that the devil stupefies those who complain without repentance."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole, Wesley and Henry read the groping blindly as expecting salvation by cries and fasts while continuing in sin."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB and Keil and Delitzsch read the groping from Deuteronomy 28 and the confession as the leader's prayer."
    }
   ],
   "debates": [
-   "Whether the tenth verse repeats a verb or has suffered a copying error",
-   "What the clause about desolate places means",
-   "Whether this confession is the model for the later ones or derived from them"
+   {
+    "question": "What does \"in desolate places as dead men\" mean?",
+    "positions": [
+     {
+      "view": "among those full of life or in luxuriant fields, the dead among the living",
+      "held_by": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the captivity compared to men dead without hope",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke emends a repeated verb on grounds of style alone, admitting the reading is older than every ancient version"
+   {
+    "voice": "Adam Clarke",
+    "note": "Adopts Houbigant's emendation \"We stumble at mid-day, as in the twilight.\""
+   }
   ],
   "themes": [
-   "Blindness in full daylight",
-   "Grief expressed loudly and quietly at once",
-   "Penitence marked by the sound of its own verbs",
-   "Confession matching the indictment in severity"
+   "we grope for the wall",
+   "as dead men",
+   "roar like bears, mourn like doves",
+   "our transgressions testify",
+   "salvation far off"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -311,67 +361,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.73
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "13-15",
   "pericope_label": "Truth is fallen in the street; he that departeth from evil maketh himself a prey",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says it is monstrous that those almost crushed by God's hand remain proud and obstinate."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Wesley say transgressing and lying are one, a general defection and a broken engagement made on Sinai."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch classify the sins and read truth fallen in the street as the corrupt courts at the city gate."
    }
   ],
   "debates": [
-   "Whether the failure of judgment is God&rsquo;s delay or human injustice",
-   "Whether the man who departs from evil is plundered, outlawed or thought mad",
-   "What it is that the Lord is said to have seen"
+   {
+    "question": "Where is \"the street\" in which truth has fallen?",
+    "positions": [
+     {
+      "view": "Jerusalem's open place, the agora",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "the forum or courts at the gate of the city",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott makes the Lord&rsquo;s seeing refer to the people&rsquo;s repentance rather than to their sins, against the first impression of the verse"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes Kimchi's gloss of righteousness as alms and applies it to Matthew 6:1."
+   }
   ],
   "themes": [
-   "Personal confession widening into social diagnosis",
-   "Right pushed back as a boundary stone is moved",
-   "Integrity made dangerous to its owner",
-   "A rescue undertaken because no one else would"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "transgressing and lying against the Lord",
+   "departing from our God",
+   "truth is fallen in the street",
+   "equity cannot enter",
+   "he that departeth from evil maketh himself a prey"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -389,71 +451,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "16": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "16-17",
   "pericope_label": "He saw that there was no man, and wondered that there was no intercessor",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says God wondered that no one came forward to help the church, and Barnes that human depravity required a Redeemer."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole, Wesley and Henry say God would work alone, for his own name's sake, with no merit in them."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the armour as Jehovah or Messiah arming for vengeance and salvation."
    }
   ],
   "debates": [
-   "Whether no man means no righteous man or no champion",
-   "Whether one word in the armour verse belongs to the text",
-   "What the two halves of the armour are severally for"
+   {
+    "question": "Whose arm saves?",
+    "positions": [
+     {
+      "view": "the Messiah's righteousness, as man filled with the Spirit",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "God's own, without any human helper",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues a word of the seventeenth verse is an interpolation on five grounds, none of them manuscript evidence"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that eminent rabbis take these verses as spoken of the Messiah."
+   }
   ],
   "themes": [
-   "Grace enlarging in proportion to the sin",
-   "Complaint without the courage to act on it",
-   "A deliverer who has to be his own instrument",
-   "Armour divided between rescue and vengeance"
+   "no man and no intercessor",
+   "his arm brought salvation",
+   "righteousness as a breastplate",
+   "the helmet of salvation",
+   "garments of vengeance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -470,62 +543,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "18-19",
   "pericope_label": "When the enemy shall come in like a flood",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin sees God's love for his flock in his hostility to their enemies and in the Gentiles brought to fear and serve him."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Wesley read the enemy as Babylon or the devil and his instruments, with the Spirit raising a standard."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB and Keil and Delitzsch read the verse of judgment and the name feared from west to east, with difficulties in the Hebrew."
    }
   ],
   "debates": [
-   "Whether the first half of the eighteenth verse is intelligible as it stands",
-   "Whether the enemy comes like a flood or the Lord comes like a rushing stream",
-   "Who lifts the standard, and what the standard-bearer does"
+   {
+    "question": "How is \"the enemy shall come in like a flood\" read?",
+    "positions": [
+     {
+      "view": "the enemy comes like a flood and the Spirit lifts a standard against him",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "He, Jehovah, comes like a rushing stream driven by the breath of Jehovah",
+      "held_by": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "the Spirit shall put him to flight",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke corrects the eighteenth verse from an ancient paraphrase, holding the received Hebrew unintelligible"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Refers the word fear to his note on Psalm 19:9."
+   }
   ],
   "themes": [
-   "Retribution measured by what was done",
-   "Judgment reaching the far-off lands as well as the near",
-   "A clause whose sense turns on one ambiguous noun",
-   "The Spirit pictured as striking the first blow"
+   "according to their deeds",
+   "the isles repaid",
+   "from the west and the rising of the sun",
+   "the enemy like a flood",
+   "a standard against him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -543,69 +642,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.53
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "20-21",
   "pericope_label": "The Redeemer shall come to Zion; this is my covenant with them",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads Zion as the exiles and the redemption as the elect's, with repentance joined to pardon though salvation does not depend on it."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Wesley take the Redeemer as Christ, with Paul's \"out of Zion\" the same as the prophet's \"to Zion.\""
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB and Keil and Delitzsch read the Redeemer coming to the repentant and the covenant as the new covenant with the Spirit and the word."
    }
   ],
   "debates": [
-   "Whether the Redeemer comes to those who turn from transgression or turns transgression away",
-   "Whom the address about the Spirit and the words is spoken to",
-   "Which coming of the Redeemer is meant",
-   "Whose seed carries the promise, genuine believers or the teachers of the church"
+   {
+    "question": "Who is the Redeemer?",
+    "positions": [
+     {
+      "view": "Christ, as Paul applies it",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole",
+       "Albert Barnes",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "also Cyrus, God the efficient Redeemer",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To whom is the covenant of verse 21 made?",
+    "positions": [
+     {
+      "view": "Christ and those united to him",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the Messiah or prophet, then his genuine Christian seed",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "Israel the servant, the remnant joined by those who fear God",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke traces the apostolic form of the quotation to two words read differently from the received Hebrew"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads the coming to Zion as following the completion of the Gentile church, and lists the Kinsman-Redeemer type."
+   }
   ],
   "themes": [
-   "A promise closing an indictment",
-   "A covenant renewing the words spoken to Abram",
-   "Law inside the heart rather than outside the conscience",
-   "Doctrine promised to the third generation and beyond",
-   "A succession of office set beside a succession of belief"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Redeemer shall come to Zion",
+   "those who turn from transgression",
+   "Paul in Romans 11:26",
+   "my covenant with them",
+   "my Spirit and my words shall not depart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -623,8 +760,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  }

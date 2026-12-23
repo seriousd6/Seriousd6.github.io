@@ -1,68 +1,86 @@
 {
  "1": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "1-3",
   "pericope_label": "Sing, O barren, and enlarge thy tent",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Henry and Wesley take the song as the church of Christ after the Servant, citing Paul in Galatians 4:27, and Gill reads Jerusalem above."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin ties the church to Christ suffering for her and prefers the reading of extraordinary fertility, fulfilled under Cyrus and more in Christ."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Barnes read Jerusalem as the desolate, her children as the returning exiles and the nations joining, and Ellicott sees the Servant chapter as an inserted episode."
    }
   ],
   "debates": [
-   "Who the barren woman represents",
-   "Whether the promise is of a restored nation or of the church at large",
-   "What the prohibition against sparing implies"
+   {
+    "question": "Who are the barren one and her children?",
+    "positions": [
+     {
+      "view": "Jerusalem restored, with the returning exiles and the nations joining",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "view": "the gospel church, the Gentiles outnumbering the Jews",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "first the literal Jews returned, then the church, with a fuller conversion still to come",
+      "held_by": [
+       "Matthew Henry",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke refers the chapter to a future conversion of the Jews where Wesley and Henry read it of the church of Christ"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Only a pointer to his note on Micah 5:1 for the word travail."
+   }
   ],
   "themes": [
-   "A song following a chapter of suffering",
-   "A tent chosen for a movable and mean condition",
-   "Weak faith declining the room offered it",
-   "Extent promised beyond what was ever possessed"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "sing, O barren",
+   "the church after the Servant",
+   "enlarge the tent",
+   "children of the desolate",
+   "Galatians 4:27"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -80,65 +98,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "4-5",
   "pericope_label": "Thy Maker is thine husband",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Clarke and Barnes take the shame of youth as Egypt and the widowhood as Babylon, with the Redeemer as next of kin, and the plural as majesty or inherent plurality."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill reads the husband as Christ and the plural as Father, Son and Spirit; Calvin takes the captivity as a divorce undone by the Redeemer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Wesley read the promise as the church freed from shame and the God of all nations subduing the Gentiles to her."
    }
   ],
   "debates": [
-   "What the shame of youth and the reproach of widowhood refer to",
-   "What the plural forms Makers and Husbands imply",
-   "What the title Redeemer contributes"
+   {
+    "question": "What does the plural \"makers, husbands\" show?",
+    "positions": [
+     {
+      "view": "the Trinity, though the husband is Christ",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "a plurality inherent in the One",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "the plural of majesty, proving no distinction of persons",
+      "held_by": [
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the shame of youth and widowhood?",
+    "positions": [
+     {
+      "view": "the Egyptian bondage and the Babylonian exile",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "the small first number and persecutions, and the apparent desolation at Christ's death",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch read the plurals as revelation absorbing what is true in polytheism, where Gill reads them of the three persons"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads the husband as the wife of Jehovah theme, citing Jeremiah 31:32 and Hosea 2."
+   }
   ],
   "themes": [
-   "Shame forgotten rather than merely removed",
-   "A widowhood only apparent",
-   "Kinship as the ground of rescue",
-   "A title widened from one nation to the earth"
+   "fear not",
+   "the shame of youth",
+   "your maker is your husband",
+   "Redeemer as next of kin",
+   "God of the whole earth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -155,75 +215,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.56
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "6": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "6-8",
   "pericope_label": "A wife recalled, and wrath that lasts a moment",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin meets the doubt that the Lord had rejected his people and says they should not despair, since God is ready to be reconciled."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Barnes take the forsaking as the exile, a divorce only apparent, with Ellicott citing Hosea and Gomer and the seventy years."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole, Wesley and Henry say the moment of wrath is small against everlasting kindness, as a husband recalls his wife of youth."
    }
   ],
   "debates": [
-   "Whether the forsaking is real or only apparent",
-   "Whether the wrath described is little or overflowing",
-   "What period the small moment covers"
+   {
+    "question": "What is the \"small moment\"?",
+    "positions": [
+     {
+      "view": "the seventy years of the captivity",
+      "held_by": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "short beside Israel's long prosperity and the spiritual Israel's glory",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the church's apparent desertion, as against God's everlasting kindness",
+      "held_by": [
+       "John Wesley",
+       "Matthew Henry",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Keil and Delitzsch both report that the word rendered little wrath may mean its opposite"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes manuscript variants at verse 8 without changing the sense."
+   }
   ],
   "themes": [
-   "Consolation drawn from a marriage figure",
-   "Affliction counted and remembered by God",
-   "A comparison that measures wrath against desert",
-   "Wrath timed against kindness without end"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a wife forsaken",
+   "Hosea and Gomer",
+   "a small moment",
+   "great mercies",
+   "everlasting kindness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -241,64 +315,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "9-10",
   "pericope_label": "The waters of Noah, and a covenant of peace that cannot be shaken",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Wesley and Henry take the Noahic covenant as the pattern of the unshakable covenant of grace and peace with the church."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin sets the firm promise against shifting feeling and notes two readings of the opening words."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Clarke note the reading as the days of Noah and link the covenant of peace to Numbers 25:12 and 2 Samuel 23:5."
    }
   ],
   "debates": [
-   "Whether the text reads as the waters or as the days of Noah",
-   "Whether the departing mountains are literal, comparative or figurative",
-   "Whether the oath sworn to Noah was strictly an oath or a covenant"
+   {
+    "question": "Does the Hebrew read \"for the waters\" or \"as the days\"?",
+    "positions": [
+     {
+      "view": "\"for the waters of Noah,\" the received text",
+      "held_by": [
+       "Adam Clarke",
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "\"as the days of Noah,\" best sustained by the versions",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "both readings kept and joined in one",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke prefers the reading as the waters where the ancient versions he lists mostly render days"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that Genesis speaks of a covenant, not an oath, and that this is no difficulty."
+   }
   ],
   "themes": [
-   "An oath as the ground of security",
-   "A promise measured against the most durable things in the world",
-   "Affliction as the furnace a glorified church passes through",
-   "Peace as a word that reaches as far as salvation"
+   "waters of Noah",
+   "covenant of peace",
+   "mountains may depart",
+   "kindness shall not depart",
+   "sworn mercy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -316,72 +414,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.68
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "11": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "11-12",
   "pericope_label": "Stones laid with fair colours, and gates of carbuncle",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Wesley and Henry say the church is made glorious by gifts and graces rather than by outward pomp."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads the precious stones as the gifts of the Holy Spirit in their diversity, with the latter glory of the temple in view."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Clarke link the stones to Tobit 13 and Revelation 21 and take the jewelled city as symbol."
    }
   ],
   "debates": [
-   "Whether the gems carry particular symbolic meanings or are general images of splendour",
-   "Which stone the word rendered agates denotes",
-   "Whether windows or pinnacles is the right rendering"
+   {
+    "question": "How are the stones to be read?",
+    "positions": [
+     {
+      "view": "as the gifts and graces of the Spirit in the church",
+      "held_by": [
+       "John Calvin",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "as the symbolism of the new Jerusalem, not literal",
+      "held_by": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke denies the precise symbolism that Ellicott builds on the parallel of the high priestly breastplate"
+   {
+    "voice": "John Gill",
+    "note": "Reads the stones as the saints and the foundations as the apostles, prophets and Christ."
+   }
   ],
   "themes": [
-   "God noticing the church when no one else comforts her",
-   "Splendour promised to what now lies in rubble",
-   "Treasure of this world used as pavement",
-   "Light let in as the image of teaching"
+   "tossed with tempests",
+   "stones set in colours",
+   "sapphire foundations",
+   "the new Jerusalem",
+   "gifts of the Spirit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -399,66 +507,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "13-14",
   "pericope_label": "All thy children taught of the LORD",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the teaching as both outward preaching and the inward Spirit, and ties it to the Lord choosing those who come."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "prevalence": "several",
+    "summary": "Wesley takes teaching as outward by the word and inward by the Spirit, with inward peace and the spirit of adoption."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Gill say the Lord teaches by the word, ministers and Spirit, and the peace is reconciliation with God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB take the disciples of Jehovah as fulfilled in John 6:45 and the righteousness as that of Messiah's reign."
    }
   ],
   "debates": [
-   "Whether taught of the Lord means taught directly or through appointed means",
-   "Whether the righteousness that establishes is imputed or practised",
-   "Whether the peace promised is inward, outward or both"
+   {
+    "question": "How are the children taught of the Lord?",
+    "positions": [
+     {
+      "view": "outwardly by the word and inwardly by the Spirit",
+      "held_by": [
+       "John Calvin",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "by ministers, the word and the Spirit",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott reads the clause as a title, disciples of Jehovah, where the others read it as a promise of instruction"
-  ],
+  "outliers": [],
   "themes": [
-   "A promise that excludes none of the children",
-   "Teaching that begins with self-knowledge",
-   "Character and glory strengthening one another",
-   "Freedom from fear grounded in what has been given rather than in circumstances"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "taught of the Lord",
+   "great peace",
+   "established in righteousness",
+   "far from oppression",
+   "John 6:45"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -475,64 +600,75 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.65
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "15-17",
   "pericope_label": "No weapon formed against thee shall prosper",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says the Lord permits attacks to try believers and restrains them, and the tongue is the most deadly weapon."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Wesley say attackers act without God's commission and cannot hurt the church without his leave."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Barnes read the smith and the waster as in the Lord's hand and the tongue as the controversies truth must win."
    }
   ],
   "debates": [
-   "Whether the gatherers fall before the city or come over to its side",
-   "Who the smith and the waster represent",
-   "Whether the passage speaks of the historical Jerusalem or of the church"
+   {
+    "question": "What is their righteousness \"of me\"?",
+    "positions": [
+     {
+      "view": "the reward or fruit of their righteousness, or their right and righteous administration",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "the righteousness received as God's gift",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke renders the clause shall come over to thy side against the received sense that the gatherer shall fall"
-  ],
+  "outliers": [],
   "themes": [
-   "Attack permitted but not commissioned",
-   "The maker of the weapon as the guarantee against it",
-   "Deliverance extended from war to accusation",
-   "A heritage received rather than achieved"
+   "no weapon formed",
+   "the smith and the waster",
+   "every tongue condemned",
+   "the heritage of the servants",
+   "righteousness from the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -550,8 +686,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }
