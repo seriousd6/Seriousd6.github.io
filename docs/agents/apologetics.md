@@ -34,7 +34,9 @@ many evangelicals), `free-will` differ (Lutherans added, Formula of Concord 2), 
 Athanasian Creed), `moral-law` short answer (unbelievers can know and do right, Romans 2:14; the line about the page cut),
 `war` differ (the Orthodox moved out of the just-war list: fighting in defense allowed, killing in war an evil needing
 repentance, Basil Letter 188 canon 13), `spiritual-gifts` differ (the Catholic view of charisms, Lumen Gentium 12, Catechism
-799-801). The articles baptism, gospel and war were corrected to match.
+799-801). The articles baptism, gospel and war were corrected to match. Later the same day: the `jesus-resurrection` differ
+(the Orthodox confess the Nicene Creed only; the Apostles' and Athanasian creeds are the West's), and the front door's
+test of heresy (the Nicene Creed and Chalcedon; the Athanasian Creed's filioque is not a test).
 
 ## What is next (when the owner says)
 
