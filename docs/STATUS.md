@@ -8,6 +8,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-23 (Step 8 second synthesis refresh: Daniel 1–8 live (batches 132–133, 74 passages), with the date-and-author
+> seat at Daniel 1:1. N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Proverbs 27–31 live (batch 131, 31 passages). Proverbs is complete.
 > N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Proverbs 8–14 and 21–26 live (batches 128, 130, 74 passages), with the

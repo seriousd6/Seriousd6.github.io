@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**131 of 277 batches live, 0 written and awaiting review, 3 assigned, 143 open; 4553 of 9486 keys live.**
+**133 of 277 batches live, 0 written and awaiting review, 3 assigned, 141 open; 4627 of 9486 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -153,11 +153,11 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 129 | proverbs 15 (5); proverbs 16 (5); proverbs 17 (6); proverbs 18 (6); proverbs 19 (8); proverbs 20 (9) | 39 | live | 838c569c6 |
 | 130 | proverbs 21 (5); proverbs 22 (7); proverbs 23 (6); proverbs 24 (8); proverbs 25 (6); proverbs 26 (5) | 37 | live | 50197fd53 |
 | 131 | proverbs 27 (6); proverbs 28 (5); proverbs 29 (4); proverbs 30 (10); proverbs 31 (6) | 31 | live | 30ddc484b |
-| 132 | daniel 1 (4); daniel 2 (10); daniel 3 (5); daniel 4 (9); daniel 5 (11) | 39 | assigned | B - Reader helper, 2026-12-23 |
-| 133 | daniel 6 (13); daniel 7 (10); daniel 8 (12) | 35 | assigned | B - Reader helper, 2026-12-23 |
+| 132 | daniel 1 (4); daniel 2 (10); daniel 3 (5); daniel 4 (9); daniel 5 (11) | 39 | live | this push |
+| 133 | daniel 6 (13); daniel 7 (10); daniel 8 (12) | 35 | live | this push |
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | assigned | B - Reader helper, 2026-12-23 |
-| 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | open |  |
-| 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | open |  |
+| 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | assigned | B - Reader helper, 2026-12-23 |
+| 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | assigned | B - Reader helper, 2026-12-23 |
 | 137 | jeremiah 9 (7); jeremiah 10 (12); jeremiah 11 (5); jeremiah 12 (5); jeremiah 13 (8) | 37 | open |  |
 | 138 | jeremiah 14 (9); jeremiah 15 (5); jeremiah 16 (6); jeremiah 17 (7); jeremiah 18 (4); jeremiah 19 (7) | 38 | open |  |
 | 139 | jeremiah 20 (9); jeremiah 21 (6); jeremiah 22 (7); jeremiah 23 (14); jeremiah 24 (3) | 39 | open |  |

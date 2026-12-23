@@ -1,13 +1,17 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Hippolytus of Rome"
   ],
   "range": "1-3",
   "pericope_label": "In the first year of Belshazzar king of Babylon Daniel had a dream... I saw in my vision by night, and, behold, the four winds of the heaven strove upon the great sea. And four great beasts came up from the sea",
@@ -15,55 +19,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill dates the vision; Calvin says Daniel now teaches the Church."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott read the beasts as the world-kingdoms of chapter 2 seen in their moral character, and the sea as the nations."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole note the date and Belshazzar's name; Scofield takes the sea as the unorganised mass of mankind."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the winds as strife of nations and the vision as for the church's correction."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus names the four beasts as Babylon, Persians, Greeks and Romans."
    }
   ],
   "debates": [
-   "Whether the great sea is the Mediterranean or the heathen world",
-   "What error in the returning exiles the vision was given to correct",
-   "Why empires are figured as beasts rather than as men"
+   {
+    "question": "What is the great sea?",
+    "sides": [
+     {
+      "position": "The Mediterranean",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Tregelles (as reported by JFB)"
+      ]
+     },
+     {
+      "position": "The ocean, standing for the nations in turmoil",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "JFB",
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott passes on Jerome’s note that these dreams carried no weight outside Israel",
-   "Calvin says kingdoms are beautiful in themselves and that the tyranny is the ruler’s own",
-   "Keil and Delitzsch cites winged figures found at Babylon as bearing on the book’s date"
+   {
+    "voice": "Hippolytus of Rome",
+    "note": "Gives the four beasts as Babylon, Persians, Greeks and Romans, with the ten horns and the little horn as the antichrist to come."
+   }
   ],
   "themes": [
-   "Seventy years counted out just as new storms are promised",
-   "Winds meeting from every quarter at once",
-   "A dream written down lest it pass away",
-   "Empires described as the greatest robberies"
+   "first year of Belshazzar",
+   "four beasts",
+   "the great sea",
+   "four winds",
+   "chapter 2 and 7"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -81,72 +100,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Hippolytus of Rome",
+   "Albert Barnes",
+   "C.I. Scofield",
+   "John Calvin"
   ],
   "range": "4-6",
   "pericope_label": "The first was like a lion, and had eagle’s wings... another beast, a second, like to a bear... another, like a leopard, which had upon the back of it four wings of a fowl",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes read lion, bear and leopard as Babylon, Medo-Persia and Greece, and argue the details of the wings, ribs and heads."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the three as Babylon, Medo-Persia and Macedon; Calvin doubts minute likenesses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield read the ribs as conquered lands and the heads as Alexander's successors."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the beasts and the four commanders."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads the lioness as Babylon, the bear as the Persians and the three ribs as three nations."
    }
   ],
   "debates": [
-   "What the raising of the bear on one side signifies",
-   "What the three ribs in its mouth stand for",
-   "Whether the plucked wings refer to the king or to the kingdom"
+   {
+    "question": "What does the bear with three ribs mean?",
+    "sides": [
+     {
+      "position": "Babylon, Lydia and Egypt conquered by the Medo-Persian empire",
+      "holders": [
+       "Keil and Delitzsch",
+       "Scofield",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Revolted subjects of Babylon",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The Median kingdom alone",
+      "holders": [
+       "Maurer and Lengerke (as reported by Barnes)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke derives the whole science of heraldry from these symbols and the Egyptian hieroglyphics",
-   "Ellicott refuses to fix the reference for want of historical detail",
-   "Calvin says Alexander would have been intoxicated by ambition had he never tasted wine"
+   {
+    "voice": "Albert Barnes",
+    "note": "Rejects the reading that makes the bear the Median kingdom alone, as having no proper application."
+   }
   ],
   "themes": [
-   "A winged lion still visible in ruined stonework",
-   "A world growing steadily worse from one empire to the next",
-   "A people hidden among mountains until one man named them",
-   "Conquest from one sea to another inside twelve years"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "lion with eagle's wings",
+   "bear and three ribs",
+   "leopard with four heads",
+   "Babylon, Medo-Persia, Greece",
+   "the heart of a man"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -163,69 +209,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
+   "Hippolytus of Rome",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "7-8",
   "pericope_label": "After this I saw in the night visions, and behold a fourth beast, dreadful and terrible... and it had ten horns. I considered the horns, and, behold, there came up among them another little horn",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the fourth beast as Rome and the horn as a man or an Antichrist to come."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill finds the horn in the papacy, a kingdom and not a person; Calvin reads Julius Caesar and the Caesars and keeps the vision to the first coming."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole inclines to the antichrist against the Turk; Scofield reads a future king of the revived Roman empire."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the horn for the Romish antichrist or the Turk, with Clarke naming the three horns."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus names the fourth beast Rome and the horn the antichrist to come."
    }
   ],
   "debates": [
-   "Whether the little horn is the papacy, the Turk, the Caesars, or a Syrian king",
-   "How far forward in history the vision is meant to reach",
-   "Why the fourth beast is given no animal name"
+   {
+    "question": "Who is the little horn of chapter 7?",
+    "sides": [
+     {
+      "position": "The papacy",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley (or the Turk)",
+       "Poole (inclines)"
+      ]
+     },
+     {
+      "position": "Julius Caesar and the Caesars, the vision ending at Christ's first coming",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A final Antichrist still to come",
+      "holders": [
+       "Hippolytus",
+       "Scofield",
+       "Tregelles (as reported by JFB)"
+      ]
+     },
+     {
+      "position": "Antiochus Epiphanes",
+      "holders": [
+       "Eichhorn and Ephraem (as reported by Barnes)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects both the papal and the Turkish readings and stops the vision at the first advent",
-   "Keil and Delitzsch asks why the eyes are specifically a man’s when the horn is already a man",
-   "Calvin says the Jews adopt their reading because they cannot otherwise find their Christ"
+   {
+    "voice": "John Calvin",
+    "note": "Alone holds that the horn is Julius Caesar and the Caesars and the vision ends at the first coming of Christ."
+   }
   ],
   "themes": [
-   "A monster no animal is fierce enough to picture",
-   "A conqueror content with fame beside masters who kept what they took",
-   "Ten horns counted off against ten toes",
-   "A horn with eyes that watches the others"
+   "fourth beast",
+   "iron teeth",
+   "ten horns",
+   "the little horn",
+   "Antichrist",
+   "Rome"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -242,76 +327,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Matthew Henry"
   ],
   "range": "9-10",
   "pericope_label": "I beheld till the thrones were cast down, and the Ancient of days did sit... A fiery stream issued and came forth from before him: thousand thousands ministered unto him... the judgment was set, and the books were opened",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Ellicott and Barnes read the seats as for assessors, the Ancient of days as the Judge in the majesty of age, and the books as God's record."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill gives the versions' renderings of the thrones; Calvin reads thrones set for the Judge and his angel counsellors."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole reads the thrones as the kingdoms destroyed and the Ancient of days as Christ; Henry draws the comfort of a judgment to come."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley takes the Ancient of days as Christ; Clarke finds the sanhedrin picture and God the Father in human form."
    }
   ],
   "debates": [
-   "Whether the thrones are cast down or set up",
-   "Who sits on the seats beside the judge",
-   "Whether the scene is the last judgment or the fall of the fourth kingdom"
+   {
+    "question": "Who is the Ancient of days?",
+    "sides": [
+     {
+      "position": "Christ, the eternal Judge",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The Father, since the Son does not judge in his own cause",
+      "holders": [
+       "JFB",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are the thrones cast down or set up?",
+    "sides": [
+     {
+      "position": "Cast down: the kingdoms' thrones overturned",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Set up for the Judge and his assessors",
+      "holders": [
+       "JFB",
+       "Calvin",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott rejects the derivation of the title from Babylonian mythology as inconceivable",
-   "Clarke notes this as the only place in scripture where the Father appears in human form",
-   "Calvin says God shows something terrible whenever he appears, to excite fear and not merely wonder"
-  ],
+  "outliers": [],
   "themes": [
-   "Seats set out in a semicircle for an assize",
-   "Armies that need no mustering",
-   "A river of fire that cannot be stopped",
-   "Books kept in an unfailing memory"
+   "thrones",
+   "Ancient of days",
+   "fiery stream",
+   "thousand thousands",
+   "books opened",
+   "the judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -329,71 +443,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "11": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
+   "John Gill"
   ],
   "range": "11-12",
   "pericope_label": "I beheld then because of the voice of the great words which the horn spake: I beheld even till the beast was slain, and his body destroyed, and given to the burning flame",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and JFB read the beast's slaying as the judgment on the blaspheming horn, the other three beasts losing dominion."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin refers the slaying to the end of the Roman empire; Gill says the three earlier monarchies lost dominion in succession."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the ruin of the antichrist."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads the antichrist's ruin; Clarke, with Newton, contrasts the body destroyed with the other beasts left to continue."
    }
   ],
   "debates": [
-   "Why the beast rather than the horn is the thing destroyed",
-   "When the fourth empire can be said to have been slain",
-   "Whether the clause about the other beasts follows in time or looks back"
+   {
+    "question": "What is the slaying of the beast?",
+    "sides": [
+     {
+      "position": "The ruin of the horn or antichrist at Christ's judgment",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The end of the Roman empire",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke reports that no kingdom succeeds this one, which is why its body is destroyed and not merely its rule",
-   "Calvin dates the end of the empire from the point when no Roman held it",
-   "Calvin explains the disorder by a Hebrew habit of returning to what was omitted"
-  ],
+  "outliers": [],
   "themes": [
-   "A judgment brought on by words rather than deeds",
-   "A title carried off while the city stayed enslaved",
-   "A swineherd made emperor by the soldiers",
-   "Trials long enough to weary those who endure them"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "great words of the horn",
+   "the beast slain",
+   "burning flame",
+   "the rest of the beasts",
+   "a season and a time"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -411,68 +535,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Hippolytus of Rome",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "13-14",
   "pericope_label": "I saw in the night visions, and, behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days... And there was given him dominion, and glory, and a kingdom",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB read the Son of man as the Messiah, against the reading of Israel, and as given the kingdom."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Christ and answers the Manichees and those who deny his deity; Gill cites Jewish tradition for the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the coming as the ascension and royal investiture; Scofield places the investiture before the tribulation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the ascension; Clarke applies the passage to Christ before the high priest."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads the dominion given by the Father to the Son as King and Judge of all, born the Word, made man, and overcoming death."
    }
   ],
   "debates": [
-   "Why the figure is only like a son of man",
-   "Whether the giving of the kingdom begins the reign or closes it",
-   "What the coming to the Ancient of days answers to"
+   {
+    "question": "When does the Son of man come to the Ancient of days?",
+    "sides": [
+     {
+      "position": "At his ascension, with the kingdom given in title then and visibly at his return",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "In a vision of the investiture in heaven before the tribulation and his return to judge",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott argues from the single word serve that the figure is spoken of as God",
-   "Calvin says the likeness is used because the flesh was not yet assumed, not because it was unreal",
-   "Calvin refuses to carry the giving of the kingdom forward to the end of all things"
-  ],
+  "outliers": [],
   "themes": [
-   "A second act following the destruction of the first",
-   "A word wrested by those who denied a real body",
-   "A distance closed by someone standing in our own nature",
-   "Worship named by a verb reserved for God"
+   "Son of man",
+   "clouds of heaven",
+   "Ancient of days",
+   "dominion given",
+   "everlasting kingdom",
+   "Messiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -490,79 +635,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "15": {
   "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Adam Clarke",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "15-18",
   "pericope_label": "I Daniel was grieved in my spirit in the midst of my body... These great beasts, which are four, are four kings, which shall arise out of the earth. But the saints of the most High shall take the kingdom",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and JFB read the beasts as four kingdoms and the saints as the people of God receiving the kingdom the Son of man receives."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads the saints as the elect of the three persons and expects a thousand-year reign; Calvin reads the beasts as taking the empire that belongs to the elect."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the saints as reigning with Christ; Scofield says church saints share in the rule."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke take the saints as Christ's disciples and the kingdom as the gospel dispensation."
    }
   ],
   "debates": [
-   "Whether kings or kingdoms are meant by the four",
-   "How a term of a few centuries can be called for ever and ever",
-   "Whose saints are meant in the promise"
+   {
+    "question": "Who are the saints of the Most High?",
+    "sides": [
+     {
+      "position": "The New Testament Israel of God, the congregation of the New Covenant, of Israel and all nations",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The elect of the three persons, reigning with Christ on earth a thousand years after the first resurrection",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Israel in the millennium, with church saints also sharing in the rule",
+      "holders": [
+       "Hofmann and the chiliasts (as reported by Keil and Delitzsch)",
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke builds an argument for the soul’s separate subsistence out of the word for sheath",
-   "Keil and Delitzsch reports a dating argument drawn from the tense of one verb",
-   "Calvin measures the everlasting by the impatience of those who wait"
+   {
+    "voice": "John Gill",
+    "note": "Reads &ldquo;the Most High ones&rdquo; of Father, Son and Spirit."
+   }
   ],
   "themes": [
-   "A body treated as the scabbard of a weapon",
-   "A prophet fainting from what he was shown, not from fear",
-   "Exile reckoned as equivalent to the tomb",
-   "Three months of trouble and men already arguing with God"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Daniel grieved",
+   "the angel's answer",
+   "four kings",
+   "saints of the Most High",
+   "the kingdom received"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -580,66 +741,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
+   "Albert Barnes",
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "Keil and Delitzsch"
   ],
   "range": "19-22",
   "pericope_label": "Then I would know the truth of the fourth beast... I beheld, and the same horn made war with the saints, and prevailed against them; until the Ancient of days came, and judgment was given to the saints of the most High",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the repeated description, the horn's war and the Ancient of days' coming, with JFB matching the four kingdoms to Balaam's Asshur and Chittim."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads the horn as the antichrist and the brass claws; Calvin reads the Caesars and notes the Antiochus reading."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the horn as the antichrist."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke notes the Antiochus reading makes the saints the Jewish people."
    }
   ],
   "debates": [
-   "Whether the horn that makes war is Antiochus, the Caesars, or the papacy",
-   "Whether the brazen claws belong to the original description",
-   "Whether judgment is given to the saints or executed for them"
+   {
+    "question": "Who is the little horn that makes war on the saints?",
+    "sides": [
+     {
+      "position": "The Caesars of Rome",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Antiochus Epiphanes, the saints being the Jewish people",
+      "holders": [
+       "Many (as reported by Calvin and Clarke)"
+      ]
+     },
+     {
+      "position": "The antichrist, persecuting until Christ's coming",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the Antiochus reading on the ground that Antiochus was not singular enough",
-   "Keil and Delitzsch refuses to let the saints be made the judges",
-   "Calvin reads the eyes and the mouth off against the manners of the early Caesars"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Match the four kingdoms to Balaam's Asshur (Babylon and Medo-Persia) and Chittim (Greece and Rome)."
+   }
   ],
   "themes": [
-   "A claw that appears only when the vision is retold",
-   "A few robbers on a desert spot ending as masters of a sea",
-   "Rulers sitting low in the seats of tribunes",
-   "God described as asleep until he acts"
+   "truth of the fourth beast",
+   "brazen claws",
+   "the little horn at war with the saints",
+   "until the Ancient of days came",
+   "judgment given to the saints"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -657,71 +842,97 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "23": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "23-25",
   "pericope_label": "The fourth beast shall be the fourth kingdom upon earth... And he shall speak great words against the most High, and shall wear out the saints of the most High, and think to change times and laws",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read the ten horns as contemporary kingdoms and the horn's marks as blasphemy, persecution and lawlessness; JFB argue for three and a half literal years, Keil and Delitzsch for a symbolic period."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill lists the ten kingdoms and counts the time as three and a half years; Calvin reads the ten as many kings and the horn's war as the Caesars' persecution."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole counts 1260 years and allows Antiochus only as a type."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the time as years, Clarke stressing that he draws no conclusions from the dates."
    }
   ],
   "debates": [
-   "Whether the ten kings are successive or contemporary",
-   "Whether the great words are doctrine or imperial edicts",
-   "How the time and times and dividing of time are to be counted"
+   {
+    "question": "How is the 'time, times and half a time' to be read?",
+    "sides": [
+     {
+      "position": "Three and a half literal years",
+      "holders": [
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "1260 years, a day for a year",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Three periods of Antichrist's reign, the last shortest and severest",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A symbolic period, half of seven times",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott says no account of the ten horns has proved satisfactory and counsels patience",
-   "Calvin calls Rome neither a republic nor a kingdom but a confused compound",
-   "Calvin denies that the great words mean teaching at all"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Trace the year-day theory to Walter Brute in the late fourteenth century and argue from Daniel 4 and Numbers 14 against it."
+   }
   ],
   "themes": [
-   "Wars celebrated by the people who fought them and by nobody else",
-   "A government that was never once settled",
-   "A triumvir left alive because he held a priesthood",
-   "Institutions the horn only thinks to change"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "fourth kingdom",
+   "ten horns",
+   "three kings subdued",
+   "words against the Most High",
+   "time, times and the dividing of time",
+   "changing times and laws"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -739,68 +950,116 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "26": {
   "voices": [
-   "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "26-28",
   "pericope_label": "But the judgment shall sit, and they shall take away his dominion... And the kingdom and dominion, and the greatness of the kingdom under the whole heaven, shall be given to the people of the saints of the most High",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Barnes read the judgment as the annihilation of the horn's dominion and the kingdom given to the saints under the Son of man; Keil and Delitzsch defend Rome as the fourth kingdom."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the judgment as the beast's fall; Calvin sees in verse 27 the Church's safety and Gill the kingdoms becoming Christ's."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the end of the matter as the vision and interpretation, and the troubled prophet as moved to prayer for the church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the end of the matter as the vision; Clarke takes the saints as the Church that no power can destroy."
    }
   ],
   "debates": [
-   "At what point the fourth beast can be said to have been slain",
-   "Whether the promise has been accomplished or waits for the last day",
-   "What the matter is that Daniel kept in his heart"
+   {
+    "question": "Who are 'the people of the saints of the Most High' in verse 27?",
+    "sides": [
+     {
+      "position": "The Church, whatever name it bears",
+      "holders": [
+       "Clarke",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The people of God under the Son of man",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Israel, the stock of the Church being Jewish",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When is the fourth beast slain?",
+    "sides": [
+     {
+      "position": "When foreigners took Rome",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "At Christ's coming, Armageddon, after gradual consuming",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "When the stone strikes the ten kingdoms",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says almost all Christian interpreters read this of the last advent and that all of them are wrong",
-   "Calvin dates the death of the empire from the day low-born foreigners governed it",
-   "Clarke applies the prophet’s trouble of mind to his own conjectures"
+   {
+    "voice": "Scofield",
+    "note": "Distinguishes the little horn of this chapter from that of chapter 8, which he takes as fulfilled in Antiochus Epiphanes."
+   }
   ],
   "themes": [
-   "A court described only by what it takes away",
-   "Noble senators replaced by the meanest of men as an insult",
-   "A curiosity that asks why God stopped where he did",
-   "A vision kept in the heart rather than published"
+   "the judgment sits",
+   "dominion taken away",
+   "kingdom given to the saints",
+   "an everlasting kingdom",
+   "end of the matter",
+   "the four world-kingdoms"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -818,8 +1077,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  }

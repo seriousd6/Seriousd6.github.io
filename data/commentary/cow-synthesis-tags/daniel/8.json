@@ -1,68 +1,103 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill"
   ],
   "range": "1-2",
   "pericope_label": "In the third year of the reign of king Belshazzar a vision appeared unto me, even unto me Daniel, after that which appeared unto me at the first",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes and Ellicott read the chapter as a new vision of the second and third kingdoms; Barnes finds Antiochus clear in the little horn."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the vision as preparing the faithful for Antiochus's persecution; Calvin treats Persia and Macedon first and then Antiochus."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the vision as a comment on the first, with the church of Jew and Gentile in view to the end."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke thinks the little horn applies more properly to the Roman power than to Antiochus."
    }
   ],
   "debates": [
-   "When the vision was given",
-   "Whom the little horn will turn out to be",
-   "Whether the prophet was bodily at Shushan"
+   {
+    "question": "Was Daniel at Shushan in body or only in vision?",
+    "sides": [
+     {
+      "position": "In vision only",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Poole",
+       "Ellicott",
+       "Clarke",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Actually there, on the king's service",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the little horn of the chapter?",
+    "sides": [
+     {
+      "position": "Antiochus Epiphanes",
+      "holders": [
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The Roman power in general",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke declines the identification of the little horn with Antiochus Epiphanes and applies it instead to the Roman power in general, where Calvin makes the whole vision a preparation for the tyranny of Antiochus",
-   "Clarke has the prophet living at Shushan and seeing the river only in vision, while Ellicott, Henry and Calvin all deny that he was bodily there, Calvin asking who could have persuaded a captive of Babylon to travel into enemy Persia"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the little horn as the Roman power in general rather than Antiochus."
+   }
   ],
   "themes": [
-   "A book that changes language when it changes subject",
-   "Four dates offered for one year",
-   "A vision given so that later changes will not astonish",
-   "A heavenly oracle that no bodily eye could see"
+   "third year of Belshazzar",
+   "Shushan and the Ulai",
+   "relation to chapter 7",
+   "Hebrew resumed",
+   "Antiochus",
+   "Porphyry"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,67 +115,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch",
    "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole"
   ],
   "range": "3-4",
   "pericope_label": "Then I lifted up mine eyes, and saw, and, behold, there stood before the river a ram which had two horns: and the two horns were high; but one was higher than the other",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Keil and Delitzsch read the ram as the Medo-Persian empire, the higher horn as Persia, and the three pushings as its main conquests."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the ram's conquests as those of Cyrus and his successors; Calvin asks no further why Persia is a ram."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lists the western, northern and southern conquests and the greatness of the king."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the pushing as the Persian conquests west, north and south."
    }
   ],
   "debates": [
-   "Why the empire is figured as a ram",
-   "Whether the beast is a king or a kingdom",
-   "Why the ram does not push eastward"
+   {
+    "question": "What do the two horns denote?",
+    "sides": [
+     {
+      "position": "The Median and Persian peoples, the higher being Persia",
+      "holders": [
+       "Barnes",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The dynasties of Cyrus and Darius Hystaspes",
+      "holders": [
+       "Theodoret"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why is no push to the east named?",
+    "sides": [
+     {
+      "position": "The ram stands in the east, or the Persians came from it",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The eastern conquests were secondary to the monarchy's development",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin knows no reason for the figure of a ram except comparison with the he-goat, and grounds both in the humble origin of the two kingdoms, where Clarke points instead to a ram with unequal horns carved among the ruins of Persepolis",
-   "Gill explains the absence of an eastward push by the ram standing in the east and facing west, while Ellicott explains it by conquests already made in that quarter"
+   {
+    "voice": "John Calvin",
+    "note": "Does not think the reason why Persian kings are called rams can be found, beyond setting them against Alexander."
+   }
   ],
   "themes": [
-   "A horn from a country nobody expected anything from",
-   "A shorter horn older than the taller one",
-   "A king said to have died in bed by one account and violently by many",
-   "A boast of binding the sea with fetters"
+   "the ram",
+   "two horns",
+   "the higher horn",
+   "conquests west, north, south",
+   "the river Ulai"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -158,71 +231,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "Keil and Delitzsch"
   ],
   "range": "5-7",
   "pericope_label": "And as I was considering, behold, an he goat came from the west on the face of the whole earth, and touched not the ground: and the goat had a notable horn between his eyes",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the goat as the Greek empire and the great horn as Alexander, whose swift conquests overthrew the Persian."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the goat as the Greek kingdom and Alexander and the victory over Darius as easy and swift."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole links the goat to the Aegean name and the leopard of chapter 7, and names the Persian kings he thinks the horns represent."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the goat as Alexander's Grecian empire and its swiftness."
    }
   ],
   "debates": [
-   "Why a goat stands for Macedonia",
-   "What coming on the face of the whole earth means",
-   "How many battles decided the Persian empire"
+   {
+    "question": "Does the he-goat stand for the king or the kingship?",
+    "sides": [
+     {
+      "position": "The kingdom of Greece, the horn its first king",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Alexander himself",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin takes the phrase about the whole earth of the terror inspired rather than of numbers, since Alexander crossed with only thirty thousand men, where Clarke and Wesley read it of the extent of the conquest",
-   "Calvin counts two decisive battles against Darius and treats the speed of the assault as approaching rashness rather than regal bravery, where Clarke names three fields and admires the fire and fury of the charge"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Take the horn of sight as a horn of considerable greatness and the goat as the kingship of Javan, not a single king."
+   }
   ],
   "themes": [
-   "A people named after the goats that guided their first king",
-   "A leopard given four wings for the same speed",
-   "An army worth nothing but empty pomp",
-   "A great horn broken at the height of its strength"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the he-goat",
+   "notable horn",
+   "touched not the ground",
+   "Granicus, Issus, Arbela",
+   "moved with choler",
+   "ram broken"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -239,67 +330,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
+   "Albert Barnes",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "John Calvin"
   ],
   "range": "8-9",
   "pericope_label": "Therefore the he goat waxed very great: and when he was strong, the great horn was broken; and for it came up four notable ones toward the four winds of heaven",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the little horn as Antiochus Epiphanes out of the Seleucid kingdom."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the horn as Antiochus and the vision as a warning of providential calamity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the horn as Antiochus, little for four reasons, and the great horn as broken by God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads the horn as Antiochus; Clarke follows Newton in taking the Roman government."
    }
   ],
   "debates": [
-   "Who the four horns are",
-   "Who the little horn is",
-   "How the phrase out of littleness should be construed"
+   {
+    "question": "Who is the little horn out of one of the four?",
+    "sides": [
+     {
+      "position": "Antiochus Epiphanes of Syria",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The Roman government",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the great horn's breaking mean Alexander's death?",
+    "sides": [
+     {
+      "position": "His death",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The extinction of his house",
+      "holders": [
+       "Hävernick"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke declines the identification of the little horn with Antiochus Epiphanes and follows a bishop who makes it the Roman government, where Gill, Wesley, Ellicott and Calvin all take it for Antiochus, Gill setting aside two other readings by name",
-   "The lists of the four successor kingdoms do not agree: Clarke names Seleucus, Lysimachus, Ptolemy and Cassander, Wesley substitutes Antipater and Antigonus, and Ellicott offers a division into Thrace, Macedonia, Syria and Egypt or else no division at all"
+   {
+    "voice": "Adam Clarke",
+    "note": "Follows Bishop Newton in taking the little horn as the Roman government, rising from small beginnings and conquering Egypt, Syria and Judea."
+   }
   ],
   "themes": [
-   "A conqueror broken at the very height of his strength",
-   "A dynasty extinguished within fifteen years",
-   "A king who called himself the son of a god",
-   "A horn described as coming out of littleness"
+   "great horn broken",
+   "four horns",
+   "little horn",
+   "Antiochus Epiphanes",
+   "south, east and pleasant land"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -317,68 +452,118 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Calvin",
+   "C.I. Scofield"
   ],
   "range": "10-11",
   "pericope_label": "And it waxed great, even to the host of heaven; and it cast down some of the host and of the stars to the ground, and stamped upon them",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch read the host as God's people and the prince of the host as God; Keil and Delitzsch deny the heavenly reading of verse 11."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the host as the elect people, the stars as their leaders, and the prince as God, Calvin rejecting the high-priest reading."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the host as the church militant and the sanctuary's casting down as the stopping of the service and the image of Jupiter."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the host as the church or the Jewish hierarchy, the sacrifice taken away by Antiochus or by the destruction of the temple."
    }
   ],
   "debates": [
-   "Who the host of heaven are",
-   "Who the prince of the host is",
-   "When the daily sacrifice was taken away"
+   {
+    "question": "Who is the 'prince of the host'?",
+    "sides": [
+     {
+      "position": "God himself",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Barnes",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The high priest Onias",
+      "holders": [
+       "Grotius"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the full reach of the taking away of the daily sacrifice?",
+    "sides": [
+     {
+      "position": "Antiochus's profaning of the temple",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Barnes",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A fuller accomplishment under the Romans and a future Antichrist",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The destruction of the city and temple",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch expressly reject the reading that makes the fallen stars the Levites, which is the reading Clarke adopts, and take them for the people of the saints",
-   "Gill canvasses the high priest Onias and Judas Maccabeus before preferring God himself, while Keil and Delitzsch and Calvin both refuse the priestly reading outright, Calvin calling it too forced"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Holds the actions of both little horns blend in these verses, Antiochus foreshadowing the final horn."
+   }
   ],
   "themes": [
-   "A horn tall enough to take hold of the stars",
-   "A church trodden underfoot and numbered among the stars",
-   "A God robbed of the one corner he had chosen",
-   "A tyrant skilful only in cunning and flattery"
+   "host of heaven",
+   "stars cast down",
+   "prince of the host",
+   "daily sacrifice",
+   "sanctuary cast down"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -395,71 +580,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "range": "12",
   "pericope_label": "And an host was given him against the daily sacrifice by reason of transgression, and it cast down the truth to the ground; and it practised, and prospered",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch read the host as Israel, or part of it, given up with the daily sacrifice for apostasy under Antiochus."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill lists several readings; Calvin reads the word as time and God's permission as the comfort of the pious."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives three readings of the transgression and takes the truth as the law Antiochus burnt."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads the transgression as that of priests and people; Clarke takes the host as power or the priesthood and sacrificial system."
    }
   ],
   "debates": [
-   "What was given to the little horn",
-   "Whether the word means a host or a time",
-   "Why the licence was permitted at all"
+   {
+    "question": "What is 'the host' given against the daily sacrifice?",
+    "sides": [
+     {
+      "position": "Israel, or part of it, given up with the sacrifice",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Strength or a set time given to him",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Power, or the priesthood and the sacrificial system",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose is the transgression?",
+    "sides": [
+     {
+      "position": "The priests and the people",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Israel hereafter restored in unbelief",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject by name the rendering that makes the word mean a time, which is the rendering Calvin embraces and which Gill reports him as inclining to, holding that the word means only military service and that the same word in the neighbouring verses plainly means host",
-   "Clarke refers the giving up of the sacrificial system to a much later ruin, when the measure of iniquity had been filled up, where Ellicott and Wesley keep it to the apostasy of Jews under the persecutions of Antiochus"
+   {
+    "voice": "John Calvin",
+    "note": "Takes the Hebrew word as time, in the sense of time given by God's permission."
+   }
   ],
   "themes": [
-   "Apostates handed over to the man they had joined",
-   "A tyranny measured out for a fixed term",
-   "A worship that may be interrupted but not abolished",
-   "A God who might be thought merely unable"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a host given up",
+   "daily sacrifice",
+   "by reason of transgression",
+   "truth cast down",
+   "practised and prospered"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -476,8 +701,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -485,58 +710,125 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "13-14",
   "pericope_label": "Then I heard one saint speaking, and another saint said unto that certain saint which spake, How long shall be the vision concerning the daily sacrifice",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch read the 2300 as days ending in the purification of the temple under Antiochus; Keil and Delitzsch argue for whole days and a round, typical number."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin take natural days; Calvin takes the answerer for the Son of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lists five ways of counting the days and reads the answerer as Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads the days as ending at the purification of the sanctuary; Clarke alone takes them as years."
    }
   ],
   "debates": [
-   "Who asks and who answers",
-   "Whether the two thousand three hundred are days or years",
-   "Whether the host trodden down is Israel or the Syrian army"
+   {
+    "question": "Are the 2300 evening-mornings days or years?",
+    "sides": [
+     {
+      "position": "Natural days, ending with the temple's purification",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Barnes",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Years, from Alexander's invasion",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are they 2300 whole days or 1150?",
+    "sides": [
+     {
+      "position": "2300 whole days",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "1150 days, counting the evening and morning sacrifices separately",
+      "holders": [
+       "Bleek",
+       "Ewald",
+       "Hitzig"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is Palmoni?",
+    "sides": [
+     {
+      "position": "Christ",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A certain angel, name unknown",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin insists the number means natural days of twenty-four hours and calls those who make them years or months wretchedly mistaken, where Clarke takes the prophetic day for a year and carries the reckoning past his own century",
-   "Ellicott observes that the period falls short of seven years by about two-thirds of a year, and takes this to mean that for the sake of the elect the days of chastisement were shortened"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the days as years from 334 B.C. to A.D. 1966."
+   }
   ],
   "themes": [
-   "Angels overheard in the middle of a conversation",
-   "A questioner too frightened to ask for himself",
-   "An answer given to the bystander rather than the asker",
-   "A term of chastisement deliberately cut short"
+   "one saint and another saint",
+   "Palmoni",
+   "2300 evenings and mornings",
+   "the sanctuary cleansed",
+   "how long the vision"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -554,76 +846,129 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Calvin",
+   "Charles Ellicott",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "15-17",
   "pericope_label": "And it came to pass, when I, even I Daniel, had seen the vision, and sought for the meaning, then, behold, there stood before me as the appearance of a man",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown read the figure as Gabriel and the time of the end as the horizon of the prophecy, with Antiochus as first fulfilment."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the voice over the Ulai as Christ and the vision as certain and weighty; Gill answers Porphyry."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the voice as Christ, who commands angels, and the vision as given in answer to seeking."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads the man as Gabriel and the voice as Christ; Clarke supposes the appearance to be the Messiah."
    }
   ],
   "debates": [
-   "Who the man-like appearance is",
-   "Why the prophet is addressed as son of man",
-   "What the time of the end means"
+   {
+    "question": "Who is the 'appearance of a man' and who is the voice?",
+    "sides": [
+     {
+      "position": "Gabriel appears; the voice over the river is Christ",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Gabriel appears; the voice is God or a divine being, invisible",
+      "holders": [
+       "Barnes",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The appearance is the Messiah",
+      "holders": [
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is 'the time of the end'?",
+    "sides": [
+     {
+      "position": "The horizon of the prophecy, first the time of Antiochus",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The final period of earthly history or the limit of the prophetic horizon",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The closing period in which the Messiah comes",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "God's appointed time, not Daniel's lifetime",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch deny that the address son of man is meant to humble the prophet, for which they say there was no occasion, and take it to assure him that despite his weakness he was worthy of high revelations, which is the opposite of the sense Wesley gives it",
-   "Clarke supposes the man-like appearance to be the Messiah and Ellicott takes it for Gabriel with the voice belonging to his commander, while Calvin and Henry both argue from the giving of orders to angels that the speaker can be Christ alone"
+   {
+    "voice": "Matthew Poole",
+    "note": "Names Michael as another possible identity of the appearing angel."
+   }
   ],
   "themes": [
-   "A heathen critic said to have found no other way out",
-   "A prophet who compared the vision with earlier ones and prayed",
-   "A man unable to bear the lustre of what stood before him",
-   "A name that means the strength of God taking orders"
+   "Daniel seeks the meaning",
+   "Gabriel",
+   "a man's voice over the Ulai",
+   "fell on my face",
+   "time of the end"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -640,67 +985,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Charles Ellicott",
    "John Wesley",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "18-19",
   "pericope_label": "Now as he was speaking with me, I was in a deep sleep on my face toward the ground: but he touched me, and set me upright",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch read the indignation as God's wrath on his people for their sins, with an appointed end; Keil and Delitzsch read the time of the end as the Messianic horizon, not the absolute end."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the angel's words as comfort and the end as a time fixed beforehand."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the words as teaching patient waiting on God's intention."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley reads Antiochus as raised up to execute God's wrath with an end set."
    }
   ],
   "debates": [
-   "What the end of the indignation is",
-   "Why the angel raised the prophet up",
-   "On what authority an interpreter is to be received"
+   {
+    "question": "What is 'the time of the end' in verses 17 and 19?",
+    "sides": [
+     {
+      "position": "The Messianic horizon, not the absolute end",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The end of the time of the prophecy",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Two ends, the Grecian empire's and the times of the Gentiles'",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin objects to carrying the word vision over into this verse from the preceding one, calling that reading harsh and far-fetched, though he grants that all agree as to the matter",
-   "Wesley names Antiochus as the instrument of the indignation where Ellicott keeps the wrath general and reads it as belonging to the end of the time of the prophecy"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads the time of the end as both the end of the Grecian empire and the final time of the Gentiles when the Beast arises."
+   }
   ],
   "themes": [
-   "A man face down on the ground and lifted by one touch",
-   "Fear set out as the true preparation for obedience",
-   "A messenger who takes his confidence from his office",
-   "An indignation given an appointed end"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "deep sleep",
+   "set upright",
+   "last end of the indignation",
+   "the appointed time",
+   "time of the end"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -717,66 +1086,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
+   "Albert Barnes",
    "John Gill",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "20-22",
   "pericope_label": "The ram which thou sawest having two horns are the kings of Media and Persia",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Keil and Delitzsch read the ram as the Medo-Persian monarchy and the goat as the Greek kingdom, the great horn being Alexander and the four horns the divided kingdoms."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the ram and goat as the two kingdoms and the great horn as Alexander; Calvin presses the number of the four."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the first king as first in Asia by his conquest of Persia."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads the four kingdoms as not of Alexander's power or family."
    }
   ],
   "debates": [
-   "Whether the four kingdoms shared the power of the first king",
-   "What the name Javan covers",
-   "How far the time of the end is bound up with the persecution"
+   {
+    "question": "What do the ram's two horns signify?",
+    "sides": [
+     {
+      "position": "The united Median and Persian kingdoms or the whole line of their kings",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Cyrus and Darius the Mede",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the goat's 'king of Greece' a king or a kingdom?",
+    "sides": [
+     {
+      "position": "The kingdom with its royalty, the horn being Alexander",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Alexander in the Persian conquest",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the rendering that makes the four horns arise from the nations rather than out of the one nation, since it changes the number and loses the point of the angel that the divided kingdoms sprang from a single origin",
-   "Keil and Delitzsch hold that the oppression under Antiochus and the return of the Messiah in glory to the final judgment are seen together in one prophetic perspective, a compression none of the other voices attempt here"
+   {
+    "voice": "John Calvin",
+    "note": "Rebukes translators who read 'from the nations' in verse 22 for ignorance of the Hebrew number."
+   }
   ],
   "themes": [
-   "Two kingdoms coalescing into a single ram",
-   "A conqueror dead in the flower of his age",
-   "Generals dividing what one man had won",
-   "A prophecy offered as proof of its own author"
+   "ram explained",
+   "he-goat explained",
+   "first king",
+   "four kingdoms",
+   "not in his power"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -793,8 +1201,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
@@ -802,61 +1210,122 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "23-25",
   "pericope_label": "And in the latter time of their kingdom, when the transgressors are come to the full, a king of fierce countenance, and understanding dark sentences, shall stand up",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch read the king as Antiochus, his power by craft or by a higher permission, and his end by God's act without hand."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads the king as Antiochus with the antitype antichrist; Calvin reads Antiochus alone and applies Antichrist only by analogy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the king as Antiochus, raised by Eumenes and Attalus under God's commission, dying of disease."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads the king as Antiochus; Clarke follows Newton in reading the Roman government."
    }
   ],
   "debates": [
-   "Who the king of fierce countenance is",
-   "Who the transgressors are",
-   "Whose power it is that he does not wield"
+   {
+    "question": "Is the king Antiochus, a later power, or both?",
+    "sides": [
+     {
+      "position": "Antiochus Epiphanes",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Wesley",
+       "Poole",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Antiochus as type of the antichrist",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The Roman government",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'not by his own power' mean?",
+    "sides": [
+     {
+      "position": "Craft and allies",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A power given by God for punishment",
+      "holders": [
+       "Barnes",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Audacity and cunning, or demonic power",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Satan's power in Antichrist",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone takes the king of fierce countenance for the Roman government rather than for Antiochus, on the ground that king is often taken for kingdom or empire, and reads the destruction wonderfully of the taking of Jerusalem",
-   "Calvin rejects the reading that makes the prince of princes the high priest, calling it too confined and spiritless, and insists that the king is said to raise himself against God himself"
+   {
+    "voice": "John Calvin",
+    "note": "Rejects applying the passage to Antichrist, either wholly or as a figure in Antiochus, though he allows application to the Church by analogy."
+   }
   ],
   "themes": [
-   "A monarchy already leaning on the power that would swallow it",
-   "A priesthood bought and outbid",
-   "A king who creeps on by clandestine acts",
-   "A power broken by no human hand"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "latter time of their kingdom",
+   "transgressors at the full",
+   "fierce countenance",
+   "not by his own power",
+   "Prince of princes",
+   "broken without hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -874,8 +1343,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -883,59 +1352,103 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "26-27",
   "pericope_label": "And the vision of the evening and the morning which was told is true: wherefore shut thou up the vision; for it shall be for many days",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Keil and Delitzsch read the vision as sure and the seal as preserving it for later times, not hiding it; Keil and Delitzsch deny that it is to be kept secret."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the 2300 days as natural days certain of fulfilment, Calvin treating the seal as Daniel's constancy against unbelief."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the seal as concealment from the Chaldeans and heathens and the sickness as compassion and humiliation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads the sickness as grief and the concealment as prudence; Clarke carries the passage to Rome and the 2300 years."
    }
   ],
   "debates": [
-   "Whether the evenings and mornings are days or years",
-   "Why a vision given for the people is to be shut up",
-   "What the sickness of the prophet shows"
+   {
+    "question": "Why is Daniel told to 'shut up the vision'?",
+    "sides": [
+     {
+      "position": "To keep it from the Chaldeans and heathens",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "To preserve it for remote times, not keep it secret",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "To hold to it against those who reject it",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Daniel at Shushan on the king's business or at Babylon?",
+    "sides": [
+     {
+      "position": "At Babylon, the vision only in spirit",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Sent to Shushan on the king's business",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reckons the two thousand three hundred evenings and mornings as that many years, against Gill and Calvin, who both insist on natural days and on a term of six years and almost a half",
-   "Keil and Delitzsch reject the rendering that would make the prophet say he understood the vision not, since on their reading of the command to shut it up the remark that no one understood it would then be superfluous"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads verses 25-26 of the Roman power standing against Christ and overcome, and 'many days' as at least 2300 years."
+   }
   ],
   "themes": [
-   "A term counted out day by day to its close",
-   "A treasure guarded by a man nobody believes",
-   "A body made sick by what the mind had seen",
-   "A prophet back at the palace desk within days"
+   "the vision is true",
+   "shut up the vision",
+   "many days",
+   "Daniel fainted and sick",
+   "the king's business",
+   "none understood it"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -952,8 +1465,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }

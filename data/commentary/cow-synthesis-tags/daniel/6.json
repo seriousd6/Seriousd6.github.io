@@ -1,68 +1,74 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom; And over these three presidents; of whom Daniel was first: that the princes might give accounts unto them, and the king should have no damage",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Barnes and Ellicott date and place the arrangement: Darius the Mede receives the kingdom at about sixty-two, satraps under the Persian system, and critics' objections answered."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill identifies Darius and the provinces; Calvin reads the three prefects as a guard against loss and sees God's care for his people in Daniel's place."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry draws the lesson that magistrates are ministers of God; Poole reckons the first, second and third rulers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke give the three presidents and the number of provinces."
    }
   ],
   "debates": [
-   "How many provinces the empire held",
-   "Whether the king was to be spared loss or trouble",
-   "Why a conqueror promoted a captive of the kingdom he had taken"
+   {
+    "question": "How were the hundred and twenty satraps and Darius the Mede placed in history?",
+    "sides": [
+     {
+      "position": "Darius the Mede received the kingdom from Cyrus; Cyrus had satraps before Darius Hystaspes",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Darius is the Darius of the end of chapter 5, the provinces later enlarged to 127",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin sets aside the received rendering of the purpose clause on lexical grounds, taking it of loss suffered rather than trouble avoided",
-   "Keil and Delitzsch alone raise the modern objection that the arrangement described here cannot be reconciled with the number of satraps reported by Xenophon"
-  ],
+  "outliers": [],
   "themes": [
-   "A conquered kingdom divided into districts overnight",
-   "Accounts passing upward through too many hands",
-   "An old captive clothed in royal apparel",
-   "A crown that gains nothing but more country to watch"
+   "Darius the Mede",
+   "hundred and twenty princes",
+   "three presidents",
+   "Daniel first",
+   "magistrates"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,17 +86,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Calvin",
+   "John Wesley",
    "Charles Ellicott"
   ],
   "range": "3-5",
@@ -99,46 +108,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads the excellent spirit as civil wisdom and integrity; Calvin sees a trial laid on the whole people and Daniel's integrity as the best protection."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB and Ellicott give the Greek and Latin words for the excellent spirit, the reason for Daniel's promotion and the plan to set his duties at odds."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives three causes of the king's favour and likens the plot to others in Scripture."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke read the charge as treason or a trap over his religion."
    }
   ],
   "debates": [
-   "What being preferred above the rest amounts to",
-   "Where the enmity of the officers came from",
-   "Why the accusers had to leave the administration and turn to religion"
+   {
+    "question": "What is the excellent spirit in Daniel?",
+    "sides": [
+     {
+      "position": "Wisdom and integrity for office, which a heathen king could judge",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "A noble spirit that the king saw, joined with his prophecy of Babylon's fall",
+      "holders": [
+       "Poole",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin leaves the narrative to complain of the kings of his own day, who despise the gifts of God in able men and keep the ignorant about them",
-   "Ellicott states the conspiracy as a deliberate engineering of a clash between civil and religious duty, where the others speak only of envy and pretext"
+   {
+    "voice": "Albert Barnes",
+    "note": "Alone sets the Vulgate (spirit of God more abundantly) and the Greek beside the Aramaic word."
+   }
   ],
   "themes": [
-   "Accounts examined too closely for comfort",
-   "A man watched by those who cannot fault him",
-   "Innocence held up like a shield",
-   "A crime that has to be manufactured out of prayer"
+   "excellent spirit",
+   "envy",
+   "integrity",
+   "law of his God",
+   "occasion against Daniel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -156,19 +181,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Calvin"
   ],
   "range": "6-7",
   "pericope_label": "Then these presidents and princes assembled together to the king, and said thus unto him, King Darius, live for ever. All the presidents of the kingdom, the governors, and the princes, the counsellors, and the captains, have consulted together to establish a royal statute, and to make a firm decree",
@@ -176,53 +202,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill counts the officers who could really have come; Calvin reads the plot as aimed at Daniel's worship and the king as testing his new subjects."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Barnes explain the king's assent from Persian and Babylonian ideas of the king as the god's representative."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Henry says the unanimity was false and the law not truly the king's."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads the decree as flattery that made the king a god for thirty days."
    }
   ],
   "debates": [
-   "Whether the decree had the consent it claimed",
-   "What the thirty days were meant to accomplish",
-   "Why the king put his name to it"
+   {
+    "question": "Why did Darius agree to a law forbidding prayer to any god or man?",
+    "sides": [
+     {
+      "position": "The Persian or Babylonian king was held to represent the god, so it flattered him and tested the new subjects",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The nobles deceived him with a pretext of honour, while their real aim was Daniel",
+      "holders": [
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch argue from the construction that the officers named are all four classes of prefects, not the three presidents, against the reading everyone else assumes",
-   "Calvin canvasses two explanations of the motive of Darius and rejects both as insufficient before offering a third"
-  ],
+  "outliers": [],
   "themes": [
-   "A deputation that arrives shouting",
-   "A vote reported as unanimous by two men",
-   "A month in which no one may ask anything of heaven",
-   "A throne set up in the place of the gods"
+   "the decree",
+   "thirty days",
+   "the king as god",
+   "unanimity claimed",
+   "plot against Daniel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -240,65 +272,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole"
   ],
   "range": "8-9",
   "pericope_label": "Now, O king, establish the decree, and sign the writing, that it be not changed, according to the law of the Medes and Persians, which altereth not. Wherefore king Darius signed the writing and the decree",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Clarke and Ellicott explain the unalterable law from the Persian doctrine of the king, and read it as a legal form, not a rule against repeal."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill notes the Medes named before the Persians; Calvin reads Darius as flattered by an edict he thought useful to himself."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole gives three motives for Darius and calls the decree an act of uniformity against God."
    }
   ],
   "debates": [
-   "How far the law of the Medes and Persians was really unalterable",
-   "What the king thought he was gaining by signing",
-   "Whether the decree was a rational law at all"
+   {
+    "question": "What is the law of the Medes and Persians that cannot be changed?",
+    "sides": [
+     {
+      "position": "A custom grounded in the king's supposed infallibility as the god's representative",
+      "holders": [
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "A legal form: once enacted and registered with the proper forms, the king could not change it at will",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke rejects the common understanding of the unchangeable law, holding that no legislators could be so foolish and that only the due form of enactment is in view",
-   "Keil and Delitzsch answer a modern charge that the prohibition was a senseless law, arguing that it touched only religious petition and followed from the standing of the king"
-  ],
+  "outliers": [],
   "themes": [
-   "A document carried in already written",
-   "A signature that cannot be taken back",
-   "A throne that gains a month of divinity",
-   "Laws changed at will until justice gives way to licence"
+   "law of the Medes and Persians",
+   "the king's signature",
+   "unchangeable decree",
+   "affectation of deity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -316,70 +354,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.58
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin"
   ],
   "range": "10",
   "pericope_label": "Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber toward Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God, as he did aforetime",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the open windows, the upper chamber and the three hours as his ordinary custom, without ostentation."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill gives the Jewish customs and the temple as a type of Christ; Calvin joins faith with its open profession."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives the Gentile east, the three hours and five reasons Daniel acted rightly."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads Jerusalem as the temple, a type of Christ, and says Daniel did no more than was his wont."
    }
   ],
   "debates": [
-   "Whether the open window was necessary or reckless",
-   "Why prayer was made toward one city",
-   "Whether Daniel might have resisted the decree by other means"
+   {
+    "question": "Was Daniel's open praying ostentation or rashness?",
+    "sides": [
+     {
+      "position": "Neither: it was his ordinary custom, and to abandon it would have denied his faith",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Some think he ran risk without need, since only outward profession was forbidden; Calvin answers that faith and its profession must not be separated",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott has the prophet removing the lattices to see further toward Jerusalem, and reckons him close upon ninety years old at this point",
-   "Calvin turns the verse against those who would keep faith inwardly and drop its outward profession when the profession becomes dangerous"
-  ],
+  "outliers": [],
   "themes": [
-   "A decree learned of too late to stop",
-   "A window that is not shut",
-   "A face turned toward a ruined temple",
-   "Watchers posted where the praying can be seen"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "toward Jerusalem",
+   "three times a day",
+   "kneeling",
+   "open windows",
+   "the temple as a type of Christ",
+   "confession of faith"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -397,71 +448,59 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "11": {
   "voices": [
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Adam Clarke"
   ],
   "range": "11-12",
   "pericope_label": "Then these men assembled, and found Daniel praying and making supplication before his God. Then they came near, and spake before the king concerning the king’s decree; Hast thou not signed a decree, that every man that shall ask a petition of any God or man within thirty days, save of thee, O king, shall be cast into the den of lions",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Barnes read the nobles' haste as a plan to catch Daniel in the act and press the king at once."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the nobles' craft in naming the decree before Daniel; Calvin holds up Daniel as one who risked death for the open worship of God."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read Daniel's openness and the nobles' pretence at his hour of prayer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke asks what the den of lions was."
    }
   ],
-  "debates": [
-   "Whether the trap could have been avoided",
-   "Why the accusers kept the name of Daniel back",
-   "What kind of place the den of lions was"
-  ],
-  "outliers": [
-   "Clarke asks what the den actually was and compares it to a royal menagerie kept for public amusement before deciding it was a place of execution",
-   "Keil and Delitzsch answer objections raised against the credibility of the account, that the watching is never described and that Daniel took no precaution"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A visit timed for the hour of prayer",
-   "A servant girl questioned at the door",
-   "A name kept out of the accusation on purpose",
-   "A king bound by his own signature"
+   "found praying",
+   "the nobles' haste",
+   "the decree recalled",
+   "not breaking a wicked promise",
+   "the den of lions"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -479,8 +518,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -488,58 +527,67 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "13-15",
   "pericope_label": "Then answered they and said before the king, That Daniel, which is of the children of the captivity of Judah, regardeth not thee, O king, nor the decree that thou hast signed, but maketh his petition three times a day. Then the king, when he heard these words, was sore displeased with himself",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and JFB read the nobles' wording as a calculated aggravation of Daniel's guilt, and the king as torn between law and affection."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the charge as ordered to follow the decree's confirmation, and the king as displeased with himself."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole answers the charge: Daniel's crime was to obey God rather than men."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke judge the decree a foolish one and the king rightly displeased with himself."
    }
   ],
   "debates": [
-   "Why the accusers named Daniel as a captive rather than an officer",
-   "Whether the king was displeased with himself or with Daniel",
-   "What the second assembling was meant to secure"
+   {
+    "question": "With whom was the king displeased?",
+    "sides": [
+     {
+      "position": "With himself, for signing the decree",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "JFB",
+       "Barnes",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin sets Darius beside Pilate, a ruler who wished to release an innocent man and was mastered by the fear of what a faction would say",
-   "Clarke reconstructs the missing hours, with the king canvassing his lords one by one in private while the accusers gathered their own support"
-  ],
+  "outliers": [],
   "themes": [
-   "A title chosen to make loyalty look like treason",
-   "A king going from one adviser to another as the sun goes down",
-   "Shame outweighing conscience",
-   "A crowd returning louder than it left"
+   "that Daniel",
+   "children of the captivity",
+   "obey God rather than men",
+   "displeased with himself",
+   "the unalterable law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -557,8 +605,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -566,9 +614,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes"
   ],
   "range": "16-17",
   "pericope_label": "Then the king commanded, and they brought Daniel, and cast him into the den of lions. Now the king spake and said unto Daniel, Thy God whom thou servest continually, he will deliver thee. And a stone was brought, and laid upon the mouth of the den; and the king sealed it with his own signet, and with the signet of his lords",
@@ -576,49 +626,42 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the king as slave to his flatterers and the sealing as God's counsel; Gill rejects the Jewish legend of the stone."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Barnes explain the stone, the seals and the Babylonian punishment, and read the stone as a type of Christ's entombment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the sealing as taking away the king's power to rescue, so that God's providence stands out."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke sees in the king's last words an affecting confession and in the stone a Providence like that of Christ's tomb."
    }
   ],
-  "debates": [
-   "What the stone and the seals were for",
-   "Whether the parting word was a wish or a confidence",
-   "What kind of place the den was"
-  ],
+  "debates": [],
   "outliers": [
-   "Calvin turns the sealing into a providence, arranged so that unbroken seals would prove the deliverance no trick of men",
-   "Gill reports and dismisses as fabulous an old account that there were no stones in Babylon and that angels fetched this one from the land of Israel"
+   {
+    "voice": "John Gill",
+    "note": "Rejects Jarchi's story that angels brought the stone from the land of Israel as fabulous."
+   }
   ],
   "themes": [
-   "A king delivering up his own favourite",
-   "Seals set by men who trust nobody, least of all their king",
-   "A vaulted chamber whose shape nobody knows",
-   "A stone that shuts the rescuers out as well as in"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "into the den",
+   "the king's weakness",
+   "thy God will deliver thee",
+   "stone and seals",
+   "type of Christ's tomb"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -636,73 +679,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes"
   ],
   "range": "18-19",
   "pericope_label": "Then the king went to his palace, and passed the night fasting: neither were instruments of musick brought before him: and his sleep went from him. Then the king arose very early in the morning, and went in haste unto the den of lions",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry reads the king's sleepless night as the fruit of a wounded conscience; Poole calls it a tardy repentance that never changes heart and life."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the fast and the early rising as love for Daniel; Calvin sets Darius between the wicked and the righteous."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB and Ellicott discuss the doubtful Aramaic word for the music or concubines; Barnes finds the account natural."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reckons the king's age as at least sixty-two and sees his concern."
    }
   ],
   "debates": [
-   "What was withheld from the king that night",
-   "Whether his grief amounted to repentance",
-   "What brought him to the den in person"
+   {
+    "question": "What was it that was kept from the king that night?",
+    "sides": [
+     {
+      "position": "Musical instruments",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Concubines, on Gesenius's rendering, matching Xenophon's picture of the king",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch abandon the rendering instruments of music for concubines, arguing the word from a cognate in another tongue",
-   "Gill reads the earnestness out of the writing itself, from a doubled word and a letter written larger than usual"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone give Gesenius's rendering concubines and tie it to Xenophon's portrait of Darius."
+   }
   ],
   "themes": [
-   "A palace with the music forbidden",
-   "An old man who cannot sleep for what he signed",
-   "Grief that stops short of undoing the wrong",
-   "A king running his own errand at first light"
+   "the king's sleepless night",
+   "tardy repentance",
+   "instruments of musick",
+   "early morning at the den"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -720,18 +773,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "20": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Adam Clarke"
   ],
   "range": "20-21",
   "pericope_label": "And when he came to the den, he cried with a lamentable voice unto Daniel: and the king spake and said to Daniel, O Daniel, servant of the living God, is thy God, whom thou servest continually, able to deliver thee from the lions? Then said Daniel unto the king, O king, live for ever",
@@ -739,46 +795,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin argues that the living God excludes all idols; Gill reads the king's words as plain proof and Daniel's reply as forgiveness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes and Ellicott read the king's question as doubt and hope and Daniel's reply as pure concern for God's glory."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says God is a better Master to his servants than the king."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley turns the king's doubt into the believer's assurance; Clarke reads the king as convinced."
    }
   ],
   "debates": [
-   "Whether the question shows faith or doubt",
-   "Whether Darius was converted by any of this",
-   "Why Daniel made no complaint of the king"
+   {
+    "question": "How strong was the king's faith?",
+    "sides": [
+     {
+      "position": "Weak: a vague hope, now fading",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A true confession of the living God, though coarsely served",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott tracks the faith of the king across the chapter as a rising and falling thing, weaker here than when he passed sentence and stronger later than that of an earlier king",
-   "Calvin denies that the confession proves any conversion, holding that the king only added the God of Israel to the idols he already kept"
-  ],
+  "outliers": [],
   "themes": [
-   "A cry more like howling than speech",
-   "A pagan mouth using a name it does not own",
-   "A question that doubts what cannot be doubted",
-   "An injured man who says only, live for ever"
+   "the living God",
+   "servant of the living God",
+   "able to deliver",
+   "O king, live for ever",
+   "Daniel's gentleness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -796,19 +864,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.66
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "22": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "Albert Barnes",
+   "Matthew Poole"
   ],
   "range": "22-23",
   "pericope_label": "My God hath sent his angel, and hath shut the lions’ mouths, that they have not hurt me: forasmuch as before him innocency was found in me; and also before thee, O king, have I done no hurt. Then was the king exceeding glad for him, and commanded that they should take Daniel up out of the den",
@@ -816,50 +887,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin makes the angel the agent and God the author; Gill allows a ministering spirit or the Angel of the covenant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Barnes read the angel as God's instrument and the innocency as relative to this cause."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads innocency as innocence of the cause and not meritorious righteousness; Scofield sends to his note at Hebrews 1:4."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the angel of the furnace and see angels ministering to the heirs of salvation."
    }
   ],
   "debates": [
-   "Which angel was sent",
-   "What the claim of innocence before the king amounts to",
-   "What it means that he believed in his God"
+   {
+    "question": "Who was the angel who shut the lions' mouths?",
+    "sides": [
+     {
+      "position": "A ministering spirit, God's agent and not the author",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The Angel of the covenant, the Messiah in human form, or the angel of the furnace",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does Daniel's innocency earn the deliverance by merit?",
+    "sides": [
+     {
+      "position": "No: it is innocence of the cause, and relative",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin turns aside to the men who fight for good causes and fail, tracing their ruin to self-confidence and ambition, and quoting the saying of Brutus that virtue is a frivolous thing",
-   "Clarke answers the question of why no hurt was found with a catalogue of everything faith is said to accomplish"
-  ],
+  "outliers": [],
   "themes": [
-   "A den turned into a lodging by one presence",
-   "Beasts held on an invisible leash",
-   "An offence against a law that was no offence against the king",
-   "Not a scratch found on a body left among lions"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "his angel",
+   "the lions' mouths shut",
+   "innocency",
+   "because he believed",
+   "faith of Hebrews 11:33"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -877,19 +971,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "24": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "24-25",
   "pericope_label": "And the king commanded, and they brought those men which had accused Daniel, and they cast them into the den of lions, them, their children, and their wives; and the lions had the mastery of them. Then king Darius wrote unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you",
@@ -897,53 +994,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the accusers' fate as proof that the lions were not sated; Gill reads it as retaliation, with the chief accusers cast in."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB and Barnes read the punishment against Persian custom and the Law of Moses, and see the king bound by the law."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read retaliation and the decree as the gospel, with Poole noting Eastern custom; Scofield sends to his note at Daniel 4:1."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke condemns the cruelty to women and children; Wesley notes all the earth means the empire."
    }
   ],
   "debates": [
-   "Whether the punishment of the families was just",
-   "Whether the edict shows any real change in the king",
-   "How far the address to all the earth reaches"
+   {
+    "question": "Was Darius's punishment of the wives and children just?",
+    "sides": [
+     {
+      "position": "No: savage cruelty to those who had no part in the crime, against the Law of Moses",
+      "holders": [
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "It followed Eastern custom and precedents such as Korah, Achan and Haman",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke accepts the justice of the sentence on the accusers and calls the killing of their wives and children savage cruelty",
-   "Calvin argues from the speed of the lions, which devoured a whole crowd as it fell, that their restraint the night before can have been nothing natural"
-  ],
+  "outliers": [],
   "themes": [
-   "Beasts that do not wait for their prey to land",
-   "An edict that goes further than the last and still not far enough",
-   "A god given the highest place among gods",
-   "Every dominion of one kingdom mistaken for the world"
+   "accusers cast to the lions",
+   "retaliation",
+   "wives and children",
+   "the king's decree",
+   "peace be multiplied"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -961,68 +1061,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "26": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Albert Barnes"
   ],
   "range": "26-28",
   "pericope_label": "I make a decree, That in every dominion of my kingdom men tremble and fear before the God of Daniel: for he is the living God, and stedfast for ever, and his kingdom that which shall not be destroyed. He delivereth and rescueth, and he worketh signs and wonders in heaven and in earth. So this Daniel prospered in the reign of Darius, and in the reign of Cyrus the Persian",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say the edict neither converts Darius nor shows intolerance; Ellicott reads the Scriptural language as Daniel's share; JFB read the decree as stronger than chapter 3."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the king did not go beyond a particular impulse and would not make God the only God; Gill reads the decree as a call to fear God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole asks how far Darius was a convert and says if in earnest he would have forsaken idolatry."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke lists the characters of God in the decree and the kings Daniel served."
    }
   ],
   "debates": [
-   "Whether the decree amounts to a confession of the true God",
-   "What the end of his dominion means",
-   "What the closing notice settles about the two reigns"
+   {
+    "question": "Was Darius converted by the deliverance?",
+    "sides": [
+     {
+      "position": "No: he honoured Daniel's God but not as the only God, without prejudice to his own gods",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is meant by the decree's 'end'?",
+    "sides": [
+     {
+      "position": "The end of all heathen kingdoms, in other words the Messiah's kingdom",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The end of all things, to eternity, with no thought of the Messianic kingdom",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott attributes the Scriptural cast of the decree to Daniel having had a hand in drafting it, and takes the end named in it for the close of all heathen kingdoms",
-   "Calvin allows that the king reasons correctly from the one deliverance and still denies him the substance of the confession, since he knows nothing of why God delivers his own"
-  ],
+  "outliers": [],
   "themes": [
-   "A decree that reverses one signed a month earlier",
-   "A list of divine titles in a pagan hand",
-   "A courtier who outlived five masters",
-   "A prophet obscure under one crown and honoured under the next"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the decree of Darius",
+   "the living God",
+   "kingdom not destroyed",
+   "signs and wonders",
+   "Daniel prospered under Cyrus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1040,8 +1162,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  }

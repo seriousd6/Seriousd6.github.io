@@ -1,13 +1,17 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "1-2",
   "pericope_label": "Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand",
@@ -15,132 +19,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the feast as courting judgment and Belshazzar as the grandson, with kings between."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes and Keil and Delitzsch weigh the inscriptions and the historians on his identity."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry, Poole and Scofield read the feast as defiance and Belshazzar as grandson or viceroy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the grandson and the eastern magnificence."
    }
   ],
   "debates": [
-   "When the feast fell",
-   "Why the vessels were sent for",
-   "Where the chapter belongs"
+   {
+    "question": "Who was Belshazzar?",
+    "sides": [
+     {
+      "position": "The grandson of Nebuchadnezzar, \"son\" meaning descendant",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Barnes",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The son of Nabonidus, joint king or viceroy",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Evil-merodach, Nebuchadnezzar's son",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke holds that this chapter stands out of its place and should come in after the seventh and eighth",
-   "Keil and Delitzsch reject an interpreter who supposed the vessels were fetched to court the favour of the God of the Jews during the siege, since that does not harmonise with the celebration of so riotous a festival"
-  ],
+  "outliers": [],
   "themes": [
-   "A feast proclaimed where a fast was called for",
-   "Holy vessels fetched to carry ordinary wine",
-   "A besieging army counting on the wine",
-   "A house whose posts are pulled out by its owner"
+   "Belshazzar's feast",
+   "a thousand of his lords",
+   "who was Belshazzar",
+   "father and son",
+   "the siege of Babylon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
-   }
-  }
- },
- "3": {
-  "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "range": "3-4",
-  "pericope_label": "Then they brought the golden vessels that were taken out of the temple of the house of God which was at Jerusalem; and the king, and his princes, his wives, and his concubines, drank in them",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   "Whether only the golden vessels were brought",
-   "What the praising of the gods amounted to",
-   "What part the wine played",
-   "Whether the heathen really located deity in the material"
-  ],
-  "outliers": [
-   "Keil and Delitzsch go beyond an interpreter who said the act placed the God of Israel on a perfect level with the heathen gods, holding that it raised those gods above him, as Daniel afterwards charges the king",
-   "Calvin refuses to lay the praise of the false gods at the door of drunkenness, and makes the wine only a stimulus to an impiety already seated in the heart",
-   "Calvin answers the idolater's own plea, that images were images only, by arguing that the power and majesty of the thing worshipped was supposed shut up inside the substance, and points to the Papacy of his own day as proof how men cling to gross superstition rather than surrender one",
-   "Calvin reads the speed of the servants as evidence of how readily a tyrant is obeyed in his worst actions, there being no delay between the command and the plate's arrival from the treasury"
-  ],
-  "themes": [
-   "Vessels carried from one temple into another",
-   "A song of thanks sung over stolen cups",
-   "Gods named by the stuff they are made of",
-   "An impiety that needed only a stimulus",
-   "A tyrant's servants quick to fetch what he asks"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -159,18 +99,90 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.51
+    "expansion": 0.03
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "range": "3-4",
+  "pericope_label": "Then they brought the golden vessels that were taken out of the temple of the house of God which was at Jerusalem; and the king, and his princes, his wives, and his concubines, drank in them",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the vessels profaned in contempt, and Calvin takes up images."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes and Keil and Delitzsch read the profanation as a defiance of Israel's God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read an insult to the God of heaven and glory given to images."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads an insult to the great God."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "golden vessels of the temple",
+   "drinking from holy vessels",
+   "praising the gods of gold and silver",
+   "profanation",
+   "images"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  },
  "5": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "5-6",
   "pericope_label": "In the same hour came forth fingers of a man’s hand, and wrote over against the candlestick upon the plaister of the wall of the king’s palace",
@@ -178,51 +190,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the hand as God's own sign, Gill allowing an angel as means."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB and Ellicott read a part of the hand and a writing visible to all."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the hand as from God and the fear of a guilty conscience."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the likeness of a hand and the king's terror."
    }
   ],
   "debates": [
-   "Whose hand it was",
-   "Who saw what",
-   "Whether the terror did any good"
+   {
+    "question": "Who wrote?",
+    "sides": [
+     {
+      "position": "God himself, the hand a sign",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill (an angel perhaps the means)"
+      ]
+     },
+     {
+      "position": "The angel Gabriel directing the fingers",
+      "holders": [
+       "Saadiah (as reported by Gill)",
+       "Rabbi Solomon (as reported by Poole and Henry)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott observes that only a portion of the hand was seen by the king, that we are not told whether the guests saw it, and that in other scriptural manifestations a part has been witnessed by many while the whole was seen by one or a few",
-   "Calvin makes the previously bare wall part of the evidence, since a hand standing there from the first might have been suspected of artifice"
-  ],
+  "outliers": [],
   "themes": [
-   "Fingers gathered about a pen",
-   "A wall that was bare a moment before",
-   "A banquet that outlasted the daylight",
-   "Knees that would not hold a king up"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "fingers of a man's hand",
+   "over against the candlestick",
+   "his knees smote one against another",
+   "the king's countenance was changed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -239,18 +258,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Albert Barnes"
   ],
   "range": "7-9",
   "pericope_label": "The king cried aloud to bring in the astrologers, the Chaldeans, and the soothsayers. And the king spake, and said to the wise men of Babylon, Whosoever shall read this writing, and shew me the interpretation thereof, shall be clothed with scarlet",
@@ -258,46 +280,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the king's cry and the folly of consulting the magicians."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes and Keil and Delitzsch read the three classes, the third ruler and the Persian rewards."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the old trade and the last refuge."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads the pure Hebrew character."
    }
   ],
   "debates": [
-   "Why Daniel was not called at first",
-   "Why the wise men could not read it",
-   "What the third place was"
+   {
+    "question": "Why could the wise men not read the writing?",
+    "sides": [
+     {
+      "position": "The character was old Hebrew or Samaritan letters, unfamiliar to them",
+      "holders": [
+       "JFB",
+       "Clarke",
+       "Barnes",
+       "Poole (rabbis)"
+      ]
+     },
+     {
+      "position": "God hid it from them, as from the blind",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch call altogether untenable the supposition that the king summoned only three classes on purpose to avoid Daniel, out of a heathen religious fear of the God of the Jews",
-   "Ellicott sets aside three conjectures about the script, the language and the arrangement of the words, and rests the whole difficulty on the supernatural character of the inscription"
-  ],
+  "outliers": [],
   "themes": [
-   "A king shouting at his own table",
-   "A counsellor daily in sight and never called",
-   "Letters that would not be read",
-   "A report that travelled as far as the conqueror"
+   "the king cried aloud",
+   "astrologers, Chaldeans and soothsayers",
+   "third ruler in the kingdom",
+   "they could not read the writing",
+   "scarlet and a chain of gold"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -315,20 +349,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
    "John Wesley",
+   "Albert Barnes",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "John Calvin"
   ],
   "range": "10-12",
   "pericope_label": "Now the queen, by reason of the words of the king and his lords, came into the banquet house: and the queen spake and said, O king, live for ever: let not thy thoughts trouble thee",
@@ -336,58 +371,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the queen mother and the heathen mingling of angels with God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes and Scofield read the queen mother and the grandfather."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Henry reads the queen-mother as Nitocris and the physician for his melancholy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the aged queen-mother breaking the rule."
    }
   ],
   "debates": [
-   "Who the queen was",
-   "Whether father means ancestor or predecessor",
-   "What the excellent spirit was"
+   {
+    "question": "Who was the queen?",
+    "sides": [
+     {
+      "position": "The widow of Evil-merodach, Nitocris",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The widow or wife of Nebuchadnezzar, or Nitocris",
+      "holders": [
+       "JFB",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin refuses to decide between the wife and the grandmother and says it is better to suspend judgment than to assert anything rashly, where Gill, Clarke, Wesley and Keil and Delitzsch all argue for one identification or another",
-   "Gill distinguishes the excellent spirit the queen praised, which he takes for natural knowledge and political wisdom, from a further excellent spirit of real grace and piety which he says she knew nothing of"
-  ],
+  "outliers": [],
   "themes": [
-   "An old woman walking into a drunken hall",
-   "A counsellor recommended last who should have been first",
-   "A name given by a king long dead",
-   "Knots that one man could untie"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the queen came into the banquet house",
+   "a man in thy kingdom",
+   "the spirit of the holy gods",
+   "light and understanding and wisdom",
+   "master of the magicians"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -404,18 +439,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "13-16",
   "pericope_label": "Then was Daniel brought in before the king. And the king spake and said unto Daniel, Art thou that Daniel, which art of the children of the captivity of Judah, whom the king my father brought out of Jewry?",
@@ -423,46 +461,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read contempt or respect in the king's question and the king mingling angels with God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch read the king meeting Daniel as a stranger by reputation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the neglect Daniel came to under new kings, as Joseph did."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads dissolving doubts as untying knots."
    }
   ],
   "debates": [
-   "How the king addressed him",
-   "What the spirit of the gods meant on his lips",
-   "What the renewed offer of reward showed"
+   {
+    "question": "Did the king know Daniel?",
+    "sides": [
+     {
+      "position": "No: a stranger, known only by report",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "By reputation, recalled by the queen's mention of the name",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch notice that the king drops the word holy which the queen had used with the very same phrase about the spirit of the gods",
-   "Calvin reads the offer of the third place as evidence that the terror had already worn off, since the king promises wealth and honours as though his kingdom would stand, on the last night of it"
-  ],
+  "outliers": [],
   "themes": [
-   "A man fetched from a house nobody had visited",
-   "A king who knew his prophet only by hearsay",
-   "Knots that a judge is called on to untie",
-   "Honours offered on the last night of a reign"
+   "art thou that Daniel",
+   "children of the captivity of Judah",
+   "the spirit of the gods is in thee",
+   "dissolve doubts",
+   "the king my father"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -480,19 +530,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "17-19",
   "pericope_label": "Then Daniel answered and said before the king, Let thy gifts be to thyself, and give thy rewards to another; yet I will read the writing unto the king",
@@ -500,56 +553,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the refusal as fitted to a desperate king, and God's power seen in kingdoms."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch read the refusal as honest speech and the description as comparison."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the refusal against the later honours and the warning of the father's judgment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads gifts of little use and the despot's will."
    }
   ],
   "debates": [
-   "Why Daniel refused the gifts here and not before",
-   "Why the speech begins a generation back",
-   "What the majesty was for"
+   {
+    "question": "Why did Daniel refuse the gifts and then take them?",
+    "sides": [
+     {
+      "position": "Fitted to the king: now old and the empire ending",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The honours were urged on him so that he could not refuse them",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "To show he spoke without regard to reward",
+      "holders": [
+       "Ellicott",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin explains the refusal by the difference between the two kings, since some feelings of honour remained in the grandfather while the grandson was at his last extremity, and adds that an outright refusal of the purple at the end would have looked like timidity or treason",
-   "Keil and Delitzsch hold that the long description of the power of Nebuchadnezzar has the undeniable object of impressing on Belshazzar that he did not equal his father"
-  ],
+  "outliers": [],
   "themes": [
-   "Rewards refused from a king with hours to live",
-   "A speech that begins a generation back",
-   "Thousands consenting to be ruled by one",
-   "A balance in which a man is found wanting"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "let thy gifts be to thyself",
+   "a kingdom, majesty, glory and honour",
+   "whom he would he slew",
+   "the most high God gave"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -567,17 +627,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "20-23",
   "pericope_label": "But when his heart was lifted up, and his mind hardened in pride, he was deposed from his kingly throne, and they took his glory from him",
@@ -585,45 +649,55 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the deposing by God and the king without excuse."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch read the wilful knowledge and the three charges."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads sins against knowledge as aggravated."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads insanity and the sacred vessels."
    }
   ],
   "debates": [
-   "Who put the heart among the beasts",
-   "Why the old story is retold",
-   "What the profanation added to the pride"
+   {
+    "question": "Who made Nebuchadnezzar's heart like the beasts?",
+    "sides": [
+     {
+      "position": "Nebuchadnezzar placed it so, or God infatuated him",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "He made it like them, desiring to live with them",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin canvasses whether the verb makes the king assimilate his own senses to the brutes or makes God infatuate him so as to render him like them, and leaves both readings standing",
-   "Ellicott holds the king overran the limits of an authority he really had, since the Israelites were his subjects by right of conquest but their God was not his to blaspheme"
-  ],
+  "outliers": [],
   "themes": [
-   "A palace exchanged for a field of wild asses",
-   "An example that should have lasted a thousand years",
-   "Sacred cups passed among concubines",
-   "A breath held in another hand"
+   "his heart was lifted up",
+   "deposed from his kingly throne",
+   "thou his son, O Belshazzar",
+   "thou hast not humbled thine heart",
+   "the God in whose hand thy breath is"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -641,18 +715,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "24": {
   "voices": [
    "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "24-25",
   "pericope_label": "Then was the part of the hand sent from him; and this writing was written. And this is the writing that was written, MENE, MENE, TEKEL, UPHARSIN",
@@ -660,46 +738,55 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the hand sent when wrath was ripe and the words as God's numbering."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes and Keil and Delitzsch read the words, their double sense and the old character."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the doubling as confirmation of the numbered years."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke read the numbered years and the Hebrew character."
    }
   ],
   "debates": [
-   "Why the Chaldeans could not read it",
-   "Why the first word is doubled",
-   "What the last word carries"
+   {
+    "question": "Why could the Chaldeans not read the writing?",
+    "sides": [
+     {
+      "position": "It was in the ancient Hebrew or Samaritan character",
+      "holders": [
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The words were enigmatic until interpreted by God's gift",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke explains the failure by the script, holding that the words stood in the old Hebrew character which the Jews used before the captivity and which the Chaldeans did not know, where Calvin holds they were simply struck blind, since they could have read it otherwise",
-   "Ellicott reports a conjecture that the second occurrence of the first word was originally the name of Media, which he calls plausible but without external support"
-  ],
+  "outliers": [],
   "themes": [
-   "A hand sent, and no spectre",
-   "Letters legible to one man in the room",
-   "A number that cannot be added to",
-   "Tyrants whose years are already counted"
+   "then was the part of the hand sent",
+   "Mene Mene Tekel Upharsin",
+   "numbered, weighed, divided",
+   "the ancient Hebrew character"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -717,18 +804,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "26": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Albert Barnes",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "26-29",
   "pericope_label": "This is the interpretation of the thing: MENE; God hath numbered thy kingdom, and finished it. TEKEL; Thou art weighed in the balances, and art found wanting",
@@ -736,46 +828,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the weighing as patience, the balances of Scripture, and the king's honour to Daniel as show."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch read the words, the divided empire and the Median named first."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the numbered years and the balance of law and gospel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the numbered seventy years and the purple robe."
    }
   ],
   "debates": [
-   "Why the first word is doubled",
-   "Why two nations are named",
-   "Why the king kept his promise"
+   {
+    "question": "Why did the king honour Daniel after hearing the doom?",
+    "sides": [
+     {
+      "position": "To seem unmoved before his nobles",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "To keep his word and honour as a king",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin holds there was properly no division of the kingdom at all, the city being taken by one conqueror who then admitted his father-in-law to share the royal authority, so that the two names stand for a doubled disgrace rather than a partition",
-   "Calvin rejects the view that the king kept his promise because the word of a Babylonian king was held binding, and reads the whole ceremony as a display of unconcern put on for the nobles"
-  ],
+  "outliers": [],
   "themes": [
-   "A balance God keeps and does not lend",
-   "A kingdom broken off and handed over",
-   "Purple put on a man who had refused it",
-   "A king performing calm for his own court"
+   "God hath numbered thy kingdom",
+   "weighed in the balances",
+   "thy kingdom is divided",
+   "the Medes and Persians",
+   "clothed with scarlet"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -793,19 +897,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.42
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "30": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Charles Ellicott",
+   "C.I. Scofield",
    "Keil and Delitzsch"
   ],
   "range": "30-31",
@@ -813,58 +920,64 @@
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Gill reads the death at the hands of Gadatas and Gobryas and the years of his reign."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott, Scofield and Keil and Delitzsch read the capture, Xenophon, and Darius the Mede."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the death in drunkenness and the partnership of Darius with Cyrus."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read Darius as Cyaxares with Cyrus."
    }
   ],
   "debates": [
-   "Who killed the king",
-   "Who Darius the Median was",
-   "What the beginning of the fulfilment proved"
+   {
+    "question": "Who was Darius the Mede?",
+    "sides": [
+     {
+      "position": "Cyaxares, son of Astyages and uncle of Cyrus",
+      "holders": [
+       "Clarke",
+       "Henry (uncle of Cyrus)",
+       "Ellicott (Theodoret, Josephus)"
+      ]
+     },
+     {
+      "position": "Gubaru, Gobryas, governor, or a Median governor",
+      "holders": [
+       "Scofield",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A king between the last Chaldean and Cyrus, not distinctly noticed by profane writers",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin rejects the story that a guard stabbed the king on hearing the voice of the prophet, since the sentence of God does not depend on the will of a single heathen",
-   "Ellicott admits that Darius the Median cannot be identified with any person in profane history and that no trace of the name has been found in the inscriptions of the period, and rests the case on the accuracy of the book elsewhere"
-  ],
+  "outliers": [],
   "themes": [
-   "A river turned out of its bed",
-   "Doors opened by the king to ask what the noise was",
-   "A man in purple standing untouched in a sacked palace",
-   "A head of gold giving way to arms of silver"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "in that night was Belshazzar slain",
+   "Darius the Median took the kingdom",
+   "threescore and two years old",
+   "the taking of Babylon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -882,8 +995,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  }
