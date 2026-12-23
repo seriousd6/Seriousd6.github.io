@@ -127,6 +127,11 @@ Library each have their own, which search only themselves, in their own way.
    the reader) and titles cut at 120 letters for showing (their words stay in the word index): 143 KB → 100 KB as sent.
    A cold whole-site search on slow 4G, typed at once: 1.40 s → 1.10 s (median of 3). With the window reading on
    opening, a reader who takes a second to type does not wait for them.
+
+   **The Search page's site group** (2026-12-23): its files were fetched only once the verses were drawn, beside the
+   other groups' 280 KB, and came about 3 s after the verses (cold, slow 4G). They are now fetched as soon as the verses
+   are found, at low priority, and parsed when the group is drawn: the group 8.0 → 7.2 s, the verses unchanged. Started
+   with the search itself it came with the verses but cost them 0.2-0.5 s, so it waits for the verses to be found.
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.

@@ -6,6 +6,7 @@
  *   search-index/site/head.json (kinds, works, each kind's ids, the cut word pieces), d/<kind>.json (one kind's
  *   documents), ds/<n>.json (descriptions, 100 a file), w/<pp>.json (longer prefixes for the pieces head.json names).
  *
+ * paths(query, kinds?) → the files a search will read, for a page to fetch early.
  * search(query, { kinds }) → [{ id, k, kind, title, url, work, score }], best first.
  *   kinds: a list of kind codes to keep ('b' Biblepedia …), or null for the whole site.
  *   A document scores by its words' weights times how rare each word is; holding every word of the query counts
@@ -146,6 +147,22 @@ export function createSiteSearch(getJson) {
   // so the files arrive while the reader types.
   function warm(list) {
     return base().then(function (h) { return h && kinds(list ? list.filter(function (k) { return h.ranges[k]; }) : Object.keys(h.ranges)); });
+  }
+
+  // The files a search of `query` will read (after head.json, which this reads): every kind's list and its words'
+  // pieces, as paths under search-index/site/. A page can start fetching them early and parse them later
+  // (search.js does, so the work of reading them does not slow the verses drawn meanwhile).
+  function paths(query, kindsWanted) {
+    return base().then(function (h) {
+      if (!h) return [];
+      var ws = wordsOf(String(query || '')).filter(function (w) { return (w.length > 1 || /\d/.test(w)) && !STOP.has(w); });
+      var out = Object.keys(h.ranges).filter(function (k) { return !kindsWanted || kindsWanted.indexOf(k) !== -1; }).map(function (k) { return 'd/' + k + '.json'; });
+      ws.forEach(function (w) {
+        var st = stemWord(w), n = 2; while (split.has(st.slice(0, n).padEnd(n, '_')) && n < 6) n++;
+        var pp = 'w/' + st.slice(0, n).padEnd(n, '_') + '.json'; if (out.indexOf(pp) === -1) out.push(pp);
+      });
+      return out;
+    });
   }
 
   // Forms a stem cannot join to the word the pages use: "when was jesus born" asks for the Birth of Jesus.
@@ -307,5 +324,5 @@ export function createSiteSearch(getJson) {
     });
   }
 
-  return { search: search, describe: describe, warm: warm, kinds: function () { return base().then(function (d) { return d && d.kinds; }); } };
+  return { search: search, describe: describe, warm: warm, paths: paths, kinds: function () { return base().then(function (d) { return d && d.kinds; }); } };
 }

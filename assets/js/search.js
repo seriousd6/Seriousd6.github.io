@@ -436,6 +436,10 @@ export function handleSearchInput(query) {
   _search.findAnswers(literal || query, { allowed: allowed, parse: _parseForIndex, books: new Set(books.map(function (b) { return b.name.toLowerCase(); })) }).then(function (res) {
     if (gen !== _searchGeneration) return;
     if (!res) { _scanAll(query, literal, allowed, version, gen); return; }
+    // The verses are found: the site group's files are fetched now, alongside the few verse texts, and read when the
+    // group is drawn. Fetched at the start of the search they slowed the verses (slow 4G, +0.2-0.5 s); fetched after
+    // the verses are drawn they shared the line with the other groups' 280 KB (the group came 3 s after the verses).
+    _sitePrefetch(query);
     return _fillVerses(res, literal, version).then(function (r) { return Promise.all([r, literal ? [] : _leads(query, res, r)]); }).then(function (d) {
       if (gen !== _searchGeneration) return;
       var results = d[0], notes = [];
@@ -1148,9 +1152,24 @@ function _exploreNames(about, container) {
 // Every page of the site that holds the query's words, from the site index (site-search.js, tools/build-site-index.mjs):
 // answers, Biblepedia, studies, the Library's works and their sections, history, places, lessons and the site's own
 // pages. Topics have their own row. Chips keep one kind; eight show at a time.
+// At low priority: these come after the verses. The files a search of the query will read are fetched when the verse
+// search starts (_sitePrefetch), so on a slow connection their 230 KB arrive while the verses are found and drawn, not
+// after (slow 4G: the group came about 3 s after the verses); they are read (parsed) only when the group is drawn, so
+// that work does not slow the verses either.
+var _sitePre = Object.create(null);
 var _site = createSiteSearch(function (path) {
-  return fetch(_resolve('../' + path)).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+  var early = _sitePre[path]; delete _sitePre[path];
+  return (early || fetch(_resolve('../' + path), { priority: 'low' })).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
 });
+function _sitePrefetch(query) {
+  _site.paths(query).then(function (list) {
+    (list || []).forEach(function (p) {
+      var path = 'search-index/site/' + p;
+      if (!_sitePre[path]) _sitePre[path] = fetch(_resolve('../' + path), { priority: 'low' }).catch(function () { return { ok: false }; });
+    });
+  }).catch(function () {});
+}
+function _siteFor(query) { return _site.search(String(query || '').trim()); }
 var _SITE_KINDS = [['a', 'Questions'], ['t', 'Topics'], ['b', 'Biblepedia'], ['s', 'Studies'], ['wl', 'Library'], ['e', 'History'], ['p', 'Places'], ['g', 'Lessons'], ['x', 'Site pages']];
 // Those that hold every word, when there are a few; else all that hold any.
 function _siteKeep(found) {
@@ -1185,7 +1204,7 @@ function _siteList(list, container, foot) {
   draw();
 }
 function _exploreSite(query, container, gen) {
-  _site.search(query).then(function (found) {
+  _siteFor(query).then(function (found) {
     if (gen !== _searchGeneration) return;
     var list = _siteKeep((found || []).filter(function (r) { return r.k !== 't'; }));
     _setExploreCount('site', list.length);
