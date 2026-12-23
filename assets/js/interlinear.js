@@ -2,7 +2,7 @@
 'use strict';
 
 import {
-  _resolve, getVersion, loadBook, loadInterlinear, loadAlign, loadStrongs, loadLexicon,
+  _resolve, getVersion, loadBook, loadInterlinear, loadAlign, loadStrongsBook,
   metaBooks, metaVersions, bookOrder, READER_URL, WORD_URL, escHtml, parseRef
 } from './core.js';
 import { emitDeskWord } from './desk-frame.js';
@@ -574,7 +574,7 @@ function _riApplyWordHl(verseEl, engText) {
 export function renderReaderInterlinearRow(container, tokens, bookId) {
   var isNT = _isNTBook(bookId);
   var lang = isNT ? 'greek' : 'hebrew';
-  Promise.all([loadStrongs(lang), loadAlign(bookId), loadParsing()]).then(function (results) {
+  Promise.all([loadStrongsBook(lang, bookId), loadAlign(bookId), loadParsing()]).then(function (results) {
     var strongsDict = results[0];
     var alignData   = results[1];   // {ch: {v: {trans: [[start,len]|null, ...]}}}
     var parsing     = results[2];

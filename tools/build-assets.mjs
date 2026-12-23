@@ -399,6 +399,11 @@ await import('./build-search-index.mjs');
 // Every page of the site, for the search window and the Search page's "On the site" group (assets/js/site-search.js).
 await import('./build-site-index.mjs');
 
+// ── 8.5 Strong's dictionary in pieces ─────────────────────────────────────
+// dist/assets/strongs/{book,part,extra}/ for pages that need a few entries (core.js loadStrongsBook,
+// loadStrongsCodes, loadLexiconCodes). Before build-offline-pages, which lists them.
+(await import('./build-strongs-split.mjs')).buildStrongsSplit();
+
 // ── 9. Module preloads ─────────────────────────────────────────────────────
 // Each page names the script files its entry imports, so they load with the page instead of
 // after the entry has been parsed (tools/modulepreload.mjs). Last: the file names come from step 1.

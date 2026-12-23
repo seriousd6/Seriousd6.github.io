@@ -34,6 +34,8 @@ for (const file of walk(DIST)) {
   if (rel.startsWith('assets/search-index/text/')) continue;
   // Biblepedia's small files: an article's data for a move to it inside the page, the descriptions and other titles by first letters.
   if (out.biblepedia && (/^biblepedia\/[^/]+\/data\.json$/.test(rel) || rel.startsWith('assets/bp-brief/') || rel.startsWith('assets/bp-find/'))) { add('biblepedia', rel, file); continue; }
+  // Strong's dictionary in pieces (tools/build-strongs-split.mjs): with the whole files, in "Original languages".
+  if (out.interlinear && rel.startsWith('assets/strongs/')) { add('interlinear', rel, file); continue; }
   if (rel.startsWith('assets/search-index/') || /^assets\/[^/]+\.json$/.test(rel)) { if (rel !== 'assets/offline-pages.json') add('site', rel, file); continue; }
   if (!rel.endsWith('.html')) continue;
   const url = rel === 'index.html' ? '' : rel.replace(/(^|\/)index\.html$/, '$1');

@@ -37,7 +37,7 @@
  */
 
 import { _resolve,
-  loadInterlinear, loadStrongs, loadCrossRefs, loadEchoes, loadLexicon, loadCommentary, parseRef, WORD_URL,
+  loadInterlinear, loadStrongsBook, loadStrongsCodes, loadCrossRefs, loadEchoes, loadLexiconCodes, loadCommentary, parseRef, WORD_URL,
   COMMENTARY_SOURCES, getCommentarySource, CATENA_FATHERS, decorateCatena, loadMktAll, decorateMkt, loadBook, MAPS_URL,
   englishVersion
 } from './core.js';
@@ -552,7 +552,7 @@ function _fillKeywords(bookId, ch, key) {
     });
     var repeated = Object.keys(counts).filter(function (c) { return counts[c].count >= 2; });
     if (!repeated.length) { host.innerHTML = '<p class="study-empty">No repeated terms in this range.</p>'; return; }
-    Promise.all([loadStrongs(lang || 'greek'), _loadCounts(lang || 'greek')]).then(function (got) {
+    Promise.all([loadStrongsBook(lang || 'greek', bookId), _loadCounts(lang || 'greek')]).then(function (got) {
       var dict = got[0], bible = got[1];
       if (_curKey !== key || !host.isConnected) return;
       var T = bible && bible._tokens, aramaic = 0;
@@ -1833,8 +1833,8 @@ function _fillWordDetail(code, lang, host) {
   if (!host) return;
   var lexType = (lang === 'hebrew') ? 'hebrew' : 'greek';
   Promise.all([
-    loadStrongs(lang).catch(function () { return {}; }),
-    loadLexicon(lexType).catch(function () { return {}; }),
+    loadStrongsCodes(lang, [code]).catch(function () { return {}; }),
+    loadLexiconCodes(lexType, [code]).catch(function () { return {}; }),
     _loadRefs(code)
   ]).then(function (res) {
     if (!host.isConnected) return;
@@ -2347,7 +2347,7 @@ function _renderCrossVersionBlade(params, body) {
   var nav = window._readerNavState || {};
   if (!code || !nav.bookId) { body.innerHTML = '<p class="study-empty">Pick a word first — open one from the Key words section or tap a word in the passage.</p>'; return; }
   body.innerHTML = '<p class="study-empty">Loading…</p>';
-  Promise.all([loadInterlinear(nav.bookId), loadStrongs(lang).catch(function () { return {}; })]).then(function (res) {
+  Promise.all([loadInterlinear(nav.bookId), loadStrongsCodes(lang, [code]).catch(function () { return {}; })]).then(function (res) {
     if (!body.isConnected) return;
     var inter = res[0] || {}, dict = res[1] || {};
     var chData = inter[String(nav.ch)] || {};

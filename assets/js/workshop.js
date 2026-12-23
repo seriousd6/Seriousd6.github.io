@@ -8,7 +8,7 @@
  */
 'use strict';
 
-import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadStrongs, loadBook, ORIGINAL, englishVersion, setVersion, loadCommentary, decorateCatena, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
+import { _resolve, parseRef, loadBooks, loadVersions, loadInterlinear, loadStrongs, loadStrongsBook, loadStrongsCodes, loadBook, ORIGINAL, englishVersion, setVersion, loadCommentary, decorateCatena, COMMENTARY_SOURCES, getCommentarySource, setCommentarySource, loadCrossRefs, parseCrossRefEntry, escHtml } from './core.js';
 import {
   _authorFreqCache, _cognatesFamilies, _cognatesIndex, _culturalCache, _debatesByCode, _idiomsData, _idiomsIndex,
   _literaryCache, _otInNtCache, _particlesCache, _semanticCache, _stContextCache, _synthesisCache,
@@ -836,7 +836,7 @@ async function _studyPassage(refStr) {
     // still sees everything. Before, the tiles waited for all thirteen files (LCP about 4 s).
     const [interData, strongsDict, particles, bibleBook, , , , , parsing] = await Promise.all([
       loadInterlinear(parsed.bookId),
-      loadStrongs(lang),
+      loadStrongsBook(lang, parsed.bookId),
       _loadParticles(lang),
       loadBook(englishVersion(), parsed.bookId).catch(function() { return null; }),
       _loadDebates(),
@@ -1780,7 +1780,7 @@ async function _fcShowCard(code) {
   if (prog) prog.textContent = remaining + ' remaining · ' + _fcReviewed + ' reviewed';
 
   var got = await Promise.all([
-    loadStrongs(code.charAt(0) === 'G' ? 'greek' : 'hebrew').catch(function () { return {}; }),
+    loadStrongsCodes(code.charAt(0) === 'G' ? 'greek' : 'hebrew', [code]).catch(function () { return {}; }),
     _fetchJson('../../data/strongs/refs/' + encodeURIComponent(code.toLowerCase()) + '.json', {})
   ]);
   var entry = got[0][code] || {}, uses = got[1];
@@ -2115,7 +2115,7 @@ async function _renderGrammarTab(parsed, container) {
   var mktUrl = _resolve('../../data/commentary/mkt-original/' + parsed.bookId + '.json');
   var mktPromise = fetch(mktUrl).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
 
-  var results = await Promise.all([particlePromise, mktPromise, loadParsing(), loadStrongs(lang).catch(function () { return {}; })]);
+  var results = await Promise.all([particlePromise, mktPromise, loadParsing(), loadStrongsBook(lang, parsed.bookId).catch(function () { return {}; })]);
   var parsing = results[2], dict = results[3];
   var particlesData = results[0] || {};
   var mktData       = results[1];
@@ -2466,7 +2466,7 @@ async function _renderWordStudyPanel(code, target) {
   if (!_lxxBridge && lang === 'hebrew') _lxxBridge = _fetchJson('../../data/strongs/lxx-bridge.json', {});
 
   var loaded = await Promise.all([
-    loadStrongs(lang).catch(function () { return {}; }),
+    loadStrongsCodes(lang, [code]).catch(function () { return {}; }),
     _fetchJson('../../data/strongs/refs/' + encodeURIComponent(code.toLowerCase()) + '.json', {}),
     lang === 'hebrew' ? _lxxBridge : {},
     quiet(loadBooks()),
@@ -2477,6 +2477,12 @@ async function _renderWordStudyPanel(code, target) {
   ]);
   if (_wordPanelCode !== code || (target && !document.querySelector('.sw-tab-btn--active[data-tab="dossier"]'))) return;   // another word or tab since
   var dict = loaded[0] || {}, refsData = loaded[1] || {}, bridge = (loaded[2] || {})[code];
+  // The Semantic Neighborhood names its words by the dictionary: their entries, once the list is known.
+  var near = ((_semanticCache[lang] || {})[code] || []).slice(0, 8).map(function (n) { return n.code; });
+  if (near.length) {
+    dict = (await loadStrongsCodes(lang, near).catch(function () { return dict; })) || dict;
+    if (_wordPanelCode !== code) return;
+  }
   var sEntry = dict[code];
 
   if (!sEntry && !refsData.lemma) {

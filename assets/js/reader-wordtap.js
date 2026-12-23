@@ -15,7 +15,7 @@
  */
 'use strict';
 
-import { loadInterlinear, loadAlign, loadStrongs, getVersion, escHtml, ORIGINAL, originalMarks, thinMarks, cleanOriginalWord, WORD_URL } from './core.js';
+import { loadInterlinear, loadAlign, loadStrongsCodes, getVersion, escHtml, ORIGINAL, originalMarks, thinMarks, cleanOriginalWord, WORD_URL } from './core.js';
 import { loadParsing, explainParsing } from './parsing.js';
 import { loadBPLite, loadBPTag } from './bp-lite.js';
 import { mayBeName } from './name-words.js';
@@ -162,7 +162,7 @@ function _fillLexeme(pop, word, verse, at, shown) {
     if (!tok || !tok.s) { fallback(); return; }
     var parse = explainParsing(tok.p, got[2], tok.s.charAt(0) === 'H');
     var testament = tok.s.charAt(0) === 'H' ? 'hebrew' : 'greek';
-    loadStrongs(testament).then(function (dict) {
+    loadStrongsCodes(testament, [tok.s]).then(function (dict) {
       if (!_pop || _pop !== pop) return;
       var entry = dict && dict[tok.s];
       if (!entry) { fallback(); return; }

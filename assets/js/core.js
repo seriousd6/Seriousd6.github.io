@@ -1569,16 +1569,66 @@ export function loadStrongs(testament) {
   return fetch(url)
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) {
-      // Every page shows `gloss`. Strong's own is shorthand for the King James ("X exceeding, God,
-      // god(-ly, -ward)"), so the clean meaning from scripts/build-short-meanings.py takes its place;
-      // Strong's list stays available as `kjv`.
       Object.keys(data).forEach(function (k) {
         var e = data[k];
-        if (e.short) { e.kjv = e.gloss; e.gloss = e.short; }
+        // An entry already read from a piece (below) is the same object for every page that holds it.
+        data[k] = _strongsSome[testament][k] || _strongsGloss(e);
       });
       strongsCache[testament] = data;
       return data;
     });
+}
+// Every page shows `gloss`. Strong's own is shorthand for the King James ("X exceeding, God,
+// god(-ly, -ward)"), so the clean meaning from scripts/build-short-meanings.py takes its place;
+// Strong's list stays available as `kjv`.
+function _strongsGloss(e) {
+  if (e.short) { e.kjv = e.gloss; e.gloss = e.short; }
+  return e;
+}
+
+// The whole dictionary is 403 KB (Greek) and 488 KB (Hebrew) compressed; most pages need a few entries.
+// tools/build-strongs-split.mjs cuts it into assets/strongs/book/<book>.json (every word a book uses:
+// John 81 KB) and assets/strongs/part/<g|h><n>.json (25 entries by number, for single words). Both
+// loaders give back the language's dictionary object holding at least what was asked for (the whole
+// one if it is already here), and fall back to the whole file if a piece cannot be had.
+var _STRONGS_PART = 25;   // keep in step with PART_SIZE in tools/build-strongs-split.mjs
+var _STRONGS_SPLIT = _resolve('../strongs/');
+var _strongsSome = { greek: Object.create(null), hebrew: Object.create(null) };   // entries read from pieces
+var _strongsPieces = Object.create(null);   // piece URL → promise, so each is asked for once
+function _strongsPiece(url) {
+  if (!_strongsPieces[url]) {
+    _strongsPieces[url] = fetch(url)
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function (data) {
+        Object.keys(data).forEach(function (k) {
+          var lang = k.charAt(0) === 'H' ? 'hebrew' : 'greek', bag = _strongsSome[lang];
+          if (!bag[k]) bag[k] = (strongsCache[lang] && strongsCache[lang][k]) || _strongsGloss(data[k]);
+        });
+      })
+      .catch(function (err) { delete _strongsPieces[url]; throw err; });
+  }
+  return _strongsPieces[url];
+}
+// Every entry the book's original-language text uses (the reader's interlinear, a passage, its key words).
+export function loadStrongsBook(testament, bookId) {
+  if (strongsCache[testament] || !bookId) return loadStrongs(testament);
+  return _strongsPiece(_STRONGS_SPLIT + 'book/' + encodeURIComponent(bookId) + '.json')
+    .then(function () { return strongsCache[testament] || _strongsSome[testament]; },
+          function () { return loadStrongs(testament); });
+}
+// The entries for these codes ("G26", "H430"), each from its piece of 25.
+export function loadStrongsCodes(testament, codes) {
+  if (strongsCache[testament]) return Promise.resolve(strongsCache[testament]);
+  var bag = _strongsSome[testament], names = Object.create(null);
+  (codes || []).forEach(function (c) {
+    var n = c && !bag[c] ? parseInt(String(c).slice(1), 10) : NaN;
+    if (!isNaN(n)) names[String(c).charAt(0).toLowerCase() + Math.floor(n / _STRONGS_PART)] = 1;
+  });
+  var list = Object.keys(names);
+  if (!list.length) return Promise.resolve(bag);
+  return Promise.all(list.map(function (n) { return _strongsPiece(_STRONGS_SPLIT + 'part/' + n + '.json'); }))
+    .then(function () { return strongsCache[testament] || bag; },
+          function () { return loadStrongs(testament); });
 }
 
 // loadLexicon: fetches the extra Strong's fields (transliteration, pronunciation, full entry).
@@ -1589,6 +1639,29 @@ export function loadLexicon(type) {
   return fetch(url)
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) { _lexCache[type] = data; return data; });
+}
+
+// The extra entries for these codes only, from assets/strongs/extra/ (tools/build-strongs-split.mjs, the same
+// pieces of 25 as loadStrongsCodes); the whole file if it is here already or a piece cannot be had.
+var _lexSome = { greek: Object.create(null), hebrew: Object.create(null) };
+var _lexPieces = Object.create(null);
+export function loadLexiconCodes(type, codes) {
+  if (_lexCache[type]) return Promise.resolve(_lexCache[type]);
+  var bag = _lexSome[type], names = Object.create(null);
+  (codes || []).forEach(function (c) {
+    var n = c && !bag[c] ? parseInt(String(c).slice(1), 10) : NaN;
+    if (!isNaN(n)) names[String(c).charAt(0).toLowerCase() + Math.floor(n / _STRONGS_PART)] = 1;
+  });
+  return Promise.all(Object.keys(names).map(function (n) {
+    var url = _STRONGS_SPLIT + 'extra/' + n + '.json';
+    if (!_lexPieces[url]) {
+      _lexPieces[url] = fetch(url)
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+        .then(function (data) { Object.keys(data).forEach(function (k) { bag[k] = bag[k] || data[k]; }); })
+        .catch(function (err) { delete _lexPieces[url]; throw err; });
+    }
+    return _lexPieces[url];
+  })).then(function () { return _lexCache[type] || bag; }, function () { return loadLexicon(type); });
 }
 
 // loadInterlinear: fetches the interlinear word data for a given book.
