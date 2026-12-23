@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**98 of 112 batches live, 0 written and awaiting review, 3 assigned, 11 open; 3379 of 3890 keys live.**
+**99 of 112 batches live, 0 written and awaiting review, 3 assigned, 10 open; 3417 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -120,10 +120,10 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 96 | psalms 78 (7); psalms 79 (4); psalms 80 (4); psalms 81 (3); psalms 82 (3); psalms 83 (3); psalms 84 (3); psalms 85 (2); psalms 86 (4); psalms 87 (3); psalms 88 (3) | 39 | live | 6c1fdc44a |
 | 97 | psalms 89 (7); psalms 90 (4); psalms 91 (3); psalms 92 (3); psalms 93 (2); psalms 94 (4); psalms 95 (3); psalms 96 (3); psalms 97 (3); psalms 98 (3); psalms 99 (3); psalms 100 (2) | 40 | live | 744b18b28 |
 | 98 | psalms 101 (3); psalms 102 (4); psalms 103 (4); psalms 104 (5); psalms 105 (4); psalms 106 (5); psalms 107 (6); psalms 108 (6) | 37 | live | 744b18b28 |
-| 99 | psalms 109 (6); psalms 110 (4); psalms 111 (3); psalms 112 (3); psalms 113 (3); psalms 114 (2); psalms 115 (4); psalms 116 (5); psalms 117 (2); psalms 118 (6) | 38 | assigned | B - Reader helper, 2026-12-22 |
+| 99 | psalms 109 (6); psalms 110 (4); psalms 111 (3); psalms 112 (3); psalms 113 (3); psalms 114 (2); psalms 115 (4); psalms 116 (5); psalms 117 (2); psalms 118 (6) | 38 | live | this push |
 | 100 | psalms 119 (22); psalms 120 (2); psalms 121 (2); psalms 122 (2); psalms 123 (2); psalms 124 (2); psalms 125 (2); psalms 126 (2); psalms 127 (2); psalms 128 (2) | 40 | assigned | B - Reader helper, 2026-12-22 |
 | 101 | psalms 129 (2); psalms 130 (2); psalms 131 (2); psalms 132 (3); psalms 133 (2); psalms 134 (2); psalms 135 (5); psalms 136 (4); psalms 137 (2); psalms 138 (2); psalms 139 (4); psalms 140 (2); psalms 141 (2); psalms 142 (2); psalms 143 (2) | 38 | assigned | B - Reader helper, 2026-12-22 |
-| 102 | psalms 144 (4); psalms 145 (4); psalms 146 (2); psalms 147 (4); psalms 148 (3); psalms 149 (3); psalms 150 (1) | 21 | open |  |
+| 102 | psalms 144 (4); psalms 145 (4); psalms 146 (2); psalms 147 (4); psalms 148 (3); psalms 149 (3); psalms 150 (1) | 21 | assigned | B - Reader helper, 2026-12-22 |
 | 103 | isaiah 1 (8); isaiah 2 (10); isaiah 3 (9); isaiah 4 (3); isaiah 5 (7) | 37 | open |  |
 | 104 | isaiah 6 (6); isaiah 7 (9); isaiah 8 (9); isaiah 9 (11) | 35 | open |  |
 | 105 | isaiah 10 (8); isaiah 11 (5); isaiah 12 (3); isaiah 13 (5); isaiah 14 (7); isaiah 15 (2); isaiah 16 (6); isaiah 17 (3) | 39 | open |  |

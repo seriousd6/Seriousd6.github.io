@@ -3,13 +3,14 @@
   "voices": [
    "Augustine of Hippo",
    "John Calvin",
-   "Matthew Henry",
    "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "1-5",
   "pericope_label": "Hold not thy peace, O God of my praise; for the mouth of the wicked is opened against me",
@@ -17,87 +18,67 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the psalm as prophecy of Judas and of Christ's enemies, and sets out six ways of returning good or evil."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin and Gill read David as type and Christ as speaker; Calvin on appeal to God for innocence."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Spurgeon, Poole and Henry: not the ravings of a misanthrope; Judas the chief target; the enemies' faults listed."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Keil and Delitzsch on occasion, wording and the typical sense."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke thinks Ahithophel a prototype of Judas."
    }
   ],
   "debates": [
    {
-    "q": "Against whom are the imprecations directed?",
+    "question": "Who is the one chiefly aimed at?",
     "sides": [
      {
-      "view": "Judas, and through him those who hated Christ then and since",
-      "who": [
-       "Augustine of Hippo"
+      "position": "Judas, as a prophecy by the Spirit",
+      "holders": [
+       "Augustine of Hippo",
+       "John Gill",
+       "Matthew Poole"
       ]
      },
      {
-      "view": "Christ is the true speaker, David being a typical character; the Jewish nation is also in view",
-      "who": [
-       "John Calvin",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Primarily David&rsquo;s betraying counsellor; if prophetic, the Jewish state rather than a man",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "One person, but who cannot be determined &mdash; the Edomite or the Benjamite, we do not know",
-      "who": [
-       "Keil and Delitzsch"
+      "position": "An enemy of David such as Ahithophel or Doeg, who typifies Judas",
+      "holders": [
+       "Adam Clarke",
+       "Albert Barnes",
+       "Matthew Poole",
+       "John Calvin"
       ]
      }
     ]
    },
    {
-    "q": "What does the clause rendered I give myself unto prayer say?",
+    "question": "What does 'I prayer' mean?",
     "sides": [
      {
-      "view": "Only and I prayer; the Chaldee and the versions supply but I pray",
-      "who": [
-       "Adam Clarke"
+      "position": "He gave himself to prayer, perhaps for them",
+      "holders": [
+       "Charles Ellicott",
+       "Matthew Poole",
+       "John Calvin"
       ]
      },
      {
-      "view": "A known compression, and the context indicates prayer for the enemies themselves",
-      "who": [
-       "Charles Ellicott"
+      "position": "He committed himself to God without retaliation",
+      "holders": [
+       "John Calvin"
       ]
      }
     ]
@@ -105,29 +86,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Proposes that the curses may be the enemies&rsquo; execrations against David rather than his against them, removing the imprecations from the psalmist&rsquo;s mouth"
-   },
-   {
-    "who": "Keil and Delitzsch",
-    "view": "Decline to name the enemy at all, and find neither the late marks nor the older echoes that would date the psalm"
+    "voice": "Adam Clarke",
+    "note": "Notes that the Syriac reads 'I will pray for them' but doubts it, since imprecations follow."
    }
   ],
   "themes": [
-   "imprecation",
-   "Judas",
-   "calumny",
-   "prayer",
-   "authorship",
-   "the covenant"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Iscariotic psalm",
+   "God of my praise",
+   "evil for good",
+   "I give myself unto prayer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -145,100 +117,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "6": {
   "voices": [
+   "Augustine of Hippo",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "6-10",
   "pericope_label": "Set thou a wicked man over him: and let Satan stand at his right hand",
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads every clause of vv.6-10 of Judas, with prayer turned to sin because not made through Christ."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Calvin's three tests of a right imprecation; Gill reads them as predictions of events."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Spurgeon, Poole and Henry: prophetic denunciation, Judas the son of perdition, Satan the accuser."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch, JFB on the accuser at the right hand, the judge, and the office."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley and Clarke on the accuser's place; Clarke on the enemies' own curses."
    }
   ],
   "debates": [
    {
-    "q": "Is the adversary of the sixth verse a name or a common noun?",
+    "question": "How are the curses to be read?",
     "sides": [
      {
-      "view": "A common noun &mdash; let an adversary stand at his right hand, and let him be thwarted",
-      "who": [
-       "Adam Clarke",
+      "position": "As prophetic denunciation by the Spirit, chiefly of Judas",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Keil and Delitzsch",
+       "Spurgeon",
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "As the prayer that a magistrate or court punish wickedness in kind",
+      "holders": [
+       "Albert Barnes",
        "Charles Ellicott"
       ]
      },
      {
-      "view": "The personal adversary, into whose hands the betrayer was given",
-      "who": [
-       "John Gill",
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "An accuser, standing where accusers stood in the Jewish courts",
-      "who": [
-       "John Wesley"
+      "position": "As the words of David's enemies against him",
+      "holders": [
+       "Adam Clarke"
       ]
      }
     ]
    },
    {
-    "q": "What is the office another is to take?",
+    "question": "Who is the Satan at his right hand?",
     "sides": [
      {
-      "view": "Superintendence or oversight; the technical rendering has bred a cheap joke about the first bishop",
-      "who": [
-       "Adam Clarke"
+      "position": "The adversary at the accuser's place (Zech 3:1)",
+      "holders": [
+       "Wesley",
+       "JFB",
+       "Keil and Delitzsch",
+       "Henry",
+       "Clarke"
       ]
      },
      {
-      "view": "Some post of power and influence",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The apostleship, cut short so that his days were few beside his fellows",
-      "who": [
-       "John Gill"
+      "position": "Satan himself, ruling Judas",
+      "holders": [
+       "Augustine of Hippo",
+       "Gill",
+       "Poole"
       ]
      }
     ]
@@ -246,26 +222,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Dismantles the witticism that the first bishop was bishop Judas, and adds that Judas was no traitor at the time he was appointed"
-   },
-   {
-    "who": "Matthew Henry",
-    "view": "Reports that Calvin knew this psalm used as a curse against neighbours by friars, and calls the practice a detestable sacrilege"
+    "voice": "Albert Barnes",
+    "note": "Says the curses on the children cannot be wholly vindicated, and reads the verses as a faithful record of a pious man's feeling."
    }
   ],
   "themes": [
    "imprecation",
-   "the adversary",
-   "judgment",
-   "the apostolic office",
-   "innocent children",
-   "fulfilment"
+   "Judas",
+   "let another take his office",
+   "Satan at his right hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -282,82 +252,66 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "grade": "B",
+    "checked_by": "self",
+    "note": "Barnes and Clarke are reported as their own readings; the sentence on the imprecations is the approved common-ground line.",
+    "expansion": 0.06
    }
   }
  },
  "11": {
   "voices": [
+   "Augustine of Hippo",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "11-15",
   "pericope_label": "Let the extortioner catch all that he hath; and let the strangers spoil his labour",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine denies that the sins of the fathers fall on one changed in Christ."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill: the curse on the house marks the guilt; the covenant extends mercy and punishment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole: the usurer and the tyrant's house; Poole's question from Deuteronomy 24:16."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and JFB on the creditor, posterity and the fathers' iniquity."
    }
   ],
   "debates": [
    {
-    "q": "Why is the mother named beside the father?",
+    "question": "Do children suffer for their fathers' sins?",
     "sides": [
      {
-      "view": "Completeness of vengeance, and perhaps an allusion to a foreign descent if the curses are a quotation",
-      "who": [
-       "Charles Ellicott"
+      "position": "Yes as fact and as God's threat (Exodus 20:5)",
+      "holders": [
+       "Albert Barnes",
+       "John Calvin",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Not the patriarchs but the Amorites and Hittites, or the ancestors who killed the prophets",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Were these execrations fulfilled?",
-    "sides": [
-     {
-      "view": "Literally, in the expulsion, taxation and poverty of the Jews under Rome",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "In the Roman siege, and possibly in the debts of Judas",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "They express a general Hebrew principle: ruin falls on the posterity if not the sinner",
-      "who": [
-       "Charles Ellicott"
+      "position": "Not in the case of one changed in Christ, and Deuteronomy 24:16 limits it",
+      "holders": [
+       "Augustine of Hippo",
+       "Matthew Poole"
       ]
      }
     ]
@@ -365,29 +319,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Documents the fulfilment from a Roman satirist, quoting the picture of Jews camped beyond the city gate whose whole wealth was a basket and a wisp of hay"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Reports a reading on which this whole section is a quotation of curses spoken against David by one of his revilers, and finds the mention of the mother evidence for it"
+    "voice": "Charles Ellicott",
+    "note": "Calls the wish on the innocent descendants a sadly peculiar feature of the series of curses."
    }
   ],
   "themes": [
-   "usury",
-   "dispossession",
-   "posterity",
-   "ancestral guilt",
-   "fulfilment",
-   "the quotation theory"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "posterity cut off",
+   "the fathers' iniquity",
+   "the extortioner",
+   "no mercy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -405,87 +350,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "16": {
   "voices": [
+   "Augustine of Hippo",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "16-20",
   "pericope_label": "Because that he remembered not to shew mercy, but persecuted the poor and needy man",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the garment, water and oil of the curse as everlasting punishment, within and without."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin on the Spirit's dictation and the equity of the cause; Gill on Judas's lack of mercy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon on retaliation as public justice and the perplexity of this psalm; Poole on the oil."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes on the indicative; Keil and Delitzsch and JFB on the sufferer and the water of jealousy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley on water and oil; Clarke on v.20 as the enemies' own curses."
    }
   ],
   "debates": [
    {
-    "q": "Whose words are the curses of these verses?",
+    "question": "Is the curse a wish or a statement?",
     "sides": [
      {
-      "view": "The enemies&rsquo; own &mdash; the twentieth verse says this is their work, and so frees the psalm of every difficulty",
-      "who": [
-       "Adam Clarke"
+      "position": "A statement that the curse has come upon him",
+      "holders": [
+       "Albert Barnes"
       ]
      },
      {
-      "view": "The word may mean work or wages; the Greek and Latin take the former, but no conclusion is drawn",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The psalmist&rsquo;s, and a just recompense for hatred shown to Christ",
-      "who": [
-       "John Gill"
+      "position": "A wish, as the English has it",
+      "holders": [
+       "John Calvin",
+       "Spurgeon"
       ]
      }
     ]
    },
    {
-    "q": "What is the curse that enters like water and oil?",
+    "question": "Whose words are vv.6-19?",
     "sides": [
      {
-      "view": "Perhaps the bitter waters of jealousy; and a girdle binding all mischief to the man",
-      "who": [
+      "position": "The psalmist's prophetic denunciation",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Spurgeon",
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "The enemies' curses against David",
+      "holders": [
        "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A medical figure: water in the belly and oil in the bone are both fatal",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Wrath surrounding him and as visible as clothing",
-      "who": [
-       "John Gill"
       ]
      }
     ]
@@ -493,29 +439,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Claims the twentieth verse as the key that turns the imprecations into the enemies&rsquo; curses, on the ground that they sound more like the wicked than the inspired"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Breaks off to describe a silver waist-chain from Ceylon lying on his desk as he writes"
+    "voice": "Adam Clarke",
+    "note": "Reads vv.6-19 as the words of David's enemies against him, with v.20 as the key."
    }
   ],
   "themes": [
-   "mercy",
-   "cursing",
-   "fulfilment",
-   "the girdle",
-   "the quotation theory",
-   "recompense"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "no mercy",
+   "cursing as garment",
+   "public justice",
+   "Judas"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -532,104 +469,73 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "grade": "B",
+    "checked_by": "self",
+    "note": "Clarke and Barnes reported as their own readings.",
+    "expansion": 0.1
    }
   }
  },
  "21": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "21-25",
   "pericope_label": "But do thou for me, O GOD the Lord, for thy name&rsquo;s sake",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the verses of Christ and his members; the oil of grace; the shadow as death."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin on the similes; Gill takes the prayer as Christ's as man."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry on poverty as gospel supplication and the five troubles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch, Poole on the wording and the images."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley and Clarke on the mercy and the locust and the shaking of heads."
    }
   ],
   "debates": [
    {
-    "q": "What is asked in the words do thou for me?",
+    "question": "Whose prayer is this?",
     "sides": [
      {
-      "view": "Nothing specific &mdash; the psalmist dictates nothing and pleads only the name",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "David as type of Christ and of the church",
+      "holders": [
+       "Matthew Henry",
+       "John Calvin",
+       "Albert Barnes"
       ]
      },
      {
-      "view": "A blessing set directly against the cursing of his enemies",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The emphasis is untranslatable, and lies in the sudden turn from cursing to prayer",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The prayer of Christ as man, that God would take his part",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the tossing like a locust?",
-    "sides": [
-     {
-      "view": "Shaken out, as from the lap; the insect is an emblem of timidity",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Swarms driven upon each other by a brisk wind, as travellers describe",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The violence of a life made to go, not merely going",
-      "who": [
-       "John Gill"
+      "position": "Christ as man",
+      "holders": [
+       "John Gill",
+       "Augustine of Hippo"
       ]
      }
     ]
@@ -637,25 +543,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Assembles three classical witnesses &mdash; Greek epic, Latin comedy and philosophical poem &mdash; to show that hunger is felt first in the knees and the eyes"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the fasting and the oil of the saints and of Christ's grace, not only of the sufferer."
    }
   ],
   "themes": [
-   "prayer",
-   "the name of God",
-   "a wounded heart",
-   "shadows",
-   "locusts",
-   "fasting"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "poor and needy",
+   "shadow and locust",
+   "fasting",
+   "reproach"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -673,79 +574,62 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "26": {
   "voices": [
+   "Augustine of Hippo",
+   "John Calvin",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "range": "26-31",
   "pericope_label": "Help me, O LORD my God: O save me according to thy mercy",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine: help for the Head and body; blessing, shame as amendment; the Lord as the poor man's riches."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin on the repeated prayer and on 'they shall curse'; Gill on the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry: one blessing against ten thousand curses; God the advocate."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch on God's hand and the contrast with v.6; Barnes and Ellicott on the wording."
    }
   ],
   "debates": [
    {
-    "q": "What is asked in let them curse, but bless thou?",
+    "question": "Is 'let them curse, but bless thou' a prayer or a statement?",
     "sides": [
      {
-      "view": "Three readings are open, including be thou blessed &mdash; if God blesses, cursing men matter nothing",
-      "who": [
-       "John Gill"
+      "position": "A statement of confidence: they shall curse and thou wilt bless",
+      "holders": [
+       "John Calvin",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Further proof that the curses of the psalm belong to the enemies, not the psalmist",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who stands at the right hand of the poor?",
-    "sides": [
-     {
-      "view": "The Lord as advocate, answering the adversary who stood as accuser",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "God vindicating his servant even against Satan, as the resurrection vindicated Christ",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Both the Messiah and his poor people",
-      "who": [
-       "John Gill"
+      "position": "A prayer, in the Messiah's voice",
+      "holders": [
+       "John Gill",
+       "Albert Barnes"
       ]
      }
     ]
@@ -753,25 +637,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Reads the closing verse as the exact reversal of the psalm&rsquo;s opening imprecation, with God taking the accuser&rsquo;s station at the right hand"
+    "voice": "Augustine of Hippo",
+    "note": "Reads being clothed with shame also as a blessing, in that the slanderers are amended."
    }
   ],
   "themes": [
-   "help",
-   "blessing",
-   "shame",
-   "advocacy",
-   "vindication",
-   "the right hand"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the hand of God",
+   "bless thou",
+   "advocate at the right hand",
+   "praise"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -789,8 +668,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

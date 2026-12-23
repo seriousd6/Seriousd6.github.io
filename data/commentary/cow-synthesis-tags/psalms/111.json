@@ -3,13 +3,15 @@
   "voices": [
    "Augustine of Hippo",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-3",
   "pericope_label": "Praise ye the LORD. I will praise the LORD with my whole heart",
@@ -17,87 +19,40 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine: the Hallelujah as the day without evening; God's will is never outrun; to justify the ungodly is his glorious work."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin and Gill on the acrostic, the greatness of the works and the justice displayed."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Spurgeon, Poole and Henry: known works become practical piety; whole-hearted praise."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Keil and Delitzsch and JFB on the acrostic, the Hallelujah and the sought-out works."
    }
   ],
   "debates": [
    {
-    "q": "Does the opening Hallelujah belong to the psalm?",
+    "question": "What is 'his work' in v.3?",
     "sides": [
      {
-      "view": "No &mdash; the alphabetical arrangement begins only with the words that follow",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "It is the title, and the acrostic itself shows why it cannot be part of the body",
-      "who": [
+      "position": "Every work in creation, providence and redemption",
+      "holders": [
+       "Albert Barnes",
        "John Gill"
       ]
      },
      {
-      "view": "The psalm has no title unless this word is one",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does it mean that the works are sought out?",
-    "sides": [
-     {
-      "view": "Investigated by the philosopher and lover of nature who traces the First Cause through them",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The object of meditation and enquiry &mdash; historical proofs first, but the words range wider",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Diligent meditation on works from creation to grace",
-      "who": [
-       "John Wesley",
-       "John Gill"
+      "position": "The salvation of his people in particular",
+      "holders": [
+       "Spurgeon",
+       "Poole"
       ]
      }
     ]
@@ -105,29 +60,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Declares the received division of the psalm into verses improper, since Hebrew poetry requires each hemistich to stand alone with a complete sense"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Illustrates a verse of the psalter from a living critic&rsquo;s campaign against insensibility to natural beauty"
+    "voice": "Charles Ellicott",
+    "note": "Says the opening Hallelujah is outside the alphabetical order."
    }
   ],
   "themes": [
-   "the acrostic",
-   "the Hallel",
-   "praise",
-   "assemblies",
-   "the works of God",
-   "meditation"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Hallelujah",
+   "the works of the Lord",
+   "honour and glory",
+   "righteous for ever"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -145,102 +91,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
-   "Matthew Henry",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "4-6",
   "pericope_label": "He hath made his wonderful works to be remembered: the LORD is gracious",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
+    "summary": "Augustine: rare miracles are remembered; the meat is the bread from heaven; the heritage of the heathen is the apostles' mission."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Gill on the memorials, the spoil and manna, and the spiritual food."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Spurgeon, Poole and Henry on remembrance, food and power."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Clarke on the memorial, the prey and the Passover."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley follows Poole."
    }
   ],
   "debates": [
    {
-    "q": "How are the wonderful works made to be remembered?",
+    "question": "What is the 'meat' or prey?",
     "sides": [
      {
-      "view": "By a memorial made for them &mdash; so the Hebrew literally runs",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "By institutions: the passover, the pot of manna, the supper",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "By their own construction, which strikes the imagination and edifies the intellect",
-      "who": [
+      "position": "Food, whether spoil, quails or manna",
+      "holders": [
+       "Albert Barnes",
        "Adam Clarke",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the meat given to them that fear him?",
-    "sides": [
-     {
-      "view": "Simply food; no allusion to spoil is needed, though the next verse makes it probable",
-      "who": [
-       "Charles Ellicott"
+       "Charles Ellicott",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Prey &mdash; game taken in hunting, or spoil taken from enemies, or the quails",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The spoil of Egypt or the manna, and beyond them spiritual food",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "All necessary provision for being and well-being",
-      "who": [
-       "John Wesley"
+      "position": "The Passover meal, with the Eucharist connected from the Fathers on",
+      "holders": [
+       "Keil and Delitzsch",
+       "Augustine of Hippo"
       ]
      }
     ]
@@ -248,22 +163,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Grounds the memorability of God&rsquo;s works in their aesthetic construction &mdash; framed to strike the imagination, interest the senses and charm the intellect"
+    "voice": "Keil and Delitzsch",
+    "note": "Say the psalm has long been the church's psalm at the Lord's Supper."
    }
   ],
   "themes": [
-   "memorial",
-   "the passover",
-   "manna",
-   "prey and spoil",
-   "the exodus",
-   "the conquest"
+   "wonderful works remembered",
+   "meat to them that fear him",
+   "covenant",
+   "heritage of the heathen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -281,95 +194,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "7": {
   "voices": [
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "7-10",
   "pericope_label": "The works of his hands are verity and judgment; all his commandments are sure",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the judgment of martyrs, redemption from the pilgrimage's captivity, and understanding as doing."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill on the covenant, the law and the redemption in type and fulfilment."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Spurgeon, Poole and Henry: the works stand firm; practical godliness is the test of wisdom."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke and Ellicott on the wording of the verses and the fear of the Lord."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley: the redemption from Egypt a type; the name terrible to enemies."
    }
   ],
   "debates": [
    {
-    "q": "Is reverend a fit rendering of the divine name?",
+    "question": "Whose praise endures?",
     "sides": [
      {
-      "view": "No &mdash; the Hebrew means terrible, and the English word has become an empty clerical title",
-      "who": [
-       "Adam Clarke"
+      "position": "God's praise",
+      "holders": [
+       "Gill",
+       "Spurgeon"
       ]
      },
      {
-      "view": "It carries three senses at once: terrible, venerable and holy",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the good understanding of the last verse?",
-    "sides": [
-     {
-      "view": "Good discernment to the doers &mdash; the words our version supplies are unnecessary",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A good estimation: righteousness wins esteem, and the enduring praise is the good man&rsquo;s",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Obedience as the proof of sound judgment; practical godliness is the test",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "The chief of wisdom rather than merely its beginning",
-      "who": [
-       "John Gill"
+      "position": "The praise of the one who does his commandments",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Spurgeon"
       ]
      }
     ]
@@ -377,22 +265,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Uses the verse to attack the title reverend as an empty form of ecclesiastical respect, and denies it belongs to man at all"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the works of his hands as the martyrs' judgment, and the earthly Jerusalem as a figure."
    }
   ],
   "themes": [
-   "truth and judgment",
-   "permanence",
+   "verity and judgment",
    "redemption",
-   "the divine name",
-   "the fear of the Lord",
-   "obedience"
+   "holy and reverend",
+   "fear of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -410,8 +296,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }

@@ -1,14 +1,17 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
    "John Calvin",
-   "Matthew Henry",
    "C.H. Spurgeon",
-   "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "Matthew Henry"
   ],
   "range": "1-3",
   "pericope_label": "Praise, O ye servants of the LORD",
@@ -16,63 +19,66 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine: be children in malice, men in understanding; pride keeps us from praise."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: providence is the matter of praise; Gill on angels and all nations."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Henry",
-     "Spurgeon"
-    ]
+    "summary": "Spurgeon, Poole and Henry: the praise of attributes; the spread of the name."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Keil and Delitzsch, Ellicott and JFB on the Hallel, the servants and the span from east to west."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke: the Hallel and the hymn after the supper."
    }
   ],
   "debates": [
-   "Which psalms make up the Hallel and where it begins",
-   "Who the servants summoned to praise are",
-   "Whether from the rising of the sun marks time or place"
+   {
+    "question": "Who are the servants of the Lord?",
+    "sides": [
+     {
+      "position": "Israel, the Levites and all faithful souls",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The true Israel, called by grace",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reports the psalm may be by Samuel or David on the strength of its borrowings from the song of Hannah, where the others leave the author unnamed"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Describe how the Hallel was divided at the Passover meal and connect it with the hymn at the Lord's Supper."
+   }
   ],
   "themes": [
-   "Praise as the debt of those who know God best",
-   "A summons that begins at the moment it is heard",
-   "Worship bounded by neither age nor country",
-   "The name itself as the object of praise"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Hallel",
+   "servants of the Lord",
+   "blessed be the name",
+   "rising to setting sun"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -90,64 +96,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Albert Barnes",
+   "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Henry"
   ],
   "range": "4-6",
   "pericope_label": "High above all nations, yet humbling himself to behold",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Augustine: the high dwelling is in the humble he raises; the heavens as the apostles on twelve thrones."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the height of God's glory beside his goodness; the angels' service as creature service."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon, Poole and Henry: the challenge never answered; condescension and the Son's coming."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Barnes and Ellicott on condescension, nations and idols."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley on the exalted who stoop."
    }
   ],
   "debates": [
-   "Whether the word exalted governs both halves of the verse",
-   "What the things in heaven that he stoops to behold are",
-   "Whether the condescension is measured against earthly greatness or against rival deities"
+   {
+    "question": "Who are the humble in heaven and on earth?",
+    "sides": [
+     {
+      "position": "The angels and men in his sight",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The apostles enthroned and the multitude of the blessed",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch decline the parallel usually cited for this verse and construe the sentence from a different one"
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the heavens as those on twelve thrones and the earth as the multitude of the blessed."
+   }
   ],
   "themes": [
-   "Height and stooping stated together",
-   "Incomparability argued from creation and from grace",
-   "Greatness that does not make God unapproachable",
-   "Providence reaching down through every order of creature"
+   "above all nations",
+   "who is like the Lord",
+   "humbleth himself",
+   "the Magnificat"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -165,67 +199,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.75
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "7-9",
   "pericope_label": "He raiseth up the poor out of the dust",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Augustine: the steward taken from the dust; the barren woman as the multitude of the nations."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin on providence in changes; Gill's spiritual reading of the dunghill, the princes and the church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the raised and the princes; barrenness of body and soul."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and JFB on the dunghill, Hannah and the restored nation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley on the captives and the princes."
    }
   ],
   "debates": [
-   "Whether the raising is historical, spiritual or eschatological",
-   "Who the princes are that the poor man is seated with",
-   "Whether the joyful mother is an individual or the nation"
+   {
+    "question": "Who is the barren woman?",
+    "sides": [
+     {
+      "position": "A woman who has no children, literally, and as emblem of the nation",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The church, once with few converts",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Spurgeon"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke refers both the raising and the fruitful house to the return from Babylon, where Gill reads them of the church and of spiritual poverty"
+   {
+    "voice": "Albert Barnes",
+    "note": "Offers Shakespeare and English nobles risen from humble life as instances of the raising."
+   }
   ],
   "themes": [
-   "A borrowed song reused as praise",
-   "The rubbish heap as the place of the outcast",
-   "Honour conferred rather than earned",
-   "Fruitfulness given where it had been despaired of"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "poor from the dust",
+   "set with princes",
+   "the barren woman",
+   "Hannah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -243,8 +304,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  }

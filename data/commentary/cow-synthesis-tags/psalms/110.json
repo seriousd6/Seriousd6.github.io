@@ -2,95 +2,67 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "John Wesley",
+   "C.I. Scofield",
    "Keil and Delitzsch",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "C.H. Spurgeon",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "C.H. Spurgeon"
+   "Charles Ellicott"
   ],
   "range": "1",
   "pericope_label": "The Lord said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch lays out the Gospel scene and the two premises the argument rests on; Ellicott catalogues the six candidates for the psalm's subject and refuses to press the phrase 'at my right hand' beyond a mark of honour."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Calvin argues from the Pharisees' silence and from the impossibility that David or any successor could be a priest for ever after a non-Levitical order."
+    "summary": "Augustine: the Son of David is the Lord of David; Christ now sits at the Father's right hand."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke surveys and dismisses every non-messianic ascription, reports Venema's dual reading, and collects the manuscript variants; Wesley dates the decree from eternity and its execution to the resurrection."
+    "summary": "Wesley and Clarke: the Father speaks to the Messiah, who is God blessed for ever."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill on authorship, the Jewish testimonies and the meaning of sitting."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry proves the dignity of Christ from David calling him Lord and hears three things in the sitting posture; Spurgeon dwells on the wonder that a mortal ear should overhear the converse of Father and Son."
+    "summary": "Poole, Henry, Spurgeon and Scofield: the Messiah's deity, kingdom and priesthood."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine works the Gospel question from the other side, insisting that to deny Christ is David's son is to contradict the opening of Matthew, so that the Pharisees answered rightly and the difficulty stands."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Barnes and Ellicott on authorship, typical or direct prophecy and the honour of the seat."
    }
   ],
   "debates": [
    {
-    "question": "Of whom does the psalm speak?",
-    "positions": [
+    "question": "Who is the king of the psalm?",
+    "sides": [
      {
-      "summary": "Of the Messiah alone. No history mentions a prince to whom it could be literally applied — David's Lord, seated at God's right hand, king from eternity, everlasting priest and judge of all nations.",
-      "held_by": [
-       "Adam Clarke",
-       "John Calvin"
+      "position": "Christ alone, as David himself speaks of him",
+      "holders": [
+       "Augustine of Hippo",
+       "Gill",
+       "Poole",
+       "JFB",
+       "Barnes",
+       "Spurgeon",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "summary": "Lists six proposals — the Messiah, David, Solomon, Hezekiah, Joshua son of Josedech, an Asmonean priest-king — and notes that the second is inconsistent with Davidic authorship.",
-      "held_by": [
+      "position": "A king of David's line or another, with the Messiah named first",
+      "holders": [
        "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "A divine oracle partly of David's Lord and partly of David himself, delivered soon after the ark was brought home.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "summary": "Of Christ, on the authority of the Gospel scene, whose force depends on the psalm being both Davidic and prophetico-Messianic.",
-      "held_by": [
-       "Keil and Delitzsch",
-       "Augustine of Hippo"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How much may be pressed from 'Sit thou at my right hand'?",
-    "positions": [
-     {
-      "summary": "Little. The nearest Old Testament parallels make it only a mark of extreme honour, and the psalm later puts the Lord at the right hand of the person addressed, so the position should not be pressed either way.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "A great deal: it is a resting posture after his labours, a ruling posture to give law and judgment, and a remaining posture, for he sits like a king for ever.",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "summary": "It implies the possession of the utmost confidence, power and pre-eminence, given to the God-man after the resurrection.",
-      "held_by": [
-       "Adam Clarke",
-       "John Wesley"
       ]
      }
     ]
@@ -98,17 +70,20 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "summary": "Collects the manuscript variants, including one that appears to read 'Jehovah said unto Jehovah' for 'unto my Lord', and eight that make 'footstool' a genitive with the Greek and Latin."
+    "voice": "Charles Ellicott",
+    "note": "Lists other candidates for the king of the psalm and takes 'at the right hand' as a mark of honour, not co-regency."
    }
   ],
   "themes": [
-   "The Lord said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool."
+   "the Lord said unto my Lord",
+   "Son and Lord of David",
+   "sit at my right hand",
+   "footstool"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -127,370 +102,92 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.05
    }
   }
  },
  "2": {
   "voices": [
+   "Augustine of Hippo",
+   "John Calvin",
    "John Gill",
-   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "2-3",
   "pericope_label": "The Lord shall send the rod of thy strength out of Zion: rule thou in the midst of thine enemies. Thy people shall be willing in the day of thy power",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch reads the day of power as a muster of the levy and the people's response as entire cheerful readiness; Ellicott corrects the verb to 'stretch', assigns the command to Jehovah, and rebuilds the dew clause as a picture of young warriors."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads 'from the womb before the morning star' of the eternal generation of the Son."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the rod the gospel sceptre sent out of Zion and runs the day of power from the apostolic age to the moment of each conversion."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke agrees on the gospel but turns the willing people into a long argument against reading irresistible grace here; Wesley reasons that a spiritual kingdom must have a spiritual sceptre."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does 'thy people shall be willing' teach irresistible grace?",
-    "positions": [
-     {
-      "summary": "No, and the verse has been woefully perverted to that use: free will is as absurd a phrase as bound will, and a man forced to believe does not believe at all. The Hebrew gives 'thy princely' or 'free people'.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "summary": "The clause describes cheerful readiness at a muster, not compulsion — no army of mercenaries, but men presenting themselves from inward impulse.",
-      "held_by": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "It marks the set time of love and life at conversion, when the exceeding greatness of God's power is put forth in regeneration.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "summary": "The people offer themselves as living sacrifices and freewill offerings, not oxen or sheep.",
-      "held_by": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is 'the dew of thy youth'?",
-    "positions": [
-     {
-      "summary": "The army: dew was an emblem of multitude, freshness and brightness, so the young warriors come thick and bright as morning dew.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "The offspring — the members of the church, more numerous than the drops.",
-      "held_by": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who speaks 'Rule thou in the midst of thine enemies'?",
-    "positions": [
-     {
-      "summary": "Better taken as a quotation spoken by Jehovah, who seats the monarch beside him, takes his sceptre and stretches it over the nations.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "Read straight as the psalmist's description of a kingdom erected and maintained by the gospel among enemies.",
-      "held_by": [
-       "John Gill",
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "summary": "Reports the Jewish tradition that takes the rod literally and identifies it with the same staff held by Jacob, Judah, Moses, Aaron, David and every king of Judah down to the destruction of the temple."
-   }
-  ],
-  "themes": [
-   "The Lord shall send the rod of thy strength out of Zion: rule thou in the midst of thine enemies.",
-   "Thy people shall be willing in the day of thy power, in the beauties of holiness from the womb of the morning: thou hast the dew of thy youth."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "C.H. Spurgeon"
-  ],
-  "range": "4-5",
-  "pericope_label": "The Lord hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek. The Lord at thy right hand shall strike through kings in the day of his wrath",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch settles the subject of the fifth verse from the accents and draws the point that the victory is the Lord's through the exalted one; Ellicott corrects 'order' to 'manner' and traces the union of the two offices through Israel's history."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains the oath from the doubts it was meant to settle — Phinehas's everlasting priesthood, the dignity of the Son, the tribe of Judah — and canvasses three constructions of the fifth verse."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke expounds the double sense of the Hebrew for priest, Calmet's three orders, and the meaning of Melchizedek's name, then follows Venema in hearing an allusion to Abraham's defeat of the four kings; Wesley reduces the oath to its purpose."
+    "summary": "Calvin and Gill: the willing people; the gospel as the rod."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry prefers to refer the fifth verse back to the dignity of the first, and Spurgeon rests the whole security of the church on an oath without repentance."
-   }
-  ],
-  "debates": [
-   {
-    "question": "At whose right hand, and who is addressed, in the fifth verse?",
-    "positions": [
-     {
-      "summary": "Three constructions are possible — the words spoken to Christ, to the church, or, preferably, to the Father at whose right hand David's Lord sits.",
-      "held_by": [
-       "John Gill",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "summary": "The king is still the person addressed: the word used here is used nowhere else but of God, and the shift from his right hand to his left is only idiom — sitting at the right hand is honour, standing there is protecting might.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "The Lord dashes kings in pieces at the right hand of this priest-king; the accents make him the subject, and the victory is his work through the exalted one.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "summary": "The psalm turns here to David, and the striking through of kings alludes to Abraham's defeat of the four kings in the chapter where Melchizedek appears.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How should 'after the order of Melchizedek' be rendered and understood?",
-    "positions": [
-     {
-      "summary": "Better 'after the manner of' than 'after the order', since the psalmist can have had no intention of contrasting this priesthood with Aaron's — that contrast became natural only once the Aaronic order was doomed.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "After his pattern: Melchizedek's was the priesthood of royalty, one of three orders, and the only one not ended with the Jewish polity.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "summary": "The most ancient and primitive order, and the ground of the church's security, since the commission is sealed by an oath without repentance.",
-      "held_by": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why did God swear?",
-    "positions": [
-     {
-      "summary": "To settle real doubts — whether the Aaronic priesthood was changed, whether the Son could be called a priest, and how one of Judah could be one at all; and for the people's sake more than for Christ's.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "summary": "To make the priesthood sure and irrevocable.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "summary": "Because the decree is irresistible, without condition or contingency, with nothing left to the will of man or angel.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "C.H. Spurgeon",
-    "summary": "Reads the present tense of 'Thou art' as covering all times at once — thou wast and art and art to come — because the present is the only time with the Lord."
-   }
-  ],
-  "themes": [
-   "The Lord hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek.",
-   "The Lord at thy right hand shall strike through kings in the day of his wrath."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "range": "6-7",
-  "pericope_label": "He shall judge among the heathen, he shall fill the places with the dead bodies... He shall drink of the brook in the way: therefore shall he lift up the head",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott finds a play on words between heathen and corpses, repoints the clause to 'fulness of corpses', and defends the picture of a thirsty warrior pausing at the brook as poetry rather than indignity."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill allows both rule and judgment among the Gentiles, names the Papists as the objects of the second, and prefers a victorious sense for the brook over a sense of suffering."
+    "summary": "Poole and Spurgeon: the rod is the word; the people are free-will offerings."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the closing verses first of David, then of Christ and Antichrist, and finally offers his own key to the whole psalm as a war song; Wesley insists such passages are to be taken spiritually and makes the waters afflictions."
+    "summary": "Wesley and Clarke on living sacrifices and the freedom of the will."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Keil and Delitzsch and Ellicott on the wording of v.3."
    }
   ],
   "debates": [
    {
-    "question": "What is the brook by the way?",
-    "positions": [
+    "question": "What is the rod of strength?",
+    "sides": [
      {
-      "summary": "Better read of victory — Christ's conquest over sin, Satan, the world and death — since the clause stands surrounded by others speaking only of triumph, though the reading that makes it his sufferings is reported.",
-      "held_by": [
-       "John Gill"
+      "position": "The gospel and word of Christ",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Spurgeon"
       ]
      },
      {
-      "summary": "A literal refreshment: the victorious leader, faint yet pursuing, pauses at the stream and continues with head erect.",
-      "held_by": [
+      "position": "The sceptre of his rule from the church",
+      "holders": [
+       "Barnes",
        "Charles Ellicott"
-      ]
-     },
-     {
-      "summary": "Sore travail and even death in the struggle, the lifted head being the resurrection and ascent to glory.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "summary": "Afflictions, since waters in scripture frequently signify sufferings, borne before the honour of sitting at the right hand.",
-      "held_by": [
-       "John Wesley"
       ]
      }
     ]
    },
    {
-    "question": "Who is the head wounded over many countries?",
-    "positions": [
+    "question": "What does 'thy people shall be willing' teach?",
+    "sides": [
      {
-      "summary": "A crushed host over a vast land, the word meaning a band of men, though others understand the chief of a wide country.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "A people freely offering themselves, not forced",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Wesley",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "summary": "Antichrist — a power of very extensive spiritual domination, identified with an Italian archbishop.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "summary": "The neighbouring kings brought so low as to acknowledge David and pay tribute.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "summary": "The princes who oppose him, though the passage is to be taken spiritually, according to the nature of Christ's kingdom.",
-      "held_by": [
-       "John Wesley"
+      "position": "A people made willing by his power",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
@@ -499,21 +196,19 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "summary": "Offers as his own a key he says no one else has suggested: the psalm is a war song and every phrase in it military — proclamation, ensign, motto, muster of volunteers, regimentals, numbers, victory, judgment, refreshment, and the emperor proclaimed."
-   },
-   {
-    "voice": "John Gill",
-    "summary": "Identifies the heathen who are judged with the Papists, the nations angry when the time of wrath is come."
+    "note": "Says the verse has been perverted to teach irresistible grace on the elect."
    }
   ],
   "themes": [
-   "He shall judge among the heathen, he shall fill the places with the dead bodies; he shall wound the heads over many countries.",
-   "He shall drink of the brook in the way: therefore shall he lift up the head."
+   "rod of strength",
+   "willing people",
+   "day of thy power",
+   "from the womb of the morning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -532,7 +227,243 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.05
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Augustine of Hippo",
+   "John Calvin",
+   "John Gill",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "range": "4-5",
+  "pericope_label": "The Lord hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek. The Lord at thy right hand shall strike through kings in the day of his wrath",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: Christ is priest in the flesh and for the victim from us; the stone that wounds and grinds."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: priest after Melchizedek; no successor; the oath; Calvin on the Mass."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon, Poole and Henry: the heart of the psalm; the oath; the wrath of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Ellicott on the priest who stands, the order, and the Lord at the right hand."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke on priest or prince and on the four kings of Genesis 14."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'after the order of Melchizedek' mean?",
+    "sides": [
+     {
+      "position": "Perpetual, God-appointed, royal and priestly, without succession",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "After the manner of, a union of king and priest first found in him",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is 'the Lord at thy right hand'?",
+    "sides": [
+     {
+      "position": "The Father",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Son (Adonai)",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Calls the Popish Mass an accursed sacrilege because Christ has no successor, reported as his own charge with the church's answer."
+   }
+  ],
+  "themes": [
+   "priest for ever",
+   "Melchizedek",
+   "the oath",
+   "day of his wrath"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "B",
+    "checked_by": "self",
+    "note": "Calvin reported as his charge; framing sentences are standard ones.",
+    "expansion": 0.07
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Augustine of Hippo",
+   "John Calvin",
+   "John Gill",
+   "C.H. Spurgeon",
+   "Matthew Poole",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry"
+  ],
+  "range": "6-7",
+  "pericope_label": "He shall judge among the heathen, he shall fill the places with the dead bodies... He shall drink of the brook in the way: therefore shall he lift up the head",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the brook as the flow of mortality, drunk in Christ's birth and death, and the lifted head as his exaltation."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin on the pursuit and on gentleness and terror; Gill prefers the joy at the right hand."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: not to be understood grossly; the pursuit; Henry on a judicial victory."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley takes the brook as sufferings; Clarke of travail."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB on the conqueror and the brook."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the brook in the way?",
+    "sides": [
+     {
+      "position": "The pursuit: a victor who drinks as he passes",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Ellicott",
+       "JFB",
+       "Poole",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Sufferings, then exaltation",
+      "holders": [
+       "Wesley",
+       "Augustine of Hippo",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The joy at the Father's right hand",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Reads the brook as the sufferings Christ drinks on the way to the right hand."
+   }
+  ],
+  "themes": [
+   "judge among the heathen",
+   "wound the head",
+   "brook in the way",
+   "lift up the head"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }
