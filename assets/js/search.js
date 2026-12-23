@@ -57,6 +57,18 @@ function _loadTopicsLite() {
     });
   return _topicsLite;
 }
+// Torrey's topics as [slug, title, verse count] (search-index/torrey-titles.json, 8 KB compressed), not the whole
+// book with its verses (126 KB), which the Topics row does not show.
+var _torreyTitles = null;
+function _loadTorreyTitles() {
+  if (_torreyTitles) return _torreyTitles;
+  _torreyTitles = _search.get('search-index/torrey-titles.json')
+    .then(function (d) { if (!Array.isArray(d)) throw new Error('no Torrey list'); return d; })
+    .catch(function () {
+      return _torreyLoad().then(function () { return (_torreyData || []).map(function (t) { return [t.slug, t.title, t.verses.length]; }); });
+    });
+  return _torreyTitles;
+}
 
 import { loadSectionData, findInBodies, searchSectionsFull } from './sections.js';
 import { wireRefLinks, wireRefEl } from './wire.js';
@@ -1089,11 +1101,11 @@ function _strongsCards(ns) {
 // Nave's topics (each a Question in Biblepedia, a Biblepedia article's Verses section, or a topic page under /answers/) and
 // Torrey's in one row. A subject that both have is shown once.
 function _exploreTopics(about, container) {
-  Promise.all([_loadTopicsLite(), _torreyLoad()]).then(function (d) {
+  Promise.all([_loadTopicsLite(), _loadTorreyTitles()]).then(function (d) {
     var list = (d[0] || []).map(function (t) { return { t: t.t, n: t.n, href: topicHref(t) }; });
     var have = new Set(list.map(function (t) { return t.t.toLowerCase(); })), seen = new Set(), res = [];
-    (_torreyData || []).forEach(function (t) {
-      if (!have.has(t.title.toLowerCase())) list.push({ t: t.title, n: t.verses.length, href: '/biblepedia/?torrey=' + encodeURIComponent(t.slug) });
+    (d[1] || []).forEach(function (t) {
+      if (!have.has(t[1].toLowerCase())) list.push({ t: t[1], n: t[2], href: '/biblepedia/?torrey=' + encodeURIComponent(t[0]) });
     });
     about.forEach(function (w) {
       _firstHits([w], list, function (t, re) { return re.test(t.t); }).hits.forEach(function (t) { if (!seen.has(t.href)) { seen.add(t.href); res.push(t); } });

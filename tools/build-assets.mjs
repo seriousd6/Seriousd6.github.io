@@ -383,6 +383,10 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
   });
   const json = JSON.stringify(core);
   fs.writeFileSync(path.join(sdir, 'topics.json'), json);
+  // Torrey's topics for the Search page's Topics row: slug, title and verse count only (8 KB compressed, where the
+  // whole data/torrey/torrey.json, verses and all, is 126 KB). Read by assets/js/search.js _loadTorreyTitles.
+  const torrey = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/torrey/torrey.json'), 'utf8'));
+  fs.writeFileSync(path.join(sdir, 'torrey-titles.json'), JSON.stringify(torrey.map((t) => [t.slug, t.title, (t.verses || []).length])));
   console.log(`[build-assets] search-index/topics.json: ${lite.length} topics, ${(json.length / 1024).toFixed(0)} KB; asked/: ${askedN} written answers (nave.json: ${(fs.statSync(path.join(ROOT, 'data/topical/nave.json')).size / 1024).toFixed(0)} KB)`);
 }
 

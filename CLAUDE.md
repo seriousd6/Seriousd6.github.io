@@ -60,7 +60,8 @@ branches are a scratch convenience only; master is the deliverable.
 `validate-synthesis.py` guard the data tree; `validate-topics-registry.py`
 guards discoverability; CI (`validate.yml`) runs all four plus the Commentary A
 quality gate (`audit-synthesis-quality.py --gate`), `node --check` over all JS,
-and the full production build on every push/PR.
+and the full production build on every push/PR. `bash scripts/validate-local.sh` runs the same steps on this
+computer before a push (`--pages` adds the page check).
 
 **Registry:** `data/books-content.json` is the ONE source of truth for what the
 site offers — `books[]` and `topical[]` drive `/studies/`. `/topics/index.html`

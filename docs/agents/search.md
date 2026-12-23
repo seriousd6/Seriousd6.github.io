@@ -104,7 +104,7 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
    files uncompressed over HTTP/1.1, which overstates both bytes and the cost of many small files.
 4. Search the words by hand in the built site (`node tools/check-pages.mjs --serve 4403`). Check
    the questions you meant to fix, and two or three that already worked.
-5. Validate the usual way: the full validate.sh, `node tools/check-bible-versions.mjs` and
+5. Validate the usual way: `bash scripts/validate-local.sh` (the steps of validate.yml), `node tools/check-bible-versions.mjs` and
    `node tools/check-pages.mjs`. The page check fails if the search score is under
    `SEARCH_LEAST` (94 since 2026-12-22, when the score was 97) in check-pages.mjs. Raise that number when the search improves; **never
    lower it** to let a change through.
