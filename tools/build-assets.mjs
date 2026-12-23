@@ -34,6 +34,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { foldTarget } from '../src/lib/topic-fold.mjs';   // reads ./data: the build runs from the site's folder
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -308,6 +309,8 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
 // slug, count, the words that ask for a written answer (w: 1 marks one), and the title only where it is not the slug in capitals
 // (topicsFrom in assets/js/search-index.js puts it back). A written answer's question and short answer are read only
 // for the topics a search picks: search-index/asked/<slug>.json. (This was topics-lite.json, 92 KB compressed.)
+// b: the Biblepedia article whose Verses section now holds a topic's verses (1 when it has the topic's own name), so a
+// search links /biblepedia/<id>/#verses and not the old page that forwards there (src/lib/topic-fold.mjs).
 {
   const nave = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/topical/nave.json'), 'utf8'));
   const lite = nave.filter(e => (e.verses || []).length > 0)
@@ -347,6 +350,8 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
     if (e.n) o.n = e.n;
     if (e.t !== e.s.replace(/-/g, ' ').toUpperCase()) o.t = e.t;
     if (e.k) o.k = e.k;
+    const to = foldTarget(e.s), id = to && /^\/biblepedia\/([^/]+)\//.exec(to)[1];
+    if (id) o.b = id === e.s ? 1 : id;
     if (e.q || e.a) { o.w = 1; fs.writeFileSync(path.join(adir, e.s + '.json'), JSON.stringify({ q: e.q, a: e.a })); askedN++; }
     return o;
   });

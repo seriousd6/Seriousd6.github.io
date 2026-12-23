@@ -1,10 +1,12 @@
 // The Biblepedia articles that get a page of their own, each with the data its page carries (#bp-page-data):
-// its index entry, its row of the link graph and its Nave's topics. Read by src/pages/biblepedia/[slug]/index.astro
+// its index entry, its row of the link graph, its Nave's topics and the verses of the topics folded into it (Step 14
+// piece 2: src/lib/topic-verses.mjs, drawn by assets/js/bp-verses.js). Read by src/pages/biblepedia/[slug]/index.astro
 // (inline in the page) and [slug]/data.json.js (the same data as a file, for a move to the article inside an open
 // Biblepedia page: biblepedia.js _bpPageFetch). One place, so the page and the file cannot disagree.
 // Ids that are unsafe in a path segment (a handful contain ';' or brackets) get no page and stay client-rendered via ?a=.
 import fs from 'node:fs';
 import path from 'node:path';
+import { versesFor } from './topic-verses.mjs';
 
 let _pages = null;
 export function biblepediaPages() {
@@ -23,6 +25,8 @@ export function biblepediaPages() {
       // Same rule as biblepedia.js _populateArticleBody.
       const naveSlugs = article.nave_slugs || (e.nave_topics || []).map(t => t.slug);
       const pageData = { entry: e, links: links[e.id] || null, nave: naveSlugs.map(s => naveBySlug.get(s)).filter(Boolean) };
+      const verses = versesFor(e.id);
+      if (verses) pageData.verses = verses;
       return { e, article, pageData };
     });
   return _pages;

@@ -1,15 +1,17 @@
 ---
 // /answers/ — the topics: by need, then A to Z. The written answers are Questions in Biblepedia now (/biblepedia/q/,
-// plan Step 14); a topic that has one links to it.
+// plan Step 14); a topic that has one links to it. A topic whose subject has a Biblepedia article links to that
+// article's Verses section (piece 2, src/lib/topic-fold.mjs); the rest keep their own page.
 import Base from '../../layouts/Base.astro';
 import { buildAnswerTopics, topicsByNeed } from '../../lib/answers-topics.mjs';
 import { questionUrl, questions } from '../../lib/questions.mjs';
+import { foldTarget } from '../../lib/topic-fold.mjs';
 
 const TC_SMALL = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'a', 'an', 'or']);
 const titleCase = (t) => t.toLowerCase().replace(/(^|[\s(-])([a-z][a-z']*)/g,
   (m, pre, w, off) => pre + ((off > 0 && TC_SMALL.has(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1)));
 const topics = buildAnswerTopics();
-const hrefOf = (e) => e.written ? questionUrl(e.slug) : `/answers/${e.slug}/`;
+const hrefOf = (e) => e.written ? questionUrl(e.slug) : foldTarget(e.slug) || `/answers/${e.slug}/`;
 // One-verse names belong to Biblepedia (answers-handover.mjs): their pages stay, but not in this list.
 const handed = topics.filter(e => e.bp).length;
 const needs = topicsByNeed().map(g => ({ name: g.name, list: g.list.map(e => ({ href: hrefOf(e), title: e.written ? e.written.question : titleCase(e.title) })) }));
@@ -58,8 +60,8 @@ const letters = Object.keys(byLetter).sort();
     </div>
     <h2>What does the Bible say about…</h2>
     <p class="ansx-sub">{entries.length} topics — from Nave's Topical Bible (1896), filled out with
-    text matches from the Berean Standard Bible — each with key verses, the full
-    reference list, and links deeper into the site. Or just type your question into
+    text matches from the Berean Standard Bible — each with key verses and the full
+    reference list. A topic with a Biblepedia article opens in that article's Verses section. Or just type your question into
     <a href="/search/">Search</a>. People and places the Bible names only once ({handed} of them) are in
     <a href="/biblepedia/">Biblepedia</a>.</p>
     {letters.map(L => (

@@ -9,9 +9,9 @@ const { to, title } = Astro.props;
   <meta charset="UTF-8" />
   <title>{title} — Kingdom Bible Study</title>
   <meta name="robots" content="noindex, follow" />
-  <link rel="canonical" href={`https://kingdombiblestudy.com${to}`} />
+  <link rel="canonical" href={`https://kingdombiblestudy.com${to.replace(/#.*$/, "")}`} />
   <meta http-equiv="refresh" content={`0; url=${to}`} />
-  <script is:inline define:vars={{ to }}>window.location.replace(to + window.location.hash);</script>
+  <script is:inline define:vars={{ to }}>window.location.replace(to.indexOf('#') === -1 ? to + window.location.hash : to);</script>
 </head>
-<body><p>“{title}” is now in Biblepedia: <a href={to}>{to}</a>.</p></body>
+<body><p>“{title}” is now in Biblepedia: <a href={to}>{to.replace(/#.*$/, '')}</a>.</p></body>
 </html>

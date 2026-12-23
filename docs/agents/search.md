@@ -50,6 +50,12 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
   kinds `a` and `b`. The `answers` scope is now "Topics" (kind `t`, `/answers/`). Their key verses are still read from
   `/answers/<slug>/key.json`, which every topic keeps. The score counts a Question link as it counted the old answer
   page: right only with a right verse in the first six.
+- **Topics folded into Biblepedia (plan Step 14 piece 2, live):** a topic whose subject has a Biblepedia article
+  (src/lib/topic-fold.mjs: the article of the same name, else the first that lists the topic among its Nave's topics)
+  is read in that article's Verses section, `/biblepedia/<id>/#verses`; its old `/answers/<slug>/` page forwards there
+  and leaves the sitemap and the site index. topics.json marks such a topic `b` (1: the article of the same name, else
+  its id) and search-index.js `topicHref` builds every topic link (lead, Explore). The score counts a `#verses` link as a
+  topic page. About 1,800 topics with no article keep their page.
 - **Still to do:** the site's page list (242 KB, could be split by kind), Torrey's topics (126 KB), smaller blocks of
   page lines; new questions for the newly searched parts and a timing check (step 6).
 - **Score watch:** the Step 8 refresh of the Genesis commentary (79bac2108, 333fb804c) moved the score from 97 to 96

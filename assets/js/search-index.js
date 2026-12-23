@@ -36,6 +36,12 @@ import { STOP, WEAK, ASKED, ASKED_TOGETHER } from './search-words.js';
 
 // search-index/topics.json → [{ s: slug, t: title, n: verse count, k: the words that ask for it, w: 1 if written }]: a title left out
 // is the slug in capitals (tools/build-assets.mjs). Fills the titles in place, once.
+// Where a topic is read: its Question in Biblepedia (w), the Verses section of the Biblepedia article that holds its
+// verses (b: 1 for the article of the same name, else the article's id), or its own topic page.
+export function topicHref(t) {
+  return t.w ? '/biblepedia/q/' + t.s + '/' : t.b ? '/biblepedia/' + (t.b === 1 ? t.s : t.b) + '/#verses' : '/answers/' + t.s + '/';
+}
+
 export function topicsFrom(d) {
   if (!Array.isArray(d)) return [];
   if (!d.filled) { d.forEach(function (t) { if (!t.t) t.t = t.s.replace(/-/g, ' ').toUpperCase(); }); d.filled = true; }
@@ -179,7 +185,7 @@ export function createSearch(getJson) {
       var f = [w, w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ies$/, 'y'), w + 's', w + 'es', w.replace(/y$/, 'ies'), w.replace(/(ing|ed)$/, ''), w.replace(/(ing|ed)$/, 'e'), w.replace(/e$/, '') + 'ing', w + 'ness'];
       return f.map(function (x) { return bySlug[x]; }).filter(Boolean)[0];
     }
-    function add(t, weight, sure) { if (t && !out.some(function (o) { return o.slug === t.s; })) out.push({ slug: t.s, title: t.t, n: t.n || 0, w: weight, sure: !!sure, question: t.q, short: t.a }); }
+    function add(t, weight, sure) { if (t && !out.some(function (o) { return o.slug === t.s; })) out.push({ slug: t.s, title: t.t, n: t.n || 0, w: weight, sure: !!sure, question: t.q, short: t.a, href: topicHref(t) }); }
     // A written answer says for itself which words ask for it. The rule that uses the most of them wins.
     list.map(function (t) {
       return { t: t, n: Math.max.apply(null, [0].concat((t.k || []).map(function (rule) {

@@ -8,7 +8,9 @@
 //   names, and no written answer. One-verse subjects that are ideas (ague, anatomy) keep their page.
 // CHANGE? The categories are Biblepedia's own (data/biblepedia/index.json). Used by src/lib/answers-topics.mjs, the
 //   answers pages and astro.config.mjs (sitemap); all read the same set from here.
-// VERIFY: /answers/ has no Abdi in its A to Z; /answers/abdi/ shows 2 Chronicles 29:12 and links /biblepedia/abdi/.
+//   Since Step 14 piece 2 (src/lib/topic-fold.mjs) every topic with an article forwards to that article's Verses
+//   section, these included; this set still keeps them out of the A to Z.
+// VERIFY: /answers/ has no Abdi in its A to Z; /answers/abdi/ forwards to /biblepedia/abdi/#verses (2 Chronicles 29:12).
 import fs from 'node:fs';
 import path from 'node:path';
 

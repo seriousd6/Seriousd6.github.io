@@ -5,6 +5,7 @@
 // This module is the one place that knows those addresses, the subject article of each question, and the
 // address rewrite for links written as /answers/<slug>/ in answer and article text.
 import fs from 'node:fs';
+import { foldTarget } from './topic-fold.mjs';
 
 const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const WRITTEN = read('./data/answers/written.json');
@@ -17,10 +18,13 @@ export const movedSlugs = new Set([...BY_SLUG.keys(), ...HUBS]);
 
 export const questionUrl = (slug) => `/biblepedia/q/${slug}/`;
 export const groupUrl = (group) => `/biblepedia/q/#g-${group}`;
-// "/answers/trinity/" → "/biblepedia/q/trinity/"; any other address is kept.
+// "/answers/trinity/" → "/biblepedia/q/trinity/"; a topic folded into an article (src/lib/topic-fold.mjs),
+// "/answers/sabbath/" → "/biblepedia/sabbath/#verses"; any other address is kept.
 export function questionHref(href) {
   const m = /^\/answers\/([a-z0-9-]+)\/(#.*)?$/.exec(href || '');
-  return m && movedSlugs.has(m[1]) ? questionUrl(m[1]) + (m[2] || '') : href;
+  if (!m) return href;
+  if (movedSlugs.has(m[1])) return questionUrl(m[1]) + (m[2] || '');
+  return (!m[2] && foldTarget(m[1])) || href;
 }
 // The same, inside HTML.
 export const rewriteLinks = (html) => String(html || '').replace(/href="(\/answers\/[a-z0-9-]+\/(?:#[^"]*)?)"/g, (m, h) => `href="${questionHref(h)}"`);

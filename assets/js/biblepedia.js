@@ -18,6 +18,7 @@ import {
 import { wireRefLinks } from './wire.js';
 import { loadBPTag } from './bp-lite.js';
 import { createSiteSearch } from './site-search.js';
+import { versesHtml, wireVerses } from './bp-verses.js';
 import { showEncycArticle, showEncycBrowse, fillEncycHome, encycSearchHtml, encycLookup } from './encyclopedia.js';
 import { KL as L } from './kbs-map.js';
 import { addBaseMap } from './base-map.js';
@@ -1561,6 +1562,10 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   // Facet sections: closely-related sub-topics folded in as collapsible, anchored <details> (e.g.
   // the Wrath of God under God). Each was its own article whose ?a= link now redirects here#anchor.
   html += _facetSectionsHtml(bpArticle);
+  // Verses: the topic lists whose old pages (/answers/<slug>/) now forward to #verses (page data "verses",
+  // src/lib/topic-verses.mjs; Step 14 piece 2).
+  var pdv = _bpPageData(slug) && _bpPageData(slug).verses;
+  if (pdv) html += '<section id="verses" class="bp-verses">' + versesHtml(pdv, term, READER_URL) + '</section>';
 
   // Easton's — open by default when no synthesis, else collapsed
   var eastonTag  = bpArticle && bpArticle.intro ? 'details' : 'div';
@@ -1611,6 +1616,7 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
     m.renderDiagrams(bodyEl.querySelector('.bp-diagrams'), slug);
   }).catch(function () { /* offline without the module: the article reads fine without it */ });
   wireRefLinks(bodyEl);
+  if (bodyEl.querySelector('#verses')) wireVerses(bodyEl.querySelector('#verses'));
   bodyEl.querySelectorAll('[data-wikilink-src]').forEach(function (srcBody) {
     _wikifyLinks(srcBody, slug);
   });

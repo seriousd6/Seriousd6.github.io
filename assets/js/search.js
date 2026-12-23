@@ -35,7 +35,7 @@ import {
 } from './core.js';
 
 import { _naveLoad, _naveData } from './library.js';
-import { createSearch, decodeVerseId, phraseScore, stemWord, topicsFrom, wordsOf } from './search-index.js';
+import { createSearch, decodeVerseId, phraseScore, stemWord, topicHref, topicsFrom, wordsOf } from './search-index.js';
 import { STOP, WEAK } from './search-words.js';
 import { createSiteSearch, SCOPES } from './site-search.js';
 
@@ -560,7 +560,7 @@ function _leads(query, res, results) {
     var id = names.map(function (n) { return _articleFor(articles, n); }).filter(Boolean)[0], article = id && ['Article', _bpHref(id)];
     if (book) leads.push({ kind: 'Book', title: book.name, links: [['Read it', READER_URL + '?ref=' + encodeURIComponent(book.name + ' 1')]].concat(article ? [article] : []) });
     else if (topic && topic.question) leads.push({ kind: 'Question', title: topic.question, sub: topic.short, links: [['Read the answer', '/biblepedia/q/' + topic.slug + '/']].concat(article ? [article] : []) });
-    else if (topic && !(res.word && topic.n < 5)) leads.push({ kind: 'Topic', title: _niceTitle(topic.title), links: [[topic.n + (topic.n === 1 ? ' verse' : ' verses'), '/answers/' + topic.slug + '/']].concat(article ? [article] : []) });
+    else if (topic && !(res.word && topic.n < 5)) leads.push({ kind: 'Topic', title: _niceTitle(topic.title), links: [[topic.n + (topic.n === 1 ? ' verse' : ' verses'), topic.href]].concat(article ? [article] : []) });
     else if (article) leads.push({ kind: 'Article', title: _bpTitle(articles, id), links: [['Read it', article[1]]] });
     // A study, when every word that names it is in the query or its topics.
     var about = new Set([].concat.apply(res.words, res.topics.map(function (t) { return t.slug.split('-'); })).concat(book ? [bookId] : []).map(stemWord));
@@ -1086,11 +1086,11 @@ function _strongsCards(ns) {
 }
 
 // ── Explore: Topics ───────────────────────────────────────────────────────
-// Nave's topics (each has a topic page under /answers/, or a Question in Biblepedia when it has a written answer) and
+// Nave's topics (each a Question in Biblepedia, a Biblepedia article's Verses section, or a topic page under /answers/) and
 // Torrey's in one row. A subject that both have is shown once.
 function _exploreTopics(about, container) {
   Promise.all([_loadTopicsLite(), _torreyLoad()]).then(function (d) {
-    var list = (d[0] || []).map(function (t) { return { t: t.t, n: t.n, href: (t.w ? '/biblepedia/q/' : '/answers/') + t.s + '/' }; });
+    var list = (d[0] || []).map(function (t) { return { t: t.t, n: t.n, href: topicHref(t) }; });
     var have = new Set(list.map(function (t) { return t.t.toLowerCase(); })), seen = new Set(), res = [];
     (_torreyData || []).forEach(function (t) {
       if (!have.has(t.title.toLowerCase())) list.push({ t: t.title, n: t.verses.length, href: '/biblepedia/?torrey=' + encodeURIComponent(t.slug) });

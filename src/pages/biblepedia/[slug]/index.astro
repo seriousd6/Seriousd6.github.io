@@ -21,6 +21,7 @@ import Base from '../../../layouts/Base.astro';
 import BpSearchBar from '../../../components/BpSearchBar.astro';
 import { questionUrl, questionsAbout, rewriteLinks } from '../../../lib/questions.mjs';
 import { biblepediaPages } from '../../../lib/biblepedia-pages.mjs';
+import { versesHtml } from '../../../../assets/js/bp-verses.js';
 
 export async function getStaticPaths() {
   const written = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8')).answers;
@@ -114,6 +115,7 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
             </div>
           )}
           <div class="bp-synthesis" set:html={rewriteLinks(article.intro)} />
+          {pageData.verses && <section id="verses" class="bp-verses" set:html={versesHtml(pageData.verses, term, '/read/')} />}
         </div>
         <aside class="bp-article__sidebar">
           <div class="bp-sidebar-panel">

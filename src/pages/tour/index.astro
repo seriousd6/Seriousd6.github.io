@@ -7,7 +7,7 @@
 // live deep links. It runs on the generic entry, so the .ref chip in step 1
 // opens the real verse modal right here on the page: the tour demonstrates
 // itself. Every link below is a real, tested deep link — keep them working
-// (reader ?ref/?study=1/?strongs=, /biblepedia/<id>/, /answers/<slug>/).
+// (reader ?ref/?study=1/?strongs=, /biblepedia/<id>/, /biblepedia/<id>/#verses).
 import Base from '../../layouts/Base.astro';
 
 const STEPS = [
@@ -49,7 +49,7 @@ const STEPS = [
     n: 6,
     title: 'Ask the question behind the verse',
     body: 'John 3:16 is about love. Ask the site “what does the Bible say about love?” — or any question like it — and get a real answer: hundreds of verses, organized, every one tappable.',
-    href: '/answers/love/',
+    href: '/biblepedia/love/#verses',
     link: 'What the Bible says about love',
   },
   {

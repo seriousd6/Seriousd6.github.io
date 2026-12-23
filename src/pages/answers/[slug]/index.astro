@@ -9,13 +9,16 @@
 // wires them straight into the verse modal — the static page IS the feature;
 // nothing replaces it on load.
 //
-// A written answer's old address (/answers/<slug>/) sends the reader to its Question in Biblepedia (plan Step 14).
+// A written answer's old address (/answers/<slug>/) sends the reader to its Question in Biblepedia (plan Step 14), and a
+// topic whose subject has a Biblepedia article sends the reader to that article's Verses section (piece 2,
+// src/lib/topic-fold.mjs). Only topics with no article keep a page here.
 import fs from 'node:fs';
 import Base from '../../../layouts/Base.astro';
 import MovedTo from '../../../components/MovedTo.astro';
 import { buildAnswerTopics } from '../../../lib/answers-topics.mjs';
 import { versePreview } from '../../../lib/bsb-text.mjs';
 import { questionUrl } from '../../../lib/questions.mjs';
+import { foldTarget } from '../../../lib/topic-fold.mjs';
 
 export async function getStaticPaths() {
   const bpIndex = JSON.parse(fs.readFileSync('./data/biblepedia/index.json', 'utf8'));
@@ -28,10 +31,12 @@ export async function getStaticPaths() {
   return entries.map((e, i) => {
     // A written answer is a Question in Biblepedia now (plan Step 14): its old address sends the reader there.
     if (e.written) return { params: { slug: e.slug }, props: { moved: questionUrl(e.slug), title: e.written.question } };
+    const folded = foldTarget(e.slug);
+    if (folded) return { params: { slug: e.slug }, props: { moved: folded, title: `What the Bible says about ${titleCase(e.title)}` } };
     const related = [];
     for (let d = 1; related.length < 6 && d < 40; d++) {
       for (const j of [i - d, i + d]) {
-        if (related.length < 6 && entries[j] && !entries[j].bp && !entries[j].written) related.push({ slug: entries[j].slug, title: titleCase(entries[j].title) });
+        if (related.length < 6 && entries[j] && !entries[j].bp && !entries[j].written) related.push({ href: foldTarget(entries[j].slug) || `/answers/${entries[j].slug}/`, title: titleCase(entries[j].title) });
       }
     }
     return {
@@ -126,7 +131,7 @@ const exploreHref = `/search/?q=${encodeURIComponent(String(title).toLowerCase()
 
     <div class="ans-rel">
       <h2>Nearby topics</h2>
-      {related.map(r => <a href={`/answers/${r.slug}/`}>{r.title}</a>)}
+      {related.map(r => <a href={r.href}>{r.title}</a>)}
     </div>
   </div>
 </main>

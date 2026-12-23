@@ -66,7 +66,7 @@ const SEARCH_LEAST = 94;   // raise it when the search improves; never lower it 
 const CHECKS = [
   { name: 'Search, a question', url: '/search/?q=should+christians+keep+the+sabbath', ready: `document.querySelectorAll('[data-explore-section="notes"] .omni-note').length > 0`,
     test: `(() => { const bad = [], open = [...document.querySelectorAll('[data-explore-section]')].filter(s => !s.hidden);
-      if (!document.querySelector('.search-lead a[href="/answers/sabbath/"]')) bad.push('the Sabbath topic does not lead');
+      if (!document.querySelector('.search-lead a[href="/biblepedia/sabbath/#verses"]')) bad.push('the Sabbath topic does not lead to its verses in Biblepedia');
       if (open.some(s => !+s.dataset.n)) bad.push('a group that found nothing is shown');
       if (document.getElementById('bsw-search-input').clientWidth < 400) bad.push('the search box is too narrow for a question');
       return bad; })()` },
@@ -145,10 +145,18 @@ const CHECKS = [
       if (!document.querySelector('.ansx-need a[href="/biblepedia/q/prayer/"]')) bad.push('Prayer is not under a need, as a Question');
       if (!document.querySelector('.ansx-list a[href="/biblepedia/q/trinity/"]')) bad.push('the A to Z does not send Trinity to its Question');
       if (document.querySelector('.ansx-list a[href="/answers/abdi/"]')) bad.push('Abdi, named once, is still in the A to Z');
-      if (!document.querySelector('.ansx-list a[href="/answers/zabdi/"]')) bad.push('the A to Z lost a name with more verses');
+      if (!document.querySelector('.ansx-list a[href="/biblepedia/zabdi/#verses"]')) bad.push('the A to Z lost a name with more verses, or does not send it to its article');
+      if (!document.querySelector('.ansx-list a[href="/answers/actions-at-law/"]')) bad.push('a topic with no article lost its own page');
       return bad; })()` },
-  { name: 'A name named once points to Biblepedia', url: '/answers/abdi/', ready: `document.readyState === 'complete'`,
-    test: `[...(document.querySelector('a.ans-go[href="/biblepedia/abdi/"]') ? [] : ['no way to the Biblepedia article']), ...(/2 Chronicles 29:12/.test(document.querySelector('main').textContent) ? [] : ['the verse is missing']), ...(document.querySelector('meta[name="robots"][content^="noindex"]') ? [] : ['search engines are not told to prefer Biblepedia'])]` },
+  { name: 'An old topic address arrives at its verses in Biblepedia', url: '/answers/abdi/', ready: `location.pathname === '/biblepedia/abdi/' && !!document.querySelector('#verses .bp-q-verse')`,
+    test: `[...(location.hash === '#verses' ? [] : ['the address lost #verses']), ...(/2 Chronicles 29:12/.test(document.getElementById('verses').textContent) ? [] : ['the verse is missing'])]` },
+  { name: 'An article holds its topic\'s verses', url: '/biblepedia/sabbath/', ready: `!!document.querySelector('#verses .bp-q-verse')`,
+    test: `(() => { const bad = [], v = document.getElementById('verses');
+      if (v.querySelectorAll('.bp-q-verse').length < 4) bad.push('fewer than four key verses');
+      if (!/What the Bible says about/i.test(v.textContent)) bad.push('the section has no heading');
+      if (!v.querySelector('details')) bad.push('no list of every reference');
+      if (v.compareDocumentPosition(document.querySelector('.bp-synthesis')) & Node.DOCUMENT_POSITION_FOLLOWING) bad.push('the verses come before the article');
+      return bad; })()` },
   { name: 'A long Biblepedia article', url: '/biblepedia/atonement/', ready: `document.querySelectorAll('.bp-synthesis h3').length > 3`,
     test: `[...([...document.querySelectorAll('.bp-synthesis h3')].some((h) => h.textContent.length > 70) ? ['a heading has swallowed its paragraph'] : []), ...(document.querySelectorAll('.bp-synthesis li').length > 3 ? [] : ['the list is missing'])]` },
   { name: 'Biblepedia points to the answer', url: '/biblepedia/marriage/', ready: `!!document.querySelector('#bp-asked-body a')`,
@@ -876,7 +884,7 @@ CHECKS.push({ name: 'Library: an old address opens the full list', url: '/librar
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/answers/', '/biblepedia/q/', '/biblepedia/q/trinity/', '/biblepedia/q/suicide/', '/biblepedia/q/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john-13-21/7/', '/study-guides/mark-1-8/', '/study-guides/mark-1-8/5/', '/study-guides/mark-8-16/9/', '/study-guides/mark-8-16/leader/', '/study-guides/genesis-1-11/1/', '/study-guides/genesis-12-50/', '/study-guides/genesis-12-50/9/', '/study-guides/james/leader/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/11/', '/study-guides/john-1-12/leader/', '/study-guides/john-1-12/all/', '/study-guides/john-13-21/', '/study-guides/john-13-21/6/', '/study-guides/john-13-21/leader/'])
+  '/studies/', '/answers/actions-at-law/', '/biblepedia/sabbath/#verses', '/answers/', '/biblepedia/q/', '/biblepedia/q/trinity/', '/biblepedia/q/suicide/', '/biblepedia/q/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john-13-21/7/', '/study-guides/mark-1-8/', '/study-guides/mark-1-8/5/', '/study-guides/mark-8-16/9/', '/study-guides/mark-8-16/leader/', '/study-guides/genesis-1-11/1/', '/study-guides/genesis-12-50/', '/study-guides/genesis-12-50/9/', '/study-guides/james/leader/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/11/', '/study-guides/john-1-12/leader/', '/study-guides/john-1-12/all/', '/study-guides/john-13-21/', '/study-guides/john-13-21/6/', '/study-guides/john-13-21/leader/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */
@@ -975,14 +983,15 @@ const openTab = async () => {
 
 /* ── The search: how many real questions find a right answer in the first three results ──
    Every link in the results counts as one result, from the top. A verse is right when it falls inside a passage
-   the list expects. A page is right when the list names it; a topic page must also show a right verse beside it.
+   the list expects. A page is right when the list names it; a topic page (a Question, a topic or an article's Verses
+   section, /biblepedia/<id>/#verses) must also show a right verse beside it.
    The "held-back" questions are never used to tune the search, so their score shows whether a change is general. */
 const SEARCH_READ = `(() => { const out = document.getElementById('bsw-search-output'), h = []; if (!out) return null;
   const top = out.getBoundingClientRect().top;
   for (const e of out.querySelectorAll('a[data-ref], a[href]')) { if (e.closest('[hidden]') || !e.getClientRects().length || e.closest('.bsw-search-result__text, blockquote, .search-answers-more')) continue;
     if (e.dataset.ref) h.push({ ref: e.dataset.ref }); else { const u = new URL(e.href), q = u.searchParams;
       const id = q.get('entry') || q.get('strongs') || q.get('s') || q.get('doc') || u.pathname.split('/').filter(Boolean).pop();
-      h.push({ page: id, topic: /^\\/(answers|biblepedia\\/q)\\//.test(u.pathname) }); }
+      h.push({ page: id, topic: /^\\/(answers|biblepedia\\/q)\\//.test(u.pathname) || u.hash === '#verses' }); }
     if (h.length >= 12) break; }
   return { busy: !!out.querySelector('.omni-loading'), hits: h, text: out.innerText.length }; })()`;
 async function measureSearch() {

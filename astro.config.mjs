@@ -5,9 +5,11 @@ import fs from 'node:fs';
 import rootStatics from './tools/root-statics.mjs';
 import { handedToBiblepedia } from './src/lib/answers-handover.mjs';
 import { movedSlugs } from './src/lib/questions.mjs';
+import { foldTarget } from './src/lib/topic-fold.mjs';
 
 // One-verse name pages under /answers/ point to Biblepedia (answers-handover.mjs) and stay out of the sitemap, as do the
-// old addresses of the written answers, which are Questions in Biblepedia now (src/lib/questions.mjs).
+// old addresses of the written answers, which are Questions in Biblepedia now (src/lib/questions.mjs), and of the topics
+// whose verses are in a Biblepedia article now (src/lib/topic-fold.mjs).
 const _handed = new Set([...handedToBiblepedia(), ...movedSlugs]);
 
 // The runtime data tree (data/, fonts, icons) stays at the repo root so the
@@ -31,7 +33,7 @@ export default defineConfig({
     // ~4.6k static pages (biblepedia articles, library docs) are worth
     // surfacing to crawlers; robots.txt at the repo root points here.
     sitemap({
-      filter: (page) => { const m = /\/answers\/([^/]+)\/?$/.exec(page); return !(m && _handed.has(m[1])); },
+      filter: (page) => { const m = /\/answers\/([^/]+)\/?$/.exec(page); return !(m && (_handed.has(m[1]) || foldTarget(m[1]))); },
       // GitHub Pages answers a folder address without its closing slash with a 301, so every
       // sitemap entry cost crawlers a redirect. A page built from src/pages/x.astro is x.html;
       // everything else is a folder (x/index.html) and gets its slash.
