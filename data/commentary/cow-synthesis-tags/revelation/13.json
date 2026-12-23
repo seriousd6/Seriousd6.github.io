@@ -1,121 +1,101 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "John Wesley",
+   "Matthew Henry",
+   "Matthew Henry's Concise Commentary",
+   "C.I. Scofield",
    "Victorinus of Pettau",
-   "Bede"
+   "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Marvin Vincent"
   ],
   "range": "1",
   "pericope_label": "The beast rising out of the sea",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and JFB read the beast as the God-opposed world power, Rome in John's day, or the power of every age."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "several"
+    "summary": "Gill, Barnes and Clarke read the first beast as the papacy or the Latin empire."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "several"
+    "prevalence": "single",
+    "summary": "Wesley reads the beast from the sea as the Romish papacy and the sea as Europe."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "several"
+    "prevalence": "single",
+    "summary": "Victorinus reads the beast as the kingdom of Antichrist's time, a people mingled of many nations."
    }
   ],
   "debates": [
    {
-    "q": "Who stood upon the sand?",
+    "question": "Who or what is the beast from the sea?",
     "sides": [
      {
-      "a": "The dragon: so the versions and the Alexandrian copy, and the connection requires it",
-      "who": [
-       "John Gill",
-       "Charles Ellicott"
+      "position": "The world power of every age, opposed to God",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "a": "The dragon, halted on his way to war with the rest of her seed",
-      "who": [
-       "A.T. Robertson"
+      "position": "The Roman Empire of John's day and its emperors",
+      "holders": [
+       "Robertson"
       ]
      },
      {
-      "a": "The seer himself, as it seemed to him, though still in a rapture",
-      "who": [
-       "Matthew Henry",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What power is the beast?",
-    "sides": [
-     {
-      "a": "The Roman Empire, whose emperors took blasphemous divine titles",
-      "who": [
-       "A.T. Robertson"
+      "position": "A final ten-kingdom confederation under an emperor",
+      "holders": [
+       "Scofield",
+       "Victorinus"
       ]
      },
      {
-      "a": "The secular Roman power that upheld the church of Rome",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "a": "The Roman papacy, a mixed power, prince and false prophet at once",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "a": "The kingdom of the time of Antichrist, gathered from many nations",
-      "who": [
-       "Victorinus of Pettau"
-      ]
-     },
-     {
-      "a": "The body of the devil, springing from the people of the ungodly",
-      "who": [
-       "Bede"
+      "position": "The papacy or the Latin empire",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Wesley",
+       "Clarke"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Adam Clarke insists that the symbol be fixed from Scripture first, taking the angel&rsquo;s own explanation of Daniel&rsquo;s fourth beast as decisive that a beast is a kingdom"
+   {
+    "voice": "John Wesley",
+    "note": "Reads the sea as Europe and the beast as the Romish papacy; says the beast comes up twice."
+   },
+   {
+    "voice": "Victorinus of Pettau",
+    "note": "Reads the beast as the kingdom of Antichrist's time."
+   }
   ],
   "themes": [
-   "beast",
-   "Daniel",
-   "Rome",
-   "Antichrist",
-   "blasphemy"
+   "The dragon on the shore",
+   "The beast from the sea",
+   "Seven heads and ten horns",
+   "Names of blasphemy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -133,111 +113,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "John Gill",
+   "Adam Clarke"
   ],
   "range": "2-3",
   "pericope_label": "His deadly wound was healed",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "single"
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "majority"
+    "summary": "Ellicott, Robertson and Vincent read the beast as the world-power whose deathblow is Christ's victory or Nero's death, with a revival."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Clarke read the wounded head as the pagan or imperial head of Rome, wounded by the empire's fall or paganism's end."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "single"
+    "summary": "Barnes calls the wound among the most perplexing questions of the book."
    }
   ],
   "debates": [
    {
-    "q": "Why does the beast combine three animals?",
+    "question": "What is the wounded head that is healed?",
     "sides": [
      {
-      "a": "Rome was in fact made up of the empires Daniel figured separately",
-      "who": [
-       "Albert Barnes",
-       "A.T. Robertson"
+      "position": "Nero, whose death was followed by the Nero redivivus rumours",
+      "holders": [
+       "Robertson"
       ]
      },
      {
-      "a": "It represents every form of world-power swift to shed blood",
-      "who": [
-       "Charles Ellicott"
+      "position": "The deathblow Christ dealt the world-power, which only seems healed",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "a": "The leopard points to the Greek empire, which the Latin resembled",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the head wounded to death?",
-    "sides": [
-     {
-      "a": "The most perplexing question in the book; the heads are both hills and dynasties",
-      "who": [
-       "Albert Barnes"
+      "position": "The imperial head, wounded at the empire's fall and restored in a revived empire",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Scofield"
       ]
      },
      {
-      "a": "The imperial power, ended in the west and healed by a new line of emperors",
-      "who": [
-       "Adam Clarke",
-       "John Gill"
-      ]
-     },
-     {
-      "a": "The death of Nero, with the pretenders after him and Domitian as Nero again",
-      "who": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "a": "The blow struck at the Cross, whose fruits are delayed rather than lost",
-      "who": [
-       "Charles Ellicott"
+      "position": "The pagan emperors overthrown by the Christian emperors",
+      "holders": [
+       "Poole"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Charles Ellicott compares the three beasts of the vision to those that hindered the poet from ascending the pleasant mount"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Takes the deathblow as dealt by Christ's victory and the healing as the world-power's apparent revival."
+   },
+   {
+    "voice": "A.T. Robertson",
+    "note": "Links the wound to Nero's death and the Nero redivivus rumour, with Domitian as a second Nero."
+   }
   ],
   "themes": [
-   "beast",
-   "Daniel",
-   "Rome",
-   "Nero",
-   "victory delayed"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Leopard, bear and lion",
+   "The dragon gives power",
+   "The deadly wound healed",
+   "The world wonders after the beast"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -255,96 +219,74 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill"
   ],
   "range": "4-6",
   "pericope_label": "The world worships the dragon and the beast; blasphemies for forty-two months",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": [
-     "Albert Barnes",
-     "Charles Ellicott",
-     "A.T. Robertson"
-    ]
+    "summary": "Ellicott, Robertson and JFB read the worship as emperor-worship and the blasphemy as parody of God's name, within a limited time given by God."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Clarke read the worship as the religious or civil subjection of the empire's subjects."
    }
   ],
   "debates": [
    {
-    "q": "Is the homage paid to the dragon actual worship?",
+    "question": "What is the worship of the dragon and the beast?",
     "sides": [
      {
-      "view": "Reverence to a superior power, not open adoration of Satan as God, though in effect his",
-      "who": [
-       "Albert Barnes"
+      "position": "Emperor-worship and idolatry, which is devil-worship",
+      "holders": [
+       "Robertson",
+       "Gill"
       ]
      },
      {
-      "view": "Literal devil-worship; the beast is only the tool by which Satan receives it",
-      "who": [
-       "A.T. Robertson"
+      "position": "Civil subjection to emperors as deliverers",
+      "holders": [
+       "Poole"
       ]
      },
      {
-      "view": "The voluntary religious subjection of a church to the empire that protects it",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Worship offered to the devil in the images, angels and departed saints",
-      "who": [
-       "John Gill"
+      "position": "Religious subjection of Latin Christians to the revived empire",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "q": "What are the forty and two months?",
+    "question": "What are the forty-two months?",
     "sides": [
      {
-      "view": "Prophetic days, so twelve hundred and sixty years, with the starting point unknown",
-      "who": [
-       "Adam Clarke",
-       "Albert Barnes"
+      "position": "The limited time of the world-power",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "The familiar symbolic period, simply the limited time of the world-power",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "A question of the verb: working signs for that duration, or merely doing time",
-      "who": [
-       "A.T. Robertson"
+      "position": "1,260 years whose beginning cannot be fixed",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -352,22 +294,25 @@
   ],
   "outliers": [
    {
-    "who": "A.T. Robertson",
-    "view": "Turns the beast-worship on the present, calling modern self-worship the same idolatry and naming might-makes-right as its creed"
+    "voice": "Charles Ellicott",
+    "note": "Finds consolation in 'was given': the beast has no power beyond what God permits."
+   },
+   {
+    "voice": "A.T. Robertson",
+    "note": "Sees the cry about the beast as a parody of Exodus 15:11 and links the worship to Nero."
    }
   ],
   "themes": [
-   "worship",
-   "idolatry",
-   "blasphemy",
-   "providence",
-   "persecution",
-   "prophetic chronology"
+   "Worship of the dragon",
+   "Who is like the beast",
+   "A mouth speaking great things",
+   "Forty-two months",
+   "Blasphemy against God's tabernacle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -385,92 +330,52 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "7-8",
   "pericope_label": "War on the saints, universal worship, and the Lamb&rsquo;s book of life",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": [
-     "Albert Barnes",
-     "Charles Ellicott",
-     "A.T. Robertson"
-    ]
+    "summary": "Ellicott, Robertson, Vincent and JFB read the war on the saints as real suffering that does not conquer their fidelity, and connect the foundation of the world with the slain Lamb."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Barnes read the book of life as election and the Lamb's slaying as God's purpose from eternity."
    }
   ],
   "debates": [
    {
-    "q": "In what sense does the beast overcome the saints?",
+    "question": "Does 'from the foundation of the world' go with 'written' or with 'slain'?",
     "sides": [
      {
-      "view": "Literally and historically, in wars and inquisitions that killed them by the hundred thousand",
-      "who": [
-       "John Gill",
-       "Adam Clarke",
-       "Albert Barnes"
+      "position": "With 'slain': the Lamb slain in God's eternal counsel",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Vincent"
       ]
      },
      {
-      "view": "Not a conquest of their fidelity; only that they must suffer or submit",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "A textual point first &mdash; the clause is missing from good witnesses &mdash; and then simply that no one escaped the beast&rsquo;s rule",
-      "who": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Does from the foundation of the world attach to slain or to written?",
-    "sides": [
-     {
-      "view": "To slain, as the common version has it, though the other construction makes sense",
-      "who": [
-       "Albert Barnes",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "Both are possible; the simple order favours slain, and either way the security of the saints rests on eternal love",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "To slain, but of the foundation of the Christian world, dated from the crucifixion",
-      "who": [
-       "Adam Clarke"
+      "position": "With 'written': the names were written from the world's foundation",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -478,23 +383,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Shrinks every universal in the passage to the Latin west &mdash; the earth, all kindreds and tongues, even the foundation of the world itself, mean the Christian empire and its beginning"
+    "voice": "John Gill",
+    "note": "Reads the book of life as election, with names written from the foundation of the world."
    }
   ],
   "themes": [
-   "persecution",
-   "martyrdom",
-   "election",
-   "perseverance",
-   "textual criticism",
-   "atonement"
+   "War with the saints",
+   "Authority over every nation",
+   "The book of life",
+   "The Lamb slain from the foundation of the world"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -511,91 +414,56 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Adam Clarke"
   ],
   "range": "9-10",
   "pericope_label": "The call to hear, and the law of retribution on captor and swordsman",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": [
-     "Albert Barnes",
-     "Charles Ellicott",
-     "A.T. Robertson"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, Robertson and JFB read verse 10 as a word to the saints: accept captivity and the sword with faith and patience."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill, Poole, Barnes and Vincent read verse 10 as retribution on the persecutor in kind."
    }
   ],
   "debates": [
    {
-    "q": "Is verse 10 a threat to the persecutor or a counsel to the persecuted?",
+    "question": "Is verse 10 a warning to persecutors or a word to the persecuted?",
     "sides": [
      {
-      "view": "A law of retribution: the conquering power will suffer what it inflicted",
-      "who": [
-       "Albert Barnes",
-       "Adam Clarke",
-       "John Gill"
+      "position": "A warning that the persecutor will suffer what he inflicts",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Poole",
+       "Vincent",
+       "Clarke"
       ]
      },
      {
-      "view": "A warning to the saints that the Church conquers by suffering, and that taking up the sword would be fatal to their success",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Both &mdash; the first clause forbids Christians to resist force with force, the second draws the persecutor&rsquo;s end",
-      "who": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the patience and faith of the saints?",
-    "sides": [
-     {
-      "view": "Keeping God&rsquo;s retributive justice in view under persecution",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Refusing world-like methods of self-rescue",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Faithfulness rather than belief &mdash; submission to the inevitable",
-      "who": [
-       "A.T. Robertson"
+      "position": "A word to the saints: endure captivity and the sword, do not take up the sword",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "JFB"
       ]
      }
     ]
@@ -603,25 +471,20 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Sets aside the reading generally accepted in his day and makes the verse a caution against the saints arming themselves rather than a consolation about their fate"
+    "voice": "Charles Ellicott",
+    "note": "Reads the verse as calling the saints to the weapons of faith and patience, not the weapons of their foes."
    }
   ],
   "themes": [
-   "retribution",
-   "non-resistance",
-   "endurance",
-   "martyrdom",
-   "providence",
-   "discernment"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "He that hath an ear",
+   "Captivity and the sword",
+   "Retribution in kind",
+   "The patience and faith of the saints"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -639,111 +502,56 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "C.I. Scofield",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "11-12",
   "pericope_label": "The second beast from the earth, lamb-horned and dragon-voiced",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Robertson read the second beast as the false prophet: earthly wisdom, or provincial power, serving the world-power."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Albert Barnes",
-     "Charles Ellicott",
-     "A.T. Robertson"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Barnes takes the two beasts as the same power in different forms."
    }
   ],
   "debates": [
    {
-    "q": "What power is the second beast?",
+    "question": "Who is the beast from the earth?",
     "sides": [
      {
-      "view": "The papacy in its spiritual and ecclesiastical character, the same antichrist in another light",
-      "who": [
-       "John Gill",
-       "Matthew Henry",
-       "Albert Barnes"
+      "position": "Worldly wisdom and culture serving the world-power",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "The Romish hierarchy specifically, dated from its emancipation from the civil power",
-      "who": [
-       "Adam Clarke"
+      "position": "The provincial power imitating imperial persecution",
+      "holders": [
+       "Robertson"
       ]
      },
      {
-      "view": "Not a historical body but world-power guided by earthly wisdom",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The provincial power that imitated Rome in persecution &mdash; the Protestant reading falls outside the imagery",
-      "who": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Why does this beast rise from the earth and the first from the sea?",
-    "sides": [
-     {
-      "view": "Sea for the agitated conditions that bore the secular power, land for the settled ones that bore the spiritual",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "Sea for the passions of mankind, earth for consolidated human thought and culture",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Earth means the Latin world, so the beast rises from subjection inside it",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Perhaps to localise him in Asia Minor rather than give him world-wide scope",
-      "who": [
-       "A.T. Robertson"
+      "position": "The last ecclesiastical head, Antichrist the person",
+      "holders": [
+       "Scofield"
       ]
      }
     ]
@@ -751,23 +559,21 @@
   ],
   "outliers": [
    {
-    "who": "A.T. Robertson",
-    "view": "Names the Reformation reading of the two beasts, credits its plausibility, and then rejects it as outside what the imagery can bear"
+    "voice": "C.I. Scofield",
+    "note": "Takes the second beast as Antichrist the person, the last ecclesiastical head."
    }
   ],
   "themes": [
-   "antichrist",
-   "ecclesiastical power",
-   "deception",
-   "emperor worship",
-   "church and state",
-   "symbolism"
+   "The beast from the earth",
+   "Two horns like a lamb",
+   "Spoke as a dragon",
+   "The false prophet"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -784,89 +590,49 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Gill",
+   "Marvin Vincent",
+   "Albert Barnes"
   ],
   "range": "13-14",
   "pericope_label": "Lying wonders, the deception of the dwellers on earth, and the image of the beast",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": [
-     "Albert Barnes",
-     "Charles Ellicott",
-     "A.T. Robertson"
-    ]
+    "summary": "Ellicott, Robertson, JFB and Vincent read the signs as deceptive wonders to be tested by doctrine and God's revealed will."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Gill and Barnes read the fire from heaven as lying or pretended wonders."
    }
   ],
   "debates": [
    {
-    "q": "Who can be deceived by the beast&rsquo;s signs?",
+    "question": "What is the image of the beast?",
     "sides": [
      {
-      "view": "Only the reprobate; the elect are secured against such deception",
-      "who": [
-       "John Gill"
+      "position": "The emperor's likeness on a coin, standard or statue",
+      "holders": [
+       "Robertson"
       ]
      },
      {
-      "view": "Whoever has lost the will to ask whether a thing is right",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The public at large, whose gullibility Christ warned would reach even the elect if it could",
-      "who": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the image made to the beast?",
-    "sides": [
-     {
-      "view": "A coin, standard, bust or statue set up for the imperial cult",
-      "who": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "A person &mdash; the supreme ecclesiastical ruler of the Latin empire, not the emperor",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The deified spirit of worldliness rather than any object",
-      "who": [
-       "Charles Ellicott"
+      "position": "A likeness, representation and manifestation of the beast",
+      "holders": [
+       "Vincent"
       ]
      }
     ]
@@ -874,22 +640,20 @@
   ],
   "outliers": [
    {
-    "who": "Albert Barnes",
-    "view": "Argues the case from the newspapers of his own month, dating his page and citing a report of a picture of the Virgin whose eyes had moved"
+    "voice": "Charles Ellicott",
+    "note": "Applies the lying wonders to worldliness in every age: Right is might, not Might is right."
    }
   ],
   "themes": [
-   "false miracles",
-   "deception",
-   "election",
-   "emperor worship",
-   "discernment",
-   "idolatry"
+   "Great signs",
+   "Fire from heaven",
+   "Deceiving the earth-dwellers",
+   "An image to the beast"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -907,17 +671,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "15": {
   "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Bede"
   ],
   "range": "15",
   "pericope_label": "Breath given to the image, and death for refusing it worship",
@@ -925,70 +691,35 @@
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": [
-     "Albert Barnes",
-     "Charles Ellicott",
-     "A.T. Robertson"
-    ]
+    "summary": "Ellicott, Robertson and JFB read the breath given the image as the semblance of life that worldly wisdom or emperor-worship gives."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Bede says the beast's agent counterfeits the Spirit and makes the image useful for teaching."
    }
   ],
   "debates": [
    {
-    "q": "What is the image that receives breath?",
+    "question": "What does it mean to give breath to the image?",
     "sides": [
      {
-      "view": "The restored Roman civil power, vivified by an act of the Papacy",
-      "who": [
-       "Albert Barnes"
+      "position": "Wisdom gives a semblance of life to a doomed cause",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "view": "The pope himself &mdash; a private man until the clergy elect him and so give him life",
-      "who": [
-       "Adam Clarke"
+      "position": "Magical tricks and ventriloquism, as with Simon Magus",
+      "holders": [
+       "Robertson",
+       "Vincent"
       ]
      },
      {
-      "view": "A system working conjuring tricks, the speaking image being ventriloquism",
-      "who": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "No mechanism at all; wisdom lends a semblance of life to a doomed cause",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Is the homage demanded of the image civil or religious?",
-    "sides": [
-     {
-      "view": "Civil homage, allegiance to a jurisdiction on pain of death",
-      "who": [
-       "Albert Barnes"
-      ]
-     },
-     {
-      "view": "Religious worship, which Christians died rather than render",
-      "who": [
-       "Charles Ellicott",
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "A rite of adoration, robes, crowning and kissing of the feet",
-      "who": [
-       "Adam Clarke"
+      "position": "A counterfeit of the Spirit",
+      "holders": [
+       "Bede"
       ]
      }
     ]
@@ -996,25 +727,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Opens the verse with a Hindu parallel, the consecration by incantation that gives a new idol eyes and a soul and with them a legal right to worship"
+    "voice": "Bede",
+    "note": "Reads the breath as a counterfeit of the Spirit of truth, with fire."
    }
   ],
   "themes": [
-   "idolatry",
-   "emperor worship",
-   "martyrdom",
-   "ecclesiastical power",
-   "conscience",
-   "persecution"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Breath to the image",
+   "The image speaks",
+   "Slain who refuse",
+   "Emperor worship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1032,88 +758,55 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "16": {
   "voices": [
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
-   "A.T. Robertson"
+   "Marvin Vincent",
+   "Bede"
   ],
   "range": "16-17",
   "pericope_label": "The mark on hand and forehead, and the ban on buying and selling",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Albert Barnes",
-     "A.T. Robertson"
-    ]
+    "prevalence": "majority",
+    "summary": "Robertson, JFB and Gill read the mark as a brand of ownership and allegiance, from slave and soldier marks, imperial seals and phylacteries."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Bede reads the mark as the mystery of iniquity received by hypocrites in practice and profession."
    }
   ],
   "debates": [
    {
-    "q": "What is the mark of the beast?",
+    "question": "Is the mark visible or symbolic?",
     "sides": [
      {
-      "view": "Latin worship &mdash; the mass and offices in Latin, the badge of one church against all others",
-      "who": [
-       "Adam Clarke"
+      "position": "A visible stamp or brand, as on slaves and soldiers",
+      "holders": [
+       "Robertson",
+       "Gill"
       ]
      },
      {
-      "view": "A brand of ownership, like the master&rsquo;s name on a slave",
-      "who": [
-       "Albert Barnes"
+      "position": "Not visible but symbolical of allegiance",
+      "holders": [
+       "JFB"
       ]
      },
      {
-      "view": "The imperial seal known from the papyri, stamped with the emperor&rsquo;s name and image",
-      "who": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the ban on buying and selling?",
-    "sides": [
-     {
-      "view": "A first-century boycott of those who would not worship the emperor",
-      "who": [
-       "A.T. Robertson"
-      ]
-     },
-     {
-      "view": "Medieval interdict, documented from councils, synods and bulls against dissenters",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A claim of jurisdiction over commerce, and so over the wealth of nations",
-      "who": [
-       "Albert Barnes"
+      "position": "The mystery of iniquity received in practice and profession",
+      "holders": [
+       "Bede"
       ]
      }
     ]
@@ -1121,22 +814,20 @@
   ],
   "outliers": [
    {
-    "who": "A.T. Robertson",
-    "view": "Argues the mark from business papyri and branding practice rather than from church history, and treats name and number as one thing written two ways"
+    "voice": "Bede",
+    "note": "Reads the mark as the mystery of iniquity, received by hypocrites."
    }
   ],
   "themes": [
-   "persecution",
-   "commerce",
-   "excommunication",
-   "emperor worship",
-   "allegiance",
-   "symbolism"
+   "The mark on hand and forehead",
+   "Small and great",
+   "No buying or selling",
+   "The name and number"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1154,96 +845,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson"
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Victorinus of Pettau",
+   "Bede"
   ],
   "range": "18",
   "pericope_label": "Here is wisdom: the number of the beast",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": [
-     "Albert Barnes",
-     "Charles Ellicott",
-     "A.T. Robertson"
-    ]
+    "summary": "Ellicott, Robertson and Vincent treat 666 as a name in Hebrew or Greek letters, Nero Caesar the most favoured, and Vincent calls the solutions a jungle."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Victorinus and Bede read the number as Teitan or Titan, or other names for Antichrist, a man in whom Satan dwells."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Poole reports readings of the number as a definite number of years or an indefinite number of errors."
    }
   ],
   "debates": [
    {
-    "q": "What name yields six hundred and sixty-six?",
+    "question": "What name does 666 give?",
     "sides": [
      {
-      "view": "The Greek word for the Latin man, spelt with the diphthong",
-      "who": [
-       "Albert Barnes"
+      "position": "Nero Caesar, in Hebrew letters",
+      "holders": [
+       "Ellicott",
+       "Robertson",
+       "Barnes"
       ]
      },
      {
-      "view": "Not that word, whose spelling forbids it, but the Greek for the Latin kingdom",
-      "who": [
-       "Adam Clarke"
+      "position": "Lateinos, the Latin or Roman power, as Irenaeus found",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "Perhaps Nero Caesar in Hebrew letters, which also explains the variant reading &mdash; but who can tell?",
-      "who": [
-       "A.T. Robertson"
+      "position": "Teitan or Titan, a name for the final Antichrist",
+      "holders": [
+       "Victorinus",
+       "Bede"
       ]
      },
      {
-      "view": "No name at all; the number is symbolic of what falls short of seven",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What kind of wisdom does the verse call for?",
-    "sides": [
-     {
-      "view": "Interpretive skill at an enigma, deliberately obscured to protect the writer",
-      "who": [
-       "Albert Barnes",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Moral rather than intellectual wisdom; treating it as a conundrum sacrifices the book&rsquo;s dignity",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "A puzzle that has drawn all sorts of solutions and remains undecided",
-      "who": [
-       "A.T. Robertson"
+      "position": "A number of years, or an indefinite number of errors",
+      "holders": [
+       "Poole"
       ]
      }
     ]
@@ -1251,22 +917,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Reads the number forward rather than backward, as a coming age of culture and science so nearly perfect that faith is thought an impertinence"
+    "voice": "Charles Ellicott",
+    "note": "Holds that moral wisdom, not ingenuity, reads the number, and that it shows the beast imperfect."
    }
   ],
   "themes": [
-   "prophecy",
-   "gematria",
-   "antichrist",
-   "textual variants",
-   "worldliness",
-   "wisdom"
+   "Here is wisdom",
+   "The number of a man",
+   "666 or 616",
+   "Nero Caesar and Lateinos",
+   "Teitan"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1284,8 +949,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  }

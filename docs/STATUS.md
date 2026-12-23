@@ -8,6 +8,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-23 (Step 8 second synthesis refresh: Revelation 11–15 and 21–22 live (batches 115, 117, 54 passages).
+> N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Revelation 1–10 and Exodus 1–15 live (batches 113–114, 118–120,
 > 180 passages); new seats for Revelation and the OT. N - theology's changes are in.)
 > 2026-12-23 (Step 8: second synthesis refresh planned on David's word: Revelation and the rest of the Old Testament,
