@@ -1,65 +1,99 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin"
   ],
   "range": "1-3",
   "pericope_label": "The word of the LORD concerning the dearth",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott take the Hebrew plural as the withholding of rain and discuss the date; Ellicott and Poole place it under Jehoiakim."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the drought as a foretold sign that the people would otherwise put down to the stars; Gill sets out the chapter in order."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole weighs the dates; Henry takes the title as covering the prophet's prayers; Scofield reads the drought as a covenant sign already seen under Ahab."
    }
   ],
   "debates": [
-   "When the drought occurred",
-   "Whether the little ones sent for water are children or servants",
-   "Why prayers are called the word of the Lord"
+   {
+    "question": "When did the drought fall?",
+    "sides": [
+     {
+      "position": "Under Jehoiakim, from the fast of Jeremiah 36:9",
+      "holders": [
+       "Poole",
+       "Ellicott (not earlier than his reign)"
+      ]
+     },
+     {
+      "position": "In the siege or the start of Zedekiah's reign",
+      "holders": [
+       "Poole (reporting others)"
+      ]
+     },
+     {
+      "position": "One cannot say; the plural points to repeated droughts",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the nobles' \"little ones\"?",
+    "sides": [
+     {
+      "position": "Menial servants",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Their own children",
+      "holders": [
+       "Clarke",
+       "Gill (as one sense)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke doubts that any particular dearth is meant, holding the calamity a standing risk of the climate"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone ties the drought to the covenant signs of Deuteronomy 28 and the example of Ahab."
+   }
   ],
   "themes": [
-   "Judgment announced before the event so it cannot be mistaken for chance",
-   "Mourning for the trouble rather than for the sin",
-   "Figures multiplied to arouse a stupefied people",
-   "Grief expressed by covering the head"
+   "the dearth",
+   "a drought as a sign",
+   "the gates languish",
+   "nobles and servants",
+   "empty cisterns"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -77,67 +111,97 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "4-6",
   "pericope_label": "The ground is chapt; the hind forsaketh her young",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Clarke discuss the Hebrew words for the cracked ground, the jackals or crocodiles and the wind-snuffing creatures."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the beasts' suffering as an unmistakable sign of God's vengeance; Gill adds the Targum and Jarchi."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the animals' distress as a plea to God and as a lesson on providence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke give the habits of the hind and the dragon or hippopotamus."
    }
   ],
   "debates": [
-   "Whether the word rendered chapt means cracked or struck with terror",
-   "What creature the word rendered dragons denotes",
-   "Whether the high places are hill-tops or watercourses"
+   {
+    "question": "What are the creatures that \"snuffed up the wind like dragons\"?",
+    "sides": [
+     {
+      "position": "Dragons, as Aristotle and Pliny describe them",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Jackals",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Crocodiles, or boas and pythons",
+      "holders": [
+       "Ellicott (reporting others)",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The hippopotamus, or the wild asses themselves",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott concedes that the vivid English rendering chapt has no basis in the Hebrew and derives from a translator he names"
+   {
+    "voice": "Matthew Henry",
+    "note": "Reads the animals' distress as a plea with God, and shames those who waste on lusts what their families need."
+   }
   ],
   "themes": [
-   "Nature described as sharing the shame of its tillers",
-   "Instinct overridden by want",
-   "A drought severe enough to exhaust the most enduring animal",
-   "Repetition used to deepen the picture"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the chapt ground",
+   "the ashamed ploughmen",
+   "the hind that forsakes her young",
+   "wild asses on the heights",
+   "the creatures groan for man's sin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -155,19 +219,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.25
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "7-9",
   "pericope_label": "Thou hope of Israel, why shouldest thou be as a stranger in the land",
@@ -175,46 +242,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin makes the confession public and rests the plea on God's name and covenant, against any satisfactions of our own; Gill reads the Hope of Israel of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch weigh the rare Hebrew words and the covenant appeal."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry make the glory of God's name the best plea in prayer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke gloss testify, astonied and the sons' plea."
    }
   ],
   "debates": [
-   "Why the prophet includes himself in the confession",
-   "What the rare word rendered astonied means",
-   "Whether hope names the people&rsquo;s disposition or God&rsquo;s promise"
+   {
+    "question": "On what ground can the people ask for help?",
+    "sides": [
+     {
+      "position": "God's name and covenant alone, with no satisfaction of our own",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The people's own works of satisfaction",
+      "holders": [
+       "Calvin (the view he rejects)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that hope here describes anything in the people at all, since he holds hope among them extinct"
+   {
+    "voice": "John Calvin",
+    "note": "Alone turns the prayer against a doctrine of satisfactions."
+   }
   ],
   "themes": [
-   "A private prayer published to rouse others",
-   "Covenant as the only ground of the plea",
-   "Daring images of God as absent or helpless",
-   "Faith recovering in the last clause of the prayer"
+   "our iniquities testify",
+   "for thy name's sake",
+   "the hope of Israel",
+   "a stranger and a wayfarer",
+   "called by thy name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -232,20 +315,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "10-12",
   "pericope_label": "Thus have they loved to wander; pray not for this people",
@@ -253,53 +338,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin limits the prohibition to the decreed exile and keeps prayer for the remnant; Gill agrees on spiritual good."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read \"thus\" back to verse 7 and note the quotation of Hosea 8:13."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry take the prohibition as a doom on the impenitent and Henry compares Moses' intercession."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley read the prohibition as a sign of ripeness for judgment."
    }
   ],
   "debates": [
-   "How far the prohibition of prayer extends",
-   "Whether the rejected fast and sacrifice were hypocritical",
-   "What the opening particle of the tenth verse refers back to"
+   {
+    "question": "How far does \"pray not for this people\" reach?",
+    "sides": [
+     {
+      "position": "Only to the decreed exile and outward good; prayer for the remnant and for eternal life remains",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "To any hope that prayer would turn the judgment while they would not hear",
+      "holders": [
+       "Henry",
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott declines to call the fast and sacrifice hypocritical, holding only that they came too late"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Will not assume the fast and offering were hypocritical, only too late."
+   }
   ],
   "themes": [
-   "A people no longer called his own",
-   "Wandering loved rather than merely fallen into",
-   "Intercession itself forbidden",
-   "Worship offered after the time for it has passed"
+   "pray not for this people",
+   "loved to wander",
+   "fasting and sacrifice unheard",
+   "sword, famine and pestilence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -317,62 +411,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Keil and Delitzsch"
   ],
   "range": "13-14",
   "pericope_label": "The prophets say, Ye shall not see the sword",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read \"assured peace\" and the four forms of false prophecy from the Hebrew."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin makes the answer a rule for testing every claimed prophecy; Gill stresses the three marks of a true prophet."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry treat the prophets' lie as a bold usurping of God's name and Jeremiah's excuse as charity."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Clarke grants the plea as a mitigation but says the people were without proof of the prophets' mission."
    }
   ],
   "debates": [
-   "Whether being deceived by false prophets mitigates the people&rsquo;s guilt",
-   "Whether the opening exclamation expresses grief or astonishment",
-   "What the four named forms of false prophecy are"
+   {
+    "question": "Does the false prophets' deceit excuse the people?",
+    "sides": [
+     {
+      "position": "A mitigation that God does not admit, since the people had warning",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Jeremiah's charitable plea, which the Lord overrules",
+      "holders": [
+       "Henry",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke answers the plea of deception by observing that the people accepted those prophets without proof of their mission"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Compares the decay of the prophetic schools to the mendicant orders of medieval Christendom."
+   }
   ],
   "themes": [
-   "A prophet pleading for people he is forbidden to pray for",
-   "A prophetic order degenerated into seekers of popularity",
-   "Assured peace preferred to a discipline that leads somewhere",
-   "Discrimination required of those who hear prophecy"
+   "ye shall not see the sword",
+   "assured peace",
+   "lies in my name",
+   "I sent them not",
+   "vision, divination, a thing of nought"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -390,65 +507,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "15-16",
   "pericope_label": "By sword and famine shall those prophets be consumed",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Clarke read the sentence as retribution in kind and set it in the history of Jehoiakim and Nebuchadnezzar."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin holds the deceived responsible for their own deception; Gill adds the unburied dead."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry warn ministers who speak for God what he has not said, and the people who believe them."
    }
   ],
   "debates": [
-   "Why those who were deceived share the deceivers&rsquo; punishment",
-   "Whether the last word of the sixteenth verse means wickedness or punishment",
-   "How the two verses should be joined"
+   {
+    "question": "Does the deceived people share the guilt of the false prophets?",
+    "sides": [
+     {
+      "position": "Yes, they sought falsehood and are punished for it",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "They are punished because they preferred the lie to the truth Jeremiah proclaimed",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin repunctuates the passage so that prophets and people form one subject, against the received division"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone sets the oracle in Jehoiakim's revolt against Nebuchadnezzar."
+   }
   ],
   "themes": [
-   "Deceivers perishing in the calamity they denied",
-   "Credulity treated as culpable rather than unfortunate",
-   "Itching ears as the opening falsehood needs",
-   "Complaint of severity forestalled"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "prophets consumed by what they denied",
+   "the people cast out unburied",
+   "pour their wickedness upon them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -466,70 +595,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.33
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole"
   ],
   "range": "17-18",
   "pericope_label": "Let mine eyes run down with tears night and day",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Clarke read the verses as the germ of Lamentations and name the calamities in history."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the weeping as a spectacle God bids the prophet set before an unmoved people; Gill reads the siege."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole take the tears as the minister's sorrow over the sinner's death, and the language as the prophets' usual past tense for the future."
    }
   ],
   "debates": [
-   "Whether the direction to speak revokes the earlier ban on prayer",
-   "What the wandering of prophet and priest means",
-   "Whether the sword and famine words are nouns or participles"
+   {
+    "question": "Is this lamentation also the revoking of the prohibition to pray?",
+    "sides": [
+     {
+      "position": "Yes, or at least a discouragement and not a prohibition",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "No, it is a spectacle of grief for the people to see",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"prophet and priest go about into a land they know not\" mean?",
+    "sides": [
+     {
+      "position": "Exile in Babylon",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Go trafficking about the land, taking no notice",
+      "holders": [
+       "JFB (reporting Horsley)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports and rejects a reading that makes the wandering prophets pedlars trafficking in their own predictions"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone names the three blows: Pharaoh-necho, Nebuchadnezzar's tribute and famine."
+   }
   ],
   "themes": [
-   "Grief commanded as a public spectacle",
-   "A prophet told to say aloud what he already felt",
-   "Nowhere left that is not a place of death",
-   "Language that becomes the seed of a later book of laments"
+   "let mine eyes run down with tears",
+   "the virgin daughter broken",
+   "the slain in the field and the starving in the city",
+   "the germ of Lamentations"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -547,62 +701,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin"
   ],
   "range": "19-20",
   "pericope_label": "Hast thou utterly rejected Judah?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch read the question and the confession from the Hebrew and the covenant background."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the prayer as a form the faithful may use in exile, and as a goad to the people; Gill speaks for the few faithful."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry hold that Jeremiah did not take the prohibition as absolute."
    }
   ],
   "debates": [
-   "Whether the prophet is disobeying the ban on prayer",
-   "Whom the plural of the confession speaks for",
-   "Why the fathers&rsquo; iniquity is confessed along with their own"
+   {
+    "question": "Who speaks in verses 19-22?",
+    "sides": [
+     {
+      "position": "The prophet, as the voice of the few faithful",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The people plead, Jeremiah being forbidden",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Jeremiah prays in the people's name, though they did not join him",
+      "holders": [
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds the confession a form dictated for posterity rather than a report of what the people actually felt"
+   {
+    "voice": "John Calvin",
+    "note": "Says the prayer is written down as a form for the faithful in exile, who would have nothing left but to confess."
+   }
   ],
   "themes": [
-   "Intercession resumed against an explicit prohibition",
-   "Promise used as the argument of prayer",
-   "Confession standing for repentance and not replacing it",
-   "Inherited guilt confessed as aggravation rather than excuse"
+   "hast thou utterly rejected Judah",
+   "we looked for peace",
+   "we acknowledge our wickedness",
+   "the iniquity of our fathers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -620,67 +796,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "21-22",
   "pericope_label": "Are there any among the vanities of the Gentiles that can cause rain?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read the throne of glory as the temple and the plea as an appeal to God's name and covenant."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin sees a double verb of anxiety and a prayer for the small true Church; Gill finds the covenant never broken by God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry hold the plea from God's honour, scriptures, sanctuary and covenant, and trust in him as the God of nature."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley takes the throne as the house of David or the temple; Clarke reads it as the temple."
    }
   ],
   "debates": [
-   "What the throne of thy glory refers to",
-   "Whether a covenant already broken by one party still binds the other",
-   "Whether prayer that argues with God is proper"
+   {
+    "question": "What is \"the throne of thy glory\"?",
+    "sides": [
+     {
+      "position": "The temple, or the ark in it",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch",
+       "Henry",
+       "Wesley (as one reading)",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Jerusalem, the city of the great King",
+      "holders": [
+       "Gill (with Kimchi)",
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The throne of the house of David",
+      "holders": [
+       "Wesley (as one reading)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues that the covenant was necessarily annulled by the people&rsquo;s breach, where the others treat the appeal to it as valid"
+   {
+    "voice": "John Gill",
+    "note": "Notes that God never breaks his covenant though man does, while still holding that prayer to him not to is proper."
+   }
   ],
   "themes": [
-   "A plea resting on God&rsquo;s character rather than on any extenuation",
-   "Broken clauses as the form the agony takes",
-   "Rain claimed as the prerogative of one God alone",
-   "Expostulation defended as the language of piety"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "do not abhor us",
+   "the throne of thy glory",
+   "remember thy covenant",
+   "the vanities of the Gentiles",
+   "the God who gives rain"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -698,8 +902,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }

@@ -1,103 +1,244 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Keil and Delitzsch"
   ],
   "range": "1-4",
   "pericope_label": "Righteous art thou, O Lord, when I plead with thee: yet let me talk with thee of thy judgments: Wherefore doth the way of the wicked prosper? wherefore are all they happy that deal very treacherously? Thou hast planted them, yea, they have taken root: they grow, yea, they bring forth fruit: thou art near in their mouth, and far from their reins. But thou, O Lord, knowest me: pull them out like sheep for the slaughter. How long shall the land mourn, and the herbs of every field wither, for the wickedness of them that dwell therein?",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch and Ellicott work the grammar and the text: the fidelity phrase attaches to the heart and marks its relation to God, prepare is better rendered devote, and the closing boast carries a variant reading."
+    "summary": "Henry and Poole present the prophet as pleading to learn, not to accuse, and hold to God’s righteousness before the argument begins."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill and Calvin both set God's righteousness first as a fixed principle, then split on the prophet himself: Gill grants a real temptation resisted, Calvin denies any shaking and reads the complaint as indignation aimed past a deaf people."
+    "summary": "Calvin and Gill set the complaint beside Psalm 73, take providence as granted and read the prayer against the wicked as zeal for the prophet’s office."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley keep the difficulty personal and practical, vice in affluence against piety in poverty, ways just but dark, and want the sinners pulled out so the land may be relieved."
+    "summary": "Wesley and Clarke say the ways are just but dark, and that the wicked prosper only in form of religion."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry treats the confession of God's righteousness as armour put on before the argument begins, and narrows the prosperous to hypocrites."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch tie the complaint to the plot of chapter 11 and the metaphor of planting to the sharp prayer of verse 3."
    }
   ],
   "debates": [
    {
-    "question": "Was the prophet himself shaken by the prosperity of the wicked?",
-    "positions": [
+    "question": "How should the last clause of verse 4 be read?",
+    "sides": [
      {
-      "position": "Yes, he stood under a real temptation and had to steady himself before arguing.",
-      "held_by": [
-       "John Gill",
-       "Matthew Henry",
-       "Adam Clarke",
-       "Charles Ellicott"
+      "position": "The wicked say the prophet will not see their end",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Poole"
       ]
      },
      {
-      "position": "He was not accusing but seeking satisfaction: the ways are just, only dark.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "No, the address to God is a device of indignation, spoken past a deaf people.",
-      "held_by": [
-       "John Calvin"
+      "position": "The wicked say God does not see their ways, as in the Septuagint",
+      "holders": [
+       "Ellicott",
+       "JFB (reporting Rosenmuller)"
       ]
      }
     ]
    },
    {
-    "question": "Who are the prosperous wicked?",
-    "positions": [
+    "question": "Is the prayer “pull them out like sheep for the slaughter” fitting?",
+    "sides": [
      {
-      "position": "Hypocrites, who have God on their lips and nowhere else.",
-      "held_by": [
-       "Matthew Henry",
-       "Keil and Delitzsch"
+      "position": "It is zeal for the prophet’s office and for God, not private revenge",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "position": "The conspirators of the preceding chapter.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Vice in affluence, taken generally.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "It shows the natural impatience of suffering, as in Psalms 69 and 109",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "Did God really plant them?",
-    "positions": [
+    "question": "Why does the land mourn?",
+    "sides": [
      {
-      "position": "Yes, every good thing even of the wicked comes from God, who fixed the bounds of their settlement.",
-      "held_by": [
-       "John Gill",
-       "John Calvin"
+      "position": "A drought sent for the wickedness of its inhabitants",
+      "holders": [
+       "Gill",
+       "K&D",
+       "Poole"
       ]
      },
      {
-      "position": "The words are the prophet's distrust speaking: they flourish so that one would think God had planted them.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "The beasts and birds suffer, which shows the people’s guilt",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Distress made worse by the men who enriched themselves from it",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Says the prophet takes it as granted that God’s providence governs the world, and so does not touch the notion that fortune governs it."
+   }
+  ],
+  "themes": [
+   "righteous art thou",
+   "the prosperity of the wicked",
+   "near in their mouth",
+   "the land mourns"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin",
+   "C.I. Scofield"
+  ],
+  "range": "5-6",
+  "pericope_label": "If thou hast run with the footmen, and they have wearied thee, then how canst thou contend with horses? and if in the land of peace, wherein thou trustedst, they wearied thee, then how wilt thou do in the swelling of Jordan? For even thy brethren, and the house of thy father, even they have dealt treacherously with thee; yea, they have called a multitude after thee: believe them not, though they speak fair words unto thee.",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the two proverbs as a fortiori and set Anathoth against Jerusalem."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin refuses to read the answer as a rebuke of the prophet’s boldness, and takes it as God’s defence of him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole weighs the two ways the proverb has been taken and prefers the one about greater dangers at Jerusalem."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke take the verse as a warning of heavier trials after small ones."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the answer to the prophet’s complaint?",
+    "sides": [
+     {
+      "position": "If lesser trials weary him, greater ones lie ahead, from Jerusalem and from the swelling of Jordan",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "JFB",
+       "K&D"
+      ]
+     },
+     {
+      "position": "If he cannot find out the plans of the men of his own town, how can he understand God’s providence",
+      "holders": [
+       "Gill (reporting Kimchi)",
+       "Poole"
+      ]
+     },
+     {
+      "position": "God is not checking him but defending him as one who spoke through a divine fervour",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is “the swelling of Jordan”?",
+    "sides": [
+     {
+      "position": "The river overflowing in harvest time",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Clarke",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The wooded banks where lions lurk",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the brethren of verse 6?",
+    "sides": [
+     {
+      "position": "Literal brothers of the house of his father",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The men of Anathoth of the same priestly line",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Poole",
+       "Wesley"
       ]
      }
     ]
@@ -106,23 +247,173 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "claim": "Records a variant behind the older Greek in which the closing boast is not that the enemies will outlive the prophet but that God does not see their ways."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Turns the suffering of innocent cattle and birds into an argument from the lesser to the greater: if God has long punished beasts that have no fault, those whose fault it is cannot be spared."
+    "note": "Suggests the proverb the Lord quoted, that a prophet has no honour in his own country, probably began in Jeremiah’s experience."
    }
   ],
   "themes": [
-   "Righteous art thou, O Lord, when I plead with thee: yet let me talk with thee of thy judgments: Wherefore doth the way of the wicked prosper? wherefore are all they happy that deal very treacherously?",
-   "Thou hast planted them, yea, they have taken root: they grow, yea, they bring forth fruit: thou art near in their mouth, and far from their reins.",
-   "But thou, O Lord, knowest me: thou hast seen me, and tried mine heart toward thee: pull them out like sheep for the slaughter, and prepare them for the day of slaughter.",
-   "How long shall the land mourn, and the herbs of every field wither, for the wickedness of them that dwell therein? the beasts are consumed, and the birds; because they said, He shall not see our last end."
+   "footmen and horses",
+   "land of peace",
+   "swelling of Jordan",
+   "brethren who deal treacherously"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Calvin",
+   "John Wesley"
+  ],
+  "range": "7-10",
+  "pericope_label": "I have forsaken mine house, I have left mine heritage; I have given the dearly beloved of my soul into the hand of her enemies. Mine heritage is unto me as a lion in the forest; it crieth out against me: therefore have I hated it. Mine heritage is unto me as a speckled bird, the birds round about are against her; come ye, assemble all the beasts of the field, come to devour. Many pastors have destroyed my vineyard, they have trodden my portion under foot.",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB hear the Lord speaking in the first person and treat the images as pieces of a poem of judgment."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hold that the covenant does not prevent the Lord from judging, and that the beasts and shepherds are the Chaldeans."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say the people had provoked God to leave the temple, and that the pastors are mostly civil rulers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke take the verses as a plain forsaking of the temple and a handing over to enemies."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are the “many pastors” of verse 10?",
+    "sides": [
+     {
+      "position": "The Chaldean leaders and other foreign shepherds",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The rulers of the people whose rule had ruined the land",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "A fuller list of earlier foes, the Philistines, Moabites, Ammonites, Assyrians, Egyptians and Chaldeans",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the “speckled bird”?",
+    "sides": [
+     {
+      "position": "A bird of prey, perhaps a rare vulture",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A bird of many colours that other birds flock round, like Judah mixed with idols",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A bird of prey stained with blood",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin (reporting others)"
+      ]
+     },
+     {
+      "position": "A hyena, as in the Septuagint and the Arabic",
+      "holders": [
+       "JFB (reporting)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the chapter one continuous discourse?",
+    "sides": [
+     {
+      "position": "Fragmentary pieces written at intervals and arranged without headings",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A continuous reply to the prophet’s complaint",
+      "holders": [
+       "JFB",
+       "K&D"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Thinks the chapter may hold fragmentary pieces written at intervals, arranged without headings."
+   }
+  ],
+  "themes": [
+   "I have forsaken my house",
+   "heritage as a lion",
+   "speckled bird",
+   "many pastors"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -145,463 +436,115 @@
    }
   }
  },
- "5": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "5-6",
-  "pericope_label": "If thou hast run with the footmen, and they have wearied thee, then how canst thou contend with horses? and if in the land of peace, wherein thou trustedst, they wearied thee, then how wilt thou do in the swelling of Jordan? For even thy brethren, and the house of thy father, even they have dealt treacherously with thee; yea, they have called a multitude after thee: believe them not, though they speak fair words unto thee.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch and Ellicott take both halves of the answer as proverbs contrasting a smaller task with a greater, and Ellicott refuses to decide between the flood and the jungle of Jordan for want of data."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill identifies the brethren with the men of Anathoth; Calvin reports the reading that makes God himself the horseman and rejects it, holding that the prophet spoke from divine fervour and needed no checking."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley read the verse as a warning of worse to come, Wesley setting Anathoth against the capital and Clarke venturing an identification of the footmen and horses with actual national armies."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the answer a rebuke of the prophet or a preparation for worse?",
-    "positions": [
-     {
-      "position": "A rebuke of his impatience.",
-      "held_by": [
-       "Keil and Delitzsch",
-       "Charles Ellicott",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "A warning of greater dangers ahead rather than a reproof.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Not a rebuke at all: he spoke from divine fervour and needed no checking.",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What do the footmen and the horses stand for?",
-    "positions": [
-     {
-      "position": "The men of Anathoth against the king, court and priests of the capital.",
-      "held_by": [
-       "John Wesley",
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Actual armies, infantry nations against Chaldean cavalry, though the words stay proverbial.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "A general contrast of a smaller trial with a greater in the prophet's own office.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is the swelling of Jordan?",
-    "positions": [
-     {
-      "position": "The river overflowing its banks at harvest.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "The flood driving lions and beasts from the thickets to ravage the country.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Undecidable: the phrase may mean the flood or the pride of the jungle, and there are no data for deciding.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who are the brethren that dealt treacherously?",
-    "positions": [
-     {
-      "position": "The men of Anathoth, his own townsmen and fellow priests.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Actual kin of his own father's house.",
-      "held_by": [
-       "Charles Ellicott",
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Both his town and his own family.",
-      "held_by": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Suggests that the saying about a prophet having no honour in his own country and his own house probably had its origin in Jeremiah's experience here."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Observes that to raise a cry after a man who has already turned his back and declined the fight is the mark of a settled hatred rather than of ordinary enmity."
-   }
-  ],
-  "themes": [
-   "If thou hast run with the footmen, and they have wearied thee, then how canst thou contend with horses? and if in the land of peace, wherein thou trustedst, they wearied thee, then how wilt thou do in the swelling of Jordan?",
-   "For even thy brethren, and the house of thy father, even they have dealt treacherously with thee; yea, they have called a multitude after thee: believe them not, though they speak fair words unto thee."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.19
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "7-10",
-  "pericope_label": "I have forsaken mine house, I have left mine heritage; I have given the dearly beloved of my soul into the hand of her enemies. Mine heritage is unto me as a lion in the forest; it crieth out against me: therefore have I hated it. Mine heritage is unto me as a speckled bird, the birds round about are against her; come ye, assemble all the beasts of the field, come to devour. Many pastors have destroyed my vineyard, they have trodden my portion under foot.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch defend the passage against those who sever it, while Ellicott confesses the join is unclear and grounds the speckled bird in observed bird life, objecting to the word pastors as too gentle for the men meant."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill presses the speckled bird toward a bird stained with blood and reads the forsaken house in two fulfilments; Calvin widens the house to the whole land and takes speckled to mean wild rather than variegated."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the forsaking a covenant term and the plumage borrowed from the nations whose rites were adopted; Wesley reads the heritage as the whole people and states the bird habit plainly."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry has God driven from his own palace by their pollution of it, the beloved of his soul returning him hatred for his love."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How far does the forsaken house reach?",
-    "positions": [
-     {
-      "position": "The temple itself, in two fulfilments.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The temple as God's polluted palace, with the people cast out of his protection.",
-      "held_by": [
-       "Matthew Henry",
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "The whole land and people, since the country was reckoned God's habitation on the temple's account.",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is the speckled bird?",
-    "positions": [
-     {
-      "position": "A bird stained with blood, emblem of a people who shed the blood of prophets.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "A bird in borrowed plumage: the nations whose rites were adopted come to reclaim their own.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "An uncommon vulture mobbed by birds of another kind, taken from observed bird life.",
-      "held_by": [
-       "Charles Ellicott",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "A wild bird of the wood, set against the tame creatures that keep to their folds.",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who are the many pastors that destroyed the vineyard?",
-    "positions": [
-     {
-      "position": "Heathen princes, the Chaldean king and his generals.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The whole succession of invading nations.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Nomad herdsmen breaking the fence, the figure chosen for its note of systematic plan.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Shepherds set in antithesis to the shepherd God would have gone on being.",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Does this oracle belong where it stands?",
-    "positions": [
-     {
-      "position": "The join is unclear; the chapter may be fragments written at intervals and later arranged.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "It does: the views that sever it rest on a wrong conception of the passage.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "claim": "Reads the forsaking of the house in two fulfilments, the second when Christ took his leave of the temple and a voice was heard within it before the city fell."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Objects to the word pastors itself, whose modern spiritual associations sit badly on men who are reckless and destructive."
-   }
-  ],
-  "themes": [
-   "I have forsaken mine house, I have left mine heritage; I have given the dearly beloved of my soul into the hand of her enemies.",
-   "Mine heritage is unto me as a lion in the forest; it crieth out against me: therefore have I hated it.",
-   "Mine heritage is unto me as a speckled bird, the birds round about are against her; come ye, assemble all the beasts of the field, come to devour.",
-   "Many pastors have destroyed my vineyard, they have trodden my portion under foot, they have made my pleasant portion a desolate wilderness."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.1
-   }
-  }
- },
  "11": {
   "voices": [
+   "Charles Ellicott",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "11-13",
   "pericope_label": "They have made it desolate, and being desolate it mourneth unto me; the whole land is made desolate, because no man layeth it to heart. The spoilers are come upon all high places through the wilderness: for the sword of the Lord shall devour from the one end of the land even to the other end of the land: no flesh shall have peace. They have sown wheat, but shall reap thorns: they have put themselves to pain, but shall not profit.",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott hears the threefold desolate as a wail, takes the verb as impersonal, corrects the tense of the sowing, and limits the loss of peace by the context to the offenders of Judah."
+    "prevalence": "majority",
+    "summary": "Ellicott, K&D and JFB read the sowing as proverbial and the sword as the Lord’s though the invader wields it."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the high places for fortified strongholds and the sowing for the Egyptian alliance; Calvin makes every individual enemy a master of the land, reads the high places as upland pasture, and extends the loss of peace to all without exception."
+    "summary": "Calvin takes the reaping of thorns as the fruit of the people’s alliances and plans, and the sword as God’s vengeance reaching every corner."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the verse both literally and as a figure of futile effort."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes the neglect of the judgments the wonder of the passage and diagnoses its cause; Wesley refuses to let God be the subject of the desolating verb and reads the failure to consider as itself a cause of judgment."
+    "summary": "Wesley and Clarke say the land mourns and the people do not lay it to heart."
    }
   ],
   "debates": [
    {
-    "question": "Who made the land desolate?",
-    "positions": [
+    "question": "Who made the land desolate in verse 11?",
+    "sides": [
      {
-      "position": "Impersonal: one has made it desolate, that is, it is made desolate.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Nebuchadnezzar as the instrumental cause",
+      "holders": [
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "The Chaldean king as instrumental cause, or the people and rulers as the meritorious one.",
-      "held_by": [
-       "John Wesley"
+      "position": "The people or rulers as the meritorious cause",
+      "holders": [
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "Every individual enemy severally, not the united army only.",
-      "held_by": [
-       "John Calvin"
+      "position": "An impersonal “one has made it”",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "What are the high places the spoilers come upon?",
-    "positions": [
+    "question": "What is the sowing of wheat and reaping of thorns?",
+    "sides": [
      {
-      "position": "The bare treeless heights chosen for idolatrous sanctuaries.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "A proverb of effort that yields the opposite of its aim",
+      "holders": [
+       "K&D",
+       "Ellicott"
       ]
      },
      {
-      "position": "The strong and fortified places that could not withstand the invaders.",
-      "held_by": [
-       "John Gill"
+      "position": "The people’s plans and alliances with Egypt that came to nothing",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "position": "Upland pasture set against the level country, so that no hidden recess is safe.",
-      "held_by": [
-       "John Calvin"
+      "position": "The prophets’ seed that brought no fruit",
+      "holders": [
+       "Gill (reporting Kimchi)",
+       "Calvin (reporting and rejecting)"
+      ]
+     },
+     {
+      "position": "A failed harvest from the curse on the land",
+      "holders": [
+       "Gill",
+       "Poole"
       ]
      }
     ]
    },
    {
-    "question": "What was sown, and what has failed?",
-    "positions": [
+    "question": "Whose “revenues” are they ashamed of?",
+    "sides": [
      {
-      "position": "The people's own schemes, the alliance sought with Egypt, which proved thorns.",
-      "held_by": [
-       "John Gill",
-       "John Calvin"
+      "position": "The conquered, whose hopes of increase fail",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "position": "Their projects and counsels generally, none of which can prosper.",
-      "held_by": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Already failed: have reaped thorns and profited nothing, a proverbial saying.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How wide is the sentence that no flesh shall have peace?",
-    "positions": [
-     {
-      "position": "Limited by the context to the offenders of the cities of Judah.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "All without exception, rich and poor, countryman and citizen.",
-      "held_by": [
-       "John Calvin"
+      "position": "The conquerors, ashamed of their scanty spoil",
+      "holders": [
+       "Ellicott (reporting others)"
       ]
      }
     ]
@@ -609,23 +552,20 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "claim": "Hears the threefold repetition of desolate as a sound before it is a statement: the Hebrew word, so uttered, must have come out as a wail of lamentation."
-   },
-   {
-    "voice": "Adam Clarke",
-    "claim": "Diagnoses the failure to lay the judgments to heart as a settled habit of mind: they think such things come in the course of events."
+    "voice": "Keil and Delitzsch",
+    "note": "Says the text cannot be taken only as a failed crop, since it would be a lame ending to the description of a land ravaged by the sword."
    }
   ],
   "themes": [
-   "They have made it desolate, and being desolate it mourneth unto me; the whole land is made desolate, because no man layeth it to heart.",
-   "The spoilers are come upon all high places through the wilderness: for the sword of the Lord shall devour from the one end of the land even to the other end of the land: no flesh shall have peace.",
-   "They have sown wheat, but shall reap thorns: they have put themselves to pain, but shall not profit: and they shall be ashamed of your revenues because of the fierce anger of the Lord."
+   "desolate and mourning",
+   "the sword of the Lord",
+   "no man lays it to heart",
+   "wheat sown and thorns reaped"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -644,17 +584,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.13
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Calvin",
    "John Wesley"
   ],
@@ -662,127 +604,74 @@
   "pericope_label": "Thus saith the Lord against all mine evil neighbours, that touch the inheritance which I have caused my people Israel to inherit; Behold, I will pluck them out of their land, and pluck out the house of Judah from among them. And it shall come to pass, after that I have plucked them out I will return, and have compassion on them, and will bring them again, every man to his heritage. If they will diligently learn the ways of my people, to swear by my name, The Lord liveth; then shall they be built in the midst of my people.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch explain the oath as a chief utterance of religious confession and call the promise Messianic; Ellicott marks the asymmetry of the two pluckings and hears the prophet's own commission in the closing verb."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill names the neighbouring nations and turns the condition toward the church of his own day; Calvin extends the mercy to the heathen and finds the faithful's favour doubled by the salvation of their enemies."
+    "summary": "Calvin and Gill see in the promise to the neighbouring nations a pledge of mercy to the elect remnant and the calling of the Gentiles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say the nations that harmed God’s people will answer for it, and that God will not be angry for ever with his own."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch tie the verses to the later oracles against the nations and to the prophet’s call to pluck up and plant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke severs the closing oracle, illustrates the scourging of the scourger, and finds the conversion of the Gentiles here; Wesley keeps sword and restoration together and reads the condition as leaving idolatry for the living God."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry lays the charge that they were evil neighbours first in debauching Israel and now in desolating her, and holds it just with God to make those the instruments of our trouble whom we made instruments of our sin."
+    "summary": "Clarke and Wesley say the scourge is itself scourged, and the verses reach to Jew and Gentile in one Church."
    }
   ],
   "debates": [
    {
-    "question": "Who are the evil neighbours, and on what ground are they God's?",
-    "positions": [
+    "question": "What does the promise to the nations look to?",
+    "sides": [
      {
-      "position": "Nations lying close to the land where God's people dwelt, evil because they so often distressed it.",
-      "held_by": [
-       "John Gill"
+      "position": "The return of the neighbouring nations to their lands and their later calling in the Gentile mission",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin",
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "position": "Neighbours to his church, so that what is done against her he takes as done against himself.",
-      "held_by": [
-       "Matthew Henry"
+      "position": "The nations’ conversion and a share with God’s people in the restoration",
+      "holders": [
+       "JFB",
+       "K&D"
       ]
      },
      {
-      "position": "Those who rejoiced in Judah's fall and struck her in her weakness.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "All the neighbouring nations that united to desolate Judea.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "A hope bound up with the return of Judah, pity beyond the prophet’s wish for retribution",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "Does the closing oracle belong to this chapter?",
-    "positions": [
+    "question": "Does verse 17 state a fulfilled threat?",
+    "sides": [
      {
-      "position": "No: a different discourse, dated to the seventh or eighth year of Jehoiakim.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Several nations have been destroyed, as the Moabites, Ammonites and Chaldeans, of whom not one vestige remains",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "position": "Others sever the preceding strophe instead, taking it for a lament over plundering already suffered.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who receives the compassion promised after the plucking?",
-    "positions": [
-     {
-      "position": "The evil neighbours as well as Judah, though less signally, and from their own land rather than from exile.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "A threat to the Gentiles that also warns Judah, who had been taught the law from childhood",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "position": "Both, and the salvation of their enemies doubles God's favour to the faithful.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "The nations too, some abjuring idols so that Jew and Gentile form one church.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Them as well: the sword and captivity first, then a fetching out of it.",
-      "held_by": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does learning the ways of my people require?",
-    "positions": [
-     {
-      "position": "Adopting the worship of the LORD, an oath being a chief utterance of religious confession.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Reverent and righteous acknowledgment rather than hypocritical form.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "What God commanded, not what the people actually practised.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Attendance on word and ordinances, and a hearkening to gospel ministers.",
-      "held_by": [
-       "John Gill"
+      "position": "It is limited by verse 16, not to all inhabitants of those nations",
+      "holders": [
+       "Poole"
       ]
      }
     ]
@@ -791,23 +680,20 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "claim": "Illustrates the scourging of the scourger by the practice of making a condemned felon the county hangman while he is still himself under sentence of death."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Hears in the verb of the last verse the prophet's own commission, the very word rendered root out when he was called."
+    "note": "Says the discourse from verse 13 to the end is different and was probably delivered in the seventh or eighth year of Jehoiakim, according to Dahler."
    }
   ],
   "themes": [
-   "Thus saith the Lord against all mine evil neighbours, that touch the inheritance which I have caused my people Israel to inherit; Behold, I will pluck them out of their land, and pluck out the house of Judah from among them.",
-   "And it shall come to pass, after that I have plucked them out I will return, and have compassion on them, and will bring them again, every man to his heritage, and every man to his land.",
-   "And it shall come to pass, if they will diligently learn the ways of my people, to swear by my name, The Lord liveth; as they taught my people to swear by Baal; then shall they be built in the midst of my people.",
-   "But if they will not obey, I will utterly pluck up and destroy that nation, saith the Lord."
+   "evil neighbours",
+   "plucked out and brought again",
+   "learn the ways of my people",
+   "swear by my name",
+   "built in the midst"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -826,7 +712,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.07
    }
   }
  }

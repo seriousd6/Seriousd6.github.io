@@ -2,10 +2,12 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Adam Clarke",
+   "C.I. Scofield",
    "Keil and Delitzsch"
   ],
   "range": "1-4",
@@ -13,54 +15,63 @@
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Calvin reads the woe as stripping the pastors of their title and the promise as belonging to the elect."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry take the pastors as magistrates, or rulers in church and state, who failed in their trust."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the promise as fulfilled in the Gospel and again at a future restoration of Israel and Judah."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch identify the rulers and read the promise of the gathering as fulfilled in the Branch."
    }
   ],
   "debates": [
-   "Whether the opening word is an exclamation or a denunciation",
-   "Who the pastors are",
-   "Who the gathered remnant is"
+   {
+    "question": "What does the promise of gathering look to?",
+    "sides": [
+     {
+      "position": "The return from Babylon and Christ's kingdom, the spiritual Israel",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A final national restoration of Judah and Israel after tribulation, not the Ezra return",
+      "holders": [
+       "Scofield",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reads the three charges of the second verse as stated in inverted order, effect first and cause last",
-   "Ellicott finds in the verb for setting up an echo of the names of the two kings just condemned"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Distinguishes the final restoration from the return under Ezra and Zerubbabel, and points to Acts 15."
+   }
   ],
   "themes": [
-   "An honourable title conceded in order to be stripped away",
-   "Promise and threatening mixed in one oracle",
-   "Neglect counted as active scattering",
-   "An office not abolished because it has been abused"
+   "woe to the pastors",
+   "the flock scattered and not visited",
+   "the remnant gathered from all lands",
+   "shepherds who shall feed them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -78,19 +89,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "5-6",
   "pericope_label": "I will raise unto David a righteous Branch, and this is his name whereby he shall be called",
@@ -98,48 +110,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the Branch as Christ alone, and Gill reads the name as the righteousness Christ works and imputes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the Branch as Christ and rejects applying the name to the people."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the name as proof of Christ's Godhead and justifying power; Clarke doubts that imputed righteousness can be proved from the Hebrew."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott compares Jeremiah 33:16 and reads the name as a watchword; JFB read righteousness as marking his Godhead."
    }
   ],
   "debates": [
-   "Whether the name identifies the King with God",
-   "Whether the branch is one king or a whole line",
-   "What the days of this king means"
+   {
+    "question": "Does the name teach Christ's imputed righteousness?",
+    "sides": [
+     {
+      "position": "Yes: Christ is the author of righteousness imputed to his people",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Not directly: the name is a watchword, and imputation is an application of the words",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is the name to be read?",
+    "sides": [
+     {
+      "position": "They shall call him the Lord our Righteousness",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Jehovah shall call him Our Righteousness",
+      "holders": [
+       "Clarke (Blayney)"
+      ]
+     },
+     {
+      "position": "A name also given to Jerusalem in Jeremiah 33:16",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke believes Jesus to be Jehovah but denies that this text says so, and refuses to rest the doctrine on what he judges a dubious construction",
-   "Ellicott makes the identification and the imputed righteousness applications of the name rather than its direct meaning"
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that imputed righteousness cannot be proved from the original and follows Blayney's rendering."
+   }
   ],
   "themes": [
-   "A sprout from a root rather than a branch from a trunk",
-   "A name read as a watchword rather than a predicate",
-   "A doctrine argued from a disputed clause",
-   "A reign measured by perpetuity rather than by years"
+   "a righteous Branch",
+   "a King shall reign",
+   "Judah saved and Israel safe",
+   "the Lord our righteousness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -156,19 +209,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "7-8",
   "pericope_label": "They shall no more say, The LORD liveth which brought up the children of Israel out of the land of Egypt",
@@ -176,50 +232,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the return as a prelude to Christ's kingdom; Gill adds a future return of the Jews to their land."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads it chiefly of the gospel's gathering, and allows that part may remain."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley allows that part remains to be accomplished for the Jews."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read the verses against Jeremiah 16:14-15, with JFB looking to a final deliverance under the Messiah."
    }
   ],
   "debates": [
-   "What the opening particle means",
-   "Whether the promise has yet been accomplished",
-   "Why the older deliverance is set aside"
+   {
+    "question": "What restoration do the verses promise?",
+    "sides": [
+     {
+      "position": "The return from Babylon, as a prelude to Christ's redemption and his kingdom",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Also a future return of the Jews to their land, still to come",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Wesley",
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that the secret working of providence on the minds of men accomplishes more than miracles that reverse the course of nature",
-   "Ellicott reports that the Greek version omits these verses here and inserts them at the end of the chapter"
+   {
+    "voice": "John Calvin",
+    "note": "Says Christians have been too rigid in turning the prophecies wholly to spiritual redemption."
+   }
   ],
   "themes": [
-   "A greater deliverance measured against a lesser",
-   "Exile claimed by God as his own act",
-   "The same hand that kills able to make alive",
-   "A hinge from the kings to the prophets"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the second exodus",
+   "the Lord liveth who brought up the children of Israel",
+   "gathered from all lands",
+   "a restoration not yet complete"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -237,20 +306,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Henry"
   ],
   "range": "9-10",
   "pericope_label": "Mine heart within me is broken because of the prophets; for the land is full of adulterers",
@@ -258,54 +329,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin ties the prophets' silence to a people grown secure; Gill reads the verse as title and grief."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry describe the prophet's grief and the bitterness of false prophets toward the true."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the adultery and swearing broadly, Clarke of idolatry."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch discuss the heading and read adultery literally."
    }
   ],
   "debates": [
-   "Whether the opening words are a title or part of the sentence",
-   "Whether the adultery named is literal or spiritual",
-   "What the word rendered swearing means"
+   {
+    "question": "Is \"adulterers\" literal?",
+    "sides": [
+     {
+      "position": "Literal sexual sin",
+      "holders": [
+       "Ellicott",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Idolaters who break faith with God",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is \"concerning the prophets\" a title?",
+    "sides": [
+     {
+      "position": "Yes, the inscription of a new prophecy",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Gill",
+       "JFB (Vulgate)"
+      ]
+     },
+     {
+      "position": "No, \"because of the prophets\"",
+      "holders": [
+       "JFB (Masorites)",
+       "Gill (Targum)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says that zeal displayed where there is no need is mere apery, and that vehemence belongs only to disorder",
-   "Ellicott insists the adultery must be taken literally, against the reading Clarke gives"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Compares the effect of the Holy Spirit to wine in Acts 2."
+   }
   ],
   "themes": [
-   "A superscription mistaken for a clause",
-   "A prophet undone by his own message",
-   "Silence in teachers counted as complicity",
-   "Might exulted in where right was wanting"
+   "my heart is broken because of the prophets",
+   "like a drunken man",
+   "the land is full of adulterers",
+   "a course that is evil"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -323,17 +421,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "11": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch"
   ],
   "range": "11-12",
   "pericope_label": "For both prophet and priest are profane; wherefore their way shall be unto them as slippery ways in the darkness",
@@ -341,45 +442,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin explains the prophets' silence by their guilt; Gill reads the wickedness in the house as hypocrisy and idolatry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the whole ministry was profane and that a corrupt ministry is a sign of a ruining nation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke notes idolatry introduced into the Temple."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the wickedness in the house against the sins of Ahaz and Manasseh and the slippery way from the Psalms."
    }
   ],
   "debates": [
-   "Whether the verb of defiling is passive or transitive",
-   "Whether the darkness belongs to the slippery way or to the thrusting",
-   "What the mention of the house of God adds to the charge"
+   {
+    "question": "What was the wickedness found in the house?",
+    "sides": [
+     {
+      "position": "Idolatry and idol altars in the temple",
+      "holders": [
+       "JFB",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Hypocrisy and the sins of Eli's sons, or traffic",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Corrupting the doctrine and worship of God",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that freedom to rebuke comes only from a clear conscience, so that the guilt of the prophets is the cause of their silence",
-   "Calvin rejects a rendering that separates the darkness from the slippery way as spoiling the force of the passage"
+   {
+    "voice": "John Calvin",
+    "note": "Argues that the prophets' own guilt made them silent against the people's sins."
+   }
   ],
   "themes": [
-   "Silence explained by complicity",
-   "A charge doubled by the place where it was found",
-   "Prosperity that turns out to be slippery ground",
-   "A punishment deferred to an appointed year"
+   "both prophet and priest are profane",
+   "in my house have I found their wickedness",
+   "slippery ways in the darkness",
+   "the year of their visitation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -397,19 +521,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin"
   ],
   "range": "13-15",
   "pericope_label": "I have seen folly in the prophets of Samaria, but in the prophets of Jerusalem an horrible thing",
@@ -417,50 +543,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read Jerusalem's prophets as worse than Samaria's, since they hid under a clean name."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole compares corrupt ministers to salt that has lost its savour."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke note the Baal prophecy of Samaria and the Jerusalem prophets following it."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB give the sense of folly as insipid and the sin as adultery, lies and idolatry in the temple."
    }
   ],
   "debates": [
-   "What the word describing the prophets of Samaria means",
-   "Whether the last word of the fifteenth verse means pollution or profaneness",
-   "Whether the adulterers of the fourteenth verse are the prophets or the people"
+   {
+    "question": "Is the Hebrew word for folly milder than depravity?",
+    "sides": [
+     {
+      "position": "Yes: Samaria's was foolishness, Jerusalem's depravity",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Both sets of prophets are placed side by side, Jerusalem's being darker",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that the men who claimed to be the faithful ministers of God were by far the worst, so that by comparison the northern prophets could be called merely fatuous",
-   "Calvin says shame restrains men as fear does, so that removing shame is itself a strengthening of the wicked"
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the reading that takes the first word as depravity itself."
+   }
   ],
   "themes": [
-   "Guilt measured by comparison rather than by itself",
-   "A claim to speak for God counted worse than open idolatry",
-   "A table prepared that holds only poison",
-   "Pollution spreading outward from the place of worship"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "folly in the prophets of Samaria",
+   "worse in Jerusalem",
+   "as Sodom",
+   "strengthening the hands of evildoers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -478,19 +616,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "16": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "16-17",
   "pericope_label": "Hearken not unto the words of the prophets that prophesy unto you; they make you vain",
@@ -498,47 +636,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill say the test is speaking from God's mouth and not from one's own heart."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says external mission is not the test; the agreement of the teaching with revealed will is."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley says people owe hearing only to the revealed will of God."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB discuss the rendering of make you vain and the test of conscience against false assurance."
    }
   ],
   "debates": [
-   "Whether the participle at the seventeenth verse belongs to the preceding sentence",
-   "Whether the clause naming the despisers is spoken by God or reported from the prophets",
-   "What the word rendered imagination means"
+   {
+    "question": "What is the test of a true prophet?",
+    "sides": [
+     {
+      "position": "Whether he speaks from the mouth of God, in agreement with the revealed word",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Whether he rouses the conscience or confirms people in their sins",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott finds the false prophets self-convicted by the very verb they used of the divine speech",
-   "Calvin says the word vision is conceded to them improperly, since they were only apes as prophets"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Gives two renderings of make you vain, preferring delusion with promises of security."
+   }
   ],
   "themes": [
-   "A sacred name conceded and then discredited",
-   "Comfort without repentance as the mark of a false teacher",
-   "A doubled verb read as boldness",
-   "Discernment promised to those who ask for it"
+   "hearken not",
+   "a vision of their own heart",
+   "not out of the mouth of the Lord",
+   "the test of true and false teaching"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -556,18 +709,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "18-20",
   "pericope_label": "For who hath stood in the counsel of the LORD? Behold, a whirlwind of the LORD is gone forth in fury",
@@ -575,49 +730,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the words as a taunt of the false prophets against the true."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says corrupt ministers have always accused faithful servants of presuming on God's secrets."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the whirlwind as the coming judgment which men will consider too late."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read counsel as the council of an Eastern king's court."
    }
   ],
   "debates": [
-   "Whose words the question at the eighteenth verse is",
-   "What kind of storm is meant",
-   "What is meant by the thoughts of his heart"
+   {
+    "question": "Who speaks verse 18?",
+    "sides": [
+     {
+      "position": "The false prophets, as a taunt or claim",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Jeremiah, denying that they stood in the counsel",
+      "holders": [
+       "Gill (as a possible reading)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the usual reading of the eighteenth verse is mistaken and that the words are a taunt thrown by the false prophets at the true",
-   "Calvin reads the storm as pregnant and in travail, bursting on the head of the wicked"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the whirlwind to be the simoom wind."
+   }
   ],
   "themes": [
-   "A privy council no false prophet had entered",
-   "A storm named from the burning winds of the south",
-   "A heart that is a fixed purpose and not a change of mind",
-   "Judgment sent out like a messenger on an errand"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the counsel of the Lord",
+   "a taunt of the false prophets",
+   "a whirlwind of the Lord",
+   "in the latter days ye shall consider it"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -635,19 +803,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "21-24",
   "pericope_label": "I have not sent these prophets, yet they ran: am I a God at hand, and not a God afar off?",
@@ -655,53 +823,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin (in JFB) require an external call from the church and an internal call from God."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "several",
+    "summary": "Poole says mission is judged by faithful discharge of the ministry; Henry stresses God's all-seeing eye."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Ellicott tests a mission by its fruits and reads the running as self-appointed."
    }
   ],
   "debates": [
-   "Whether the fruit of a ministry is a test of its truth",
-   "How the questions about nearness and distance are to be taken",
-   "What proves a man sent"
+   {
+    "question": "What proves a divine mission?",
+    "sides": [
+     {
+      "position": "An external call in order and an internal call from God",
+      "holders": [
+       "Gill",
+       "Calvin (in JFB)"
+      ]
+     },
+     {
+      "position": "The faithful discharge of the ministry and its fruits, not external mission alone",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers the argument from numbers by saying that if God is the author of his mission he is, though alone, superior to the whole world",
-   "Calvin charges the Greek translators with reversing the sense of the twenty-third verse"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Asks whether results are always a test and answers that a true teacher at least stirs men from lethargy."
+   }
   ],
   "themes": [
-   "A messenger who runs before he is sent",
-   "Results offered as the proof of a calling",
-   "A God imagined to be short-sighted",
-   "Hiding places that only deepen the judgment"
+   "I have not sent these prophets",
+   "yet they ran",
+   "if they had stood in my counsel",
+   "am I a God at hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -719,17 +890,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "25": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "25-27",
   "pericope_label": "I have heard what the prophets said, that prophesy lies in my name, saying, I have dreamed",
@@ -737,45 +910,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin say the dream claim imitated true prophecy and was an old and grievous trial in the Church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the false prophets pretended revelation by dream to suit the lusts of the people."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says true dreams could be distinguished by their content and order."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB compare Numbers 12:6 and Deuteronomy 13:1-5 and read the repetition as affected solemnity."
    }
   ],
   "debates": [
-   "How the twenty-sixth verse is to be construed",
-   "Whether the clause speaks of the name of God or of his law",
-   "How a true dream may be distinguished from a false one"
+   {
+    "question": "Can a dream be a true revelation?",
+    "sides": [
+     {
+      "position": "Yes, and dreams of God are marked by warnings against sin and a consecutive order",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Dreams fell into discredit through abuse and must be tested by the law",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects three conjectural emendations of the twenty-sixth verse as unsupported by any manuscript or early version",
-   "Clarke lists four marks by which a true dream may be known"
+   {
+    "voice": "Adam Clarke",
+    "note": "Lists the marks by which divine dreams were distinguished from others."
+   }
   ],
   "themes": [
-   "A title claimed by both sides of a dispute",
-   "A channel of revelation discredited by misuse",
-   "Orthodox principles held alongside a false commission",
-   "A hidden defection counted more dangerous than an open one"
+   "I have dreamed, I have dreamed",
+   "lies in my name",
+   "the deceit of their own heart",
+   "forgetting my name for Baal"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -793,18 +982,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "28": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "28-29",
   "pericope_label": "What is the chaff to the wheat? Is not my word like as a fire, and like a hammer that breaketh the rock in pieces?",
@@ -812,47 +1003,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the verse as the remedy for conflict among teachers, with the word of God told apart from a dream."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the word has solid substance and the dream is light and scattered."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke contrast chaff and wheat and describe the word as fire and hammer."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the wheat against the chaff and the fire and the hammer by other texts."
    }
   ],
   "debates": [
-   "Whether the opening particle of the twenty-ninth verse should be read as a word for power",
-   "Whether the fire and the hammer describe the effect on the faithful or on the reprobate",
-   "Whom the command to tell a dream is addressed to"
+   {
+    "question": "Whom does the verse address?",
+    "sides": [
+     {
+      "position": "A false prophet who is to tell his dream as a dream",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Any prophet, tested by the plain word",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke warns against supposing the scriptures sufficient of themselves without the Spirit, since fire must be applied and a hammer wielded",
-   "Clarke illustrates the hammer from the roasting of tin ore before it is crushed in a stamp mill"
+   {
+    "voice": "Adam Clarke",
+    "note": "Follows Blayney in reading the Hebrew word for thus as strength."
+   }
   ],
   "themes": [
-   "Controversy taken as an excuse for indifference",
-   "A dream permitted so long as it is called a dream",
-   "One word that is food to some and poison to others",
-   "A fire that refines and a fire that devours"
+   "tell a dream",
+   "what is the chaff to the wheat",
+   "my word like fire",
+   "a hammer that breaks the rock"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -869,17 +1076,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "30": {
   "voices": [
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott"
   ],
   "range": "30-32",
@@ -888,47 +1098,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the steal is a secret conspiracy among themselves; Gill allows several meanings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lists the opinions of what stealing means."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes steal as conspiring together; Clarke reads three classes."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read the stealing as borrowed phrases and the second charge as taking their tongues."
    }
   ],
   "debates": [
-   "What the stealing of words means",
-   "Whether the tongue is smoothed or raised",
-   "What the word rendered lightness means"
+   {
+    "question": "What is stolen from the neighbour?",
+    "sides": [
+     {
+      "position": "From the true prophets, the formula and some of the matter",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "From one another, by conspiring together",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are there three classes?",
+    "sides": [
+     {
+      "position": "Yes: stealers, tongue-takers and inventors",
+      "holders": [
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "No: three habits but not three classes",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the common reading of the thirty-first verse and takes the verb in its plain sense of raising the tongue",
-   "Ellicott quotes an English poet on a hollow eloquence poured out in one weak, washy, everlasting flood"
+   {
+    "voice": "John Calvin",
+    "note": "Calls the view that they stole from the true prophets forced."
+   }
   ],
   "themes": [
-   "Borrowed phrases repeated among a clique",
-   "A tongue taken up as an instrument",
-   "An oracle formula turned back in irony",
-   "A commission as the only test of weight"
+   "I am against the prophets",
+   "steal my words",
+   "take their tongues and say He saith",
+   "false dreams and lightness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -945,20 +1192,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "33": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "33-36",
   "pericope_label": "What is the burden of the LORD? Ye shall mention the burden of the LORD no more",
@@ -966,54 +1214,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the question as scoffing from hatred of the word."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry say the mockery shows profaneness of language and brings forsaking."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the burden as the mockers' own and God's words perverted."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the Hebrew word as an oracle and a burden, in a play on words."
    }
   ],
   "debates": [
-   "Whether the phrase was used in mockery or in boastful assumption",
-   "Whether the word was a new coinage of the prophets",
-   "What the answer of the thirty-third verse means"
+   {
+    "question": "Is burden a mockery of Jeremiah's prophecies?",
+    "sides": [
+     {
+      "position": "Yes: they called every oracle a burden in scorn",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Calvin",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "No: it was a favourite formula of the false prophets themselves",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott dissents from the common view and makes the phrase the boast of the false prophets rather than a jeer at Jeremiah",
-   "Henry defends the prophets against the charge of coining a new word, since the Spirit of God is not tied to our rules of speaking"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Holds that burden was the false prophets' favourite formula, not a mockery of calamity."
+   }
   ],
   "themes": [
-   "A word turned into a byword",
-   "Ridicule used to disarm a message",
-   "A burden its bearer will be relieved of",
-   "Bitterness in the word traced back to the hearer"
+   "what is the burden of the Lord",
+   "I will forsake you",
+   "every man's word shall be his burden",
+   "profane speech"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1031,68 +1289,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "37": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Charles Ellicott",
    "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "37-40",
   "pericope_label": "Since ye say, The burden of the LORD, behold, I will utterly forget you, and I will forsake you",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Calvin says the fault is in hearers who come with corrupt feeling, not in the prophets."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole stresses the doubled pronoun and the withdrawal of special providence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read reverent speech and the burden to be cast off."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch weigh the Hebrew reading and the word-play on burden."
    }
   ],
   "debates": [
-   "What the verb at the thirty-ninth verse means",
-   "How far the everlasting reproach extends",
-   "Whether one phrase could deserve so heavy a sentence"
+   {
+    "question": "Does God say he will forget them or lift them as a burden?",
+    "sides": [
+     {
+      "position": "Take them up as a burden and cast them off",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Utterly forget them, in keeping with the text",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin proposes that a single word has been displaced in the text and offers a rendering on that supposition",
-   "Calvin limits the everlasting reproach in time, holding that the Church could not be doomed to a reproach without end"
+   {
+    "voice": "John Calvin",
+    "note": "Turns the passage to the hearer's teachableness as the fault."
+   }
   ],
   "themes": [
-   "A protest against solemn words gone hollow",
-   "A play on words carried into the sentence itself",
-   "A burden set down and not taken up again",
-   "A boast stripped away"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "what hath the Lord answered",
+   "say not the burden of the Lord",
+   "I will utterly forget you",
+   "the cast-off burden"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1110,8 +1383,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

@@ -1,69 +1,77 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "1-4",
   "pericope_label": "Thou shalt not take thee a wife, neither shalt thou have sons or daughters in this place",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the command as a sign for the coming judgment and compare it with Paul's words on the present distress."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads it as a sign that the land was unworthy of the common blessing of marriage, and holds that celibacy is not commended; Gill says marriage was lawful but not advisable."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry take the unmarried prophet as one who shows by self-denial that he believes his own message."
    }
   ],
   "debates": [
-   "Whether the prophet was in fact unmarried",
-   "What kind of death is threatened",
-   "When the chapter was written"
+   {
+    "question": "Was Jeremiah in fact unmarried?",
+    "sides": [
+     {
+      "position": "Probably yes, as a living sign like the naked walking and the yoke",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Literally, or only in a prophetic vision",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Prophets could and did marry; it was only not advisable now",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds it does not matter whether the prophet was married, since the command came in a vision, but thinks it probable he was not, the celibacy being a living representation like the yoke and the walking naked",
-   "Calvin warns expressly that celibacy is not commended in this passage, as some have imagined from it",
-   "Gill and Calvin agree the deaths threatened are lingering rather than sudden, a continual languor worse to bear than being snatched away at once",
-   "Ellicott dates the message near the close of a reign in which the king trusted an Egyptian alliance, while Gill takes it as a continuation of what precedes"
+   {
+    "voice": "John Calvin",
+    "note": "Raises the question whether he was married at all and leaves each reader free to judge."
+   }
   ],
   "themes": [
-   "A land judged unworthy of the blessing given to the whole race",
-   "A Latin poet quoted on rites of sepulture abandoned in a plague",
-   "Sudden death called happy by an ancient commander",
-   "A prophet forbidden marriage, mourning and mirth together"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "thou shalt not take thee a wife",
+   "sons and daughters in this place",
+   "deaths from diseases",
+   "unlamented and unburied",
+   "dung upon the ground"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -81,72 +89,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "5-9",
   "pericope_label": "For thus saith the Lord, Enter not into the house of mourning, neither go to lament nor bemoan them: for I have taken away my peace from this people",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB sort out the Hebrew word that means both a mourning-feast and a banquet and explain the funeral customs."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the ban as the sign of a land too desolate for any to mourn, not a rule for grief; Gill adds the mercy of those taken from the evil to come."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the prohibitions as signs that the peace of God was withdrawn and that his minister must be an example of self-denial."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke take the bans as showing that public calamity swallows private sorrow and gladness."
    }
   ],
   "debates": [
-   "Whether the disputed verb means tear themselves or break bread",
-   "What the house of mourning was",
-   "Whether the cuttings and baldness are approved by being mentioned"
+   {
+    "question": "What is the \"house of mourning\"?",
+    "sides": [
+     {
+      "position": "A mourning-feast, a funeral banquet",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A house of loud crying and lament",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds the marginal break bread for them gives the true meaning; Calvin argues the same from three ancient versions and two manuscripts, and from the correspondence of bread and drink in the two halves",
-   "Ellicott and Gill agree the word means a mourning-feast rather than a house of grief, the root meaning a shout applicable to joy or sorrow alike",
-   "Calvin insists the prophet does not mention the cuttings by way of commendation, since the law had forbidden imitating such customs",
-   "Ellicott takes the word peace in its highest power, as including all other blessings, once given and now withheld"
+   {
+    "voice": "Matthew Henry",
+    "note": "Reads the bans as a type of the universal confusion to come and counts the dead happy, taken away from the evil to come."
+   }
   ],
   "themes": [
-   "Cuttings believed to ease the dead and appease angry deities",
-   "A funeral feast suggested as the background of the Last Supper",
-   "The phrase rendered literally as the house of shouting",
-   "Men dying too fast to have leisure for mourning"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "enter not into the house of mourning",
+   "I have taken away my peace",
+   "neither cut themselves nor make themselves bald",
+   "the cup of consolation",
+   "the voice of mirth shall cease"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -164,76 +186,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "10-13",
   "pericope_label": "Therefore will I cast you out of this land into a land that ye know not, neither ye nor your fathers; and there shall ye serve other gods day and night",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read \"what is our iniquity\" as the usual protest, \"imagination\" as stubbornness and \"day and night\" as irony."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the question as self-flattery that conscience should have silenced and the fathers' sins as accumulating on the children."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the answer as pointing to the idolatrous kings and to the greater guilt of the generation after Josiah."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Clarke and Wesley hold the children are punished because they were worse than their fathers."
    }
   ],
   "debates": [
-   "Whether the question is penitent or defiant",
-   "Whether serving other gods means compelled idolatry or only subjection to idolaters",
-   "How the eleventh and twelfth verses should be divided"
+   {
+    "question": "Why are the sons punished with their fathers' guilt?",
+    "sides": [
+     {
+      "position": "Because they followed and exceeded the fathers' wickedness",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Because God reckons the iniquities of fathers to the children and will require account of all sins",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry allows a penitent reading of the question but prefers the defiant one, of men who stand on their own justification and insinuate that they were wronged",
-   "Calvin rejects as too remote the milder reading that only subjection to idolaters is meant, and holds they were probably forced into ungodly ceremonies by conquerors who made sport of them",
-   "Calvin thinks the verses wrongly divided, and that joining the latter part of the eleventh to the twelfth removes the apparent repetition",
-   "Ellicott hears bitter irony in the sentence, that those who chose foreign gods at home shall serve them abroad in another sense"
+   {
+    "voice": "Matthew Poole",
+    "note": "Stresses that thirty years under godly Josiah's example made the later guilt worse."
+   }
   ],
   "themes": [
-   "The Jonah that raises the storm, offered to be thrown overboard",
-   "Conscience called a thousand witnesses",
-   "Conquerors compelling worship by way of daily sport",
-   "A single word corrected from imagination to stubbornness"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wherefore hath the Lord pronounced this evil",
+   "your fathers have forsaken me",
+   "ye have done worse than your fathers",
+   "stubbornness of the evil heart",
+   "a land that ye know not"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -251,68 +282,102 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Calvin",
+   "C.I. Scofield"
   ],
   "range": "14-15",
   "pericope_label": "Therefore, behold, the days come, saith the Lord, that it shall no more be said, The Lord liveth, that brought up the children of Israel out of the land of Egypt",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and JFB read the verses as a promise of deliverance set within the threat, and weigh the oath form."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads them chiefly as heightening the threat, with hope only indirectly; Gill reads them as the return from Babylon and a fuller return later."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Henry read them as a comfortable promise of the return, a type of the great salvation by the Messiah."
    }
   ],
   "debates": [
-   "Whether the passage is consolation or an amplified threat",
-   "What the opening particle means",
-   "Why the later deliverance is called the greater"
+   {
+    "question": "Is the chief note comfort or threat?",
+    "sides": [
+     {
+      "position": "Comfort first and foremost, to keep the godly from despair",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The prominent thought is the severity of the punishment, with consolation incidental",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Rosenmüller (reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When is it fulfilled?",
+    "sides": [
+     {
+      "position": "At the return from Babylon",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "More fully in the latter day, or in the days of the Messiah",
+      "holders": [
+       "Gill",
+       "Kimchi, Jarchi and Abarbinel (reported by Gill)",
+       "Henry (as type)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues against the common exposition that a comfort is interposed for the faithful alone, and takes the passage as mixed, chiefly amplifying the threat by comparison with the servitude in Egypt",
-   "Gill reports three renderings of the opening word, therefore, notwithstanding, and surely, one authority taking it as an oath",
-   "Calvin holds the later redemption the greater miracle because less hope will remain, the name of Israel being extinguished and the temple destroyed",
-   "Gill grounds the same conclusion instead on the hardships of Babylon and the freshness of the later favour"
+   {
+    "voice": "John Gill",
+    "note": "Reports a Jewish tradition that the land of Israel is higher than all other lands because of the word \"brought up.\""
+   }
   ],
   "themes": [
-   "A land inferred to be higher than all others from a single verb",
-   "A people scattered like a body torn asunder",
-   "A redemption said to be remembered to the end of the world",
-   "Mercy and judgment so interwoven that neither can be separated"
+   "the Lord liveth that brought up Israel from Egypt",
+   "the land of the north",
+   "no more said",
+   "I will bring them again into their land"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -329,69 +394,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "16-18",
   "pericope_label": "Behold, I will send for many fishers, saith the Lord, and they shall fish them; and after will I send for many hunters, and they shall hunt them",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB take the fishers and hunters of invading armies and compare Amos 4:2 and Habakkuk 1:15."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the fishers and hunters of the Chaldeans and rejects the apostles reading as foreign to the subject; Gill gives the readings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the verse as threat, while Henry allows the reading as a promise."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the fishers and hunters as the enemies God sent."
    }
   ],
   "debates": [
-   "Who the fishers and hunters are",
-   "What the recompence double means",
-   "What the carcasses of their detestable things are"
+   {
+    "question": "Who are the fishers and hunters?",
+    "sides": [
+     {
+      "position": "The Chaldean invaders, a threat",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Medes and Persians, or Zerubbabel, who send the people home",
+      "holders": [
+       "Henry (as a possible reading)",
+       "Gill (reporting)",
+       "Poole (reporting)"
+      ]
+     },
+     {
+      "position": "The apostles and preachers of the gospel",
+      "holders": [
+       "Gill (reporting)",
+       "Henry (reporting)",
+       "JFB (as a spiritual application)",
+       "Poole (reporting)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill lists five candidates for the fishers, the Egyptians, the Chaldeans, the Medes and Persians, a later leader recalling the captives, and the apostles, and prefers the Chaldeans",
-   "Ellicott calls the application to the preachers of the gospel an after-thought whose source is a later saying, and Calvin calls it wholly foreign to the subject",
-   "Ellicott gives double a legal sense, restitution at twice the wrong being the normal standard under the law, while Gill and Wesley deny it means twice what the sins deserved",
-   "Calvin renders the word first as from the beginning and reads God gathering the buried iniquities of fathers and children into one bundle"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the application to the apostles is an afterthought that arose from Christ's words in Matthew 4:19."
+   }
   ],
   "themes": [
-   "A great army described as drag-netting whole islands",
-   "Doctrine called a seasoning added to prophecy",
-   "Refuge taken in caves and driven out again",
-   "Idols called lifeless carcasses"
+   "many fishers, many hunters",
+   "every mountain and every hill",
+   "the holes of the rocks",
+   "recompense double",
+   "the carcases of their detestable things"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -409,72 +506,117 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "19-21",
   "pericope_label": "Shall a man make gods unto himself, and they are no gods?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB read the Gentiles' coming and the confession of lies as the fruit of judgment and the far-off time of Micah 4:1 and Isaiah 2:2."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin sets the calling of the Gentiles against the stumbling-block of the people's fall; Gill reads it of the Gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the verses of the Gentiles and of the Jews who had made themselves as Gentiles, and the Gentile reasoning against idols."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads the coming of the Gentiles as the calling of the Gentiles by the gospel; Wesley reads the \"once\" as a final stroke."
    }
   ],
   "debates": [
-   "What the argument about making gods amounts to",
-   "Whether the last verse looks to the captivity, the restoration, or both",
-   "Why the prophet turns abruptly to prayer"
+   {
+    "question": "Who are the Gentiles who come?",
+    "sides": [
+     {
+      "position": "Real Gentiles, converted in the gospel age",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Calvin",
+       "Kimchi (reported by Gill)"
+      ]
+     },
+     {
+      "position": "Gentiles who came with the returning Jews, and Gentile proselytes",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Jews who had made themselves as Gentiles by idolatry",
+      "holders": [
+       "Henry (as his preferred sense)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Verses 20-21: whose words, and what \"this once\"?",
+    "sides": [
+     {
+      "position": "The Gentiles' speech, a promise of knowledge of the true God",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "God's or the prophet's words, and a final judgment on idolaters",
+      "holders": [
+       "Gill (reporting most)",
+       "Calvin",
+       "Wesley",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects as frigid the reading that the point is only that images cannot change their nature, and takes the argument to be that the created cannot be the creator",
-   "Calvin holds the therefore of the last verse infers from both captivity and restoration, the restoration being as remarkable an interposition as the captivity if not more so",
-   "Calvin explains the turn to prayer as a defence against the thought that the covenant with Abraham had been made void",
-   "Gill alone reads the last verse forward, of the Gentiles being made to know the true God through the gospel"
+   {
+    "voice": "John Calvin",
+    "note": "Takes the verses as God reminding the people of the covenant, and sets the calling of the Gentiles against the apparent end of the chosen people."
+   }
   ],
   "themes": [
-   "Satan called an acute disputant and a sophist",
-   "A man called an ephemeral animal whose life is like a shadow",
-   "A gracious promise called a light amid much darkness",
-   "Israel abasing herself below the level of those turning to her God"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "my strength and my fortress",
+   "the Gentiles shall come from the ends of the earth",
+   "our fathers have inherited lies",
+   "shall a man make gods",
+   "this once I will cause them to know"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -492,7 +634,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.12
    }
   }

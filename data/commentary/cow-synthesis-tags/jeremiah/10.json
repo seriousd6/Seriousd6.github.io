@@ -1,67 +1,107 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "Learn not the way of the heathen; be not dismayed at the signs of heaven",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry and Poole read the signs of heaven as the astrology of the Chaldeans and set the fear of God against dread of the stars."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill distinguish the stars as signs of seasons from judicial astrology and note that the people feared omens more than God’s own threats."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch fix the audience, the astrologers named in Isaiah and the sense of “way”."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke take the warning as against the Chaldean astrology the exiles would meet."
    }
   ],
   "debates": [
-   "Whom the warning is addressed to",
-   "How the particle introducing the last clause of the second verse should be taken",
-   "What the signs of heaven are"
+   {
+    "question": "Who are the “house of Israel” addressed?",
+    "sides": [
+     {
+      "position": "The whole covenant people, linked to “all the house of Israel” of 9:26",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The ten tribes scattered by the Assyrians",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The surviving representatives of the nation",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the “signs of heaven”?",
+    "sides": [
+     {
+      "position": "The ordinary heavenly bodies, which are fine as signs of times and seasons but not as influences on men",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Eclipses, comets and planetary conjunctions read as portents",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Perhaps a particular celestial portent of that time",
+      "holders": [
+       "JFB (reporting Eichhorn)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds the first word of the second verse a copying error for a particle the prophet uses elsewhere"
+   {
+    "voice": "John Gill",
+    "note": "Reports the Talmud’s use of the verse to show that Israel is not under any planet."
+   }
   ],
   "themes": [
-   "Warning given before the exile that would test it",
-   "Astrology feared where prophecy was despised",
-   "Heathen custom stealing in insensibly",
-   "A homely theology treated as a safeguard against superstition"
+   "learn not the way of the heathen",
+   "signs of heaven",
+   "the Chaldeans and astrology",
+   "the fear of God against the fear of the stars"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -79,67 +119,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "3-4",
   "pericope_label": "The customs of the people are vain: one cutteth a tree out of the forest",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the customs as the nations’ religious ordinances and set the verses beside Isaiah."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the verses as stripping the prestige of Chaldean and Egyptian wisdom from the idol."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry describe the carving and gilding and the folly of fearing what a man has made."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke reads the customs as the statutes of the Chaldean science."
    }
   ],
   "debates": [
-   "Whether the word means customs, statutes or idols",
-   "Which prophet copied the other in these parallel passages",
-   "Why the argument turns from astrology to images"
+   {
+    "question": "What are “the customs of the people”?",
+    "sides": [
+     {
+      "position": "Their religious ordinances, rites and statutes",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The statutes and principles of the science of astrology",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How do these verses relate to Isaiah and to the book?",
+    "sides": [
+     {
+      "position": "Jeremiah, later, borrowed from Isaiah 44 so that the nation had two witnesses",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "One writer drew on the other, and Jeremiah more probably the copyist; the verses might be an interpolation, though found in the Septuagint",
+      "holders": [
+       "Ellicott (reporting critics)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott judges this chapter the copy and the earlier prophet the original, while allowing that the verses may be an interpolation"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that the substance of the verses has a parallel in the apocryphal Epistle of Jeremy."
+   }
   ],
   "themes": [
-   "Religious institutions distinguished from ordinary custom",
-   "A reputation for wisdom disabling judgement",
-   "Craftsmanship narrated as its own refutation",
-   "An image fastened so that it cannot move"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the customs of the people are vain",
+   "one cutteth a tree out of the forest",
+   "deck it with silver and gold",
+   "fasten it with nails"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -157,62 +230,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.42
+    "checked_by": "self",
+    "expansion": 0.3
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "5-6",
   "pericope_label": "Upright as the palm tree, but speak not",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch weigh the Hebrew for “upright” as turned work, a pillar or a scarecrow in a garden."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the upright image as a dumb stock that can neither help friends nor harm enemies."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the sarcasm of the palm and borrow the argument from Isaiah and the Psalms."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke takes them as straight and stiff as the trees they are cut from."
    }
   ],
   "debates": [
-   "Whether the fifth verse compares the idol to a pillar or to a scarecrow",
-   "Whether the fastening is of the image or of its metal plating",
-   "Why the argument turns from idols to God at this point"
+   {
+    "question": "What is “upright as the palm tree”?",
+    "sides": [
+     {
+      "position": "A pillar of turned or carved work, like a palm column",
+      "holders": [
+       "JFB (reporting Maurer)",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A pillar in a garden of gourds, a scarecrow",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Upright like a palm tree, a sarcasm on its stiffness",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why does God say “they cannot do evil”?",
+    "sides": [
+     {
+      "position": "They cannot inflict judgment or cause drought, famine or pestilence",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Some idols were worshipped to do good, others to do no harm; these can do neither",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott prefers a rendering that makes the idol a scarecrow in a garden of gourds, against the received palm tree"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reports that figures like these were set in gardens as scarecrows among Greeks and Romans and the Phoenicians."
+   }
   ],
   "themes": [
-   "A figure that may be either stately or ridiculous",
-   "One prophet borrowing another to double the witness",
-   "The absurdity of a maker producing his own god",
-   "Idols only despicable once God is known"
+   "upright as the palm tree",
+   "speak not",
+   "they must be borne",
+   "none like thee",
+   "great in might"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -230,67 +350,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "7": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Calvin",
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Poole",
    "Keil and Delitzsch"
   ],
   "range": "7-8",
   "pericope_label": "Who would not fear thee, O King of nations?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch render “king of nations” and the teaching of vanities from the Hebrew, and give the sense of “altogether”."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the folly of the wise as the whole world’s failure to fear God, and the one truth sufficient to condemn idolatry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the verses against the heathen who acknowledged one supreme Being yet worshipped many gods."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke takes the fear of God as the whole of true religion and the wood as a rebuker of vanities."
    }
   ],
   "debates": [
-   "Whether the title king of nations means acknowledged rule or rightful rule",
-   "Whether the wood is a doctrine of vanities or a rebuker of them",
-   "Whether all the heathen are brutish or brutish only in this one thing"
+   {
+    "question": "What does “the stock is a doctrine of vanities” say?",
+    "sides": [
+     {
+      "position": "The wood itself rebukes the vanities, or confutes them",
+      "holders": [
+       "Clarke (reporting Blayney)",
+       "JFB (reporting Castalio)"
+      ]
+     },
+     {
+      "position": "The teaching of vanities is only a word, or is a log",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The log is the teacher of lies, one thing sufficient to condemn them",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is “King of nations” a claim of right or fact?",
+    "sides": [
+     {
+      "position": "Of right, since they did not all own him, and fear is due",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The universal sovereignty of Jehovah against the thought that he is the God of one nation only",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports a rendering that turns the wood from the subject of a false doctrine into a witness against it",
-   "Calvin rejects the rebuker rendering on lexical grounds, that the strict meaning of the word is restraint, or more often instruction, and not rebuke",
-   "Calvin charges the wise themselves with the folly, since no one however intelligent refused to approve the superstitions of the people and bend the knee before wood or stone"
+   {
+    "voice": "Matthew Poole",
+    "note": "Names Socrates, Plato and Seneca as heathen who owned one Supreme Being."
+   }
   ],
   "themes": [
-   "A question asked in indignation rather than inquiry",
-   "Universal sovereignty asserted against a national God",
-   "Wisdom that never arrived at its own object",
-   "A god assembled entirely from purchased materials",
-   "A folly the wise approved rather than exposed"
+   "who would not fear thee",
+   "the wise men of the nations",
+   "brutish and foolish",
+   "the stock is a doctrine of vanities",
+   "images"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -308,67 +468,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "9-10",
   "pericope_label": "Silver spread into plates is brought from Tarshish",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch place Tarshish and Uphaz and read “Jehovah is the God that is Truth” as truth against vanity."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the pomp of idols as the devil’s lure, and Gill reads the plural “living Gods” of the persons of the Godhead."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole puts Tarshish for the ocean and the best silver, and Christ as the true God of 1 John 5:20."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke hold Tarshish as a port or Tartessus and God as underived life."
    }
   ],
   "debates": [
-   "Which country the first name denotes",
-   "Whether the second name is a place or a quality of the gold",
-   "Why the splendour of the idols is described at such length"
+   {
+    "question": "Where is Tarshish?",
+    "sides": [
+     {
+      "position": "Tartessus in Spain, famed for metals",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Cilicia, a sea-town and port, so usually put for the ocean",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does “living God” in the plural carry?",
+    "sides": [
+     {
+      "position": "A trinity of persons in one essence, since the verb stays singular",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not for honour, as Kimchi observes",
+      "holders": [
+       "Gill (reporting Kimchi)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin places the first name in Cilicia where Ellicott and Clarke both place it in Spain"
+   {
+    "voice": "John Gill",
+    "note": "Reads the plural “living Gods” beside the singular “he” as pointing to persons in the unity of the divine essence."
+   }
   ],
   "themes": [
-   "A god whose parts are imported",
-   "Splendour granted in order to be dismissed",
-   "Three titles set against a manufactured thing",
-   "Truth named as the first attribute of the living God"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "silver from Tarshish",
+   "gold from Uphaz",
+   "blue and purple",
+   "the Lord is the true God",
+   "the living God",
+   "the everlasting King"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -386,64 +584,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "11": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "11-12",
   "pericope_label": "The gods that have not made the heavens shall perish",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott weigh the claim of a gloss against the verse’s place in the oldest versions and take it as a formula of reply."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the Aramaic as the exiles’ bold confession before the Chaldeans."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "several",
+    "summary": "Clarke gives the doubts of Kennicott, Blayney and Dahler and keeps the verse because every ancient version has it."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads it as an imprecation spoken openly in the tongue of the enemies."
    }
   ],
   "debates": [
-   "Whether the Aramaic verse is original or an interpolated gloss",
-   "Why the answer is given in the language of the conquerors",
-   "Whether the participles of the twelfth verse continue the preceding list"
+   {
+    "question": "Why is verse 11 in Aramaic?",
+    "sides": [
+     {
+      "position": "The prophet put into his countrymen’s mouths a short reply in the tongue the Chaldeans understood",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "JFB",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A marginal note added by an exile, or a later gloss that found its way into the text",
+      "holders": [
+       "Ellicott (reporting a view)",
+       "Clarke (reporting Blayney and Dahler)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Prediction or imprecation?",
+    "sides": [
+     {
+      "position": "A prediction that the gods shall perish",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "An imprecation, let the gods perish",
+      "holders": [
+       "Gill (as a second reading)",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch argue that no copyist would have interpolated a Chaldee verse into a Hebrew text, against several scholars who delete it"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says that, but for the ancient versions, he would himself have doubted the verse because the language is neither Chaldee nor Syriac."
+   }
   ],
   "themes": [
-   "One verse in a foreign tongue in the middle of a book",
-   "A confession put into the mouths of slaves",
-   "A wordplay preserved only in the original",
-   "Creation urged as the decisive difference"
+   "thus shall ye say unto them",
+   "the one Aramaic verse",
+   "gods that have not made the heavens and the earth",
+   "the Creator by power, wisdom and understanding"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -461,66 +699,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
   "range": "13-14",
   "pericope_label": "When he uttereth his voice, there is a multitude of waters",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the thunder, the vapours and the treasures of the wind from the Hebrew and parallel psalms."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin separates the fixed order of creation from the changeable things God does by his voice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Gill read the storm as God’s providential ordering and the lightning with rain as a wonder."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the verses as God’s providence in the storm and as a pattern repeated in the later chapters."
    }
   ],
   "debates": [
-   "Whether the disputed noun means multitude or sound",
-   "Whether the verse quotes a psalm or the psalm quotes it",
-   "Whether the idols mock their worshippers or are themselves mocked"
+   {
+    "question": "What does “brutish in his knowledge” mean?",
+    "sides": [
+     {
+      "position": "Brutish by his skill in making idols",
+      "holders": [
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Brutish for want of knowledge of God",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Every idolater",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott declines to say which of two verbally identical passages is the older, allowing that both may derive from a common source"
+   {
+    "voice": "Adam Clarke",
+    "note": "Explains the storm in the chemistry of his day, as water decomposed and recomposed by the electric spark."
+   }
   ],
   "themes": [
-   "Change in nature set beside its fixed order",
-   "Natural explanation held not to exclude divine power",
-   "A thunderstorm as the clearest evidence of government",
-   "The maker shamed by what he has made"
+   "the multitude of waters",
+   "lightnings with rain",
+   "the wind from his treasures",
+   "every founder confounded",
+   "no breath in them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -538,69 +801,114 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
   "range": "15-16",
   "pericope_label": "The portion of Jacob is not like them",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch render “work of mockery” and weigh the rod as measuring rod, sceptre or tribe."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read God as the portion of his people against the vanity and imposture of idols."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the portion as God in covenant in the Messiah and the rod as sceptre or measuring line."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke hold the portion as God vouchsafing to be his people’s and each nation’s tutelary god as its portion."
    }
   ],
   "debates": [
-   "Whether the disputed word means mockery or delusion",
-   "Whether the threat falls on the idols or their makers",
-   "What the title portion of Jacob is drawn from"
+   {
+    "question": "What is “the work of errors”?",
+    "sides": [
+     {
+      "position": "A work of mockery, worthy of mockery only",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Gill (Targum)"
+      ]
+     },
+     {
+      "position": "A work of deceptions or illusions, imposture",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A work of errors in its rise, springing from men of corrupt minds",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is “the rod of his inheritance”?",
+    "sides": [
+     {
+      "position": "A measuring rod or line by which the inheritance was measured",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A sceptre or a stem, tribe or division",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies the sense of mockery that Ellicott and several versions give the word, deriving it instead from a verb meaning to lead astray"
+   {
+    "voice": "Adam Clarke",
+    "note": "Sets the verse beside Deuteronomy 4:19, where each nation had its tutelary god as its portion."
+   }
   ],
   "themes": [
-   "Emptiness charged after falsehood",
-   "A judgment extended from the images to the men",
-   "Nations allotted gods and one people allotted God",
-   "Maker and made distinguished as the whole difference"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "vanity and the work of errors",
+   "the time of their visitation",
+   "the portion of Jacob",
+   "the former of all things",
+   "the rod of his inheritance",
+   "the Lord of hosts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -618,74 +926,127 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "17-18",
   "pericope_label": "Gather up thy wares out of the land, O inhabitant of the fortress",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch fix the feminine “inhabitress”, the bundle and the sling from the Hebrew."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verse as a sarcasm to the besieged, with the sling as God’s swift and thorough removal."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the sling as a sudden storm and hold the words addressed to Judah, not to the Chaldeans."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the verse as a call to pack and the sling as the violence and ease of the exile."
    }
   ],
   "debates": [
-   "Whether the seventeenth verse is addressed to Israel or to the Chaldeans",
-   "Whether the word means wares, a bundle or a travelling mantle",
-   "What the figure of the sling conveys"
+   {
+    "question": "To whom are verse 17 and the “fortress” addressed?",
+    "sides": [
+     {
+      "position": "To Jerusalem, the besieged people",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "JFB",
+       "Ellicott",
+       "Henry"
+      ]
+     },
+     {
+      "position": "To the Chaldeans, to restrain their conquests",
+      "holders": [
+       "Gill (reporting Kimchi)",
+       "Calvin (reporting the Jewish interpreters)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the “wares”?",
+    "sides": [
+     {
+      "position": "Effects, goods or movable property",
+      "holders": [
+       "JFB",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A bundle, or the exile’s travelling carpet or mantle",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "“That they may find it so”?",
+    "sides": [
+     {
+      "position": "Find it, feel it as I said",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Find me, be led through misery to seek the Lord",
+      "holders": [
+       "Ellicott (as a likelier sense)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin objects that the rabbinic reading takes the first verse of the Chaldeans while giving the second to Israel, though the two are connected"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Compares the phrase to the Latin collige sarcinulas, take up your packages and begone, and to “bag and baggage”."
+   }
   ],
   "themes": [
-   "A parenthesis closed and the threat resumed",
-   "Security mistaken for strength",
-   "Possessions reduced to what one hand can carry",
-   "Removal made thorough where it had been partial"
+   "gather up thy wares",
+   "inhabitant of the fortress",
+   "sling out the inhabitants",
+   "the besieged city",
+   "that they may find it so"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -703,64 +1064,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "19-20",
   "pericope_label": "Woe is me for my hurt; my tabernacle is spoiled",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB hear the lament as Israel’s own, and weigh whether “I must bear it” is repentance or sullen submission."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill take the prophet as speaking for the people what they ought to have felt, and bearing the grief as from God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the verse as the land’s sorrow and as the two steps of acknowledgement and patient bearing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke and Wesley read the lament as the people’s and the bearing as deserved and merciful."
    }
   ],
   "debates": [
-   "Who is speaking from the nineteenth verse onward",
-   "Whether the tent stands for the city, the land or the people",
-   "Whether the metaphor is drawn from shepherds or from the church&rsquo;s unsettled state"
+   {
+    "question": "Is “I must bear it” repentance?",
+    "sides": [
+     {
+      "position": "Patient acceptance of a deserved judgment, the first step to reformation",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Sullen impenitence, though prophetic of a later acknowledgement",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the speaker?",
+    "sides": [
+     {
+      "position": "The prophet in the name of the whole people, as they ought to have felt",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Jeremiah sympathising as his own grief",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that the tent means the city, calling that reading strained and unsuitable"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Reads “I must bear it” as sullen impenitence, prophetic of a later acknowledgment (Lamentations 3:39)."
+   }
   ],
   "themes": [
-   "A grief described as duty rather than as fact",
-   "Punishment accepted as the first step of reform",
-   "A city pictured as a collapsing tent",
-   "A people returned to the nomadic state they came from"
+   "woe is me for my hurt",
+   "my wound is grievous",
+   "this is a grief and I must bear it",
+   "my tabernacle is spoiled",
+   "my children are gone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -778,67 +1179,116 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "21-22",
   "pericope_label": "The pastors are become brutish; a great commotion out of the north country",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch fix “pastors” as rulers, translate “have not done wisely” and hear the cry of the invader."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin includes priests, prophets, king and counsellors among the shepherds and reads the rumour as the Chaldeans as new teachers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Gill read the pastors as rulers of church and state who took no counsel of God."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley read the king’s counsel and the noise of the enemy as the Chaldean war."
    }
   ],
   "debates": [
-   "How far the word shepherds extends",
-   "Whether the clause means they shall not prosper or they have not done wisely",
-   "What creature the last word of the twenty-second verse names"
+   {
+    "question": "Who are the “pastors”?",
+    "sides": [
+     {
+      "position": "The kings, as the Targum, Jarchi and Kimchi, including inferior magistrates and church rulers",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Rulers generally, not priests as such",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The king and his counsellors, who refused tribute",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Kings, priests, prophets and counsellors together",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the rumour teach?",
+    "sides": [
+     {
+      "position": "The voice of God they refused is replaced by the clamour of the enemy, who becomes the new teacher",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A report of invasion, confirmed as the Chaldeans enter",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke objects to the word bruit in the English version and cannot imagine how it got there"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the rumour from the north as the Chaldeans appointed teachers of a people deaf to the prophets."
+   }
   ],
   "themes": [
-   "Blame traced to those in authority without excusing the rest",
-   "Rank treated as exemption from reproof",
-   "A prediction confirmed by the enemy&rsquo;s arrival",
-   "Cities left as a habitation for wild animals"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the pastors are become brutish",
+   "they have not sought the Lord",
+   "all their flocks shall be scattered",
+   "the noise of the bruit",
+   "a den of dragons"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -856,19 +1306,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "23": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "23-25",
   "pericope_label": "O LORD, correct me, but with judgment, not in thine anger",
@@ -876,46 +1327,88 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the verse as God’s hand over events and, in Gill, over salvation and perseverance, and ask correction in measure for the people."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the confession as made for Israel and the correction as measured chastening."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole declines the free-will question and reads the verse as the prophet’s appeal after the people would not hear."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the verse as a plea to moderate the judgment, not to avert it."
    }
   ],
   "debates": [
-   "Whose way is meant in the twenty-third verse",
-   "Whether the psalm quoting these words borrowed from the prophet or the reverse",
-   "What asking for correction in measure concedes"
+   {
+    "question": "What does “the way of man is not in himself” concern?",
+    "sides": [
+     {
+      "position": "God’s providence over events, in the march of the Babylonian conqueror (so Kimchi of Nebuchadnezzar)",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Ellicott",
+       "Gill (reporting Kimchi)"
+      ]
+     },
+     {
+      "position": "The way of salvation, which is not of man’s devising or effecting and in which even the good man cannot direct his own steps",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Free will and Pelagianism, a question this comment does not take up",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "May the heathen be prayed against?",
+    "sides": [
+     {
+      "position": "Yes, as a prayer that hands vengeance to God and keeps the difference between his people and aliens",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The prayer must not mix in one mass all the ungodly now living, whom we should pray for and wish saved",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin infers from the limited request that the people could not ask outright pardon, having accumulated evils after many warnings"
+   {
+    "voice": "Adam Clarke",
+    "note": "Applies verse 25 against households that do not worship God, calling them spiritual Chaldeans."
+   }
   ],
   "themes": [
-   "Human purpose overruled at the point where roads divide",
-   "Chastisement accepted and only its degree contested",
-   "A difference asked between the punished and the ignorant",
-   "Two identical passages with no certain order of priority"
+   "the way of man is not in himself",
+   "correct me, but with judgment",
+   "lest thou bring me to nothing",
+   "pour out thy fury upon the heathen",
+   "families that call not on thy name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -933,7 +1426,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.08
    }
   }

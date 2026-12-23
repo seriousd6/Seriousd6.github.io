@@ -7,7 +7,9 @@
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "1-2",
   "pericope_label": "Then Pashur smote Jeremiah the prophet, and put him in the stocks that were in the high gate of Benjamin, which was by the house of the Lord",
@@ -15,56 +17,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill identify Pashur by his priestly course; Calvin dwells on the trial of being struck by a fellow priest."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole hold that Pashur ought to have protected the prophet, and Poole leaves open what his office was."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke give his descent and the beating briefly."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB examine the titles of his office and the stocks."
    }
   ],
   "debates": [
-   "What the two titles given to Pashur mean together",
-   "Whether the blow was a private assault or a legal punishment",
-   "Why God allowed a priest of his own appointing to do this"
+   {
+    "question": "What office did Pashur hold?",
+    "sides": [
+     {
+      "position": "A deputy or vicar of the high priest",
+      "holders": [
+       "Calvin",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Head of his course, or captain of the temple, left undecided",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott takes the two titles as combined to imply that Pashur held the full powers of the higher office as a deputy, though some invert the relation and make him chief warden",
-   "Ellicott holds the word for smote implies a blow struck with the hands of the priest rather than the legal scourging; Gill allows either that or a scourging by an officer",
-   "Calvin frames the episode as a trial of faith, since the authority of the priests was founded on the law and the divine decree",
-   "Henry observes that the greatest malignity against the prophets was found among those who professed sanctity and concern for the church"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Proposes that Pashur is the father of the Gedaliah of Jeremiah 38:1."
+   }
   ],
   "themes": [
-   "A complaint compared to that of Job, milder and more dolorous",
-   "A body held crooked all night at a conspicuous gate",
-   "A persecutor of the same priestly order as his victim",
-   "Eastern poetry warned against being read too literally"
+   "Pashur the priest",
+   "smitten and put in the stocks",
+   "persecution from the priesthood",
+   "the office of overseer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -82,18 +89,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Keil and Delitzsch"
   ],
   "range": "3-4",
   "pericope_label": "And it came to pass on the morrow, that Pashur brought forth Jeremiah out of the stocks. Then said Jeremiah unto him, The Lord hath not called thy name Pashur, but Magormissabib",
@@ -101,48 +112,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill gives the meanings of the name; Calvin stresses Jeremiah's courage and the hollowness of priestly rank."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole notes that Pashur had no right to judge and that he would not cease to be called by his name; Scofield translates Magormissabib."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke give the meaning of the two names."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott traces the words to Psalm 31:13; JFB and Keil and Delitzsch read the terror as coming from Pashur's own fate and falsehoods."
    }
   ],
   "debates": [
-   "Whether the terror is inward or the invading army",
-   "What the older name signified",
-   "In what sense the name is changed"
+   {
+    "question": "Why did Pashur bring Jeremiah out of the stocks?",
+    "sides": [
+     {
+      "position": "To examine him before the priests or the Sanhedrim, as a pretence of hearing his defence",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Perhaps in second thoughts that he had gone beyond his power",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Pashur mean?",
+    "sides": [
+     {
+      "position": "Blackness of mouth or paleness",
+      "holders": [
+       "Gill (Jerome)"
+      ]
+     },
+     {
+      "position": "Security or largeness on every side",
+      "holders": [
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A flourishing priest",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill offers both an inward terror of conscience and the Chaldean army; Ellicott presses for the inward, making the man the centre from which terrors radiate as well as converge",
-   "Ellicott thinks it scarcely necessary to hunt a special sense in the older name, but reports conjectural etymologies giving joy round about, or freedom",
-   "Wesley insists the change is not that men would stop using the old name but that his condition would no longer answer it",
-   "Ellicott identifies the new name as a quotation from a psalm and guesses the psalm had been the comfort of the prophet through the night in the stocks"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Thinks the Psalm had been Jeremiah's comfort in the night in the stocks, and now turns against his persecutor."
+   }
   ],
   "themes": [
-   "A rare word for fear found only once outside this prophet",
-   "A phrase that became a burden, recurring three times later",
-   "Courage said to be cheap after victory and costly before it",
-   "A man made a spectacle to himself"
+   "Magormissabib",
+   "terror round about",
+   "a night in the stocks",
+   "the name that no longer fits"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -160,18 +209,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Calvin",
+   "Adam Clarke"
   ],
   "range": "5-6",
   "pericope_label": "And thou, Pashur, and all that dwell in thine house shall go into captivity: and thou shalt come to Babylon, and there thou shalt die, and shalt be buried there",
@@ -179,48 +230,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill lists the treasures; Calvin explains why labour is named and why the truth must be declared to angry men."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole draws the lesson about teachers who lead others to disobey."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke ties the exile to Pashur's false prophecies and his insult to the prophet."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch define the treasures and identify the lies Pashur told."
    }
   ],
   "debates": [
-   "What the word rendered strength means",
-   "Why burial is announced as a punishment",
-   "What lies Pashur had prophesied"
+   {
+    "question": "What lies had Pashur prophesied?",
+    "sides": [
+     {
+      "position": "That the land could not lose its prophets, priests and teachers",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "That Egypt or resistance would save the city",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin surveys four ancient renderings of the word, strength, substance, citadels and riches, and derives it from a root meaning to be strong",
-   "Calvin answers the difficulty of burial by distinguishing the place, Babylon being set against a land in which burial was itself a pledge of the inheritance",
-   "Ellicott infers that Pashur was among those who urged resistance on the hope of an alliance with Egypt, though the predictions are not recorded",
-   "Keil and Delitzsch divide what follows into a complaint that passes into a cry of hope and a cursing of the day of his birth"
+   {
+    "voice": "Matthew Poole",
+    "note": "Reads the strength of the city as military men or, more likely, riches."
+   }
   ],
   "themes": [
-   "Wealth got by long labour said to be mourned more than wealth inherited",
-   "A family led away as a public proof that its head was an impostor",
-   "Priests of the same section found in numbers at Babylon afterwards",
-   "A clamour raised a hundred times and disregarded"
+   "the treasures of Jerusalem given to Babylon",
+   "Pashur carried to Babylon",
+   "those who prophesied lies",
+   "labour lost"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -238,19 +300,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "7",
   "pericope_label": "O Lord, thou hast deceived me, and I was deceived: thou art stronger than I, and hast prevailed: I am in derision daily, every one mocketh me",
@@ -258,55 +323,72 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the words as irony against the prophet's accusers; Gill reads persuaded."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole prefer persuaded and say deceived is the language of the prophet's weakness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke calls deceived irreverent; Wesley reads the verse of God's overruling."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch treat the verb as persuaded or laid hold on."
    }
   ],
   "debates": [
-   "Whether the complaint is sincere or ironical",
-   "How the verb rendered deceived should be translated",
-   "In what the prophet supposed himself deceived"
+   {
+    "question": "How is \"thou hast deceived me\" to be read?",
+    "sides": [
+     {
+      "position": "Ironically, in the person of his accusers",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "As persuaded or enticed, God overruling a reluctant prophet",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "JFB",
+       "Henry",
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "As the language of a faltering moment, a mistake of the prophet and no deception of God",
+      "holders": [
+       "Gill",
+       "Henry",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds the language ironical, the prophet assuming the character of enemies who charged him with foretelling a ruin that would never come, and rejects both a hasty-impulse reading and a harsher one",
-   "Clarke calls the received translation exceptionable and irreverent, since the verb means to persuade or allure, and quotes an old version giving thou leddest me aside",
-   "Ellicott reads the Lord as appearing to the prophet like a hard taskmaster who forced him into a work he shrank from and gave him scorn as his only wage",
-   "Gill and Henry both describe the words as a struggle between grace and corruption under temptation"
+   {
+    "voice": "John Calvin",
+    "note": "Alone reads the words as irony voiced for the prophet's enemies."
+   }
   ],
   "themes": [
-   "Enemies said to make war on heaven while thinking they oppose a man",
-   "An old version reading thou leddest me aside",
-   "Good men called but men at the best",
-   "A promise of rule over nations found to mean his own people"
+   "thou hast deceived me",
+   "persuaded and prevailed",
+   "the prophet's complaint",
+   "God overruling a reluctant prophet"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -324,19 +406,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "8-9",
   "pericope_label": "But his word was in mine heart as a burning fire shut up in my bones, and I was weary with forbearing, and I could not stay",
@@ -344,49 +428,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the cry as the denouncing of violence and spoil; Calvin adds that the prophet saw no fruit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sets out three senses of violence and spoil; Henry names the temptation to preach no more."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read his resolve as spoken in haste and in his heart, and Clarke notes his conscience."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB trace the two words for cry and the burning impulse of the word."
    }
   ],
   "debates": [
-   "What the two cries of the eighth verse mean",
-   "Why the prophet could not keep silent",
-   "Whether the resolution to stop was spoken or inward"
+   {
+    "question": "What is the \"violence and spoil\" that he cried?",
+    "sides": [
+     {
+      "position": "The violence done by the people",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The violence Jeremiah himself endured",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The violence and spoil coming from Babylon",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott shows the two verbs are different words, the first a cry of complaint and the second a cry of protest",
-   "Calvin sets aside as too frigid the reading that the prophet merely complained of his own treatment, and prefers that the wickedness of the people compelled severity",
-   "Ellicott recovers an echo lost in English, the verb of I could not stay being the same as the prevailed of the previous verse",
-   "Gill and Wesley both insist the resolution to be silent was made in the heart and never spoken"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says the burning fire was also the sting of conscience for his hasty resolution to give up."
+   }
   ],
   "themes": [
-   "Crying aloud in tranquil times called mad affectation",
-   "A fire in the hollow of the bones burning the marrow",
-   "Refusing a call said to be as dangerous as running without one",
-   "A temptation described as besetting ministers generally"
+   "cried violence and spoil",
+   "I will not make mention of him",
+   "a burning fire shut up in my bones",
+   "the word that cannot be held in"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -404,18 +508,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
   "range": "10-11",
@@ -424,49 +531,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the speakers to be chief men and priests reporting to the king; Gill rejects a name for many Pashurs."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole describe the betrayal by friends and the traps laid for him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley stress his recovery in confidence in God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch trace the quotation from Psalm 31 and read the informers' words."
    }
   ],
   "debates": [
-   "Whether the tenth verse gives a reason to stop prophesying or to continue",
-   "Who is addressed in the words report and we will report",
-   "How the last clause should be rendered"
+   {
+    "question": "To whom is the report to be made?",
+    "sides": [
+     {
+      "position": "To the king, by chief men and priests who sent others to gather scraps",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "To the Sanhedrim, to crush him",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill records the disagreement over the function of the verse and rejects a rendering that would keep the new name untranslated, since neither the accents nor the number will bear it",
-   "Ellicott holds the words are spoken by the persecutors to each other rather than to the prophet, and renders do you report",
-   "Ellicott and Wesley both prefer because they have not dealt wisely to they shall not prosper",
-   "Keil and Delitzsch take fear on every side as a proverbial expression for a harassed condition rather than a particular reference"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Calls Jeremiah a type of Messiah in the psalm of the betrayal by familiars."
+   }
   ],
   "themes": [
-   "Great men who sat still and sent others to gather evidence",
-   "Familiars defined as every man of my peace",
-   "The word for enticed shown to be the word earlier rendered deceived",
-   "God called a brazen wall, on condition that we are sure he is on our side"
+   "fear on every side",
+   "report, and we will report it",
+   "friends who watch for my halting",
+   "the Lord with me as a mighty terrible one"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -484,17 +601,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "12-13",
   "pericope_label": "Sing unto the Lord, praise ye the Lord: for he hath delivered the soul of the poor from the hand of evildoers",
@@ -502,50 +622,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads the vengeance as the Lord's, not Jeremiah's; Calvin makes God witness of the prophet's integrity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole notes the prophet's human passion; Henry sees faith turning sighs into songs."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the prophet exults in protection though his circumstances are unchanged."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB parallel Jeremiah 11:20 and read the ending as a psalm of praise."
    }
   ],
   "debates": [
-   "What the trying of the righteous means",
-   "Who is summoned to join the praise",
-   "What the poor and the soul stand for"
+   {
+    "question": "How may a prophet ask to see God's vengeance?",
+    "sides": [
+     {
+      "position": "As a request for the Lord's just judgment, not his own revenge",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "As a prayer in which the prophet shows himself a man of like passions",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin makes the appeal to the searcher of hearts the proof that the prophet did not falsely pretend the name of God, since he dared to make him witness and judge of his own integrity",
-   "Gill reads the trying either as vindicating the cause of the righteous or as testing their faith and patience and finding their affections real",
-   "Calvin corrects two words, the poor meaning not one in low circumstances but one helpless and defenceless, and the soul meaning the life",
-   "Gill reports an opinion that the summons is addressed to the saints then in Jerusalem who wished the prophet well"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Dates the deliverance to the accession of Zedekiah after Jeconiah."
+   }
   ],
   "themes": [
-   "Many wrappings and coverings said to lie over the recesses of the heart",
-   "A cry out of the depths ending in praise",
-   "Deliverance felt while the circumstances remain unchanged",
-   "Distress said to be needed before the power of God can be acknowledged"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Lord who tries the righteous",
+   "I have committed my cause to thee",
+   "let me see thy vengeance",
+   "sing unto the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -563,20 +693,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "14-15",
   "pericope_label": "Cursed be the day wherein I was born: let not the day wherein my mother bare me be blessed",
@@ -584,56 +716,101 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin judges that the prophet sinned grievously though his zeal was right; Gill calls it impatience and folly."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole call it a temptation and an infirmity recorded for our warning."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads the language as eastern poetic figure; Wesley follows the repetition view."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch compare Job 3 and ask whether to blame or to be silent; JFB call it intemperate."
    }
   ],
   "debates": [
-   "Whether these verses stand in their proper place",
-   "Whether the curse is sin or infirmity",
-   "Who the messenger of the birth was"
+   {
+    "question": "Did Jeremiah sin in cursing the day of his birth?",
+    "sides": [
+     {
+      "position": "Yes, grievously, though from a right zeal",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "It is an infirmity, a man's passion recorded for our warning",
+      "holders": [
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Poetic language not to be taken too literally",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Not for us to apportion praise or blame",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Where does the curse belong?",
+    "sides": [
+     {
+      "position": "In place, after an interval of struggle",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Out of place, between verses 8 and 9",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A repetition of an earlier passion",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke holds the verses are displaced and conjectures their proper place between the eighth and ninth, transpositions in this prophet being frequent",
-   "Calvin denies both dislocation and a new temptation, and reads the passage as a retrospective amplification of the thanksgiving, showing the depth from which the deliverance came",
-   "Calvin refuses to extenuate the words and says the prophet most grievously sinned in becoming calumnious toward God, while Ellicott declines to apportion praise or blame at all",
-   "Gill reports and dismisses an opinion that the prophet knew the messenger to have been Pashur"
+   {
+    "voice": "John Gill",
+    "note": "Reports Jewish rabbis who say the day was the ninth of Ab."
+   }
   ],
   "themes": [
-   "An old English version rendering the man child a knave child",
-   "The crown of sorrow found in remembering happier days",
-   "A curse assuming that life has never been a blessing",
-   "A reader advised to reverence, to sympathise and to be silent"
+   "cursed be the day",
+   "Job's curse",
+   "the prophet's infirmity",
+   "the transposition of verses"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -651,8 +828,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -660,10 +837,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "16-18",
   "pericope_label": "Wherefore came I forth out of the womb to see labour and sorrow, that my days should be consumed with shame?",
@@ -671,49 +850,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill both call the curse on the messenger excessive and unjust."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole take lessons from the prophet's passion and his weakness."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley glosses the cities and the noises of an invading army."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB explain the cities and the cry, and note the echo of Job."
    }
   ],
   "debates": [
-   "Who was to have slain the prophet in the womb",
-   "Whether the imprecation can be excused",
-   "How the last verse should be rendered"
+   {
+    "question": "What does the curse on the messenger show?",
+    "sides": [
+     {
+      "position": "A passion carried past all bounds, to be restrained in ourselves",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "An uncharitable wish against an innocent man",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The abruptness of intense emotion",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reports three answers, God, the angel of death, or the messenger, and prefers the messenger, so that the curse is for not committing murder",
-   "Keil and Delitzsch reach the same conclusion on grammatical grounds, the subject of the verb being logically the man on whom the curse falls",
-   "Calvin refuses the excuse, since the prophet was created to sorrow and trouble as all are, and many with an honourable testimony from God had suffered reproach before him",
-   "Ellicott declines to smooth the passage, finding thought, structure and even grammar alike significant of intense emotion in their abruptness"
+   {
+    "voice": "Matthew Poole",
+    "note": "Argues that the Scripture's record of the prophet's failings shows it was written by inspiration."
+   }
   ],
   "themes": [
-   "Noises in the night said to take full possession where daylight alarms do not",
-   "A man cursed for not having committed a murder",
-   "Heaven and earth mingled by a single frenzy",
-   "Grammar itself read as evidence of feeling"
+   "the cities which the Lord overthrew",
+   "slain from the womb",
+   "wherefore came I forth",
+   "the prophet's passion recorded as a warning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -731,7 +928,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.19
    }
   }

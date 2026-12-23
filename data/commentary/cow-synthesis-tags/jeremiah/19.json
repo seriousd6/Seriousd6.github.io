@@ -1,12 +1,14 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "1-2",
   "pericope_label": "Get a potter&rsquo;s earthen bottle, and go forth into the valley",
@@ -14,52 +16,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads the broken vessel as a second warning that no state is firm, and says witnesses were needed for a matter so grave; Henry adds that precept must be upon precept."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke and JFB read the bottle as the baked vessel that cannot be remade and the elders as witnesses of the sign."
    }
   ],
   "debates": [
-   "Which gate is meant by the name in the second verse",
-   "How this sign differs from the earlier one at the potter&rsquo;s house",
-   "Whether a verb has dropped out before the mention of the elders"
+   {
+    "question": "When was the sign of the bottle given, and what was the gate?",
+    "sides": [
+     {
+      "position": "In the reign of Jehoiakim",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "At the beginning of Zedekiah's reign",
+      "holders": [
+       "JFB (Maurer)"
+      ]
+     },
+     {
+      "position": "The \"east gate\" is the sun gate, or the potter's gate",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin inclines to the solar sense of the gate&rsquo;s name while conceding that the valley lay south of the city, not east"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says that the prophet's word is not bound to any one place and that a sermon preached in the valley of Tophet is as good as one in the temple gate."
+   }
   ],
   "themes": [
-   "A vessel past reshaping and fit only to be broken",
-   "Rulers summoned to witness their own ruin",
-   "Repetition designed to leave the obstinate inexcusable",
-   "A place of past idolatry chosen for the sign"
+   "potter's earthen bottle",
+   "ancients of the people and of the priests",
+   "valley of the son of Hinnom",
+   "east gate",
+   "precept upon precept"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -77,19 +86,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "3-5",
   "pericope_label": "Hear the word of the LORD, O kings of Judah",
@@ -97,49 +108,53 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads Baal as \"a patron\" and the people's worship as the worship of inferior gods beside the true God; he says God is forsaken as soon as men turn from his pure word."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Clarke and Poole read the places and sins by their other mentions: Manasseh, Molech, the high places of Baal."
    }
   ],
   "debates": [
-   "Which king is reigning when the sign is given",
-   "Whether the innocent blood means the child sacrifices or judicial murders",
-   "Why kings are addressed in the plural"
+   {
+    "question": "Whose is the \"blood of innocents\"?",
+    "sides": [
+     {
+      "position": "Of those whom Manasseh slew in Jerusalem",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Of children slain for Molech",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill takes the reigning king to be Zedekiah, where Ellicott and Clarke both name Jehoiakim"
+   {
+    "voice": "John Calvin",
+    "note": "Takes the word Baal to mean \"a patron\" and the people's worship to be of patrons beside the one God."
+   }
   ],
   "themes": [
-   "A prophet commanded to show no respect of persons",
-   "Additions to worship counted as forsaking it",
-   "A place consecrated and then alienated",
-   "An earlier sanctuary&rsquo;s ruin held up as the pattern"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "hear ye the word of the Lord",
+   "ears shall tingle",
+   "estranged this place",
+   "blood of innocents",
+   "high places of Baal",
+   "Molech"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -157,18 +172,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "6-7",
   "pericope_label": "This place shall be called the valley of slaughter",
@@ -176,45 +193,54 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin says that God's saying that the sacrifices never came into his mind condemns whatever men devise as worship, and that even such counsel has an appearance of wisdom, as Paul says."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Gill read the name Tophet as the drum and the valley of slaughter as the scene of the siege."
    }
   ],
   "debates": [
-   "What the name of the valley derives from",
-   "Whether the counsel made void is political or religious",
-   "Whether the bottle was emptied as well as broken"
+   {
+    "question": "Is Tophet a name for hell, or the drum?",
+    "sides": [
+     {
+      "position": "The place of drums, beaten to drown the children's cries",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Some take it for hell or eternal death, which Calvin says \"cannot by any means be admitted\"",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reports a view that the prophet poured water from the jar at this point, an act the text does not record"
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the view that Tophet means hell or eternal death and derives it from the word for a drum."
+   }
   ],
   "themes": [
-   "A place of confidence renamed a place of slaughter",
-   "A verb chosen to echo the object in the prophet&rsquo;s hand",
-   "Invention condemned by the absence of any command",
-   "Superstition credited with the appearance of wisdom"
+   "valley of slaughter",
+   "no more called Tophet",
+   "drums",
+   "make void the counsel",
+   "fall by the sword",
+   "meat for the fowls"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -232,17 +258,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "8-9",
   "pericope_label": "I will make this city desolate, and an hissing",
@@ -250,44 +278,53 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin says the prophet amplifies the calamity and speaks always in God's person so that the denunciation will move hard hearts; he finds in the siege of the city the fulfilment of the threat of verse 9."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Poole read the verses by their echoes of Deuteronomy 28, Leviticus 26 and Lamentations."
    }
   ],
   "debates": [
-   "Whether the word means desolation or astonishment",
-   "Which siege the famine described belongs to",
-   "Whether the hissing marks scorn or detestation"
+   {
+    "question": "Is the threat of verse 9 fulfilled in the Chaldean siege or the later Roman siege?",
+    "sides": [
+     {
+      "position": "The Chaldean siege, recorded in Lamentations",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Roman siege as well, or chiefly",
+      "holders": [
+       "Clarke",
+       "Calvin (Josephus)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke refers the prediction forward to the Roman siege, where the others keep it to the Babylonian"
+   {
+    "voice": "John Gill",
+    "note": "Reads \"eat the flesh of his friend\" literally, and notes that the Targum takes it as eating the goods of a neighbour."
+   }
   ],
   "themes": [
-   "A threat enlarged because a single sentence would not be felt",
-   "Judgment attributed to God rather than to circumstance",
-   "Curses of the law reappearing as prophecy",
-   "Punishment shaped to answer the sin exactly"
+   "desolate and an hissing",
+   "passeth thereby shall be astonished",
+   "eat the flesh of their sons",
+   "siege and straitness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -305,70 +342,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.53
+    "checked_by": "self",
+    "expansion": 0.32
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "10-11",
   "pericope_label": "Even so will I break this people and this city",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the broken bottle as a sacramental sign, and the vessel hardened as beyond mending by any hand but God's."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin says signs are useless where the word of God does not shine forth, and that God never commanded his prophets to show a sign without adding doctrine to it."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Poole read the shattered bottle as the end of the nation's polity, which could not be mended."
    }
   ],
   "debates": [
-   "Whether the breaking is final for the nation or only for that generation",
-   "Which destruction of the city the sign points to",
-   "Why a sign is added to a message already delivered"
+   {
+    "question": "Does \"cannot be made whole again\" refer to the Chaldean destruction or a later one?",
+    "sides": [
+     {
+      "position": "The destruction by the Chaldeans, after which God can still heal",
+      "holders": [
+       "Henry",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Rather to the destruction by the Romans, since Jerusalem was healed after seventy years",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that divine compassion exceeded what the parable could represent, where Calvin insists the ruin was wholly irremediable"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the words about the vessel that cannot be mended as pointing more to the Roman destruction than to the Chaldean."
+   }
   ],
   "themes": [
-   "A hardened vessel worse off than soft clay",
-   "Sight used where hearing had failed",
-   "Signs held useless without doctrine attached",
-   "Confidence in a building that had itself been profaned"
+   "break the bottle",
+   "sight of the men that go with thee",
+   "cannot be made whole again",
+   "bury in Tophet",
+   "sacramental signs"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -386,18 +431,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "12-13",
   "pericope_label": "I will even make this city as Tophet",
@@ -405,46 +452,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin says that as the valley would be a place of slaughter, so would Jerusalem, and that God made them miserable before the event by wounding their consciences."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Wesley and Poole read Tophet as a place of slaughter and defilement."
    }
   ],
   "debates": [
-   "What the name of the valley conveys when applied to the city",
-   "Whether the preposition in the last clause is causal or explanatory",
-   "Why roofs were used for worship of the host of heaven"
+   {
+    "question": "What is the defilement of the houses, and where did the roof worship happen?",
+    "sides": [
+     {
+      "position": "Defilement by the bodies of the slain",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Defilement by the idolatries practised on the flat roofs",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "JFB",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that the message wounded the consciences of hearers who rejected it, so that they were miserable before the event"
+   {
+    "voice": "John Gill",
+    "note": "Notes that after the desolation by Hadrian the site was built on and named Aelia, as Jerome says."
+   }
   ],
   "themes": [
-   "The city made to resemble the place it had polluted",
-   "Splendour named in order to be dismissed",
-   "Defilement by the bodies of the dead",
-   "Places of devotion turned to idolatry"
+   "make this city as Tophet",
+   "houses of Jerusalem",
+   "houses of the kings of Judah",
+   "burned incense on the roofs",
+   "host of heaven"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -461,18 +519,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "14-15",
   "pericope_label": "Then came Jeremiah from Tophet and stood in the court",
@@ -480,45 +541,53 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin says the repetition of the prophecy shows the dullness of the people, whom God warned twice, in two places; he adds that men who avowedly reject the yoke have no pardon left."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Clarke read the court of the temple as the second scene, to the whole assembled people, with the substance of the earlier message."
    }
   ],
   "debates": [
-   "Why the same message is delivered twice in two places",
-   "Whether the closing verse is the whole address or a summary of one",
-   "What the hardened neck is a figure for"
+   {
+    "question": "Is the speech in the court a second discourse, or a summary of the first?",
+    "sides": [
+     {
+      "position": "A second sermon to the whole assembly in the temple court",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Only a summary of a longer discourse, like the earlier one",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott takes the final verse for the summary of a longer discourse the prophet did not think it necessary to report"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the address to the people could hardly have been confined to one verse and that we have a summary of a discourse like that already given."
+   }
   ],
   "themes": [
-   "A message repeated because the hearers were slow",
-   "A sign given to a few, a sermon to all",
-   "Guilt extended from the city to the whole land",
-   "Clearer light leaving less excuse"
+   "from Tophet",
+   "court of the Lord's house",
+   "all her towns",
+   "hardened their necks",
+   "that they might not hear my words"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -536,8 +605,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  }

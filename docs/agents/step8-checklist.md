@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 277 batches live, 0 written and awaiting review, 5 assigned, 136 open; 4743 of 9486 keys live.**
+**136 of 274 batches live, 0 written and awaiting review, 4 assigned, 134 open; 4743 of 9372 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,13 +158,10 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 137 | jeremiah 9 (7); jeremiah 10 (12); jeremiah 11 (5); jeremiah 12 (5); jeremiah 13 (8) | 37 | assigned | B - Reader helper, 2026-12-23 |
-| 138 | jeremiah 14 (9); jeremiah 15 (5); jeremiah 16 (6); jeremiah 17 (7); jeremiah 18 (4); jeremiah 19 (7) | 38 | assigned | B - Reader helper, 2026-12-23 |
-| 139 | jeremiah 20 (9); jeremiah 21 (6); jeremiah 22 (7); jeremiah 23 (14); jeremiah 24 (3) | 39 | assigned | B - Reader helper, 2026-12-23 |
 | 140 | jeremiah 25 (8); jeremiah 26 (5); jeremiah 27 (8); jeremiah 28 (4); jeremiah 29 (8) | 33 | assigned | B - Reader helper, 2026-12-23 |
 | 141 | jeremiah 30 (8); jeremiah 31 (12); jeremiah 32 (8); jeremiah 33 (11) | 39 | assigned | B - Reader helper, 2026-12-23 |
-| 142 | jeremiah 34 (6); jeremiah 35 (6); jeremiah 36 (5); jeremiah 37 (6); jeremiah 38 (4); jeremiah 39 (5); jeremiah 40 (5) | 37 | open |  |
-| 143 | jeremiah 41 (6); jeremiah 42 (3); jeremiah 43 (2); jeremiah 44 (8); jeremiah 45 (2); jeremiah 46 (5); jeremiah 47 (4) | 30 | open |  |
+| 142 | jeremiah 34 (6); jeremiah 35 (6); jeremiah 36 (5); jeremiah 37 (6); jeremiah 38 (4); jeremiah 39 (5); jeremiah 40 (5) | 37 | assigned | B - Reader helper, 2026-12-23 |
+| 143 | jeremiah 41 (6); jeremiah 42 (3); jeremiah 43 (2); jeremiah 44 (8); jeremiah 45 (2); jeremiah 46 (5); jeremiah 47 (4) | 30 | assigned | B - Reader helper, 2026-12-23 |
 | 144 | jeremiah 48 (12); jeremiah 49 (12); jeremiah 50 (13) | 37 | open |  |
 | 145 | jeremiah 51 (17); jeremiah 52 (5) | 22 | open |  |
 | 146 | deuteronomy 1 (9); deuteronomy 2 (10); deuteronomy 3 (4) | 23 | open |  |

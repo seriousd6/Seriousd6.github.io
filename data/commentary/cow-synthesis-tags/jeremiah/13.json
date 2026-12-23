@@ -1,68 +1,126 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "1-7",
   "pericope_label": "Go and get thee a linen girdle, and hide it there in a hole of the rock",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB weigh the priestly linen girdle, the Euphrates and the question of a literal journey."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill take the journey as a vision or lively representation and read the rotted girdle as the exile."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole say the sign was given to teach a hard-hearted people, and ask why the girdle was hidden so far away."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the hiding by the Euphrates as a pointer to the country of the captivity."
    }
   ],
   "debates": [
-   "Whether the journey was made or seen in vision",
-   "Whether the river named is the Euphrates or Ephratah",
-   "Why the girdle was not to be put in water"
+   {
+    "question": "Was the journey to the Euphrates actually made?",
+    "sides": [
+     {
+      "position": "A vision, since two journeys of some two hundred miles would interrupt his ministry",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill",
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "An actual double journey, since the double journey is not a serious obstacle",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Not stated, and very uncertain",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does “Phrath” name?",
+    "sides": [
+     {
+      "position": "The Euphrates, as everywhere else in the Old Testament",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Ephratah, that is Bethlehem, six miles south of Jerusalem",
+      "holders": [
+       "JFB (reporting Henderson)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the girdle?",
+    "sides": [
+     {
+      "position": "A linen girdle worn as part of the priestly dress",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A fine sash worn over the clothes as officers wear",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "A girdle or perhaps breeches",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott rejects the reading that the command about water was meant to preserve the girdle, and makes it a figure of guilt unwashed by repentance",
-   "Ellicott dismisses the objection drawn from the length of a double journey of two hundred and fifty miles"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Argues the unwashed girdle stands for guilt that had not been purified by the clean water of repentance."
+   }
   ],
   "themes": [
-   "A sign acted rather than spoken",
-   "A garment of consecration left to rot",
-   "A place chosen to name the land of exile",
-   "Length of time built into a symbol"
+   "the linen girdle",
+   "do not put it in water",
+   "hid by the Euphrates",
+   "many days"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,58 +138,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "8-11",
   "pericope_label": "Thus saith the LORD, After this manner will I mar the pride of Judah",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Ellicott and JFB read the girdle as the ornament of a kingdom and the verses as reason for the sign, set beside Jeremiah 18 and 24."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin takes “pride” as the excellence God had given, and the cleaving as a gift lost by faithlessness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the prophet obeyed without being told the reason, and that the girdle shows God’s favour and its use."
    }
   ],
   "debates": [
-   "Whether the word at the ninth verse means pride or excellency",
-   "What the word rendered imagination means",
-   "Whether the sign takes in Judah only"
+   {
+    "question": "What is “the pride of Judah”?",
+    "sides": [
+     {
+      "position": "Their glory and ornament, such as the city, temple and rulers",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Their pride in the favour shown them, which God will abate",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the cleaving girdle teach?",
+    "sides": [
+     {
+      "position": "That the people were joined to God for a name, a praise and a glory",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "That being chosen gave no protection once faith was broken",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin stands against the unanimous rendering of the ninth verse and takes the word in a good sense, as the dignity God had given",
-   "Ellicott notes a partial reversal of this sentence in a later chapter, where the exiles are the good figs"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sets the verse against the figs of Jeremiah 24 as a partial reversal: the good figs are the exiles who learned repentance."
+   }
   ],
   "themes": [
-   "A dignity conferred and then withdrawn",
-   "Refusal of teaching counted worse than ignorance",
-   "Election described as a bond of mutual union",
-   "A confidence that swells with wind"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the pride of Judah",
+   "walk in the imagination of their heart",
+   "cleaving girdle",
+   "name, praise and glory"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -149,75 +244,133 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "12-14",
   "pericope_label": "Every bottle shall be filled with wine, and I will dash them one against another",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the bottles as a second parable, drawn from the wine cup of wrath, and the dashing as the crash of a kingdom."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill take the drunkenness as God’s judgment given in the confusion of those who refuse his word."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the jars as vessels full of wrath, and the people’s mockery as a sign of how little they understood."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley read the wine as confusion of counsel and the dashing as division among the leaders."
    }
   ],
   "debates": [
-   "What kind of vessel is meant",
-   "Why the people took the saying for a truism",
-   "Whether the drunkenness is a reprobate mind or the calamity itself"
+   {
+    "question": "What are the “bottles”?",
+    "sides": [
+     {
+      "position": "Earthen jars or flagons, as in Isaiah 30:14 and Lamentations 4:2",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Skin bottles such as are used in the East",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Bladders, though “bottles” suits the dashing better",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the drunkenness?",
+    "sides": [
+     {
+      "position": "Confusion of mind like the wine of astonishment, with no strength to act",
+      "holders": [
+       "Ellicott",
+       "Wesley",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Being given up to a mind unable to judge, or made drunk with calamities",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why do the hearers answer that every jar is filled with wine?",
+    "sides": [
+     {
+      "position": "Because in its literal sense it was a truism, said half in astonishment and half in mockery",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Because the vintage looked promising",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Because they loved wine and were glad of such a message",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke explains the retort from the season, a promising vintage making the saying look obvious",
-   "Calvin says God chose a trifling and seemingly frivolous saying to show that the people could not perceive even what was most evident"
+   {
+    "voice": "Matthew Henry",
+    "note": "Reads the jars as vessels fitted for wrath that burst like old bottles filled with new wine."
+   }
   ],
   "themes": [
-   "A proverb turned into a threat",
-   "Wine desired and wine given",
-   "Rank offering no exemption",
-   "Society breaking apart from within"
+   "every bottle filled with wine",
+   "the cup of wrath",
+   "kings, priests and prophets",
+   "dashed one against another"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -235,67 +388,117 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "15-17",
   "pericope_label": "Give glory to the LORD your God, before he cause darkness",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and K&D read “give glory” as confessing guilt, in the sense of Joshua 7:19, and the mountains of dusk as unseen stumbling blocks."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill take the call as an exhortation pressed on a hard heart, the prophet’s weeping as the end of his teaching."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole stresses that God joins counsel to reproof and the prophet’s secret grief for the people’s calamity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke say the call is to humble confession before the heavy judgment falls."
    }
   ],
   "debates": [
-   "Whether giving glory means confessing guilt or acknowledging his power",
-   "Whether the verb about darkness is causative",
-   "What the mountains named are"
+   {
+    "question": "What does “give glory to the Lord your God” mean?",
+    "sides": [
+     {
+      "position": "To confess sin and the truth, as in Joshua 7:19",
+      "holders": [
+       "Ellicott",
+       "K&D",
+       "JFB",
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "To believe in Christ, the true God, and embrace his gospel",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "To ascribe to God what is his and be submissive to his word",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the prophet’s secret weeping mean?",
+    "sides": [
+     {
+      "position": "He withdraws from public ministry to mourn",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "It reflects tenderness like Christ’s tears over Jerusalem and Paul’s sorrow",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Humble mourning, not self-righteous condemnation",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin stands alone in refusing the sense of confession here and takes the phrase as submission to the word",
-   "Ellicott shows that the word for twilight is used only of evening and never of dawn"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that the word for twilight is used of evening, never of the dawn, and links the verse with Christ’s saying that a man who walks in the night stumbles."
+   }
   ],
   "themes": [
-   "A prophet defending his commission",
-   "Pride named as the root of refusal",
-   "Light expected and darkness given",
-   "Warning withdrawn as itself a judgment"
+   "be not proud",
+   "give glory",
+   "mountains of dusk",
+   "my soul shall weep in secret"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -313,75 +516,138 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "18-19",
   "pericope_label": "Say unto the king and to the queen, Humble yourselves, sit down",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB identify the king and the queen mother with Jehoiachin and Nehushta and read the crown as a head ornament."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the message as delivered to the king and his mother, with the truth above all earthly greatness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry say Scripture speaks as plainly to rulers as to others and that their sorrows came from their obstinacy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley read the verses as foretelling the king’s humbling and the flock driven away."
    }
   ],
   "debates": [
-   "Which king and queen are addressed",
-   "Whether the cities of the south are in Judah or in Egypt",
-   "What the closing words of the nineteenth verse mean"
+   {
+    "question": "Who are the king and the queen?",
+    "sides": [
+     {
+      "position": "Jehoiachin and his mother Nehushta, the queen mother",
+      "holders": [
+       "Gill (reporting Jewish commentators)",
+       "Ellicott",
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Zedekiah and his wife",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Jehoiakim and his mother",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Uncertain which king",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does verse 19 name Judah’s southern cities or those of Egypt?",
+    "sides": [
+     {
+      "position": "The cities of Judah, south of Chaldea, besieged or deserted",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The cities of Egypt, which would be closed against refuge",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does “shut up” mean?",
+    "sides": [
+     {
+      "position": "Deserted, so that no one is left to open them",
+      "holders": [
+       "JFB (reporting Henderson)"
+      ]
+     },
+     {
+      "position": "Blockaded by the advance forces so that none gets out",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin breaks with almost all interpreters and takes the cities of the south for the cities of Egypt, where the people looked for refuge",
-   "Ellicott notes that the word for the royal head-tires occurs nowhere else and may have been coined or drawn from the court vocabulary"
+   {
+    "voice": "John Calvin",
+    "note": "Says the truth announced by the prophets stands above all the greatness of the world."
+   }
   ],
   "themes": [
-   "A sentence delivered to the throne itself",
-   "Teaching that respects no person",
-   "A refuge closed before it is reached",
-   "A district blockaded before the capital is attacked"
+   "the king and the queen",
+   "the crown of glory",
+   "the cities of the south",
+   "carried away wholly"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -399,73 +665,137 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "20-22",
   "pericope_label": "Where is the flock that was given thee, thy beautiful flock?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and K&D read the flock as the people entrusted to Jerusalem and the intimate friends of verse 21 as the Chaldean courts she courted."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin sets Egypt against Chaldea and hears the prophet’s grief in the question."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the sorrows and the stripping as God’s just reply to a defiant heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke take the verses as warnings to the rulers who had called the enemy in."
    }
   ],
   "debates": [
-   "Whether the summons is addressed to the king or to the people",
-   "How the twenty-first verse is to be construed",
-   "What the uncovering of the skirts and heels means"
+   {
+    "question": "To whom does verse 20 speak?",
+    "sides": [
+     {
+      "position": "To the king or rulers, whose flock was given to them",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "To Jerusalem, a noun of multitude",
+      "holders": [
+       "Clarke",
+       "JFB",
+       "Calvin",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "To the body of the people, with the king addressed in the singular",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whom has she taught to be captains over her?",
+    "sides": [
+     {
+      "position": "The Assyrians and Chaldeans, whom Judah courted and called to her aid",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Those she delighted to make her friends",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the discovered skirts and bared heels?",
+    "sides": [
+     {
+      "position": "The treatment of captive women and prisoners, stripped and driven barefoot",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Henry",
+       "Ellicott",
+       "K&D"
+      ]
+     },
+     {
+      "position": "The dishonour of an adulteress",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott says the twenty-first verse requires an entire retranslation and offers two constructions of it",
-   "Calvin takes the mixed numbers in the same verse as pointing first to the commander and then to the whole army"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says verse 21 is difficult and requires an entire retranslation."
+   }
   ],
   "themes": [
-   "A shepherd called to account for the flock",
-   "Allies taught to become masters",
-   "A question asked in the heart and answered",
-   "Pride displayed and shame displayed"
+   "the flock that was given thee",
+   "those who come from the north",
+   "what wilt thou say",
+   "skirts discovered"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -483,18 +813,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "23": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "23-25",
   "pericope_label": "Can the Ethiopian change his skin, or the leopard his spots?",
@@ -502,46 +835,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and K&D take the images as a sign that long evil habit cannot be undone, and the stubble as the right outcome."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "several",
+    "summary": "Clarke says the thing is extremely difficult but not impossible, and that the power of God’s grace is still at hand."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says no habit of sin is beyond the new-creating Spirit; Poole reads the verse as labour in vain without it."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and K&D read the Cushite and the leopard as things fixed by nature, and the verse as the reason for the exile."
    }
   ],
   "debates": [
-   "Who the people named at the twenty-third verse are",
-   "Whether the impossibility is absolute or only moral",
-   "What the word rendered measures means"
+   {
+    "question": "Is the change impossible, or only difficult?",
+    "sides": [
+     {
+      "position": "A moral impossibility, so that nothing remains but exile",
+      "holders": [
+       "JFB",
+       "K&D",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Extremely difficult but not impossible, since the grace of God still offers the power",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Impossible to man and possible with God",
+      "holders": [
+       "Henry",
+       "Clarke",
+       "JFB (citing Luke 18:27)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the “Cushite”?",
+    "sides": [
+     {
+      "position": "The Abyssinian Cushite",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The inhabitant of Arabia Chusea, nearer to Judah, or an Indian by the Targum and Syriac",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin refuses to let the verse be used as a proof that man has no free will, since it speaks of a habit contracted by long practice and not of nature",
-   "Keil and Delitzsch answer the argument that the word can only mean garment and never measure"
+   {
+    "voice": "Matthew Henry",
+    "note": "Reads the verse as an offer: the new-creating Spirit is not hindered by natural depravity or strong habits of sin."
+   }
   ],
   "themes": [
-   "A fixed trait taken as the figure of a fixed habit",
-   "Difficulty distinguished from impossibility",
-   "Straw carried off by a desert wind",
-   "An inheritance exchanged for a measured portion"
+   "the Cushite and the leopard",
+   "second nature",
+   "scattered as stubble",
+   "trusted in falsehood"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -559,8 +933,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -568,9 +942,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "26-27",
   "pericope_label": "Therefore will I discover thy skirts upon thy face; wilt thou not be made clean?",
@@ -578,49 +954,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the exposure as God’s answer to the transfer of his glory to idols, and the closing question as the last word of long patience."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB read the adulteries as idolatry and the question as a cry that hardly leaves the door open."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke finds hope in the prophet’s question, with man’s power resting in prayer and faith."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the Lord’s measure is just and the question leaves room for reform."
    }
   ],
   "debates": [
-   "Whether the adulteries named are literal or figurative",
-   "What the word rendered lewdness means",
-   "Whether the closing question leaves the case open"
+   {
+    "question": "Does the closing question leave a hope?",
+    "sides": [
+     {
+      "position": "Yes, the cry addressed to God, “how long”, implies a hope though only just short of despair",
+      "holders": [
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The question denies the moral possibility of so soon being cleansed, but see Jeremiah 32:17 and Luke 18:27",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "It was not impossible, but the refusal of grace made it so",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are the adulteries literal?",
+    "sides": [
+     {
+      "position": "Figurative, meaning idolatry, since the prophet goes on to the hills and fields",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Calvin",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Perhaps including bodily adulteries, as some think",
+      "holders": [
+       "Poole (reporting)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke questions the human custom that lies behind the figure, asking whether it was the way to correct the evil",
-   "Clarke reads the closing question as showing that the earlier comparison stated a difficulty and not an impossibility"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says it was only the obstinate refusal of the grace of God that made the change impossible."
+   }
   ],
   "themes": [
-   "A retaliation matched to the offence",
-   "Shame answering shame",
-   "Devotion described as an animal heat",
-   "A door left open at the end of a sentence"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "skirts upon thy face",
+   "adulteries",
+   "neighings",
+   "wilt thou not be made clean"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -638,8 +1052,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  }

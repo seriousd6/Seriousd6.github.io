@@ -1,13 +1,15 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill"
   ],
   "range": "1-2",
   "pericope_label": "Zedekiah sends Pashur and Zephaniah: enquire of the Lord for us, that Nebuchadrezzar may go up from us",
@@ -15,53 +17,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Zedekiah as half-hearted, neither serving God nor despising him; Gill gives the errand."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the embassy as respect from a king in distress, and note the chapters' order."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke give Zedekiah some reverence for God and place the prophecy late in his reign."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch identify the two envoys and the stage of the siege."
    }
   ],
   "debates": [
-   "Whether the embassy was sincere or a trap",
-   "Where this chapter belongs in the order of the book",
-   "What kind of man Zedekiah was"
+   {
+    "question": "Was Pashur son of Melchiah a priest?",
+    "sides": [
+     {
+      "position": "Yes, of the fifth order or of the course of Melchiah",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Not shown to be a priest",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the messengers wished God honestly consulted and were convinced of the integrity of Jeremiah, where Ellicott takes the mission for an attempt to entice him into siding with the war party"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Argues that Pashur son of Melchiah is not called a priest and need not have been one."
+   }
   ],
   "themes": [
-   "A prophecy standing out of its own order",
-   "A king who humbles himself only as far as it costs him nothing",
-   "A request that the enemy leave rather than that God return",
-   "A covenant pleaded by those who broke it"
+   "Zedekiah's embassy",
+   "Pashur son of Melchiah and Zephaniah",
+   "enquire of the Lord for us",
+   "a half-hearted king"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -79,18 +88,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "3-5",
   "pericope_label": "Thus saith the Lord God of Israel: I will turn back the weapons in your hands, and I myself will fight against you",
@@ -98,46 +108,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Jeremiah's answer as given through envoys to humble the king and keeps God faithful to his covenant; Gill reads the weapons as turned against the defenders."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the honour shown the prophet was no temptation to flatter."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads every attempt to repel the Chaldeans as failing."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB trace the meaning of the weapons and the drawing back within the walls."
    }
   ],
   "debates": [
-   "What the turning back of the weapons means",
-   "Whether the three words for anger form a deliberate gradation",
-   "Why the answer offers no opening for repentance"
+   {
+    "question": "What is meant by turning back the weapons?",
+    "sides": [
+     {
+      "position": "Turned against the defenders or made useless",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Forbidden and made to avail nothing",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The defenders driven within the walls and slain with their own arms",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin renders the verb of the fourth verse I prohibit, reporting but not adopting the rendering I will turn them against you which Clarke and Keil and Delitzsch assume"
+   {
+    "voice": "John Calvin",
+    "note": "Reads Jeremiah's use of envoys, not an audience with the king, as a deliberate contempt for Zedekiah's pride."
+   }
   ],
   "themes": [
-   "A message sent back rather than carried to the king",
-   "A divine title quoted against those who claim it",
-   "God named as the commander of the besieging army",
-   "Severity defended as the only thing that could wake a king"
+   "the God of Israel",
+   "weapons turned back",
+   "the Lord fights against his people",
+   "drawn inside the walls"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -154,17 +185,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "6": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "6-7",
   "pericope_label": "I will smite the inhabitants of this city, man and beast: Zedekiah given into the hand of Nebuchadrezzar",
@@ -172,47 +206,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill make the pestilence God's own act and take the beasts as perishing with the people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets the pestilence among second causes under God as first cause."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke separates the sword given to the Chaldeans from the pestilence sent by God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB read the phrases against Deuteronomy and the fate of Zedekiah."
    }
   ],
   "debates": [
-   "Whether the pestilence is a natural consequence of the siege or an immediate act of God",
-   "Why the beasts are included in the judgment",
-   "What is meant by those that are left in the city"
+   {
+    "question": "Why are the beasts smitten?",
+    "sides": [
+     {
+      "position": "For the sin of men, as part of their substance",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Because they were created for men's use",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke distinguishes the pestilence from the sword as the immediate act of God, where Ellicott grants it the ordinary consequence of a siege before reading it providentially"
+   {
+    "voice": "Adam Clarke",
+    "note": "Gives a note on the two spellings of Nebuchadrezzar in the book."
+   }
   ],
   "themes": [
-   "A plague read as both epidemic and verdict",
-   "Innocent animals used to measure human guilt",
-   "Endurance under siege declared useless in advance",
-   "A prophecy spoken against a king still on his throne"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "pestilence, sword and famine",
+   "outstretched hand and strong arm",
+   "man and beast",
+   "the end of Zedekiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -230,20 +277,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "8": {
   "voices": [
+   "John Gill",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "8-10",
   "pericope_label": "I set before you the way of life and the way of death: he that goeth out to the Chaldeans shall have his life for a prey",
@@ -251,54 +300,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads surrender as obedience and repentance; Gill hears Moses' words."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry calls it a melancholy dilemma; Poole admits it sounds like treason and rests it on revelation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads life and death as escape or destruction; Wesley notes the proverbial prey."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the words literally and note Jeremiah's break with earlier prophets."
    }
   ],
   "debates": [
-   "What the verb rendered falleth to the Chaldeans means",
-   "What it is to have life for a prey",
-   "Whether anyone acted on the advice to surrender"
+   {
+    "question": "In what sense is it a way of life and death?",
+    "sides": [
+     {
+      "position": "A literal choice of surrender or destruction, not the spiritual choice of Moses",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "An allusion to Moses' choice of obedience and disobedience",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott says not a few in fact went out to the Chaldeans as advised, where Henry says that for aught that appears few or none took the counsel",
-   "Calvin rejects two renderings of the verb outright, saying that those who make it died touch neither heaven nor earth"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Notes that earlier prophets had urged resistance to the invader, and Jeremiah alone urges surrender."
+   }
   ],
   "themes": [
-   "A famous offer of life and death quoted in its narrowest sense",
-   "Counsel that could not be distinguished from treason",
-   "Survival described as loot carried off a battlefield",
-   "A city burned where conquerors usually preferred to keep it"
+   "the way of life and the way of death",
+   "surrender to the Chaldeans",
+   "a counsel taken for treason",
+   "his life for a prey"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -316,20 +373,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "11": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "To the house of the king of Judah: O house of David, execute judgment in the morning lest my fury go out like fire",
@@ -337,57 +396,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the call to repent as a door to mitigation and the title house of David as reproach; Gill thinks the passage may be earlier."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry stress that rank is no excuse and that David's house was the more guilty."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read judgment in the morning as prompt, impartial justice."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch discuss the date and the duty of the king."
    }
   ],
   "debates": [
-   "Whether these verses belong to the siege or to an earlier reign",
-   "Why the house of David is addressed by that name",
-   "Whether judgment in the morning is a literal hour or a figure for promptness"
+   {
+    "question": "When was this message given?",
+    "sides": [
+     {
+      "position": "As a continuation of the message of the siege, a last warning",
+      "holders": [
+       "Ellicott (one view)",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Earlier, before the decree, under Jehoiakim or before the final decree",
+      "holders": [
+       "Gill",
+       "Ellicott (another view)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"in the morning\" mean?",
+    "sides": [
+     {
+      "position": "The time when courts sat",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Promptly, without delay",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Every morning",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill takes the name of David as an appeal to a great ancestor example, where Calvin says it is used not for honour but in contempt, and dismisses the other reading as unmeaning",
-   "Keil and Delitzsch report three scholars who detach the passage from the siege entirely, and Ellicott lays out both sides without deciding"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the title house of David as reproach and as an echo of the covenant on which they falsely relied."
+   }
   ],
   "themes": [
-   "A conditional offer set beside a sentence already passed",
-   "A covenant treated as a private exemption",
-   "The morning hour as the test of a just king",
-   "Mitigated wrath called a great thing"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the house of David",
+   "execute judgment in the morning",
+   "deliver the oppressed",
+   "wrath mitigated, not wholly averted"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -405,8 +496,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
@@ -414,9 +505,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "13-14",
   "pericope_label": "Behold, I am against thee, O inhabitant of the valley: I will kindle a fire in the forest thereof",
@@ -424,46 +518,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the valley and the rock as the false confidence of Jerusalem in its position."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says no fortification avails against an almighty God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the forest as the houses or the heart of the city."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch identify the lower and upper city and the forest."
    }
   ],
   "debates": [
-   "What the valley and the rock of the plain are",
-   "What the forest that is to burn stands for",
-   "Who speaks the boast about none coming down against us"
+   {
+    "question": "What is the forest to be burned?",
+    "sides": [
+     {
+      "position": "The houses of the city, built of cedar from Lebanon",
+      "holders": [
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The royal palace, the house of the forest of Lebanon, or literal woods",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The centre of the city, the fire spreading to all parts",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott divides the two phrases between the lower and the higher city, where Calvin and Wesley take both of one place",
-   "Clarke rejects outright a rendering that makes the phrase the levelled hollow of a rock, saying he cannot see the good sense of it"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sees no adequate reason for reading the valley and rock as symbols of the royal house."
+   }
   ],
   "themes": [
-   "A city defended by the shape of its own ground",
-   "A phrase the versions could not agree how to render",
-   "Timber that becomes the fuel of the house it built",
-   "Security named as the thing God most hates"
+   "inhabitant of the valley and rock of the plain",
+   "who shall come down against us",
+   "false security in a strong site",
+   "fire in the forest"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -481,8 +595,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  }
