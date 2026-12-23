@@ -2,11 +2,12 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "1-2",
@@ -15,57 +16,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the search as God vindicating himself; Gill sets out four readings of who is meant by the man."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole takes the search as open to the whole earth and reads the man among magistrates and commoners."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley follows Poole closely; Clarke gives the Athenian parallel and the Sodom comparison."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch work from the date, the Hebrew words and the Sodom echo."
    }
   ],
   "debates": [
-   "Who is told to make the search",
-   "Whether the picture suits the reign it is dated to",
-   "How men who swore by the divine name could still be perjured"
+   {
+    "question": "Who is the \"man\" whose presence would bring pardon?",
+    "sides": [
+     {
+      "position": "The mass of the people against the faithful few",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Magistrates who judge and commoners who deal truly",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The leaders: counsellors, priests and prophets",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How can the picture suit the reign of Josiah?",
+    "sides": [
+     {
+      "position": "The prophet saw the reformation was hollow",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The passage may have been reworked under Jehoiakim",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott allows that the prophecy may have been reworked later, or else that the prophet saw the reformation of his day was hollow at the time",
-   "Wesley notes that God offers to pardon for one righteous man where he once came no lower than ten"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Raises the question whether the picture fits the reign of Josiah, with its reformation."
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Reads \"truth\" as sincerity and good faith, and rejects the view that the oath contrasts swearing by Jahveh with swearing by other gods."
+   }
   ],
   "themes": [
-   "A city searched street by street for one man",
-   "Truth fallen in the street and seeking corners",
-   "The most solemn oath used for perjury",
-   "A pardon offered on a condition none can meet"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a city searched street by street",
+   "Sodom and the ten",
+   "the oath of the living God",
+   "a reformation only on the surface"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,8 +116,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -92,9 +125,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "3-4",
@@ -103,47 +138,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read God's eyes as searching the heart; Gill adds the ancient versions' \"faith\"."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out the senses of \"truth\" and takes the prophet's \"I said\" as a manner of speaking."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the poor as the unlearned and the chastening as wasted."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch work from the Hebrew, the contrast with false swearing and the two ranks of people."
    }
   ],
   "debates": [
-   "What the truth God looks for consists in",
-   "Why the prophet turns from the people to address God",
-   "Whether the plea of ignorance for the poor is meant sincerely"
+   {
+    "question": "What do God's eyes look for?",
+    "sides": [
+     {
+      "position": "Faithfulness and sincerity of heart",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Truth set against false swearing",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Faith, as in the Septuagint and Vulgate",
+      "holders": [
+       "Gill (noted)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the prophet excusing the poor?",
+    "sides": [
+     {
+      "position": "A half-pitying plea of ignorance",
+      "holders": [
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Not an excuse: it shows how far the sickness had spread",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin warns that the chapter divisions themselves have misled interpreters, and would keep the numbers only as an aid to memory",
-   "Keil and Delitzsch and Calvin both read the plea for the poor as a device that sets up the discovery of worse guilt higher up"
+   {
+    "voice": "John Calvin",
+    "note": "Warns that the verse division is no guide to the sense and that the prophet turns to God because he is weary of speaking to the stubborn."
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Rejects Hitzig's rendering \"are not thine eyes faithful\", since the verse is about what God looks at."
+   }
   ],
   "themes": [
-   "A God who sees through every mask",
-   "A prophet who breaks off and speaks to rocks",
-   "People too busy earning bread to be taught",
-   "No soundness from the head to the sole"
+   "the eyes of God on the heart",
+   "chastening that did not grieve",
+   "faces harder than rock",
+   "poor and great alike"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -161,8 +240,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -170,9 +249,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "5-6",
@@ -181,47 +262,101 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the great men as the leaders and the beasts as Nebuchadnezzar's army."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole, with Wesley, reads the three beasts as the malice of the Babylonian army."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the lion as Nebuchadnezzar; Clarke adds Solon on laws and the great."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the three beasts as three kinds of fierceness; Keil and Delitzsch take the beasts literally."
    }
   ],
   "debates": [
-   "Whether the three beasts are literal or stand for invaders",
-   "Whether the sixth verse looks forward or back",
-   "Whether the wolf belongs to the evening or the desert"
+   {
+    "question": "Who is the lion, the wolf and the leopard?",
+    "sides": [
+     {
+      "position": "Nebuchadnezzar and the Chaldean army",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Three kinds of fierceness, perhaps even three oppressors",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Actual wild beasts sent as a chastisement under the law",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Scythians",
+      "holders": [
+       "Clarke (reports Dahler)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is \"wolf of the evenings\" right?",
+    "sides": [
+     {
+      "position": "Wolf of the evenings",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB",
+       "Calvin (allowed)"
+      ]
+     },
+     {
+      "position": "Wolf of the deserts",
+      "holders": [
+       "Gill (Jarchi and Ben Melech)",
+       "Ellicott",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch denies both the figurative and the future reading, and takes the verbs of chastisements already partly suffered",
-   "Clarke supports the charge against the great with an ancient saying that laws are cobwebs which the great break through"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Refuses the figurative reading of the beasts and takes the words as a case of the threat of Leviticus 26:22."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Quotes Solon on laws as cobwebs that entangle the small and let the great through."
+   }
   ],
   "themes": [
-   "Irony in repeating a compliment that was not earned",
-   "Restraint cast off by the men who knew better",
-   "Three beasts for three kinds of cruelty",
-   "A wolf maddened by a day of fruitless hunting"
+   "the great as lawless as the poor",
+   "the yoke and the bonds broken",
+   "three beasts",
+   "a patient God now punishing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -239,8 +374,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -248,9 +383,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "7-9",
   "pericope_label": "How shall I pardon thee for this? thy children have forsaken me, and sworn by them that are no gods",
@@ -258,49 +395,93 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read God arguing his case with the people; both give the Hebrew play on swearing and being filled."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the questions as God's honour at stake and the horses as unruly lust."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read prosperity as the occasion of sin and the adultery as idolatry."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB weigh the two Hebrew readings, \"fed\" and \"bound by oath\"."
    }
   ],
   "debates": [
-   "What force the opening question carries",
-   "Whether the clause means fed to the full or bound by oath",
-   "Whether the adultery charged is literal or idolatrous"
+   {
+    "question": "\"When I had fed them to the full\" or \"bound them by oath\"?",
+    "sides": [
+     {
+      "position": "Fed to the full (the marginal reading)",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "JFB (Keri)"
+      ]
+     },
+     {
+      "position": "Bound by oath, the marriage covenant at Sinai",
+      "holders": [
+       "Ellicott",
+       "JFB (Chetib)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the adultery literal or idolatry?",
+    "sides": [
+     {
+      "position": "Idolatry, in the temples of idols",
+      "holders": [
+       "Clarke",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Both, since prostitution belonged to idol-worship",
+      "holders": [
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Literal and symbolic of national apostasy",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott prefers the Hebrew text over the marginal reading and gets bound them by oath instead of fed them to the full",
-   "Calvin distinguishes divine from human pardon, since God pardons only by leading a man to repent"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Cites Maurer's different Hebrew root, \"continually wander to and fro\", and the Babylonian worship of Mylitta."
+   },
+   {
+    "voice": "Matthew Poole",
+    "note": "Notes that the Greeks used words for men mad after the women to describe men extremely libidinous."
+   }
   ],
   "themes": [
-   "A judge inviting the accused to give the verdict",
-   "A covenant treated as a marriage bond",
-   "A single house standing for a whole apostasy",
-   "A word too difficult for its translators"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "God asks how he could pardon",
+   "sworn by no-gods",
+   "fed horses neighing",
+   "the divine soul avenging"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -318,19 +499,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "10": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "10-11",
@@ -339,55 +521,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill take the call to the Chaldeans as God's own commission; they differ on whether a remnant is meant."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole reads the limit \"not a full end\" as a remnant reserved, and the walls as disowned."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the verse as the Chaldeans' commission, Clarke reading the vine and the root."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch weigh \"walls\" against \"tendrils\" or \"branches\" and the vineyard figure."
    }
   ],
   "debates": [
-   "Whether the words mean walls and battlements or palm trees and branches",
-   "Why the destruction is limited",
-   "What the charge of treachery amounts to"
+   {
+    "question": "What does \"make not a full end\" mean?",
+    "sides": [
+     {
+      "position": "A limit: a remnant is spared",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A threat of total ruin (\"let there be no end\")",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Walls or tendrils?",
+    "sides": [
+     {
+      "position": "Walls, as in the old versions",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Branches, tendrils or vines, the state as a vine",
+      "holders": [
+       "Clarke",
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reads the whole verse as arboreal imagery and notes that palm and vine both served later as national symbols",
-   "Clarke reports an old reading that leaves the foundations because they are the Lord own"
+   {
+    "voice": "John Calvin",
+    "note": "Takes \"make not a full end\" as a call for complete destruction, against the commoner view that a remnant is reserved."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that the vine and the palm both appear on Maccabean coins as symbols of Judah."
+   }
   ],
   "themes": [
-   "An enemy mustered like a herald at command",
-   "High walls that only make a longer climb",
-   "A stem cut down and a root spared",
-   "Two rival houses agreeing in one thing"
+   "the Chaldeans bidden to go up",
+   "a vine pruned but not uprooted",
+   "walls that are not the LORD's",
+   "treachery of Israel and Judah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -404,8 +622,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -413,9 +631,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "12-13",
   "pericope_label": "They have belied the Lord, and said, It is not he; neither shall evil come upon us",
@@ -423,47 +643,95 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the denial as unbelief in God and his providence; Calvin ties the denied word to God's majesty."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives three senses of \"belied\" and reads the wind as scorn for the prophets."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read it as unbelief in the prophets' word and atheism at heart."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB weigh who \"he\" is and who speaks in verse 13."
    }
   ],
   "debates": [
-   "Whether they lied to God or denied him outright",
-   "What the clause it is not he denies",
-   "Whose voice speaks the last clause of the thirteenth verse"
+   {
+    "question": "What do \"it is not he\" and \"belied the Lord\" mean?",
+    "sides": [
+     {
+      "position": "They denied God's existence or providence",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "They denied that the prophets' words were God's",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Jehovah is not the one true God, or is not about to punish",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who speaks in verse 13?",
+    "sides": [
+     {
+      "position": "The scoffing people, wishing the prophets' threats on themselves",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The prophet or God turning the words back on the prophets",
+      "holders": [
+       "Gill (and Jarchi)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin settles the charge by the preposition, and collects the other places where the verb takes the same construction",
-   "Ellicott renders the closing clause as a wish, so that the mockers call the prophets threatenings down on the prophets themselves"
+   {
+    "voice": "Matthew Poole",
+    "note": "Offers a second sense of the last clause as a threat: the people would put the prophets to the sword."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Remarks that, on the people's premises, \"there is no judge, therefore no judgment\" is a just conclusion."
+   }
   ],
   "themes": [
-   "Providence denied without a word said against God",
-   "A conclusion valid on its own false premises",
-   "The majesty of God tied to the preaching of it",
-   "Threats dismissed as so much wind"
+   "belying the LORD",
+   "no sword nor famine",
+   "prophets as wind",
+   "the word not in them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -480,8 +748,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
@@ -489,9 +757,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "14-15",
   "pericope_label": "Because ye speak this word, behold, I will make my words in thy mouth fire, and this people wood, and it shall devour them",
@@ -499,49 +770,100 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the fire in the prophet's mouth as God's word taking effect through the invader."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the verses as God turning from the mockers to the prophet, and gives the history of the nation's antiquity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the fire as the Chaldean army; Clarke weighs the Scythian view."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch work from the Hebrew words for \"mighty\" and \"ancient\" and the allusion to Deuteronomy 28:49."
    }
   ],
   "debates": [
-   "Who the nation from far is, and which empire is meant",
-   "Whether the house of Israel here means the twelve tribes or Judah alone",
-   "What sense of fire is intended when the word is called fire"
+   {
+    "question": "Which nation comes from far?",
+    "sides": [
+     {
+      "position": "The Chaldeans or Babylonians",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Scythians",
+      "holders": [
+       "Clarke (reports Dahler)"
+      ]
+     },
+     {
+      "position": "Assyrians and Chaldeans together",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is \"the house of Israel\" here?",
+    "sides": [
+     {
+      "position": "Judah, since the ten tribes were already in captivity",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Judah, which counted itself the only true Israel",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The whole body of the twelve tribes",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin distinguishes this fire from the cleansing fire of the word elsewhere, and makes it purely consuming",
-   "Ellicott gives the adjective rendered mighty the strict force of lasting or enduring"
+   {
+    "voice": "John Calvin",
+    "note": "Cites Christ's \"He who hears you hears me\" as a law older than that saying, to show why God takes contempt of his prophets as contempt of himself."
+   },
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Reports Maurer and Henderson on what language the Babylonians spoke, Persian-like rather than Aramaic."
+   }
   ],
   "themes": [
-   "Words dismissed as air, returned as fire",
-   "A tongue alone more than sufficient to destroy a people",
-   "Antiquity of empire breeding ferocity",
-   "A speech that cannot be understood, and so cannot be entreated"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the word as fire",
+   "a nation from far",
+   "a language not understood",
+   "a quiver like an open grave"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -559,8 +881,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
@@ -568,9 +890,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "16-18",
@@ -579,48 +903,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill describe the Chaldean archers and the stripped harvest; Calvin reads verse 18 as a deeper threat."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole explains the quiver as the arrows it holds and refers verse 18 to the remnant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read verse 18 as more evils to come."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch note the Hebrew idiom and the echo of Deuteronomy 28."
    }
   ],
   "debates": [
-   "Whether the open sepulchre means unerring aim or bottomless capacity",
-   "Whether the sons and daughters are eaten or only deprived of food",
-   "Whether not making a full end is mercy held back or vengeance held in reserve"
+   {
+    "question": "What does \"I will not make a full end\" promise?",
+    "sides": [
+     {
+      "position": "A remnant is spared, a hope for the faithful",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "More evils still to come, so there is no relief",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "\"Which thy sons and thy daughters should eat\"",
+    "sides": [
+     {
+      "position": "The invaders will eat up the children themselves",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Gill (Targum)"
+      ]
+     },
+     {
+      "position": "The food the parents provided for their children",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says nearly all interpreters read the closing verse as hope, and he knows no one who takes his own severer view",
-   "Ellicott removes the relative pronoun and makes the children objects of the devouring",
-   "Calvin rejects the reading of marksmanship and makes the figure one of sheer capacity"
+   {
+    "voice": "John Calvin",
+    "note": "Says he knows no other interpreter who takes verse 18 as he does, since nearly all read it as hope for the faithful."
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Calls Hitzig's remark that the enemy were cannibals absurd and sees Deuteronomy 28:49-52 in Jeremiah's mind."
+   }
   ],
   "themes": [
-   "A grave that is never satisfied",
-   "Feigned flight and the arrow loosed in turning",
-   "The harvest given as fodder to the horses",
-   "Rest supposed, and the scourge still in reserve"
+   "the quiver like an open grave",
+   "harvest and children devoured",
+   "fenced cities shattered",
+   "not a full end"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -638,18 +1003,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "19-20",
@@ -658,57 +1025,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill hear the people's complaint as a hypocrite's plea of innocence."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the people's question as insolence or stupidity and the punishment as a just retaliation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley takes Judah and Jacob as the two tribes."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch read retribution in kind and the start of a new section at verse 20."
    }
   ],
   "debates": [
-   "Whether the question is the beginning of repentance or the murmur of hypocrites",
-   "Whether the command to declare is a herald proclaiming war or a prophet urging fear",
-   "To whom the plural imperatives are addressed"
+   {
+    "question": "What are the \"strangers\" the people will serve?",
+    "sides": [
+     {
+      "position": "Foreign lords, the Chaldeans",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Foreign gods, as one view says",
+      "holders": [
+       "Gill (reports)"
+      ]
+     },
+     {
+      "position": "Retribution in kind, whoever the master",
+      "holders": [
+       "JFB",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is told to \"declare this\"?",
+    "sides": [
+     {
+      "position": "The prophet's hearers and disciples",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Others than the prophet, an order to declare war",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott ends a section here and reads the question as a backward glance bringing repentance",
-   "Gill takes the plural verbs as an order to declare war rather than a word to the prophet",
-   "Wesley narrows Judah and Jacob to the two tribes only"
+   {
+    "voice": "Matthew Poole",
+    "note": "Notes that \"gods of the stranger\" makes the sin worse, going to fetch gods from the heathen while the true God was in their midst."
+   },
+   {
+    "voice": "John Gill",
+    "note": "Reads \"declare this\" as perhaps an order to declare war on Judah, addressed to others than the prophet."
+   }
   ],
   "themes": [
-   "A punishment that can be read backwards into the sin",
-   "Innocence pleaded with an iron front",
-   "War proclaimed by heralds that the cause might appear just",
-   "Strange gods at home answered by strangers abroad"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "why has the LORD done this",
+   "strange gods and strangers",
+   "retribution in kind",
+   "publish it in Judah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -726,8 +1126,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -735,9 +1135,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "21-23",
@@ -746,48 +1148,99 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the sea as a sign that even the wildest element obeys God, and the people's obstinacy as worse."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole offers two ways of taking \"Fear ye not me?\" and reads the heart as the seat of understanding."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke stress wilful blindness and the sand as the barrier."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch point to Isaiah 6:10 and Deuteronomy 29:4, and to the contrast of the sea's obedience and the people's will."
    }
   ],
   "debates": [
-   "Whether the eyes and ears are a concession or an irony",
-   "Why the sand rather than the rock is the sea bound",
-   "Whether the verb means they defy or they turn away"
+   {
+    "question": "What does \"eyes and see not\" allude to?",
+    "sides": [
+     {
+      "position": "The idols that have eyes and see not (Psalm 115)",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Isaiah 6:10",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The people's own wilful blindness",
+      "holders": [
+       "Wesley",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the point of the sea and the sand?",
+    "sides": [
+     {
+      "position": "The sea obeys God more than man does",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The elements are subject to God while man's rebellious will can resist",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The sea could stand for the Chaldean host, held back if the people repented",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues the restraint of the sea from the sphericity of the element and its lightness relative to the earth",
-   "Ellicott hears in the passage the wonder of an inland dweller unused to the sight of surf",
-   "Calvin prefers the future tense throughout, making the blindness a refusal rather than a defect"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Speaks of man's rebellious will, \"with its fatal gift of freedom\", as able to resist where the elements obey."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Argues at length that the sea standing in its bound is a standing miracle, since water is lighter than earth and yet does not overflow it."
+   }
   ],
   "themes": [
-   "Eyes that have their use and will not use it",
-   "A barrier of loose grains that no wave displaces",
-   "Wildest force held under an overruling law",
-   "A will that alone in creation can refuse"
+   "foolish and without a heart",
+   "eyes that do not see",
+   "the sand as the sea's bound",
+   "a revolting and rebellious heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -805,19 +1258,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "24": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "24-25",
@@ -826,55 +1280,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the lack of fear as thoughtlessness in the face of God's gifts of rain and harvest."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole and Wesley read God's control of nature as the lesson, and the weeks as the harvest God appoints."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke explain the early and late rain and the seven weeks; Clarke weighs Blayney's reading."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch give the climate, the weeks of Passover to Pentecost and the sins named."
    }
   ],
   "debates": [
-   "Whether the land has two distinct rainy seasons or one long one",
-   "Whether the word means appointed weeks or a sufficiency",
-   "Why the bounty of God is not evident enough to compel gratitude"
+   {
+    "question": "What are \"the appointed weeks of the harvest\"?",
+    "sides": [
+     {
+      "position": "The seven weeks between Passover and Pentecost",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A sufficiency of harvest things (Blayney, with the Septuagint and Vulgate), which Clarke does not prefer",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What do the sins of verse 25 cut off?",
+    "sides": [
+     {
+      "position": "Rain and harvest withheld by Israel's sin",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A claim that nature runs in disorder, which God answers",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott names a shift in the argument, from law amid lawless elements to regularity of succession",
-   "Clarke reports a rendering that turns the weeks into a sufficiency, resting on a change of sibilant, and rejects it",
-   "Calvin answers the objection that seasons are disordered by saying our sins are what disorder them"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reports Blayney's translation \"a sufficiency of the appointed things of harvest\" and gives his own reasons for keeping the usual reading."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Calls the verses part of the prophet's \"natural theology\": law in nature, then regular succession of the seasons."
+   }
   ],
   "themes": [
-   "A thought that never once came into the mind",
-   "Bread eaten without a thought of who gave it",
-   "Rain divided by its office, one for sowing and one for ripening",
-   "Heavens turned to brass and earth to iron"
+   "the former and the latter rain",
+   "the weeks of harvest",
+   "sins that turn away good",
+   "God's order in nature"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -892,8 +1380,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -901,9 +1389,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "26-28",
@@ -912,51 +1402,95 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the fowler's snare and the full cage as fraud and plunder; Calvin turns on the rulers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets the wicked among God's people and gives biblical snares such as Jezebel's."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke give the same examples and weigh \"shall they prosper?\"."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch work through the Hebrew of \"overpass\" and \"that they may prosper\"."
    }
   ],
   "debates": [
-   "Whether the wicked men are a party within the people or the people themselves",
-   "Whether the cage is a keeping-basket or a decoy trap",
-   "Whose prospering is meant in the closing clause"
+   {
+    "question": "What does \"they overpass the deeds of the wicked\" mean?",
+    "sides": [
+     {
+      "position": "They go beyond the heathen in wickedness",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "They exceed in wicked things generally",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "They exceed the wicked in words, or speak more wickedly",
+      "holders": [
+       "Gill (notes)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is to prosper in \"yet they prosper\"?",
+    "sides": [
+     {
+      "position": "The fatherless, had the judges judged their cause",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch (with Rashi)",
+       "Gill (notes)"
+      ]
+     },
+     {
+      "position": "The wicked themselves prosper",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Clarke (as a question)",
+       "Ellicott (allows)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the interpreters who confine the charge to some among the people have mistaken it",
-   "Ellicott reads the singular and plural verbs as isolated guilt and confederate evil",
-   "Clarke turns the last clause into a question, and shall they prosper"
+   {
+    "voice": "Adam Clarke",
+    "note": "Suggests the translation \"And shall they prosper?\""
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Says the wicked men are not to be confined to some among the people, as other interpreters do, but the charge is general."
+   }
   ],
   "themes": [
-   "A fowler lying down out of sight beside his net",
-   "Tame birds set out to bring the wild ones down",
-   "Houses full not of fraud but of what fraud fetched",
-   "Splendour that dazzles the eyes of the simple"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wicked men found among God's people",
+   "the fowler's snare",
+   "a cage full of birds, houses full of deceit",
+   "judging not the fatherless"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -974,8 +1508,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -983,10 +1517,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "29-31",
   "pericope_label": "Shall I not visit for these things? saith the LORD: shall not my soul be avenged on such a nation as this?",
@@ -994,48 +1530,102 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the prophets and priests of verse 31 in collusion; Calvin turns the verse on the monks and mendicants of his own day."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives two sources of the false prophecy and the priests' part in it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley stress the people's willing part and the horror of the thing."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch weigh the Hebrew for \"bear rule by their means\"."
    }
   ],
   "debates": [
-   "Whether the horrible thing looks back over the chapter or forward to the last verse",
-   "Whether the priests ruled by the prophets or applauded them",
-   "What the end thereof is the end of"
+   {
+    "question": "What do the priests do \"by their means\"?",
+    "sides": [
+     {
+      "position": "Rule under the prophets' guidance",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB",
+       "Ellicott",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Rule by means of the prophets, so that the princes are encouraged",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Calvin (allows)"
+      ]
+     },
+     {
+      "position": "Priests \"applauded with their hands\"",
+      "holders": [
+       "Ellicott (Vulgate and Septuagint)"
+      ]
+     },
+     {
+      "position": "Gifts received to pervert judgment (Kimchi)",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Priests or princes?",
+    "sides": [
+     {
+      "position": "Priests",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Clarke",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The same Hebrew word may mean princes",
+      "holders": [
+       "Gill (with Jarchi)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch treats the last two verses as an addition made after the chapter had reached its conclusion",
-   "Ellicott reports a rendering in which the priests applaud with their hands, reversing who leads whom",
-   "Calvin holds that the world is never deceived except with its own consent"
+   {
+    "voice": "John Calvin",
+    "note": "Turns the verse on the monks and mendicant orders of his own day and the Pope's rule; reported once, with Catholic teaching's answer."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the people's \"love to have it so\" describes an ethical state like that of Romans 1:32."
+   }
   ],
   "themes": [
-   "A question asked twice because it was not heard once",
-   "A wrong no words can carry and no mind take in",
-   "Prophets and priests each keeping the other in place",
-   "Blind guides followed willingly"
+   "a wonderful and horrible thing",
+   "the false prophets",
+   "priests and prophets in collusion",
+   "the people who love it so",
+   "what will ye do in the end"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1053,8 +1643,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  }

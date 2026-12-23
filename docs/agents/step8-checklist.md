@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**135 of 277 batches live, 0 written and awaiting review, 4 assigned, 138 open; 4704 of 9486 keys live.**
+**136 of 277 batches live, 0 written and awaiting review, 3 assigned, 138 open; 4743 of 9486 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -156,8 +156,8 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 132 | daniel 1 (4); daniel 2 (10); daniel 3 (5); daniel 4 (9); daniel 5 (11) | 39 | live | 565751122 |
 | 133 | daniel 6 (13); daniel 7 (10); daniel 8 (12) | 35 | live | 565751122 |
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
-| 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | this push |
-| 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | assigned | B - Reader helper, 2026-12-23 |
+| 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
+| 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | this push |
 | 137 | jeremiah 9 (7); jeremiah 10 (12); jeremiah 11 (5); jeremiah 12 (5); jeremiah 13 (8) | 37 | assigned | B - Reader helper, 2026-12-23 |
 | 138 | jeremiah 14 (9); jeremiah 15 (5); jeremiah 16 (6); jeremiah 17 (7); jeremiah 18 (4); jeremiah 19 (7) | 38 | assigned | B - Reader helper, 2026-12-23 |
 | 139 | jeremiah 20 (9); jeremiah 21 (6); jeremiah 22 (7); jeremiah 23 (14); jeremiah 24 (3) | 39 | assigned | B - Reader helper, 2026-12-23 |
