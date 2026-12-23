@@ -1,63 +1,66 @@
 {
  "1": {
   "voices": [
-   "Adam Clarke",
    "Augustine of Hippo",
-   "C.H. Spurgeon",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "C.H. Spurgeon",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine reads the verse as prophecy spoken to Christ under the form of a wish: the day of trouble is the hour of 'Father, glorify thy Son,' and the name of the God of Jacob protects him because the younger people belong to him."
+    "summary": "Augustine says the prophet speaks to Christ, praying that he be heard in the day he asked the Father to glorify him."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin calls the psalm a common prayer of the Church for her king, since the welfare of the whole community centred in David's person; Gill refers the day of trouble to Christ's whole life of sorrows, and above all to the garden and the cross."
+    "summary": "Calvin reads a common prayer of the Church for the king; Gill prefers a psalm concerning the Messiah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott, Clarke and Scofield read a prayer of king and people on the eve of war."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry notes the propriety of David's writing a form of prayer for the congregation to use on his behalf, and draws from it that the greatest of men may be much in trouble and must be much in prayer; Spurgeon makes the psalm the church's intercession joined to her Lord's."
+    "summary": "Poole, Henry and Spurgeon read a national prayer for the king, with Henry's lesson that great men need others' prayers."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke lays out the psalm's argument by sections, calls it a dialogue psalm and dates it to the war with the Ammonites and Syrians; Wesley grounds the divine name in the covenant God made with Jacob and his posterity."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears Jacob's own words about the God who answered him in the day of his distress behind the title; Keil and Delitzsch place the psalm between its neighbours, its opening echoing the close of the one before and its intercession pairing with the thanksgiving of the one after."
+    "prevalence": "single",
+    "summary": "Wesley notes God's covenant with Jacob and his posterity."
    }
   ],
   "debates": [
    {
-    "question": "Does the psalm speak of David and his wars, or directly of Christ?",
+    "question": "Of whom is the psalm a prayer?",
     "sides": [
      {
-      "position": "of David, as a prayer of the congregation for their king going out to battle",
+      "position": "David, on the eve of war, as the people's prayer",
       "holders": [
        "Calvin",
-       "Clarke",
-       "Ellicott",
+       "Poole",
+       "Barnes",
        "Keil and Delitzsch",
-       "Henry"
+       "Spurgeon",
+       "Clarke"
       ]
      },
      {
-      "position": "of Christ, the day of trouble being his passion and the psalm the church’s intercession for him",
+      "position": "The Messiah, Christ, in the day of his passion",
       "holders": [
-       "Gill",
-       "Spurgeon",
-       "Augustine of Hippo"
+       "Augustine",
+       "Gill"
       ]
      }
     ]
@@ -66,19 +69,358 @@
   "outliers": [
    {
     "voice": "Augustine of Hippo",
-    "note": "Allegorises the psalm's parts throughout — help from the sanctuary is the making of a sanctified body, the Church, and the burnt offering made fat is the cross turned into the joy of the resurrection."
+    "note": "Says the prophet speaks to Christ and that the day of trouble is the day he asked the Father to glorify him."
    }
   ],
   "themes": [
-   "prayer for the king",
-   "the day of trouble",
+   "day of trouble",
    "the name of the God of Jacob",
-   "the psalm read of Christ"
+   "prayer for the king",
+   "national anthem"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "Augustine of Hippo",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "range": "2-4",
+  "pericope_label": "Help from the sanctuary and the accepted offering",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the sacrifice and the heart of Christ's passion and its counsel."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the sanctuary as God's presence met in external means; Gill reads Christ's offering of himself."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott, Clarke, JFB and Poole read the king's offerings before battle."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Spurgeon reads the sanctuary and sacrifice of Christ and the believer's war."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the sanctuary as the tabernacle in Zion."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whence does help come?",
+    "sides": [
+     {
+      "position": "The tabernacle in Zion where the ark was",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Heaven, or Christ as the true sanctuary",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Spurgeon"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reads the offerings as Christ's prayers and the offering of himself."
+   }
+  ],
+  "themes": [
+   "help from the sanctuary",
+   "strength out of Zion",
+   "offerings and burnt sacrifice",
+   "the heart's desire"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Augustine of Hippo",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says Christ's death will not hurt him or us, and his petitions on earth and in heaven are fulfilled."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the joy as the fruit of the grace asked for the king; Gill reads the Messiah's salvation and resurrection."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke and JFB read a response of the king's company, with banners waved."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read confidence of victory, with Spurgeon rejoicing in Christ's saving."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the rejoicing as confidence and triumph."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the force of verse 5?",
+    "sides": [
+     {
+      "position": "A prayer or a fruit of the favour prayed for",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The people's present confidence and rejoicing in advance",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Wesley",
+       "Spurgeon",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Recalls the tradition of the Maccabees' name from their banners."
+   }
+  ],
+  "themes": [
+   "rejoice in thy salvation",
+   "banners in the name of God",
+   "rejoicing beforehand",
+   "fulfil all thy petitions"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Augustine of Hippo",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads prophecy that the Lord will raise up his Christ and hear him from heaven."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads God maintaining David's kingdom he founded; Gill reads the Messiah delivered and exalted."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, Clarke, JFB and Scofield read the assurance after the sacrifice, with the anointed as the king."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon read assured confidence arising from prayer, Spurgeon of Christ anointed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the people's assurance of victory."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the anointed?",
+    "sides": [
+     {
+      "position": "David, the king",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Ellicott",
+       "Clarke",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The Messiah, Christ",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who speaks in verse 6?",
+    "sides": [
+     {
+      "position": "The king, or David the author",
+      "holders": [
+       "Henry",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "A priest or Levite after the sacrifice",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The people as one voice",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Holds it out of keeping to read the anointed as Israel or an ideal king."
+   }
+  ],
+  "themes": [
+   "now know I",
+   "the Lord's anointed",
+   "his holy heaven",
+   "the saving strength of his right hand"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -101,296 +443,78 @@
    }
   }
  },
- "2": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "range": "2-4",
-  "pericope_label": "Help from the sanctuary and the accepted offering",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill allows the sanctuary to mean the tabernacle or heaven but inclines to read it as the church of God, matching the Zion of the next clause, and refers the granting of the heart's desire to Christ seeing the travail of his soul."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the sanctuary forward to Christ, in whom God is now to be sought, and distinguishes the minchah as a gratitude-offering from the bloody olah brought as an atonement; Wesley keeps the sanctuary concrete, the tabernacle in Zion toward which Israel directed their prayers."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch treat the verses as liturgy sung while the sacrifice was offered, with a Levite's voice announcing its acceptance and the verb read as a perfect of faith; Ellicott, following scholars who take the memorial word to mean incense, renders it 'accept the incense of all thy minchah.'"
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the sanctuary from which help is sent denote?",
-    "sides": [
-     {
-      "position": "the tabernacle on Zion, where the ark then stood",
-      "holders": [
-       "Wesley",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "the church of God, the Zion of the following clause",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "help from the sanctuary",
-   "the meal offering and the burnt offering",
-   "the sacrifice accepted",
-   "grant thee according to thine heart"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.74
-   }
-  }
- },
- "5": {
-  "voices": [
-   "Adam Clarke",
-   "C.H. Spurgeon",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the salvation rejoiced in either as the deliverance Christ himself possesses — chiefly his resurrection, session and intercession — or as the salvation of which he is the author."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon presses the resolve: the people rejoiced before their king went out to battle, and much more should we who have seen the victory won; he reads the banner as a standing posture of defiance and the name of Jesus as the church's war-cry."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke puts the words in the mouth of David and his officers consecrating their banners to a just cause, and passes on the etymology deriving Maccabeus from the initials of the song at the sea; Wesley takes the line as an assurance of victory, the banners set up by way of triumph."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott corrects the verb to 'we will wave our banners' and pictures the army, or its representatives, raising the shout in the Temple courts."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "C.H. Spurgeon",
-    "note": "Turns the verse into an argument for habitual joy — 'unbelief begins weeping for the funeral before the man is dead; why should not faith commence piping before the dance of victory begins?'"
-   }
-  ],
-  "themes": [
-   "rejoicing in thy salvation",
-   "setting up the banners",
-   "in the name of our God",
-   "the Lord fulfil all thy petitions"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.84
-   }
-  }
- },
- "6": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill denies the anointed is David and takes the whole verse of the Messiah, the church assuring herself that he would be delivered out of all his troubles, raised from the dead and given all power, his members being saved in him."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds the ground of the assurance in the praying rather than the sacrifice: it is a happy presage when God pours out a spirit of prayer, and the answer takes its rise from heaven, of which the sanctuary was a type, and takes effect below in what God actually performs."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supposes these the priest's words after the victim was consumed and the signs of acceptance appeared, cautions that David must keep praying if he expects continual salvation, and parses hand, right hand and strength of the right hand by degrees; Wesley reads the tense as certainty grounded in God's power, faithfulness and love."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders it 'now know I that Jehovah hath saved his anointed,' insists the anointed is the king of the poem rather than Israel or an ideal king, and marks the advance from the sanctuary of the opening prayer to God's dwelling-place on high."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who is the anointed whom the Lord saves?",
-    "sides": [
-     {
-      "position": "the king who is the subject of the psalm; reading Israel or an ideal king here is out of keeping with the rest",
-      "holders": [
-       "Ellicott",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "the Messiah, anointed king over the holy hill of Zion, not David",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "now know I",
-   "the Lord saveth his anointed",
-   "from his holy heaven",
-   "the saving strength of his right hand"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.41
-   }
-  }
- },
  "7": {
   "voices": [
-   "Adam Clarke",
-   "C.H. Spurgeon",
-   "Charles Ellicott",
+   "Augustine of Hippo",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Calvin",
    "John Wesley",
-   "Keil and Delitzsch"
+   "C.H. Spurgeon"
   ],
   "range": "7-8",
   "pericope_label": "Chariots and horses against the name of the Lord",
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine sets temporal goods and proud honours against hope in things eternal."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill details what chariots and war-horses could do, including the scythed currus falcati, then turns the verse inward against every external thing men trust for salvation — fleshly privilege, morality, profession and a round of duties."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon reads the two ends as a comment on two foundations: God's enemies are uppermost at first but their footing is rotten, while those who rest on Jehovah are cast down at the onset and then uplifted; he takes the psalm's close as a recapitulation of its twofold desire."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke gives the short, emphatic original without the supplied verb, notes that the law allowed David neither chariots nor horses so that his enemies had the advantage, and stages the reversal as a victory already counted on; Wesley glosses remember as trust and has the enemy brought down from what they trusted."
+    "summary": "Calvin and Gill make the contrast between God's people and all who trust in human strength or external things."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke, Barnes and JFB read the verse against the Syrian war and the Hebrew's terseness."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott says inserting 'trust' weakens the poetry and renders it 'we in the name of Jehovah our God make boast,' seeing a whole battle fought before our eyes; Keil and Delitzsch describe the close as staging, the chorus returning so the song ends as it began."
+    "summary": "Poole and Spurgeon read the downfall of those who trust horses and chariots and the uplifting of those who trust Jehovah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads 'remember' as trust."
    }
   ],
   "debates": [
    {
-    "question": "Should the supplied verb \"trust\" stand in the contrast?",
+    "question": "Whom does the contrast of verse 7 cover?",
     "sides": [
      {
-      "position": "no — the original is elliptical and emphatic; render it \"we make boast in the name of Jehovah\"",
+      "position": "The enemies of Israel against Israel",
       "holders": [
+       "Barnes",
+       "Clarke",
        "Ellicott",
-       "Clarke"
+       "Poole"
       ]
      },
      {
-      "position": "the sense of the verb is trust, however the clause is filled out",
+      "position": "All who trust in anything but God, the world versus God's people",
       "holders": [
-       "Wesley",
-       "Gill"
+       "Calvin",
+       "Gill",
+       "Augustine"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Includes idols and outward works among the chariots and horses trusted for salvation."
+   }
+  ],
   "themes": [
    "chariots and horses",
    "the name of the Lord our God",
@@ -400,7 +524,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -419,76 +543,91 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.6
+    "expansion": 0.21
    }
   }
  },
  "9": {
   "voices": [
+   "Augustine of Hippo",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Gill",
-   "John Wesley"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill rejects the Greek, Ethiopic and Arabic punctuation that draws 'king' up into the opening cry, holding with Aben Ezra that the accent separates the words, and divides the line so that the first petition addresses the Father and the second the King Messiah."
+    "summary": "Augustine reads the King as Christ, the Priest raised from the dead, offering our sacrifices."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Clarke lays the versions side by side and prefers the Syriac — save David, and David will save us — as the easiest sense; Wesley cuts through the dispute by identifying the king with God himself, the king of kings and in a peculiar manner the king of Israel."
+    "summary": "Calvin takes the king as David and his successors as types of Christ; Gill takes the second clause to the King Messiah."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke, Keil and Delitzsch, Barnes and JFB weigh the divisions of the Hebrew and the versions."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the king may be David, God, or Christ, and the psalm closes with God save the King."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Ellicott holds that the Masoretic accentuation our translators followed spoils the rhythm and interrupts the sense, prefers the Septuagint and Vulgate division giving 'Jehovah, save the king,' and reads the slide into the third person as the Hebrew way of letting a poem die away in subdued language."
+    "summary": "Wesley takes the king as God, king of kings."
    }
   ],
   "debates": [
    {
-    "question": "Where does the pause fall in the closing line, and who is the king?",
+    "question": "How is the last verse divided?",
     "sides": [
      {
-      "position": "\"Jehovah, save the king\" — everything refers to God, who hears when we call",
+      "position": "'Jehovah, save the king; may he hear us' (Septuagint, Vulgate)",
       "holders": [
-       "Ellicott"
+       "Ellicott",
+       "Clarke",
+       "JFB",
+       "Poole"
       ]
      },
      {
-      "position": "the Masoretic accent divides the clauses; the second petition is addressed to the King Messiah",
+      "position": "'Save, Lord; let the King hear us', with the King as Messiah or a type of him",
       "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "with the Syriac, the king is David, who will hear his people when they call",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "the king is God himself, the supreme monarch and king of Israel",
-      "holders": [
+       "Gill",
+       "Calvin",
        "Wesley"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reads the first petition to the Father and the second to the King Messiah."
+   }
+  ],
   "themes": [
    "save, Lord",
-   "where the accent falls",
-   "let the king hear us",
-   "in the day of our calling"
+   "let the king hear",
+   "God save the King",
+   "closing chorus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -507,7 +646,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.29
    }
   }
  }

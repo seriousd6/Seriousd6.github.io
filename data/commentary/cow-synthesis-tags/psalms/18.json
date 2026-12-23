@@ -2,14 +2,17 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "1-6",
   "pericope_label": "I will love thee, O LORD, my strength",
@@ -17,98 +20,67 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine hears Christ and the Church, the whole Christ, speaking in the psalm."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin sees David giving God the glory and his reign as a type of Christ; Gill dates the psalm to David's old age."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, Clarke, JFB and Poole work from the title, the Hebrew words and the parallel in Samuel."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry and Spurgeon draw lessons of humble service and grateful retrospect; Spurgeon finds the Messiah the chief subject."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley glosses the love and the horn briefly."
    }
   ],
   "debates": [
    {
-    "q": "What is the occasion of the psalm?",
+    "question": "Who speaks in the psalm?",
     "sides": [
      {
-      "view": "A song of the Messiah composed when David&rsquo;s wars were over, in five parts",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "David&rsquo;s whole life of danger, from the flight before Saul to the wars of his old age",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Christ&rsquo;s, on the names: David is strong of hand and Saul is demanding",
-      "who": [
-       "Augustine of Hippo"
-      ]
-     },
-     {
-      "view": "The inscription was originally short; the rest is narrative framing",
-      "who": [
+      "position": "David looking back on his deliverances",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Barnes",
        "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "David as a type of Christ, with the Church",
+      "holders": [
+       "Augustine",
+       "Spurgeon",
+       "Calvin"
       ]
      }
     ]
    },
    {
-    "q": "What are the sorrows that compassed him?",
+    "question": "What are the cords of death?",
     "sides": [
      {
-      "view": "Cords, though Samuel&rsquo;s waves of death is probably the true reading",
-      "who": [
-       "Charles Ellicott"
+      "position": "Snares and deadly troubles that threatened David's life",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
       ]
      },
      {
-      "view": "Cables &mdash; the stratagems in which he was nearly taken",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Deadly troubles breaking in like a flood",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The snares laid for David, and beyond him the griefs of Christ",
-      "who": [
-       "John Gill"
+      "position": "Perhaps birth pangs, as the Septuagint and Acts 2:24 read it",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -116,26 +88,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Renders the horn of salvation as a peak of safety, on the ground that mountain peaks are called horns in many languages"
-   },
-   {
-    "who": "Matthew Henry",
-    "view": "Infers from the psalm&rsquo;s delivery to the precentor that a good man&rsquo;s private compositions may serve the public"
+    "voice": "Augustine of Hippo",
+    "note": "Hears the whole Christ, Head and Body, as the speaker from the first verse."
    }
   ],
   "themes": [
-   "the double text",
-   "the title",
-   "divine titles",
-   "refuge",
-   "death",
-   "deliverance"
+   "servant of the Lord",
+   "the title and 2 Samuel 22",
+   "rock, fortress and horn",
+   "cords of death",
+   "the cry heard in the temple"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -153,96 +120,73 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "7": {
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "7-15",
   "pericope_label": "Then the earth shook and trembled; the foundations also of the hills moved",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the storm of the glorified Christ, penitents, evangelists and prophets."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill read the storm as God's power on David's behalf; Gill also reads the cross and the apostles in it."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, JFB and Clarke read the storm as theophany poetry drawn from Sinai and the Red Sea."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Spurgeon take the smoke as wrath and the cherub as angels."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes the images as figurative expressions of God's anger."
    }
   ],
   "debates": [
    {
-    "q": "Is the theophany a described storm or a figure?",
+    "question": "What is the cherub on which God rides?",
     "sides": [
      {
-      "view": "A storm tracked stage by stage, from the first rumbling to the wind&rsquo;s effects on the ground",
-      "who": [
-       "Charles Ellicott"
+      "position": "The angels, God's chariots",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Spurgeon",
+       "Clarke",
+       "JFB"
       ]
      },
      {
-      "view": "A real tempest and earthquake, with observed parallels from natural history",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Figurative throughout, denoting the greatness of God&rsquo;s anger",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "A thunderstorm borrowed from the imagery of Sinai",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the cherub he rides on?",
-    "sides": [
-     {
-      "view": "Cloud shaped into giant pinions; and the word may be a transposition for chariot",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The conjecture is noted but resisted; the word points to a griffin-like seizing creature",
-      "who": [
+      "position": "A figure of power and majesty, perhaps a chariot",
+      "holders": [
+       "Barnes",
        "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "The angels, whom God employs in raising storms",
-      "who": [
-       "John Wesley",
-       "John Gill"
       ]
      }
     ]
@@ -250,26 +194,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Illustrates the laying bare of the channels from a Jamaican earthquake in which rivers poured from the chasms and new lakes covered a thousand acres"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Carries the storm on a chain of five poetic quotations, ancient and modern, in the space of nine verses"
+    "voice": "Augustine of Hippo",
+    "note": "Reads every image of the storm of Christ and the work of the gospel."
    }
   ],
   "themes": [
-   "theophany",
-   "storm",
-   "earthquake",
-   "the cherubim",
-   "poetic sublimity",
-   "the double text"
+   "earthquake and storm",
+   "smoke from his nostrils",
+   "riding on a cherub",
+   "thunder and arrows",
+   "channels of water"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -287,87 +226,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "16": {
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "16-19",
   "pericope_label": "He sent from above, he took me, he drew me out of many waters",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine hears Christ delivering his Church from the multitude of peoples."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin says David was drawn out by God's hand alone; Gill reads the resurrection of Christ in verses 16-19."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, JFB and Clarke follow the words and David's history."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the rescue as God's gift and draw the moral that the glory is his."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley ascribes every mercy to God's good pleasure."
    }
   ],
   "debates": [
    {
-    "q": "Who is the strong enemy?",
+    "question": "Who is the strong enemy of verse 17?",
     "sides": [
      {
-      "view": "The giant&rsquo;s son who nearly killed David when he was exhausted, and from whom Abishai rescued him",
-      "who": [
-       "Adam Clarke"
+      "position": "Goliath",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "The Philistine champion or Saul, and beyond them Satan and death",
-      "who": [
-       "John Gill"
+      "position": "Ishbi-benob or David's foes generally",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Barnes"
       ]
      }
     ]
    },
    {
-    "q": "What is the large place he is brought into?",
+    "question": "Of whom is the deliverance first spoken?",
     "sides": [
      {
-      "view": "A historical allusion to the settlement of Israel in Canaan",
-      "who": [
-       "Charles Ellicott"
+      "position": "David, drawn out by God",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Poole",
+       "Clarke"
       ]
      },
      {
-      "view": "A country cleared of enemies who had cooped him in holes and corners",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Freedom and comfort after straits, ascribed wholly to God&rsquo;s good pleasure",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Heaven, spacious enough for Christ and all his people",
-      "who": [
-       "John Gill"
+      "position": "Christ risen and the Church gathered from the Gentiles",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
@@ -375,29 +318,20 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Reads the rescue as effected by the very storm sent against the enemies, with the gates of death lying under the parted floods"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Fixes the verse on one recorded incident, after which David&rsquo;s men forbade him the battlefield"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the many waters as the multitude of peoples from whom the Church is gathered."
    }
   ],
   "themes": [
-   "rescue",
-   "floods",
+   "drawn out of many waters",
    "the strong enemy",
-   "ambush",
-   "a large place",
-   "the double text"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "day of calamity",
+   "a large place"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -415,96 +349,75 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.42
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "20": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Adam Clarke"
+   "C.H. Spurgeon"
   ],
   "range": "20-24",
   "pericope_label": "The LORD rewarded me according to my righteousness",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine ascribes the righteousness to a good will that mercy first gave, with faith, works and perseverance rewarded."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill: God's free favour comes first, and Gill denies that any personal righteousness merits."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB and Keil and Delitzsch read David's innocence toward Saul and his enemies."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon read integrity and a clear conscience, with Spurgeon noting that God gives the holiness he rewards."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the righteousness as a just cause and clean hands toward Saul."
    }
   ],
   "debates": [
    {
-    "q": "How can David claim to be rewarded for his righteousness?",
+    "question": "In what sense does God reward David according to his righteousness?",
     "sides": [
      {
-      "view": "Providence has a rule of justice distinct from the spiritual kingdom, where grace reigns alone",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "The righteousness of his cause and conduct toward his enemies",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Gill",
+       "JFB"
       ]
      },
      {
-      "view": "It cannot be his own righteousness at all, which is filthy rags and merits nothing",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The deliverances acquitted him at the bar of men, not of God",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "It means his conduct towards Saul, whose blood he refused to shed",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the iniquity he kept himself from?",
-    "sides": [
-     {
-      "view": "The easily-besetting sin of his constitution &mdash; and what it was is useless to conjecture",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The sin he was most inclined or tempted to",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "A question that does not arise, since the uprightness is fully true only of Christ",
-      "who": [
-       "John Gill"
+      "position": "A righteousness God himself first gave, then rewards",
+      "holders": [
+       "Calvin",
+       "Augustine",
+       "Spurgeon"
       ]
      }
     ]
@@ -512,29 +425,21 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Draws a line between providential reward and spiritual grace, allowing an honest man to know he is honest without self-righteousness"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Refuses to guess at David&rsquo;s besetting sin, calling the question a subject of useless conjecture"
+    "voice": "John Gill",
+    "note": "Applies the verses to Christ and, of David, denies any personal righteousness that merits."
    }
   ],
   "themes": [
-   "righteousness",
-   "vindication",
-   "slander",
-   "the law",
-   "besetting sin",
-   "adversity"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "according to my righteousness",
+   "clean hands",
+   "keeping the ways of the Lord",
+   "reward and grace",
+   "uprightness under affliction"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -552,100 +457,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "25": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "25-29",
   "pericope_label": "With the merciful thou wilt shew thyself merciful",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: God makes holy the holy, and humbles those who seek to establish their own righteousness."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Gill and Calvin: God's mercy goes first and is not repaid, and the afflicted are to wait for the end."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke, JFB and Barnes follow the Hebrew words and the parallel in Samuel."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Spurgeon read God's dealing measure for measure, with froward as judicial sternness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: God metes to each the measure he metes to others."
    }
   ],
   "debates": [
    {
-    "q": "How can God shew himself froward?",
+    "question": "What does God's showing himself froward mean?",
     "sides": [
      {
-      "view": "The verb means to twist and wrestle: God will follow the crooked man through all his windings",
-      "who": [
-       "Adam Clarke"
+      "position": "Judicial opposition and sternness toward the offender",
+      "holders": [
+       "Spurgeon",
+       "Calvin",
+       "Clarke",
+       "JFB"
       ]
      },
      {
-      "view": "Two twisting roots stand behind one English word; God turns away from those who turn away",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "He will cross him and walk contrary to him",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the lamp that God lights?",
-    "sides": [
-     {
-      "view": "Life itself, and by extension the continuance of David&rsquo;s house",
-      "who": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The family preserved from extinction, and perhaps the Messiah",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Prosperity, spiritual light, or the estate of Christ&rsquo;s kingdom",
-      "who": [
-       "John Gill"
+      "position": "It only seems froward to the froward",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -653,29 +529,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Recovers the original sense of the English word wicked as crooked, by way of a mediaeval Psalter rendering"
-   },
-   {
-    "who": "Matthew Henry",
-    "view": "Notes that David&rsquo;s military skill was neither bred nor natural to him, his genius running to music and poetry instead"
+    "voice": "John Gill",
+    "note": "Denies that man's mercy is the cause or condition of God's, and says no one is pure by nature."
    }
   ],
   "themes": [
    "measure for measure",
-   "mercy",
-   "frowardness",
-   "the lamp",
-   "warfare",
-   "providence"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "merciful and pure",
+   "froward",
+   "the afflicted people",
+   "the lamp lit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -693,77 +561,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "30": {
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "30-36",
   "pericope_label": "As for God, his way is perfect: the word of the LORD is tried",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the way as the way of faith, tried by tribulation, and discipline as grace's correction."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill: God's way is his faithful dealing, he alone is God, and the skill of war is from him."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Clarke, JFB, Barnes and Keil and Delitzsch work from the Hebrew words and parallel texts."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole, Henry and Spurgeon trace every gift of war to God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads God's providence as always wise and just."
    }
   ],
   "debates": [
    {
-    "q": "Is war lawful?",
+    "question": "What does the word of verse 35 mean?",
     "sides": [
      {
-      "view": "Yes &mdash; the verse shows it, and all military skill is God&rsquo;s gift",
-      "who": [
-       "John Gill"
+      "position": "Gentleness or meekness of God",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "No &mdash; war is as contrary to the spirit of Christianity as murder",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Of what metal is the bow?",
-    "sides": [
-     {
-      "view": "Brass; steel is out of the question, being probably unknown in David&rsquo;s day",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Copper, and the arms bend it &mdash; a test of strength like the bow of Ulysses",
-      "who": [
-       "Charles Ellicott"
+      "position": "Discipline or correction, as the Septuagint reads",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -771,29 +632,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Turns a verse on being taught to war into a denunciation of Christian nations that shed one another&rsquo;s blood"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Defends calling God meek against the fear of anthropomorphism, asking why meek should be feared where jealous is not"
+    "voice": "John Gill",
+    "note": "Draws from verse 34 that war is in some cases lawful."
    }
   ],
   "themes": [
-   "providence",
-   "the tried word",
-   "the girdle",
-   "swiftness",
-   "the bow",
-   "war and peace"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "his way is perfect",
+   "the word tried",
+   "who is God save the Lord",
+   "feet like hinds' feet",
+   "shield of salvation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -811,93 +664,67 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "37": {
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "C.H. Spurgeon"
   ],
   "range": "37-42",
   "pericope_label": "I have pursued mine enemies, and overtaken them",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the enemies as the carnal affections that must be pursued and consumed."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the issue of David's battles proves his cause just and God's favour; Gill refers verse 37 to the Amalekites."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, Clarke and JFB follow the Hebrew words and David's wars."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Spurgeon read the conquest as God's gift, with Spurgeon applying it to our spiritual enemies."
    }
   ],
   "debates": [
    {
-    "q": "Who cries without being answered?",
+    "question": "Of what are these victories spoken?",
     "sides": [
      {
-      "view": "Two sets &mdash; Philistines to their gods, and professing Israelites to the Lord",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "One set, whose prayer failed because it was for their own cause and too late",
-      "who": [
+      "position": "David's literal wars, as proof of God's favour",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Barnes",
+       "Clarke",
        "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Men looking round for help, and crying to idols as the mariners did",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is meant by beating them small as dust?",
-    "sides": [
-     {
-      "view": "A result, not a material &mdash; they became as dust, since dust is not pulverized",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "Sweeping them away; the two texts differ, and the Greek gives grind or pound",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Utter and irrecoverable ruin, like the shattered image of the four monarchies",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "A literal description of how the people of Rabbah were treated",
-      "who": [
-       "Adam Clarke"
+      "position": "The believer's war against his own flesh",
+      "holders": [
+       "Augustine",
+       "Spurgeon"
       ]
      }
     ]
@@ -905,25 +732,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Reads the unanswered cry to the Lord as coming from David&rsquo;s own countrymen who professed the true worship while opposing him"
+    "voice": "Augustine of Hippo",
+    "note": "Makes the enemies the carnal affections."
    }
   ],
   "themes": [
-   "pursuit",
-   "conquest",
-   "the neck",
-   "unanswered prayer",
-   "dust",
-   "the double text"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "pursuing enemies",
+   "necks of enemies",
+   "no one to save",
+   "dust before the wind"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -941,93 +763,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "43": {
   "voices": [
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "43-50",
   "pericope_label": "Thou hast delivered me from the strivings of the people",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine hears Christ obeyed through his preachers and confessed among the Gentiles."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill: David reigned by God's anointing, and Gill sees Christ's gospel received by Gentiles."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Clarke, Barnes and JFB read David's conflicts and the calling of the Gentiles in Romans 15:9."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Spurgeon read vengeance as God's and David's rejoicing as that of an instrument."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says David speaks beyond himself of Christ his seed and the calling of the Gentiles."
    }
   ],
   "debates": [
    {
-    "q": "Are the strivings domestic or foreign?",
+    "question": "Who are the people from whom David is delivered?",
     "sides": [
      {
-      "view": "The parallelism favours the nations, but the other text&rsquo;s my people points to civil trouble",
-      "who": [
-       "Charles Ellicott"
+      "position": "His own people in civil strife",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Wesley",
+       "Clarke"
       ]
      },
      {
-      "view": "Domestic &mdash; the revolt of Absalom and the war for Ishbosheth",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The tribes who withheld allegiance until Hebron, and beyond them Christ&rsquo;s opponents",
-      "who": [
-       "John Gill"
+      "position": "Peoples, the Gentiles, by the parallelism",
+      "holders": [
+       "Ellicott (noting Samuel's reading)"
       ]
      }
     ]
    },
    {
-    "q": "How do the two copies of the hymn stand to each other?",
+    "question": "Of whom does David speak in verses 49-50?",
     "sides": [
      {
-      "view": "Independent copies of a lost original, this one altered for choir use",
-      "who": [
-       "Charles Ellicott"
+      "position": "David as type, with Christ his seed",
+      "holders": [
+       "Wesley",
+       "Spurgeon",
+       "Gill",
+       "Augustine"
       ]
      },
      {
-      "view": "The differences are noted verse by verse without a theory of origin",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
+      "position": "David as king, with Paul's quotation showing the Gentiles' calling",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "JFB",
+       "Calvin"
       ]
      }
     ]
@@ -1035,26 +858,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Turns the verse on praise among the heathen into a dating argument, doubting an individual would have spoken so"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Quotes an early writer that the psalm is still sung wherever Christians dwell, so that David praises God among the Gentiles to this day"
+    "voice": "Charles Ellicott",
+    "note": "Records the view that verse 50 is a late liturgical addition, without adopting it."
    }
   ],
   "themes": [
-   "civil strife",
-   "tribute",
-   "the living God",
-   "vengeance",
-   "the Gentiles",
-   "the double text"
+   "delivered from strivings",
+   "the Gentiles obey",
+   "the Lord liveth",
+   "vengeance belongs to God",
+   "David and his seed for evermore"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1072,8 +890,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  }

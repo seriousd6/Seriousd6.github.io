@@ -1,96 +1,86 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
    "John Gill",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Augustine of Hippo",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "1-3",
   "pericope_label": "We have heard with our ears, O God, our fathers have told us what work thou didst",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin and Gill read the history of Canaan as God's own work and the psalm as the church's complaint under persecution."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "prevalence": "majority",
+    "summary": "Poole, Spurgeon and Henry read the psalm as the afflicted church recalling God's past favour, not their own strength or merit."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on the occasion, the tradition and the settlement of Canaan."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the martyrs, the sons of Christ's Passion, and the right hand as power and the arm as the Son."
    }
   ],
   "debates": [
    {
-    "q": "When was the psalm composed?",
+    "question": "When was Psalm 44 written?",
     "sides": [
      {
-      "view": "Under the persecution of Antiochus, in the days of the Maccabees",
-      "who": [
-       "John Calvin",
+      "position": "Under Antiochus Epiphanes, the Maccabean persecution",
+      "holders": [
+       "Calvin",
        "Keil and Delitzsch"
       ]
      },
      {
-      "view": "In the captivity &mdash; and the Syriac ascription to Moses is a fancy",
-      "who": [
-       "Adam Clarke"
+      "position": "In David's reign, or by David foreseeing later distress",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "view": "It is the voice of the Martyrs, sung to the sons of the Passion",
-      "who": [
-       "Augustine of Hippo"
+      "position": "Before or at the Babylonian captivity",
+      "holders": [
+       "Barnes"
       ]
      }
     ]
    },
    {
-    "q": "What does the last clause of the second verse say?",
+    "question": "Whose voice is it?",
     "sides": [
      {
-      "view": "That God cast out the heathen nations and planted Israel in their room",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
+      "position": "Israel, the nation, hard pressed yet faithful",
+      "holders": [
+       "Keil and Delitzsch",
+       "Spurgeon",
+       "Calvin"
       ]
      },
      {
-      "view": "That he afflicted the peoples but made Israel spread &mdash; the received rendering destroys the parallelism",
-      "who": [
-       "Charles Ellicott"
+      "position": "The Church under persecution, the martyrs",
+      "holders": [
+       "Augustine",
+       "Gill",
+       "Spurgeon"
       ]
      }
     ]
@@ -98,22 +88,25 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Reads the whole psalm through the name Korah, taken as baldness and so as the place of a skull where Christ was crucified"
+    "voice": "Augustine of Hippo",
+    "note": "Hears the martyrs and Christ speaking our cry from the Cross, and reads the arm as the Son."
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Finds the psalm a national mirror of Job and says the New Testament church would see its suffering as conformity to Christ's passion."
    }
   ],
   "themes": [
-   "tradition",
-   "conquest",
-   "planting",
-   "memory",
-   "martyrdom",
-   "dating"
+   "we have heard with our ears",
+   "the settlement of Canaan",
+   "not by their own sword",
+   "the right hand and the arm",
+   "the voice of the martyrs"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -131,88 +124,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Calvin",
    "C.H. Spurgeon",
-   "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "4-8",
   "pericope_label": "Thou art my King, O God: command deliverances for Jacob",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the victory and the boast as wholly God's, the Jacob of the psalm being spiritual Israel."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole and Spurgeon read the verses as the people speaking like one man and renouncing outward help."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch, Clarke and Jamieson, Fausset and Brown take the horned beast figure, the past tense in verse 6 and the kingly covenant under Moses."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads verses 7-8 as prophecy spoken in the past tense and the face-to-face vision as reserved for the Resurrection."
    }
   ],
   "debates": [
    {
-    "q": "What does the pushing down picture?",
+    "question": "Is verse 6 present or past?",
     "sides": [
      {
-      "view": "A horned animal goring and trampling its attackers &mdash; an image the English loses",
-      "who": [
-       "Charles Ellicott",
-       "Adam Clarke"
+      "position": "Present resolve not to trust in the bow",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Gill"
       ]
      },
      {
-      "view": "Close hand-to-hand wrestling, Jacob&rsquo;s struggle renewed in his seed",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "The horn is Christ, the Word by which the weak push down the mighty",
-      "who": [
-       "John Gill"
+      "position": "Past, 'we have not trusted'",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "q": "Is the disavowal of the bow a vow or a memory?",
+    "question": "What is 'through thy name' / 'through thee' in verse 5?",
     "sides": [
      {
-      "view": "A present resolve to trust no arm of flesh",
-      "who": [
-       "John Gill"
+      "position": "By God's power",
+      "holders": [
+       "Poole",
+       "Calvin"
       ]
      },
      {
-      "view": "A memory &mdash; the tense should be we have not trusted",
-      "who": [
-       "Adam Clarke"
+      "position": "Through the Word, Christ",
+      "holders": [
+       "Gill",
+       "Clarke"
       ]
      }
     ]
@@ -220,22 +208,25 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Makes the deliverance a matter of God&rsquo;s reputation: without it the heathen will conclude their own gods are the stronger"
+    "voice": "Augustine of Hippo",
+    "note": "Reads verses 7-8 as prophecy of the future spoken as past, and the face-to-face vision as reserved for the Resurrection."
+   },
+   {
+    "voice": "John Gill",
+    "note": "Reads the 'Jacob' as the spiritual Jacob and the Word through whom enemies are pushed down as Christ."
    }
   ],
   "themes": [
-   "kingship",
-   "confidence",
-   "warfare",
-   "boasting",
-   "Jacob",
-   "deliverance"
+   "thou art my king",
+   "through thee will we push down",
+   "I will not trust in my bow",
+   "thou hast saved us",
+   "in God we boast"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -253,93 +244,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "9": {
   "voices": [
-   "Matthew Henry",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "John Calvin",
    "C.H. Spurgeon",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "9-12",
   "pericope_label": "But thou hast cast off, and put us to shame; and goest not forth with our armies",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the complaint as the church under persecution and God's apparent hostility."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole, Spurgeon and Henry read the defeat as God's withdrawal, and the seeming casting off as a mistake of the cast down."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke, Keil and Delitzsch and Jamieson, Fausset and Brown read the defeat, slaughter and sale as a national disaster, not necessarily the Babylonian captivity."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the shame as in the sight of men, when Christians were outcasts, and the sheep as those devoured by the nations."
    }
   ],
   "debates": [
    {
-    "q": "Does the scattering fix the psalm in the exile?",
+    "question": "Which defeat is in view?",
     "sides": [
      {
-      "view": "Yes &mdash; it most evidently alludes to the Assyrian and Babylonian deportations",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "The Babylonian captivity",
+      "holders": [
+       "Clarke",
+       "Poole"
       ]
      },
      {
-      "view": "No &mdash; the figure would suggest itself in any time of helpless peril",
-      "who": [
-       "Charles Ellicott"
+      "position": "Not necessarily Babylon, there being others",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
       ]
      },
      {
-      "view": "Not the exile at all, but the persecutions of the church",
-      "who": [
-       "John Gill"
+      "position": "The church under pagan and papal persecution",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "What is the force of selling them for nought?",
+    "question": "Is the casting off real?",
     "sides": [
      {
-      "view": "That God set no value on them, parting with them as men part with what they want rid of",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
+      "position": "A mistake of the cast down; God has not cast away his people",
+      "holders": [
+       "Matthew Henry"
       ]
      },
      {
-      "view": "The second clause repeats the first &mdash; he did not set a high price on them",
-      "who": [
-       "Charles Ellicott"
+      "position": "Real hostility and loss of favour",
+      "holders": [
+       "Calvin",
+       "Spurgeon"
       ]
      }
     ]
@@ -347,22 +335,25 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Applies the withdrawal to his own century&rsquo;s church work &mdash; ministry, Sabbath school, missions and street preaching carried on without divine aid"
+    "voice": "John Gill",
+    "note": "Applies the verses to the church under pagan and papal persecution and charges the papacy with Gentile idolatry."
+   },
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the casting off as the shame in the sight of men, for the sake of understanding."
    }
   ],
   "themes": [
-   "abandonment",
-   "defeat",
-   "captivity",
-   "shame",
-   "scattering",
-   "valuation"
+   "thou hast cast us off",
+   "thou goest not forth with our armies",
+   "sheep appointed for meat",
+   "thou sellest thy people for nought",
+   "the church in persecution"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -380,75 +371,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "13": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon",
+   "John Gill",
+   "Augustine of Hippo"
   ],
   "range": "13-16",
   "pericope_label": "Thou makest us a reproach to our neighbours, a byword among the heathen",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the scorn as the common lot of those who worship the true God."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole and Spurgeon read the shame as the representative's and the blasphemer's reviling as intolerable."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Keil and Delitzsch, Clarke and Jamieson, Fausset and Brown read the byword as a taunting proverb of a nation under chastisement."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine hears those who charge the Christian with worshipping God, and tribulation as the test of free worship."
    }
   ],
   "debates": [
    {
-    "q": "Whose reproach is this?",
+    "question": "Who reproaches and blasphemes?",
     "sides": [
      {
-      "view": "The church&rsquo;s, under the names her persecutors give her",
-      "who": [
-       "John Gill"
+      "position": "The surrounding nations",
+      "holders": [
+       "Barnes",
+       "Keil and Delitzsch",
+       "Calvin"
       ]
      },
      {
-      "view": "The Jews&rsquo;, whose wretchedness became a proverb among the nations",
-      "who": [
-       "Adam Clarke"
+      "position": "Antichrist",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Those who charge the Christian with worshipping God",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "Who is the reproacher and blasphemer?",
+    "question": "Is the 'I' of verse 15 one man or the nation?",
     "sides": [
      {
-      "view": "Antichrist, given a mouth speaking blasphemies",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "An enemy who executes God&rsquo;s vengeance and his own together",
-      "who": [
-       "John Wesley"
+      "position": "The representative of the nation or Church speaking as one",
+      "holders": [
+       "Calvin",
+       "Spurgeon"
       ]
      }
     ]
@@ -456,22 +453,25 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Takes the verses as a prophecy of twenty centuries of Jewish suffering and quotes Browning on the Ghetto and the badge of shame"
+    "voice": "John Gill",
+    "note": "Applies verse 14 to Papists calling the saints heretics and verse 16 to antichrist."
+   },
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears the verses as the Christian charged with worshipping God, and tribulation as the test of whether he worships freely."
    }
   ],
   "themes": [
-   "reproach",
-   "byword",
-   "shame",
-   "blasphemy",
-   "persecution",
-   "prophecy"
+   "a reproach to our neighbours",
+   "a byword among the heathen",
+   "my confusion is continually before me",
+   "the voice of him that reproacheth and blasphemeth",
+   "tribulation and free worship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -489,98 +489,97 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.63
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "17": {
   "voices": [
-   "Matthew Henry",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin",
    "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Augustine of Hippo",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "Keil and Delitzsch"
   ],
   "range": "17-22",
   "pericope_label": "All this is come upon us; yet have we not forgotten thee",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Calvin and Gill read the plea as patient endurance of God's yoke and the verse as the church's suffering for Christ's name."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole and Spurgeon read the plea as sincere freedom from wilful transgression, not absolute perfection."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch, and Jamieson, Fausset and Brown read the claim as not apostasy and the verse as the martyr's, as Paul applies it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley and Clarke read the claim as freedom from apostasy and idolatry through grace, and the verse as the primitive Christians'."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the narrow way and the martyr's cause, which God alone can see."
    }
   ],
   "debates": [
    {
-    "q": "What is the place of dragons?",
+    "question": "What does the claim of fidelity in verses 17-21 assert?",
     "sides": [
      {
-      "view": "A jackal-haunted desert &mdash; the dragon is a mistaken rendering",
-      "who": [
-       "Charles Ellicott"
+      "position": "No apostasy or idolatry, not entire perfection",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Wesley",
+       "Spurgeon"
       ]
      },
      {
-      "view": "A desolate wilderness, or the cruel people they were delivered to",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "Patient endurance only, not past virtue",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "view": "Rome, pagan and papal, the seat of the great red dragon",
-      "who": [
-       "John Gill"
+      "position": "The covenant of grace not falsely dealt with",
+      "holders": [
+       "Gill"
       ]
      }
     ]
    },
    {
-    "q": "How far does the protest of innocence reach?",
+    "question": "How does Paul use verse 22 in Romans 8:36?",
     "sides": [
      {
-      "view": "Only as far as idolatry &mdash; bold words to be taken in a qualified sense",
-      "who": [
-       "Adam Clarke",
-       "John Wesley",
-       "Matthew Henry"
+      "position": "Applies it to Christian sufferings",
+      "holders": [
+       "Barnes",
+       "Jamieson, Fausset and Brown",
+       "Gill",
+       "Clarke"
       ]
      },
      {
-      "view": "All the way &mdash; they suffer precisely for their fidelity, not for sin",
-      "who": [
-       "C.H. Spurgeon",
-       "Keil and Delitzsch",
-       "John Gill"
+      "position": "Considers it a divine utterance prophetic of the church's sufferings",
+      "holders": [
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -588,25 +587,25 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Calls the claim of innocence bold words that must be understood in a qualified sense, limiting it to freedom from idolatry"
+    "voice": "Augustine of Hippo",
+    "note": "Says that heretics also confess the name of Christ and do not die for his sake, and that God alone sees who suffers from charity."
+   },
+   {
+    "voice": "John Gill",
+    "note": "Reads the place of dragons as Rome and denies the saints stretched out their hands to images, Mary, the saints or the mass."
    }
   ],
   "themes": [
-   "integrity",
-   "covenant",
-   "martyrdom",
-   "desolation",
-   "idolatry",
-   "witness"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "we have not forgotten thee",
+   "not turned back",
+   "the place of dragons",
+   "shall not God search this out",
+   "for thy sake we are killed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -624,76 +623,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "23": {
   "voices": [
-   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke"
+   "John Calvin",
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Matthew Poole"
   ],
   "range": "23-26",
   "pericope_label": "Awake, why sleepest thou, O Lord? arise, cast us not off for ever",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the 'sleepest thou' as faith's plain speaking and the redemption as free mercy, not merit."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole and Spurgeon read the plea as mercy alone, never sincerity or sufferings as a claim."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke and Jamieson, Fausset and Brown read the language as the freedom of speech of inspired men in anguish."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the martyrs awakening Christ and reads the redemption 'for thy name's sake' as free grace, not merit."
    }
   ],
   "debates": [
    {
-    "q": "May God be told to wake?",
+    "question": "How can the sleepless God be told to awake?",
     "sides": [
      {
-      "view": "He never sleeps, but seems to while judgment lingers, and the cry is the only way to name that inaction",
-      "who": [
-       "John Gill",
-       "C.H. Spurgeon"
+      "position": "As a freedom of speech which is figurative",
+      "holders": [
+       "Clarke",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "Only inspired men may use such freedom, and in their mouths it is always figurative",
-      "who": [
-       "Adam Clarke"
+      "position": "Faith's honest speech against what appears, discharging morbid affections",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The martyrs awakening Christ in the Gentiles who think him dead",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "What is the soul bowed down to the dust?",
+    "question": "On what ground is redemption asked?",
     "sides": [
      {
-      "view": "Spiritual declension, or subjection to enemies, or nearness to death",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The body itself, thrown down and lying like a dead carcase",
-      "who": [
-       "John Wesley"
+      "position": "God's free mercy, not integrity, sufferings or merit",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Spurgeon",
+       "Augustine"
       ]
      }
     ]
@@ -701,25 +706,25 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Restricts the address that tells God to awake to inspired writers, and insists it is always figurative even there"
+    "voice": "Augustine of Hippo",
+    "note": "Hears the verse as the martyrs awakening Christ, risen in the Gentiles, and the lapsed restored by penance."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Warns against the notion of Epicurus' god and says the morbid affections discharged are of our corrupt nature."
    }
   ],
   "themes": [
-   "lament",
-   "divine silence",
-   "prostration",
-   "redemption",
-   "mercy",
-   "importunity"
-  ],
-  "excluded_voices": [
-   "Charles Ellicott"
+   "awake, why sleepest thou",
+   "wherefore hidest thou thy face",
+   "our soul is bowed down to the dust",
+   "arise for our help",
+   "redeem us for thy mercies' sake"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -737,8 +742,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  }

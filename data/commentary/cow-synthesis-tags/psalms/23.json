@@ -4,57 +4,210 @@
    "Augustine of Hippo",
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
+   "John Wesley",
    "C.H. Spurgeon"
   ],
+  "range": "1-2",
+  "pericope_label": "The LORD is my shepherd; I shall not want",
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine hears the Church speaking to Christ, and reads the fresh pasture as the place of faith and the water of refreshing as the water of baptism."
+    "summary": "Augustine hears the Church speaking to Christ the Shepherd, the water of refreshing being baptism."
    },
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill rules out the Father feeding Israel in the wilderness and takes the shepherd of the Son, omniscient to know every sheep's maladies and omnipotent to do what they need; he reads the pastures as the covenant of grace and the lying down as satiety and rest even at the noon of temptation. Calvin reads the psalm as pure thanksgiving from David's years of peaceable possession, and warns that prosperity more easily buries God in forgetfulness than trouble does."
+    "prevalence": "majority",
+    "summary": "Calvin, Gill and Spurgeon read God's care and the Shepherd as Christ, with the pastures as Scripture and grace."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott traces the shepherd image from its first use of God's relation to an individual to its commoner use of his people, and quotes the judgment that this is the most complete picture of happiness that ever was or can be drawn. Keil and Delitzsch hold for David and date the psalm to the rebellion under Absolom."
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB place the psalm and read its shepherding images."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry gives the psalm's architecture - three comfortable premises yielding three comfortable conclusions - and insists the shepherd figure was remembered, not borrowed, by a man once taken from following the ewes great with young. Spurgeon fixes on the condescension and then on the pronoun: the sweetest word of the whole is that monosyllable 'my'."
+    "summary": "Poole and Henry draw the confidence that the shepherd's flock shall not want."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke enumerates six offices of the shepherd, dates the psalm after the captivity against David's authorship, and renders the green pastures not as meadow but as cottages of turf, the night-pens of open country, with the still waters as deep waters the heat could not exhale."
+    "summary": "Wesley reads rest at noon and plentiful provisions."
    }
   ],
   "debates": [
-   "When the psalm was written: under Absolom, in the years of peaceable possession, after the Babylonish captivity, or of Israel in the desert",
-   "Whether 'green pastures' means meadow grass or the turf cottages and night-pens of a shepherd's open country"
+   {
+    "question": "Who is the Shepherd?",
+    "sides": [
+     {
+      "position": "Jehovah as in the Old Testament, with Christ the Good Shepherd as the fulfilment",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Jehovah the Son",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Christ, to whom the Church speaks",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke's denial that the psalm can properly be attributed to David at all"
+   {
+    "voice": "Adam Clarke",
+    "note": "Dates the psalm to a thanksgiving of the redeemed captives after Babylon."
+   }
   ],
   "themes": [
-   "the LORD is my shepherd",
+   "The Lord is my shepherd",
    "I shall not want",
-   "pastures of tender grass",
-   "the still waters"
+   "green pastures",
+   "still waters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Augustine of Hippo",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "range": "3-4",
+  "pericope_label": "He restoreth my soul: I will fear no evil, for thou art with me",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the valley as this life, the rod as discipline, and all as God's gift, not merit."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "majority",
+    "summary": "Calvin, Gill and Spurgeon read restoring grace, God's faithfulness for his name, and no fear in the valley."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB read the valley as a gloomy ravine and the rod and staff as the Shepherd's."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read word and Spirit leading, and death as a passage."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the leading is not for any worth in the sheep."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the valley of the shadow of death?",
+    "sides": [
+     {
+      "position": "Death or the grave, and the worst afflictions",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Spurgeon",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "A dark, gloomy place; the Hebrew perhaps shadow, darkness",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does restoring the soul mean bringing back from wandering?",
+    "sides": [
+     {
+      "position": "Backsliding restored, or reviving the fainting",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The exhausted spirit, not the backsliding one",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "He restoreth my soul",
+   "paths of righteousness",
+   "for his name's sake",
+   "the valley of the shadow of death",
+   "thy rod and thy staff"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -74,57 +227,110 @@
     "checked_by": "self",
     "expansion": 0.09
    }
-  },
-  "range": "1-2",
-  "pericope_label": "The LORD is my shepherd; I shall not want"
+  }
  },
- "3": {
+ "5": {
   "voices": [
    "Augustine of Hippo",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
+  "range": "5-6",
+  "pericope_label": "Thou preparest a table before me: I will dwell in the house of the LORD",
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine takes the rod and staff for God's discipline, a rod for the flock and a staff for children growing out of the natural into the spiritual life, and says they have not been grievous but comforting - the very reading Clarke attacks."
+    "summary": "Augustine reads the table as the meat of maturity, the oil as spiritual joy, and the mercy as following into the house of the Lord for ever."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill offers two senses of the restoring, the healing of a backslider or the fetching back of a soul ready to die away; and on the valley he canvasses three senses before settling on the severest affliction providence could send."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the paths as orbits of righteousness and develops man as a planet lit and warmed by the Sun of righteousness; on the valley he keeps the shepherd in view, guiding one of the flock past pitfalls in the dead of night; and he denies flatly that the rod means correction, since correction does not comfort, holding that they abuse the text who paraphrase it so. Wesley points to the Hebrew 'he bringeth it back' and grounds the whole in God's glory, not the man's worth."
+    "prevalence": "majority",
+    "summary": "Calvin, Gill and Spurgeon read providence, grace and heaven in the table, and the promise as the ground of confidence."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and JFB read the banquet, the cup and the house in the psalmist's own setting."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read plenty, unction, and unmingled mercy all the days."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Ellicott keeps to the lexicon - refresheth, recreateth, quickeneth - and reads the clause about the name as recognising that God's providential dealings accord with his character for great graciousness."
+    "summary": "Wesley reads plentiful comforts and the cup of the master of the feast."
    }
   ],
   "debates": [
-   "Whether the rod of v.4 means correction, as Augustine takes it, or only guidance and defence, which Clarke insists is its sole sense in Scripture",
-   "Whether the valley of the shadow of death means the grave, the hiding of God's face, or the severest affliction"
+   {
+    "question": "What is the table?",
+    "sides": [
+     {
+      "position": "Providential provision for this life",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Providence, grace, the gospel table and heaven together",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Meat for the grown Christian",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the house of the Lord?",
+    "sides": [
+     {
+      "position": "The Temple or the house of God on earth",
+      "holders": [
+       "Ellicott",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Heaven, the house for ever",
+      "holders": [
+       "Augustine",
+       "Spurgeon"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke's planetary figure, which makes man a secondary body lit and warmed by the Sun of righteousness and able in turn to enlighten others"
-  ],
+  "outliers": [],
   "themes": [
-   "he restoreth my soul",
-   "paths of righteousness",
-   "the valley of the shadow",
-   "thy rod and thy staff"
+   "a table before me",
+   "anointed with oil",
+   "my cup runneth over",
+   "goodness and mercy",
+   "the house of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -143,78 +349,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.44
+    "expansion": 0.11
    }
-  },
-  "range": "3-4",
-  "pericope_label": "He restoreth my soul: I will fear no evil, for thou art with me",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill keeps three tables in view at once, the providential table spread even in a wilderness, the table of grace in God's house, and the joys of heaven foretasted here; and he divides the goodness and mercy into temporal things added to those who do not anxiously seek them and spiritual ones that follow even the backslidden."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke marks the seam where the second allegory begins, a banquet set by a host with bounty to feed and power to protect, reads it of the favour shown the captives in the sight of the Chaldeans, explains the oil from the custom of anointing distinguished guests, and renders the close 'I will return to the house of the Lord', taking the last two verses for a priest's words on coming home from captivity."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott agrees the grammar gives 'I will return and abide', and holds the house can hardly be anything but the temple though some read it figuratively. Keil and Delitzsch find the pursuit clause without example elsewhere: foes pursue him now, but goodness and mercy are sent out as good spirits to overtake them and drive them from the field."
-   }
-  ],
-  "debates": [
-   "Whether the closing clause means 'I will dwell' or, as the text stands, 'I will return and abide'",
-   "Whether the house of the Lord is the temple itself or a figure for membership in the divine family"
-  ],
-  "outliers": [
-   "Clarke's reading of the whole close as a returned priest's language, which follows from his dating the psalm after the captivity"
-  ],
-  "themes": [
-   "the second allegory begins",
-   "oil and an overflowing cup",
-   "goodness and mercy in pursuit",
-   "the house of the LORD"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.25
-   }
-  },
-  "range": "5-6",
-  "pericope_label": "Thou preparest a table before me: I will dwell in the house of the LORD"
+  }
  }
 }

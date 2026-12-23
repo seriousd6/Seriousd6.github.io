@@ -1,100 +1,97 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "Augustine of Hippo"
   ],
   "range": "1-4",
   "pericope_label": "The transgression of the wicked saith within my heart, that there is no fear of God before his eyes",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Barnes and Jamieson, Fausset and Brown work on the obscure Hebrew of verses 1 and 2 and on the setting."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin takes the wicked as profane despisers and the psalm as David's refuge from them; Gill lists the self-flatterers."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "majority",
+    "summary": "Henry, Poole and Spurgeon read the verses as sin traced to its root in self-flattery and contempt of God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley and Clarke read flattery as vain persuasions and the wicked as a finished sinner."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the wicked as those who refuse to understand because the will is against it."
    }
   ],
   "debates": [
    {
-    "q": "In whose heart does transgression speak?",
+    "question": "What does the Hebrew of verse 1 say?",
     "sides": [
      {
-      "view": "The wicked man&rsquo;s &mdash; read his heart with the ancient versions; sin is his oracle",
-      "who": [
-       "Adam Clarke",
-       "Charles Ellicott"
+      "position": "Transgression personified speaks to the wicked, in the heart",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott (present text)"
       ]
      },
      {
-      "view": "The psalmist&rsquo;s &mdash; he watches the wicked and draws the conclusion himself",
-      "who": [
-       "John Gill",
-       "Matthew Henry",
-       "John Wesley",
-       "C.H. Spurgeon"
+      "position": "The psalmist's own reflection on the wicked, concluding no fear of God",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The reading 'in his heart', as in the ancient versions",
+      "holders": [
+       "Ellicott",
+       "Gill (Septuagint)"
       ]
      }
     ]
    },
    {
-    "q": "What occasioned the psalm?",
+    "question": "Who is the wicked man?",
     "sides": [
      {
-      "view": "Saul&rsquo;s persecution, or else the Babylonian captivity",
-      "who": [
-       "Adam Clarke"
+      "position": "Saul, in his persecution of David",
+      "holders": [
+       "Barnes (as possible)",
+       "Gill (Syriac and Arabic titles)"
       ]
      },
      {
-      "view": "Harassment by the ungodly, answered by taking refuge in God",
-      "who": [
-       "John Calvin"
+      "position": "Ahithophel, in Absalom's rebellion",
+      "holders": [
+       "Gill (R. Obadiah)"
       ]
      },
      {
-      "view": "No occasion at all &mdash; a reflection on the corruption of the age",
-      "who": [
-       "Keil and Delitzsch"
+      "position": "Wicked men in general, or the Babylonians",
+      "holders": [
+       "Henry",
+       "Clarke"
       ]
      }
     ]
@@ -102,22 +99,25 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Makes the wicked man&rsquo;s failure a refusal rather than an inability, and says he seeks out his iniquity while fearing to find it, since finding it would oblige him to leave it"
+    "voice": "John Calvin",
+    "note": "Holds the psalm is David's flight from the wicked to God's goodness, not wonder at God's patience with them."
+   },
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the man as refusing to understand, the will opposed, and the bed as the heart."
    }
   ],
   "themes": [
-   "wickedness",
-   "self-deception",
-   "conscience",
-   "impiety",
-   "corruption",
-   "judgment"
+   "no fear of God",
+   "self-flattery",
+   "words of deceit",
+   "plotting on the bed",
+   "the hardened sinner"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -135,94 +135,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "5": {
   "voices": [
    "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin",
    "John Wesley",
+   "Charles Ellicott",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "5-6",
   "pericope_label": "Thy mercy, O LORD, is in the heavens; thy righteousness is like the great mountains",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke, Keil and Delitzsch and Jamieson, Fausset and Brown take mercy and righteousness as unbounded, with the Hebrew idiom of the mountains of God."
+   },
+   {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry, Poole and Spurgeon read the turn from the wicked to God as comfort and the mountains as God's firm, high righteousness."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads it as David's refuge from the world's corruption; Gill distinguishes general and special mercy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley and Clarke take God's mercy as infinite and his patience as meant to lead to repentance."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine contrasts the temporal and eternal gifts, and reads the mountains as the apostles."
    }
   ],
   "debates": [
    {
-    "q": "What does mercy in the heavens mean?",
+    "question": "What is meant by mercy 'in the heavens'?",
     "sides": [
      {
-      "view": "Simply that it has no narrower bounds &mdash; it reaches to the sky",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
+      "position": "Its exaltedness and boundlessness",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Wesley",
+       "Clarke"
       ]
      },
      {
-      "view": "Its seat and origin &mdash; the heart of God, the covenant, the fountain above",
-      "who": [
-       "John Gill"
+      "position": "General mercy over all creatures, or special mercy kept in the covenant of grace",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "A sky over the world, serene above its smoke and provocations",
-      "who": [
-       "C.H. Spurgeon",
-       "Matthew Henry"
+      "position": "The eternal gifts, set against the temporal gifts shared with beasts",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "Why are they called the mountains of God?",
+    "question": "What does the likeness to the mountains of God teach?",
     "sides": [
      {
-      "view": "Because they are primitive, formed at the beginning and not by later upheaval",
-      "who": [
-       "Adam Clarke"
+      "position": "Steadfast and unmovable",
+      "holders": [
+       "Poole (first reading)",
+       "Spurgeon"
       ]
      },
      {
-      "view": "As an epithet of excellency, like the cedars of God",
-      "who": [
-       "John Gill",
-       "Charles Ellicott"
+      "position": "Eminent and plain to all",
+      "holders": [
+       "Poole (second reading)",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "High and beyond our reach",
+      "holders": [
+       "Poole (his own view)"
+      ]
+     },
+     {
+      "position": "The apostles, lit first by Christ",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -230,22 +245,25 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Quotes the Old Psalter making the mountains of God righteous men, high in contemplation and so catching the light of Christ first, as peaks catch the rising sun"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the mountains of God as the apostles and great preachers lit first by Christ."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the mountains as primitive mountains formed at creation, and the deep as the abyss of Genesis 1:2."
    }
   ],
   "themes": [
-   "mercy",
-   "faithfulness",
-   "righteousness",
-   "providence",
-   "creation",
-   "contrast"
+   "mercy to the heavens",
+   "faithfulness to the clouds",
+   "mountains of God",
+   "the great deep",
+   "God's care for all"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -263,82 +281,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo"
   ],
   "range": "7-8",
   "pericope_label": "How excellent is thy lovingkindness, O God! therefore the children of men put their trust under the shadow of thy wings",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Spurgeon and Poole call mercy the most precious attribute and the fatness the supply believers find in God's house."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke and Jamieson, Fausset and Brown work on 'precious', the intoxicating fatness and the river of Eden."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin takes the fatness as all God's blessings for his children; Gill takes it as the church and Christ, and the mercy as free election."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley and Clarke read mercy as above all attributes and the river as plenty and restoration."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine says the promised fullness cannot be spoken or thought now and awaits seeing face to face."
    }
   ],
   "debates": [
    {
-    "q": "What is the house whose fatness satisfies?",
+    "question": "What is the 'fatness of thy house'?",
     "sides": [
      {
-      "view": "The church, and the fatness its word, ordinances and Christ himself",
-      "who": [
-       "John Gill"
+      "position": "The church and its ordinances, and above all Christ",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "Heaven, and the fatness grace falling like enriching rain",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
+      "position": "The stream of grace, as rain on the earth, not sacrificial fat",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "view": "The temple, with the exiles&rsquo; hope of returning to its ordinances",
-      "who": [
-       "Adam Clarke"
+      "position": "All blessings, temporal and eternal, laid up for God's children",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Provisions prepared in heaven",
+      "holders": [
+       "Wesley",
+       "Ellicott (house as heaven)"
       ]
      }
     ]
    },
    {
-    "q": "What are the wings?",
+    "question": "What is the river of God's pleasures?",
     "sides": [
      {
-      "view": "Providence for the body and mercy for the soul, perhaps the cherubim&rsquo;s",
-      "who": [
-       "Adam Clarke"
+      "position": "An allusion to Eden and restoration, to the land and temple",
+      "holders": [
+       "Clarke",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "Simply shelter, the familiar figure of refuge",
-      "who": [
-       "Charles Ellicott"
+      "position": "Plenty and perpetuity of joy",
+      "holders": [
+       "Wesley",
+       "Poole"
       ]
      }
     ]
@@ -346,22 +381,25 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Reads the river of thy pleasures as the river of thy Eden, on four manuscripts, making the promise a restoration to paradise"
+    "voice": "Adam Clarke",
+    "note": "Reads the two wings of divine goodness as providence for the body and mercy for the soul."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the reading that the mercy is great 'to the gods', meaning angels and men, as too refined."
    }
   ],
   "themes": [
-   "lovingkindness",
-   "refuge",
-   "abundance",
-   "grace",
-   "paradise",
-   "satisfaction"
+   "precious lovingkindness",
+   "shadow of thy wings",
+   "fatness of the house",
+   "river of pleasures",
+   "trust"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -379,90 +417,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.69
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "9": {
   "voices": [
+   "John Calvin",
    "C.H. Spurgeon",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "Keil and Delitzsch"
   ],
   "range": "9-10",
   "pericope_label": "For with thee is the fountain of life: in thy light shall we see light",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill trace all life and light to God's grace and take the knowing of God as the mark of his people."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole take the fountain as the sole source of natural and spiritual life."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley read life and light as flowing from God through Christ and light as discovery and joy."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on the metaphors of fountain and light and the prayer to prolong mercy."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine says Fountain and Light are one in God and the upright in heart follow his will in health or sickness."
    }
   ],
   "debates": [
    {
-    "q": "What is the fountain of life?",
+    "question": "What does 'in thy light shall we see light' mean?",
     "sides": [
      {
-      "view": "God himself, the source of natural, spiritual and eternal life",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "Only God's light enables us to see; the Spirit must enlighten",
+      "holders": [
+       "Calvin",
+       "Spurgeon",
+       "Clarke"
       ]
      },
      {
-      "view": "A spring of living water &mdash; and behind it the body&rsquo;s own circulation",
-      "who": [
-       "Adam Clarke"
+      "position": "Light that discovers and light that gives joy",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Light as an emblem of all blessings, given as a means to gain more",
+      "holders": [
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
    },
    {
-    "q": "What is meant by seeing light in God&rsquo;s light?",
+    "question": "What does 'know thee' mean in verse 10?",
     "sides": [
      {
-      "view": "That God&rsquo;s bounty commends itself as divine to those in covenant with him",
-      "who": [
-       "Charles Ellicott"
+      "position": "To know him by experience, which marks the objects of his love without causing it",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "Light discovering in the first clause, light enjoyed in the second",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "That no man can illuminate his own soul &mdash; all understanding comes from above",
-      "who": [
-       "Adam Clarke"
+      "position": "To love him, since knowing implies affection",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -470,25 +512,25 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Takes the Hebrew as the vein of lives and asks whether it alludes to the aorta, God distributing goodness through creation as the heart distributes blood"
+    "voice": "Adam Clarke",
+    "note": "Likens God as fountain of life to the aorta distributing blood, and the grace flowing through Christ."
+   },
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Says Fountain and Light are one thing in God and cannot be named by a single name."
    }
   ],
   "themes": [
-   "life",
+   "fountain of life",
    "light",
-   "grace",
-   "covenant",
-   "prayer",
-   "providence"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "knowing God",
+   "continued lovingkindness",
+   "upright in heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -506,97 +548,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "11": {
   "voices": [
+   "Matthew Poole",
+   "John Calvin",
    "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "Let not the foot of pride come against me: there are the workers of iniquity fallen",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the prayer as one of the godly and faith as sure of the answer; Gill thinks of Ahithophel, Antichrist and Babylon."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon take 'there' as pointing to the fallen foes, and faith as seeing them already overthrown."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown work on the meaning of foot, hand and 'there'."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke reads the verses of Babylon and Cyrus; Wesley takes the foot as the psalmist's proud enemies."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the foot of pride as Adam's fall and humility, Christ's coming, as the cure."
    }
   ],
   "debates": [
    {
-    "q": "Where is the there in which the wicked fall?",
+    "question": "What does 'there' point to in verse 12?",
     "sides": [
      {
-      "view": "Babylon &mdash; a prophecy of the empire&rsquo;s destruction by Cyrus",
-      "who": [
-       "Adam Clarke"
+      "position": "The spot where the wicked attack and fall",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "Some incident the poet had in mind but did not name",
-      "who": [
-       "Charles Ellicott"
+      "position": "Babylon and its fall",
+      "holders": [
+       "Clarke",
+       "Gill"
       ]
      },
      {
-      "view": "The pit they dug, or hell itself",
-      "who": [
-       "John Gill",
-       "C.H. Spurgeon"
+      "position": "Pride itself, where all who work iniquity fall",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "Who is the foot of pride?",
+    "question": "Whose foot of pride is meant in verse 11?",
     "sides": [
      {
-      "view": "A named traitor &mdash; Ahithophel, and behind him antichrist",
-      "who": [
-       "John Gill"
+      "position": "The psalmist's proud enemies, such as Ahithophel",
+      "holders": [
+       "Poole",
+       "Gill"
       ]
      },
      {
-      "view": "The Babylonians of the seventy years",
-      "who": [
-       "Adam Clarke"
+      "position": "The Babylonians against the Jews",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "Proud and insolent enemies generally, without identification",
-      "who": [
-       "John Wesley",
-       "Charles Ellicott"
+      "position": "The proud hand of the devil who deceived Adam",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -604,22 +649,25 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Catalogues the fathers&rsquo; readings of the single word there &mdash; in pride, in heaven, in paradise, in hell &mdash; and dismisses them all for Babylon"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the foot of pride as that which came against Adam and sees humility as the cure."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests the expulsion may be from the Temple, and says the incident is not identified."
    }
   ],
   "themes": [
-   "pride",
-   "violence",
-   "judgment",
-   "captivity",
-   "downfall",
-   "vindication"
+   "foot of pride",
+   "hand of the wicked",
+   "workers of iniquity fallen",
+   "prayer and assurance",
+   "humility"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -637,8 +685,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }

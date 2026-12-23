@@ -2,14 +2,17 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "1-2",
   "pericope_label": "The heavens declare the glory of God; and the firmament sheweth his handywork",
@@ -17,85 +20,49 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the heavens as the Evangelists and day and night as the Spirit's teaching to the spiritual and the fleshly."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin and Gill: the psalm sets creation and the law side by side; Calvin sees God's glory in the fabric of the world."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott, Clarke, JFB and Poole read the heavens as God's testimony in nature, beside his word."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry and Spurgeon draw the folly of atheists and idolaters and the pairing of nature and Scripture."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley calls the heavens a legible book of God's power and wisdom."
    }
   ],
   "debates": [
    {
-    "q": "What are the heavens that declare?",
+    "question": "What do the heavens that declare God's glory stand for?",
     "sides": [
      {
-      "view": "Not the sky, but the apostles and evangelists in whom God dwells",
-      "who": [
-       "John Gill",
-       "Augustine of Hippo"
+      "position": "The visible heavens, God's witness in nature",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Henry",
+       "Wesley"
       ]
      },
      {
-      "view": "The visible heavens, whose structure argues a Creator",
-      "who": [
-       "Adam Clarke",
-       "Matthew Henry",
-       "C.H. Spurgeon",
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "The sky as immediately apprehended &mdash; intuition, not argument",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who receives the testimony?",
-    "sides": [
-     {
-      "view": "Day and night pass it between themselves, like a choir chanting alternately",
-      "who": [
-       "Charles Ellicott",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "We do &mdash; the heavens are a legible book in which he that runs may read",
-      "who": [
-       "John Wesley"
+      "position": "The Evangelists or apostles, in a spiritual reading",
+      "holders": [
+       "Augustine",
+       "Gill"
       ]
      }
     ]
@@ -103,23 +70,21 @@
   ],
   "outliers": [
    {
-    "who": "Matthew Henry",
-    "view": "Calls the production of the heavens by a casual hit of atoms an absurdity fit rather to be bantered than reasoned with"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the title and the heavens of Christ and the Evangelists."
    }
   ],
   "themes": [
-   "creation",
-   "revelation",
-   "testimony",
-   "atheism",
-   "poetry",
-   "day and night"
+   "the heavens declare",
+   "two books: nature and Scripture",
+   "day unto day",
+   "folly of atheists and idolaters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -136,84 +101,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "3-4",
   "pericope_label": "There is no speech nor language, where their voice is not heard",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the voices of the Evangelists heard in every tongue."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin takes the voice of the heavens as the common language that teaches all nations and rejects the allegory; Gill reads the line of the apostles."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Poole, JFB and Wesley work from the Hebrew and the ancient versions, with Ellicott reading the voice as mute but for the heart."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon speaks of the language of signs and the voices of the stars."
    }
   ],
   "debates": [
    {
-    "q": "Is the voice of the heavens heard or not?",
+    "question": "How is the voice of the heavens heard?",
     "sides": [
      {
-      "view": "Heard and understood by every nation &mdash; the heavens are a universal teacher",
-      "who": [
-       "John Wesley",
-       "John Gill"
+      "position": "In every language, a common speech to all nations",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "JFB"
       ]
      },
      {
-      "view": "Not heard at all &mdash; the sky&rsquo;s communication is eloquent but mute",
-      "who": [
-       "Charles Ellicott",
-       "Adam Clarke"
+      "position": "Silently, for the heart and not the ear",
+      "holders": [
+       "Ellicott",
+       "Spurgeon"
       ]
      }
     ]
    },
    {
-    "q": "What is the line that goes out?",
+    "question": "Are the heavens an allegory of the apostles?",
     "sides": [
      {
-      "view": "Not a cord &mdash; the verse wants sound, which the versions supply",
-      "who": [
-       "Charles Ellicott",
-       "Adam Clarke"
+      "position": "No: Paul applies the verse to the Gentiles' knowledge of God",
+      "holders": [
+       "Calvin",
+       "Ellicott"
       ]
      },
      {
-      "view": "The apostles&rsquo; line, each with the measure of his own course",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Lines in the sense of writing, since the heavens teach the eye and not the ear",
-      "who": [
-       "John Wesley"
+      "position": "Yes: the line is that of the apostles and Evangelists",
+      "holders": [
+       "Augustine",
+       "Gill"
       ]
      }
     ]
@@ -221,23 +189,22 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Holds that the allegory making the heavens the Church and the sun the Gospel loses the force and beauty of Paul&rsquo;s own use of the verse"
+    "voice": "John Gill",
+    "note": "Takes the line as that of the apostles, each with his measure."
    }
   ],
   "themes": [
-   "revelation",
-   "silence",
-   "translation",
-   "apostles",
-   "sun",
-   "textual crux"
+   "no speech nor language",
+   "their line",
+   "Romans 10:18",
+   "the allegorical reading",
+   "a common language"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -254,77 +221,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "5": {
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "5-6",
   "pericope_label": "Which is as a bridegroom coming out of his chamber, and rejoiceth as a strong man to run a race",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the sun's tabernacle, the bridegroom and the giant of Christ's incarnation and eternal generation."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin takes the sun as God's majesty in nature; Gill reads Christ and the gospel."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Clarke and JFB read the sunrise and circuit of the sun as poetry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the sun's gift of light and heat to all the earth."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley reads the bridegroom as the sun adorned with light."
    }
   ],
   "debates": [
    {
-    "q": "What does the bridegroom image convey?",
+    "question": "What is the sun in verses 4-6?",
     "sides": [
      {
-      "view": "The suddenness of an Eastern sunrise, unlike the slow dawns of Western poetry",
-      "who": [
-       "Charles Ellicott"
+      "position": "The natural sun, as God's witness",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Barnes",
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Spurgeon"
       ]
      },
      {
-      "view": "The splendour of his ornaments and the power of his light and heat",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Is the sun&rsquo;s course as the psalm describes it?",
-    "sides": [
-     {
-      "view": "Only in appearance &mdash; both motions are the earth&rsquo;s, on its axis and in its orbit",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The sun goes forth from the east and returns, and every part of earth feels it",
-      "who": [
-       "John Wesley",
-       "John Gill"
+      "position": "Christ, in his incarnation and gospel",
+      "holders": [
+       "Augustine",
+       "Gill"
       ]
      }
     ]
@@ -332,23 +298,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Breaks off to correct the psalm&rsquo;s cosmology, giving the sidereal day to the second and attributing both apparent solar motions to the earth"
+    "voice": "Augustine of Hippo",
+    "note": "Finds the incarnation, the eternal generation and the Word made flesh in the sun's course."
    }
   ],
   "themes": [
-   "sunrise",
-   "bridegroom",
-   "circuit",
-   "astronomy",
-   "poetry",
-   "light"
+   "a tabernacle for the sun",
+   "the bridegroom",
+   "the strong man's race",
+   "nothing hid from his heat"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -365,94 +329,73 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "7": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
   "range": "7-8",
   "pericope_label": "The law of the LORD is perfect, converting the soul",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the law of the Lord as Christ himself, who fulfils it and converts souls to imitate him."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin says the heavens render men inexcusable and only the word teaches the fear of God; Gill takes the law as the whole doctrine of the Lord."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, Clarke and JFB read the words for the law and the change of divine name."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Spurgeon: revelation in Scripture is greater than that in works, and the whole Bible is perfect."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley reads the law as the doctrine delivered to the church by Moses and the prophets."
    }
   ],
   "debates": [
    {
-    "q": "What law is called perfect?",
+    "question": "What is the law of the Lord that is perfect?",
     "sides": [
      {
-      "view": "The whole doctrine of God, especially the Gospel, not the law of Moses",
-      "who": [
-       "John Gill",
-       "C.H. Spurgeon",
-       "John Wesley"
+      "position": "The whole doctrine of God, the whole of Scripture",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Clarke",
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "view": "The Jewish code &mdash; the word here bears its narrower sense",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Either of two books of revelation, or the fathers&rsquo; three laws of nature, Moses and grace",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "In what sense are the statutes right?",
-    "sides": [
-     {
-      "view": "Straight &mdash; the plainness of the road of duty is itself a cause of gladness",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Upright as against crookedness of mind and conduct, and right in their effect",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "Christ himself, who fulfils the law",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -460,25 +403,20 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Argues from David calling his fragment of Scripture perfect that the whole must be more so, and calls adding to the gospel a crime, altering it treason, and taking from it felony"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the law of the Lord as Christ."
    }
   ],
   "themes": [
-   "the law",
-   "revelation",
-   "perfection",
-   "conversion",
-   "structure",
-   "duty"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the law of the Lord is perfect",
+   "converting the soul",
+   "two books of revelation",
+   "the testimony that is sure"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -496,91 +434,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "9": {
   "voices": [
-   "Matthew Henry",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "C.I. Scofield"
   ],
   "range": "9-11",
   "pericope_label": "The fear of the LORD is clean, enduring for ever",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
+    "summary": "Augustine distinguishes the distressing fear under the law from the chaste fear of the Church for her Spouse, which endures for ever."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill read the fear of the Lord as the doctrine of true worship against men's inventions; Gill points to Christ's blood."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, Clarke and Scofield work from the Hebrew words and the sense of reverential trust."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the law as the whole word that warns, cleanses and rewards."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley reads the fear as the law and word of God, sincere and unadulterated."
    }
   ],
   "debates": [
    {
-    "q": "What is the fear of the Lord here?",
+    "question": "What is the fear of the Lord that is clean?",
     "sides": [
      {
-      "view": "The word of God itself, which teaches and causes holy fear",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "The law and word of God, by metonymy",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill",
+       "Calvin"
       ]
      },
      {
-      "view": "The reverence we owe to God, standing for the whole of divine worship",
-      "who": [
-       "Adam Clarke"
+      "position": "Inward piety, reverential trust, or religion itself",
+      "holders": [
+       "Spurgeon",
+       "Scofield",
+       "Ellicott"
       ]
      },
      {
-      "view": "Not a quality of the individual at all, but religion, the service the Law demands",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does warned mean?",
-    "sides": [
-     {
-      "view": "Illuminated or instructed, from a root meaning clear and pellucid",
-      "who": [
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Warned in the strict sense, the wicked and the righteous alike",
-      "who": [
-       "Matthew Henry"
+      "position": "A chaste fear, the Church's love of her Spouse",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -588,22 +516,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Breaks off to reproach the reader, saying that though the verse is strictly true most men prefer gold to God and his judgments"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the clean fear as the Church's chaste fear, which perfect love does not cast out."
    }
   ],
   "themes": [
-   "the fear of the Lord",
-   "judgments",
-   "gold",
-   "honey",
-   "warning",
-   "reward"
+   "the fear of the Lord is clean",
+   "more to be desired than gold",
+   "sweeter than honey",
+   "warned by them",
+   "great reward in keeping"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -621,91 +548,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "12": {
   "voices": [
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "C.I. Scofield"
   ],
   "range": "12-14",
   "pericope_label": "Who can understand his errors? cleanse thou me from secret faults",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine prays for preservation from others' faults and attributes conversion to God as Helper and Redeemer."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill: no one can number his sins, there is no reward of debt, and refuge is the mercy of God."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, Clarke, JFB and Scofield work from the Hebrew words for errors, presumptuous and redeemer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon: the law shows the multitude of sins and the need of restraining grace."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley reads cleansing as justification and sanctification."
    }
   ],
   "debates": [
    {
-    "q": "Are the presumptuous sins sins or men?",
+    "question": "Are the presumptuous sins of verse 13 sins or men?",
     "sides": [
      {
-      "view": "Men &mdash; the word always elsewhere means the arrogant, so the prayer is against their company",
-      "who": [
-       "Charles Ellicott"
+      "position": "Wilful sins committed against knowledge",
+      "holders": [
+       "Calvin",
+       "Spurgeon",
+       "Clarke",
+       "Gill",
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "view": "Sins, committed wilfully against knowledge and conscience",
-      "who": [
-       "John Gill",
-       "John Wesley",
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does cleanse thou me ask for?",
-    "sides": [
-     {
-      "view": "Acquittal &mdash; clear me, pronounce me innocent, not cleanse",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Justification and sanctification together",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Cleansing from a whole catalogue of forgotten, inward and ignorant sins",
-      "who": [
-       "Adam Clarke"
+      "position": "Proud, arrogant men, so that the prayer is for separation from them",
+      "holders": [
+       "Ellicott",
+       "Augustine",
+       "Clarke (Horsley)"
       ]
      }
     ]
@@ -713,25 +626,21 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Sets the verse against the Lateran decree requiring annual confession of all sins to a priest as the only hope of pardon"
+    "voice": "Charles Ellicott",
+    "note": "Renders the prayer 'pronounce me innocent' rather than 'cleanse'."
    }
   ],
   "themes": [
-   "self-knowledge",
-   "secret sin",
-   "presumption",
-   "acquittal",
-   "prayer",
-   "redemption"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "who can understand his errors",
+   "secret faults",
+   "presumptuous sins",
+   "meditation of the heart",
+   "my strength and my redeemer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -749,8 +658,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }

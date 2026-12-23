@@ -1,66 +1,94 @@
 {
  "1": {
-  "range": "1-6",
-  "pericope_label": "The king shall joy in thy strength: thanks for a prayer answered, a crown of gold and length of days",
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
+  "range": "1-6",
+  "pericope_label": "The king shall joy in thy strength: thanks for a prayer answered, a crown of gold and length of days",
   "schools": [
    {
-    "prevalence": "several",
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says the psalm is of Christ throughout: his desire, his resurrection and his glory."
+   },
+   {
     "school": "reformed",
-    "summary": "Gill reads every clause of the King Messiah, the strength communicated to his human nature and the blessings put into his hands before he was manifest in the flesh; Calvin keeps the thanksgiving David’s while holding the Spirit’s design was to direct the faithful to Christ, the end and perfection of this kingdom."
+    "prevalence": "several",
+    "summary": "Calvin says the psalm cannot be limited to David and comprehends the Eternal King; Gill reads the Messiah and cites Jewish interpreters."
    },
    {
-    "prevalence": "several",
-    "school": "puritan-evangelical",
-    "summary": "Henry has the people congratulate their king and turn his answered prayer into their own praise, no prayer being accepted but what is the heart’s desire; Spurgeon begins from Jesus as a royal personage, King over minds and hearts, proclaimed so even on the cross."
-   },
-   {
-    "prevalence": "several",
-    "school": "wesleyan-arminian",
-    "summary": "Clarke prefers David’s Ammonite victory as the occasion, takes the preventing back to its Latin sense of going before, and reads the fourth verse of the Messiah of whom David was the type; Wesley glosses the blessings as more and sooner than expected and the countenance as a smile of grace."
-   },
-   {
-    "prevalence": "several",
     "school": "grammatical-historical",
-    "summary": "Ellicott renders the opening as a present, traces the unique word for request to a root meaning to be poor, and refuses to let an allusion to the eternal kingdom be forced on the text; Delitzsch reports the Targum and Talmud for the king Messiah and Rashi’s wish to abandon that reading, and settles for David whose cause is figuratively that of Christ."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott, Clarke and JFB read a thanksgiving for the king's victory, answering Psalm 20."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon read David's triumph as a shadow of Christ's."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads length of days as fulfilled more eminently in Christ."
    }
   ],
   "debates": [
-   "Whom is the psalm about? Clarke canvasses the occasions and prefers David’s victory over the Ammonites to the guesses of Sennacherib or Hezekiah; Delitzsch reports the Targum and the Talmud for the king Messiah and Rashi’s remark that the Messianic reading ought to be given up for the Christians’ sake, then settles for David as figuratively Christ; Calvin and Henry keep David in front with an eye to Christ; Spurgeon and Gill read it of Christ throughout; Ellicott refuses the move entirely, holding that an allusion to the eternal kingdom is not to be forced on the passage and that for ever and ever is merely a term for indefinite length.",
-   "What is the crown of the third verse? Clarke and Delitzsch both make it the Ammonite diadem of Rabbah, Delitzsch adding that the verse cannot mean a first coronation but the increase of a kingship’s honour; Ellicott lists Rabbah, a coronation and Ewald’s birthday celebration and settles for a symbol of victory, maidens being accustomed to meet a monarch returning in triumph with a garland.",
-   "Was the request made in sickness or after a victory? Ellicott finds the evidence pulling both ways, the prayer for length of life suggesting sickness while the psalm’s tone suggests victory, and leaves it open; Clarke reports the sickness reading as the ground on which some refer the whole psalm to Hezekiah, and declines it."
+   {
+    "question": "Of whom is the psalm spoken?",
+    "sides": [
+     {
+      "position": "David, the king, after victory",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "David as a shadow of Christ, or Christ himself",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Spurgeon",
+       "Gill",
+       "Augustine",
+       "Wesley",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone illustrates the older English sense of prevent from a royal speech before Agincourt, beside the collect that asks God to prevent us in all our doings.",
-   "Delitzsch alone records that Rashi thought the Messianic interpretation of this psalm ought rather to be given up for the sake of the Christians.",
-   "Calvin alone makes the point that David could have thanked God privately but meant to testify that his blessings redounded to the public good of all the faithful.",
-   "Delitzsch alone compares the sixth verse with the word to Abram, a blessing both possessed and passed on."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reports that some interpreters take verse 4 of Hezekiah's sickness."
+   }
   ],
   "themes": [
-   "a psalm paired with the one before it",
-   "whether the king is David or the Messiah",
-   "a word for request found nowhere else",
-   "blessings that arrive before they are asked",
-   "a crown taken from a conquered city",
-   "length of days as an indefinite term"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the king rejoices in thy strength",
+   "the heart's desire",
+   "he asked life",
+   "most blessed for ever",
+   "blessings of goodness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -78,66 +106,97 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.05
    }
   }
  },
  "7": {
-  "range": "7-11",
-  "pericope_label": "For the king trusteth in the Lord: a throne unmoved, and enemies found out and consumed",
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
+  "range": "7-11",
+  "pericope_label": "For the king trusteth in the Lord: a throne unmoved, and enemies found out and consumed",
   "schools": [
    {
+    "school": "latin-fathers",
     "prevalence": "single",
+    "summary": "Augustine reads the king as Christ, whose obedience to the Cross did not disturb his humility."
+   },
+   {
     "school": "reformed",
-    "summary": "Gill names the Targum’s King Messiah as the one who trusts, unrolls a long roll of who the enemies are from the Jews and Gentiles to the followers of the man of sin and the devil, and grounds the finding on omniscience and the holding on omnipotence."
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the king's trust and the enemies of Christ; Calvin names the despisers of God's only begotten Son."
    },
    {
-    "prevalence": "several",
-    "school": "puritan-evangelical",
-    "summary": "Henry makes the seventh verse the ground of the people’s courage as the first was the ground of their thanks, and hears the enemies’ designs aimed higher than the throne, since those who would unking David would in effect un-God Jehovah; Spurgeon takes the trusting king for a master in the use of the weapons and calls a holy confidence in Jehovah the true mother of victories."
-   },
-   {
-    "prevalence": "several",
-    "school": "wesleyan-arminian",
-    "summary": "Clarke disclaims skill and valour for faith in a conquering arm, has an uncontrollable power reach the enemies wherever hidden, and makes one class of sinners the means of consuming another; Wesley says only that they go like wood cast in, and takes the fruit for children."
-   },
-   {
-    "prevalence": "several",
     "school": "grammatical-historical",
-    "summary": "Ellicott marks the turn from addressing Jehovah to addressing the king, calls the oven figure most obscure and mends it by a very slight change, and traces the withering face back to Jehovah in the next clause; Delitzsch marks the same structural turn and grounds the oven in the fate of Rabbath Ammon."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott, Clarke and JFB read the address to the king and the overthrow of his enemies."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon: the king's faith is the mediate cause, God's mercy the efficient, and the enemies burn in their own anger."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley glosses the fruit as children and the evil as done against God by consequence."
    }
   ],
   "debates": [
-   "Where does the psalm turn? Ellicott notes that it has until now addressed Jehovah and here turns in prophetic strain to the king; Delitzsch marks the same place as the opening of the second half and insists the change carries confident expectation rather than wish.",
-   "What is the fiery oven? Ellicott calls the figure most obscure as it stands and gets the sense by a very slight change to thou shalt put them into a fiery oven, taking the image from a smelter’s furnace rather than from Sodom; Gill reports both the brick-kiln and the Sodom guesses and prefers the same change; Delitzsch grounds it in history, the arrival of David having decided the fall of Rabbath Ammon, whose people were cast into brick-kilns.",
-   "Whose face withers the wicked? Ellicott takes the time of thine anger literally as of thy face, observes that a power usually ascribed to the face of God is here given to his representative, and has the poet refer it back to Jehovah in the next clause; Delitzsch reads the face the same way, as the personal appearing of the king."
+   {
+    "question": "Who are the enemies of verses 8-11?",
+    "sides": [
+     {
+      "position": "The king's enemies in war, destroyed with their posterity",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "Wesley",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The despisers of God who rise against Christ, his only begotten Son",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Spurgeon",
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Spurgeon alone remarks that the psalm of triumph was composed long before the conflict, faith overleaping time to chant her triumph while still singing her battle song.",
-   "Gill alone names the enemies individually, from the Jews who would not have him reign to the Roman emperors, the followers of the man of sin, and professors who oppose him in practice.",
-   "Henry alone presses the designs back to their object, that those who aimed to unking David aimed in effect to un-God Jehovah."
+   {
+    "voice": "Matthew Poole",
+    "note": "Reads 'shall not be moved' of removal from his kingdom as Saul was."
+   }
   ],
   "themes": [
-   "a verse that turns from God to the king",
-   "confidence as the mother of victories",
-   "enemies found out wherever hidden",
-   "an oven mended by one letter",
-   "a face that withers with a glance",
-   "evil intended and no power to perform it"
+   "the king trusteth in the Lord",
+   "the mercy of the Most High",
+   "a fiery oven",
+   "their fruit destroyed",
+   "they intended evil"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -156,62 +215,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.06
    }
   }
  },
  "12": {
-  "range": "12-13",
-  "pericope_label": "Therefore shalt thou make them turn their back: the arrows aimed, and a closing call to be exalted",
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "C.H. Spurgeon"
   ],
+  "range": "12-13",
+  "pericope_label": "Therefore shalt thou make them turn their back: the arrows aimed, and a closing call to be exalted",
   "schools": [
    {
+    "school": "latin-fathers",
     "prevalence": "single",
+    "summary": "Augustine hears the Lord exalted in the strength once thought weakness, and sung in heart and deed."
+   },
+   {
     "school": "reformed",
-    "summary": "Gill offers three senses of the turned back, flight to hiding places from the wrath of God and of the Lamb, God turning his own back and disregarding their cry, or the Targum’s separation of them to one side; and he finds the closing exertion of strength fulfilled at the fall of Jerusalem, again at the fall of Babylon, and finally at the day of judgment."
+    "prevalence": "several",
+    "summary": "Calvin reads the close as fulfilled fully only in Christ; Gill reads the Messiah exalted."
    },
    {
-    "prevalence": "several",
-    "school": "wesleyan-arminian",
-    "summary": "Clarke reads the turning as panic, since God can strike the most numerous army in its moment of victory, turns the closing imperative round because creatures cannot exalt their maker, and asks which attribute is to be praised, answering that each man celebrates the perfection most shown in his own deliverance; Wesley says only that it is by his own power, or the manifestation of it."
-   },
-   {
-    "prevalence": "several",
     "school": "grammatical-historical",
-    "summary": "Ellicott gives the Hebrew of the twelfth verse literally as thou shalt put them shoulder and prefers the English version to the alternative rendering, and notes that the last verse turns back to address Jehovah; Delitzsch calls making them into a back a more choice expression than the usual idiom, and hears the whole psalm close by soaring aloft and losing itself in a distich."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, Clarke and JFB weigh the Hebrew word for shoulder and the closing cry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the flight of God's foes and the call to exalt his own strength."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads God exalted by the manifestation of his own power."
    }
   ],
   "debates": [
-   "What does it mean to make them turn their back? Ellicott gives the Hebrew literally as thou shalt put them shoulder, quoting the Vulgate, and prefers the English version to the rendering shalt strike them back; Delitzsch calls making them into such as turn the back to you a more choice expression than the usual idiom; Gill offers flight, or God turning his own back on them, or the Targum’s reading that they are set together on one side and separated from the people of God; Clarke reads a panic that makes them turn as though a volley of arrows had been discharged in their faces.",
-   "What is asked by be thou exalted? Delitzsch makes it a cry for victory in battle on the king’s behalf, God manifesting himself in his supernal and judicial sovereignty, with a joyous gratitude promised in advance; Clarke turns it round, exalt thyself, for thy creatures cannot exalt thee; Gill reads it as an exertion of strength fulfilled at three successive judgments; Wesley reduces it to the manifestation of his own power."
+   {
+    "question": "What does 'make them turn their back' mean?",
+    "sides": [
+     {
+      "position": "They are set as a shoulder or butt for God's arrows",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "They flee, or God turns his back on them",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone distributes the duty of praise by attribute, so that one who is taught celebrates wisdom, one who is strengthened magnifies power, and one who is saved makes mercy the burden of his song.",
-   "Clarke alone quotes the old Anglo-Scottish Psalter, that we shall make known his words in good will and good work, for he sings well that works well.",
-   "Delitzsch alone describes the form of the whole psalm, twice three tetrastichs closing in a distich.",
-   "Clarke alone observes that God can give victory to his people over the most formidable enemies though they strike not one blow in their own defence."
+   {
+    "voice": "John Gill",
+    "note": "Takes 'turn their back' also as God turning his back on those who cry in their misery."
+   }
   ],
   "themes": [
-   "a shoulder turned instead of a back",
-   "arrows set on the string",
-   "a song that closes in a distich",
-   "a creature that cannot exalt its maker",
-   "praise matched to the attribute shown",
-   "good will and good work"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "turn their back",
+   "arrows upon thy strings",
+   "be thou exalted",
+   "we will sing and praise thy power"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -230,7 +320,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.22
    }
   }
  }

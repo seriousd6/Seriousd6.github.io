@@ -8,6 +8,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-22 (Step 8 synthesis refresh: Psalms 18–25 and 36–44 live (batches 89 and 91, 77 passages); Psalms 1–44 complete.
+> N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Psalms 26–35 live (batch 90, 39 passages). N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Psalms 9–17 live (batch 88, 37 passages). N - theology's changes are in.)
 > 2026-12-22 (Step 8 synthesis refresh: Genesis 45–50 and Psalms 1–8 live (batches 86–87, 85 passages); Genesis is complete.
