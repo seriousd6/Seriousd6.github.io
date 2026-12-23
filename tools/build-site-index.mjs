@@ -87,6 +87,9 @@ const SKIP_PAGE = /^\/(biblepedia|library|ol|translation|dictionary|offline|404|
 for (const file of walk(DIST)) {
   const u = '/' + path.relative(DIST, path.dirname(file)).split(path.sep).join('/') + (path.dirname(file) === DIST ? '' : '/');
   if (SKIP_PAGE.test(u) && u !== '/library/' && u !== '/biblepedia/' && !/^\/biblepedia\/q\//.test(u)) continue;
+  // A guide's every-session booklet (/study-guides/<slug>/all/) holds the whole guide, so it matched nearly any question
+  // ("take up and read augustine" found Hosea, 2026-12-23); its sessions and its front page are found on their own.
+  if (/^\/study-guides\/[^/]+\/all\/$/.test(u)) continue;
   const html = fs.readFileSync(file, 'utf8');
   if (/<meta http-equiv="refresh"/i.test(html) || /name="robots" content="noindex"/i.test(html)) continue;
   const p = pageParts(html), name = p.h1 || p.title;
