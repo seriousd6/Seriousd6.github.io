@@ -2,13 +2,17 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "Blessed is he whose transgression is forgiven: the title of the psalm and the four words for sin",
@@ -16,48 +20,69 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine grounds the deliverance in grace rather than the merits of works, and reads the absence of guile as the absence of boasted righteousness in a mouth whose conscience is full of sins."
+    "summary": "Augustine reads salvation by grace, not by merits of works, with no boasting of righteousness."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin takes the title from the whole scope of the psalm and makes the blessedness destroy the righteousness of works, refusing any half pardon; Gill reads forgiveness as a burden lifted off and carried away after the sin has been transferred to Christ the surety."
+    "summary": "Calvin, Gill and Keil and Delitzsch read the blessing as imputation, Paul's use, with Calvin against merits and satisfactions."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry prefers the reading that makes the title mean instruction and distinguishes no guile from no guilt; Spurgeon hears the psalm open with beatitudes and notes that the blessing falls on a forgiven lawbreaker, not a lawkeeper."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke anatomises the four Hebrew words for evil and the three acts that remove them, and reports the headings the ancient versions gave the psalm; Wesley reduces the absence of guile to free confession and a whole-hearted turning."
+    "summary": "Poole, Henry and Spurgeon stress pardon and non-imputation as the cause of blessedness, with Spurgeon's absolvo te."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch explain the three words for sin and for pardon."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch pair the psalm with the one before it and place it as the second of the seven penitential psalms, composed after a year of condemnation following the adultery."
+    "summary": "Wesley reads pardon and acceptance in Christ."
    }
   ],
   "debates": [
-   "What does the title Maschil mark? Henry allows it may be only a tune name but prefers the sense of instruction, Calvin denies that it is drawn from the promise to instruct later in the psalm and takes it from the whole scope, and Clarke calls it instructive by way of eminence and dates the psalm after the transgression with Bath-sheba.",
-   "What is it for a spirit to be without guile? Augustine takes it as having no boastings of righteousness in the mouth while the conscience is full of sins, Henry insists the text says no guile rather than no guilt and means sincerity rather than innocence, and Wesley makes it free confession and a turning from sin with the whole heart."
+   {
+    "question": "How is 'imputeth not iniquity' to be understood?",
+    "sides": [
+     {
+      "position": "As the non-reckoning of sin, with righteousness reckoned to the believer, as Paul uses it",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Poole",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "As God's taking away sin by grace, not by merits of works",
+      "holders": [
+       "Augustine",
+       "Barnes",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports the headings the ancient versions gave the psalm: the Syriac makes it a psalm concerning the sin of Adam and a prophecy concerning Christ, the Arabic a prophecy of the redemption.",
-   "Calvin turns the verse into a polemic against the distinction between remitting the punishment and remitting the fault, which he calls only half a pardon."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reports the Syriac title, concerning the sin of Adam."
+   }
   ],
   "themes": [
-   "blessedness grounded in forgiveness rather than merit",
-   "the four words for sin and the three acts that remove it",
-   "sin lifted off and carried away",
-   "sincerity rather than innocence in the pardoned",
-   "pardon needed to the last step of life"
+   "blessed is he whose transgression is forgiven",
+   "imputation",
+   "no guile",
+   "three words for sin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -75,63 +100,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "3": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "3-5",
   "pericope_label": "When I kept silence: the torment of the unconfessed sin and the confession that ended it",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Spurgeon renders the torment at full strength, comparing the inquest of conscience to the rack and the inquisition; Henry insists that repentance and confession do not merit pardon though they are needful to the enjoyment of it."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads silence as withholding confession unto salvation and the confession as against oneself, forgiven at its inward word."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the silence as senseless unconcern, takes the heavy hand as an unremitting affliction and perhaps a literal fever, and notes that the confession uses the same three words for sin as the doctrine of pardon above."
+    "prevalence": "several",
+    "summary": "Calvin and Gill hold the confession is made to God, against confession to priests, with Gill rooting forgiveness in Christ's blood."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Clarke describes the horror before confession and then the sequence of things felt that ended in forgiveness; Wesley reads the failing spirit and decayed body as the effect of withheld confession."
+    "summary": "Poole and Spurgeon describe the inquest of conscience and the absolution that follows resolve."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch treat the drought image, the tenses and the prompt forgiveness."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Ellicott traces the ancient readings of the word for moisture to a misread letter, takes the drought figuratively of soul-fever rather than of a real fever, and rearranges the confession verse so that the words I said stand at its head."
+    "summary": "Wesley glosses silence as want of full and open confession."
    }
   ],
   "debates": [
-   "Is the drought of summer a real sickness or a figure? Gill thinks the heavy hand may design some violent distemper, perhaps a fever, and Ellicott answers that although some understand it literally it is better taken figuratively of the soul-fever which the whole passage describes.",
-   "Does the confession verse stand as it is? Ellicott alone will not read it as it stands, arguing from the future verbs that the words I said have changed their place and belong at the beginning, while Gill, Clarke, Henry and Wesley all expound the received order."
+   {
+    "question": "To whom is sin to be confessed?",
+    "sides": [
+     {
+      "position": "To God alone, not to a priest or minister",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "To God, with the church or a minister also where Scripture allows (set out at James 5:16)",
+      "holders": [
+       "Keil and Delitzsch (absolution with confession)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott assembles a chain of ancient readings for the word rendered moisture, fresh oil, an oily cake, the breast of oil, the thorn fixed in and spoiling in summer desolation, and traces them all to one misread letter taken for a preposition.",
-   "Spurgeon measures the pangs of conviction against the rack, the wheel and the flaming fagot, and says the Spanish inquisition with all its tortures was nothing to the inquest conscience holds within the heart."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Would place 'I said' at the head of the confession verse."
+   }
   ],
   "themes": [
-   "the torment of unconfessed sin",
-   "the heavy hand felt day and night",
-   "soul-fever rather than bodily fever",
-   "confession as wide as the pardon",
-   "pardon following immediately upon confession"
+   "silence and roaring",
+   "thy hand was heavy",
+   "I will confess",
+   "forgiveness at once"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -149,64 +203,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "6-7",
   "pericope_label": "For this shall every one that is godly pray: the time of finding, the floods, and the hiding place",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Spurgeon makes the time of finding a term that expires once sentence has gone forth, and notes how one answered prayer quickens others; Henry grounds continued safety in God keeping his people from trouble by keeping them from sin, and will not let the songs of deliverance stay private."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the flood as the sudden end, when no place of confession remains."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill holds that all trespasses were forgiven at once by one eternal act for the sake of Christ, so the prayer must be for the manifestation of pardon to the conscience, and he limits the promise to preservation from being swallowed up by trouble rather than from having it."
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the time of finding as the season of grace and warn against delay."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Clarke locates the time of finding in the softened heart and alarmed conscience, and reads the hiding place as the city of refuge with the avenger of blood shut out; Wesley keeps both to the plain sense of a season of offered grace and a calamity that does not overwhelm."
+    "summary": "Poole, Henry and Spurgeon read David's example as encouragement and the refuge as the gospel of substitution."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott treats the phrase time of finding as an ellipsis better filled by a general word than by forgiveness, citing the ancient versions, and leaves the floods open between judgment and trial; Keil and Delitzsch turn the verse into a summons to every godly man who longs for mercy."
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch treat 'a time of finding' and the great waters."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes the prayer as encouraged by David's example."
    }
   ],
   "debates": [
-   "When is the time in which God may be found? Clarke makes it the moment the heart is softened and the conscience alarmed, since God is ever ready and men are not; Spurgeon makes it a term that closes when sentence is pronounced; Wesley keeps it to the season of offered grace; and Ellicott declines to supply forgiveness at all, preferring a general word and citing the versions that render it the appointed time and opportune.",
-   "What do the godly ask for when they pray for pardon? Gill answers that no new act of pardon can arise in the mind of God or pass in the court of heaven, all trespasses having been forgiven at once for the sake of Christ, so that the prayer is for the manifestation of pardon to the conscience; Clarke, Wesley and Spurgeon treat the petition as a request for the thing itself in a time of finding."
+   {
+    "question": "What is the 'time when thou mayest be found'?",
+    "sides": [
+     {
+      "position": "The season of grace, before it is too late",
+      "holders": [
+       "Poole",
+       "Spurgeon",
+       "Gill",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Any time they come in repentance",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "An elliptical phrase, the missing word forgiveness or goal",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke identifies the hiding place with the city of refuge, so that the avenger of blood cannot overtake the man inside an impregnable wall.",
-   "Spurgeon accounts for the spread of prayer by a prospector image, that where one man finds a golden nugget others feel inclined to dig, and reckons that thousands have sought God with courage because of this one case."
+   {
+    "voice": "Matthew Poole",
+    "note": "Compares the refuge to the ark God provided for Noah."
+   }
   ],
   "themes": [
-   "the time when God may be found",
-   "pardon prayed for and pardon manifested",
-   "floods that do not come nigh",
-   "the hiding place and the city of refuge",
-   "songs of deliverance shared in the congregation"
+   "every one that is godly",
+   "a time of finding",
+   "the great waters",
+   "hiding place",
+   "songs of deliverance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -224,64 +314,102 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "8": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "8-9",
   "pericope_label": "I will instruct thee: the promise of guidance and the warning against the horse and the mule",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Spurgeon takes the Lord as speaker and turns the guiding eye into a household discipline of whispers rather than thunderbolts, adding that pardon is given for education in holiness; Henry adds that God teaches by his word and guides by secret intimations of his will."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the horse and mule as those God must bring to his rule by scourges."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports the common view that the Lord is the speaker and lists the means of his instruction, and reads the horse and mule as three degrees of fault, unteachable, untractable, and hostile to those who teach."
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the teaching as God's guidance by word, ministers and Spirit, and the exhortation to learn with quietness."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Clarke takes the words as probably the Lord addressed to David and makes the guidance mutual, warning against forcing God to govern by affliction; Wesley has David bring God in as answering his prayers, and recalls the look given to Peter."
+    "summary": "Poole, Henry and Spurgeon read the instruction as God's answer or David's, and the Master's eye."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch deny that God is the speaker and make the poet himself take up the teacher role; Ellicott prefers to hear words of deliverance sounding in the psalmist ears, and reports that the text of the following verse has suffered and its exact meaning is lost."
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch discuss who speaks and the difficult Hebrew of bit and bridle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes God as speaker and recalls Christ's look at Peter."
    }
   ],
   "debates": [
-   "Who speaks the promise of instruction? Spurgeon, Clarke, Wesley and Gill all take it as the Lord answering the prayer, while Keil and Delitzsch object that the addressee would then be a poet who already possesses the knowledge, and make him the teacher instead; Ellicott, with Ewald, Hitzig and Reuss, hears words of deliverance rather than a speaker at all.",
-   "Can the clause about the mouth held with bit and bridle be construed? Gill, Clarke and Wesley read it plainly as compulsion, and Wesley adds that all the ancient translators do the same, while Ellicott holds that the text has evidently suffered, the word rendered mouth meaning ornament elsewhere, and reports the Septuagint and Vulgate reading of jaws."
+   {
+    "question": "Who speaks in verse 8?",
+    "sides": [
+     {
+      "position": "God, answering the prayer",
+      "holders": [
+       "Spurgeon",
+       "Wesley",
+       "Clarke",
+       "Ellicott",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "David, teaching sinners",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Either, as a promise of guidance",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Spurgeon reckons those thrice happy who never sat at the feet of Gamaliel and know nothing of Aristotle or the ethics of the schools, yet have learned to follow the Lamb.",
-   "Wesley finds the promise to guide with the eye already fulfilled once in the look the Lord turned upon Peter."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes the difficulty in the Hebrew of the bit and bridle line."
+   }
   ],
   "themes": [
-   "who speaks the promise of instruction",
-   "guidance by a look rather than a blow",
-   "pardon given for training in holiness",
-   "the horse and the mule as unreason",
-   "a text whose exact meaning is lost"
+   "I will instruct thee",
+   "guide with mine eye",
+   "the horse and the mule",
+   "bit and bridle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -299,62 +427,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "10": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "10-11",
   "pericope_label": "Many sorrows shall be to the wicked: the two portions and the closing call to gladness",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Spurgeon keeps the horse and mule in view for the wicked, contrasts a hive of wasps with a swarm of bees, and makes joy an act of obedience rather than a privilege."
+    "summary": "Augustine reads the sinner as scourged who would be his own ruler, and the righteous as glorying in the Lord."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill divides the sorrows into bodily ruin and awakened conscience, concedes the prosperity of the wicked while denying them peace in it, and follows the Targum in reading the gladness as gladness in Christ the essential Word."
+    "prevalence": "several",
+    "summary": "Calvin and Gill read mercy alone as remedy and the righteous as those righteous in the Lord."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Clarke binds sin to misery as firmly as holiness to happiness, roots happiness in holiness maintained by union with God, and suggests the last verse belongs to the next psalm; Wesley takes the sorrows as an argument enforcing the preceding admonition."
+    "summary": "Poole, Henry and Spurgeon read the sorrows of the wicked and the mercy about the believer, ending in joy."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB and Keil and Delitzsch compare the two portions and the closing call to joy."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch read the last verse as the deliberate close of the psalm, a short ending answering the short introduction after the doctrine has been unfolded in three unequal groups."
+    "summary": "Clarke says God has joined sin and misery, holiness and happiness."
    }
   ],
   "debates": [
-   "Does the closing verse belong to this psalm at all? Clarke suggests it probably belongs to the psalm following and was originally its first verse, while Keil and Delitzsch make it the designed close, matching in brevity the introduction and rounding off three unequal groups of verses.",
-   "In what does the commanded gladness consist? Gill takes it, with the Targum, as gladness in the Word of the Lord and so in Christ and his imputed righteousness; Clarke roots it in a holiness kept up by continual union with God; Spurgeon makes it a matter of obedience, so that murmuring is rebellion."
+   {
+    "question": "Who are the 'righteous' who rejoice?",
+    "sides": [
+     {
+      "position": "Those righteous in the Lord, not by their own works",
+      "holders": [
+       "Gill",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "The upright in heart, not the outwardly righteous",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Spurgeon contrasts the two portions as a hive of wasps around the wicked and a swarm of bees storing honey for those who trust.",
-   "Gill takes the Targum reading, gladness in the Word of the Lord, as evidence that the rejoicing is in Christ the essential Word and the righteousness imputed through him."
+   {
+    "voice": "C.H. Spurgeon",
+    "note": "Defends a little sacred excess in worship against excessive propriety."
+   }
   ],
   "themes": [
-   "the sorrows bound to wickedness",
-   "prosperity held with a curse",
-   "mercy surrounding the trusting",
-   "gladness commanded as obedience",
-   "the close of the psalm"
+   "many sorrows for the wicked",
+   "mercy compasseth about",
+   "be glad and rejoice",
+   "the upright in heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -372,8 +529,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }

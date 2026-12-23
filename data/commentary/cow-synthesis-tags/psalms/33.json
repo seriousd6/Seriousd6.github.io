@@ -2,14 +2,17 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Rejoice in the LORD, O ye righteous: for praise is comely for the upright",
@@ -17,93 +20,50 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the ten strings as love of God and neighbour, and the new song as the grace of faith."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin reads the call as to the righteous and takes instruments as the law's childish teaching; Gill holds that praise becomes them."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Henry, Poole and Spurgeon read the call to rejoice in God, with Spurgeon allowing instruments where they help worship."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch treat the missing title, the instruments and the setting."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the instruments were used in tabernacle worship and the new song is daily renewed."
    }
   ],
   "debates": [
    {
-    "q": "Where does this psalm begin?",
+    "question": "Are musical instruments fit for worship?",
     "sides": [
      {
-      "view": "Eight manuscripts join it to the preceding psalm, and its first verse may once have closed that one",
-      "who": [
-       "Adam Clarke"
+      "position": "Part of the law's childish teaching, not fit for assemblies now",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "view": "A separate anonymous congregational song that merely opens as the previous one closes",
-      "who": [
-       "Keil and Delitzsch"
+      "position": "Not expedient but not unlawful; the human voice is best",
+      "holders": [
+       "Spurgeon"
       ]
      },
      {
-      "view": "The authorship cannot be settled &mdash; David, or whoever wrote it",
-      "who": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What are the instruments of the second verse?",
-    "sides": [
-     {
-      "view": "A three-cornered harp, and one ten-stringed psaltery rather than two instruments",
-      "who": [
-       "Charles Ellicott",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Instruments used in the public worship of the tabernacle",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Childish things given to Israel at school to help her learn",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "The ten strings are the commandments, three and seven, and the body is the offering",
-      "who": [
-       "Augustine of Hippo"
+      "position": "Used in public worship, not excluding the voice",
+      "holders": [
+       "JFB",
+       "Wesley"
       ]
      }
     ]
@@ -111,26 +71,20 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Reads the ten-stringed psaltery as the Decalogue, three commandments and seven, played by members made servants to love"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Complains that few singers can adapt sound to sense &mdash; they can make a loud noise, but not suit the style of the music to the words"
+    "voice": "John Calvin",
+    "note": "Takes instruments as shadows of the law like incense and lamps."
    }
   ],
   "themes": [
-   "praise",
-   "musical instruments",
-   "a new song",
-   "the psalm division",
-   "providence",
-   "who may praise"
+   "rejoice in the Lord",
+   "praise is comely",
+   "harp and psaltery",
+   "a new song"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -148,105 +102,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "4": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "4-9",
   "pericope_label": "For the word of the LORD is right; and all his works are done in truth",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads that all God's works are done in faith, lest anyone think works earned faith."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the Word as Christ and the breath as the Spirit; Gill denies the persons divided the work."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the Word as Christ and the works as agreeing with the word; Spurgeon reads John 1:3."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB and Keil and Delitzsch read breath as a synonym for word, and treat the heap or skin of the waters."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley praise God's wisdom and his single word of creation."
    }
   ],
   "debates": [
    {
-    "q": "What is the word by which the heavens were made?",
+    "question": "Do 'word' and 'breath' in verse 6 point to the Son and the Spirit?",
     "sides": [
      {
-      "view": "The essential Word, who spoke on the six days of creation",
-      "who": [
-       "John Gill"
+      "position": "Yes, an allusion to the Word and the Holy Spirit",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "JFB",
+       "Gill",
+       "Spurgeon"
       ]
      },
      {
-      "view": "The Word with the Spirit &mdash; the three persons unite in creating",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "The breath of his mouth is only a synonym for word; it means his commanding omnipotence",
-      "who": [
-       "Charles Ellicott",
+      "position": "The breath is only a synonym for the word",
+      "holders": [
+       "Ellicott",
        "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "One single word, with neither pains nor time",
-      "who": [
-       "John Wesley"
       ]
      }
     ]
    },
    {
-    "q": "Are the waters gathered as a heap or into a bottle?",
+    "question": "Is it a 'heap' or a 'skin' of waters?",
     "sides": [
      {
-      "view": "A heap, the image explaining itself without reference to the Red Sea; the bottle is the ancient reading, recorded not adopted",
-      "who": [
-       "Charles Ellicott"
+      "position": "A heap, as waves mountain high",
+      "holders": [
+       "Ellicott",
+       "Gill"
       ]
      },
      {
-      "view": "A heap in the harvest sense, the sea held together above the level of the continents",
-      "who": [
-       "Keil and Delitzsch",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "A standing miracle of physics, the tides bounded by adjusted solar and lunar influence",
-      "who": [
-       "Adam Clarke"
+      "position": "A skin, with reference to the clouds (ancient versions)",
+      "holders": [
+       "Ellicott (reporting the Septuagint and Vulgate)"
       ]
      }
     ]
@@ -254,23 +196,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Reads the bounding of the sea as a problem in celestial mechanics, saying the one economy contains a whole circle of science and needs the nicest of Newtonian calculations"
+    "voice": "Adam Clarke",
+    "note": "Finds a whole circle of science and Newtonian calculation in the gathering of the waters."
    }
   ],
   "themes": [
-   "the word of God",
-   "creation",
-   "the sea",
-   "providence",
-   "the Trinity",
-   "universal fear"
+   "the word of the Lord is right",
+   "the earth full of goodness",
+   "the heavens made by the word",
+   "he spake and it was done"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -287,93 +227,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "10": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "10-12",
   "pericope_label": "The LORD bringeth the counsel of the heathen to nought",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the heathen counsel as seeking kingdoms of their own and the blessed nation as the heavenly city."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read God's overruling of the nations and his eternal purposes; Gill makes the chosen nation Jews and Gentiles."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole, Henry and Spurgeon read God's providence over the thoughts of men and the blessing of those whose God is the Lord."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch read the verses as the transition from creation to history, verse 12 the pivot."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley says all God's purposes are always successful."
    }
   ],
   "debates": [
    {
-    "q": "What is the counsel of the Lord that stands for ever?",
+    "question": "Who is the 'nation whose God is the Lord'?",
     "sides": [
      {
-      "view": "The eternal decrees &mdash; election, redemption, effectual calling, glorification",
-      "who": [
-       "John Gill"
+      "position": "Israel, though despised by the Gentiles",
+      "holders": [
+       "Poole",
+       "Ellicott"
       ]
      },
      {
-      "view": "A list of things already accomplished, down to the Gospel nearly overrunning the earth",
-      "who": [
-       "Adam Clarke"
+      "position": "The chosen generation among Jews and Gentiles",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "His purposes, which are always successful, and which govern even the faculties by which men govern themselves",
-      "who": [
-       "John Wesley",
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who is the blessed nation?",
-    "sides": [
-     {
-      "view": "The Jews, elected and then reprobated for unbelief, with the Gentiles elected in their place",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Israel principally, but not exclusively &mdash; the chosen people are drawn from Jews and Gentiles alike",
-      "who": [
-       "John Gill",
-       "C.H. Spurgeon"
+      "position": "The heavenly city",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -381,26 +304,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "States flatly that the Jews were preserved as the heritage for two thousand years and have been reprobated, the Gentiles elected in their place"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the nation as the heavenly city."
    }
   ],
   "themes": [
-   "providence",
-   "the decrees of God",
-   "free will",
-   "election",
-   "the nations",
-   "the pivot of the psalm"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "counsel of the heathen",
+   "the counsel of the Lord stands",
+   "blessed is the nation",
+   "his inheritance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -417,102 +335,72 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "13": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "13-17",
   "pericope_label": "The LORD looketh from heaven; he beholdeth all the sons of men",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the prepared habitation as Christ's assumed humanity and the hearts as given their own gifts in Christ."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read God's watching and judging of all men and moulding of the heart; Gill adds grace in the elect."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole and Spurgeon read God's care over all mankind and the potter's rights."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch read the potter image and the vanity of armies and the war-horse."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley reads God ruling even the most unmanageable hearts and the strongest kings as proof of his general providence."
    }
   ],
   "debates": [
    {
-    "q": "What does it mean that he fashioneth their hearts alike?",
+    "question": "What is meant by 'fashioneth their hearts alike'?",
     "sides": [
      {
-      "view": "All hearts are alike as made; later differences come from body, education and circumstance",
-      "who": [
-       "John Gill"
+      "position": "Creation of all hearts equally, or providential rule over them",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Barnes"
       ]
      },
      {
-      "view": "The same powers, faculties and passions in every human being",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Not the making but the subjection &mdash; all alike under his government",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Redivide the lines: he moulds their hearts for all, as a potter moulds clay",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Is the horse vain for safety or for victory?",
-    "sides": [
-     {
-      "view": "For victory &mdash; the allusion is to the war-horse, and the king does not triumph by the greatness of his force",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "For safety, the horse standing for every kind of military preparation that lies when trusted",
-      "who": [
-       "John Gill",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "For escape &mdash; a lion or a tiger can overtake him, or he may stumble and kill his rider",
-      "who": [
-       "Adam Clarke"
+      "position": "Forming Christ and graces in his people",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
@@ -520,22 +408,20 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Turns the verse into a claim about the origin of the soul, that souls are created and not generated"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the habitation as Christ's assumed humanity."
    }
   ],
   "themes": [
-   "the divine watch",
-   "equality of men",
-   "providence",
-   "kings",
-   "war-horses",
-   "vain trust"
+   "the Lord looketh from heaven",
+   "fashioneth their hearts",
+   "no king saved by an host",
+   "a horse is a vain thing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -553,87 +439,73 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "18": {
   "voices": [
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
    "John Wesley",
-   "Adam Clarke"
+   "C.I. Scofield"
   ],
   "range": "18-22",
   "pericope_label": "Behold, the eye of the LORD is upon them that fear him",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the eyes as the Lord's love on those who hope not in their own strength but his mercy."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the watching eye and the closing waiting on God as help and shield."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the fear and hope together and the care in famine."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB and Keil and Delitzsch read the closing hexastich as the church's response."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the watching eye as the only safety."
    }
   ],
   "debates": [
    {
-    "q": "From what death are they delivered?",
+    "question": "What is the 'famine' God keeps them alive in?",
     "sides": [
      {
-      "view": "Not the bodily one &mdash; the godly die as other men; the spiritual and the eternal death are meant",
-      "who": [
-       "John Gill"
+      "position": "Physical famine",
+      "holders": [
+       "Clarke",
+       "Spurgeon",
+       "Calvin"
       ]
      },
      {
-      "view": "The bodily one &mdash; preservation from accident and from lingering death by extraordinary supplies",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Safety of any kind, expected only from the watchful eye and almighty hand",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the waiting of the twentieth verse?",
-    "sides": [
-     {
-      "view": "The church waiting for the coming in the flesh, or for a gracious presence after absence",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "A whole manner of life that refuses to trust armies, strength or swift animals",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Quiet expectation and patient hope, one of the bright attainments of a Christian",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "Also a famine of hearing the word of the Lord",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
@@ -641,22 +513,20 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Counts the three possessives in the verse and rests the whole matter on them &mdash; personal possession makes the Christian man, all else is mere talk"
+    "voice": "John Gill",
+    "note": "Reads the famine also as spiritual: a famine of hearing the word of the Lord."
    }
   ],
   "themes": [
    "the eye of the Lord",
-   "deliverance from death",
-   "waiting",
-   "trust",
-   "joy",
-   "mercy"
+   "deliver from death",
+   "our soul waiteth",
+   "let thy mercy be upon us"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -674,8 +544,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.42
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  }

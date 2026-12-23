@@ -2,13 +2,17 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "I will extol thee, O LORD; for thou hast lifted me up",
@@ -16,87 +20,68 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the psalm of the resurrection, the whole Christ speaking, the tabernacle succeeded by the dedicated house."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin and Gill treat David's restoration and the soul-diseases only Christ heals; Calvin doubts the authorship."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry, Poole and Spurgeon explain the dedication, the plague and healing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch discuss the title, the bucket image and the pit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke thanks God for humiliation and affliction as a teacher."
    }
   ],
   "debates": [
    {
-    "q": "Which house does the title mean?",
+    "question": "What house is dedicated?",
     "sides": [
      {
-      "view": "The altar on Araunah&rsquo;s threshing floor, after the plague",
-      "who": [
-       "Adam Clarke"
+      "position": "David's own palace on Zion",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Keil and Delitzsch",
+       "Calvin"
       ]
      },
      {
-      "view": "David&rsquo;s own palace, the title naming him",
-      "who": [
-       "John Calvin",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "The question is secondary &mdash; David is plainly the author and a rescued man",
-      "who": [
-       "Keil and Delitzsch"
+      "position": "The temple or the plague-staying altar",
+      "holders": [
+       "Gill (Targum)",
+       "Clarke",
+       "Spurgeon"
       ]
      }
     ]
    },
    {
-    "q": "What danger was he lifted out of?",
+    "question": "Is the psalm David's experience or Christ's resurrection?",
     "sides": [
      {
-      "view": "Sickness, on the metaphor of a bucket drawn from a well",
-      "who": [
-       "Charles Ellicott"
+      "position": "David's recovery",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Affliction generally &mdash; not a literal pit or dungeon",
-      "who": [
-       "Keil and Delitzsch",
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Terrors of conscience, which were hell itself to him",
-      "who": [
-       "John Gill"
+      "position": "Christ's resurrection, the Church speaking",
+      "holders": [
+       "Augustine",
+       "Gill (Theodoret)"
       ]
      }
     ]
@@ -104,22 +89,20 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Reads the dedicated house as the risen body of Christ and his church, the tabernacle of the previous psalm having served only for the time of war"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the whole psalm of Christ's resurrection and the Church."
    }
   ],
   "themes": [
-   "thanksgiving",
-   "deliverance",
-   "dedication",
-   "sickness",
-   "resurrection",
-   "praise"
+   "dedication of the house",
+   "lifted up",
+   "healed",
+   "brought from the grave"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -137,85 +120,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "4-5",
   "pericope_label": "Sing unto the LORD, O ye saints of his: for his anger endureth but a moment",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the anger as punishment of the first sin and the morning as the resurrection."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read God's anger as short and consistent with everlasting love."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read afflictions as short, and favour as life itself."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch explain remembrance, holiness and the lodging image."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley take life in his favour as now and to come, and joy as speedy."
    }
   ],
   "debates": [
    {
-    "q": "Who are the saints summoned to sing?",
+    "question": "What is 'life in his favour'?",
     "sides": [
      {
-      "view": "The priests, called to magnify God for staying the plague",
-      "who": [
-       "Adam Clarke"
+      "position": "This life and the life to come",
+      "holders": [
+       "Poole",
+       "Clarke"
       ]
      },
      {
-      "view": "All the sanctified &mdash; David would not fill his choir with reprobates",
-      "who": [
-       "C.H. Spurgeon",
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is God&rsquo;s momentary anger?",
-    "sides": [
-     {
-      "view": "Nothing in God at all &mdash; only what his children infer from his hidden face",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Real but brief fatherly chastisement, like the plague on Jerusalem",
-      "who": [
-       "C.H. Spurgeon",
-       "Adam Clarke"
+      "position": "The very essence of life",
+      "holders": [
+       "Spurgeon",
+       "Barnes"
       ]
      }
     ]
@@ -223,22 +192,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Breaks off to charge most professing Christians with hating the doctrine of holiness and studying how little of it will get them into the kingdom"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the indignation as vengeance on the first sin and the morning as the resurrection."
    }
   ],
   "themes": [
-   "praise",
-   "holiness",
-   "anger",
-   "chastisement",
-   "joy",
-   "mercy"
+   "sing to the Lord",
+   "his anger a moment",
+   "life in his favour",
+   "weeping and joy in the morning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -256,91 +223,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "6-7",
   "pericope_label": "In my prosperity I said, I shall never be moved: thou didst hide thy face",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the abundance and the hidden face as learning that strength is God's gift."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read carnal security against confidence in the word and favour, Gill adding Absalom."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Henry, Poole and Spurgeon read the fall into pride in prosperity and the hidden face."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch treat the mountain as the kingdom or Zion and the variant readings."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley takes the mountain as the kingdom."
    }
   ],
   "debates": [
    {
-    "q": "What is the mountain made to stand strong?",
+    "question": "What brought David to this security and its fall?",
     "sides": [
      {
-      "view": "The kingdom, mountains standing for kingdoms in prophecy",
-      "who": [
-       "John Wesley"
+      "position": "The census of the people",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "A mountain fortress &mdash; an image of secure retreat, doubtless Zion",
-      "who": [
-       "Charles Ellicott"
+      "position": "Absalom's rebellion",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "The believer&rsquo;s own soul, set on Christ the Rock of ages",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What did the prosperity do to him?",
-    "sides": [
-     {
-      "view": "Made him secure &mdash; but he still called it a mountain, not a heaven",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Turned his head, as calm weather founders more ships than storms",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "Unknown prosperity",
+      "holders": [
+       "JFB",
+       "Barnes"
       ]
      }
     ]
@@ -348,22 +300,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Identifies the boast with the numbering of the people, David wanting to know his kingdom&rsquo;s strength and being punished by the plague"
+    "voice": "Adam Clarke",
+    "note": "Links the fall into pride to the census."
    }
   ],
   "themes": [
    "prosperity",
-   "security",
-   "pride",
-   "chastisement",
-   "providence",
-   "dependence"
+   "I shall never be moved",
+   "my mountain",
+   "thou didst hide thy face"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -381,86 +331,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "8": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "8-10",
   "pericope_label": "What profit is there in my blood? Hear, O LORD, and have mercy upon me",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine hears Christ, about to die, and the dust as the ungodly he will justify."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill argue that David's life glorifies God, and that the soul does not die with the body."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole and Spurgeon read the plea for life as for God's name and the praise of his people."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Keil and Delitzsch treat the argument from praise and the limits of the Old Testament hope of the grave."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley glosses the profit as what God would gain by it."
    }
   ],
   "debates": [
    {
-    "q": "What is the argument of the prayer?",
+    "question": "How far does the hope of praise beyond death reach?",
     "sides": [
      {
-      "view": "God loses a singer and a witness if the psalmist dies",
-      "who": [
-       "C.H. Spurgeon",
-       "Adam Clarke",
-       "John Wesley"
+      "position": "No hope as yet of praise beyond the grave in the psalmist's day",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Death itself has no merit in it &mdash; there is profit in no blood but Christ&rsquo;s",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Are the verbs of the prayer past or future?",
-    "sides": [
-     {
-      "view": "Future, with the quotation beginning here, as Symmachus has it",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Past &mdash; a cry already made and already answered",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
+      "position": "The soul does not die; only the lifeless dust is silent",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -468,22 +402,20 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Holds that no hope of praising God beyond the grave had yet arisen, so the plea turns on death silencing worship altogether"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the dust as the ungodly crowd Christ will justify by his resurrection."
    }
   ],
   "themes": [
-   "prayer",
-   "death",
-   "pleading",
-   "mercy",
-   "the grave",
-   "deliverance"
+   "what profit in my blood",
+   "dust cannot praise",
+   "prayer in affliction",
+   "Hear, O Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -501,91 +433,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.58
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "11": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "11-12",
   "pericope_label": "Thou hast turned for me my mourning into dancing: to the end that my glory may sing praise",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine hears the Church, freed from sin, death and judgment, confess all good is of God."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the garments as deliverance and the glory as the tongue that praises."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole, Henry and Spurgeon read gladness as a garment and praise as the debt of mercy."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Scofield and Keil and Delitzsch compare dancing and piping and the meaning of glory."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley glosses sackcloth and girding."
    }
   ],
   "debates": [
    {
-    "q": "Dancing, or piping?",
+    "question": "What is the 'glory' that sings?",
     "sides": [
      {
-      "view": "Dancing, since mourning is literally beating the breast",
-      "who": [
-       "Charles Ellicott",
-       "John Gill"
+      "position": "The tongue or the soul",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB",
+       "Gill",
+       "Scofield",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Piping, on the other derivation of the word",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the glory that sings?",
-    "sides": [
-     {
-      "view": "The soul, or the tongue that is the body&rsquo;s glory",
-      "who": [
-       "John Gill",
-       "C.H. Spurgeon"
+      "position": "Whatever the psalmist counts most honourable in himself",
+      "holders": [
+       "Barnes",
+       "Clarke"
       ]
      },
      {
-      "view": "Not his at all &mdash; the Hebrew wants the pronoun; read renown, or the nobles",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "His royal exaltation, once trusted in and now turned to God&rsquo;s praise",
-      "who": [
-       "Adam Clarke"
+      "position": "Renown or praise personified, or 'the nobles'",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -593,22 +516,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Closes with the Old Psalter&rsquo;s northern English paraphrase, in which the sorrow of sin is turned to the joy of remission and the dying are surrounded with gladness"
+    "voice": "Adam Clarke",
+    "note": "Notes the word sometimes means the liver."
    }
   ],
   "themes": [
-   "joy",
-   "answered prayer",
-   "praise",
-   "deliverance",
-   "humility",
-   "thanksgiving"
+   "mourning into dancing",
+   "sackcloth",
+   "my glory",
+   "thanks for ever"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -626,8 +547,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  }
