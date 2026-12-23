@@ -2583,8 +2583,9 @@ function _wikifyLinks(root, currentSlug) {
     //   with a word character are tried on every node.
     _wikiFirst = new Map();
     _wikiOdd   = [];
+    _wikiKeys  = _wikiTitles.map(function (t) { return t.toLowerCase(); });
     _wikiTitles.forEach(function (title, i) {
-      var w = /^\w+/.exec(title.toLowerCase());
+      var w = /^\w+/.exec(_wikiKeys[i]);
       if (!w) { _wikiOdd.push(i); return; }
       var list = _wikiFirst.get(w[0]);
       if (list) list.push(i); else _wikiFirst.set(w[0], [i]);
@@ -2618,13 +2619,13 @@ var _wikiTitleMap = null;
 var _wikiTitles   = null;
 var _wikiFirst    = null;   // first word (lower case) → indexes into _wikiTitles, longest title first
 var _wikiOdd      = null;   // indexes of titles that do not start with a word character
+var _wikiKeys     = null;   // _wikiTitles in lower case, made once
 
 function _wikifyTextNode(textNode, usedTitles) {
   var text = textNode.textContent;
   if (text.length < 3) return;
 
   var result   = text;
-  var modified = false;
   var lower    = text.toLowerCase();   // once: the loop stops at the first link it makes
 
   // Only titles whose first word is a word of this text, tried in the same longest-first order.
@@ -2639,7 +2640,7 @@ function _wikifyTextNode(textNode, usedTitles) {
 
   for (var c = 0; c < cand.length; c++) {
     var title = _wikiTitles[cand[c]];
-    var key   = title.toLowerCase();
+    var key   = _wikiKeys[cand[c]];
     var slug  = _wikiTitleMap[key];
     if (!slug || usedTitles.has(slug)) continue;
 
@@ -2650,20 +2651,17 @@ function _wikifyTextNode(textNode, usedTitles) {
     var after  = idx + key.length < result.length ? result[idx + key.length] : ' ';
     if (/\w/.test(before) || /\w/.test(after)) continue;
 
-    var matched = result.slice(idx, idx + title.length);
-    result = result.slice(0, idx) +
-      '<a class="wiki-link" href="' + escHtml(BIBLEPEDIA_URL + '?a=' + encodeURIComponent(slug)) + '">' +
-      escHtml(matched) + '</a>' +
-      result.slice(idx + title.length);
+    // INTENT (speed): cut the text node round the title and put the link in its place, instead of rebuilding
+    //   the node as HTML in a new span (no HTML parse, and text holding "<" or "&" stays text).
+    var mid = idx > 0 ? textNode.splitText(idx) : textNode;
+    if (title.length < mid.length) mid.splitText(title.length);
+    var a = document.createElement('a');
+    a.className = 'wiki-link';
+    a.setAttribute('href', BIBLEPEDIA_URL + '?a=' + encodeURIComponent(slug));
+    a.textContent = mid.data;
+    mid.parentNode.replaceChild(a, mid);
     usedTitles.add(slug);
-    modified = true;
-    break;
-  }
-
-  if (modified) {
-    var span = document.createElement('span');
-    span.innerHTML = result;
-    textNode.parentNode.replaceChild(span, textNode);
+    return;
   }
 }
 
