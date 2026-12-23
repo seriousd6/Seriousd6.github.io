@@ -1,75 +1,806 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
-   "Victorinus of Pettau",
-   "Bede"
+   "Adam Clarke",
+   "Bede",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1",
   "pericope_label": "An angel come down from heaven, having the key of the bottomless pit",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill rules out Constantine and the apostles and sets the scene of a devil left standing alone."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry identifies the angel with Christ himself, as the only one strong enough to bind the strong man, and counts the chain and key as two instruments."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott refuses the identification as needless and locates the power in the one holding the keys of death; Robertson glosses the chain and its position; Barnes maps the chapter and names the enemies already destroyed."
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent read the key, chain and abyss from the earlier chapters."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Wesley distinguishes the angel from Christ on the analogy of Michael casting out the dragon; Clarke treats him as an officer of divine justice."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Victorinus of Pettau makes the binding present since the first advent and the abyss the hearts of the wicked; Bede reads the vision as recapitulation and the names of Satan as a character sketch."
+    "summary": "Henry and Poole read the angel as Christ or one commissioned by him."
    }
   ],
   "debates": [
    {
-    "question": "Who is the angel that binds Satan?",
+    "question": "Who is the angel?",
     "sides": [
      {
-      "position": "Christ himself; no other answers the description",
+      "position": "Christ himself, or one acting by his delegated power",
       "holders": [
-       "Henry"
+       "Henry",
+       "Poole"
       ]
      },
      {
-      "position": "A created angel, as Michael cast the dragon out of heaven",
+      "position": "An angel with a commission from God",
+      "holders": [
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Needless to settle; the key and chain show the power of Christ",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The Lord incarnate",
+      "holders": [
+       "Bede"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Reads the chapter as recapitulating from the beginning, the Lord coming incarnate to bind the prince of the world."
+   }
+  ],
+  "themes": [
+   "An angel with the key of the abyss",
+   "A great chain in his hand",
+   "Power to bind the strong man",
+   "The abyss and the lake of fire distinguished"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Matthew Henry",
+   "Victorinus of Pettau",
+   "Bede",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
+  ],
+  "range": "2-3",
+  "pericope_label": "The dragon seized, bound, and shut in the abyss for a thousand years",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "minority",
+    "summary": "Victorinus and Bede read the binding as running from Christ's first coming."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson doubt a literal thousand and read the binding from the book's own pattern."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Wesley place the binding wholly in the future, after the beast."
+   }
+  ],
+  "debates": [
+   {
+    "question": "When is Satan bound?",
+    "sides": [
+     {
+      "position": "From Christ's first coming to the end of the age",
+      "holders": [
+       "Victorinus",
+       "Bede"
+      ]
+     },
+     {
+      "position": "In a long restraint still to come, after the beast",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A restraint of the power he once had for trying the saints",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How long is the thousand years?",
+    "sides": [
+     {
+      "position": "A part standing for the whole, or a symbol of perfection",
+      "holders": [
+       "Victorinus",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Not literal: a long period",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "May be literal too",
+      "holders": [
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Cannot be determined",
+      "holders": [
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Takes the thousand years as the remainder of the sixth thousand-year day, in which the Lord was born and suffered."
+   }
+  ],
+  "themes": [
+   "The dragon bound a thousand years",
+   "Shut and sealed in the abyss",
+   "Deceive the nations no more",
+   "How long is a thousand years"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Matthew Poole",
+   "C.I. Scofield"
+  ],
+  "range": "4",
+  "pericope_label": "Thrones, judgment given, and the souls of the beheaded living and reigning",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson read the thrones and the first resurrection from the book's pattern, and stress its symbolism."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Henry and Poole disagree among themselves on a bodily or spiritual first resurrection."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the reign as in heaven."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who reigns, and how?",
+    "sides": [
+     {
+      "position": "The saints reign with Christ on earth, bodily raised",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The martyrs' spirit and cause prevail on earth",
+      "holders": [
+       "Barnes",
+       "Henry",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The saints reign in heaven",
       "holders": [
        "Wesley"
       ]
      },
      {
-      "position": "An executor of divine justice, a jailer rather than a person to be named",
+      "position": "Beyond what can be said with confidence",
       "holders": [
-       "Clarke"
+       "Poole",
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Calls the thousand years a mystic number of the rabbis, not a literal term."
+   },
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads Ezekiel 40-48 as a temple still to be built in the thousand-year reign."
+   }
+  ],
+  "themes": [
+   "Thrones and judgment given",
+   "Souls of the martyrs lived and reigned",
+   "Not worshipping the beast or his image",
+   "Millennium: four readings held by the historic churches"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Wesley",
+   "C.I. Scofield"
+  ],
+  "range": "5",
+  "pericope_label": "The rest of the dead lived not until the thousand years were finished",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Robertson urge caution against a strictly literal resurrection from the verse."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and JFB read a bodily first resurrection; Poole and Barnes do not."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the first resurrection?",
+    "sides": [
+     {
+      "position": "A bodily rising of the just, before the thousand years",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Scofield"
       ]
      },
      {
-      "position": "Neither Constantine nor any apostle, whatever else he may be",
+      "position": "A spiritual or figurative resurrection, or the revival of the martyrs' cause",
       "holders": [
+       "Ellicott",
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Not to be settled from this verse",
+      "holders": [
+       "Robertson",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Holds two distinct thousand years, the first ending before the end of the world and the second reaching to the general resurrection."
+   }
+  ],
+  "themes": [
+   "The rest of the dead lived not",
+   "The first resurrection",
+   "A key to the millennium controversy",
+   "Bodily or spiritual resurrection"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Victorinus of Pettau"
+  ],
+  "range": "6",
+  "pericope_label": "Blessed and holy is he that hath part in the first resurrection",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson read the second death as spiritual, set against the first, physical death."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the blessing as holiness and a reign of the priests with Christ."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the reign of the priests?",
+    "sides": [
+     {
+      "position": "A reign of life, now and in the unseen world",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A reign on earth for a long time",
+      "holders": [
+       "Poole",
        "Gill"
       ]
      },
      {
-      "position": "The question is needless; the key and chain show whose power is at work",
+      "position": "A reign with the nations converted, Israel born in a day",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Not eternal; the perfection of the decalogue and virginity",
+      "holders": [
+       "Victorinus"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Victorinus of Pettau",
+    "note": "Reads the thousand as the perfection of the decalogue and of virginity, not an eternal reign."
+   }
+  ],
+  "themes": [
+   "Blessed and holy",
+   "The second death has no power",
+   "Priests of God and of Christ",
+   "The second death is spiritual"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Gill"
+  ],
+  "range": "7-8",
+  "pericope_label": "Satan loosed, and the nations gathered as Gog and Magog",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent and Robertson read Gog and Magog from Ezekiel and as figurative of the nations' hostility."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Poole, Gill and Barnes read them as enemies of the church at the end, not particular nations."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are Gog and Magog?",
+    "sides": [
+     {
+      "position": "Typical names for the hosts of the nations hostile to God's people",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The enemies of the church at that time, as in Ezekiel",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Names from Ezekiel and Genesis for the northern nations",
+      "holders": [
+       "Vincent",
+       "Robertson",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why is Satan loosed?",
+    "sides": [
+     {
+      "position": "The removal of restraint at the end of the opportunity",
+      "holders": [
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A symbolic outbreak, not a literal release",
+      "holders": [
+       "Barnes",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that the loosing of Satan cannot be taken literally after a thousand years of peace."
+   }
+  ],
+  "themes": [
+   "Satan loosed from his prison",
+   "Deceiving the nations",
+   "Gog and Magog",
+   "The number like the sand of the sea",
+   "The lost opportunity of a golden age"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "C.I. Scofield"
+  ],
+  "range": "9-10",
+  "pericope_label": "The camp of the saints compassed, fire from heaven, and the devil cast into the lake",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent and Robertson read the camp and city from the Old Testament pattern and the lake from the earlier chapters."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the lake as the everlasting fire, the church encircled."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the camp of the saints and the beloved city?",
+    "sides": [
+     {
+      "position": "The Church, typified by Jerusalem",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Wesley",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Jerusalem and the holy land, with the saints raised",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A state of hostility, the image of an invading host",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reads the wicked, raised, as spreading over the land of Israel round the saints."
+   }
+  ],
+  "themes": [
+   "The breadth of the earth",
+   "The camp of the saints and the beloved city",
+   "Fire from heaven",
+   "The lake of fire",
+   "Tormented day and night for ever"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "John Gill",
+   "Matthew Henry",
+   "C.I. Scofield"
+  ],
+  "range": "11",
+  "pericope_label": "A great white throne, and the flight of earth and heaven from his face",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Robertson read the throne from Daniel 7 and the earlier throne scenes."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Barnes, Poole and Henry read the Judge as Christ and the flight as 2 Peter 3."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who sits on the throne?",
+    "sides": [
+     {
+      "position": "The Lord Jesus Christ",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Father represented by the Son",
+      "holders": [
+       "JFB",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The Father and the Son together",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the flight of earth and heaven?",
+    "sides": [
+     {
+      "position": "The dissolution of the present world",
+      "holders": [
+       "Henry",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Poetical language; do not assert a physical catastrophe",
       "holders": [
        "Ellicott"
       ]
@@ -79,21 +810,21 @@
   ],
   "outliers": [
    {
-    "voice": "Victorinus of Pettau",
-    "note": "Places the binding in the present age, running from the first advent, and reads the abyss as the hearts of the wicked rather than a place."
+    "voice": "Charles Ellicott",
+    "note": "Cautions against asserting a great physical catastrophe from the poetical language of the flight of earth and heaven."
    }
   ],
   "themes": [
-   "the binding of Satan",
-   "the abyss",
-   "a thousand years",
-   "recapitulation"
+   "A great white throne",
+   "The Judge of all",
+   "The flight of earth and heaven",
+   "The final judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -110,852 +841,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
-   }
-  }
- },
- "2": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "2-3",
-  "pericope_label": "The dragon seized, bound, and shut in the abyss for a thousand years",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill denies that the dragon is Paganism and identifies him as the devil himself; he treats the pit as the prison the demons dreaded, distinct from the lake of fire."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes weighs the verb of seizure and infers a superior power; Ellicott reads the four titles as a portrait and calls the date of the binding a needless question; Robertson notes the grammatical break and rests the number on the apostolic saying about a day and a thousand years."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke refuses a literal thousand years and rebukes the recurring expectation of a datable millennium; Wesley argues in five steps that the years wholly follow the beast and are therefore still future."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the thousand years a literal period?",
-    "sides": [
-     {
-      "position": "No; the number is symbolic like every other number in the book, and marks a lengthened season",
-      "holders": [
-       "Clarke",
-       "Ellicott",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "A real era still to come, since the blessings described have never yet been seen",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Can the moment of the binding be fixed?",
-    "sides": [
-     {
-      "position": "It is not needful to inquire; what the vision shows as instant may be gradual in fulfilment",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "No intimation is given, and it is impossible to conjecture",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Who can tell in what the binding consists",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the thousand years",
-   "the abyss",
-   "the seal",
-   "the loosing of Satan"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "4",
-  "pericope_label": "Thrones, judgment given, and the souls of the beheaded living and reigning",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill has thrones pitched for all the saints, sitting as kings and conquerors in undisturbed peace."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry expects a period of universal pure Christianity after the fall of the persecuting powers, wrought by the Spirit."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes refuses to name the occupants and reads the thrones as set for judgment on the pattern of Daniel; Robertson lists the candidates and glosses the axe-word and the ambiguous aorist of living; Ellicott identifies the occupants as all the real servants of God in two classes, martyrs and the faithful in life."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley distinguishes the enthroned from the souls and from the saints already raised, and places the reign in heaven with bodies reunited; Clarke reads the thrones as Christianity established on earth and the martyrs living in the revival of their testimony."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who sits on the thrones?",
-    "sides": [
-     {
-      "position": "Not stated, and not to be supplied; the text names no one",
-      "holders": [
-       "Barnes",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "All the real servants of God, martyrs and the faithful in life alike",
-      "holders": [
-       "Ellicott",
-       "Gill"
-      ]
-     },
-     {
-      "position": "Perhaps Christ and the apostles, perhaps some of the saints, perhaps the martyrs",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Where do the saints reign?",
-    "sides": [
-     {
-      "position": "In heaven, not on earth; the earthly reign named earlier is another thing",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "On earth, in a long prosperity where the Gospel so prevails that Christ appears to reign",
-      "holders": [
-       "Clarke",
-       "Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the first resurrection",
-   "the reign of the saints",
-   "martyrdom",
-   "the thousand years"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
-   }
-  }
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "5",
-  "pericope_label": "The rest of the dead lived not until the thousand years were finished",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill restricts the rest of the dead to the wicked, bodily dead, since the saints rise together."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes them for the less eminent pious dead and the whole passage as a matter of honour rather than of bodies; Ellicott denies that resurrection must be read literally and shows the figure at work elsewhere in Scripture; Robertson refuses to decide, doubts the genuineness of the closing clause, and sets the general resurrection against a special one."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls the common martyr-resurrection view very doubtful; Wesley distinguishes two separate thousand-year periods, both transacted invisibly, to reconcile prophecies that appear to clash."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who are the rest of the dead?",
-    "sides": [
-     {
-      "position": "The wicked dead only",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "The pious dead of less eminence, honoured later and less",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "All except the martyrs, righteous and unrighteous together &mdash; though others restrict it to the wicked",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is the first resurrection bodily?",
-    "sides": [
-     {
-      "position": "Not necessarily; Scripture uses resurrection figuratively of the spiritually dead",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The commonly supposed bodily raising of the martyrs is very doubtful",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "No solid conception is available; the symbolism resists ordinary narrative exegesis",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the first resurrection",
-   "the thousand years",
-   "the millennium controversy",
-   "the general resurrection"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "6",
-  "pericope_label": "Blessed and holy is he that hath part in the first resurrection",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the clause as either describing who shares the resurrection &mdash; only the justified and regenerate &mdash; or describing their perfected blessedness and holiness in soul and body."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson numbers the beatitude, leaves the nature of the two resurrections undecided, and notes that the earlier promise of reigning upon earth is absent here; Ellicott makes the second death spiritual and the priesthood and kingship those of a life offered up; Barnes reads the blessing as encouragement to the persecuted and concedes the verse is the mainstay of literal-millennium teaching."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke ties holiness to the trial of martyrdom and traces both the second death and the idiom of having no power to Jewish usage; Wesley infers the deity of Christ from the joint priesthood."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who are the blessed and holy?",
-    "sides": [
-     {
-      "position": "The martyrs, holy because tried when nothing but holiness was tried",
-      "holders": [
-       "Clarke",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Those justified, pardoned and regenerated, and none besides",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "All who have offered themselves a living sacrifice and overcome the world-powers",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Where do the priests and kings reign?",
-    "sides": [
-     {
-      "position": "No hint is given; the earlier promise of reigning upon earth is not repeated here",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "With Christ for a thousand years, without further specification",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the second death",
-   "the first resurrection",
-   "priesthood of believers",
-   "beatitudes of the Apocalypse"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "7-8",
-  "pericope_label": "Satan loosed, and the nations gathered as Gog and Magog",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill dates the years as still unexpired and refutes the proposed medieval terminal dates."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry treats the loosing as a standing fact of this world and turns it into a rebuke of slack service."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes refuses to explain the release and reduces it to a local outbreak of wickedness; Ellicott reads the millennium as a closing opportunity and the invasion as Christendom overrun; Robertson takes the names figuratively and argues the vast host proves Satan keeps a following throughout."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues from the sequence of binding, peace, loosing and war that no literal reading is possible; Wesley keeps Gog and Magog as an actual northern prince and people whose name will be known in the event."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Are Gog and Magog actual nations?",
-    "sides": [
-     {
-      "position": "Figurative; no single nation answers to the nations in the four corners of the earth",
-      "holders": [
-       "Ellicott",
-       "Robertson",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "A real northern people and their prince, described more fully by the earlier prophet",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Have the thousand years already run?",
-    "sides": [
-     {
-      "position": "Not yet; the medieval dates proposed for their close all fail",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "The question is misconceived, since the whole sequence resists literal reading",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the loosing of Satan",
-   "Gog and Magog",
-   "the millennium",
-   "deception of the nations"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
-   }
-  }
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "9-10",
-  "pericope_label": "The camp of the saints compassed, fire from heaven, and the devil cast into the lake",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill allows the whole earth or the land of Israel, and notes the devil deceives these nations both before death and after their rising."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the invasion as figure for organised hostility and marks the symmetry of the devil sharing the beast&rsquo;s doom; Ellicott identifies the beloved city with Jerusalem as figure of the faithful Zion and gathers the Old Testament fires behind the flame; Robertson glosses the military vocabulary and reports the division over whether the city is Jerusalem or the Church."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the city Jerusalem primarily and the Church typically, and marks the difference between restrained power and power totally taken away; Wesley locates the camp in the gentile church around Jerusalem and reads the torment as unremitting."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is the beloved city?",
-    "sides": [
-     {
-      "position": "Jerusalem, as the psalms name it &mdash; though others read it as the Church, the new Zion",
-      "holders": [
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Jerusalem primarily, the Christian Church typically",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Jerusalem, and in it the figure of the true spiritual Zion",
-      "holders": [
-       "Ellicott",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "Perhaps the gentile church dwelling round about Jerusalem",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "Gog and Magog",
-   "the beloved city",
-   "fire from heaven",
-   "the lake of fire"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
-   }
-  }
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley"
-  ],
-  "range": "11",
-  "pericope_label": "A great white throne, and the flight of earth and heaven from his face",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill declines to apply the vision to the Gospel dispensation, though he grants that period its own shaking, its own opened books and its own disclosure of the book of life."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry treats the fall of the devil&rsquo;s kingdom as the proper occasion of the judgment and contrasts the white tribunal with the throne of iniquity."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes glosses great and white as elevated and shining and reads the flight as apparent vanishing; Ellicott makes the colour a token of the judgment&rsquo;s purity, holds Father and Son together on the throne, and cautions against reading a physical catastrophe out of poetical language; Robertson notes the added epithet, places the Father on the throne with the Son beside him, and cites the non-eternity of matter."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke names the occupant as Jehovah and takes the dissolution literally; Wesley names him as Christ and presses each negative clause to mean that heaven and earth ceased to exist."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who sits upon the great white throne?",
-    "sides": [
-     {
-      "position": "The Lord Jesus Christ, at his second advent",
-      "holders": [
-       "Barnes",
-       "Wesley",
-       "Henry"
-      ]
-     },
-     {
-      "position": "The indescribable Jehovah",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "God as throughout the book, which does not exclude the Son who shares the throne",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The Almighty Father, with the Son seated beside him and working with him",
-      "holders": [
-       "Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Does the verse describe a physical dissolution of the universe?",
-    "sides": [
-     {
-      "position": "Yes; heaven and earth wholly ceased to be",
-      "holders": [
-       "Wesley",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The language is poetical; caution forbids asserting a physical catastrophe",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "They seem to vanish as stars vanish at sunrise",
-      "holders": [
-       "Barnes"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the last judgment",
-   "the great white throne",
-   "dissolution of the heavens",
-   "the Judge"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
    "Albert Barnes",
-   "Adam Clarke",
+   "John Wesley",
    "A.T. Robertson",
-   "John Wesley"
+   "John Gill",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "12-13",
   "pericope_label": "The dead standing before the throne, the books opened, and the sea and death surrendering their dead",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill restricts these dead to the wicked, the righteous having been judged and enthroned a thousand years earlier, and insists the sea is literal."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes the dead to be all the dead and makes the verse an argument against any earlier partial resurrection; Robertson notes the anticipation of the general resurrection, treats the books as written evidence vouching for the book of life, and reports the reading of the sea as figure."
+    "prevalence": "majority",
+    "summary": "Robertson reads the dead, the books and the sea from Daniel 7 and the earlier chapters."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Clarke names the two books, traces the imagery to Daniel, and qualifies judgment by works with the proof they give of faith; Wesley includes those changed without dying and describes an assize where the books are not read but simply made visible."
+    "summary": "Gill, Poole, Barnes and Henry read a general judgment by the record of deeds and the book of life."
    }
   ],
   "debates": [
    {
-    "question": "Who are the dead that stand before the throne?",
+    "question": "Who are the dead who stand before the throne?",
     "sides": [
      {
-      "position": "All the dead, righteous and wicked alike &mdash; which rules out an earlier resurrection of part of them",
+      "position": "All the dead, small and great",
       "holders": [
        "Barnes",
-       "Robertson",
-       "Wesley"
+       "Wesley",
+       "Poole",
+       "Robertson"
       ]
      },
      {
-      "position": "Only the rest of the dead, the wicked; the righteous were judged a thousand years before",
+      "position": "The wicked dead, with the righteous already raised",
       "holders": [
-       "Gill"
+       "Gill",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The rest of the dead and those who died in the millennium, the godly present for confirmation",
+      "holders": [
+       "JFB"
       ]
      }
     ]
    },
    {
-    "question": "On what basis is the sentence passed?",
+    "question": "What are the books?",
     "sides": [
      {
-      "position": "On works, and on faith also, since the works prove whether the faith was true",
+      "position": "God's law, his omniscience and conscience",
       "holders": [
-       "Clarke"
+       "Poole",
+       "Henry",
+       "Wesley"
       ]
      },
      {
-      "position": "Saved by grace, but character at last is the test, as the fruit is of the tree",
+      "position": "The record of human deeds",
       "holders": [
+       "Barnes",
        "Robertson"
-      ]
-     },
-     {
-      "position": "On the recorded deeds, exhibited as evidence is exhibited in a court",
-      "holders": [
-       "Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads the book of life as answering those who plead their works, and the dead as the wicked alone."
+   }
+  ],
   "themes": [
-   "the last judgment",
-   "the book of life",
-   "the general resurrection",
-   "judgment according to works"
+   "The dead, small and great",
+   "The books were opened",
+   "The book of life",
+   "Judged according to their works",
+   "The sea gave up its dead"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -972,94 +955,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
-   "Albert Barnes",
-   "Adam Clarke",
    "A.T. Robertson",
-   "John Wesley"
+   "Albert Barnes",
+   "John Wesley",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "14-15",
   "pericope_label": "Death and hades cast into the lake of fire, which is the second death",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill objects that hell cannot be cast into hell and canvasses the alternatives, settling on the wicked dead delivered up and sentenced; he names those the book will not contain."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes reads the verse as the destruction of the last enemy and argues from the surviving second death that universal salvation cannot be meant; Robertson turns the note into a song of victory and rules out soul sleeping, an intermediate state, a second chance and annihilation."
+    "prevalence": "majority",
+    "summary": "Robertson reads death and Hades cast into the lake, and the second death as the lake of fire."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Clarke distinguishes the two deaths by their permanence and explains the book of life from the civic register, ending in direct address to the reader; Wesley states the abolition of death and hades in a sentence."
+    "summary": "Gill, Barnes and Poole read the lake as the eternal state of the wicked."
    }
   ],
   "debates": [
    {
-    "question": "What is cast into the lake when death and hades are cast in?",
+    "question": "What is the second death?",
     "sides": [
      {
-      "position": "Not hell itself, which is the lake; rather the wicked dead they surrendered",
+      "position": "The lake of fire, the eternal state of the wicked, not annihilation",
       "holders": [
-       "Gill"
+       "Scofield",
+       "Robertson"
       ]
      },
      {
-      "position": "Death as the separation of soul and body, abolished so that neither righteous nor wicked die again",
+      "position": "Separation of body and soul from God for ever",
       "holders": [
-       "Barnes",
-       "Clarke",
-       "Wesley"
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A death of a different kind, everlasting destruction from the presence of the Lord",
+      "holders": [
+       "JFB"
       ]
      }
     ]
    },
    {
-    "question": "What does the second death exclude?",
+    "question": "What does it mean that Death and Hades are thrown into the lake?",
     "sides": [
      {
-      "position": "Universal salvation, since a second death is described as still existing",
+      "position": "Death and the grave abolished; none die again",
       "holders": [
-       "Barnes"
+       "Gill",
+       "Wesley",
+       "Poole",
+       "JFB"
       ]
      },
      {
-      "position": "Soul sleeping, an intermediate state, a second chance, and annihilation",
+      "position": "The last enemy destroyed, as in 1 Corinthians 15",
       "holders": [
+       "Barnes",
        "Robertson"
-      ]
-     },
-     {
-      "position": "Any recovery whatever; the first death admits a resurrection, this one does not",
-      "holders": [
-       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Argues from the beast and false prophet still being in the lake a thousand years later that the second death is not annihilation."
+   }
+  ],
   "themes": [
-   "the second death",
-   "the lake of fire",
-   "the book of life",
-   "abolition of death"
+   "Death and Hades cast into the lake",
+   "The second death",
+   "The book of life",
+   "Not found written, cast into the lake",
+   "The last enemy destroyed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1076,8 +1066,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }

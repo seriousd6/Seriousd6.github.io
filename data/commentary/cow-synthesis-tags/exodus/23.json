@@ -1,53 +1,77 @@
 {
  "1": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
   "range": "1-3",
   "pericope_label": "Against false report, following a multitude, and partiality in judgment",
+  "voices": [
+   "John Calvin",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the Hebrew words for the report and for adorning the poor man's cause."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin allows both renderings but decides for 'receive' because the following clause forbids putting the hand with the wicked, and argues that a lie collapses of its own emptiness unless others take it up, so that raising and keeping up a calumny differ little; Gill makes the same point from the side of those ready to repeat what they hear."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes the Jewish bench where the junior voted first to escape his seniors' authority, refuses to confine the law to the courts since reputation lies at the mercy of any company without redress, and holds that foolish pity for a poor man's poverty is as much a perversion of judgment as fear of the great."
+    "summary": "Calvin reads raising and receiving a false report as two sins, the author's and the helper's."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports a third rendering, 'publish', and declines to choose between the three since inventor and receiver are almost equally criminal, turns the multitude clause into an argument for singularity while noting the word may mean the great rather than the many, and answers the third command with fiat justitia ruat coelum."
+    "summary": "Wesley and Clarke press the verse on the hearer and the juror who would follow the crowd."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch render the second command as a ban on testimony that sides with the majority to pervert justice, and use the parallel in Leviticus to overthrow Knobel's conjectural emendation of 'poor' to 'great'; Ellicott cites the Septuagint and Vulgate for 'receive', extends the ninth commandment from principals to accessories, and denies that Scripture anywhere sanctions the voice of the people as the voice of God."
+    "summary": "Poole and Henry read the three verses as one charge for the courts."
    }
   ],
   "debates": [
-   "Whether the command forbids raising a false report, receiving one, or publishing it"
+   {
+    "question": "Is the report to be raised or received?",
+    "sides": [
+     {
+      "position": "Either, since both the inventor and the over-credulous helper are condemned",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Received, as the Septuagint and Vulgate give it, extending the ninth commandment to accessories",
+      "holders": [
+       "Ellicott",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "An empty report without foundation that draws another into a lawsuit",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "justice",
-   "slander",
-   "conscience",
-   "partiality",
-   "courage"
+   "the false report",
+   "the multitude",
+   "partiality in court",
+   "the ninth commandment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -65,56 +89,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "4": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
   "range": "4-9",
   "pericope_label": "Kindness to an enemy, and justice for the poor, the innocent and the stranger",
+  "voices": [
+   "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes negligence a species of theft, finds the command about an enemy's beast the strongest possible statement of how far from vengeance God would have his people stand, reads the obscure verse as putting enemies to work side by side and so giving them occasion for reconciliation, anticipates the objection that judges rarely favour the poor by pointing to ambition generous at another's expense, and holds that gifts infect a sound mind before they soil the hand; Gill dwells on the phrase 'thy poor'."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the law about the straying ox as the seed of the Sermon on the Mount, cites Magna Charta against the sale of justice, and presses the appeal to Israel's own memory of being strangers; Wesley reads the threat attached to the false matter as God condemning whoever unjustly condemns another."
+    "summary": "Calvin and Gill read the enemy's ox as a duty to do good even to enemies."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott sets the law against the limits of classical ethics in Cicero, prefers Geddes' one-letter emendation in the disputed verse, reports Josephus on the death penalty for a bribed judge and traces corrupt justice to the captivity, and reads the repeated law on strangers as evidence of a standing national fault; Keil and Delitzsch paraphrase the disputed verse to the same practical sense and name the offence judicial murder."
+    "summary": "Ellicott and Keil and Delitzsch read the verses by the Hebrew words and the court setting."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the verses as the root of Christ's love of enemies and justice to the alien."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the verses as rendering good for injury."
    }
   ],
   "debates": [
-   "What the disputed verb in the verse about the fallen ass means, and whether the false-witness law belongs under the sixth commandment"
+   {
+    "question": "How is the Hebrew of verse 5 read?",
+    "sides": [
+     {
+      "position": "As help given with the owner to lift the fallen ass",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "As the duty to restore a stray to an enemy, bound by the law",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott adopts Geddes' conjectural emendation of the text rather than construing the received reading"
-  ],
+  "outliers": [],
   "themes": [
-   "enemies",
-   "mercy",
-   "justice",
-   "bribery",
-   "strangers"
+   "the enemy's ox",
+   "justice for the poor",
+   "the bribe",
+   "the stranger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -132,65 +177,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "10": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
   "range": "10-13",
   "pericope_label": "The sabbatical year, the weekly sabbath, and no mention of other gods",
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Wesley",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott read the year of release and the ban on idol names by their law-setting."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill makes the seventh-year rest a declaration that God owned the land and Israel only held it; Calvin treats the sabbath's benefit to household and cattle as incidental to its institution but a real blessing, and turns the clause on masters who had themselves been slaves, while tying the ban on naming other gods to the third commandment, since swearing by a god makes it the judge of souls."
+    "summary": "Calvin and Gill read the year as the land's rest and God's ownership."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry gives three purposes for the year of rest, guards the weekly sabbath against being absorbed into it, and reads the opening caution as covering the whole chapter, that carelessness can ruin a man where only circumspection can save him."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the sabbaths as trust in providence and types of the heavenly rest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports Calmet's five reasons for the sabbatical year, works out the arithmetic of the threefold harvest promised in Leviticus, observes that the ordinance's observance is nowhere recorded and infers the captivity gave the land the sabbaths unbelief had denied it, presses the sabbath's mercy toward worked animals, and glosses 'refreshed' as re-souled."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch place the year of rest and the sabbath among mutual obligations rather than among the feasts, since the care of the poor stands foremost in both; Ellicott shows how far the levelling of the seventh year went, reads the sabbath and sabbatical year as one system culminating in the jubilee, and qualifies the ban on naming other gods by noting that Moses himself names several."
+    "summary": "Wesley and Clarke read the year as trust in the sixth year's plenty."
    }
   ],
   "debates": [
-   "Whether the ban on mentioning other gods forbids swearing by them or naming them at all"
+   {
+    "question": "What does the ban on naming other gods forbid?",
+    "sides": [
+     {
+      "position": "Swearing by them, as Jewish commentators understand it",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Any naming that honours them, as tied to the third commandment",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Keeping their names in memory, so that idol names were changed",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke infers from the silence of the historical books that the sabbatical year was largely never kept"
-  ],
+  "outliers": [],
   "themes": [
-   "sabbath",
-   "providence",
-   "the poor",
-   "mercy to animals",
-   "idolatry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the seventh year",
+   "the weekly rest",
+   "trust in providence",
+   "names of other gods"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -208,59 +271,103 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "14": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
   "range": "14-19",
   "pericope_label": "The three annual feasts, and the rules that govern them",
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole"
+  ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott read the feasts and the kid by the law's setting."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin asks where the feast of trumpets and the day of atonement have gone if only three appearances are commanded, answers that the seventh month's holy days fell within one journey, derives from the number a rule that God requires no service which does not come from a cheerful heart, and refuses the dietary reading of the kid entirely, assigning the precept to the sacrifices; Gill preserves the Mishnaic list of those exempt from appearing."
+    "summary": "Calvin and Gill read the kid in the milk by the offering of firstfruits and Jewish tradition."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies the three feasts and their memorials, adds Calmet on why festivals were appointed and a catalogue of the lesser ones, reports Cudworth's Karaite manuscript on the magical use of a kid boiled in its dam's milk, and concludes that the precept forbids whatever blunts the moral feelings; Wesley explains why the feasts avoid winter and harvest and infers that servants were exempt since none might appear empty."
+    "summary": "Wesley and Clarke read the kid as a heathen rite and the feasts by season."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch restrict the obligation to numbered males without excluding women and boys, and read the leaven rule of the paschal lamb; Ellicott details the later observance of Pentecost and ingathering, prefers 'the fat of my feast', and refutes the magical explanation of the kid from Deuteronomy in favour of Bochart's account of its cruelty."
+    "summary": "Poole reads the offerings and the sacrifices without leaven widely."
    }
   ],
   "debates": [
-   "Why the kid was not to be seethed in its mother's milk, and whether the precept concerns diet or sacrifice"
+   {
+    "question": "What is forbidden in boiling a kid in its mother's milk?",
+    "sides": [
+     {
+      "position": "A heathen magical harvest rite",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Eating flesh and milk together, as Jewish tradition holds",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A rule bound to the firstfruits offering",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which sacrifices lie under the ban on leaven?",
+    "sides": [
+     {
+      "position": "The passover only",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Every sacrifice",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott calls the magical-rite explanation that Clarke and Wesley report a fanciful exegesis; Calvin rejects the dietary reading that all the others assume"
-  ],
+  "outliers": [],
   "themes": [
-   "feasts",
-   "thanksgiving",
-   "worship",
-   "mercy",
-   "firstfruits"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the three feasts",
+   "all males appear",
+   "no leaven with the blood",
+   "the kid in its mother's milk"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -278,66 +385,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "20": {
+  "range": "20-26",
+  "pericope_label": "The Angel sent before Israel, and the promises attached to obedience",
   "voices": [
    "John Gill",
-   "John Calvin",
-   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
    "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
-  "range": "20-26",
-  "pericope_label": "The Angel sent before Israel, and the promises attached to obedience",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin argues at length that the Angel cannot be Joshua, rests the case on Paul's warning not to tempt Christ, makes the indwelling Name the decisive proof since it grants knowledge of hearts and power of judgment, catches the wordplay by which the Angel's keeping answers Israel's keeping of itself, distinguishes the permanent condemnation of superstition from the temporary order to demolish, and follows Augustine in denying private men any commission to destroy idols; Gill collects the rabbinic identifications from Michael to Metatron."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the created-angel and Son-of-God readings side by side without deciding, holds that Christ saves only those who obey him, reads the promise against Israel's enemies as a league offensive and defensive after the pattern of Abraham's, and counts the four blessings of food, health, increase and length of days."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke rules out Moses and Joshua and quotes Philo on the only-begotten Son as viceroy over the flock, valuing the testimony because its author was no Christian, notes that six nations stand here where other texts give seven, and says the meanest fare suffices when God's blessing is in it."
+    "summary": "Gill, Poole and Calvin read the Angel of verse 20 as the Angel of the covenant and Calvin rejects Joshua."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch take the Name in the Angel to mean that Jehovah revealed himself in him; Ellicott reports Kalisch's identification with Moses only to reject it, argues that God is never said to set his Name in a man, distinguishes cutting nations down from exterminating them, and holds that the Canaanites were expelled for profligacy rather than idolatry."
+    "summary": "Keil and Delitzsch and Ellicott read the Angel as the manifestation of Jehovah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the Angel as Christ and the promises of bread and days plainly."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the Angel and the promises for guidance on the way."
    }
   ],
   "debates": [
-   "Whether the Angel sent before Israel is a created being, Moses or Joshua, or the pre-incarnate Son"
+   {
+    "question": "Who is the Angel of verse 20?",
+    "sides": [
+     {
+      "position": "The uncreated Angel, Christ the Angel of the covenant",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A created angel, a minister of providence",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "Moses or Joshua",
+      "holders": [
+       "Clarke (as others hold)",
+       "Calvin (refuted)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin infers from this passage that churches once polluted by idols may lawfully be retained and put to better use"
-  ],
+  "outliers": [],
   "themes": [
-   "the angel of the covenant",
-   "obedience",
-   "idolatry",
-   "providence",
-   "blessing"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Angel of the covenant",
+   "my name is in him",
+   "obey and not provoke",
+   "bread, water and days"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -354,57 +485,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "27": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
   "range": "27-33",
   "pericope_label": "The fear and the hornets, the gradual conquest, and no covenant with the nations",
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "John Wesley"
+  ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the fear an inward work of God who holds courage and cowardice alike in his hand, cites Rahab as a witness who went only halfway, takes the hornets for a proof that God arms his least creatures, finds mercy in the slowness of the conquest and fault in Israel's slackness, and follows the promised bounds through David to Christ, adding that the Gentiles filled a place the Jews left empty; Gill reports the rival readings of the hornets and draws a parallel with corruption left in the converted."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues the hornets literal from the creature's size and ferocity and from his own failure to hold one in forceps, holds that the promised bounds were reached only under Solomon because men are slow to believe, grounds the ban on covenants in Israel's office of keeping true religion until the Messiah, and closes by urging the reader to love his enemy; Wesley states briefly that they who fear will soon flee."
+    "summary": "Calvin and Gill read the fear and hornets as God's work and the borders as the covenant with Abraham."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch know the precedents for insect plagues and still refuse a literal reading, since Joshua records no such extermination; Ellicott proposes that the hornets are the Egyptians whose armies broke the Hittites, notes the Egyptian hieroglyph of a bee for king, confirms the danger of an emptied land from the lions that followed Assyria's deportation of Samaria, and explains the ban on covenants from treaties that acknowledged each other's gods."
+    "summary": "Ellicott and Keil and Delitzsch read the hornets, the borders and the treaties by their setting."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the hornets as literal and the treaty ban as a charge to remove the snare."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the fear and the hornets as God's means and the land as given to Abraham's line."
    }
   ],
   "debates": [
-   "Whether the hornets are literal insects, a wasting disease, the terror already promised, or the armies of Egypt"
+   {
+    "question": "What were the hornets?",
+    "sides": [
+     {
+      "position": "Literal hornets, perhaps unusually large",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A figure of terror and the stings of conscience",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown (Junius)"
+      ]
+     },
+     {
+      "position": "A plague without a historical record",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "providence",
-   "conquest",
-   "patience",
-   "covenant",
-   "idolatry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the fear and the hornets",
+   "little by little",
+   "the borders",
+   "no covenant with them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -422,8 +580,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  }

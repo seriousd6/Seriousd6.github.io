@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**119 of 277 batches live, 0 written and awaiting review, 3 assigned, 155 open; 4124 of 9486 keys live.**
+**122 of 277 batches live, 0 written and awaiting review, 3 assigned, 152 open; 4239 of 9486 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -137,16 +137,16 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 113 | revelation 1 (6); revelation 2 (8); revelation 3 (7); revelation 4 (9); revelation 5 (8) | 38 | live | 90818a405 |
 | 114 | revelation 6 (8); revelation 7 (6); revelation 8 (7); revelation 9 (7); revelation 10 (6) | 34 | live | 90818a405 |
 | 115 | revelation 11 (9); revelation 12 (8); revelation 13 (10); revelation 14 (6); revelation 15 (4) | 37 | live | d27208134 |
-| 116 | revelation 16 (11); revelation 17 (6); revelation 18 (6); revelation 19 (7); revelation 20 (10) | 40 | assigned | B - Reader helper, 2026-12-23 |
+| 116 | revelation 16 (11); revelation 17 (6); revelation 18 (6); revelation 19 (7); revelation 20 (10) | 40 | live | this push |
 | 117 | revelation 21 (12); revelation 22 (5) | 17 | live | d27208134 |
 | 118 | exodus 1 (6); exodus 2 (6); exodus 3 (9); exodus 4 (8); exodus 5 (7) | 36 | live | 90818a405 |
 | 119 | exodus 6 (6); exodus 7 (8); exodus 8 (6); exodus 9 (7); exodus 10 (7); exodus 11 (3) | 37 | live | 90818a405 |
 | 120 | exodus 12 (12); exodus 13 (10); exodus 14 (7); exodus 15 (6) | 35 | live | 90818a405 |
-| 121 | exodus 16 (16); exodus 17 (3); exodus 18 (8); exodus 19 (9) | 36 | assigned | B - Reader helper, 2026-12-23 |
-| 122 | exodus 20 (15); exodus 21 (5); exodus 22 (7); exodus 23 (6); exodus 24 (6) | 39 | assigned | B - Reader helper, 2026-12-23 |
-| 123 | exodus 25 (22); exodus 26 (8); exodus 27 (5) | 35 | open |  |
-| 124 | exodus 28 (11); exodus 29 (11); exodus 30 (14); exodus 31 (3) | 39 | open |  |
-| 125 | exodus 32 (5); exodus 33 (9); exodus 34 (10); exodus 35 (4); exodus 36 (8); exodus 37 (4) | 40 | open |  |
+| 121 | exodus 16 (16); exodus 17 (3); exodus 18 (8); exodus 19 (9) | 36 | live | this push |
+| 122 | exodus 20 (15); exodus 21 (5); exodus 22 (7); exodus 23 (6); exodus 24 (6) | 39 | live | this push |
+| 123 | exodus 25 (22); exodus 26 (8); exodus 27 (5) | 35 | assigned | B - Reader helper, 2026-12-23 |
+| 124 | exodus 28 (11); exodus 29 (11); exodus 30 (14); exodus 31 (3) | 39 | assigned | B - Reader helper, 2026-12-23 |
+| 125 | exodus 32 (5); exodus 33 (9); exodus 34 (10); exodus 35 (4); exodus 36 (8); exodus 37 (4) | 40 | assigned | B - Reader helper, 2026-12-23 |
 | 126 | exodus 38 (4); exodus 39 (8); exodus 40 (10) | 22 | open |  |
 | 127 | proverbs 1 (6); proverbs 2 (4); proverbs 3 (7); proverbs 4 (4); proverbs 5 (4); proverbs 6 (5); proverbs 7 (4) | 34 | open |  |
 | 128 | proverbs 8 (7); proverbs 9 (4); proverbs 10 (6); proverbs 11 (6); proverbs 12 (5); proverbs 13 (3); proverbs 14 (6) | 37 | open |  |
