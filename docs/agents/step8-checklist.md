@@ -11,14 +11,14 @@ Step 8 is section F of [site-evaluation-and-improvement.md](../plans/site-evalua
 | 1. Voice filter with Era and Tradition chips | live 2026-12-20 | c40c6ee19 |
 | 2. Gospels and Acts summaries with "Start with this" (first 150, then the 42 batches below) | live 2026-12-21 | 3b922055d |
 | 3. Church Fathers on the Old Testament (Gregory on Job, Hippolytus, Origen on Ezekiel, Dionysius, Gregory of Nyssa, Theophilus, Julius Africanus, Hilary on Psalms; reader `fathers` in `scripts/import-commentary-sources.py`; human translations only) | live 2026-12-21 | 0a243f433 |
-| 4. The synthesis refresh for the letters, Genesis, Psalms and Isaiah (batches 43–112, 2,523 keys) | started 2026-12-22 on David's word, three helpers (B - Reader runs them; N - theology reviews) | |
-| Not yet: Revelation and the rest of the Old Testament | waiting for David's word | |
+| 4. The synthesis refresh for the letters, Genesis, Psalms and Isaiah (batches 43–112, 2,523 keys) | live 2026-12-23 | f4c6a2ab8 |
+| 5. The synthesis refresh for Revelation and the rest of the Old Testament (batches 113–277, 5,596 keys, ordered by how often groups study each book) | started 2026-12-23 on David's word, three helpers (B - Reader runs them; N - theology reviews) | |
 
 Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-review-log.md); the procedure is [doctrine-review.md](doctrine-review.md).
 
 ## Batches
 
-**112 of 112 batches live, 0 written and awaiting review, 0 assigned, 0 open; 3890 of 3890 keys live.**
+**112 of 277 batches live, 0 written and awaiting review, 5 assigned, 160 open; 3890 of 9486 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -134,3 +134,168 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 110 | isaiah 44 (9); isaiah 45 (7); isaiah 46 (5); isaiah 47 (6); isaiah 48 (6); isaiah 49 (4); isaiah 50 (2) | 39 | live | aa01474a4 |
 | 111 | isaiah 51 (3); isaiah 52 (3); isaiah 53 (4); isaiah 54 (7); isaiah 55 (3); isaiah 56 (4); isaiah 57 (4); isaiah 58 (3); isaiah 59 (8) | 39 | live | aa01474a4 |
 | 112 | isaiah 60 (4); isaiah 61 (5); isaiah 62 (2); isaiah 63 (8); isaiah 64 (5); isaiah 65 (9); isaiah 66 (10) | 43 | live | f4c6a2ab8 |
+| 113 | revelation 1 (6); revelation 2 (8); revelation 3 (7); revelation 4 (9); revelation 5 (8) | 38 | assigned | B - Reader helper, 2026-12-23 |
+| 114 | revelation 6 (8); revelation 7 (6); revelation 8 (7); revelation 9 (7); revelation 10 (6) | 34 | assigned | B - Reader helper, 2026-12-23 |
+| 115 | revelation 11 (9); revelation 12 (8); revelation 13 (10); revelation 14 (6); revelation 15 (4) | 37 | open |  |
+| 116 | revelation 16 (11); revelation 17 (6); revelation 18 (6); revelation 19 (7); revelation 20 (10) | 40 | open |  |
+| 117 | revelation 21 (12); revelation 22 (5) | 17 | open |  |
+| 118 | exodus 1 (6); exodus 2 (6); exodus 3 (9); exodus 4 (8); exodus 5 (7) | 36 | assigned | B - Reader helper, 2026-12-23 |
+| 119 | exodus 6 (6); exodus 7 (8); exodus 8 (6); exodus 9 (7); exodus 10 (7); exodus 11 (3) | 37 | assigned | B - Reader helper, 2026-12-23 |
+| 120 | exodus 12 (12); exodus 13 (10); exodus 14 (7); exodus 15 (6) | 35 | assigned | B - Reader helper, 2026-12-23 |
+| 121 | exodus 16 (16); exodus 17 (3); exodus 18 (8); exodus 19 (9) | 36 | open |  |
+| 122 | exodus 20 (15); exodus 21 (5); exodus 22 (7); exodus 23 (6); exodus 24 (6) | 39 | open |  |
+| 123 | exodus 25 (22); exodus 26 (8); exodus 27 (5) | 35 | open |  |
+| 124 | exodus 28 (11); exodus 29 (11); exodus 30 (14); exodus 31 (3) | 39 | open |  |
+| 125 | exodus 32 (5); exodus 33 (9); exodus 34 (10); exodus 35 (4); exodus 36 (8); exodus 37 (4) | 40 | open |  |
+| 126 | exodus 38 (4); exodus 39 (8); exodus 40 (10) | 22 | open |  |
+| 127 | proverbs 1 (6); proverbs 2 (4); proverbs 3 (7); proverbs 4 (4); proverbs 5 (4); proverbs 6 (5); proverbs 7 (4) | 34 | open |  |
+| 128 | proverbs 8 (7); proverbs 9 (4); proverbs 10 (6); proverbs 11 (6); proverbs 12 (5); proverbs 13 (3); proverbs 14 (6) | 37 | open |  |
+| 129 | proverbs 15 (5); proverbs 16 (5); proverbs 17 (6); proverbs 18 (6); proverbs 19 (8); proverbs 20 (9) | 39 | open |  |
+| 130 | proverbs 21 (5); proverbs 22 (7); proverbs 23 (6); proverbs 24 (8); proverbs 25 (6); proverbs 26 (5) | 37 | open |  |
+| 131 | proverbs 27 (6); proverbs 28 (5); proverbs 29 (4); proverbs 30 (10); proverbs 31 (6) | 31 | open |  |
+| 132 | daniel 1 (4); daniel 2 (10); daniel 3 (5); daniel 4 (9); daniel 5 (11) | 39 | open |  |
+| 133 | daniel 6 (13); daniel 7 (10); daniel 8 (12) | 35 | open |  |
+| 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | open |  |
+| 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | open |  |
+| 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | open |  |
+| 137 | jeremiah 9 (7); jeremiah 10 (12); jeremiah 11 (5); jeremiah 12 (5); jeremiah 13 (8) | 37 | open |  |
+| 138 | jeremiah 14 (9); jeremiah 15 (5); jeremiah 16 (6); jeremiah 17 (7); jeremiah 18 (4); jeremiah 19 (7) | 38 | open |  |
+| 139 | jeremiah 20 (9); jeremiah 21 (6); jeremiah 22 (7); jeremiah 23 (14); jeremiah 24 (3) | 39 | open |  |
+| 140 | jeremiah 25 (8); jeremiah 26 (5); jeremiah 27 (8); jeremiah 28 (4); jeremiah 29 (8) | 33 | open |  |
+| 141 | jeremiah 30 (8); jeremiah 31 (12); jeremiah 32 (8); jeremiah 33 (11) | 39 | open |  |
+| 142 | jeremiah 34 (6); jeremiah 35 (6); jeremiah 36 (5); jeremiah 37 (6); jeremiah 38 (4); jeremiah 39 (5); jeremiah 40 (5) | 37 | open |  |
+| 143 | jeremiah 41 (6); jeremiah 42 (3); jeremiah 43 (2); jeremiah 44 (8); jeremiah 45 (2); jeremiah 46 (5); jeremiah 47 (4) | 30 | open |  |
+| 144 | jeremiah 48 (12); jeremiah 49 (12); jeremiah 50 (13) | 37 | open |  |
+| 145 | jeremiah 51 (17); jeremiah 52 (5) | 22 | open |  |
+| 146 | deuteronomy 1 (9); deuteronomy 2 (10); deuteronomy 3 (4) | 23 | open |  |
+| 147 | deuteronomy 4 (32); deuteronomy 5 (5) | 37 | open |  |
+| 148 | deuteronomy 6 (7); deuteronomy 7 (6); deuteronomy 8 (6); deuteronomy 9 (5); deuteronomy 10 (9); deuteronomy 11 (7) | 40 | open |  |
+| 149 | deuteronomy 12 (5); deuteronomy 13 (5); deuteronomy 14 (8); deuteronomy 15 (6); deuteronomy 16 (7); deuteronomy 17 (6) | 37 | open |  |
+| 150 | deuteronomy 18 (10); deuteronomy 19 (5); deuteronomy 20 (5); deuteronomy 21 (12); deuteronomy 22 (7) | 39 | open |  |
+| 151 | deuteronomy 23 (7); deuteronomy 24 (5); deuteronomy 25 (5); deuteronomy 26 (4); deuteronomy 27 (5) | 26 | open |  |
+| 152 | deuteronomy 28 (31); deuteronomy 29 (8) | 39 | open |  |
+| 153 | deuteronomy 30 (5); deuteronomy 31 (9); deuteronomy 32 (12); deuteronomy 33 (7); deuteronomy 34 (3) | 36 | open |  |
+| 154 | joshua 1 (18); joshua 2 (7); joshua 3 (3); joshua 4 (6); joshua 5 (5) | 39 | open |  |
+| 155 | joshua 6 (6); joshua 7 (6); joshua 8 (5); joshua 9 (6); joshua 10 (10) | 33 | open |  |
+| 156 | joshua 11 (10); joshua 12 (24); joshua 13 (5) | 39 | open |  |
+| 157 | joshua 14 (4); joshua 15 (16); joshua 16 (3); joshua 17 (9); joshua 18 (5) | 37 | open |  |
+| 158 | joshua 19 (18); joshua 20 (2) | 20 | open |  |
+| 159 | joshua 21 (45); joshua 22 (4); joshua 23 (3); joshua 24 (6) | 58 | open |  |
+| 160 | judges 1 (5); judges 2 (5); judges 3 (9); judges 4 (8); judges 5 (11) | 38 | open |  |
+| 161 | judges 6 (17); judges 7 (6); judges 8 (8); judges 9 (6) | 37 | open |  |
+| 162 | judges 10 (4); judges 11 (10); judges 12 (2); judges 13 (6); judges 14 (5); judges 15 (5); judges 16 (7) | 39 | open |  |
+| 163 | judges 17 (4); judges 18 (6); judges 19 (7); judges 20 (9); judges 21 (5) | 31 | open |  |
+| 164 | ruth 1 (8); ruth 2 (3); ruth 3 (4); ruth 4 (5) | 20 | open |  |
+| 165 | 1samuel 1 (8); 1samuel 2 (8); 1samuel 3 (5); 1samuel 4 (9); 1samuel 5 (2); 1samuel 6 (5) | 37 | open |  |
+| 166 | 1samuel 7 (5); 1samuel 8 (7); 1samuel 9 (21); 1samuel 10 (5) | 38 | open |  |
+| 167 | 1samuel 11 (5); 1samuel 12 (22); 1samuel 13 (4); 1samuel 14 (5); 1samuel 15 (4); 1samuel 16 (4) | 44 | open |  |
+| 168 | 1samuel 17 (58) | 58 | open |  |
+| 169 | 1samuel 18 (7); 1samuel 19 (8); 1samuel 20 (24) | 39 | open |  |
+| 170 | 1samuel 21 (4); 1samuel 22 (5); 1samuel 23 (4); 1samuel 24 (4); 1samuel 25 (7); 1samuel 26 (6); 1samuel 27 (3) | 33 | open |  |
+| 171 | 1samuel 28 (10); 1samuel 29 (3); 1samuel 30 (5); 1samuel 31 (4) | 22 | open |  |
+| 172 | 2samuel 1 (4); 2samuel 2 (4); 2samuel 3 (5); 2samuel 4 (3); 2samuel 5 (4); 2samuel 6 (4); 2samuel 7 (5); 2samuel 8 (8); 2samuel 9 (2) | 39 | open |  |
+| 173 | 2samuel 10 (3); 2samuel 11 (15); 2samuel 12 (20) | 38 | open |  |
+| 174 | 2samuel 13 (20); 2samuel 14 (7); 2samuel 15 (5); 2samuel 16 (3); 2samuel 17 (9) | 44 | open |  |
+| 175 | 2samuel 18 (33) | 33 | open |  |
+| 176 | 2samuel 19 (12); 2samuel 20 (6); 2samuel 21 (4); 2samuel 22 (4) | 26 | open |  |
+| 177 | 2samuel 23 (19) | 19 | open |  |
+| 178 | 2samuel 24 (25) | 25 | open |  |
+| 179 | 1kings 1 (6); 1kings 2 (5); 1kings 3 (3); 1kings 4 (4); 1kings 5 (18) | 36 | open |  |
+| 180 | 1kings 6 (6); 1kings 7 (15) | 21 | open |  |
+| 181 | 1kings 8 (25); 1kings 9 (5); 1kings 10 (4) | 34 | open |  |
+| 182 | 1kings 11 (17); 1kings 12 (5); 1kings 13 (3); 1kings 14 (9); 1kings 15 (4); 1kings 16 (6); 1kings 17 (3) | 47 | open |  |
+| 183 | 1kings 18 (46) | 46 | open |  |
+| 184 | 1kings 19 (4); 1kings 20 (9); 1kings 21 (6); 1kings 22 (8) | 27 | open |  |
+| 185 | 2kings 1 (3); 2kings 2 (8); 2kings 3 (5); 2kings 4 (4); 2kings 5 (6); 2kings 6 (4); 2kings 7 (4) | 34 | open |  |
+| 186 | 2kings 8 (29); 2kings 9 (8) | 37 | open |  |
+| 187 | 2kings 10 (17); 2kings 11 (21) | 38 | open |  |
+| 188 | 2kings 12 (3); 2kings 13 (3); 2kings 14 (9) | 15 | open |  |
+| 189 | 2kings 15 (38) | 38 | open |  |
+| 190 | 2kings 16 (4); 2kings 17 (7); 2kings 18 (14) | 25 | open |  |
+| 191 | 2kings 19 (36) | 36 | open |  |
+| 192 | 2kings 20 (20); 2kings 21 (3); 2kings 22 (2); 2kings 23 (5); 2kings 24 (4); 2kings 25 (3) | 37 | open |  |
+| 193 | nehemiah 1 (11); nehemiah 2 (4); nehemiah 3 (10); nehemiah 4 (3); nehemiah 5 (3); nehemiah 6 (4); nehemiah 7 (5) | 40 | open |  |
+| 194 | nehemiah 8 (3); nehemiah 9 (4); nehemiah 10 (7); nehemiah 11 (10); nehemiah 12 (10) | 34 | open |  |
+| 195 | nehemiah 13 (20) | 20 | open |  |
+| 196 | esther 1 (4); esther 2 (4); esther 3 (3); esther 4 (4); esther 5 (3); esther 6 (14); esther 7 (3); esther 8 (4); esther 9 (6); esther 10 (1) | 46 | open |  |
+| 197 | ezra 1 (2); ezra 2 (30); ezra 3 (2); ezra 4 (5) | 39 | open |  |
+| 198 | ezra 5 (17); ezra 6 (4) | 21 | open |  |
+| 199 | ezra 7 (25); ezra 8 (9); ezra 9 (2); ezra 10 (5) | 41 | open |  |
+| 200 | job 1 (4); job 2 (3); job 3 (6); job 4 (4); job 5 (3); job 6 (9); job 7 (4) | 33 | open |  |
+| 201 | job 8 (22); job 9 (9); job 10 (5); job 11 (4) | 40 | open |  |
+| 202 | job 12 (4); job 13 (28); job 14 (4) | 36 | open |  |
+| 203 | job 15 (7); job 16 (8); job 17 (5) | 20 | open |  |
+| 204 | job 18 (21); job 19 (6); job 20 (11) | 38 | open |  |
+| 205 | job 21 (34) | 34 | open |  |
+| 206 | job 22 (17); job 23 (17); job 24 (5) | 39 | open |  |
+| 207 | job 25 (6); job 26 (4); job 27 (5) | 15 | open |  |
+| 208 | job 28 (28) | 28 | open |  |
+| 209 | job 29 (25) | 25 | open |  |
+| 210 | job 30 (31) | 31 | open |  |
+| 211 | job 31 (10); job 32 (22); job 33 (6) | 38 | open |  |
+| 212 | job 34 (37); job 35 (3) | 40 | open |  |
+| 213 | job 36 (33) | 33 | open |  |
+| 214 | job 37 (24); job 38 (16) | 40 | open |  |
+| 215 | job 39 (30); job 40 (4) | 34 | open |  |
+| 216 | job 41 (34); job 42 (4) | 38 | open |  |
+| 217 | ecclesiastes 1 (7); ecclesiastes 2 (5); ecclesiastes 3 (4); ecclesiastes 4 (4); ecclesiastes 5 (5); ecclesiastes 6 (4); ecclesiastes 7 (7); ecclesiastes 8 (4) | 40 | open |  |
+| 218 | ecclesiastes 9 (7); ecclesiastes 10 (4); ecclesiastes 11 (3); ecclesiastes 12 (4) | 18 | open |  |
+| 219 | jonah 1 (9); jonah 2 (5); jonah 3 (5); jonah 4 (5) | 24 | open |  |
+| 220 | micah 1 (8); micah 2 (6); micah 3 (4); micah 4 (6); micah 5 (9); micah 6 (6); micah 7 (10) | 49 | open |  |
+| 221 | hosea 1 (7); hosea 2 (10); hosea 3 (3); hosea 4 (11); hosea 5 (9) | 40 | open |  |
+| 222 | hosea 6 (5); hosea 7 (8); hosea 8 (7); hosea 9 (8); hosea 10 (8) | 36 | open |  |
+| 223 | hosea 11 (8); hosea 12 (8); hosea 13 (8); hosea 14 (5) | 29 | open |  |
+| 224 | amos 1 (6); amos 2 (5); amos 3 (5); amos 4 (5); amos 5 (12) | 33 | open |  |
+| 225 | amos 6 (8); amos 7 (5); amos 8 (7); amos 9 (6) | 26 | open |  |
+| 226 | malachi 1 (4); malachi 2 (5); malachi 3 (6); malachi 4 (3) | 18 | open |  |
+| 227 | habakkuk 1 (8); habakkuk 2 (13); habakkuk 3 (9) | 30 | open |  |
+| 228 | joel 1 (6); joel 2 (13); joel 3 (9) | 28 | open |  |
+| 229 | zechariah 1 (6); zechariah 2 (3); zechariah 3 (3); zechariah 4 (3); zechariah 5 (2); zechariah 6 (5); zechariah 7 (3); zechariah 8 (5); zechariah 9 (7) | 37 | open |  |
+| 230 | zechariah 10 (4); zechariah 11 (5); zechariah 12 (3); zechariah 13 (4); zechariah 14 (6) | 22 | open |  |
+| 231 | haggai 1 (6); haggai 2 (8) | 14 | open |  |
+| 232 | obadiah 1 (9) | 9 | open |  |
+| 233 | nahum 1 (6); nahum 2 (4); nahum 3 (6) | 16 | open |  |
+| 234 | zephaniah 1 (8); zephaniah 2 (8); zephaniah 3 (10) | 26 | open |  |
+| 235 | ezekiel 1 (12); ezekiel 2 (4); ezekiel 3 (9); ezekiel 4 (3); ezekiel 5 (4); ezekiel 6 (5) | 37 | open |  |
+| 236 | ezekiel 7 (8); ezekiel 8 (3); ezekiel 9 (3); ezekiel 10 (4); ezekiel 11 (6); ezekiel 12 (6); ezekiel 13 (8) | 38 | open |  |
+| 237 | ezekiel 14 (8); ezekiel 15 (2); ezekiel 16 (15); ezekiel 17 (4); ezekiel 18 (6); ezekiel 19 (4) | 39 | open |  |
+| 238 | ezekiel 20 (7); ezekiel 21 (5); ezekiel 22 (5); ezekiel 23 (9); ezekiel 24 (4); ezekiel 25 (5); ezekiel 26 (3) | 38 | open |  |
+| 239 | ezekiel 27 (4); ezekiel 28 (6); ezekiel 29 (6); ezekiel 30 (2); ezekiel 31 (3); ezekiel 32 (4); ezekiel 33 (5); ezekiel 34 (5); ezekiel 35 (3) | 38 | open |  |
+| 240 | ezekiel 36 (4); ezekiel 37 (2); ezekiel 38 (5); ezekiel 39 (4); ezekiel 40 (4); ezekiel 41 (4); ezekiel 42 (2); ezekiel 43 (7); ezekiel 44 (3); ezekiel 45 (3); ezekiel 46 (3); ezekiel 47 (4); ezekiel 48 (4) | 49 | open |  |
+| 241 | leviticus 1 (5); leviticus 2 (4); leviticus 3 (3); leviticus 4 (6); leviticus 5 (5); leviticus 6 (8) | 31 | open |  |
+| 242 | leviticus 7 (11); leviticus 8 (10); leviticus 9 (5); leviticus 10 (7) | 33 | open |  |
+| 243 | leviticus 11 (15); leviticus 12 (2); leviticus 13 (10); leviticus 14 (12) | 39 | open |  |
+| 244 | leviticus 15 (5); leviticus 16 (5); leviticus 17 (3); leviticus 18 (9); leviticus 19 (11); leviticus 20 (6) | 39 | open |  |
+| 245 | leviticus 21 (7); leviticus 22 (4); leviticus 23 (8); leviticus 24 (6); leviticus 25 (10); leviticus 26 (6); leviticus 27 (8) | 49 | open |  |
+| 246 | numbers 1 (5); numbers 2 (5); numbers 3 (10); numbers 4 (9); numbers 5 (5); numbers 6 (6) | 40 | open |  |
+| 247 | numbers 7 (19); numbers 8 (6); numbers 9 (5); numbers 10 (10) | 40 | open |  |
+| 248 | numbers 11 (6); numbers 12 (4); numbers 13 (8); numbers 14 (8); numbers 15 (7) | 33 | open |  |
+| 249 | numbers 16 (13); numbers 17 (3); numbers 18 (4); numbers 19 (5); numbers 20 (8); numbers 21 (6) | 39 | open |  |
+| 250 | numbers 22 (19); numbers 23 (7); numbers 24 (6); numbers 25 (4) | 36 | open |  |
+| 251 | numbers 26 (12); numbers 27 (6); numbers 28 (5); numbers 29 (5); numbers 30 (3); numbers 31 (9) | 40 | open |  |
+| 252 | numbers 32 (11); numbers 33 (9); numbers 34 (8); numbers 35 (3); numbers 36 (3) | 34 | open |  |
+| 253 | songofsolomon 1 (6); songofsolomon 2 (3); songofsolomon 3 (2); songofsolomon 4 (5); songofsolomon 5 (4); songofsolomon 6 (4); songofsolomon 7 (3); songofsolomon 8 (4) | 31 | open |  |
+| 254 | lamentations 1 (8); lamentations 2 (6); lamentations 3 (13); lamentations 4 (8); lamentations 5 (7) | 42 | open |  |
+| 255 | 1chronicles 1 (8) | 8 | open |  |
+| 256 | 1chronicles 2 (47) | 47 | open |  |
+| 257 | 1chronicles 3 (3); 1chronicles 4 (10); 1chronicles 5 (5) | 18 | open |  |
+| 258 | 1chronicles 6 (59) | 59 | open |  |
+| 259 | 1chronicles 7 (40) | 40 | open |  |
+| 260 | 1chronicles 8 (4); 1chronicles 9 (16); 1chronicles 10 (3); 1chronicles 11 (5) | 28 | open |  |
+| 261 | 1chronicles 12 (18); 1chronicles 13 (2); 1chronicles 14 (3); 1chronicles 15 (5); 1chronicles 16 (5); 1chronicles 17 (4); 1chronicles 18 (3) | 40 | open |  |
+| 262 | 1chronicles 19 (3); 1chronicles 20 (3); 1chronicles 21 (7); 1chronicles 22 (3); 1chronicles 23 (3) | 19 | open |  |
+| 263 | 1chronicles 24 (30) | 30 | open |  |
+| 264 | 1chronicles 25 (21) | 21 | open |  |
+| 265 | 1chronicles 26 (32) | 32 | open |  |
+| 266 | 1chronicles 27 (34) | 34 | open |  |
+| 267 | 1chronicles 28 (8); 1chronicles 29 (7) | 15 | open |  |
+| 268 | 2chronicles 1 (3); 2chronicles 2 (18); 2chronicles 3 (4); 2chronicles 4 (4) | 29 | open |  |
+| 269 | 2chronicles 5 (13); 2chronicles 6 (8); 2chronicles 7 (5); 2chronicles 8 (4) | 30 | open |  |
+| 270 | 2chronicles 9 (29); 2chronicles 10 (3); 2chronicles 11 (4); 2chronicles 12 (4) | 40 | open |  |
+| 271 | 2chronicles 13 (22); 2chronicles 14 (3); 2chronicles 15 (3); 2chronicles 16 (3) | 31 | open |  |
+| 272 | 2chronicles 17 (19); 2chronicles 18 (5); 2chronicles 19 (3) | 27 | open |  |
+| 273 | 2chronicles 20 (37); 2chronicles 21 (2) | 39 | open |  |
+| 274 | 2chronicles 22 (2); 2chronicles 23 (21); 2chronicles 24 (4); 2chronicles 25 (5); 2chronicles 26 (4); 2chronicles 27 (2) | 38 | open |  |
+| 275 | 2chronicles 28 (5); 2chronicles 29 (10); 2chronicles 30 (18) | 33 | open |  |
+| 276 | 2chronicles 31 (8); 2chronicles 32 (6); 2chronicles 33 (25) | 39 | open |  |
+| 277 | 2chronicles 34 (5); 2chronicles 35 (9); 2chronicles 36 (23) | 37 | open |  |

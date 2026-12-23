@@ -15,7 +15,14 @@ passages were done first; the remaining 1,367 keys were split into 42 batches (a
 **The synthesis refresh (batches 43–112).** David gave the word on 2026-12-22 ("continue the synthesis
 refresh, you can have 3 helpers"): the same rewrite, with start lines, for the letters (Romans to Jude), Genesis,
 Psalms and Isaiah, 2,523 keys in 70 batches of whole chapters. B - Reader runs the helpers in its worktree
-(`kbs-reader`); N - theology reviews there and B - Reader ships. Revelation and the rest of the OT are not in it.
+(`kbs-reader`); N - theology reviews there and B - Reader ships. All live 2026-12-23 (f4c6a2ab8).
+
+**The second refresh (batches 113–277).** David, 2026-12-23: "ensure all the synthesis commentaries are complete
+before working on the studies". The same rewrite for Revelation and the 35 Old Testament books not yet done, 5,596
+keys in 165 batches, one book per batch, ordered by how often groups study each book: Revelation, Exodus, Proverbs,
+Daniel, Jeremiah, Deuteronomy, Joshua to Ruth, Samuel and Kings, Nehemiah, Esther, Ezra, Job, Ecclesiastes, the
+minor prophets, Ezekiel, Leviticus, Numbers, Song of Songs, Lamentations, Chronicles. Same roles; study guides wait
+until it is done.
 
 **Roles.** N - theology reviews every entry for doctrine before it is published, and publishes. Helpers
 (Sonnet subagents, at most two running at once, David's rule; three for the synthesis refresh, his word of 2026-12-22) write the batches. B - Mgr refreshes the
@@ -497,5 +504,5 @@ points that bear on its chapters, from section 2. Add `"assigned": "<who>, <date
 - **Never hand-edit `APP_CACHE_V` or `DATA_VERSIONS`** in sw.js; the build stamps them.
 - **Licensed Bible versions and non-Christian scriptures stay off the public site** (box only).
 - **Church Fathers: human translations only.**
-- **The synthesis refresh is approved** (letters, Genesis, Psalms, Isaiah; 2026-12-22). Revelation and the rest of
-  the OT still wait for David's word.
+- **The synthesis refresh is approved** for every book: letters, Genesis, Psalms, Isaiah (2026-12-22, live), then
+  Revelation and the rest of the OT (2026-12-23). New study guides wait until it is done.

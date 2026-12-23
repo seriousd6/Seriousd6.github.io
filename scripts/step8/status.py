@@ -80,8 +80,10 @@ STANDS = [
     'Gregory of Nyssa, Theophilus, Julius Africanus, Hilary on Psalms; reader `fathers` in '
     '`scripts/import-commentary-sources.py`; human translations only) | live 2026-12-21 | 0a243f433 |',
     '| 4. The synthesis refresh for the letters, Genesis, Psalms and Isaiah (batches 43–112, 2,523 keys) | '
-    'started 2026-12-22 on David\'s word, three helpers (B - Reader runs them; N - theology reviews) | |',
-    '| Not yet: Revelation and the rest of the Old Testament | waiting for David\'s word | |', '',
+    'live 2026-12-23 | f4c6a2ab8 |',
+    '| 5. The synthesis refresh for Revelation and the rest of the Old Testament (batches 113–277, 5,596 keys, '
+    'ordered by how often groups study each book) | started 2026-12-23 on David\'s word, three helpers '
+    '(B - Reader runs them; N - theology reviews) | |', '',
     'Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-review-log.md); '
     'the procedure is [doctrine-review.md](doctrine-review.md).', '',
     '## Batches', '']
