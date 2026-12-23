@@ -132,6 +132,10 @@ Library each have their own, which search only themselves, in their own way.
    other groups' 280 KB, and came about 3 s after the verses (cold, slow 4G). They are now fetched as soon as the verses
    are found, at low priority, and parsed when the group is drawn: the group 8.0 → 7.2 s, the verses unchanged. Started
    with the search itself it came with the verses but cost them 0.2-0.5 s, so it waits for the verses to be found.
+
+   **The Search page's base files** (2026-12-23): `<link rel="preload" as="fetch">` for words, topics, fame and
+   notes-at (95 KB) in the page's head; they began only once the page's scripts had run (2.0 s cold, slow 4G). First
+   verse, interleaved runs: 5.19 → 4.53 s and 4.84 → 4.53 s. Preloading the scripts' chunks too changed nothing.
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.
