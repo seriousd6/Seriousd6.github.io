@@ -346,7 +346,7 @@ seat" are readings among the voices rather than church positions: give the readi
   13:8-10). Many teach a threefold division, moral, ceremonial and civil (Aquinas, Summa I-II q. 99; Calvin;
   Westminster Confession 19.3-5); Lutherans speak of law and gospel and the uses of the law (Formula of Concord 6);
   dispensational teachers hold that the Law of Moses as a whole was given to Israel and that its moral content binds
-  Christians as restated in the New Testament (Scofield). On "a statute for ever": the voices read it as for the
+  Christians as restated in the New Testament (Scofield). On "an ordinance for ever" (12:14): the voices read it as for the
   whole age of that covenant, or fulfilled for ever in Christ. For the Sabbath, point to Hebrews 4:9.
 - *The atonement* (seat: Exodus 12:13). Firm: Christ died for our sins as the one sacrifice, the righteous for the
   unrighteous (1 Corinthians 15:3; 1 Peter 3:18; Hebrews 9:26), and the Passover lamb and the sacrifices point to him
