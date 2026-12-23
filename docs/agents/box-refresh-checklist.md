@@ -4,8 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: 188d841c6 (2026-12-23 00:45; B - Mgr updates this line after each refresh). Everything sent so far is on
-  it: Step 8 through Jude, all of Genesis and all 150 Psalms, all of Isaiah: the synthesis refresh is complete (B - Reader), all 66 book zooms, book-shapes and teaching pictures, word barcodes, chiasms and the church family tree, cross-reference arcs, people network, a poster and an infographic page for every book (B - Visuals), answer page-pointer links (the apologist, 188af2792), Step 14 pieces 1-2 (N - Bible Study), site-wide and faster search (N - Bible Study).
+- Box at: 557ec488a (2026-12-23 09:40; B - Mgr updates this line after each refresh). Everything sent so far is on
+  it: Step 8 through Jude, all of Genesis and all 150 Psalms, all of Isaiah: the synthesis refresh is complete (B - Reader), all 66 book zooms, book-shapes and teaching pictures, word barcodes, chiasms and the church family tree, cross-reference arcs, people network, a poster and an infographic page for every book, the cross-reference explorer, the faster article auto-linker (B - Visuals), answer page-pointer links (the apologist, 188af2792), Step 14 complete, pieces 1-3, with N - theology's creed fixes (N - Bible Study), site-wide and faster search (N - Bible Study), the faster map background (B - Opt), the site menu without Questions and with one Learn the languages fold-out (B - Mgr, df19be1bf).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
