@@ -37,7 +37,7 @@ DIAGRAM = cards(
         ("Three canons", "Equal columns; each church names its own list.", [
             card("book", "Protestant: 66 books", "Women received back their dead, raised to life again.", "Hebrews 11:35",
                  [("Count", "39 Old Testament and 27 New Testament"),
-                  ("Basis", "the Hebrew Scriptures as the Old Testament; Westminster Confession 1.3 and the Thirty-nine Articles, article 6, set the deuterocanonical books (the Apocrypha) apart from Scripture"),
+                  ("Basis", "the Hebrew Scriptures as the Old Testament; Westminster Confession 1.3 and the Thirty-nine Articles, article 6, read the deuterocanonical books (the Apocrypha) \"for example of life and instruction of manners\" but not to establish any doctrine"),
                   ("Reads", "the first half from 1 Kings 17 and 2 Kings 4; the second may recall the martyrs of 2 Maccabees 7, read as history, not as Scripture")], tone="b", a="apocrypha"),
             card("book", "Catholic: 73 books", "Others were tortured and refused their release, so that they might gain a better resurrection.", "Hebrews 11:35",
                  [("Count", "46 Old Testament and 27 New Testament"),
@@ -45,7 +45,7 @@ DIAGRAM = cards(
                   ("Reads", "the second half as an echo of 2 Maccabees 7")], tone="a", a="deutero-canonical-books"),
             card("book", "Orthodox: a wider list", "that they might gain a better resurrection", "Hebrews 11:35",
                  [("Count", "the Catholic list and more, such as 3 Maccabees, 1 Esdras and Psalm 151; the lists differ a little between Orthodox churches"),
-                  ("Basis", "the Synod of Jerusalem (1672), in the Confession of Dositheus"),
+                  ("Basis", "the Synod of Jerusalem (1672) and the Greek Old Testament in the churches' use"),
                   ("Reads", "the second half as an echo of 2 Maccabees 7")], tone="c", a="deutero-canonical-books"),
         ]),
     ],
@@ -53,7 +53,8 @@ DIAGRAM = cards(
     views=[{"title": "Reading Hebrews 11:35",
             "text": "Hebrews 11 names people of faith from the Hebrew Scriptures, and verse 35 has two halves. "
                     "Catholic and Orthodox teaching hears in the second half an echo of 2 Maccabees 7, a book in their canons. "
-                    "Protestant teaching holds that the New Testament can recall a true event from a book without making the book Scripture, as Jude names a saying of Enoch (Jude 14), and keeps the Hebrew list as the Old Testament."}],
+                    "Protestant teaching holds that the New Testament can recall a true event from a book without making the book Scripture, as Jude names a saying of Enoch (Jude 14), and keeps the Hebrew list as the Old Testament. "
+                    "Catholic and Orthodox teaching does not rest the canon on this verse but on the Church's received use of the books (Trent, session 4)."}],
     refs=["Hebrews 11:35", "Luke 24:44", "2 Peter 3:15-16", "Colossians 4:16"],
     articles=["canon-of-scripture-the", "septuagint", "deutero-canonical-books", "canon-of-the-new-testament"],
     first_on=[],

@@ -35,7 +35,7 @@ DIAGRAM = cards(
                     "They teach differently how Adam's sin reaches his descendants. "
                     "The Catholic Church teaches that original sin is contracted, not committed: a state received by descent, not a personal fault, in which human nature is wounded but not totally corrupted (Catechism of the Catholic Church 404-405). "
                     "Reformed churches teach that Adam's guilt is counted to his descendants, who also inherit a corrupted nature (imputation; Westminster Confession 6.3). "
-                    "Orthodox churches speak of ancestral sin: the consequences, death and corruption, are inherited from Adam, not his guilt; each person is guilty for his own sin. "
+                    "Orthodox teachers commonly speak of ancestral sin: the consequences, death and corruption, are inherited from Adam, not his guilt; each person is guilty for his own sin. "
                     "All three read the same verse: \"sin entered the world through one man, and death through sin\" (Romans 5:12)."}],
     refs=["Romans 5:12", "Romans 5:15", "Romans 5:17", "Romans 5:18", "Romans 5:19", "1 Corinthians 15:22", "1 Corinthians 15:47", "1 Corinthians 15:49"],
     articles=["adam-in-the-new-testament", "fall-of-man"],

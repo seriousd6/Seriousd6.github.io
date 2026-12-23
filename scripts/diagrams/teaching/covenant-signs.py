@@ -30,7 +30,7 @@ DIAGRAM = cards(
     legend={"a": "Called a sign", "b": "Blood and cup", "c": "Baptism"},
     views=[{"title": "Baptism and circumcision",
             "text": "Churches agree that Colossians 2:11-12 joins baptism to circumcision and that baptism belongs to the new covenant. They read the link differently. "
-                    "Churches that baptize infants (Catholic, Orthodox, Lutheran, Reformed and others) see baptism as the sign of entering God's covenant people, as circumcision was, and so given to the children of believers. "
+                    "Churches that baptize infants (Catholic, Orthodox, Lutheran, Reformed and others) see baptism as the sign of entering God's covenant people, as circumcision was, and so given to the children of believers; Catholic, Orthodox and Lutheran teaching hold too that baptism gives new birth, and Reformed teaching calls it a sign and seal of the covenant of grace (Westminster Confession 28.1). "
                     "Churches that baptize those who profess faith (Baptist and others) see the sign of the new covenant as given to those who already believe, since the circumcision Paul names is one \"performed by Christ and not by human hands\" (Colossians 2:11). "
                     "Each reading answers to the same verses, and both read them with Paul's words to the Galatians: \"You are all sons of God through faith in Christ Jesus\" (Galatians 3:26)."}],
     refs=["Genesis 9:13", "Genesis 17:11", "Exodus 31:13", "Exodus 24:8", "Luke 22:20", "Colossians 2:11", "Colossians 2:12"],

@@ -34,8 +34,9 @@ DIAGRAM = cards(
             "text": "Churches read remain and the cut-off branch in different ways. "
                     "Reformed teaching holds that those truly joined to Christ are kept to the end (Westminster Confession 17; Synod of Dort, fifth head), so a branch that bears no fruit "
                     "was never truly joined to the vine, whatever it looked like. "
-                    "Arminian teaching holds that a believer may fall away through unbelief and so be cut off. "
-                    "Catholic teaching holds that grace can be lost by mortal sin, though it can be restored (Council of Trent, session 6, chapter 15). "
+                    "Arminian teaching holds that a believer may fall away through unbelief and so be cut off (the Remonstrants' Opinions at Dort, 1618; John Wesley). "
+                    "Lutheran teaching holds that the justified can lose the Holy Spirit and be restored by repentance (Augsburg Confession 12). "
+                    "Catholic teaching holds that grace can be lost by mortal sin, though it can be restored (Council of Trent, session 6, chapters 14-15). "
                     "Orthodox teaching holds that the believer remains free to turn away, and to return. "
                     "Paul's own wording is the common seat for all of them: \"you have fallen away from grace\" (Galatians 5:4)."},
            {"title": "Remain or abide",

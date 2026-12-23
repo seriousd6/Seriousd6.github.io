@@ -1168,6 +1168,9 @@
   "poetry": [
    "chiasms"
   ],
+  "schism": [
+   "church-family-tree"
+  ],
   "i-am-that-i-am": [
    "i-am-sayings"
   ],
@@ -1990,6 +1993,7 @@
   "pentecost": [
    "feasts",
    "acts-and-letters",
+   "church-family-tree",
    "great-commission"
   ],
   "weeks-feast-of": [
@@ -2703,7 +2707,8 @@
   ],
   "martin-luther": [
    "canon-shelves",
-   "lords-supper-views"
+   "lords-supper-views",
+   "church-family-tree"
   ],
   "farthing": [
    "money-in-wages"
@@ -2742,7 +2747,8 @@
    "baptism-views"
   ],
   "john-calvin": [
-   "lords-supper-views"
+   "lords-supper-views",
+   "church-family-tree"
   ],
   "dispensation": [
    "millennium-views"
@@ -3347,6 +3353,17 @@
   "versions-authorized": [
    "reformation-era"
   ],
+  "church": [
+   "church-family-tree",
+   "apostles-creed",
+   "scripture-and-tradition"
+  ],
+  "council": [
+   "church-family-tree"
+  ],
+  "council-of-ephesus": [
+   "church-family-tree"
+  ],
   "bread": [
    "i-am-sayings",
    "lords-prayer"
@@ -3791,10 +3808,6 @@
   "sanctification": [
    "justification-views",
    "faith-works-and-james"
-  ],
-  "church": [
-   "apostles-creed",
-   "scripture-and-tradition"
   ],
   "scripture": [
    "five-solas",
@@ -7544,8 +7557,25 @@
   {
    "section": "Across Scripture",
    "period": "Doctrine and the church",
+   "id": "church-family-tree",
+   "title": "The family tree of the churches",
+   "kind": "Family tree",
+   "family": "tree",
+   "books": [
+    "John",
+    "Acts",
+    "Ephesians"
+   ],
+   "blurb": "Where the main Christian traditions came from and when each parted from the others, from the apostles to Pentecostals; descent, not judgement.",
+   "articles": [
+    "schism"
+   ]
+  },
+  {
+   "section": "Across Scripture",
+   "period": "Doctrine and the church",
    "id": "reformation-era",
-   "title": "The Reformation era, 1320-1660: teachers, Bibles and councils",
+   "title": "The Reformation era, 1320-1672: teachers, Bibles and councils",
    "kind": "Timeline to scale",
    "family": "time",
    "books": [

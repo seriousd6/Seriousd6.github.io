@@ -31,9 +31,8 @@ DIAGRAM = cards(
     ],
     legend={"a": "The shepherd", "b": "The host"},
     views=[{"title": "Two images in one psalm",
-            "text": "The shepherd and the host are the psalm's own two pictures; the text does not join them, and the psalm does not say how they relate. "
-                    "Some readers take the table and the house as the same care carried on in a new setting, and some hear the Lord's Supper or the age to come in them. "
-                    "The cards give what the verses say."}],
+            "text": "The shepherd and the host are the psalm's own two pictures; the psalm does not say how they relate. "
+                    "Some readers take the table and the house as the same care carried on in a new setting, and some hear the Lord's Supper or the age to come in them."}],
     refs=["Psalm 23:1-6"],
     articles=["shepherd", "psalms"],
     first_on=[],

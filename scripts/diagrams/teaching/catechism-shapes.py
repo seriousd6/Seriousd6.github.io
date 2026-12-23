@@ -16,7 +16,7 @@ DIAGRAM = cards(
             card("key", "5. Confession", "If we confess our sins, He is faithful and just to forgive us our sins", "1 John 1:9", [("Part", "confession and absolution")], tone="a"),
             card("bread", "6. The Lord's Supper", "This is My body, which is for you; do this in remembrance of Me.", "1 Corinthians 11:24", [("Part", "the sacrament")], tone="a"),
         ]),
-        ("The Heidelberg Catechism (1563)", "Three parts, from what we are to what we do.", [
+        ("The Heidelberg Catechism (1563)", "Three parts: guilt, grace and gratitude.", [
             card("tomb", "Guilt: our misery", "I would not have been mindful of sin if not for the law.", "Romans 7:7", [("Questions", "3-11"), ("Part", "how great our sin is, known from God's law")], tone="b"),
             card("cross", "Grace: our deliverance", "it is by grace you have been saved through faith", "Ephesians 2:8", [("Questions", "12-85"), ("Part", "how we are set free: the Creed and the sacraments")], tone="b"),
             card("heart", "Gratitude: our thanks", "we are God's workmanship, created in Christ Jesus to do good works", "Ephesians 2:10", [("Questions", "86-129"), ("Part", "how we live in thanks: the commandments and the Lord's Prayer")], tone="b"),

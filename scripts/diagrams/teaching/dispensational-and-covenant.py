@@ -12,7 +12,7 @@ DIAGRAM = cards(
             card("scroll", "A covenant of works", "For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous.", "Romans 5:19",
                  [("Taught", "God made a covenant of life with Adam, on condition of perfect obedience; Adam broke it (Westminster 7.2)")], tone="a", a="works-covenant-of"),
             card("cross", "A covenant of grace", "I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.", "Genesis 3:15",
-                 [("Taught", "after the fall God made a covenant of grace, offered in Christ; the covenants with Abraham, Moses and David are its administrations (Westminster 7.3, 7.5)")], tone="a", a="covenant"),
+                 [("Taught", "after the fall God made a covenant of grace, offered in Christ, administered one way under the law and another under the gospel (Westminster 7.3, 7.5-7.6); covenant theologians read the covenants with Abraham, Moses and David as its administrations")], tone="a", a="covenant"),
             card("family", "One people of God", "if you belong to Christ, then you are Abraham's seed and heirs according to the promise.", "Galatians 3:29",
                  [("Taught", "the church is the one people of God of both testaments")], tone="a"),
         ]),

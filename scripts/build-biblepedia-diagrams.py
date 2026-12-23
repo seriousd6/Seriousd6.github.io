@@ -2728,7 +2728,7 @@ measures = {
 # ── 65. The Reformation era, to scale ───────────────────────────────────────────────────────
 reformation_era = {
     "id": "reformation-era", "kind": "timeline",
-    "title": "The Reformation era, 1320-1660: teachers, Bibles and councils",
+    "title": "The Reformation era, 1320-1672: teachers, Bibles and councils",
     "caption": "Three centuries around the Reformation, to scale: teachers whose names belong to the period on every side, the Bibles printed in "
                "it, and the councils and confessions in which the churches set out their faith. Only dates and plain facts are drawn; Catholic "
                "and Protestant historians judge these events differently, and the notes below give each telling. Birth years of the earlier "
@@ -2791,10 +2791,11 @@ reformation_era = {
                  "the churches' answer to the question \"What does Scripture teach?\""},
         {"title": "How Catholics tell it",
          "text": "Catholic histories set the period within the church's long work of reform: the Fifth Lateran Council (1512-1517) before Luther, and "
-                 "after him the Council of Trent, new orders such as the Jesuits, and reformers of prayer such as Teresa of Avila. They call the break "
-                 "the Protestant Reformation or revolt, and Trent's decrees the church's answer to it."},
+                 "after him the Council of Trent, new orders such as the Jesuits, and reformers of prayer such as Teresa of Avila. Older Catholic histories called the "
+                 "break the Protestant revolt; most now speak of the Protestant Reformation and the Catholic Reformation, and of Trent's decrees as the church's answer."},
         {"title": "Others",
-         "text": "Orthodox churches stood outside these debates; in 1672 the Synod of Jerusalem answered both sides with the Confession of Dositheus. "
+         "text": "Orthodox churches were drawn in from outside: Patriarch Jeremias II answered the Lutheran theologians of Tubingen (1576-1581), and in 1672 the Synod "
+                 "of Jerusalem answered the Calvinist confession published under Cyril Lucaris's name (1629) with the Confession of Dositheus. "
                  "The Anabaptists, who baptised only believers, are the forebears of the Mennonites and the Amish."},
     ],
     "refs": ["Romans 1:16-17", "2 Timothy 3:16-17", "Ephesians 4:4-6"],
@@ -2862,6 +2863,70 @@ chiasms = {
     "articles": ["poetry-hebrew", "poetry"],
     "first_on": [],
     "members": ["flood", "noah", "amos", "daniel"],
+}
+
+# ── 67. The family tree of the churches ─────────────────────────────────────────────────────
+N = []
+n("apostles", "The apostles' church", 3.4, 0, "Acts 2:41-47", a="church", sub=["Jerusalem, AD 30 or 33"],
+  note="The church begins in Jerusalem at Pentecost and spreads through the Roman world and beyond (Acts 1:8; 2:41-47).")
+n("councils", "The church of the councils", 3.4, 1, "", a="council", sub=["Nicaea 325 to Chalcedon 451"],
+  note="The bishops of East and West met in council to confess the faith of Scripture against error; see the drawing of the seven councils.")
+n("east", "Church of the East", 0, 2, "", a="council-of-ephesus", sub=["did not receive Ephesus", "431; Persia to China"],
+  note="The church beyond Rome's eastern border did not receive the Council of Ephesus (431). It took the gospel across Asia to India and China; "
+       "in 1994 it confessed a common faith in Christ with the Catholic Church.")
+n("oriental", "Oriental Orthodox", 1.15, 2, "", a="", sub=["did not receive Chalcedon", "451; Coptic, Syriac, others"],
+  note="These churches did not receive the wording of Chalcedon (451) and confess Christ as one nature from two. Since the 1960s they have said "
+       "with Catholic and Orthodox leaders that the faith in Christ is the same, in different words.")
+n("chalcedon", "East and West together", 3.4, 2, "", a="", sub=["one communion", "until 1054"],
+  note="The Greek East and the Latin West stayed in one communion for centuries, while differences grew: language, the pope's authority, and the "
+       "words \"and the Son\" added to the Creed in the West.")
+n("orthodox", "Eastern Orthodox", 2.3, 3, "", a="", sub=["Greek, Russian and others", "from 1054"],
+  note="The churches of the East in communion with Constantinople. 1054, when legates of Rome and the patriarch excommunicated each other, is the "
+       "usual date of the split, though it grew over centuries; the two churches lifted the excommunications in 1965. The Orthodox Church holds "
+       "that it is the one church continuing from the apostles.")
+n("catholic", "Catholic", 4.5, 3, "", a="", sub=["with the bishop of Rome", "from 1054"],
+  note="The churches of the West in communion with the bishop of Rome, with Eastern Catholic churches that joined it later. The Catholic Church "
+       "holds that it is the one church continuing from the apostles.")
+n("lutheran", "Lutheran", 3.0, 4, "", a="martin-luther", sub=["Wittenberg, 1517", "Augsburg, 1530"],
+  note="From Martin Luther's teaching in Wittenberg; the Augsburg Confession (1530) and the Book of Concord (1580) state its faith.")
+n("reformed", "Reformed and Presbyterian", 4.15, 4, "", a="john-calvin", sub=["Zurich and Geneva", "1520s-1540s"],
+  note="From Zwingli's reform at Zurich and Calvin's at Geneva; its confessions include the Heidelberg Catechism (1563), the Canons of Dort "
+       "(1619) and the Westminster Confession (1646). Presbyterian and many Congregational churches belong to this family.")
+n("anglican", "Anglican", 5.3, 4, "", a="", sub=["England, 1534"],
+  note="The Church of England separated from Rome under Henry VIII (Act of Supremacy, 1534); its Prayer Book and Articles took shape under "
+       "Edward VI and Elizabeth I.")
+n("anabaptist", "Anabaptist", 6.45, 4, "", a="", sub=["Zurich, 1525", "believers' baptism"],
+  note="Believers who in 1525 began to baptise only those who professed faith. Mennonites, the Amish and the Hutterites come from them.")
+n("baptist", "Baptist", 4.75, 5, "", a="", sub=["Amsterdam, 1609"],
+  note="John Smyth's congregation of English exiles in Amsterdam began believers' baptism in 1609; English Particular Baptists followed in the "
+       "1630s-1640s. Historians differ on how far Anabaptists shaped them.")
+n("methodist", "Methodist", 5.9, 5, "", a="", sub=["the Wesleys, from 1739"],
+  note="A revival led by John and Charles Wesley within the Church of England; American Methodists organised as a church in 1784, and British "
+       "Methodists separated after John Wesley's death (1791).")
+n("pentecostal", "Pentecostal", 5.9, 6, "", a="pentecost", sub=["Azusa Street, 1906"],
+  note="A movement that began in the Holiness churches, which came from Methodism, with the revival at Azusa Street in Los Angeles (1906), "
+       "teaching a baptism in the Spirit with speaking in tongues (Acts 2:4). The charismatic renewal later carried this into many other churches.")
+church_tree = {
+    "id": "church-family-tree", "kind": "tree",
+    "title": "The family tree of the churches",
+    "caption": "Where the main Christian traditions came from, and when each parted from the others, by the dates the churches themselves give. "
+               "The lines show descent and nothing more: each tradition tells its own history, and the Catholic and the Orthodox Church each hold that "
+               "it is the one church continuing from the apostles. Not every church is drawn, and each branch has divided further. Only churches "
+               "that hold the faith of the historic creeds are drawn.",
+    "unit": [166, 96], "box": [160, 72],
+    "nodes": N,
+    "families": [{"from": "apostles", "to": ["councils"]}, {"from": "councils", "to": ["east", "oriental", "chalcedon"]},
+                 {"from": "chalcedon", "to": ["orthodox", "catholic"]},
+                 {"from": "catholic", "to": ["lutheran", "reformed", "anglican", "anabaptist"]},
+                 {"from": "anglican", "to": ["baptist", "methodist"]}, {"from": "methodist", "to": ["pentecostal"]}],
+    "marriages": [],
+    "refs": ["Acts 2:41-47", "John 17:20-23", "Ephesians 4:3-6"],
+    "links": [{"label": "The seven councils", "href": "biblepedia/?cat=diagrams#diagram-seven-councils"},
+              {"label": "The Reformation era", "href": "biblepedia/?cat=diagrams#diagram-reformation-era"},
+              {"label": "Church history", "href": "church-history/"}],
+    "articles": ["schism"],
+    "first_on": [],
+    "further": ["church", "council", "council-of-ephesus", "martin-luther", "john-calvin"],
 }
 
 # ── 44. Nehemiah's gates ────────────────────────────────────────────────────────────────────
@@ -4176,7 +4241,7 @@ book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by it
                               "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
                "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
                "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era, word_redeem, word_peace, word_mercy, word_light, chiasms) + tuple(t[2] for t in TEACH)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era, word_redeem, word_peace, word_mercy, word_light, chiasms, church_tree) + tuple(t[2] for t in TEACH)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -4256,7 +4321,7 @@ PERIODS = [
     ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory", "word-redeem", "word-peace", "word-mercy", "word-light"]),
-    ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "reformation-era", "baptism-views", "lords-supper-views", "order-of-salvation"]),
+    ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "church-family-tree", "reformation-era", "baptism-views", "lords-supper-views", "order-of-salvation"]),
     ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
     ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
 ]
@@ -4340,6 +4405,7 @@ BLURB = {
     "word-peace": "Every verse with shalom or eirene, the Bible's words for peace, book by book.",
     "word-mercy": "Every verse with the Bible's words for mercy and compassion, racham, chanan, eleos, book by book; chesed is on the chart for love.",
     "word-light": "Every verse with or or phos, the Bible's words for light, from Genesis 1 to Revelation 22.",
+    "church-family-tree": "Where the main Christian traditions came from and when each parted from the others, from the apostles to Pentecostals; descent, not judgement.",
     "chiasms": "Passages that mirror themselves, A B C then C B A: two plain in the text, three scholars' proposals with who made them.",
     "weights-and-measures": "The Bible's measures of length, grain, oil and distance as ladders, each unit cut into the next, marking which steps Scripture itself gives.",
     "reformation-era": "Three centuries around the Reformation to scale: Wycliffe to Westminster, the Bibles printed, and the councils and confessions, dates only.",

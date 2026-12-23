@@ -27,9 +27,9 @@ DIAGRAM = cards(
                  [("Taught in", "the Reformation catechisms and confessions: Heidelberg Catechism Q60-64; Augsburg Confession 4, 6 and 20"),
                   ("In brief", "we are righteous before God by faith alone, and the faith that justifies is never alone: good works follow as its fruit"),
                   ("James", "shows what true faith looks like, and how it is proved before others"),
-                  ("Note", "\"faith alone, never alone\" is the Reformation catechisms' wording")], tone="b", a="faith"),
+                  ("Note", "\"faith alone, never alone\" is a common Protestant summary; compare Westminster Confession 11.2")], tone="b", a="faith"),
             card("heart", "Faith working through love", "All that matters is faith, expressed through love.", "Galatians 5:6",
-                 [("Taught in", "the Catholic Church; Council of Trent, session 6, chapters 7-8 and 10; canon 9 rejects faith alone in the Protestant sense"),
+                 [("Taught in", "the Catholic Church; Council of Trent, session 6, chapters 7-8 and 10; canon 9 rejects faith alone in that sense"),
                   ("In brief", "faith is the beginning, and justification grows as faith works through love"),
                   ("James", "shows that justification is increased by good works done in grace")], tone="a", a="justification"),
             card("handshake", "Faith and works together", "his faith was working with his actions", "James 2:22",
@@ -40,9 +40,10 @@ DIAGRAM = cards(
     ],
     legend={"plain": "Common ground", "d": "The texts", "b": "Protestant teaching", "a": "Catholic teaching", "c": "Orthodox teaching"},
     views=[{"title": "Why the wording matters",
-            "text": "The Reformation catechisms say faith alone to deny that any work of ours earns forgiveness. The Council of Trent rejected faith alone because it "
-                    "understood the phrase to mean faith without love or obedience (session 6, canon 9). Protestant teaching answers that it never meant faith "
-                    "without works: the faith that justifies is never alone. Both sides cite Galatians 5:6 and James 2:26. "
+            "text": "The Reformation catechisms say faith alone to deny that any work of ours earns forgiveness. The Council of Trent rejected faith alone where it means "
+                    "that nothing else is required to cooperate in obtaining justification (session 6, canon 9). Protestant teaching answers that it never meant faith "
+                    "without works: the faith that justifies is never alone. Catholic teaching replies that good works done in grace truly increase justification (session 6, chapter 10 and canon 24), "
+                    "which James 2:24 is read to teach. Both sides cite Galatians 5:6 and James 2:26. "
                     "For justification itself, see the linked drawing."}],
     refs=["Romans 3:28", "Romans 4:1-5", "Ephesians 2:8-10", "James 2:14-26", "Galatians 5:6"],
     links=[{"label": "Justification: three traditions side by side", "href": "biblepedia/?cat=diagrams#diagram-justification-views"}],
