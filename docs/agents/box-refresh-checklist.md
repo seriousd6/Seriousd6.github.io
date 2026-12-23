@@ -35,6 +35,13 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
   /biblepedia/q/reasons-for-faith/ and /teachings/, old /answers/<slug>/ forward. written.json, docs/plans/answers/*.txt and
   scripts/add-answers.py are untouched; pages come from src/pages/biblepedia/q/[slug]/index.astro, addresses from src/lib/questions.mjs;
   /answers/<slug>/ links in text are rewritten at build. Update docs/agents/apologetics.md to the new addresses.
+  **Your worktree kbs-apologist was removed 2026-12-22 on David's word** (it was 144 commits behind with 26 unsaved files).
+  Its link fixes and checker are on master (188af2792; written.json regenerated, identical to yours). The whole snapshot,
+  including the answer-list search box (AnswerFind), is on branch `apologetics-answerfind` (938e3dc19); the search box
+  is N - Bible Study's call, since its pages moved. Start again from a fresh worktree at origin/master.
+- 2026-12-22: idle worktrees removed on David's word: kbs-apologist (above) and kbs-subjects (B - Biblepedia's; clean,
+  nothing unpushed; branch biblepedia-subjects kept). node_modules junctions removed first. The main clone is now kept at
+  master by queue-refresh.sh after each refresh.
 - [x] Dependabot: 6 domutils alerts (#66-71, 2 high, 4 moderate) dismissed 2026-12-22 on David's word as "code not used".
   domutils 3.2.2 comes only via astro > svgo > css-select; Astro loads svgo only if `svgoOptimizer` is set in astro.config.mjs,
   which the site doesn't do. Build-time only. If SVG optimizing is ever turned on, re-check (fix is domutils 4.1+, needs css-select 7).
