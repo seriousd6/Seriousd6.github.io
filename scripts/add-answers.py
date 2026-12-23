@@ -181,6 +181,9 @@ def main():
                 am = re.fullmatch(r'/answers/([a-z0-9-]+)/', m.group(1))
                 if not (am and (am.group(1) in slugs or am.group(1) in nave)) and not page_exists(m.group(1)):
                     faults.append(f'{s}: no page {m.group(1)}')
+            # a pointer to another page ("see the page on X", "(see /answers/x/)") must be a link, so readers can follow it
+            for m in re.finditer(r'\b(?:pages?|study) (?:on|about) (?!\x00|this site\b|a teaching\b)[^.;,]{0,40}|\(see /|\(/answers/', LINK.sub('\x00', p)):
+                faults.append(f'{s}: page pointer without a link: "{m.group(0).strip()}" (write {{/answers/slug/|text}})')
         links = []
         for r in a['read'].split(';'):
             if '=' not in r:
