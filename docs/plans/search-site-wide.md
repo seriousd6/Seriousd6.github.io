@@ -139,7 +139,8 @@ Library each have their own, which search only themselves, in their own way.
    what a Biblepedia search window reads; the timing itself is measured by hand (a throttled timing in the page
    checks would fail at random). *Questions added 2026-12-23:* 64 whole-site questions in
    `tools/search-questions-site.json` (sets `site` and `site-held`), asked in the search window as on /about/; right when
-   a named page is in the first three rows. Floor `SITE_LEAST` 61 of 64 (first measured 26 of 34).
+   a named page is in the first three rows. Floor `SITE_LEAST` 61 of 64 (first measured 26 of 34). The same questions cut short while typing and
+   misspelt are held too (`SLIP_LEAST` 46 of 52 and 59 of 62; misspelt was 28 before slips were taken as such).
 
 Each step is pushed when it passes its checks; B - Mgr refreshes the box after each.
 

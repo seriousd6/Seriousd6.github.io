@@ -1107,6 +1107,25 @@ async function measureSite() {
   for (const [k, s] of Object.entries(score)) console.log(`${k}: ${s.top3} of ${s.n} right in the first three rows of the search window`);
   return { found: Object.values(score).reduce((a, s) => a + s.top3, 0), n: questions.length };
 }
+/* The same questions as a reader types them: cut short while typing (the last word 60% typed), and misspelt (two
+   letters of the longest word swapped). Asked of site-search.js under Node against the built index, as the window asks. */
+const SLIP_LEAST = { cut: 46, typo: 59 };   // of 52 and 62, 2026-12-23 (misspelt was 28 before slips were taken as such)
+async function measureSlips() {
+  const { createSiteSearch } = await import('../assets/js/site-search.js');
+  const s = createSiteSearch((p) => JSON.parse(fs.readFileSync(path.join(DIST, 'assets', p.replace(/\?.*/, '')), 'utf8')));
+  const questions = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/search-questions-site.json'), 'utf8'));
+  const keys = (r) => { const u = new URL(r.url, 'http://x'), last = u.pathname.split('/').filter(Boolean).pop() || '/'; return [u.searchParams.get('event'), u.searchParams.get('doc'), u.pathname, u.pathname + u.hash, last, 'title:' + r.title.toLowerCase()].filter(Boolean); };
+  const cut = (q) => { const w = q.split(' '), l = w[w.length - 1]; if (l.length < 5) return null; w[w.length - 1] = l.slice(0, Math.ceil(l.length * 0.6)); return w.join(' '); };
+  const typo = (q) => { const w = q.split(' '); let i = 0; w.forEach((x, j) => { if (x.length > w[i].length) i = j; }); const x = w[i]; if (x.length < 5) return null; const k = Math.floor(x.length / 2); w[i] = x.slice(0, k) + x[k + 1] + x[k] + x.slice(k + 2); return w.join(' '); };
+  const out = { cut: { n: 0, top3: 0, miss: [] }, typo: { n: 0, top3: 0, miss: [] } };
+  for (const q of questions) for (const [k, text, typing] of [['cut', cut(q.q), true], ['typo', typo(q.q), false]]) {
+    if (!text) continue;
+    const rows = ((await s.search(text, { typing })) || []).slice(0, 6), at = rows.findIndex((r) => keys(r).some((x) => q.pages.includes(x))) + 1;
+    out[k].n++; if (at > 0 && at <= 3) out[k].top3++; else out[k].miss.push(`${at || '-'}\t${text}\t${rows.slice(0, 3).map((r) => r.title.slice(0, 40)).join(' | ')}`);
+  }
+  return out;
+}
+if (process.argv.includes('--slips')) { const r = await measureSlips(); for (const k in r) { console.log(r[k].miss.join('\n')); console.log(`${k}: ${r[k].top3} of ${r[k].n}`); } ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
 if (process.argv.includes('--site')) { const r = await measureSite(); console.log(`Total: ${r.found} of ${r.n}`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
 
 /* ── No note may be lost ──────────────────────────────────────
@@ -1573,6 +1592,13 @@ if (!only) {
   const site = await siteDone, siteGood = site.found >= SITE_LEAST;
   console.log(`${siteGood ? 'ok    ' : 'FAIL  '}Search window: ${site.found} of ${site.n} whole-site questions find their page in the first three rows (at least ${SITE_LEAST})`);
   failed += siteGood ? 0 : 1;
+  const slips = await measureSlips();
+  for (const [k, label] of [['cut', 'cut short while typing'], ['typo', 'misspelt']]) {
+    const good = slips[k].top3 >= SLIP_LEAST[k];
+    console.log(`${good ? 'ok    ' : 'FAIL  '}Search window: ${slips[k].top3} of ${slips[k].n} whole-site questions ${label} find their page in the first three rows (at least ${SLIP_LEAST[k]})`);
+    if (!good) console.log(slips[k].miss.map((m) => '        ' + m).join('\n'));
+    failed += good ? 0 : 1;
+  }
 }
 if (!only) { failed += await reportNotes(); failed += await reportOffline(); }
 ws.close(); chrome.kill(); server.close();

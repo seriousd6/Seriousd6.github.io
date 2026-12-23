@@ -70,7 +70,8 @@ export function fold(s) {
   return String(s).normalize('NFD').replace(/[\u0300-\u036f\u02bb-\u02bf'’‘`]/g, '').toLowerCase();
 }
 
-// Damerau-style edit distance, capped at 2: enough for a slip of the finger.
+// Damerau-style edit distance, capped at 2: enough for a slip of the finger. Also used by site-search.js.
+export function editDist(a, b) { return _editDist(a, b); }
 function _editDist(a, b) {
   if (Math.abs(a.length - b.length) > 2) return 3;
   var before = null, prev = [], cur;

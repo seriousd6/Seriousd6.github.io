@@ -109,7 +109,7 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
    `node tools/check-pages.mjs`. The page check fails if the search score is under
    `SEARCH_LEAST` (94 since 2026-12-22, when the score was 97) in check-pages.mjs. Raise that number when the search improves; **never
    lower it** to let a change through. The same holds for `SITE_LEAST` (61 of 64 since 2026-12-23), the whole-site questions
-   asked in the search window.
+   asked in the search window, and `SLIP_LEAST` (the same questions cut short and misspelt: 46 of 52, 59 of 62).
 6. Commit by path, push master, and send B - Mgr the commit for the box. Update the checklist.
 
 ## Gotchas
