@@ -6,7 +6,7 @@ DIAGRAM = cards(
     "human-nature-views", "Body, soul and spirit: how many parts?",
     "All the historic churches teach that a human being is made by God, bears His image, and is one person with a body and an inner "
     "life that lives on after death. Christians have counted the parts of a person in more than one way. Scripture does not give a "
-    "fixed count, so the three cards below are ways of explaining the verses, not rival creeds. No tradition denies that the person is one.",
+    "fixed count, so the three cards below are ways of explaining the verses; only the third is a defined teaching, and only in the Catholic Church. No tradition denies that the person is one.",
     [
         ("What every church holds", None, [
             card("body", "One person, made by God", "the man became a living being", "Genesis 2:7",
@@ -24,7 +24,7 @@ DIAGRAM = cards(
                   ("Taught in", "some Protestant writers; others read these verses as one inner life described by two words")], tone="plain", a="spirit"),
             card("body", "The soul as the form of the body", "breathed the breath of life into his nostrils", "Genesis 2:7",
                  [("The reading", "body and soul are not two things side by side: the soul gives the body its life and shape, so they make one nature"),
-                  ("Source", "Catechism of the Catholic Church 365"),
+                  ("Source", "Council of Vienne (1312); Catechism of the Catholic Church 365"),
                   ("Also", "the word spirit names the soul as made for God, not a third part (Catechism 367)")], tone="a", a="anthropology"),
         ]),
     ],

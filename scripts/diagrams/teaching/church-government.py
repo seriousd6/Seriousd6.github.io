@@ -21,10 +21,10 @@ DIAGRAM = cards(
             card("staff", "Orthodox: bishops in succession", "an overseer must be above reproach", "Titus 1:7",
                  [("Taught in", "Orthodox teaching"),
                   ("In brief", "each bishop, in succession from the apostles, leads his church; the bishops together, in council, guard the faith"),
-                  ("Also", "bishops, priests and deacons; no single head over all the churches")], tone="c", a="bishop"),
+                  ("Also", "bishops, priests and deacons; no single head over all the churches, though the Patriarch of Constantinople holds a primacy of honour")], tone="c", a="bishop"),
             card("staff", "Anglican and Lutheran bishops", "If anyone aspires to be an overseer", "1 Timothy 3:1",
                  [("Taught in", "Anglican churches; some Lutheran churches (for example in Sweden and Finland)"),
-                  ("In brief", "keep bishops as a historic order and good for church order, without the claim in the Catholic and Orthodox form that apostolic succession is needed for a church"),
+                  ("In brief", "keep the historic episcopate (Lambeth Quadrilateral, 1888); Anglicans differ on whether it belongs to the church's being; Lutheran churches that keep bishops treat it as good order"),
                   ("Note", "other Lutheran churches have no bishops")], tone="b", a="bishop"),
         ]),
         ("Government by elders (presbyterian)", None, [

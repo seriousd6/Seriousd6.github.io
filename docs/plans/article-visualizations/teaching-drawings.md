@@ -188,8 +188,8 @@ words, cited to its confessions; no picture ranks one over another.
 
 David asked for the whole survey and then more. Built from the survey: everything except 19 (Thompson chain: the later editions are
 under copyright and topical-prayer already shows the idea), 20 (the covenant staircase: promise-thread draws it) and 27 (signs and
-sayings paired: in signs-in-john). Still to build from the survey: 11, 37 (Psalm 23), 55-56, 57, 63 (with dispensational and covenant
-theology), 64, 65, 67. New ideas, each a cards drawing unless marked:
+sayings paired: in signs-in-john). Then built from the survey: 11, 37 (Psalm 23), 55-56 (as one drawing, catechism-shapes), 57, 63 (inside
+dispensational-and-covenant), 64 (reformation-era, a timeline), 65, 67. All of 68-78 below are built. New ideas, each a cards drawing unless marked:
 
 | # | Idea | Picture | Seat | Notes |
 |---|---|---|---|---|

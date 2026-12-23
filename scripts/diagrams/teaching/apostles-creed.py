@@ -50,8 +50,8 @@ DIAGRAM = cards(
                     "remains a difference between East and West."},
            {"title": "\"Descended into hell\"",
             "text": "Christians explain the line in different ways: that Christ truly died and went to the place of the dead; that He proclaimed "
-                    "His victory there (1 Peter 3:19); or, with Calvin, that on the cross He bore the anguish of the lost. The Orthodox speak of "
-                    "Christ's harrowing of Hades, freeing the righteous dead. The modern text's \"to the dead\" keeps the older meaning."}],
+                    "His victory there (1 Peter 3:19); or, with Calvin, that on the cross He bore the anguish of the lost. The Orthodox and Catholic churches speak of "
+                    "Christ's harrowing of Hades, freeing the righteous dead (Catechism 632-635). The historic churches' teaching on the descent is set out at 1 Peter 3:18. The modern text's \"to the dead\" keeps the older meaning."}],
     refs=["Matthew 28:19", "1 Corinthians 15:1-8", "Philippians 2:5-11", "Acts 2:22-42"],
     links=[{"label": "The Shield of the Trinity", "href": "biblepedia/?cat=diagrams#diagram-shield-of-the-trinity"},
            {"label": "Who is Jesus? Chalcedon's guard rails", "href": "biblepedia/?cat=diagrams#diagram-chalcedon-guard-rails"}],

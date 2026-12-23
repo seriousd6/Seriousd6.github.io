@@ -33,8 +33,8 @@ DIAGRAM = cards(
     ],
     legend={"plain": "Common ground", "a": "Catholic teaching", "b": "Protestant teaching", "c": "Orthodox teaching"},
     views=[{"title": "Why the counts differ",
-            "text": "The count depends on what the word means. The Reformed churches count only rites Christ commanded and gave a sign for. "
-                    "Catholic and Orthodox teaching count the rites through which the Church believes God gives His grace. "
+            "text": "The count depends on what the word means. The Reformed count only rites Christ instituted with a visible sign and a command for the whole Church (Westminster Confession 27.4); "
+                    "Catholic and Orthodox teaching hold that Christ instituted seven rites through which He gives grace (Trent, session 7, canon 1). "
                     "The Orthodox name for them, \"mysteries\", is the word the New Testament uses in Ephesians 5:32."}],
     refs=["Matthew 28:19-20", "1 Corinthians 11:23-26", "John 20:21-23", "James 5:14-15", "Ephesians 5:31-32"],
     links=[{"label": "Baptism: the traditions side by side", "href": "biblepedia/?cat=diagrams#diagram-baptism-views"},

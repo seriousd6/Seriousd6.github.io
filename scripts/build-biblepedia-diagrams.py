@@ -2671,6 +2671,139 @@ tabernacle_walk = {
     "first_on": [],
 }
 
+# ── 64. Weights and measures ladders ───────────────────────────────────────────────────────
+def ms(unit, size, ref, parts=None, of=None, src="text", a=None, note=None):
+    r = {"unit": unit, "size": size, "ref": ref, "src": src}
+    if parts: r.update(parts=parts, of=of)
+    if a and has(a): r["a"] = a
+    if note: r["note"] = note
+    return r
+measures = {
+    "id": "weights-and-measures", "kind": "measures",
+    "title": "Measures of the Bible, step by step",
+    "caption": "Each bar is one unit, cut into the next smaller unit. Where the Bible itself gives the step, the bar is solid; where the step "
+               "comes from later Jewish writings and is not stated in Scripture, the bar is outlined. Modern sizes are about: the cubit was "
+               "not the same everywhere, and estimates of the ephah and the bath run from about 22 litres to nearly twice that. Weights of "
+               "silver are on the chart of money in days' wages.",
+    "ladders": [
+        {"title": "Length", "sub": "From the measuring rod down to the finger.", "rows": [
+            ms("Measuring rod (reed)", "about 3.1 m, or 10 feet", "Ezekiel 40:5", 6, "long cubits", a="reed"),
+            ms("Long cubit", "about 52 cm, or 20 inches", "Ezekiel 43:13", 7, "handbreadths", a="cubit",
+               note="\"a cubit and a handbreadth\" (Ezekiel 40:5)"),
+            ms("Cubit", "about 45 cm, or 18 inches: elbow to fingertip", "Deuteronomy 3:11", 2, "spans", "later", a="cubit"),
+            ms("Span", "about 22 cm, or 9 inches: the spread hand", "1 Samuel 17:4", 3, "handbreadths", "later"),
+            ms("Handbreadth", "about 7.5 cm, or 3 inches", "1 Kings 7:26", 4, "fingers", "later", a="handbreadth"),
+            ms("Finger", "about 1.9 cm, or 3/4 inch", "Jeremiah 52:21"),
+        ]},
+        {"title": "Dry measure: grain and flour", "sub": "The homer was the standard (Ezekiel 45:11).", "rows": [
+            ms("Homer (cor)", "about 220 litres, or 6 bushels", "Ezekiel 45:11", 10, "ephahs", a="homer",
+               note="Hosea pays \"a homer and a lethech of barley\"; a lethech is half a homer in later writings (Hosea 3:2)"),
+            ms("Ephah", "about 22 litres, or 3/5 bushel: what Ruth gleaned in a day", "Ruth 2:17", 3, "seahs", "later", a="ephah"),
+            ms("Ephah", "the same ephah, measured in omers", "Exodus 16:36", 10, "omers", a="ephah"),
+            ms("Seah", "about 7.3 litres", "Genesis 18:6", 6, "cabs", "later", a="seah"),
+            ms("Omer", "about 2.2 litres: each person's manna for a day", "Exodus 16:16", a="omer"),
+            ms("Cab", "about 1.2 litres", "2 Kings 6:25", a="cab"),
+        ]},
+        {"title": "Liquid measure: oil and wine", "sub": "The bath held the same as the ephah (Ezekiel 45:11).", "rows": [
+            ms("Cor", "about 220 litres", "Ezekiel 45:14", 10, "baths", a="cor"),
+            ms("Bath", "about 22 litres, or 6 gallons", "Ezekiel 45:11", 6, "hins", "later", a="bath"),
+            ms("Hin", "about 3.7 litres, or 1 gallon", "Exodus 29:40", 12, "logs", "later", a="hin"),
+            ms("Log", "about 0.3 litre, or 2/3 pint", "Leviticus 14:10", a="log"),
+        ]},
+        {"title": "Distance in the New Testament", "sub": "Greek and Roman measures; English Bibles often turn them into miles.", "rows": [
+            ms("Fathom", "about 1.8 m, or 6 feet: the outstretched arms", "Acts 27:28", a="fathom"),
+            ms("Stadion (furlong)", "about 185 m, or 600 feet; Emmaus was 60 stadia from Jerusalem", "Luke 24:13", a="furlong"),
+            ms("Sabbath day's journey", "about 1 km; 2,000 cubits in later Jewish teaching", "Acts 1:12", src="later", a="sabbath-days-journey",
+               note="the 2,000 cubits recall Joshua 3:4 and Numbers 35:5"),
+            ms("Roman mile", "1,000 paces, about 1.5 km", "Matthew 5:41", a="mile"),
+        ]},
+    ],
+    "refs": ["Ezekiel 40:5", "Ezekiel 45:10-14", "Exodus 16:16-36", "Leviticus 19:35-36", "Proverbs 11:1"],
+    "articles": ["weights-and-measures", "measure", "cubit", "ephah", "homer", "bath", "hin", "omer", "seah", "cab", "log", "cor", "reed",
+                 "handbreadth", "fathom", "furlong", "mile", "sabbath-days-journey"],
+    "first_on": ["weights-and-measures", "measure"],
+    "members": ["weights", "money-in-wages"],
+}
+
+# ── 65. The Reformation era, to scale ───────────────────────────────────────────────────────
+reformation_era = {
+    "id": "reformation-era", "kind": "timeline",
+    "title": "The Reformation era, 1320-1660: teachers, Bibles and councils",
+    "caption": "Three centuries around the Reformation, to scale: teachers whose names belong to the period on every side, the Bibles printed in "
+               "it, and the councils and confessions in which the churches set out their faith. Only dates and plain facts are drawn; Catholic "
+               "and Protestant historians judge these events differently, and the notes below give each telling. Birth years of the earlier "
+               "teachers are about.",
+    "from": 1320, "to": 1672, "tick": 20, "k": 3.0, "lab": 118,
+    "tone_labels": {"rome": "Catholic", "paul": "Protestant", "outside": "Condemned at Constance, 1414-1418", "gospel": "Bibles", "church": "Protestant synods and confessions"},
+    "rows": [
+        {"label": "Teachers", "bars": [
+            lb(1328, 1384, "John Wycliffe", "", None, "outside", pre=1320),
+            lb(1372, 1415, "Jan Hus", "", None, "outside", pre=1369),
+            lb(1469, 1536, "Erasmus", "", None, "rome", pre=1466),
+            lb(1483, 1546, "Martin Luther", "", "martin-luther", "paul"),
+            lb(1484, 1531, "Ulrich Zwingli", "", None, "paul"),
+            lb(1491, 1556, "Ignatius of Loyola", "", None, "rome"),
+            lb(1494, 1536, "William Tyndale", "", None, "paul"),
+            lb(1496, 1561, "Menno Simons", "", None, "paul"),
+            lb(1497, 1560, "Philip Melanchthon", "", None, "paul"),
+            lb(1509, 1564, "John Calvin", "", "john-calvin", "paul"),
+            lb(1515, 1582, "Teresa of Avila", "", None, "rome"),
+            lb(1542, 1621, "Robert Bellarmine", "", None, "rome"),
+        ]},
+        {"label": "Councils and synods", "bars": [
+            br(1414, 1418, "Constance", "", None, "rome"),
+            br(1512, 1517, "Lateran V", "", None, "rome"),
+            br(1545, 1563, "Trent", "", None, "rome"),
+            br(1643, 1653, "Westminster Assembly", "", None, "church"),
+        ]},
+        {"label": "Bibles", "marks": [
+            mk(1382, "Wycliffe Bible", "English, from the Latin, about 1382", "", None, "gospel"),
+            mk(1455, "Gutenberg Bible", "the Latin Vulgate, about 1455", "", None, "gospel"),
+            mk(1516, "Erasmus' Greek New Testament", "", "", None, "gospel"),
+            mk(1522, "Luther's New Testament", "German", "", None, "gospel"),
+            mk(1526, "Tyndale's New Testament", "English, from the Greek", "", None, "gospel"),
+            mk(1534, "Luther's whole Bible", "", "", None, "gospel"),
+            mk(1560, "Geneva Bible", "", "", None, "gospel"),
+            mk(1582, "Rheims New Testament", "Catholic English", "", None, "gospel"),
+            mk(1611, "King James Bible", "", "", "versions-authorized", "gospel"),
+        ]},
+        {"label": "Events and confessions", "marks": [
+            mk(1415, "Hus burned at Constance", "", ""),
+            mk(1517, "Luther's 95 Theses", "", ""),
+            mk(1521, "Diet of Worms", "", ""),
+            mk(1527, "Schleitheim Confession", "Anabaptist", "", None, "church"),
+            mk(1530, "Augsburg Confession", "Lutheran", "", None, "church"),
+            mk(1534, "Act of Supremacy", "England", ""),
+            mk(1536, "Calvin's Institutes", "first edition", ""),
+            mk(1540, "Jesuits approved", "", "", None, "rome"),
+            mk(1555, "Peace of Augsburg", "", ""),
+            mk(1563, "Heidelberg Catechism", "Reformed", "", None, "church"),
+            mk(1566, "Roman Catechism", "Catholic", "", None, "rome"),
+            mk(1571, "Thirty-Nine Articles", "Anglican, final form", "", None, "church"),
+            mk(1618, "Synod of Dort", "Reformed, 1618-1619", "", None, "church"),
+            mk(1648, "Peace of Westphalia", "", ""),
+        ]},
+    ],
+    "views": [
+        {"title": "How Protestants tell it",
+         "text": "Protestant histories begin with Wycliffe and Hus, who appealed to Scripture against teachers of their day, and see in 1517 the recovery "
+                 "of the gospel of justification by faith, carried by printed Bibles in the common tongue. They count the confessions of 1530-1648 as "
+                 "the churches' answer to the question \"What does Scripture teach?\""},
+        {"title": "How Catholics tell it",
+         "text": "Catholic histories set the period within the church's long work of reform: the Fifth Lateran Council (1512-1517) before Luther, and "
+                 "after him the Council of Trent, new orders such as the Jesuits, and reformers of prayer such as Teresa of Avila. They call the break "
+                 "the Protestant Reformation or revolt, and Trent's decrees the church's answer to it."},
+        {"title": "Others",
+         "text": "Orthodox churches stood outside these debates; in 1672 the Synod of Jerusalem answered both sides with the Confession of Dositheus. "
+                 "The Anabaptists, who baptised only believers, are the forebears of the Mennonites and the Amish."},
+    ],
+    "refs": ["Romans 1:16-17", "2 Timothy 3:16-17", "Ephesians 4:4-6"],
+    "links": [{"label": "Church history", "href": "church-history/"}],
+    "articles": ["martin-luther", "john-calvin"],
+    "first_on": [],
+    "members": ["versions-authorized"],
+}
+
 # ── 44. Nehemiah's gates ────────────────────────────────────────────────────────────────────
 # Nehemiah 3 in order round the wall, from the Sheep Gate west, south, and up the east side.
 def wg(n, label, a, builders, mark=False):
@@ -3964,7 +4097,7 @@ book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by it
                               "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
                "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
                "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk,) + tuple(t[2] for t in TEACH)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era) + tuple(t[2] for t in TEACH)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -3982,6 +4115,8 @@ def _items(d):   # every linked person, event or part in a diagram
         return out
     if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn", "barcode"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
+    if d["kind"] == "measures":
+        return [r for L in d["ladders"] for r in L["rows"] if r.get("a")] + [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "cards":
         return [c for g in d["groups"] for c in g["cards"] if c.get("a")] + [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "timeline":
@@ -4021,7 +4156,7 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "tabernacle-walk": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
@@ -4034,13 +4169,13 @@ PERIODS = [
     ("Old Testament", "Exile and return", ["exile", "ezekiels-temple", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
     ("Old Testament", "Between the Testaments", ["between-the-testaments", "hasmoneans"]),
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
-    ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "alive-in-jesus-day", "herods-temple", "jewish-parties", "money-in-wages"]),
+    ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "alive-in-jesus-day", "herods-temple", "jewish-parties", "money-in-wages", "weights-and-measures"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
     ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes"]),
     ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory"]),
-    ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "baptism-views", "lords-supper-views", "order-of-salvation"]),
+    ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "reformation-era", "baptism-views", "lords-supper-views", "order-of-salvation"]),
     ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
     ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
 ]
@@ -4061,7 +4196,7 @@ PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
 FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
           "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan", "cards": "compare",
           "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
-          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel"}
+          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
 BOOK_NAMES = [b["n"] for b in SHELF_OT + SHELF_NT]
 _BOOK_ALIAS = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}
@@ -4120,6 +4255,8 @@ BLURB = {
     "jerusalem-growing": "How the city grew: David's town on the eastern ridge, Solomon's temple, Hezekiah's western hill, Nehemiah's wall and the walls of Jesus' day.",
     "canon-bookshelf": "All 66 books on a shelf, coloured by kind (law, history, wisdom, prophets, gospels, letters), each spine as tall as the book is long.",
     "canon-shelves": "The books each church receives as Scripture, the Protestant, Catholic and Orthodox Old Testaments side by side, and why they differ.",
+    "weights-and-measures": "The Bible's measures of length, grain, oil and distance as ladders, each unit cut into the next, marking which steps Scripture itself gives.",
+    "reformation-era": "Three centuries around the Reformation to scale: Wycliffe to Westminster, the Bibles printed, and the councils and confessions, dates only.",
     "money-in-wages": "Every coin and sum in the New Testament measured in days' wages, from the widow's mite to ten thousand talents, and the Old Testament weights.",
     "baptism-views": "Who is baptized, how, and what baptism does, as Catholic, Orthodox, Lutheran, Reformed and Baptist churches teach.",
     "lords-supper-views": "How Christ is present in the Lord's Supper, from transubstantiation to the memorial view, and what all hold together.",
@@ -4164,6 +4301,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

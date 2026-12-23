@@ -1,0 +1,345 @@
+{
+ "id": "reformation-era",
+ "kind": "timeline",
+ "title": "The Reformation era, 1320-1660: teachers, Bibles and councils",
+ "caption": "Three centuries around the Reformation, to scale: teachers whose names belong to the period on every side, the Bibles printed in it, and the councils and confessions in which the churches set out their faith. Only dates and plain facts are drawn; Catholic and Protestant historians judge these events differently, and the notes below give each telling. Birth years of the earlier teachers are about.",
+ "from": 1320,
+ "to": 1672,
+ "tick": 20,
+ "k": 3.0,
+ "lab": 118,
+ "tone_labels": {
+  "rome": "Catholic",
+  "paul": "Protestant",
+  "outside": "Condemned at Constance, 1414-1418",
+  "gospel": "Bibles",
+  "church": "Protestant synods and confessions"
+ },
+ "rows": [
+  {
+   "label": "Teachers",
+   "bars": [
+    {
+     "from": 1328,
+     "to": 1384,
+     "label": "John Wycliffe",
+     "ref": "",
+     "tone": "outside",
+     "pre": 1320
+    },
+    {
+     "from": 1372,
+     "to": 1415,
+     "label": "Jan Hus",
+     "ref": "",
+     "tone": "outside",
+     "pre": 1369
+    },
+    {
+     "from": 1469,
+     "to": 1536,
+     "label": "Erasmus",
+     "ref": "",
+     "tone": "rome",
+     "pre": 1466
+    },
+    {
+     "from": 1483,
+     "to": 1546,
+     "label": "Martin Luther",
+     "ref": "",
+     "a": "martin-luther",
+     "tone": "paul"
+    },
+    {
+     "from": 1484,
+     "to": 1531,
+     "label": "Ulrich Zwingli",
+     "ref": "",
+     "tone": "paul"
+    },
+    {
+     "from": 1491,
+     "to": 1556,
+     "label": "Ignatius of Loyola",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "from": 1494,
+     "to": 1536,
+     "label": "William Tyndale",
+     "ref": "",
+     "tone": "paul"
+    },
+    {
+     "from": 1496,
+     "to": 1561,
+     "label": "Menno Simons",
+     "ref": "",
+     "tone": "paul"
+    },
+    {
+     "from": 1497,
+     "to": 1560,
+     "label": "Philip Melanchthon",
+     "ref": "",
+     "tone": "paul"
+    },
+    {
+     "from": 1509,
+     "to": 1564,
+     "label": "John Calvin",
+     "ref": "",
+     "a": "john-calvin",
+     "tone": "paul"
+    },
+    {
+     "from": 1515,
+     "to": 1582,
+     "label": "Teresa of Avila",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "from": 1542,
+     "to": 1621,
+     "label": "Robert Bellarmine",
+     "ref": "",
+     "tone": "rome"
+    }
+   ]
+  },
+  {
+   "label": "Councils and synods",
+   "bars": [
+    {
+     "from": 1414,
+     "to": 1418,
+     "label": "Constance",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "from": 1512,
+     "to": 1517,
+     "label": "Lateran V",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "from": 1545,
+     "to": 1563,
+     "label": "Trent",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "from": 1643,
+     "to": 1653,
+     "label": "Westminster Assembly",
+     "ref": "",
+     "tone": "church"
+    }
+   ]
+  },
+  {
+   "label": "Bibles",
+   "marks": [
+    {
+     "y": 1382,
+     "label": "Wycliffe Bible",
+     "sub": "English, from the Latin, about 1382",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1455,
+     "label": "Gutenberg Bible",
+     "sub": "the Latin Vulgate, about 1455",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1516,
+     "label": "Erasmus' Greek New Testament",
+     "sub": "",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1522,
+     "label": "Luther's New Testament",
+     "sub": "German",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1526,
+     "label": "Tyndale's New Testament",
+     "sub": "English, from the Greek",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1534,
+     "label": "Luther's whole Bible",
+     "sub": "",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1560,
+     "label": "Geneva Bible",
+     "sub": "",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1582,
+     "label": "Rheims New Testament",
+     "sub": "Catholic English",
+     "ref": "",
+     "tone": "gospel"
+    },
+    {
+     "y": 1611,
+     "label": "King James Bible",
+     "sub": "",
+     "ref": "",
+     "a": "versions-authorized",
+     "tone": "gospel"
+    }
+   ]
+  },
+  {
+   "label": "Events and confessions",
+   "marks": [
+    {
+     "y": 1415,
+     "label": "Hus burned at Constance",
+     "sub": "",
+     "ref": ""
+    },
+    {
+     "y": 1517,
+     "label": "Luther's 95 Theses",
+     "sub": "",
+     "ref": ""
+    },
+    {
+     "y": 1521,
+     "label": "Diet of Worms",
+     "sub": "",
+     "ref": ""
+    },
+    {
+     "y": 1527,
+     "label": "Schleitheim Confession",
+     "sub": "Anabaptist",
+     "ref": "",
+     "tone": "church"
+    },
+    {
+     "y": 1530,
+     "label": "Augsburg Confession",
+     "sub": "Lutheran",
+     "ref": "",
+     "tone": "church"
+    },
+    {
+     "y": 1534,
+     "label": "Act of Supremacy",
+     "sub": "England",
+     "ref": ""
+    },
+    {
+     "y": 1536,
+     "label": "Calvin's Institutes",
+     "sub": "first edition",
+     "ref": ""
+    },
+    {
+     "y": 1540,
+     "label": "Jesuits approved",
+     "sub": "",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "y": 1555,
+     "label": "Peace of Augsburg",
+     "sub": "",
+     "ref": ""
+    },
+    {
+     "y": 1563,
+     "label": "Heidelberg Catechism",
+     "sub": "Reformed",
+     "ref": "",
+     "tone": "church"
+    },
+    {
+     "y": 1566,
+     "label": "Roman Catechism",
+     "sub": "Catholic",
+     "ref": "",
+     "tone": "rome"
+    },
+    {
+     "y": 1571,
+     "label": "Thirty-Nine Articles",
+     "sub": "Anglican, final form",
+     "ref": "",
+     "tone": "church"
+    },
+    {
+     "y": 1618,
+     "label": "Synod of Dort",
+     "sub": "Reformed, 1618-1619",
+     "ref": "",
+     "tone": "church"
+    },
+    {
+     "y": 1648,
+     "label": "Peace of Westphalia",
+     "sub": "",
+     "ref": ""
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "title": "How Protestants tell it",
+   "text": "Protestant histories begin with Wycliffe and Hus, who appealed to Scripture against teachers of their day, and see in 1517 the recovery of the gospel of justification by faith, carried by printed Bibles in the common tongue. They count the confessions of 1530-1648 as the churches' answer to the question \"What does Scripture teach?\""
+  },
+  {
+   "title": "How Catholics tell it",
+   "text": "Catholic histories set the period within the church's long work of reform: the Fifth Lateran Council (1512-1517) before Luther, and after him the Council of Trent, new orders such as the Jesuits, and reformers of prayer such as Teresa of Avila. They call the break the Protestant Reformation or revolt, and Trent's decrees the church's answer to it."
+  },
+  {
+   "title": "Others",
+   "text": "Orthodox churches stood outside these debates; in 1672 the Synod of Jerusalem answered both sides with the Confession of Dositheus. The Anabaptists, who baptised only believers, are the forebears of the Mennonites and the Amish."
+  }
+ ],
+ "refs": [
+  "Romans 1:16-17",
+  "2 Timothy 3:16-17",
+  "Ephesians 4:4-6"
+ ],
+ "links": [
+  {
+   "label": "Church history",
+   "href": "church-history/"
+  }
+ ],
+ "articles": [
+  "martin-luther",
+  "john-calvin"
+ ],
+ "first_on": [],
+ "members": [
+  "versions-authorized"
+ ]
+}

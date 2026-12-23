@@ -20,7 +20,7 @@ DIAGRAM = cards(
             card("scales", "Declared righteous", "his faith is credited as righteousness", "Romans 4:5",
                  [("Taught by", "Lutheran and Reformed churches, and most Protestants (Augsburg Confession 4; Westminster Confession 11)"),
                   ("In brief", "God declares the sinner righteous for Christ's sake, crediting Christ's righteousness to him, received by faith alone"),
-                  ("Then", "a changed life follows as its fruit; growth in holiness is sanctification, a distinct work"),
+                  ("Then", "a changed life follows as its fruit; growth in holiness is sanctification, distinct from justification but never apart from it (Westminster Confession 13)"),
                   ("Also", "\"not having my own righteousness from the law, but... the righteousness from God\" (Philippians 3:9)")], tone="b"),
             card("water", "Made righteous within", "God has poured out His love into our hearts through the Holy Spirit", "Romans 5:5",
                  [("Taught by", "the Catholic Church (Council of Trent, session 6, chapter 7)"),

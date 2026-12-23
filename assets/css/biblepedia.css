@@ -2824,3 +2824,28 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 @media (max-width: 420px) { .bp-dg-card__lines { grid-template-columns: 1fr; } .bp-dg-card__lines dt { padding-top: .25rem; } }
 .bp-dg-cards.is-c4 .bp-dg-card__lines { grid-template-columns: 1fr; gap: 0; }
 .bp-dg-cards.is-c4 .bp-dg-card__lines dt { padding-top: .3rem; }
+
+/* ── Measures: ladders of units, each bar one unit cut into the next smaller one ── */
+.bp-diagram--measures { --ms: #8a5a14; --ms-soft: rgba(138, 90, 20, .16); }
+[data-theme="dark"] .bp-diagram--measures { --ms: #e0a84a; --ms-soft: rgba(224, 168, 74, .2); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bp-diagram--measures { --ms: #e0a84a; --ms-soft: rgba(224, 168, 74, .2); } }
+.bp-dg-measures { display: grid; gap: 1rem 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); margin: .5rem 1rem .75rem; }
+.bp-dg-ms__title { margin: 0; font-size: 1rem; }
+.bp-dg-ms__sub { margin: .1rem 0 .4rem; font-size: .85rem; color: var(--color-text-muted, #666); }
+.bp-dg-ms__rows { list-style: none; margin: 0; padding: 0; }
+.bp-dg-ms__row { padding: .35rem 0; border-top: 1px solid var(--color-border, #ddd); }
+.bp-dg-ms__name { font-size: .9rem; line-height: 1.35; }
+.bp-dg-ms__size { color: var(--color-text-muted, #666); }
+.bp-dg-ms__note { display: block; font-size: .8rem; font-style: italic; color: var(--color-text-muted, #666); }
+.bp-dg-ms__scale { display: flex; align-items: center; gap: .5rem; margin-top: .3rem; }
+.bp-dg-ms__bar { flex: 1 1 auto; display: flex; height: 14px; border: 1.5px solid var(--ms); border-radius: 3px; background: var(--ms-soft); overflow: hidden; }
+.bp-dg-ms__bar i { flex: 1 1 0; border-left: 1.5px solid var(--ms); }
+.bp-dg-ms__bar i:first-child { border-left: 0; }
+.bp-dg-ms__bar i.is-first { background: var(--ms); }
+.bp-dg-ms__bar.is-later { border-style: dashed; background: transparent; }
+.bp-dg-ms__bar.is-later i { border-left-style: dashed; }
+.bp-dg-ms__bar.is-later i.is-first { background: var(--ms-soft); }
+.bp-dg-ms__eq { flex: 0 0 auto; min-width: 8.5em; font-size: .85rem; }
+.bp-dg-swatch.bp-dg-ms-key { background: var(--ms-soft); border: 1.5px solid var(--ms); }
+.bp-dg-swatch.bp-dg-ms-key.is-later { background: transparent; border-style: dashed; }
+.bp-dg-swatch.bp-dg-ms-key.is-first { background: var(--ms); }

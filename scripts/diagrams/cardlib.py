@@ -107,14 +107,15 @@ DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "teaching")
 PERIOD = "Passages drawn"          # the default; PLACE puts most drawings in the browse period that fits them
 PLACE = {
     "Jesus' life": ["i-am-sayings", "signs-in-john", "parables-of-jesus", "kingdom-parables-matthew-13", "miracles-of-jesus", "names-of-jesus",
-                    "beatitudes", "sermon-on-the-mount", "lords-prayer", "three-temptations"],
-    "The gospel": ["salvation-pictures", "law-and-gospel", "romans-road", "two-ways"],
+                    "beatitudes", "sermon-on-the-mount", "lords-prayer", "three-temptations", "vine-and-branches", "sayings-from-the-cross"],
+    "The gospel": ["salvation-pictures", "law-and-gospel", "romans-road", "two-ways", "two-adams"],
     "The Bible as a whole": ["bible-story-arc", "promise-thread", "law-prophets-psalms", "shadow-and-substance", "christ-in-every-book",
-                             "bible-in-numbers", "translation-spectrum"],
+                             "bible-in-numbers", "translation-spectrum", "how-we-got-our-bible", "manuscript-families", "covenant-signs"],
     "Doctrine and the church": ["apostles-creed", "chalcedon-guard-rails", "attributes-of-god", "five-solas", "justification-views",
                                 "atonement-views", "dort-and-remonstrance", "human-nature-views", "after-death-views", "scripture-and-tradition",
-                                "church-government", "sacraments-count", "marks-of-the-church", "growing-in-holiness", "three-uses-of-the-law"],
-    "The Christian life": ["topical-prayer", "body-of-christ", "means-of-growth", "prayers-in-the-bible"],
+                                "church-government", "sacraments-count", "marks-of-the-church", "growing-in-holiness", "three-uses-of-the-law",
+                                "faith-works-and-james", "catechism-shapes", "dispensational-and-covenant", "prophet-priest-and-king", "pictures-of-the-spirit", "pictures-of-the-church"],
+    "The Christian life": ["topical-prayer", "body-of-christ", "means-of-growth", "prayers-in-the-bible", "great-commission", "one-another"],
 }
 NEW_PERIODS = ["The gospel", "Passages drawn", "The Christian life"]   # added to the browse page's "Across Scripture" section
 _PLACE = {i: per for per, ids in PLACE.items() for i in ids}

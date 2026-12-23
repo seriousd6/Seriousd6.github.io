@@ -49,7 +49,7 @@ DIAGRAM = cards(
             "text": "Continuationists hold that all the gifts continue until Christ returns. They read \"the perfect\" as His return, since only then will we \"see face to face\" "
                     "(1 Corinthians 13:12), and they point out that Paul tells the church to use these gifts in order (1 Corinthians 12). "
                     "Many seek to test any prophecy against Scripture. Some take a middle way, open to the gifts but cautious about claims. "
-                    "Catholic teaching also holds that gifts of the Spirit, which it calls charisms, are given in every age."}],
+                    "Catholic teaching also holds that gifts of the Spirit, which it calls charisms, are given in every age (Catechism 799-801)."}],
     refs=["Romans 12:6-8", "1 Corinthians 12:8-10", "1 Corinthians 12:28-30", "Ephesians 4:11", "1 Peter 4:10-11", "1 Corinthians 13:8-10"],
     links=[{"label": "The love chapter", "href": "biblepedia/?cat=diagrams#diagram-love-chapter"}],
     articles=["spiritual-gifts", "tongues-gift-of"],

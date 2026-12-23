@@ -93,19 +93,19 @@ kinds (poetry, history...) before any building.
 After seeing the list of ideas never chosen: "through all of the ones mentioned here, And i would love a survey of teachign drawings
 to add to our diagrams library". Smallest first; doctrine goes to N - theology.
 
-- [ ] Who was alive in Jesus' day: lifespans of the Herods, governors, high priests, John, Jesus, the apostles, Paul
-- [ ] Weights and measures ladders: weight, dry and liquid measure, length on a human figure (money is `money-in-wages`)
+- [x] Who was alive in Jesus' day (`alive-in-jesus-day`, live 2026-12-22): lifespans of the Herods, governors, high priests, John, Jesus, the apostles, Paul
+- [x] Weights and measures ladders (`weights-and-measures`, new kind `measures`): length, dry, liquid, NT distance; solid where Scripture gives the step, outlined where later writings do. Weights stay on `money-in-wages`. Not done: length drawn on a human figure
 - [ ] More word barcodes: redeem, peace, mercy, light
-- [ ] Creeds' structure: Apostles' and Nicene by their three articles, each line with its Scripture
-- [ ] Dispensational and covenant theology side by side, each in its own words
+- [x] Creeds' structure (`apostles-creed`, with the Nicene wording in its views): Apostles' and Nicene by their three articles, each line with its Scripture
+- [x] Dispensational and covenant theology side by side (`dispensational-and-covenant`)
 - [ ] Church history tree: East and West, the Reformation, the main traditions (the councils are `seven-councils`)
 - [ ] Chiasms: a few well-attested passages, each with who proposed it
 - [ ] Cross-reference arcs: the whole Bible, and one book's arcs on its article
 - [ ] People network: who appears with whom, for a person's article
-- [ ] Gospel illustrations (the Bridge and the like): judge Biblepedia or Answers pages
+- [x] Gospel illustrations: the idea only, inside `salvation-pictures`, `two-ways` and `romans-road` (with Romans' whole argument)
 - [ ] A book poster that does not repeat the zooms: one sample, shown to David before more
 - [x] Survey of teaching drawings for the library: `docs/plans/article-visualizations/teaching-drawings.md` (64 candidates)
-- [ ] **Build every teaching drawing in the survey, then more.** David 2026-12-22: "all of th eteachign drawings, and do more please".
+- [x] **Build every teaching drawing in the survey, then more.** Built: 52 live (110dbd0de), then 17 more, `reformation-era` and `weights-and-measures`; the survey's "More" section says what was skipped and why. Each drawing is a file in `scripts/diagrams/teaching/`, checked by `teach-check.py`; N - theology read the first 52 on 2026-12-22 and their fixes are in. David 2026-12-22: "all of th eteachign drawings, and do more please".
   Order: the survey's top 12, then the rest by group (A-F), then new ideas added to the survey's end under "More". Keep the survey's
   cautions: tradition-specific pictures labelled as such, views in equal columns, ideas only from copyrighted designs, nothing from the
   "outside historic orthodoxy" list. Doctrine and gospel pictures go to N - theology before or with each push.

@@ -19,7 +19,7 @@ DIAGRAM = cards(
         ("How the traditions explain it", "Each in its own words, given equal room.", [
             card("altar", "Satisfaction and sacrifice", "who through the eternal Spirit offered Himself unblemished to God", "Hebrews 9:14",
                  [("Stressed in", "Catholic teaching, after Anselm of Canterbury (about 1098)"),
-                  ("In brief", "Christ's loving obedience to death offers the Father more than our sins took away; He makes satisfaction for us (Catechism of the Catholic Church 615-616)"),
+                  ("In brief", "by His obedience unto death Christ atoned for our faults and made satisfaction for our sins to the Father (Catechism of the Catholic Church 615-616)"),
                   ("Also", "\"through the obedience of the one man the many will be made righteous\" (Romans 5:19)")], tone="a"),
             card("scales", "Penal substitution", "the LORD has laid upon Him the iniquity of us all", "Isaiah 53:6",
                  [("Stressed in", "Lutheran and Reformed teaching, and most evangelical churches"),
@@ -44,10 +44,10 @@ DIAGRAM = cards(
         ]),
     ],
     legend={"a": "Catholic emphasis", "b": "Protestant emphasis", "c": "Orthodox emphasis", "e": "Partial: true as far as it goes"},
-    views=[{"title": "Not rivals",
+    views=[{"title": "Shared verses",
             "text": "The traditions draw on the same verses. Catholic teaching also speaks of Christ bearing our sins and of His victory; Protestant "
                     "confessions also speak of Christ's obedience and His triumph over the devil; Orthodox prayers also call Christ the sacrifice "
-                    "offered for the world. The difference is which picture each puts first when it explains the rest."}],
+                    "offered for the world. Where they differ is whether the cross is first explained as a penalty borne, a satisfaction offered, or a victory and healing, and which picture each puts first when it explains the rest."}],
     refs=["Isaiah 53", "Mark 10:45", "Romans 3:21-26", "2 Corinthians 5:21", "Colossians 2:13-15", "Hebrews 2:14-15", "Hebrews 9:11-14"],
     links=[{"label": "Pictures of salvation in the New Testament", "href": "biblepedia/?cat=diagrams#diagram-salvation-pictures"}],
     articles=["atonement", "propitiation"],

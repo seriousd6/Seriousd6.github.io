@@ -1173,6 +1173,7 @@ function _timelineLegend(d) {
     greek: 'Greek kings', hasmonean: 'Hasmoneans', rome: 'Rome', herod: 'Herod and his house', governor: 'Roman governors',
     paul: "Paul's letters", gospel: 'The Gospels', outside: 'Writers outside the church', church: 'The churches',
     jesus: 'Jesus and His family', jewish: 'Priests and teachers', apostle: 'Apostles', faint: 'A range of dates, or early tradition'};
+  for (var tk in (d.tone_labels || {})) tones[tk] = d.tone_labels[tk];   // a drawing may name a colour for its own use
   var seen = {};
   d.rows.forEach(function (r) { (r.bars || []).concat(r.marks || []).forEach(function (x) { if (x.tone) seen[x.tone] = 1; if (x.pre !== undefined || x.post !== undefined) seen.faint = 1; }); });
   return '<p class="bp-diagram__legend">' + Object.keys(tones).filter(function (k) { return seen[k]; }).map(function (k) {
@@ -1728,6 +1729,34 @@ var GLYPH = {
 function _glyph(g) {
   return '<svg class="bp-dg-card__g" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="' + (GLYPH[g] || GLYPH.dot) + '"/></svg>';
 }
+// ── Measures (ladders of units: each bar one unit, cut into the next smaller one) ───────────
+// d.ladders: [{title, sub?, rows: [{unit, size, ref, src: 'text'|'later', parts?, of?, a?, note?}]}]
+function _measuresHtml(d, slug) {
+  var lad = d.ladders.map(function (L) {
+    var rows = L.rows.map(function (r) {
+      var name = r.a ? '<a class="wiki-link' + (r.a === slug ? ' is-current' : '') + '" href="' + _e(_href(r.a)) + '">' + _e(r.unit) + '</a>' : _e(r.unit);
+      var bar = '';
+      if (r.parts) {
+        var segs = '';
+        for (var i = 0; i < r.parts; i++) segs += '<i' + (i === 0 ? ' class="is-first"' : '') + '></i>';
+        bar = '<div class="bp-dg-ms__bar' + (r.src === 'later' ? ' is-later' : '') + '" role="img" aria-label="' +
+          _e('1 ' + r.unit + ' = ' + r.parts + ' ' + r.of + (r.src === 'later' ? ', from later writings' : ', as the Bible states')) + '">' + segs + '</div>' +
+          '<span class="bp-dg-ms__eq">= ' + r.parts + ' ' + _e(r.of) + '</span>';
+      }
+      return '<li class="bp-dg-ms__row' + (r.parts ? '' : ' is-plain') + '"><div class="bp-dg-ms__name"><b>' + name + '</b> ' +
+        '<span class="bp-dg-ms__size">' + _e(r.size) + '</span> ' + _refSpan(r.ref) +
+        (r.note ? '<span class="bp-dg-ms__note">' + _e(r.note) + '</span>' : '') + '</div>' +
+        (bar ? '<div class="bp-dg-ms__scale">' + bar + '</div>' : '') + '</li>';
+    }).join('');
+    return '<section class="bp-dg-ms"><h4 class="bp-dg-ms__title">' + _e(L.title) + '</h4>' +
+      (L.sub ? '<p class="bp-dg-ms__sub">' + _e(L.sub) + '</p>' : '') + '<ol class="bp-dg-ms__rows">' + rows + '</ol></section>';
+  }).join('');
+  var legend = '<p class="bp-diagram__legend"><span class="bp-diagram__key"><i class="bp-dg-swatch bp-dg-ms-key"></i>The Bible states this step</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch bp-dg-ms-key is-later"></i>The step comes from later writings</span>' +
+    '<span class="bp-diagram__key"><i class="bp-dg-swatch bp-dg-ms-key is-first"></i>One of the smaller unit</span></p>';
+  return '<div class="bp-dg-measures">' + lad + '</div>' + legend;
+}
+
 function _cardsHtml(d, slug) {
   var n = 0;
   return (d.groups || []).map(function (g) {
@@ -1762,6 +1791,7 @@ function _figureHtml(d, open, slug) {
              '<div class="bp-diagram__scroll" tabindex="0">' + _actsTimelineSvg(d, slug) + '</div>' + _actsLegend()
            : d.kind === 'compare' ? _compareHtml(d, slug)
            : d.kind === 'cards' ? _cardsHtml(d, slug)
+           : d.kind === 'measures' ? _measuresHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
            : d.kind === 'zoom' ? '<div class="bp-diagram__scroll" tabindex="0">' + _zoomSvg(d) + '</div>' + _zoomList(d)
            : d.kind === 'shapes' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shapesSvg(d, slug) + '</div>' + _shapesList(d, slug)
