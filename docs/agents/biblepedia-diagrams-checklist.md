@@ -88,6 +88,28 @@ kinds (poetry, history...) before any building.
   - 1 Corinthians to Jude (19), with N - theology's changes to Hosea-Hebrews: the commit after f2133aa43 that names them.
   - Learned on the way: zoom() checks caption quotes as well as row phrases; layout() warns on cut strip names; "1 chapter".
 
+### Next queue (David 2026-12-22)
+
+After seeing the list of ideas never chosen: "through all of the ones mentioned here, And i would love a survey of teachign drawings
+to add to our diagrams library". Smallest first; doctrine goes to N - theology.
+
+- [ ] Who was alive in Jesus' day: lifespans of the Herods, governors, high priests, John, Jesus, the apostles, Paul
+- [ ] Weights and measures ladders: weight, dry and liquid measure, length on a human figure (money is `money-in-wages`)
+- [ ] More word barcodes: redeem, peace, mercy, light
+- [ ] Creeds' structure: Apostles' and Nicene by their three articles, each line with its Scripture
+- [ ] Dispensational and covenant theology side by side, each in its own words
+- [ ] Church history tree: East and West, the Reformation, the main traditions (the councils are `seven-councils`)
+- [ ] Chiasms: a few well-attested passages, each with who proposed it
+- [ ] Cross-reference arcs: the whole Bible, and one book's arcs on its article
+- [ ] People network: who appears with whom, for a person's article
+- [ ] Gospel illustrations (the Bridge and the like): judge Biblepedia or Answers pages
+- [ ] A book poster that does not repeat the zooms: one sample, shown to David before more
+- [x] Survey of teaching drawings for the library: `docs/plans/article-visualizations/teaching-drawings.md` (64 candidates)
+- [ ] **Build every teaching drawing in the survey, then more.** David 2026-12-22: "all of th eteachign drawings, and do more please".
+  Order: the survey's top 12, then the rest by group (A-F), then new ideas added to the survey's end under "More". Keep the survey's
+  cautions: tradition-specific pictures labelled as such, views in equal columns, ideas only from copyrighted designs, nothing from the
+  "outside historic orthodoxy" list. Doctrine and gospel pictures go to N - theology before or with each push.
+
 - **Apologetics diagrams:** a new spec in `docs/agents/apologetics-visual-specs.md` (the "Apologetics plan current state" session
   writes them; Step 13, `docs/plans/apologetics.md`). Build as the guide says, "Answers pages" section.
 - **Book posters:** see Parked.

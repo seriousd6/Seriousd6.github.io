@@ -2262,6 +2262,70 @@ rome = {
     "first_on": ["procurator", "governor"],
 }
 
+# ── 61. Who was alive in Jesus' day ─────────────────────────────────────────────────────────
+def lb(f, t, label, ref, a=None, tone=None, pre=None, post=None):
+    """A lifespan bar: solid from..to where a source shows the person alive; pre/post draw a faint range or early tradition."""
+    return {**br(f, t, label, ref, a, tone), **({"pre": pre} if pre is not None else {}), **({"post": post} if post is not None else {})}
+alive_in_jesus_day = {
+    "id": "alive-in-jesus-day", "kind": "timeline",
+    "title": "Who was alive in Jesus' day",
+    "caption": "The people of the Gospels and Acts beside the rulers and writers of their time, to scale. A solid bar runs through the years the "
+               "Bible or a record of the time shows the person alive; a faint end is a range of dates or what early tradition says. Few births "
+               "are known, so most bars begin where the sources first meet the person, and Pilate and Caiaphas are known only in office. Read "
+               "down any year to see who lived together: Annas, high priest when Jesus was a boy, still held power at His trial (John 18:13); "
+               "Josephus, born a few years after the cross, recorded the death of James, the Lord's brother; and Seneca, Nero's tutor, was the "
+               "brother of Gallio, who threw out the case against Paul at Corinth (Acts 18:12-17).",
+    "from": -75, "to": 102, "tick": 10, "k": 5.6, "lab": 120,
+    "rows": [
+        {"label": "Rulers", "bars": [lb(-63, 14, "Augustus", "Luke 2:1", "augustus", "rome"), lb(-42, 37, "Tiberius", "Luke 3:1", "tiberius", "rome"),
+                                     lb(-73, -4, "Herod the Great", "Matthew 2:1-19", "herod", "herod"),
+                                     lb(-4, 39, "Herod Antipas", "Luke 3:1; 23:7", "herod-antipas", "herod", pre=-20),
+                                     lb(-10, 44, "Herod Agrippa I", "Acts 12:1-23", "herod-agrippa-i", "herod"),
+                                     lb(26, 36, "Pontius Pilate", "Luke 3:1; Matthew 27:2", "pontius-pilate", "governor"),
+                                     lb(51, 65, "Gallio", "Acts 18:12-17", "gallio", "governor"),
+                                     lb(37, 68, "Nero", "Acts 25:11", "nero", "rome")]},
+        {"label": "Priests and teachers", "bars": [lb(6, 33, "Annas", "Luke 3:2; John 18:13; Acts 4:6", "annas", "jewish"),
+                                                   lb(18, 36, "Caiaphas", "Matthew 26:57; John 11:49", "caiaphas", "jewish"),
+                                                   lb(30, 34, "Gamaliel", "Acts 5:34; 22:3", "gamaliel", "jewish", post=50)]},
+        {"label": "Jesus and His family", "bars": [lb(-6, 8, "Joseph", "Matthew 1:18-25; Luke 2:41-51", "joseph", "jesus"),
+                                                   lb(-5, 33, "Mary", "Luke 1:26-38; Acts 1:14", "mary", "jesus"),
+                                                   lb(-5, 29, "John the Baptist", "Luke 1:36, 57; Matthew 14:1-12", "john-the-baptist", "jesus", post=31),
+                                                   lb(-5, 33, "Jesus", "Luke 2:1-7; 3:23", "jesus-christ", "jesus"),
+                                                   lb(33, 62, "James, the Lord's brother", "Galatians 1:19; Acts 15:13", "james", "jesus")]},
+        {"label": "Apostles", "bars": [lb(29, 64, "Peter", "John 1:40-42; 21:18-19", "peter", "apostle", post=67),
+                                       lb(29, 44, "James, son of Zebedee", "Mark 1:19-20; Acts 12:2", "james", "apostle"),
+                                       lb(29, 49, "John", "Mark 1:19-20; Galatians 2:9", "john-the-apostle", "apostle", post=98),
+                                       lb(34, 62, "Paul", "Acts 7:58; 28:30-31", "paul", "apostle", pre=5, post=67)]},
+        {"label": "Writers of the time", "bars": [lb(39, 40, "Philo of Alexandria", "", "philo-judaeus", "outside", pre=-20, post=50),
+                                                  lb(1, 65, "Seneca, Gallio's brother", "", None, "outside", pre=-4),
+                                                  lb(37, 94, "Josephus", "", "josephus", "outside", post=100)]},
+        {"label": "Events", "marks": [mk(-5, "Jesus born", "about 6-4 BC", "Matthew 2:1", "jesus-christ", "jesus"),
+                                      mk(33, "The cross", "AD 30 or 33", "Luke 23:1-25", "crucifixion", "jesus"),
+                                      mk(64, "Nero's persecution", "", "", "nero", "rome"),
+                                      mk(70, "The temple destroyed", "", "Luke 21:5-6", "temple-herods", "rome")]},
+    ],
+    "views": [
+        {"title": "Where the dates come from",
+         "text": "Herod the Great died in 4 BC, after Jesus was born (Matthew 2:19), and Herod Agrippa I in AD 44 (Acts 12:23), both in Josephus. "
+                 "Annas and Caiaphas held office in the years Josephus gives. An inscription found at Delphi dates Gallio's year in Corinth to "
+                 "about AD 51-52. Josephus records the stoning of James, the Lord's brother, in AD 62 (Antiquities 20.200), and Tacitus the deaths "
+                 "of Seneca and Gallio's terror in AD 65. James son of Zebedee was killed by Agrippa I (Acts 12:2), so before AD 44."},
+        {"title": "Early tradition",
+         "text": "Clement of Rome, writing about AD 96, says Peter and Paul bore witness to the end (1 Clement 5); Eusebius puts both deaths in "
+                 "Nero's reign at Rome (Church History 2.25). Irenaeus says the apostle John lived on at Ephesus into the reign of Trajan, "
+                 "which began in AD 98 (Against Heresies 2.22.5; 3.3.4). Joseph is last seen when Jesus was twelve (Luke 2:41-51); that Jesus "
+                 "gave His mother into John's care at the cross (John 19:26-27) is usually taken to mean Joseph had died by then. Jewish "
+                 "tradition puts Gamaliel's death about AD 50. The cross is drawn at AD 33; many date it to AD 30 (see the life of Christ)."},
+    ],
+    "refs": ["Luke 2:1-2", "Luke 3:1-2", "Acts 12:1-23", "Acts 18:12-17"],
+    "links": [{"label": "Judea under Rome: emperors, Herods and governors", "href": "biblepedia/?cat=diagrams#diagram-judea-under-rome"},
+              {"label": "The life of Christ", "href": "biblepedia/?cat=diagrams#diagram-life-of-christ"}],
+    "articles": ["apostolic-age", "chronology"],
+    "first_on": ["apostolic-age"],
+    "members": ["augustus", "tiberius", "herod", "herod-antipas", "herod-agrippa-i", "pontius-pilate", "gallio", "nero", "annas", "caiaphas",
+                "gamaliel", "joseph", "mary", "john-the-baptist", "james", "peter", "john-the-apostle", "paul", "philo-judaeus", "josephus"],
+}
+
 # ── 39. The 24 priestly courses ─────────────────────────────────────────────────────────────
 _COURSES = ["Jehoiarib", "Jedaiah", "Harim", "Seorim", "Malchijah", "Mijamin", "Hakkoz", "Abijah", "Jeshua", "Shecaniah", "Eliashib", "Jakim",
             "Huppah", "Jeshebeab", "Bilgah", "Immer", "Hezir", "Happizzez", "Pethahiah", "Jehezkel", "Jachin", "Gamul", "Delaiah", "Maaziah"]
@@ -3820,7 +3884,7 @@ book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by it
                               "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
                "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
                "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes) + tuple(ZOOMS)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
@@ -3888,7 +3952,7 @@ PERIODS = [
     ("Old Testament", "Exile and return", ["exile", "ezekiels-temple", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
     ("Old Testament", "Between the Testaments", ["between-the-testaments", "hasmoneans"]),
     ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
-    ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "herods-temple", "jewish-parties", "money-in-wages"]),
+    ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "alive-in-jesus-day", "herods-temple", "jewish-parties", "money-in-wages"]),
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
     ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes"]),
     ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
@@ -3979,6 +4043,7 @@ BLURB = {
     "lifespans-adam-to-abraham": "Every man of Genesis 5 and 11 to scale, from Adam to Isaac: who lived alongside whom, and the flood year.",
     "between-the-testaments": "Malachi to Christ to scale: Persia, the Greek kings, the Hasmoneans and Rome, with the Septuagint, Antiochus and Herod's temple.",
     "hasmoneans": "The Maccabees' family from Mattathias to Mariamne, the last princess of the line, who married Herod the Great.",
+    "alive-in-jesus-day": "Rulers, priests, Jesus' family, the apostles and the writers of the time as lifespans to scale: who lived alongside whom.",
     "judea-under-rome": "The emperors, the Herods and the Roman governors of Judea in lanes, from Herod the Great to the fall of the temple in AD 70.",
     "priestly-courses": "David's twenty-four courses of priests in the order the lots fell, with Abijah's, the course Zechariah served in.",
     "five-books-of-psalms": "The Psalter's five books side by side: their psalms, authors, the names of God they prefer, and the doxology that ends each.",

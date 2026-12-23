@@ -1110,7 +1110,8 @@ function _timelineSvg(d, slug) {
   d.rows.forEach(function (r) {
     var parts = [], ends = [], h = 0;
     (r.bars || []).forEach(function (b) {               // label above a thin bar; stack into lanes
-      var x1 = X(b.from), x2 = Math.max(X(b.to), x1 + 3), wTxt = _tw(b.label, 6.4);
+      // b.pre / b.post: years the person was likely alive beyond what the sources show, drawn faint
+      var x1 = X(b.pre !== undefined ? b.pre : b.from), x2 = Math.max(X(b.post !== undefined ? b.post : b.to), x1 + 3), wTxt = _tw(b.label, 6.4);
       var end = Math.max(x2, x1 + wTxt) + 8, anchorEnd = x1 + wTxt > W - 4;
       var lane = 0;
       while (ends[lane] !== undefined && ends[lane] > x1) lane++;
@@ -1144,9 +1145,15 @@ function _timelineSvg(d, slug) {
     o.bars.forEach(function (p) {
       var b = p.b, ly = o.y + 6 + p.lane * 30, cur = b.a && b.a === slug;
       var lx = p.endA ? p.x2 : p.x1;
+      var sx1 = X(b.from), sx2 = Math.max(X(b.to), sx1 + 3), tone = _e(b.tone || 'plain');
+      var faint = function (a, z) { return z > a ? '<rect class="bp-dg-tl-bar is-faint is-' + tone + '" x="' + a + '" y="' + (ly + 17) + '" width="' + (z - a) + '" height="5" rx="2"/>' : ''; };
       var inner = '<text class="bp-dg-tl-label' + (p.endA ? ' is-end' : '') + '" x="' + lx + '" y="' + (ly + 12) + '">' + _e(b.label) + '</text>' +
-        '<rect class="bp-dg-tl-bar is-' + _e(b.tone || 'plain') + '" x="' + p.x1 + '" y="' + (ly + 16) + '" width="' + (p.x2 - p.x1) + '" height="7" rx="2"/>';
-      out.push(_link(b.a, inner, b.label + ', ' + Yr(b.from) + ' to ' + Yr(b.to) + ' — ' + b.ref, 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
+        faint(p.x1, sx1) + faint(sx2, p.x2) +
+        '<rect class="bp-dg-tl-bar is-' + tone + '" x="' + sx1 + '" y="' + (ly + 16) + '" width="' + (sx2 - sx1) + '" height="7" rx="2"/>';
+      var span = b.pre !== undefined || b.post !== undefined
+        ? 'known alive ' + Yr(b.from) + ' to ' + Yr(b.to) + ', likely ' + Yr(b.pre !== undefined ? b.pre : b.from) + ' to ' + Yr(b.post !== undefined ? b.post : b.to)
+        : Yr(b.from) + ' to ' + Yr(b.to);
+      out.push(_link(b.a, inner, b.label + ', ' + span + (b.ref ? ' — ' + b.ref : ''), 'bp-dg-tl-item' + (cur ? ' is-current' : '')));
     });
     o.marks.forEach(function (p) {
       var dy = o.y + o.mtop + 10, m = p.m, ly = dy + 16 + p.row * 32, cur = m.a && m.a === slug, cls = p.endA ? ' is-end' : '';
@@ -1164,9 +1171,10 @@ function _timelineSvg(d, slug) {
 function _timelineLegend(d) {
   var tones = {assyria: 'Assyria', babylon: 'Babylon', egypt: 'Egypt', persia: 'Persia', israel: 'Israel', judah: 'Judah', prophet: 'Prophet', out: 'Taken into exile', home: 'Return and rebuilding', seventy: 'Seventy years',
     greek: 'Greek kings', hasmonean: 'Hasmoneans', rome: 'Rome', herod: 'Herod and his house', governor: 'Roman governors',
-    paul: "Paul's letters", gospel: 'The Gospels', outside: 'Writers outside the church', church: 'The churches'};
+    paul: "Paul's letters", gospel: 'The Gospels', outside: 'Writers outside the church', church: 'The churches',
+    jesus: 'Jesus and His family', jewish: 'Priests and teachers', apostle: 'Apostles', faint: 'A range of dates, or early tradition'};
   var seen = {};
-  d.rows.forEach(function (r) { (r.bars || []).concat(r.marks || []).forEach(function (x) { if (x.tone) seen[x.tone] = 1; }); });
+  d.rows.forEach(function (r) { (r.bars || []).concat(r.marks || []).forEach(function (x) { if (x.tone) seen[x.tone] = 1; if (x.pre !== undefined || x.post !== undefined) seen.faint = 1; }); });
   return '<p class="bp-diagram__legend">' + Object.keys(tones).filter(function (k) { return seen[k]; }).map(function (k) {
     return '<span class="bp-diagram__key"><i class="bp-dg-swatch is-tl-' + k + '"></i>' + _e(tones[k]) + '</span>';
   }).join('') + '</p>' +

@@ -2649,6 +2649,13 @@ a.bp-dg-ring-item:hover .bp-dg-ring-label { text-decoration: underline; }
 .is-gospel.bp-dg-tl-bar, .is-gospel.bp-dg-tl-dot, .bp-dg-swatch.is-tl-gospel { fill: var(--tl-gospel); background: var(--tl-gospel); }
 .is-outside.bp-dg-tl-bar, .is-outside.bp-dg-tl-dot, .bp-dg-swatch.is-tl-outside { fill: var(--tl-outside); background: var(--tl-outside); }
 .is-church.bp-dg-tl-bar, .is-church.bp-dg-tl-dot, .bp-dg-swatch.is-tl-church { fill: var(--tl-church); background: var(--tl-church); }
+.bp-diagram--timeline { --tl-jesus: #b7791f; --tl-jewish: #24808c; --tl-apostle: #2f7d4f; }
+[data-theme="dark"] .bp-diagram--timeline { --tl-jesus: #e0a84a; --tl-jewish: #5cc3cf; --tl-apostle: #5cbf85; }
+.is-jesus.bp-dg-tl-bar, .is-jesus.bp-dg-tl-dot, .bp-dg-swatch.is-tl-jesus { fill: var(--tl-jesus); background: var(--tl-jesus); }
+.is-jewish.bp-dg-tl-bar, .is-jewish.bp-dg-tl-dot, .bp-dg-swatch.is-tl-jewish { fill: var(--tl-jewish); background: var(--tl-jewish); }
+.is-apostle.bp-dg-tl-bar, .is-apostle.bp-dg-tl-dot, .bp-dg-swatch.is-tl-apostle { fill: var(--tl-apostle); background: var(--tl-apostle); }
+.bp-dg-tl-bar.is-faint { opacity: .32; }
+.bp-dg-swatch.is-tl-faint { background: var(--tl-outside); opacity: .32; }
 .bp-dg-tl-notes { margin: .2rem 1rem .6rem; padding-left: 1.1rem; font-size: .85rem; color: var(--color-text-muted, var(--color-muted, #666)); }
 /* a drawing's facts in words, folded */
 .bp-dg-words { margin: .4rem 1rem .6rem; font-size: .9rem; }
