@@ -342,6 +342,7 @@ export function wireBpBar() {
     document.head.appendChild(l);
   }
   _wireSearchBar(null);
+  if (document.activeElement === bar) bar.dispatchEvent(new Event('focus'));   // it loaded on that focus
   if (bar.value.trim().length >= 2) bar.dispatchEvent(new Event('input'));
 }
 
@@ -363,6 +364,11 @@ function _wireSearchBar(container) {
     }, 150);
   });
   bar.addEventListener('keydown', function (e) { if (e.key === 'Escape') _closeDrop(); });
+  // On the first focus, start reading what the dropdown will need, so it arrives while the reader types.
+  bar.addEventListener('focus', function () {
+    _bpTagIdx();
+    try { _bpSiteSearch().warm(['a', 'b']); } catch (err) { /* the search reads them itself */ }
+  }, { once: true });
   bar.form.addEventListener('submit', function (e) {
     var q = bar.value.trim();
     e.preventDefault();
@@ -2929,8 +2935,8 @@ function _searchTitleMatches(q) {
 
 // Content matches: the site index (site-search.js, tools/build-site-index.mjs) searches the text of every
 // Biblepedia article and the Questions, a few small files per word, instead of every description in
-// index.json (460 KB compressed). It reads search-index/site/docs.json, split.json and w/<prefix>.json;
-// of a result, k, title and url. Articles already among the title matches are left out.
+// index.json (460 KB compressed). It reads only Biblepedia's part of the index (search-index/site/head.json,
+// d/a.json, d/b.json, then w/<prefix>.json per word); of a result, k, title and url. Articles already among the title matches are left out.
 // → { arts: [index entries, best first], qs: [{ term: question, url }] }
 // The rest of Biblepedia by title: the reference encyclopedias, Nave's and Torrey's topics, the diagrams
 // (assets/js/bp-find.js; files from tools/build-assets.mjs). One small file per query: that of its longest word.
@@ -2967,11 +2973,14 @@ function _bpFindBadge(e, reg) {
 }
 
 var _bpSite = null;
-function _bpContentMatches(q, titleIds) {
+function _bpSiteSearch() {
   if (!_bpSite) _bpSite = createSiteSearch(function (p) {
     return fetch(_resolve('../' + p)).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
   });
-  return Promise.resolve(_bpSite.search(q, { kinds: ['a', 'b'], typing: true })).then(function (rows) {
+  return _bpSite;
+}
+function _bpContentMatches(q, titleIds) {
+  return Promise.resolve(_bpSiteSearch().search(q, { kinds: ['a', 'b'], typing: true })).then(function (rows) {
     var arts = [], qs = [];
     (rows || []).forEach(function (r) {
       if (r.k === 'a') { qs.push({ term: r.title, url: r.url }); return; }
