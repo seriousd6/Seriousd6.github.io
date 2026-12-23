@@ -1,15 +1,18 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
    "John Calvin",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "Charles Ellicott",
    "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-4",
   "pericope_label": "Hear this, all ye people; give ear, all ye inhabitants of the world",
@@ -17,92 +20,51 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine hears a call to all nations through the Apostles, the parable as seeing through a glass darkly."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill read the psalm as comfort to the afflicted, Gill&rsquo;s wisdom as Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on high and low and the form of the didactic poem."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read it as the preacher&rsquo;s instruction on the vanity of riches."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley treat the parable as a dark saying to be published."
    }
   ],
   "debates": [
    {
-    "q": "Who wrote the psalm, and what is its kinship?",
+    "question": "What kind of wisdom is the psalmist uttering?",
     "sides": [
      {
-      "view": "The inscription may mean by or for the sons of Korah; the question cannot be settled",
-      "who": [
-       "John Calvin"
+      "position": "The Spirit&rsquo;s wisdom, a dark saying to be published",
+      "holders": [
+       "C.H. Spurgeon",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "view": "Possibly a descendant of Korah, but so like the book of Job it may once have belonged to it",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Of the time of David; its opening recalls the speeches of Elihu",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What are the parable and the dark saying?",
-    "sides": [
-     {
-      "view": "A proverb-song; the dark saying is a knot to be tied or a sharp point, and opening it means propounding, not solving",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "An allegorical speech, dark because the matter has always been thought hard",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The ordinary eastern method of teaching, with the harp to prepare the mind",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The manner in which Christ delivered the doctrines of the Gospel",
-      "who": [
+      "position": "Christ, the wisdom of God",
+      "holders": [
        "John Gill"
+      ]
+     },
+     {
+      "position": "Instruction by figure, to make men think",
+      "holders": [
+       "Adam Clarke"
       ]
      }
     ]
@@ -110,25 +72,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Says the author aimed to be obscure and has succeeded, since it is very difficult to make out his meaning"
+    "voice": "Augustine of Hippo",
+    "note": "Divides the earthborn, as sinners, from the sons of men, as the faithful and righteous."
    }
   ],
   "themes": [
-   "authorship",
-   "the sons of Korah",
-   "the book of Job",
-   "riddles",
-   "universal address",
-   "wisdom"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "hear this, all ye people",
+   "low and high",
+   "the mouth of wisdom",
+   "incline mine ear to a parable",
+   "the vanity of riches"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -146,103 +104,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "5": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "John Calvin",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Gill"
   ],
   "range": "5-9",
   "pericope_label": "Wherefore should I fear in the days of evil? They that trust in their wealth",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the Brother who redeems as Christ and the price as almsdeeds done in faith."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the redemption as beyond any rich man and the faithful not to despair."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown take soul as life and the ransom as a ransom from death."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the psalm of redemption beyond riches and the true price in Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read the price as too great for corruptible things."
    }
   ],
   "debates": [
    {
-    "q": "What is the iniquity of my heels?",
+    "question": "What redemption is meant?",
     "sides": [
      {
-      "view": "Read supplanters &mdash; the iniquity of those who trip him up",
-      "who": [
+      "position": "Redemption of life from death, no Christian scheme yet",
+      "holders": [
+       "Charles Ellicott",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "A price needing the sacrificial death of Christ",
+      "holders": [
        "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Iniquity dogging him at the heels; the received sense of footsteps does not suit the context",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The serpent aiming at the traveller&rsquo;s heel, as of old at the woman&rsquo;s seed &mdash; and the received version kept",
-      "who": [
-       "C.H. Spurgeon"
+       "Augustine of Hippo",
+       "Matthew Poole"
       ]
      }
     ]
    },
    {
-    "q": "What does the clause about ceasing for ever mean?",
+    "question": "What are the &ldquo;heels&rdquo;?",
     "sides": [
      {
-      "view": "Detach it and join it forward: though he cease to be for the hidden time, he shall live on and not see corruption &mdash; the psalm&rsquo;s dark saying",
-      "who": [
-       "Adam Clarke"
+      "position": "Footsteps, or sin that dogs them",
+      "holders": [
+       "Charles Ellicott",
+       "C.H. Spurgeon",
+       "Augustine of Hippo"
       ]
      },
      {
-      "view": "Either the ransom utterly fails or the life utterly perishes; there is no anticipation of Christian redemption here",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Too heavy a matter for any man&rsquo;s substance; the price is the blood of Christ",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "It is never to be accomplished by any mere man",
-      "who": [
+      "position": "Supplanters, enemies",
+      "holders": [
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown",
        "John Wesley"
       ]
      }
@@ -251,25 +198,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Claims to have found the psalm&rsquo;s dark saying in a re-division of these two verses, and says the author left it for the ingenuity of posterity"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the unredeeming &ldquo;brother&rdquo; as Christ, the one Brother who redeems."
    }
   ],
   "themes": [
-   "fear",
-   "riches",
-   "ransom",
-   "the serpent&rsquo;s heel",
-   "resurrection",
-   "textual division"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wherefore should I fear",
+   "they that trust in their wealth",
+   "none can redeem his brother",
+   "the redemption of the soul is precious",
+   "the iniquity of my heels"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -287,97 +230,75 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "10": {
   "voices": [
+   "Matthew Poole",
+   "Albert Barnes",
+   "Charles Ellicott",
    "C.H. Spurgeon",
    "John Gill",
+   "John Calvin",
    "John Wesley",
+   "Augustine of Hippo",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "10-13",
   "pericope_label": "For he seeth that wise men die; their inward thought is, that their houses shall continue for ever",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the rich man&rsquo;s blindness to death, his tomb as his house and his path as an offence."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the folly of trusting wealth and its repetition by posterity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown work on the clause division and the lodging image."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the secret thought of perpetuity as inward folly."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read the dying leaving riches to others and posterity following the same maxims."
    }
   ],
   "debates": [
    {
-    "q": "Is the eleventh verse about their inward thought or their graves?",
+    "question": "What does &ldquo;abideth not&rdquo; say?",
     "sides": [
      {
-      "view": "Their graves &mdash; the Greek used a copy with two letters transposed, and our version patches a sense by interpolation",
-      "who": [
-       "Adam Clarke"
+      "position": "Man lodges for a night, perishing like the beasts",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "C.H. Spurgeon",
+       "Matthew Poole"
       ]
      },
      {
-      "view": "The received text is intelligible and consistent; the other reading is recorded, not preferred",
-      "who": [
-       "Charles Ellicott",
+      "position": "Adam, created in honour, did not abide",
+      "holders": [
        "John Gill"
       ]
      },
      {
-      "view": "Their secret hope, which they are ashamed to say aloud",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Does the twelfth verse say man abideth not, or man without understanding?",
-    "sides": [
-     {
-      "view": "Without understanding &mdash; the Greek and Latin reading, unquestionably to be adopted, since the verb means only to lodge",
-      "who": [
+      "position": "Greek and Latin read &ldquo;without understanding&rdquo;",
+      "holders": [
        "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Abideth not &mdash; and the first man is the instance, who lodged not a night in his honour",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "A warning: they die like beasts if they die without hope of eternal life",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
       ]
      }
     ]
@@ -385,22 +306,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Measures the grave against the estate &mdash; six or seven feet by two or three is house enough for the greatest conqueror in the universe"
+    "voice": "Augustine of Hippo",
+    "note": "Takes the man who shall not see death as the man who does not understand what death is."
    }
   ],
   "themes": [
-   "death of the wise",
-   "the grave",
-   "textual transposition",
-   "posterity",
-   "vain memorials",
-   "folly"
+   "wise men die",
+   "their houses shall continue for ever",
+   "man abideth not",
+   "like the beasts",
+   "this their way is their folly"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -418,102 +338,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "14": {
   "voices": [
-   "Matthew Henry",
+   "Augustine of Hippo",
+   "John Calvin",
    "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "14-15",
   "pericope_label": "Like sheep they are laid in the grave; death shall feed on them",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads death as separation from God and the hope of redemption as Christ&rsquo;s, shown in the Head."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill hear a plain hope of the resurrection and a life beyond the grave."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Barnes and Keil and Delitzsch weigh the broken text and read the hope as dim and growing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read God taking him to himself as heaven and resurrection."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read the morning as judgment and resurrection."
    }
   ],
   "debates": [
    {
-    "q": "Does death feed on them or shepherd them?",
+    "question": "How clear is the hope of verse 15?",
     "sides": [
      {
-      "view": "Shepherd them &mdash; the feeding rendering is an error",
-      "who": [
-       "Charles Ellicott",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "Feed them, and the fodder is damnation",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Both &mdash; a grim shepherd driving them, and a monster devouring them",
-      "who": [
-       "C.H. Spurgeon",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Does the fifteenth verse promise resurrection?",
-    "sides": [
-     {
-      "view": "Yes, plainly &mdash; redemption from the grave and entrance into glory",
-      "who": [
+      "position": "A convincing proof of faith in a life beyond the grave",
+      "holders": [
+       "John Calvin",
        "Adam Clarke",
        "John Gill"
       ]
      },
      {
-      "view": "The great support of the children of God in a dying hour",
-      "who": [
-       "Matthew Henry"
+      "position": "A dim foreshadowing and a bold flight of faith",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
       ]
      },
      {
-      "view": "Only a dim foreshadowing of a hope the Hebrew mind was still feeling its way towards",
-      "who": [
-       "Charles Ellicott"
+      "position": "Redemption from the grave and taking to himself, as Enoch",
+      "holders": [
+       "Matthew Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the morning?",
+    "sides": [
+     {
+      "position": "The day of judgment and resurrection",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "A speedy turn from the night of affliction",
+      "holders": [
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -521,25 +435,21 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Insists the sheep meant are not those kept for slaughter but rotten sheep that die of themselves, carrion fit only for a ditch"
+    "voice": "Augustine of Hippo",
+    "note": "Takes death as the separation of the soul from God and the redeemer&rsquo;s voice as the Body&rsquo;s hope in its Head."
    }
   ],
   "themes": [
-   "the grave",
-   "death personified",
-   "the shepherd",
+   "death their shepherd",
    "the morning",
-   "resurrection",
-   "emendation"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "God will redeem my soul",
+   "from the hand of Sheol",
+   "he shall receive me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -557,96 +467,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "16": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "C.H. Spurgeon",
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "range": "16-20",
   "pericope_label": "Be not thou afraid when one is made rich, when the glory of his house is increased",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine says fear not the rich man&rsquo;s gains, for he blessed himself and will imitate his fathers, while the image of God is within."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill urge the afflicted not to fear or envy the wealth that dies."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown read the verses as the sermon&rsquo;s application and the gathered-to-his-fathers idiom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon call the believer to fear not the prospering ungodly."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read the beast-like man without understanding."
    }
   ],
   "debates": [
    {
-    "q": "Shall they never see light?",
+    "question": "Where does the rich man go?",
     "sides": [
      {
-      "view": "They will rise, but never see the light of glory",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Never live again &mdash; which implies, by contrast, a resurrection for the upright",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Neither the light of this life nor of the next",
-      "who": [
-       "John Wesley",
+      "position": "To the grave, the common Old Testament idiom",
+      "holders": [
+       "Albert Barnes",
        "John Gill"
+      ]
+     },
+     {
+      "position": "To the grave and hell, to his wicked fathers",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "He imitates his fathers&rsquo; manner of life",
+      "holders": [
+       "Augustine of Hippo"
       ]
      }
     ]
    },
    {
-    "q": "What is the man in honour that understandeth not?",
+    "question": "Will the wicked see light?",
     "sides": [
      {
-      "view": "A man in high office without learning or sound sense, who disgraces the place",
-      "who": [
+      "position": "Never again live; a hope of resurrection for the upright by contrast",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "They rise again but never see the light of glory",
+      "holders": [
        "Adam Clarke"
-      ]
-     },
-     {
-      "view": "One with the outward shape of a man and the nature of a stupid creature",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "A wicked man, with the Targum",
-      "who": [
-       "John Gill"
       ]
      }
     ]
@@ -654,25 +561,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Refuses the common inference that the verb for lodging a night proves the first man fell on the day he was made, calling it no meaning of the text"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the believer&rsquo;s fear as a fear that faith was in vain, and the image of God within as the ground of man&rsquo;s honour."
    }
   ],
   "themes": [
-   "prosperity of the wicked",
-   "death",
-   "flattery",
-   "the rich fool",
-   "darkness",
-   "the closing refrain"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "be not afraid",
+   "he shall carry nothing away",
+   "he blessed his soul",
+   "the generation of his fathers",
+   "like the beasts that perish"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -690,8 +593,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

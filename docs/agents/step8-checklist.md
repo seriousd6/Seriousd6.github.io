@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**91 of 112 batches live, 0 written and awaiting review, 3 assigned, 18 open; 3113 of 3890 keys live.**
+**92 of 112 batches live, 0 written and awaiting review, 3 assigned, 17 open; 3152 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -113,10 +113,10 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 89 | psalms 18 (8); psalms 19 (6); psalms 20 (6); psalms 21 (3); psalms 22 (6); psalms 23 (3); psalms 24 (3); psalms 25 (4) | 39 | live | 7d5e37192 |
 | 90 | psalms 26 (3); psalms 27 (3); psalms 28 (4); psalms 29 (2); psalms 30 (5); psalms 31 (4); psalms 32 (5); psalms 33 (5); psalms 34 (4); psalms 35 (4) | 39 | live | c7fcb3434 |
 | 91 | psalms 36 (5); psalms 37 (7); psalms 38 (4); psalms 39 (3); psalms 40 (4); psalms 41 (3); psalms 42 (4); psalms 43 (2); psalms 44 (6) | 38 | live | 7d5e37192 |
-| 92 | psalms 45 (4); psalms 46 (5); psalms 47 (3); psalms 48 (5); psalms 49 (5); psalms 50 (4); psalms 51 (5); psalms 52 (3); psalms 53 (2); psalms 54 (3) | 39 | assigned | B - Reader helper, 2026-12-22 |
+| 92 | psalms 45 (4); psalms 46 (5); psalms 47 (3); psalms 48 (5); psalms 49 (5); psalms 50 (4); psalms 51 (5); psalms 52 (3); psalms 53 (2); psalms 54 (3) | 39 | live | this push |
 | 93 | psalms 55 (9); psalms 56 (3); psalms 57 (3); psalms 58 (5); psalms 59 (5); psalms 60 (5); psalms 61 (4); psalms 62 (3); psalms 63 (3) | 40 | assigned | B - Reader helper, 2026-12-22 |
 | 94 | psalms 64 (3); psalms 65 (4); psalms 66 (4); psalms 67 (3); psalms 68 (14); psalms 69 (6); psalms 70 (2) | 36 | assigned | B - Reader helper, 2026-12-22 |
-| 95 | psalms 71 (5); psalms 72 (6); psalms 73 (6); psalms 74 (7); psalms 75 (3); psalms 76 (4); psalms 77 (4) | 35 | open |  |
+| 95 | psalms 71 (5); psalms 72 (6); psalms 73 (6); psalms 74 (7); psalms 75 (3); psalms 76 (4); psalms 77 (4) | 35 | assigned | B - Reader helper, 2026-12-22 |
 | 96 | psalms 78 (7); psalms 79 (4); psalms 80 (4); psalms 81 (3); psalms 82 (3); psalms 83 (3); psalms 84 (3); psalms 85 (2); psalms 86 (4); psalms 87 (3); psalms 88 (3) | 39 | open |  |
 | 97 | psalms 89 (7); psalms 90 (4); psalms 91 (3); psalms 92 (3); psalms 93 (2); psalms 94 (4); psalms 95 (3); psalms 96 (3); psalms 97 (3); psalms 98 (3); psalms 99 (3); psalms 100 (2) | 40 | open |  |
 | 98 | psalms 101 (3); psalms 102 (4); psalms 103 (4); psalms 104 (5); psalms 105 (4); psalms 106 (5); psalms 107 (6); psalms 108 (6) | 37 | open |  |

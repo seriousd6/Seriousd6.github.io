@@ -1,15 +1,18 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Augustine of Hippo",
    "Matthew Henry",
    "C.H. Spurgeon",
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Great is the Lord, and greatly to be praised in the city of our God",
@@ -17,80 +20,68 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine hears the title&rsquo;s second day and the two mountains of Sion meeting at the Corner Stone."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill read the deliverance of the city and the palaces as God&rsquo;s protection, Gill in the church of Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on the Hebrew for elevation, the north and the citadels."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read praise of God first, and Zion as a figure of the church."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read the joy of the whole earth as the gospel going out from Zion."
    }
   ],
   "debates": [
    {
-    "q": "When was the psalm composed?",
+    "question": "Which deliverance lies behind the psalm?",
     "sides": [
      {
-      "view": "In the time of Ahaz, when the city was besieged",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "In the reign of Jehoshaphat, which the confederate kings and the ships of Tarshish fit best",
-      "who": [
+      "position": "Jehoshaphat&rsquo;s victory",
+      "holders": [
+       "Matthew Poole",
        "Keil and Delitzsch"
       ]
      },
      {
-      "view": "After the return from captivity, perhaps for the second temple&rsquo;s dedication",
-      "who": [
-       "Adam Clarke"
+      "position": "Hezekiah and Sennacherib",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Uncertain, one of the times when many kings conspired",
+      "holders": [
+       "John Calvin"
       ]
      }
     ]
    },
    {
-    "q": "How is Zion the joy of the whole earth?",
+    "question": "How is Zion the joy of the whole earth?",
     "sides": [
      {
-      "view": "The Hebrew means this land only &mdash; the temple was the glory of Judea",
-      "who": [
-       "Adam Clarke"
+      "position": "As a ground of joy for the Gentiles, since the gospel goes out from there",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley"
       ]
      },
      {
-      "view": "Spoken prophetically, since the gospel was to go from there to all nations",
-      "who": [
-       "John Wesley"
+      "position": "A puzzle, since Zion was not so to the habitable globe",
+      "holders": [
+       "Adam Clarke"
       ]
      }
     ]
@@ -98,23 +89,22 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Reads the liturgical title for the second day of the week as the firmament of the creation, and so of the Church in its strong members"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the mountains of Sion as the Jewish and Gentile peoples meeting in the Corner Stone."
    }
   ],
   "themes": [
-   "Zion",
-   "praise",
-   "dating",
-   "elevation",
-   "refuge",
-   "the great King"
+   "great is the Lord",
+   "the city of our God",
+   "beautiful for situation",
+   "the joy of the whole earth",
+   "God a refuge in her palaces"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -131,96 +121,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Calvin",
+   "C.H. Spurgeon",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo"
   ],
   "range": "4-6",
   "pericope_label": "For, lo, the kings were assembled, they passed by together",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the marvel at Christ&rsquo;s miracles and the trembling of conscience."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the kings&rsquo; flight as God&rsquo;s own power against the enemies of the church."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown work on the allusion and the clipped syntax."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the kings&rsquo; panic as the Lord&rsquo;s presence in the city."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley match the Assyrian and Jehoshaphat accounts."
    }
   ],
   "debates": [
    {
-    "q": "Which kings assembled?",
+    "question": "Which kings assembled?",
     "sides": [
      {
-      "view": "Unknowable &mdash; the picture is not defined enough to choose among the candidates",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Jehoshaphat&rsquo;s confederates, or the Assyrian princes",
-      "who": [
+      "position": "The kings confederate against Jehoshaphat",
+      "holders": [
+       "Matthew Poole",
        "John Wesley",
-       "Adam Clarke"
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "The kings of the earth gathered at the last day to Armageddon",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What did they see?",
-    "sides": [
-     {
-      "view": "The power of God, or God himself going forth to fight",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Only the city, which they looked at without entering or shooting an arrow",
-      "who": [
+      "position": "The Assyrian princes under Sennacherib",
+      "holders": [
+       "Matthew Poole",
        "John Wesley"
       ]
      },
      {
-      "view": "The text does not say &mdash; only that they looked and were panic-struck",
-      "who": [
-       "Charles Ellicott"
+      "position": "Not known, only conjecture",
+      "holders": [
+       "Charles Ellicott",
+       "John Calvin"
       ]
      }
     ]
@@ -228,25 +199,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Calls the identity of the kings merest conjecture while canvassing newly deciphered Assyrian annals for candidates"
+    "voice": "Augustine of Hippo",
+    "note": "Hears in the kings&rsquo; marvel the trembling of those who see Christ&rsquo;s glory and know their sins."
    }
   ],
   "themes": [
-   "siege",
-   "panic",
-   "flight",
-   "identification",
-   "Armageddon",
-   "deliverance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the kings assembled",
+   "they saw it and marvelled",
+   "fear took hold",
+   "pangs as of a woman in travail",
+   "veni, vidi, vici"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -264,94 +231,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "7": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Augustine of Hippo",
+   "John Calvin",
+   "Matthew Henry"
   ],
   "range": "7-8",
   "pericope_label": "Thou breakest the ships of Tarshish with an east wind",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
+    "summary": "Augustine reads heard and seen as the Church&rsquo;s prophecy fulfilled, the unity founded for ever."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read God&rsquo;s care of the church and the breaking of the kings&rsquo; power."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown explain the ships as illustration and the refrain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the east wind and promise-fulfilment as the Lord&rsquo;s care."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley take Cambyses or a conditional promise to Jerusalem."
    }
   ],
   "debates": [
    {
-    "q": "What is Tarshish?",
+    "question": "What are the ships of Tarshish?",
     "sides": [
      {
-      "view": "Not Spain, nor Tarsus, nor Jonah&rsquo;s port, but the sea in general",
-      "who": [
-       "John Gill"
+      "position": "An illustration of God&rsquo;s ease in destroying human power",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley",
+       "Albert Barnes",
+       "C.H. Spurgeon"
       ]
      },
      {
-      "view": "Tarsus in Cilicia, the ships being vessels large enough for that voyage",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A trade &mdash; the ships are merchantmen named from it, standing for a powerful empire",
-      "who": [
+      "position": "A figure drawn from Jehoshaphat&rsquo;s wrecked fleet",
+      "holders": [
        "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "An allusion to Cambyses&rsquo; fleet",
+      "holders": [
+       "Adam Clarke"
       ]
      }
     ]
    },
    {
-    "q": "Does the promise to establish her hold as it stands?",
+    "question": "Is God&rsquo;s keeping of the city unconditional?",
     "sides": [
      {
-      "view": "Only of the Christian Church &mdash; the Jewish type perished, the antitype remains",
-      "who": [
-       "Adam Clarke"
+      "position": "Perpetual care for the church",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Augustine of Hippo"
       ]
      },
      {
-      "view": "Of the holy city, as the refrain of the song",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Of Jerusalem, but conditionally &mdash; she forsook God and forfeited his protection",
-      "who": [
+      "position": "Conditional on Jerusalem&rsquo;s not forsaking God",
+      "holders": [
        "John Wesley"
       ]
      }
@@ -360,22 +327,21 @@
   ],
   "outliers": [
    {
-    "who": "John Wesley",
-    "view": "Attaches a condition to the promise that God will establish the city for ever, holding that Jerusalem forfeited it"
+    "voice": "John Wesley",
+    "note": "Adds that God would have defended Jerusalem for ever had she not forsaken him and forfeited his protection."
    }
   ],
   "themes": [
-   "Tarshish",
-   "east wind",
-   "testimony",
-   "fulfilment",
-   "promise",
-   "permanence"
+   "the ships of Tarshish",
+   "an east wind",
+   "as we have heard so have we seen",
+   "God will establish it for ever",
+   "promise and fulfilment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -393,86 +359,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "9": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "John Calvin",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Matthew Henry"
   ],
   "range": "9-11",
   "pericope_label": "We have thought of thy lovingkindness, O God, in the midst of thy temple",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine speaks to the Church among tares, glad of God&rsquo;s just judgments."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read waiting on God&rsquo;s mercy and Zion&rsquo;s daughters as churches."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes and Jamieson, Fausset and Brown work on the verb for thought and the daughters of Judah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read the meditation at the temple and the joy of Zion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read thanksgiving for the turn of captivity and God&rsquo;s judgments."
    }
   ],
   "debates": [
    {
-    "q": "What did they do with the lovingkindness?",
+    "question": "What did they think on in the temple?",
     "sides": [
      {
-      "view": "Waited and hoped for it, as the Syriac and some of the rabbis have it",
-      "who": [
-       "John Gill"
+      "position": "Former dealings, the memory of earlier deliverances",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "Meditated on it, deeply and in public worship",
-      "who": [
-       "C.H. Spurgeon",
-       "Adam Clarke",
+      "position": "His lovingkindness in meditation as the priests offered sacrifice",
+      "holders": [
+       "Matthew Poole",
        "John Wesley"
+      ]
+     },
+     {
+      "position": "They waited for it, so Jarchi",
+      "holders": [
+       "John Gill"
       ]
      }
     ]
    },
    {
-    "q": "Who are the daughters of Judah?",
+    "question": "Who are the daughters of Judah?",
     "sides": [
      {
-      "view": "The towns and villages of Judah, not the maidens of Jerusalem",
-      "who": [
-       "Charles Ellicott"
+      "position": "The towns and villages of Judah",
+      "holders": [
+       "Charles Ellicott",
+       "Matthew Poole",
+       "C.H. Spurgeon"
       ]
      },
      {
-      "view": "The people themselves, glad at the turning of the captivity",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "Particular churches or believers",
+      "holders": [
+       "John Gill"
       ]
      }
     ]
@@ -480,25 +456,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Infers a liturgic origin for the whole psalm from the single mention of the temple in this verse"
+    "voice": "Charles Ellicott",
+    "note": "Finds in verse 9 a sign that the psalm had a liturgical origin."
    }
   ],
   "themes": [
-   "meditation",
-   "lovingkindness",
-   "fame",
-   "righteousness",
-   "rejoicing",
-   "judgments"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "we have thought of thy lovingkindness",
+   "in the midst of thy temple",
+   "according to thy name",
+   "thy right hand full of righteousness",
+   "let mount Zion rejoice"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -516,86 +488,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "12": {
   "voices": [
-   "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Augustine of Hippo"
   ],
   "range": "12-14",
   "pericope_label": "Walk about Zion, and go round about her: tell the towers thereof",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine calls the Church&rsquo;s members to embrace her with love, not scandals."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the walls as God&rsquo;s blessing pointing to his glory; Gill as grace and covenant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown work on the Hebrew for tell and consider and the end of the psalm."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon tell the next generation and trace the Lord&rsquo;s keeping."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley survey the towers and find God guide unto death."
    }
   ],
   "debates": [
    {
-    "q": "Who is told to walk about Zion?",
+    "question": "To whom is the call addressed?",
     "sides": [
      {
-      "view": "Perhaps the enemies, sarcastically, or the builders surveying repairs &mdash; or rather the saints",
-      "who": [
-       "John Gill"
+      "position": "The people of Jerusalem, who had waited in anxiety",
+      "holders": [
+       "Keil and Delitzsch",
+       "Matthew Poole"
       ]
      },
      {
-      "view": "The church&rsquo;s own people, counting her towers in exultation",
-      "who": [
-       "C.H. Spurgeon",
-       "Adam Clarke",
-       "John Wesley"
+      "position": "The enemies, sarcastically",
+      "holders": [
+       "John Gill"
       ]
      }
     ]
    },
    {
-    "q": "Does the psalm end with the words unto death?",
+    "question": "What is &ldquo;unto death&rdquo;?",
     "sides": [
      {
-      "view": "No &mdash; the versions and variants prove them a misplaced musical direction",
-      "who": [
-       "Charles Ellicott"
+      "position": "Through life until we die",
+      "holders": [
+       "Adam Clarke",
+       "Matthew Poole"
       ]
      },
      {
-      "view": "Yes &mdash; even unto and in death he will be our portion",
-      "who": [
-       "Adam Clarke",
-       "John Gill"
+      "position": "A musical direction shifted from a title",
+      "holders": [
+       "Charles Ellicott"
       ]
      }
     ]
@@ -603,22 +576,21 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Defends preaching the security of the saints against those who abuse it: we are not to stop inspecting Zion&rsquo;s ramparts because idlers skulk behind them"
+    "voice": "Charles Ellicott",
+    "note": "Takes the closing words &ldquo;unto death&rdquo; as a musical direction rather than a promise."
    }
   ],
   "themes": [
-   "inspection",
-   "bulwarks",
-   "security",
-   "instruction",
-   "permanence",
-   "guidance"
+   "walk about Zion",
+   "mark well her bulwarks",
+   "tell it to the generation following",
+   "this God is our God",
+   "guide unto death"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -636,8 +608,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }

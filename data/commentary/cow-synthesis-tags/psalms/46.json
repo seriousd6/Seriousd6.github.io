@@ -1,14 +1,18 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Augustine of Hippo",
+   "John Wesley",
+   "John Gill"
   ],
   "range": "1-3",
   "pericope_label": "God is our refuge and strength, a very present help in trouble",
@@ -16,79 +20,69 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the title of things secret through the rent veil, the Cross as the key, Christ as the end."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin and Gill read the psalm as the church&rsquo;s confidence amid world commotion, Calvin with Sennacherib in view."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on the Hebrew for &ldquo;found&rdquo; and on the shaking earth."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Poole, Henry and Spurgeon read the verses as the believer&rsquo;s refuge and strength."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley take the shakings as political confusion among the nations."
    }
   ],
   "debates": [
    {
-    "q": "What occasion produced the psalm?",
+    "question": "What occasion lies behind the psalm?",
     "sides": [
      {
-      "view": "Unknowable &mdash; and the tone is faith under threat, not triumph after it",
-      "who": [
-       "John Calvin"
+      "position": "Sennacherib&rsquo;s defeat at Jerusalem",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "The return from Babylon, with the Persian troubles after Cambyses in view",
-      "who": [
+      "position": "David&rsquo;s reign and its peace",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The return from exile",
+      "holders": [
        "Adam Clarke"
       ]
      }
     ]
    },
    {
-    "q": "Is the upheaval an earthquake or a revolution?",
+    "question": "What is the shaking earth?",
     "sides": [
      {
-      "view": "An earthquake, in a land marked everywhere by volcanic agency",
-      "who": [
+      "position": "An earthquake, and Israel fearless amid falling dynasties",
+      "holders": [
        "Charles Ellicott"
       ]
      },
      {
-      "view": "Political commotion &mdash; mountains are states and waters are peoples",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Simply confusion and desolation, as such metaphors commonly mean",
-      "who": [
-       "John Wesley"
+      "position": "Political commotion, mountains as states and kings",
+      "holders": [
+       "Adam Clarke",
+       "John Wesley",
+       "Matthew Poole"
       ]
      }
     ]
@@ -96,22 +90,21 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Reads the title&rsquo;s things secret through the veil rent at Calvary, making the cross the key by which what was closed is opened"
+    "voice": "Augustine of Hippo",
+    "note": "Takes the title&rsquo;s &ldquo;things secret&rdquo; as the mysteries opened by the cross, Christ being the end of the law."
    }
   ],
   "themes": [
-   "refuge",
-   "fear",
-   "upheaval",
-   "providence",
-   "confidence",
-   "deliverance"
+   "a very present help",
+   "refuge and strength",
+   "Luther's psalm",
+   "therefore will not we fear",
+   "the troubled waters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -129,89 +122,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
-   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Wesley",
+   "C.H. Spurgeon",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo"
   ],
   "range": "4-5",
   "pericope_label": "There is a river, the streams whereof shall make glad the city of God",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the river as the Holy Spirit given at Pentecost and God in the midst as equal to all."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the river and the church&rsquo;s safety through God&rsquo;s dwelling in her; Gill makes the river God&rsquo;s everlasting love through Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown work on the Hebrew word for river and the turn of the morning."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the river as grace and God&rsquo;s presence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley give the Chaldee reading, the Medo-Persian army and the gracious presence."
    }
   ],
   "debates": [
    {
-    "q": "Does the river point to a real watercourse?",
+    "question": "What is the river?",
     "sides": [
      {
-      "view": "Not the Kidron &mdash; the word means a perennial stream; perhaps Siloam, perhaps nothing local",
-      "who": [
-       "Charles Ellicott"
+      "position": "A figure of peace, or God&rsquo;s favour, with Siloam possibly in view",
+      "holders": [
+       "Albert Barnes",
+       "Charles Ellicott",
+       "John Calvin",
+       "Matthew Poole"
       ]
      },
      {
-      "view": "The Kidron or Shiloah, and then figuratively the gospel, the Spirit, or God&rsquo;s love",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "No watercourse at all, but the gracious presence and blessing of the Lord",
-      "who": [
-       "John Wesley",
+      "position": "The Holy Spirit and his graces; the gospel; God&rsquo;s love in Christ",
+      "holders": [
+       "Augustine of Hippo",
+       "John Gill",
+       "Matthew Henry",
        "C.H. Spurgeon"
       ]
-     }
-    ]
-   },
-   {
-    "q": "What is meant by help that comes right early?",
-    "sides": [
-     {
-      "view": "At the turning of the morning &mdash; the dawn of a brighter day",
-      "who": [
-       "Charles Ellicott"
-      ]
      },
      {
-      "view": "With the utmost speed &mdash; God is there as soon as the onset is made",
-      "who": [
+      "position": "The Medo-Persian army that took Babylon",
+      "holders": [
        "Adam Clarke"
       ]
      }
@@ -220,22 +204,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Suggests the river is the Medo-Persian army and its divisions, the branches that took Babylon and set the Jews free"
+    "voice": "Adam Clarke",
+    "note": "Reads the river as the Medo-Persian host that freed the Jews, beside the Chaldee view of converted peoples."
    }
   ],
   "themes": [
-   "grace",
-   "providence",
-   "the church",
-   "presence",
-   "deliverance",
-   "siege"
+   "a river",
+   "the city of God",
+   "God in the midst of her",
+   "right early",
+   "grace and ordinances"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -253,90 +236,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.56
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Wesley",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "John Gill",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo"
   ],
   "range": "6-7",
   "pericope_label": "The heathen raged, the kingdoms were moved: he uttered his voice, the earth melted",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
+    "summary": "Augustine&rsquo;s sermon on refuge, Christ asleep in the ship, forgiveness as help and the Physician who takes us up."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the raging nations against the church, God restraining all commotions, the Word of the Lord of hosts as Immanuel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on the Assyrian setting, the verb tenses and the stronghold."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the verses as God ruling the nations and defending Zion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read the raging as wars, the voice as thunder or wrath."
    }
   ],
   "debates": [
    {
-    "q": "Which raging is meant?",
+    "question": "Whose raging is meant?",
     "sides": [
      {
-      "view": "The nations against David&rsquo;s throne and against the Son of David&rsquo;s kingdom",
-      "who": [
-       "Matthew Henry"
+      "position": "The Assyrians and nations that attacked Jerusalem",
+      "holders": [
+       "Albert Barnes",
+       "John Calvin"
       ]
      },
      {
-      "view": "The persecuting empires, pagan and then papal, down to the fall of Babylon",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The actual wars that crushed mighty states while the Jews were preserved",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the voice that melts the earth?",
-    "sides": [
-     {
-      "view": "Thunder and earthquake &mdash; or else the wars themselves, figuratively",
-      "who": [
+      "position": "Wars among the nations while the Jews were kept in peace",
+      "holders": [
        "Adam Clarke"
       ]
      },
      {
-      "view": "God speaking in wrath, so that the enemy&rsquo;s heart dissolves like snow",
-      "who": [
+      "position": "The nations that opposed Christ&rsquo;s kingdom through the centuries",
+      "holders": [
        "Matthew Henry",
-       "John Wesley"
+       "John Gill"
       ]
      }
     ]
@@ -344,22 +314,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Reads the verse as technique rather than history, crediting its force to dropped conjunctions and a shift from past tense to future"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the tribulations as a guilty conscience and Christ asleep in the soul&rsquo;s ship, awakened by faith."
    }
   ],
   "themes": [
-   "providence",
-   "rage",
-   "judgment",
-   "preservation",
-   "sovereignty",
-   "covenant"
+   "the heathen raged",
+   "he uttered his voice",
+   "the Lord of hosts is with us",
+   "the God of Jacob",
+   "refuge in tribulation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -377,96 +346,95 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "8": {
   "voices": [
+   "John Calvin",
+   "Albert Barnes",
    "C.H. Spurgeon",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Henry",
+   "Augustine of Hippo"
   ],
   "range": "8-9",
   "pericope_label": "Come, behold the works of the LORD: he maketh wars to cease unto the end of the earth",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine&rsquo;s call to see the works as Christ the stone grown into a mountain."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the works as God&rsquo;s protection of the church and his providence, Gill looking to the latter-day peace."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the Hebrew for desolations and the Assyrian background."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the verses as God&rsquo;s rule over nations and his gift of peace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read Persian history and Israel&rsquo;s neighbours."
    }
   ],
   "debates": [
    {
-    "q": "What are the desolations?",
+    "question": "What are the desolations?",
     "sides": [
      {
-      "view": "Either the silence of desolation or wonders that silence by their suddenness",
-      "who": [
+      "position": "Devastation of enemies, a prelude to the end of war",
+      "holders": [
+       "Keil and Delitzsch",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "Silence-making wonders",
+      "holders": [
        "Charles Ellicott"
       ]
      },
      {
-      "view": "Literal ruins &mdash; Assyria, Babylon, Petra, and abbeys nearer home",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Empires destroyed and remade, which no hand but God&rsquo;s could effect",
-      "who": [
-       "Adam Clarke",
+      "position": "Wars among Israel&rsquo;s neighbours cut off by David",
+      "holders": [
+       "Matthew Poole",
        "John Wesley"
       ]
      }
     ]
    },
    {
-    "q": "How far do the wars cease?",
+    "question": "When does war cease to the ends of the earth?",
     "sides": [
      {
-      "view": "To the ends of the earth, and chiefly in the latter day",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Across the land of Israel, from one end of it to the other",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Across the Persian empire, quieted when Darius came to the throne",
-      "who": [
+      "position": "At the Assyrian overthrow or the Persian peace",
+      "holders": [
+       "Albert Barnes",
        "Adam Clarke"
+      ]
+     },
+     {
+      "position": "At Christ&rsquo;s birth, under Constantine and most fully in the latter day",
+      "holders": [
+       "John Gill"
       ]
      }
     ]
@@ -474,22 +442,21 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Turns the verse into a rule for reading history and the newspaper, and wishes openly for more such desolations"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the works as the stone grown to a mountain filling the earth, which comes to those who believe."
    }
   ],
   "themes": [
-   "providence",
-   "history",
-   "judgment",
-   "peace",
-   "ruin",
-   "disarmament"
+   "come, behold the works",
+   "desolations in the earth",
+   "wars cease",
+   "the bow broken",
+   "providence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -507,81 +474,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.69
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "C.H. Spurgeon",
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Matthew Henry"
   ],
   "range": "10-11",
   "pericope_label": "Be still, and know that I am God: I will be exalted among the heathen",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine hears the refrain as Christ the Physician taking up the sick."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hear God speak to the enemies of his people."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on the verb for be still and the divine speech."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon address both the enemies and the saints."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read it as the call to cease from sin and from stirring against the people of God."
    }
   ],
   "debates": [
    {
-    "q": "Who is commanded to be still?",
+    "question": "To whom is &ldquo;Be still&rdquo; said?",
     "sides": [
      {
-      "view": "The nations &mdash; stir no more against my people",
-      "who": [
-       "John Wesley"
+      "position": "The enemies of God&rsquo;s people",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole",
+       "John Wesley",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "The fearful in the church, still being addressed by her",
-      "who": [
-       "John Gill"
+      "position": "The anxious believers, to leave matters with God",
+      "holders": [
+       "Albert Barnes"
       ]
      },
      {
-      "view": "The hearers, who are to stop provoking, murmuring, and even working, and reflect",
-      "who": [
+      "position": "Both enemies and saints",
+      "holders": [
+       "C.H. Spurgeon",
        "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "How will God be exalted among the heathen?",
-    "sides": [
-     {
-      "view": "By punishments, which show his justice, and by the gospel, which shows his goodness",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "By his great and wonderful works, which make him glorious",
-      "who": [
-       "John Wesley"
       ]
      }
     ]
@@ -589,22 +554,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Passes over the sense entirely and praises the staging &mdash; the Protector himself speaking just before the refrain is a fine touch of art"
+    "voice": "Adam Clarke",
+    "note": "Extends the command to cease from murmuring at providence and from sin."
    }
   ],
   "themes": [
-   "stillness",
-   "trust",
-   "sovereignty",
-   "judgment",
-   "mission",
-   "refuge"
+   "be still",
+   "know that I am God",
+   "exalted among the heathen",
+   "the God of Jacob is our refuge",
+   "Selah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -622,8 +586,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }
