@@ -1,68 +1,78 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-5",
   "pericope_label": "Better is a dry morsel, and quietness therewith, than an house full of sacrifices with strife",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill sets the dry morsel beside the peace of God and the joy of the Holy Ghost, and the refining pot beside affliction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry press the peace of the household and the heart that only God can try."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley stress the test of the heart and the evil of delight in calamity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB work the Hebrew words for sacrifices, the wise servant and the trial of the heart."
    }
   ],
   "debates": [
-   "What fills the house in the first proverb",
-   "Whether the fourth verse describes a profligate or defines one",
-   "On what ground mocking the poor reproaches God"
+   {
+    "question": "What are the sacrifices of the house full?",
+    "positions": [
+     {
+      "view": "Remainders of peace offerings made into feasts, which might degenerate into licence.",
+      "held_by": [
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "Slain beasts for food or sacrifice, the richest table.",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch deny that the word means sacrificial gifts and take it of slain animals, the old name for the peace offerings, part burnt and part served as a feast",
-   "Keil and Delitzsch hold that the clause about false lips does not describe what a profligate does but stamps as a profligate whoever does it",
-   "Keil and Delitzsch ground the reproach on creation, since the poor man as poor is the work of God, who appointed him his lowly place",
-   "Henry marks the limit of the fining-pot figure, that men may try silver but have no way of trying one another hearts"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Gives Ziba’s timely help to David as an example of the wise servant ruling a shameful son."
+   }
   ],
   "themes": [
-   "Holy love found in a cottage",
-   "A servant taken in for a child share",
-   "A metal both proved and improved",
-   "A cup put into the hand that was glad to see it filled"
+   "a dry morsel with quietness",
+   "the wise servant",
+   "the fining pot and the furnace",
+   "false lips",
+   "mocking the poor"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,78 +90,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "6-10",
   "pericope_label": "Children of children are the crown of old men; and the glory of children are their fathers",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the gentle reproof as one that reaches the heart of an understanding man and the gift as an ornament to its owner."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry press the honour of children, the peace-making of covering faults and the force of a gentle reproof."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley apply the verses to fine speaking, the dazzle of a bribe and the limits of the rod."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB give the Hebrew contrasts of fool and noble, of friends and tale-bearers, and of reproof and stripes."
    }
   ],
   "debates": [
-   "Which man the gift is a jewel to",
-   "What the key word of the seventh proverb means",
-   "Whether the traditional text of the tenth needs correcting"
+   {
+    "question": "What is the excellent speech unfit for a fool?",
+    "positions": [
+     {
+      "view": "High and excellent things beyond his capacity, or lofty and eloquent speech.",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "Superfluous or pretentious words from a vile person.",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch derive the rank of inherited nobility from the second half of the sixth verse, since a man may abnegate his social rights and still remain part of the moral order",
-   "Keil and Delitzsch reject three renderings of the key word and settle on presumptuous, properly words of superfluity and high pretension",
-   "Keil and Delitzsch argue that the person and not the gift must be the subject of the second clause, since the verb is used only of persons",
-   "Wesley enters a caution that this proverb, like many others in the book, is to be understood of most men and not of all"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says that the rod, though a great instrument of knowledge, is of no use where incurable dullness prevails."
+   }
   ],
   "themes": [
-   "A crown made of grandchildren",
-   "Fine words as unbecoming as a cart wheel among clockwork",
-   "A great bell not struck when a neighbour sins",
-   "A word enough for one man and stripes too little for another"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "children’s children",
+   "excellent speech",
+   "the gift as a precious stone",
+   "covering a transgression",
+   "a reproof that enters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -169,75 +185,103 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "11": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "11-15",
   "pericope_label": "An evil man seeketh only rebellion: therefore a cruel messenger shall be sent against him",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill finds in the forensic sense of “justify” the justification of the ungodly in Christ’s imputed righteousness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry apply the verses to rebellion, strife and the duty of justice, taking verse 15 of the judge and the advocate of sin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley stress the warnings, Wesley hearing the angel of death or the devil in the cruel messenger."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB read verse 15 of the corrupt judge in a legal sense and verse 11 as rebellion met with retribution."
    }
   ],
   "debates": [
-   "Which word is subject in the eleventh proverb",
-   "Who the cruel messenger is",
-   "What the last phrase of the fourteenth means"
+   {
+    "question": "Who is the cruel messenger of verse 11?",
+    "positions": [
+     {
+      "view": "An angel of death, the devil, or bloody men employed by God to avenge his quarrel.",
+      "held_by": [
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "The agent of retribution, such as the chief of the executioners.",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the verse about justifying the wicked say about God’s own justification?",
+    "positions": [
+     {
+      "view": "It is a legal act of a judge, so that God’s justification of the ungodly rests on Christ’s imputed righteousness.",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "It concerns the corrupt judge or the one who excuses evil.",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Matthew Henry",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch take rebellion as the subject, an abstract standing for a concrete, since seeking after evil is a more natural connection of ideas than seeking after rebellion",
-   "Keil and Delitzsch grade the offence, placing ingratitude among the manifestations of ignoble selfishness and the returning of evil for good far above it",
-   "Keil and Delitzsch and Ellicott both render the last phrase of the fourteenth as before the showing of teeth, a metaphor from an angry dog",
-   "Keil and Delitzsch observe that acquitting the guilty seems the milder fault than condemning the innocent, and that the proverb makes both alike an abhorrence"
+   {
+    "voice": "John Gill",
+    "note": "Draws a doctrine of justification by Christ’s imputed righteousness from the word “justify” in this verse."
+   }
   ],
   "themes": [
-   "A messenger read as a sergeant, an executioner and an angel",
-   "Folly morbidly heightened into madness",
-   "A dam torn away rather than a tap opened",
-   "A distinction confounded by private men as well as judges"
+   "rebellion and the cruel messenger",
+   "a bear robbed of her whelps",
+   "evil for good",
+   "the beginning of strife",
+   "justifying the wicked"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -255,79 +299,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "16": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "16-20",
   "pericope_label": "Wherefore is there a price in the hand of a fool to get wisdom, seeing he hath no heart to it?",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the price as worldly means and as the means of grace squandered or despised."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry stress the goodness of God in giving the price, the constancy of friends and the fault of strife."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley bring in the form of contract by striking hands and the low doors of Palestine."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB set the heart as the understanding that wisdom needs and the friend and brother in climax."
    }
   ],
   "debates": [
-   "Whether the neighbour in the suretyship proverb is the creditor or the debtor",
-   "Whether the exalted gate is a doorway or the mouth",
-   "What the price in the hand of the fool stands for"
+   {
+    "question": "What is the price in the fool’s hand?",
+    "positions": [
+     {
+      "view": "Money and worldly substance to buy instruction.",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Opportunities and abilities, or the means of grace.",
+      "held_by": [
+       "John Wesley",
+       "Matthew Henry",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch make the sixteenth verse one question and not two, and deny that the preposition can mean on behalf of",
-   "Clarke prefers to read the gate as the mouth and its exalting as arrogant speech, judging that this suits the context better than a literal doorway",
-   "Ellicott holds that a man may pay high for instruction and still remain a fool if he has no capacity for taking it in",
-   "Henry warns that generosity to a friend must not become injustice to a family"
+   {
+    "voice": "Matthew Henry",
+    "note": "Reads the friend who loves at all times of Christ, a friend who is loved in return."
+   }
   ],
   "themes": [
-   "Swallow-friends who fly to you in summer and are gone in winter",
-   "Doors kept under three feet so that horsemen cannot ride in",
-   "An old saying that whoever busies himself with building grows poor",
-   "A house and estate going out at the gate"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a price in the hand of a fool",
+   "a friend loveth at all times",
+   "suretyship",
+   "he that loveth strife",
+   "the exalted gate"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -344,75 +396,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "21": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "21-24",
   "pericope_label": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill gives spiritual joy a place among the medicines of the heart, from the blood of Christ and joy in the Holy Ghost."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry stress the joy of a good conscience and the hazards of carnal mirth or melancholy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley note the body and the mind together, and wisdom’s nearness to the understanding man."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB work the Hebrew word for healing and the Eastern custom of the bosom fold."
    }
   ],
   "debates": [
-   "Whether the rare word in the twenty-second means medicine or body",
-   "Whether the fool seeks wisdom in the wrong place or keeps nothing in view at all",
-   "Whether the sorrow of the twenty-first is a purpose or a consequence"
+   {
+    "question": "Is the merry heart a medicine or good for the body?",
+    "positions": [
+     {
+      "view": "A medicine, recovery or healing for the whole person.",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "The body, as the Chaldee and Syriac seem to read.",
+      "held_by": [
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject the ancient versions that render the rare word body, since another word is used for that, while Clarke accepts the variant as making the halves answer each other exactly",
-   "Keil and Delitzsch prefer, from the order of the words, that wisdom lies before the understanding as his aim rather than that he finds it everywhere",
-   "Gill insists the fool of the twenty-first is not an idiot but a wicked son",
-   "Henry insists the giver of a bribe is as bad as the taker"
+   {
+    "voice": "Matthew Henry",
+    "note": "Warns that mirth taken as medicine must be used sparingly and by rule, and not made food."
+   }
   ],
   "themes": [
-   "A gift passed under four eyes",
-   "A purse carried in the bosom above the girdle",
-   "Wisdom laid out as a card and compass",
-   "Mirth prescribed sparingly and by rule"
+   "a foolish son",
+   "a merry heart like a medicine",
+   "a broken spirit",
+   "a gift out of the bosom",
+   "wisdom before the understanding"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -430,78 +492,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "25": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "25-28",
   "pericope_label": "He that hath knowledge spareth his words: and a man of understanding is of an excellent spirit",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill sets the cool spirit against the fiery zeal of the apostles and the silent fool against the man of knowledge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry link the mild spirit to the rule of the tongue and give justice as a duty on rulers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say the verse forbids striking magistrates, and that a silent fool shows sense enough to hold his tongue."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB work the Hebrew readings of an excellent or cool spirit and restrained speech."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads the verse of asking of wisdom to know God’s will and speaking sparingly of what one has learned."
    }
   ],
   "debates": [
-   "What the opening particle of the twenty-sixth attaches to",
-   "Whether the excellent spirit means sparing of words or weighty and composed",
-   "Whether striking a ruler is ever warranted"
+   {
+    "question": "Is the spirit cool or precious?",
+    "positions": [
+     {
+      "view": "Cool, in the written Hebrew text.",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "Excellent or precious, in the marginal reading.",
+      "held_by": [
+       "John Gill",
+       "Keil and Delitzsch",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject three readings of the opening particle and insist the proverb must have a meaning complete in itself",
-   "Keil and Delitzsch prefer a weighty spirit, a quiet seriousness maintaining itself in self-control, over the gloss of a spirit held back",
-   "Clarke holds that taking off the head of a ruler under pretence of his not being equitable is a dreadful omen to any land",
-   "Henry divides the pain of a foolish son between anger in the father and bitterness in the mother"
+   {
+    "voice": "Hippolytus of Rome",
+    "note": "Reads the verse of seeking to know God’s will and being sparing of words on what one has learned, and counts the inquirer more prudent than one who asks nothing of wisdom."
+   }
   ],
   "themes": [
-   "Silence called the covering of the stupid",
-   "A cool head with a warm heart",
-   "Knowing when to be silent called better than diamonds",
-   "Parents told to comfort each other under a common grief"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a foolish son",
+   "punishing the just",
+   "sparing of words",
+   "a cool spirit",
+   "a fool holding his peace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -519,8 +596,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  }

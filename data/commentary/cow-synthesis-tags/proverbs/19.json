@@ -1,68 +1,83 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-4",
   "pericope_label": "Better is the poor that walketh in his integrity, than he that is perverse in his lips, and is a fool. Also, that the soul be without knowledge, it is not good; and he that hasteth with his feet sinneth. The foolishness of man perverteth his way: and his heart fretteth against the LORD. Wealth maketh many friends; but the poor is separated from his neighbour",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the poor man’s integrity as uprightness before God and men and sets the many friends of wealth beside a pagan poet’s saying."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the verses as plain lessons on integrity, ignorance, haste and false friends."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say men blame providence for troubles that come from their own ways."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB take the first verse as setting integrity against a rich perverse man and the third as man’s self-will turned against God."
    }
   ],
   "debates": [
-   "Whether the first proverb contrasts poor with rich: Ellicott thinks a rich man likely meant on the strength of a parallel passage, while Keil and Delitzsch refuse to correct this proverb into conformity with that one and deny that the word for fool can carry the sense of a man who trusts in riches.",
-   "How the second verse should be rendered: Clarke prefers that to be without knowledge is not good for the soul, and reports versions giving that a man should know his own soul, while Gill adds a reading that makes the missing knowledge knowledge of the law."
+   {
+    "question": "What does the foolishness of man that perverts his way do?",
+    "positions": [
+     {
+      "view": "It entices him to sin.",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "It crosses and blasts his designs, and he then blames God.",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "It is his own self-will, turning his course aside.",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch argue from the accentuation that the poor man is not the one separated but that his friend separates himself, and that making the poor man the subject would lose the initiative of the desertion.",
-   "Henry notes that because conscience tells men they ought to relieve the poor, they are glad of the excuse that they did not see them.",
-   "Keil and Delitzsch say the man blames God rather than his own madness, which had turned grace into licence and cast to the winds the instruction lying in providences."
+   {
+    "voice": "John Gill",
+    "note": "Quotes a pagan poet to the effect that the fortunate have many friends, to illustrate the proverb on wealth."
+   }
   ],
   "themes": [
-   "Integrity worth more than standing",
-   "Zeal without knowledge",
-   "Blame misdirected upward"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the poor man’s integrity",
+   "ignorance and haste",
+   "man’s foolishness perverts his way",
+   "wealth and friends"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,72 +95,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "5": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "5-7",
   "pericope_label": "A false witness shall not be unpunished, and he that speaketh lies shall not escape. Many will intreat the favour of the prince: and every man is a friend to him that giveth gifts. All the brethren of the poor do hate him: how much more do his friends go far from him? he pursueth them with words, yet they are wanting to him",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill sets the false witness’s escape in court against the certainty of punishment and the princes’ many suitors."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry treat the verses as a warning on false witness and a comment on the friends of the rich, Henry bringing in Christ’s abandonment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say the poor man’s relatives disregard him and the friend is such in profession."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB read verses 5 and 9 as the openers of groups and verse 7 as a damaged text."
    }
   ],
   "debates": [
-   "Who pursues whom in the seventh verse: Wesley reads the poor man imploring his friends&rsquo; pity, while Henry reports a second sense in which they pursue him with words, excusing themselves by telling him he brought his poverty on himself.",
-   "How strong the word rendered hate is: Clarke argues it means only to show a lesser degree of love, so that the brothers neither hate nor love but disregard him, while Gill keeps the full sense of a man reckoned a reproach."
+   {
+    "question": "How does verse 7 read?",
+    "positions": [
+     {
+      "view": "The poor man’s brethren hate him, his friends withdraw, and he pursues them with words in vain.",
+      "held_by": [
+       "Keil and Delitzsch",
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "The first half of a verse seems to be lost, and the sense is that the poor man’s pleas are not answered.",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott states plainly that the first half of a verse appears to have dropped out at this point, and offers a sense only for what remains.",
-   "Henry traces perjury back to untruths allowed in jest, saying those who can swallow a false word debauch their consciences until a false oath will not choke them.",
-   "Keil and Delitzsch render the courting of the generous man as stroking his cheeks, and define him as one easily moved to open-handedness rather than merely as a prince."
+   {
+    "voice": "Matthew Henry",
+    "note": "Sees in the poor man deserted by his brethren the Christ left by all his disciples, with the Father with him."
+   }
   ],
   "themes": [
-   "Lying punished though undetected",
-   "Friends bought by giving",
-   "Poverty that empties a family"
+   "a false witness",
+   "the favour of the prince",
+   "the brethren of the poor",
+   "a friend in profession"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -163,75 +190,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "8": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "8-11",
   "pericope_label": "He that getteth wisdom loveth his own soul: he that keepeth understanding shall find good. A false witness shall not be unpunished, and he that speaketh lies shall perish. Delight is not seemly for a fool; much less for a servant to have rule over princes. The discretion of a man deferreth his anger; and it is his glory to pass over a transgression",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill takes wisdom in things divine and evangelical and uses Nabal as the example of the fool in delight."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry apply the verses to wisdom as the love of the soul, the repeated warning against lying and the slowness to anger."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley contrast the fool in luxury with the man of honour who will not forgive."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB work the Hebrew words for understanding, delight and forbearance."
    }
   ],
   "debates": [
-   "How the eleventh verse should be pointed: Keil and Delitzsch report that several old versions vocalised the phrase to give long-suffering and that Jewish scholars have called that impossible, preferring the sense that discretion extends a man&rsquo;s anger so that it is long in breaking out."
+   {
+    "question": "What is wisdom in verse 8?",
+    "positions": [
+     {
+      "view": "Wisdom in natural and civil things and above all in things divine and evangelical.",
+      "held_by": [
+       "John Gill",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "The heart, the knowledge that begins with the fear of the LORD.",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott and Gill both note that the word rendered wisdom is literally heart, so that what is meant engages the will and affections and not the intellect only.",
-   "Henry observes that the repeated warning against false witness has gained a word, moving from not escaping to perishing.",
-   "Henry allows delight to a man of business, to refresh him when fatigued, while denying it to a fool who lives idly and abuses his recreations, and calls a servant set over princes a beggar on horseback.",
-   "Clarke turns the clause on forbearance into an attack on duelling, and says whoever sends a challenge should hang for it, since he intends murder."
+   {
+    "voice": "Adam Clarke",
+    "note": "Sets the proverb against the code of the man of honour who demands his enemy’s blood."
+   }
   ],
   "themes": [
-   "Wisdom sought as self-love",
-   "Prosperity in the wrong hands",
-   "Anger held back and let go"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "he that getteth wisdom loveth his soul",
+   "a false witness repeated",
+   "delight not seemly for a fool",
+   "deferring anger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -249,72 +283,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "12": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "12-15",
   "pericope_label": "The king&rsquo;s wrath is as the roaring of a lion; but his favour is as dew upon the grass. A foolish son is the calamity of his father: and the contentions of a wife are a continual dropping. House and riches are the inheritance of fathers: and a prudent wife is from the LORD. Slothfulness casteth into a deep sleep; and an idle soul shall suffer hunger",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill sets the king’s wrath as the lion’s roar, tyrannical when it is so, and sloth as a sleep that is indulged."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the prudent wife as a gift of God’s singular providence and the contentious wife as a household torment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley use the image of the leaking roof and the sleep that fell upon Adam."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB work out the king’s wrath and favour, the dropping rain and God’s special providence in a wife."
    }
   ],
   "debates": [
-   "Whom the proverb about the king is aimed at: Keil and Delitzsch say it states a fact so that the king may see himself in it, Henry turns it on kings and subjects alike, and Clarke reads it as a flat description of a sovereign who rules without law.",
-   "Whether the sleep is fallen into or inflicted: Ellicott prefers that slothfulness makes the sleep fall upon a man rather than casting him into it, and Keil and Delitzsch refuse a correction that would make the line mean slothfulness gives tasteless herbs to eat."
+   {
+    "question": "Why is a prudent wife said to be from the LORD, where houses and riches are an inheritance?",
+    "positions": [
+     {
+      "view": "God gives her by his more special or singular providence.",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "She is a wealth no one can leave to another.",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch quote a proverb naming three things that make a house intolerable: rain trickling through, the contention of a wife, and bugs.",
-   "Henry says no man has a good wife by descent or entail, and that the wisest have been deceived both in and by a woman, so no man may credit his own choice for one.",
-   "Keil and Delitzsch defend the Hebrew literature against a scholar who thought the Greek rendering of the word for sloth was needed to expose coarse verses."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Compares the deep sleep of the slothful to the sleep that fell upon Adam."
+   }
   ],
   "themes": [
-   "A ruler feared and welcomed",
-   "Griefs where comfort was expected",
-   "Sleep that costs a living"
+   "the king’s wrath and favour",
+   "a foolish son",
+   "the contentions of a wife",
+   "a prudent wife from the LORD",
+   "slothfulness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -332,75 +378,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "16": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "16-18",
   "pericope_label": "He that keepeth the commandment keepeth his own soul; but he that despiseth his ways shall die. He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again. Chasten thy son while there is hope, and let not thy soul spare for his crying",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the loan to the Lord as God’s repayment by grace and the chastening as limited by the Targum’s caution about killing him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say God puts the poor in his stead and that correction should come early and not be turned aside by crying."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley stress God’s word as debtor to those who give and the benefit of correction to the child’s soul."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB set the lending in the law of loans and the chastening under wisdom and love, with no killing."
    }
   ],
   "debates": [
-   "Whose ways are despised: Ellicott takes them for the man&rsquo;s own, which he will not examine, while Wesley glosses the phrase as the commands of God.",
-   "What the second line of the eighteenth verse forbids: Henry, Clarke and Wesley keep the received sense that a parent must not be disarmed by the child&rsquo;s crying; Keil and Delitzsch make the soul the object and read it as a warning not to go so far as to kill him; and Ellicott offers both that and a third sense, not to let him perish for want of chastisement, without deciding."
+   {
+    "question": "What is the limit of the correction?",
+    "positions": [
+     {
+      "view": "Rigorous exactness regulated by wisdom and love; not to the point of killing.",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "Early and firm, not turned aside by the child’s crying.",
+      "held_by": [
+       "Matthew Henry",
+       "John Wesley",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch keep the received text against a conjecture giving he that scattereth his ways, calling it foreign to the style of the book and superfluous.",
-   "Henry notes that the verb for lending means lending upon interest, and that the giver should take as much comfort in it as a moneylender who has placed a sum in good hands.",
-   "Henry reads the margin, which gives what a man has done rather than what he has given, and infers that the poor themselves may be charitable to one another."
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Quote Hedinger that love is an imperishable capital which always bears interest, and the Roman legal phrase on loans, to explain lending to the LORD."
+   }
   ],
   "themes": [
-   "Obedience as self-preservation",
-   "Charity treated as a loan",
-   "Discipline and its limits"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "keeping the commandment",
+   "lending to the LORD",
+   "chasten thy son while there is hope"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -418,75 +474,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "19": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "19-22",
   "pericope_label": "A man of great wrath shall suffer punishment: for if thou deliver him, yet thou must do it again. Hear counsel, and receive instruction, that thou mayest be wise in thy latter end. There are many devices in a man&rsquo;s heart; nevertheless the counsel of the LORD, that shall stand. The desire of a man is his kindness: and a poor man is better than a liar",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the counsel of the LORD of the gospel scheme and of the eternal decrees, which will be fulfilled against men and devils."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the counsel as God’s eternal decree and the devices as those against, without or unlike it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley refer verse 21 to the earlier verse and say a hearty desire to be kind is accepted by God."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB give the Hebrew for wrath, standing and kindness, Keil and Delitzsch tying the thoughts of man to the counsel of God."
    }
   ],
   "debates": [
-   "Who the man of great wrath is: Henry allows two readings, one of a passionate man whose friends must rescue him repeatedly, the other of the child of the previous verse crying out against the rod, and thinks them equally good.",
-   "What the twenty-second verse means: Keil and Delitzsch lay out four interpretations of the first line, examine a fifth, ask whether it is even true when stated so generally, and leave the question unsettled; Ellicott offers two senses without choosing."
+   {
+    "question": "What is the desire that is a man’s kindness?",
+    "positions": [
+     {
+      "view": "God’s grace and kindness, which is desirable to every sensible man.",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "A man’s hearty wish to be kind, which God accepts and men should own.",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "What makes a man desired or beloved: his kindness.",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch report that the first word of the nineteenth verse yields no appropriate meaning in the written text, dismiss two Arabic derivations proposed for it, and add drily that tow rather than gravel would suit the word for wrath.",
-   "Keil and Delitzsch correct the rendering of the twentieth verse, arguing it means henceforth rather than at last, so that a man must break with the undisciplined beginning of his life.",
-   "Henry notes that God&rsquo;s counsel often breaks men&rsquo;s measures while their devices cannot alter his counsel or put him upon new ones."
+   {
+    "voice": "John Gill",
+    "note": "Lists the devices of the heart, including those devising new doctrines and other methods of salvation than by Christ, and reads God’s counsel of the gospel scheme and eternal decrees."
+   }
   ],
   "themes": [
-   "Passion that must be paid for",
-   "Counsel taken early",
-   "Good-will counted as the deed"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a man of great wrath",
+   "hear counsel",
+   "the counsel of the LORD shall stand",
+   "the desire of a man is his kindness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -504,73 +576,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "23": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "23-26",
   "pericope_label": "The fear of the LORD tendeth to life: and he that hath it shall abide satisfied; he shall not be visited with evil. A slothful man hideth his hand in his bosom, and will not so much as bring it to his mouth again. Smite a scorner, and the simple will beware: and reprove one that hath understanding, and he will understand knowledge. He that wasteth his father, and chaseth away his mother, is a son that causeth shame, and bringeth reproach",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the fear of the LORD as godliness with the promise of this life and the next, and the unfilial son as a waster of the father’s portion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry apply the verses to the satisfied life of those who fear God, the sluggard’s habit and the benefit of punishing scorners."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say the fear of God brings contentment and the unfilial son embitters his parents’ end."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB read the sluggard’s hand in the dish, the benefit of reproof and the opening of the fourth main part of the collection."
    }
   ],
   "debates": [
-   "Where the sluggard puts his hand: Keil and Delitzsch and Ellicott prefer the dish set in the middle of an eastern table, noting that the bosom reading makes the saying a hyperbole, while Henry keeps the bosom and Gill canvasses three possibilities including a pot over the fire.",
-   "What the last verse says the son does to his mother: Clarke reports that the common Latin reading has him expelling her, while his old English Bible followed a copy that had him shunning her and leaving her to penury."
+   {
+    "question": "Is the sluggard’s hand in his bosom or in the dish?",
+    "positions": [
+     {
+      "view": "In his bosom, to keep it warm or from reluctance.",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "In the dish at an oriental dinner, too lazy to bring it to his mouth.",
+      "held_by": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott marks a difference between the covenants, saying the later promise is not immunity from trouble, which may be needed for advance in holiness, but protection within it.",
-   "Keil and Delitzsch and Ellicott both concede that punishment does the scorner himself no good, and that the smiting is for the sake of the simple who is watching.",
-   "Henry says that if correction does not cure the infected it may prevent the spreading of the infection."
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Take verse 26 as the beginning of the fourth main part of the Solomonic collection."
+   }
   ],
   "themes": [
-   "A life free from dread",
-   "Sloth past feeding itself",
-   "Correction aimed at the onlooker"
+   "the fear of the LORD tendeth to life",
+   "the slothful hand",
+   "smite a scorner",
+   "he that wasteth his father"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -587,75 +672,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "27": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "27-29",
   "pericope_label": "Cease, my son, to hear the instruction that causeth to err from the words of knowledge. An ungodly witness scorneth judgment: and the mouth of the wicked devoureth iniquity. Judgments are prepared for scorners, and stripes for the back of fools",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the instruction to cease from as the counsel of bad men and false teachers and the witness as a witness of Belial."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the instruction as false doctrine and evil counsel, and judgments as certainly prepared though delayed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say the scorner and the fool bring on themselves the punishments of just laws or God."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB take the verse as a call to stop listening to counsel that leads from truth, and the witness as one who despises the Law."
    }
   ],
   "debates": [
-   "What the twenty-seventh verse commands: Keil and Delitzsch and Ellicott read it as irony, telling a man to stop learning if he means only to desert what he learns, while Henry and Gill take it straight, as a warning against teachers who draw the young from good principles.",
-   "Whose judgments are prepared for scorners: Keil and Delitzsch insist the word never means punishment inflicted by a court but always the judgments of God, while Henry and Clarke give the magistrate a share and Gill claims both."
+   {
+    "question": "What is the instruction the son must cease to hear?",
+    "positions": [
+     {
+      "view": "The counsel of bad men and the doctrine of false teachers.",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "Any instruction, if it is only to lead him to err.",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch refuse an emendation that would read justice for mischief and give, the mouth of the wicked murders that which is right, replying that the two verb forms interchange in the plain sense of swallowing.",
-   "Keil and Delitzsch distinguish providential chastisements visited by God in history from the strokes laid on a fool by one instructing him, and deny that a blow mentioned earlier belongs to either.",
-   "Henry describes the trade of the false instructor as teaching a young man how to palliate the sins he has a mind to and stop the mouth of his own conscience."
+   {
+    "voice": "John Gill",
+    "note": "Names among the false instruction the doctrines of the church of Rome on Scripture, tradition, the pope, merit and purgatory."
+   }
   ],
   "themes": [
-   "Learning better refused than deserted",
-   "Testimony treated as a meal",
-   "Punishment already made ready"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "cease to hear instruction that causes to err",
+   "the ungodly witness",
+   "judgments for scorners"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -673,8 +767,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.26
    }
   }
  }

@@ -1,66 +1,83 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-4",
   "pericope_label": "Through desire a man, having separated himself, seeketh and intermeddleth with all wisdom",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill allows both readings of verse 1, the seeker of wisdom and the vain separatist, and names the Gnostics as an example of the second."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry set out the seeker of wisdom and the self-conceited man side by side, and apply verse 4 to a wise man’s treasure."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read the first verse of the man who separates himself to seek wisdom, and the fool’s delight in showing his folly."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB take the first verse as describing the separatist who seeks his own pleasure."
    }
   ],
   "debates": [
-   "Whether the separated man of the first verse is praised or blamed",
-   "Whether the third verse speaks of a person coming or of consequences following",
-   "Whether the man of the fourth verse must be supplied as wise"
+   {
+    "question": "Is the separated man of verse 1 a seeker of wisdom or a separatist?",
+    "positions": [
+     {
+      "view": "A man who retires to study and seeks all wisdom.",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "A separatist who seeks his own desire and rails against all sound counsel.",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole",
+       "Matthew Henry",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke sets out five renderings of the first verse from the versions and older English Bibles and leaves the reader to judge",
-   "Henry takes the two similitudes of the fourth verse to be elegantly transposed, so that the spring is the deep water and the words the flowing brook"
+   {
+    "voice": "John Gill",
+    "note": "Names the Gnostics among Christians as an example of those who boasted of their knowledge and separated themselves from others."
+   }
   ],
   "themes": [
-   "One verse read as praise by some and as rebuke by others",
-   "Separation from the world and separation from other men",
-   "Understanding sought for itself or for display",
-   "Speech figured as water that does not run dry"
+   "the separated man",
+   "the fool’s delight in showing his heart",
+   "contempt follows the wicked",
+   "deep waters",
+   "a brook of wisdom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -78,76 +95,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "5": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "5-8",
   "pericope_label": "The words of a talebearer are as wounds, and they go down into the innermost parts",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill says the tale-bearer wounds the reputation, the hearer’s affection and in the end himself."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read verse 5 as a rule for judges and verse 8 of slander that wounds the heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say the judge must ignore riches and friends and the whisperer’s words wound mortally."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB read verse 8 as dainty morsels swallowed greedily rather than wounds."
    }
   ],
   "debates": [
-   "Whether the words of the talebearer are wounds or dainty morsels",
-   "What the mouth of the fool calls for",
-   "How judgment is perverted"
+   {
+    "question": "Are the tale-bearer’s words wounds or dainty morsels?",
+    "positions": [
+     {
+      "view": "Wounds that injure the person slandered, the hearer and the tale-bearer.",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "Dainty morsels which go down into the innermost parts.",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject four proposed meanings for the word at the eighth verse as all without support",
-   "Clarke illustrates the sweetness of slander from gilded gingerbread and sweetmeats coloured with red lead"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the Hebrew word to mean the whisperer, the busybody, the double-tongued."
+   }
   ],
   "themes": [
-   "The merits of a cause set against the person of a party",
-   "A quarrel entered by choice",
-   "Words that seem to grieve and secretly rejoice",
-   "Poison taken because it has been sweetened"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "accepting the person of the wicked",
+   "the fool’s mouth",
+   "the tale-bearer",
+   "dainty morsels"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -165,77 +191,100 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "9": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "9-12",
   "pericope_label": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the strong tower of the name first of God’s attributes and then of the Messiah, whose names and saving work make him the security of his people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the name as God’s revealed perfections and promises, to which the righteous run as to a city of refuge."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley take the name as the Lord himself and the refuge of those who trust him."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB take the name as the titles and nature by which God made himself known, Keil and Delitzsch adding that it is interwoven in the name Jesus."
    }
   ],
   "debates": [
-   "What the name of the Lord stands for",
-   "What the word rendered conceit means",
-   "How far slackness is like waste"
+   {
+    "question": "What is the name of the LORD that is a strong tower?",
+    "positions": [
+     {
+      "view": "God’s revealed perfections, titles and promises.",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "The Lord himself, the refuge of those who trust him.",
+      "held_by": [
+       "Adam Clarke",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "The Messiah, in whom God is manifested as the God of grace.",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "The self-naming of God the Saviour, a name afterwards interwoven in the name Jesus.",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject the renderings of every translator from the Greek down to the later versions on the word at the eleventh verse",
-   "Henry says that before destruction men are commonly made more haughty than ever, so that the ruin may be the sorer"
+   {
+    "voice": "John Gill",
+    "note": "Reads the verse best of the Messiah, as an ancient Jewish writer does, and finds his names Jehovah our righteousness, Immanuel and Jesus in it."
+   }
   ],
   "themes": [
-   "Neglect counted with active destruction",
-   "A tower entered by faith",
-   "A wall that is high only in the mind",
-   "Pride and humility taken as forerunners"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the slothful and the waster",
+   "the name of the LORD",
+   "a strong tower",
+   "the rich man’s strong city",
+   "pride before destruction"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -252,74 +301,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "13": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "13-16",
   "pericope_label": "The spirit of a man will sustain his infirmity; but a wounded spirit who can bear?",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the spirit that sustains as Christian fortitude and the peace of conscience, with the Spirit of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry find the sustaining spirit in God’s love and a good conscience, and the wounded spirit of guilt as most grievous without divine help."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say only the unseen God can raise a spirit wounded by sin."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB explain the spirit and soul of man and the sustaining strength drawn from God."
    }
   ],
   "debates": [
-   "What the wounded spirit is",
-   "Whether the gift of the sixteenth verse is a bribe or a liberality",
-   "What the change of gender at the fourteenth verse marks"
+   {
+    "question": "What sustains a man in sickness and trouble?",
+    "positions": [
+     {
+      "view": "A spirit supported by God’s love, a good conscience and the Spirit of God.",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "A man’s own courage, though only God can lift a conscience wounded by sin.",
+      "held_by": [
+       "Adam Clarke",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "The man who draws his strength from God.",
+      "held_by": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott expressly excludes the spirit crushed by the sense of sin from the wounded spirit, since God will lift that one up",
-   "Keil and Delitzsch deny that the word for gift here carries the sense of a bribe"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Distinguishes spirit as the primary and soul as the secondary principle of life, and finds the change of gender in the Hebrew significant."
+   }
   ],
   "themes": [
-   "Answering before hearing",
-   "A mind that carries the body until it is itself broken",
-   "Knowledge sought by those who have it already",
-   "A door opened by a present"
+   "answering before hearing",
+   "the spirit that sustains",
+   "a wounded spirit",
+   "the heart of the prudent",
+   "a gift that makes room"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -336,76 +405,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "17": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "17-20",
   "pericope_label": "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill sets the lot as a way of ending contention and the pious word as the speaker’s own satisfaction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry apply the verses to one-sided pleading, relations’ quarrels and the testimony of conscience."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley say a man’s own words shape his fortune, and refer the lot to the earlier verse."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB work the Hebrew for the lot, the offended brother and the fruit of the lips."
    }
   ],
   "debates": [
-   "Which reading the nineteenth verse should follow",
-   "Who the mighty of the eighteenth verse are",
-   "What the belly of the twentieth verse stands for"
+   {
+    "question": "Is the lot an approved way of ending disputes?",
+    "positions": [
+     {
+      "view": "A right mode when properly used, as God’s disposal.",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "It erects a wall between contenders, with no judgment on the practice itself.",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry proposes that the lot might still be used to decide controversies, if it were done with prayer and due solemnity",
-   "Keil and Delitzsch reject the reading almost all the versions agree in at the nineteenth verse, which Clarke adopts"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that almost all the versions read the verse of a brother helped by a brother as a fortified city."
+   }
   ],
   "themes": [
-   "One tale good until another is told",
-   "A quarrel ended by an appeal outside itself",
-   "Brothers harder to reconcile than enemies",
-   "Words returning upon the speaker"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the first to plead",
+   "the lot ends contention",
+   "a brother offended",
+   "the fruit of the mouth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -423,76 +500,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "21": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "21-24",
   "pericope_label": "Death and life are in the power of the tongue; there is a friend that sticketh closer than a brother",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the friend who sticks closer than a brother of God, Christ and the Holy Spirit, with believers’ friendship in return."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry apply verse 24 to the cultivation of friendship, with Henry hearing Christ in the closer friend."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read the friend as a true human friend, Clarke denying that the text means God or Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch and Ellicott render the first line as a loss to the man of many friends, and JFB works the Hebrew."
    }
   ],
   "debates": [
-   "Whether the word good is to be supplied at the twenty-second verse",
-   "What it is to love the tongue",
-   "Whether the friend of the last verse is Christ"
+   {
+    "question": "Who is the friend that sticks closer than a brother?",
+    "positions": [
+     {
+      "view": "A true human friend whose attachment may be greater than a brother’s.",
+      "held_by": [
+       "Adam Clarke",
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Christ, and with him God and the Holy Spirit, the believer’s friends.",
+      "held_by": [
+       "John Gill",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reverse the received sense of the last verse, making the man of many friends come off a loser",
-   "Clarke denies that the closing clause has any reference to God or to Christ"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that some apply the friend to God and others to Christ, and says the text has no such meaning."
+   }
   ],
   "themes": [
-   "A faculty that carries both death and life",
-   "A proverb the versions could not leave unqualified",
-   "Poverty that teaches entreaty and wealth that teaches roughness",
-   "Friendship that must be cultivated to be kept"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "death and life in the tongue",
+   "a good wife",
+   "the poor and the rich",
+   "a friend closer than a brother"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -510,8 +596,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

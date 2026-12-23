@@ -2,60 +2,101 @@
  "1": {
   "voices": [
    "Matthew Henry",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Hippolytus of Rome"
   ],
   "range": "1-5",
   "pericope_label": "Hear, ye children, the instruction of a father: for I was my father&rsquo;s son, and he taught me",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry applies the address to the teacher&rsquo;s own family first and then to all young people, presses the duty of magistrates and ministers to instruct their own households, observes that only one son of Solomon&rsquo;s is on record yet he taught other people&rsquo;s children, cites Rehoboam against parents who despair, and guesses David was the stricter for having indulged Adonijah and Absalom."
+    "prevalence": "several",
+    "summary": "Henry reads the father&rsquo;s call as a lesson for parents, the young and all learners; Poole reads the teaching as true and profitable counsel and the father as the teacher."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports Gersom referring the father to God and Jarchi referring the sonship to God, and prefers Solomon and David in both places, takes the children for disciples rather than offspring, identifies the good doctrine as the Gospel, and makes the wisdom to be got Christ himself, possessed by faith."
+    "summary": "Gill reads the good doctrine as the gospel and the wisdom to be got as Christ and the knowledge of him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke frames the chapter as a preceptor telling his pupils how he was himself educated, outlines it in three parts, and ends with the maxim that teaching by precept and example together is best of all; Wesley glosses the father as the speaker himself, reads tender as young in years and tenderly bred, and assigns the following verses as far as the tenth to David."
+    "summary": "Wesley and Clarke take the father as the teacher and the words to verse 10 as David&rsquo;s; Clarke sees the purpose of life met in the one who keeps the teaching."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds the notices of these early years agreeing with the historical books, identifies tender as the father&rsquo;s own epithet, and traces the word for only through beloved as an only son to the Greek only-begotten and well-beloved applied to Christ; Keil and Delitzsch argue from the shift to the plural address that the poet is himself the son here instructed and deliberately avoids saying your father, and take the infinitive as design rather than object."
+    "prevalence": "majority",
+    "summary": "Ellicott and Delitzsch read the verses as Solomon&rsquo;s own history and a teacher who is a father to his disciples; Jamieson, Fausset and Brown note the only-son figure."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus calls the law a good gift and says the one who transgresses it forsakes it."
    }
   ],
   "debates": [
-   "Who is the father of the first verse? Gill reports Gersom taking it of God and himself prefers Solomon; Ellicott and Wesley gloss it simply as the teacher speaking; Keil and Delitzsch make the deliberate avoidance of the phrase your father the proof that the teacher means himself, a father to his disciples and not the parent of any hearer; Henry allows both, addressing the teacher&rsquo;s own children first and then all young people.",
-   "Whose son, and in what sense only? Gill reports Jarchi referring the sonship to God as father and answers that David is meant, adding that Solomon was not an only son but a darling; Ellicott concedes the plain fact that Bath-sheba had other children and saves the word by its history, only passing into beloved as an only son; Henry grounds the preference on the covenant being entailed, as with Isaac."
+   {
+    "question": "What is the &ldquo;good doctrine&rdquo; and the wisdom to be got?",
+    "sides": [
+     {
+      "position": "The gospel, the doctrine of Christ, and Christ himself known by faith.",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "True and profitable counsel, true religion; moral wisdom as the teacher&rsquo;s law.",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the speaker in verses 4 to 9?",
+    "sides": [
+     {
+      "position": "David, the words reaching to verse 10 or beyond.",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Solomon, who may begin again at verse 14 or sooner.",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley alone assigns the following verses, at least as far as the tenth, to David as the speaker, so that the chapter quotes a parent at length rather than paraphrasing him.",
-   "Ellicott carries the word for only out of the chapter altogether, through Isaac while Ishmael was living, to the Greek renderings only-begotten and well-beloved and their highest application to Christ.",
-   "Henry offers Rehoboam as consolation to parents whose children disappoint their education, and observes that thousands have got more good from these proverbs than the son to whom they seem to have been dedicated.",
-   "Henry guesses that David was the stricter with this son because he had seen the effects of never crossing Adonijah in anything, and of Absalom."
+   {
+    "voice": "Hippolytus of Rome",
+    "note": "Calls the law a good gift, on account of the man who takes gifts into his bosom unrighteously, and says he forsakes the law who transgresses it."
+   }
   ],
   "themes": [
-   "a teacher who is a father only by discipleship",
-   "a grammar shift used as evidence of who is speaking",
-   "an only son who was not an only child",
-   "instruction remembered and repeated a generation later",
-   "precept and example weighed against each other"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "hear the instruction of a father",
+   "good doctrine",
+   "a tender and only son",
+   "he taught me also",
+   "get wisdom, get understanding"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -73,18 +114,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "6-9",
   "pericope_label": "Wisdom is the principal thing; therefore get wisdom: exalt her, and she shall promote thee",
@@ -92,41 +136,80 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the whole passage of Christ, listing the ways wisdom may be forsaken and distinguishing nominal professors who forsake finally from believers who forsake for a time, piling up titles to show the principal thing is the principal person, reporting the Talmudists on exalt as a diligent search, and taking the ornament as justifying and sanctifying grace."
+    "summary": "Gill reads wisdom throughout as Christ, to be loved, exalted in his deity and offices, and the ornament as his gift of grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders the opening words as wisdom is the principle, makes the knowledge of God the leaping point of religion, assembles a textual dossier of Coverdale, an old manuscript Bible, the Arabic, the Septuagint and the Complutensian Polyglot, distinguishes wisdom from understanding in a series of antitheses, and quotes the aphorism that knowledge is power; Wesley glosses exalting as highest esteem and keeps the ornament literal."
+    "summary": "Clarke reads wisdom as a guardian and as true religion, including knowing Christ, and values cultivation of the mind; Wesley and Poole read exalt as highest esteem."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott offers the alternative rendering that makes the beginning of wisdom consist in getting wisdom at the price of all one has, and matches the eighth verse with the promise that those who honour God are honoured; Keil and Delitzsch argue the same rendering from the position of the subject against the motto of the book, fix the sense of the word for exalt from its parallel and from a buyer raising his offer, reject the Greek walling as unsuitable, note the transposition of performance and consequence, and deny that the father has stopped speaking."
+    "prevalence": "majority",
+    "summary": "Ellicott and Delitzsch give the translation &ldquo;the beginning of wisdom is: get wisdom&rdquo;; Jamieson, Fausset and Brown note that desire for wisdom is wise."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads &ldquo;exalt&rdquo; as fortify with holy thoughts and virtues, and the reward as being with wisdom in the chamber of heaven."
    }
   ],
   "debates": [
-   "How should the seventh verse be rendered? Ellicott and Keil and Delitzsch both take it as the beginning of wisdom is, Get wisdom, with understanding bought at the price of everything one has, Keil and Delitzsch arguing it from the position of the subject as against the motto of the book; Clarke keeps a declaration, wisdom is the principle, and Gill an assertion that wisdom is the principal thing, which he then reads of a person.",
-   "What does exalt mean here? Keil and Delitzsch treat the word as occurring only here, fix it from its parallel as a buyer raising his offer upon offer, and reject the Greek rendering that walls wisdom round as strange and unsuitable; Gill accepts a Greek sense of the word, that of searching by turning things about, on the authority of the Talmudists.",
-   "Is the father still speaking at the tenth verse? Keil and Delitzsch deny against Hitzig that the admonition has passed over into the poet&rsquo;s own warnings, holding that the instruction so far is general and the specific teaching still to come."
+   {
+    "question": "Is Wisdom here Christ or a virtue?",
+    "sides": [
+     {
+      "position": "Christ, to be loved and exalted in his deity and offices.",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "True religion or wisdom personified as a guardian, with Christ known within it.",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is verse 7 to be read?",
+    "sides": [
+     {
+      "position": "&ldquo;Wisdom is the principal thing&rdquo;: the most excellent possession.",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "&ldquo;The beginning of wisdom is: get wisdom&rdquo;, striving is itself the start.",
+      "holders": [
+       "Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports the whole seventh verse wanting in the Arabic and in the best copies of the Septuagint, and the Complutensian Polyglot reading understanding in place of wisdom in the first clause, so that the verse asks twice for the same thing.",
-   "Clarke separates wisdom from understanding in a run of antitheses: wisdom prescribes the end, understanding the ways and times; wisdom sees, understanding feels; one discovers, the other possesses.",
-   "Clarke warns that a sound creed is not enough, since devils believe and tremble, and that learning earns respect only where the learned man is consistent and not overbearing.",
-   "Keil and Delitzsch observe that the eighth verse transposes performance and consequence across its two clauses."
+   {
+    "voice": "Hippolytus of Rome",
+    "note": "Reads exalting wisdom as fortifying her with holy thoughts and the virtues, the reward being to be embraced by her in the chamber of heaven."
+   }
   ],
   "themes": [
-   "a verse missing from two ancient witnesses",
-   "wisdom priced by a bidder raising his offer",
-   "the difference between seeing and feeling",
-   "a word read as searching and as walling round",
-   "an ornament taken literally and allegorically at once"
+   "forsake her not",
+   "wisdom is the principal thing",
+   "exalt her",
+   "an ornament of grace",
+   "a crown of glory"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -144,69 +227,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "10": {
   "voices": [
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "Hippolytus of Rome"
   ],
   "range": "10-19",
   "pericope_label": "Take fast hold of instruction: enter not into the path of the wicked; the path of the just is as the shining light",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reports and rejects the opinion that carries the father&rsquo;s speech to the end of the chapter or of the ninth, presses the caution to a great distance rather than a due one and likens the company to a house of plague entered with an antidote, and insists the light of the just is a growing one, neither meteor nor candle but sunrise, perfect only in heaven."
+    "prevalence": "several",
+    "summary": "Henry says not even to enter the way of sinners and sinful company; Poole and Wesley read the just as growing in knowledge, grace and consolation until glory."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill prefers the teacher to the father as the speaker here, takes the unstraitened steps of enemies and of saints brought into a large place, refuses the Latin rendering that forbids delighting in the way rather than entering it, reports Jarchi and Gersom making the verb mean destroy the way rather than flee it, and leaves the bread of wickedness open to both senses."
+    "summary": "Gill reads the instruction as the gospel, long life as eternal life, and the dawning light as conversion growing to the day of glory fixed in God&rsquo;s decrees."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues the long life medically from indolence and intemperance, reads the unstraitened steps as the clear way of an honest man of business, takes the sleeplessness literally of night robbery, resolves the bread and wine into stealing and highway robbery, and works out the optics of a sun still below the horizon whose rays reach us by the atmosphere; Wesley takes wickedness itself as their bread and the growing light as daily increase till glory."
+    "summary": "Clarke ties long life to temperance and religion and says the wise man also lights others; Wesley reads the just as growing until all is perfected in glory."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the practice of evil a second nature and makes the growing light the increasing knowledge of God; Keil and Delitzsch take the verb of avoiding in its fundamental sense of going aside, defend the marginal causative reading, argue from the parallel that the bread is bread got by wickedness rather than wickedness as bread, and propose that the verses on the two paths have been transposed."
+    "prevalence": "majority",
+    "summary": "Delitzsch and Ellicott read evil as second nature to the wicked and the path of the just as light increasing to the perfect day."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus says the heterodox are the wicked and the transgressors of the law are evil men."
    }
   ],
   "debates": [
-   "Whose words are these? Henry reports that some carry the father&rsquo;s instructions to the end of the chapter and some as far as the end of the ninth, and prefers that the teacher resumes here if not sooner; Gill reports the same opinion and prefers the same answer, against Wesley earlier assigning at least the preceding verses to the father.",
-   "What is the bread of wickedness? Ellicott and Keil and Delitzsch make it bread acquired by wickedness, Keil and Delitzsch arguing that the parallel word would have had to be different if wickedness itself were the food; Wesley takes it as wickedness being as pleasant to them as bread; Gill allows both senses without choosing; Clarke resolves the bread and the wine into private stealing and highway robbery.",
-   "What does the command to avoid the path require? Keil and Delitzsch make it spatial, going aside so as not to come to stand upon the way; Gill reports Jarchi and Gersom taking it as making the way void and hindering the wicked, and rejects the Latin rendering that forbids delighting in the way on the ground that delight presupposes the entry already forbidden."
+   {
+    "question": "What is the &ldquo;bread of wickedness&rdquo; of verse 17?",
+    "sides": [
+     {
+      "position": "Gain acquired by wickedness, by theft or robbery.",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Delitzsch"
+      ]
+     },
+     {
+      "position": "Wickedness itself as pleasant to them as bread.",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the many years of verse 10?",
+    "sides": [
+     {
+      "position": "Long life here and eternal life hereafter.",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Years of enjoyed life, health kept by temperance and religion.",
+      "holders": [
+       "Delitzsch",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Keil and Delitzsch independently quote the same line of Virgil at the sleepless verse, Clarke as an address to an illnatured shepherd with a translation, Keil and Delitzsch as a grammatical parallel for the tense of the conditional clause.",
-   "Keil and Delitzsch judge it more probable that the verses on the shining path and the dark way have been transposed than that a conjunction stands out of its place, since the second joins the preceding verse without needing a particle at all.",
-   "Clarke grounds the promise of long life on physiology, deriving the principal part of our diseases from indolence, intemperance and disorderly passions, and crediting religion with preventing them.",
-   "Clarke reads the shining path as an account of refraction, the sun still below the horizon and his light reaching the earth through the atmosphere until the prepared day arrives at its determined time."
+   {
+    "voice": "Hippolytus of Rome",
+    "note": "Says the heterodox are the wicked and the transgressors of the law are evil men, whose deeds we are told not to enter."
+   }
   ],
   "themes": [
-   "a warning read as a plague house entered with an antidote",
-   "the same Latin poet quoted by two commentators at once",
-   "bread named from what buys it or from what it is",
-   "two verses suspected of having changed places",
-   "sunrise explained by the atmosphere"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "take fast hold of instruction",
+   "she is thy life",
+   "enter not the path of the wicked",
+   "bread of wickedness",
+   "shining light unto the perfect day"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -224,8 +347,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -233,60 +356,105 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Hippolytus of Rome"
   ],
   "range": "20-27",
   "pericope_label": "Keep thy heart with all diligence; ponder the path of thy feet, and turn not to the right hand nor to the left",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reports both senses of the word for keeping and ranks the heart above the eyes, tongue and feet, makes the words at once food and physic and a medicine for corruptions and grievances, weighs the path by putting the word of God in one scale and the action in the other, and closes with a Latin tag about keeping the eye on the goal."
+    "prevalence": "several",
+    "summary": "Henry reads the word as food and physic and the heart as a jewel to be guarded; Poole says to aim every action at a right end."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill keeps the received rendering of the heart verse but adds that though kingdoms, cities, families and treasures are to be kept the heart is to be kept above all, reports Aben Ezra weighing the path in the balances of thought and the Greek making the paths straight instead, and takes the froward mouth of froward persons to be debarred good company."
+    "summary": "Gill reads the words as the doctrines of Christ and the keeping of the heart as done by prayer and by applying to Christ for grace and Spirit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders the verse above all keeping, reads the issues of life as an allusion to the arteries carrying blood to the extremities and warns that the fountain must not be stopped up, makes the pondering deliberation before action, and assembles a full collation of the added verse the Greek and Latin carry, concluding it ancient and its promise true whether authentic or not; Wesley takes the heart as thoughts, will and affections and the pondering as consideration beforehand."
+    "summary": "Clarke guards the heart as the fountain of life and warns of the tongue; Wesley says weigh actions against the rule."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the verse above all things to be guarded, lets the issues run to death as well as life, finds the word for froward to mean literally distortion, and makes the path to be levelled rather than pondered; Keil and Delitzsch settle the same rendering by grammar, describe the heart as the vessel of the blood-life that determines the direction life takes, argue at length that the verb means to clear a road and dismiss an Arabic parallel as unevidenced, and reject the added verse as an imitation betraying poverty of style."
+    "prevalence": "majority",
+    "summary": "Delitzsch reads the heart as the ethical centre; Ellicott reads ponder as make smooth and cites Hebrews 12:13."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads looking right on as thoughts free of passion and virtue as the middle between pleasure and envy."
    }
   ],
   "debates": [
-   "What does the verse about the path of the feet require? Gill, Henry, Clarke and Wesley all take it as pondering, weighing or considering, Henry making the scales explicit and Gill citing Aben Ezra for the balances; Ellicott and Keil and Delitzsch both reject that sense outright for making the path smooth and level by removing obstacles, Keil and Delitzsch conceding that the verb once means to weigh out but insisting it everywhere else means to open a road.",
-   "How is the charge about the heart to be rendered? Clarke, Ellicott and Keil and Delitzsch all set aside diligence for above all keeping, or above all things that are to be guarded, Keil and Delitzsch deciding it by asking whether the noun names what is guarded against or the object of guarding; Henry reports both senses without choosing; Gill keeps diligence and smuggles the alternative in as a comment.",
-   "Is the verse the Greek and Latin add after the last one genuine? Clarke traces it through the versions, editions and manuscripts, notes that De Lyra rejects it as a gloss on no authority, and holds that even as an addition it is very ancient and its promise true; Keil and Delitzsch, having retranslated it into Hebrew, call it by no means genuine, since it takes right and left in a different sense from the verse it follows and promises as God&rsquo;s work what the verse requires of man."
+   {
+    "question": "What is the heart that is to be kept?",
+    "sides": [
+     {
+      "position": "The mind, will and affections, the source of all actions.",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The ethical centre of the person, not the physical organ.",
+      "holders": [
+       "Delitzsch"
+      ]
+     },
+     {
+      "position": "The seat of life, in an allusion to the arteries.",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does turning right or left mean?",
+    "sides": [
+     {
+      "position": "Extremes of immorality and profaneness, or error and false worship.",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The right is what seems right for pleasure, the left envy and robbery.",
+      "holders": [
+       "Hippolytus"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Keil and Delitzsch independently read the issues of life as circulation, Clarke naming the arteries that carry blood to the utmost extremities and Keil and Delitzsch calling the heart the pitcher at the blood-fountain into which the blood also disembogues.",
-   "Keil and Delitzsch dismiss an Arabic word said to mean a balance, and printed in the newest editions of a standard lexicon, as devoid of all evidence.",
-   "Keil and Delitzsch report that Hitzig disputed the genuineness of the closing Hebrew verse itself, and defend it as continuing the preceding verse explanatorily rather than glossing it.",
-   "Henry takes the words as both food and physic, a medicine to all the flesh, meaning both the corruptions called flesh and the grievances that are as thorns in it."
+   {
+    "voice": "Hippolytus of Rome",
+    "note": "Reads honey as divine doctrine, the right as seeming good for pleasure, and Boreas as the devil."
+   }
   ],
   "themes": [
-   "a verb that decides whether one weighs a road or levels it",
-   "the heart described as a pitcher at a fountain of blood",
-   "a verse present in two versions and absent from three",
-   "froward speech read as a mouth drawn awry",
-   "a single eye set against a squinting one"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "incline thine ear",
+   "life unto those that find them",
+   "keep thy heart with all diligence",
+   "let thine eyes look right on",
+   "turn not to the right hand nor to the left"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -304,8 +472,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }

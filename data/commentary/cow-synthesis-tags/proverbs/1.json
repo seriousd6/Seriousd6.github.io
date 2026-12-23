@@ -2,72 +2,83 @@
  "1": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield",
    "Keil and Delitzsch",
    "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Hippolytus of Rome"
   ],
   "range": "1",
   "pericope_label": "The proverbs of Solomon the son of David, king of Israel",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch reports that the ancients took the superscription to make the whole book Solomon's, gives the book's length as eight hundred verses, and records the rabbinic device of dividing each verse in two to reconcile that with the three thousand proverbs; Ellicott explains the book's character from the peace of Solomon's reign, which favoured a sententious philosophy where David's wars had called forth impassioned eloquence."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill counts the verses twice, with and without the first nine chapters which he treats as introduction, notes that neither figure approaches a third of the three thousand, and derives the Hebrew name from a root carrying both similitude and dominion."
+    "summary": "Gill takes Solomon as author and writer, not collector, and sees in the titles Solomon bears the titles of the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take Solomon as the digester and writer of most of the book; Henry reads his peaceable name as suiting a book of instruction; Scofield says he gathered sayings already current."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke thinks it very likely Solomon composed only part and collected the rest, defends that against the charge of derogating from the book's authority, traces proverbial wisdom outward to every ancient nation, and appends a five-part division of the book, a chronology, a note on the liberties of the Greek version, and a description of an illuminated manuscript on his own shelf."
+    "summary": "Clarke thinks Solomon collected as well as composed under the Spirit, since all truth comes from God."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown, Ellicott and Delitzsch take up the meaning of mashal, the quiet of Solomon&rsquo;s reign, and the book&rsquo;s several collections."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry takes the proverbs as Solomon's own and inspired, distinguishes them from the three thousand his servants collected, and reads his father's troubled life and his own quiet reign as the reason one wrote devotion and the other instruction."
+    "summary": "Hippolytus reads Solomon the peacemaker as Christ, and proverbs as guides for travellers to God."
    }
   ],
   "debates": [
    {
-    "question": "Did Solomon compose all these proverbs?",
-    "positions": [
+    "question": "Did Solomon write all the proverbs, or gather some?",
+    "sides": [
      {
-      "view": "They are his own writing and divinely inspired, distinct from the collected three thousand.",
-      "held_by": [
-       "Matthew Henry"
+      "position": "He wrote them himself; the men of Hezekiah only copied.",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "Very likely he did not compose them all, but gathered what agreed with the Spirit of truth; whatever truth is found among men came originally from God.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "He gathered and arranged sayings already current, under the Spirit.",
+      "holders": [
+       "Clarke",
+       "Scofield"
       ]
      },
      {
-      "view": "The ancients read the superscription as making the whole book his.",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "The book is several collections from at least three periods, under his name.",
+      "holders": [
+       "Delitzsch"
       ]
      }
     ]
    },
    {
-    "question": "How long is the book, and how does that square with the three thousand proverbs?",
-    "positions": [
+    "question": "Who is Solomon the peacemaker?",
+    "sides": [
      {
-      "view": "Six hundred and fifty-nine verses without the introductory chapters, nine hundred and fifteen with them, not a third of the three thousand.",
-      "held_by": [
-       "John Gill"
+      "position": "The king, a type of Christ.",
+      "holders": [
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "view": "Eight hundred verses, the difference met by the rabbinic suggestion that each verse divides in two.",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "Christ the Saviour himself, and also the king.",
+      "holders": [
+       "Hippolytus"
       ]
      }
     ]
@@ -75,21 +86,21 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Argues from chronology that Solomon preceded every famous Gentile moralist by centuries and so could owe them nothing, which sits awkwardly beside his own concession that Solomon collected from heathens."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Regrets that Solomon's natural history of trees, beasts, fowls and fishes is wholly lost, and would exchange the three surviving books for it."
+    "voice": "Hippolytus of Rome",
+    "note": "Reads the name Solomon as Christ the peacemaker, while keeping the historical king who was given a wise heart."
    }
   ],
   "themes": [
-   "The proverbs of Solomon the son of David, king of Israel;"
+   "authorship",
+   "Solomon the peaceable",
+   "type of Christ",
+   "what a proverb is",
+   "inspired collections"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -108,17 +119,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.02
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Hippolytus of Rome",
+   "Matthew Henry"
   ],
   "range": "2-6",
   "pericope_label": "To know wisdom and instruction; to perceive the words of understanding... To understand a proverb, and the interpretation; the words of the wise, and their dark sayings",
@@ -126,74 +140,50 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Delitzsch sets out the structure by which the opening aim is expanded through the following verses, traces the first governing word to a root meaning to be firm, and explains the mongrel plural form of the word for the simple; Ellicott renders the same root as firmness, corrects the second word to discipline, and gives the phrase for wise counsels its literal sense of arts of seamanship."
+    "summary": "Delitzsch and Ellicott define wisdom as firmness and instruction as self-discipline, and Ellicott points to the senses exercised to discern good and evil."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill widens the purpose to ethics, politics and economics together and finally to the knowledge of Christ, finds similitude and dominion in the one root, and answers the promise of subtlety by appeal to the serpent and the dove."
+    "summary": "Gill reads the book as ethics, politics and economics, and also as spiritual wisdom concerning Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry distinguish human from divine wisdom; Henry sees milk for babes and strong meat for strong men."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke widens the two governing words to the whole of heavenly teaching, traces the decay of the English word simple through four stages, and distinguishes two Hebrew words usually derived from one root; Wesley divides the wisdom briefly into human and divine."
+    "summary": "Wesley follows Poole; Clarke makes wisdom the whole heavenly teaching and traces how the word simple has fallen."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads the verse of the mysteries of the Word made plain by the Spirit to the upright in heart."
    }
   ],
   "debates": [
    {
-    "question": "What does the word rendered instruction mean?",
-    "positions": [
+    "question": "What wisdom does the book chiefly aim to teach?",
+    "sides": [
      {
-      "view": "Discipline, the knowledge of how to keep oneself under control.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Both human and divine, with divine chiefly designed.",
+      "holders": [
+       "Poole",
+       "Wesley"
       ]
      },
      {
-      "view": "The teaching that discovers all the parts of wisdom.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Spiritual and evangelical wisdom about Christ as well as morals.",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "Instruction delivered either by God or by men toward the attainment of wisdom.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Wise and prudent instruction, especially Christ's own.",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who are the simple, and is the subtlety promised them a good thing?",
-    "positions": [
-     {
-      "view": "Men open to good impressions who are also easily led astray; the Hebrew for subtlety is elsewhere used for guile, but here means the wisdom of serpents.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Men of weak capacity who may reach a serpentine subtlety while remaining harmless as doves.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The unwary and precipitate; the English word has decayed from plain dealing to foolishness for want of honesty in the world.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "One whose heart stands open to every influence, a term that may go either way but usually goes the worse.",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "The whole heavenly teaching that forms true religion.",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -201,25 +191,20 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Devotes his longest note here to the decay of the English word simple, and blames its degradation on the rarity of plain dealing."
-   },
-   {
-    "voice": "Keil and Delitzsch",
-    "note": "Derives the word for a dark saying from a root meaning twisted, speech turned aside rather than open, and connects it with the word for a mocker as one who uses oblique words."
+    "voice": "Hippolytus of Rome",
+    "note": "Reads the verse as a promise that the Spirit makes the mysteries of the Word intelligible to those upright in heart."
    }
   ],
   "themes": [
-   "To know wisdom and instruction; to perceive the words of understanding;",
-   "To receive the instruction of wisdom, justice, and judgment, and equity;",
-   "To give subtilty to the simple, to the young man knowledge and discretion.",
-   "A wise man will hear, and will increase learning; and a man of understanding shall attain unto wise counsels:",
-   "To understand a proverb, and the interpretation; the words of the wise, and their dark sayings."
+   "wisdom and instruction",
+   "the simple and the young",
+   "the wise still learn",
+   "dark sayings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -238,7 +223,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.17
    }
   }
  },
@@ -249,6 +234,8 @@
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley"
   ],
   "range": "7-9",
@@ -256,80 +243,64 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch calls the verse the book's motto and notes that the Hebrew for beginning means both the point one starts from and the basis one stands on; Ellicott counts the phrase thirteen times in the book, and alone treats the fear of the Lord as superseded by a higher motive under the new covenant."
+    "prevalence": "majority",
+    "summary": "Delitzsch takes the beginning as both starting point and root, Ellicott reads fear as the law&rsquo;s motive giving way to love, and Jamieson, Fausset and Brown link the verse to Job and Acts."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill rules out a servile fear of punishment and insists on a filial fear presupposing knowledge of God as a father, and observes that Solomon proceeds in the order of the ten commandments."
+    "summary": "Gill rules out servile fear and holds a filial fear that knows God as a father in Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls the fear the alpha and omega of knowledge; Poole makes the beginning either foundation or top."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defines the fear as the reverence owed a Creator, then expounds religion itself as the two commandments, and turns the ornament into a maxim about the road to civil eminence; Wesley compresses the fear to reverence and obedience."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry unpacks the motto three ways, notes that a pagan philosopher's verses open with the same two rules in corrupted form, and observes that the divine law secures the mother's honour where Gentile codes secured only the father's."
+    "summary": "Clarke defines the fear as reverence inseparable from love; Wesley says reverence and obedience."
    }
   ],
   "debates": [
    {
-    "question": "Is the fear of the Lord the highest motive?",
-    "positions": [
+    "question": "What kind of fear is the beginning of knowledge?",
+    "sides": [
      {
-      "view": "It is the beginning and also the centre, the alpha and omega of knowledge.",
-      "held_by": [
-       "Matthew Henry"
+      "position": "A filial fear that knows God as a father, not servile fear.",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "It is filial rather than servile, and takes in the whole of religious worship.",
-      "held_by": [
-       "John Gill"
+      "position": "Reverence for the Creator, joined with love, which is the whole of religion.",
+      "holders": [
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "view": "It may be the beginning of wisdom, but something better is to be aimed at, since he that feareth is not made perfect in love.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "It is the reverence every intelligent being owes his Creator, and inseparable from love, since without love there is no obedience.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "The law&rsquo;s motive, to be passed beyond into the love of God.",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "Who are the fools that despise wisdom?",
-    "positions": [
+    "question": "Is it the beginning or also the perfection of knowledge?",
+    "sides": [
      {
-      "view": "Atheists who set God at defiance.",
-      "held_by": [
-       "Matthew Henry"
+      "position": "Both: foundation, and the centre knowledge must return to.",
+      "holders": [
+       "Henry",
+       "Poole"
       ]
      },
      {
-      "view": "Evil men, of bad hearts, heads and ways.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Self-willed persons who will listen to no advice.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Wicked men who despise the very means of getting wisdom.",
-      "held_by": [
-       "John Wesley"
+      "position": "Only the first step; love is better.",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -338,22 +309,20 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "note": "Treats the book's own motto as belonging to a superseded dispensation, the fear of the Lord giving way to the love of God under the new covenant."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Infers from the father's absence at work and the mother's presence at home that she is the one who properly gives the household its laws."
+    "note": "Alone makes the fear of the Lord a motive of the law that the new covenant carries beyond into love."
    }
   ],
   "themes": [
-   "The fear of the Lord is the beginning of knowledge: but fools despise wisdom and instruction.",
-   "My son, hear the instruction of thy father, and forsake not the law of thy mother:",
-   "For they shall be an ornament of grace unto thy head, and chains about thy neck."
+   "fear of the Lord",
+   "beginning of knowledge",
+   "fools despise wisdom",
+   "honour father and mother",
+   "ornament of grace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -372,7 +341,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.17
    }
   }
  },
@@ -381,85 +350,77 @@
    "John Gill",
    "Keil and Delitzsch",
    "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Wesley"
   ],
   "range": "10-19",
   "pericope_label": "My son, if sinners entice thee, consent thou not... So are the ways of every one that is greedy of gain; which taketh away the life of the owners thereof",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch reads the intensive form as men in whom sin has become habit, derives the verb for entice from a root meaning to open, counts three distinct arguments against joining them, and dismisses the reading that would make the net one strewn with bait; Ellicott takes the scene as brigandage, a crime the country's terrain and neighbours always invited, and numbers two reasons."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill limits the sinners to notorious offenders whose trade is sin, offers two readings of the bird and the net, and reads the ambush as recoiling on those who set it."
+    "summary": "Gill separates notorious sinners from sinners by nature, and takes the blood laid in wait for as their own."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the enticers as highwaymen whose bait is spoil and company, and Poole sets out two senses of the net."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes the answering verb the hinge, since the will can never be forced and God could not otherwise judge the world, enlarges the crime to a village destroyed, and ends by calling the covetous tradesman a murderer in God's sight; Wesley reads the recoil plainly."
+    "summary": "Clarke holds that no one can be led into sin without consent, and reads the net as the wicked&rsquo;s need for secrecy; Wesley makes the sinners more foolish than the silly birds."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry treats the highwaymen as a specimen of every enticement, traces the courtship from come with us to a shared purse, turns their precious substance against them, and presses that these men are worse than birds, since the fowler at least conceals his snare."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Delitzsch, Ellicott and Jamieson, Fausset and Brown separate the reasons for the warning and read greed as taking the life of its owner."
    }
   ],
   "debates": [
    {
-    "question": "Is the scene literal brigandage?",
-    "positions": [
+    "question": "What does verse 17 mean for the young man?",
+    "sides": [
      {
-      "view": "Yes, a warning against a crime the country was always exposed to.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "The net spread in the bird&rsquo;s sight is vain, so the men are more foolish than birds.",
+      "holders": [
+       "Wesley",
+       "Poole (one sense)"
       ]
      },
      {
-      "view": "Yes, and the words are exactly what is spoken when such a gang forms.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "The bird flees the net it sees, so the young man should flee a lure so gross.",
+      "holders": [
+       "Delitzsch"
       ]
      },
      {
-      "view": "A specimen only, standing for every evil into which sinners entice men.",
-      "held_by": [
-       "Matthew Henry"
+      "position": "The wicked need secrecy, and a visible net catches no bird.",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "question": "What does the proverb of the net and the bird mean?",
-    "positions": [
+    "question": "Whose blood do the enticers lie in wait for in verse 18?",
+    "sides": [
      {
-      "view": "That a net spread in sight is spread in vain, so the seducers must work in secret.",
-      "held_by": [
-       "Adam Clarke",
-       "Keil and Delitzsch"
+      "position": "Their own, the destruction designed for others falling on them.",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Ellicott",
+       "Poole"
       ]
      },
      {
-      "view": "Either that the innocent are taken without cause as a bird is, or that the bird is too intent on the corn to see the net.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "That these men are worse than birds, since they see the end of their road and rush on regardless.",
-      "held_by": [
-       "Matthew Henry",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "That their folly is the second reason against joining them, for the net they hid will take their own foot.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "The innocent, not themselves.",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -468,29 +429,20 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "Turns the closing verse on his own readers, calling the tradesman who opens shop after shop to undersell his rivals a murderer in God's sight."
-   },
-   {
-    "voice": "Keil and Delitzsch",
-    "note": "Hears in the phrase about swallowing men alive a deliberate allusion, in fact and in wording, to the fate of Korah's company."
+    "note": "Reads verse 18 of the innocent, not of the enticers themselves, and notes verse 16 is missing from the Septuagint and Arabic."
    }
   ],
   "themes": [
-   "My son, if sinners entice thee, consent thou not.",
-   "If they say, Come with us, let us lay wait for blood, let us lurk privily for the innocent without cause:",
-   "Let us swallow them up alive as the grave; and whole, as those that go down into the pit:",
-   "We shall find all precious substance, we shall fill our houses with spoil:",
-   "Cast in thy lot among us; let us all have one purse:",
-   "My son, walk not thou in the way with them; refrain thy foot from their path:",
-   "For their feet run to evil, and make haste to shed blood.",
-   "Surely in vain the net is spread in the sight of any bird.",
-   "And they lay wait for their own blood; they lurk privily for their own lives.",
-   "So are the ways of every one that is greedy of gain; which taketh away the life of the owners thereof."
+   "bad company",
+   "consent",
+   "highway robbery",
+   "the net and the bird",
+   "greed takes the life"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -509,104 +461,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.07
    }
   }
  },
  "20": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "John Wesley"
   ],
   "range": "20-22",
   "pericope_label": "Wisdom crieth without; she uttereth her voice in the streets... How long, ye simple ones, will ye love simplicity? and the scorners delight in their scorning, and fools hate knowledge?",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch counts the fourfold statement that Wisdom preaches and preaches publicly, explains the chief place as the point from which streets divide, and marks a distinction of tense between the continuing love of the simple and the settled pleasure of the scorners; Ellicott alone shows his working, allowing that Solomon may have meant only a poetic description before arguing the case for the prophetic reading."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill rules out every alternative and identifies Wisdom directly with Christ, and turns the address on the Jews of the gospels."
+    "summary": "Gill identifies Wisdom with the Lord Jesus Christ, the Word and Wisdom of God, and excludes the attribute, nature, law and gospel in general."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown give both readings; Ellicott notes the earliest Christians took it as prophecy of Christ; Delitzsch calls her the full personal wisdom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole takes the wisdom of God in his word, including the Son; Henry lists conscience, government, the word and Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke holds that the personification means nothing beyond the teaching given by revelation or by the Spirit's voice in the heart; Wesley takes it as the wisdom of God revealed in his word."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry keeps every stage of the range at once, human understanding, civil government, revelation and Christ himself, and softens the reproof by noting that the question how long implies God desires conversion and not ruin."
+    "summary": "Clarke takes only teaching by revelation or the Spirit; Wesley follows Poole on the wisdom of God revealed in his word."
    }
   ],
   "debates": [
    {
-    "question": "Who is the Wisdom that cries in the streets?",
-    "positions": [
+    "question": "Who is the Wisdom that cries?",
+    "sides": [
      {
-      "view": "Christ, since what is ascribed to Wisdom in this book belongs properly to a divine person.",
-      "held_by": [
-       "John Gill"
+      "position": "The Lord Jesus Christ, a divine Person, the Word and Wisdom of God.",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "Nothing beyond the teaching given to man by revelation or by the Spirit's voice in the heart.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "God&rsquo;s wisdom personified, revealed in his word, the Son among its heralds.",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "The wisdom of God revealed in his word.",
-      "held_by": [
-       "John Wesley"
+      "position": "Only the teaching of God by revelation or the Spirit.",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "All of these at once, from conscience and civil government up to Christ, who both pleads and sentences here.",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Perhaps originally a poetic description of the godly, but rightly held prophetic from the earliest Christian times.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How are the three classes addressed to be characterized?",
-    "positions": [
-     {
-      "view": "By their roots: the accessible, the twisters of words, and the mentally coarse.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "Historically, the name for the scorners first appearing when prosperity favoured scepticism.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The scorners are the worst of sinners and those who hate knowledge the worst of fools.",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "The Jews of the gospels, the simple being those first called by Christ and despised as unlearned.",
-      "held_by": [
-       "John Gill"
+      "position": "Wisdom&rsquo;s many excellences, early held to prophesy Christ.",
+      "holders": [
+       "Ellicott",
+       "Delitzsch"
       ]
      }
     ]
@@ -614,23 +536,20 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Sets out his reasoning for the christological reading rather than asserting it, arguing from a saying attributed to the wisdom of God in one gospel and spoken by Christ in another."
-   },
-   {
-    "voice": "Keil and Delitzsch",
-    "note": "Observes that Wisdom names only the simple in her address, expecting to find access to them soonest."
+    "voice": "Adam Clarke",
+    "note": "Holds that nothing is meant beyond the teaching given by revelation or the Holy Spirit in the heart."
    }
   ],
   "themes": [
-   "Wisdom crieth without; she uttereth her voice in the streets:",
-   "She crieth in the chief place of concourse, in the openings of the gates: in the city she uttereth her words, saying,",
-   "How long, ye simple ones, will ye love simplicity? and the scorners delight in their scorning, and fools hate knowledge?"
+   "Wisdom personified",
+   "Wisdom as Christ",
+   "public call",
+   "simple, scorners and fools"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -649,16 +568,17 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.09
    }
   }
  },
  "23": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
+   "John Gill",
+   "Adam Clarke",
    "John Wesley"
   ],
   "range": "23-33",
@@ -667,69 +587,62 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Delitzsch argues that the opening clause is conditional and not a wish, marks the pause at which Wisdom turns from invitation to judgment, and reads the word for turning away as desertion rather than conversion; Ellicott refuses to take the laughter literally, since human folly can give God no pleasure, and glosses the prosperity as the apathy of those who cannot believe God will act."
+    "summary": "Delitzsch reads the first clause as a condition and verse 24 as the turn to judgment; Ellicott hears Joel and Pentecost and a change from mercy to judgment."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill distinguishes the effectual internal call from the external call that may be refused, calls the laughter an anthropopathy while holding that God will delight in the glory of his justice, and refers the whole judgment to the destruction of Jerusalem by Rome."
+    "summary": "Gill separates the effectual internal call of the elect from the external call by the word, which is often refused."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the Spirit&rsquo;s gifts and graces as promised and says the wicked&rsquo;s ease is the occasion of their ruin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke confines the passage to robbers awaiting execution and denies it any application to the eternal state, reads the turning away as an accomplice turning king's evidence, and ends on the safety of the innocent man; Wesley widens the calling to ministers, judgments and conscience alike."
+    "summary": "Clarke reads the threat of the robbers and denies it touches any penitent this side of eternity; Wesley says Wisdom called through ministers, judgments, the Spirit and conscience."
    }
   ],
   "debates": [
    {
-    "question": "What judgment is being threatened?",
-    "positions": [
+    "question": "What is the call that can be refused?",
+    "sides": [
      {
-      "view": "The destruction of the Jewish nation by the Romans.",
-      "held_by": [
-       "John Gill"
+      "position": "The external call by the word, since the internal call of the elect is effectual.",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "The execution of condemned robbers in this life only; nothing here applies to the eternal state, and no penitent is ever refused while life lasts.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Ministers, judgments, the Spirit and conscience.",
+      "holders": [
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "view": "The final shutting of the door by the master of the house on those who would not call while he was near.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Only the robbers of verses 11 to 19, never a penitent.",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "question": "What is the turning away of the simple?",
-    "positions": [
+    "question": "Is the laughter of God literal?",
+    "sides": [
      {
-      "view": "Apostasy, the word carrying desertion rather than conversion, so that turning from wisdom and from God are one.",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "Measure for measure, with pleasure in his justice.",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "Turning away from God, their very prosperity making them presumptuous.",
-      "held_by": [
-       "Charles Ellicott",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The aversion of the Jews to Christ; or, on another reading, the false rest of the simple who cry peace when destruction is at hand.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "An accomplice turning king's evidence against his own gang while they are still secure in their spoil.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Not literal; he acts as if he mocked.",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -738,30 +651,20 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "Explicitly refuses the eschatological reading of the passage that the other voices assume, insisting that life is the time of probation and no penitent is ever refused within it."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "note": "Denies that the divine laughter can be literal, since the sight of human folly gives God no pleasure, and reduces it to acting as if he mocked."
+    "note": "Limits the threats to the robbers of verses 11 to 19 and reads verse 32 as turning king&rsquo;s evidence."
    }
   ],
   "themes": [
-   "Turn you at my reproof: behold, I will pour out my spirit unto you, I will make known my words unto you.",
-   "Because I have called, and ye refused; I have stretched out my hand, and no man regarded;",
-   "But ye have set at nought all my counsel, and would none of my reproof:",
-   "I also will laugh at your calamity; I will mock when your fear cometh;",
-   "When your fear cometh as desolation, and your destruction cometh as a whirlwind; when distress and anguish cometh upon you.",
-   "Then shall they call upon me, but I will not answer; they shall seek me early, but they shall not find me:",
-   "For that they hated knowledge, and did not choose the fear of the Lord:",
-   "They would none of my counsel: they despised all my reproof.",
-   "Therefore shall they eat of the fruit of their own way, and be filled with their own devices.",
-   "For the turning away of the simple shall slay them, and the prosperity of fools shall destroy them.",
-   "But whoso hearkeneth unto me shall dwell safely, and shall be quiet from fear of evil."
+   "pour out my spirit",
+   "the call refused",
+   "God laughs",
+   "they shall not find me",
+   "dwell safely"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -780,7 +683,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.1
    }
   }
  }
