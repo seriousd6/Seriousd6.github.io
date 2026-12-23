@@ -38,7 +38,7 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
   **Your worktree kbs-apologist was removed 2026-12-22 on David's word** (it was 144 commits behind with 26 unsaved files).
   Its link fixes and checker are on master (188af2792; written.json regenerated, identical to yours). The whole snapshot,
   including the answer-list search box (AnswerFind), is on branch `apologetics-answerfind` (938e3dc19); the search box
-  is N - Bible Study's call, since its pages moved. Start again from a fresh worktree at origin/master.
+  was dropped by N - Bible Study (2026-12-22: BpSearchBar already searches Questions; two boxes would do one job); the branch stays for reference. Start again from a fresh worktree at origin/master.
 - 2026-12-22: idle worktrees removed on David's word: kbs-apologist (above) and kbs-subjects (B - Biblepedia's; clean,
   nothing unpushed; branch biblepedia-subjects kept). node_modules junctions removed first. The main clone is now kept at
   master by queue-refresh.sh after each refresh.
