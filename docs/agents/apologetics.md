@@ -27,6 +27,15 @@ The pages, in `docs/plans/answers/`: `15-gospel.txt`, `16-core-case.txt`, `17-te
 `13-suffering-last`, `9-church`). Hostile-read reports and facts ledgers were scratch files and are not kept; each commit message
 says what was fixed.
 
+**Changed while you were away (2026-12-23, Step 14 piece 3, applied by N - Bible Study on B - Mgr's word, wording by
+N - theology):** N - theology read the 31 Questions that share a name with a Biblepedia article for agreement. Answers
+changed: `lords-supper` differ (spiritual presence: Reformed and confessional 1689 Baptists; memorial: most Baptists and
+many evangelicals), `free-will` differ (Lutherans added, Formula of Concord 2), `trinity` differ (the Orthodox do not use the
+Athanasian Creed), `moral-law` short answer (unbelievers can know and do right, Romans 2:14; the line about the page cut),
+`war` differ (the Orthodox moved out of the just-war list: fighting in defense allowed, killing in war an evil needing
+repentance, Basil Letter 188 canon 13), `spiritual-gifts` differ (the Catholic view of charisms, Lumen Gentium 12, Catechism
+799-801). The articles baptism, gospel and war were corrected to match.
+
 ## What is next (when the owner says)
 
 - **The map, not yet scheduled:** the plans listed above (second-edition pages are the `2` rows of the register; about 16 pictures
