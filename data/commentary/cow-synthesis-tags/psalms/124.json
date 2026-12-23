@@ -2,67 +2,90 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "1-5",
-  "pericope_label": "If it had not been the Lord who was on our side: the swallowing pit and the proud waters",
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine reads the title as an ascent made by the affections rather than the feet, and explains the shifting between one singer and many by the unity of the body, adding that the martyrs have already sung the song."
+    "summary": "Augustine reads the waters as the ungodly nations and the Church as taking men in only after death to their old selves."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin defends the ascription to David and dismisses both the deportation setting and the prophetic evasion as unfounded, yet refuses to limit the psalm to one occasion; Gill reads the swallowing through the earth that took Korah, the fish that took Jonah, and the beasts of prey."
+    "summary": "Calvin and Gill take the deliverance as the church's in many ages, and Gill reads the Word of the Lord as the Son."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry marvels that the danger came from men rather than beasts and observes that God lets enemies prevail far so that the deliverance may be the more illustrious; Spurgeon judges the opening a fragment better left in its broken grandeur than patched with italics."
+    "summary": "Henry and Spurgeon say the danger was extreme so that deliverance may glorify God, and that opposition is haughty scorn."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke shows the title missing from the ancient versions, dates the psalm long after David and ties it to the plot of Haman, and keeps the figure of an earthquake swallowing a city alive; Wesley reads the proud waters of a numerous and raging enemy."
+    "summary": "Clarke and Wesley read the proud waters as enemies and Haman's plot."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott dates the psalm late from the singular word for man and from a rare form, and traces the shift of imagery from earthquake to flood; Keil and Delitzsch find the ascription textually unestablished and the Aramaizing style and verbal play indicative of a modern origin."
+    "summary": "Barnes, Ellicott and Poole work on the Hebrew and the ascent of thought, and on the occasion of the psalm."
    }
   ],
   "debates": [
-   "When was the psalm written? Clarke shows the ascription to David missing from the manuscripts, the ancient versions and most of the fathers, and proposes the escape from the massacre planned by Haman; Keil and Delitzsch call the ascription textually unestablished and find a modern origin in the Aramaizing character and the taste for verbal play; Ellicott argues from the singular term for man, which implies a world already divided in two, and from a rare later form; Calvin alone defends the title, rejects the deportation setting and calls the prophetic reading forced, yet declines to limit the psalm to David time.",
-   "Is the danger an earthquake or a beast of prey? Gill offers the earth that swallowed Korah, the fish that swallowed Jonah, or ravenous beasts; Ellicott makes the allusion to Korah certain from the shared verb and adjective and notes that the imagery then shifts abruptly to a flood; Clarke keeps the chasm that swallows a city alive; Henry prefers a lamb devoured by a lion."
+   {
+    "question": "What is the occasion of the psalm?",
+    "sides": [
+     {
+      "position": "David's own deliverances, as the title says",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Spurgeon",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The return from Babylon or the time of Antiochus",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Haman's massacre in the book of Esther",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Spurgeon judges the opening sentence a fragment that had better have been left in its broken grandeur than patched with the italics of the received version, and supplies his own unfinished rendering of it.",
-   "Ellicott infers the date from a single general term, arguing that a writer who divides the whole world into two parts treats as an accomplished fact what the prophets had held only as an ideal of the future."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the water as the ungodly nations, and says the Church takes in only those first slain to their old life."
+   }
   ],
   "themes": [
-   "deliverance owed wholly to God",
-   "malice that comes from men",
-   "the pit that swallows alive",
-   "waters that overwhelm the soul",
-   "a song of ascents in its risings"
+   "if it had not been the Lord who was on our side",
+   "swallowed us up quick",
+   "the waters had overwhelmed us",
+   "the proud waters"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "1-5",
+  "pericope_label": "If it had not been the Lord who was on our side: the swallowing pit and the proud waters",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -79,64 +102,98 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
-  "range": "6-8",
-  "pericope_label": "Blessed be the Lord: the prey delivered from the teeth, the bird from the snare, and the help that is in his name",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry infers that the enemies had no power except what was given from above and puts the whole rescue in the breaking of the snare, and reads the plural of the last verse as the concern of the public; Spurgeon adds that the more imminent the danger the more eminent the mercy, itemises the fowler methods, and turns the making of heaven and earth into a double assurance."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the snare as the sweetness of this life and the martyrs' death as the breaking of the net."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill presses the likeness of the bird in its weakness, fear and worthlessness, makes the fowlers Satan and his agents, and draws from the close that help is in the Lord only and in no creature."
+    "prevalence": "several",
+    "summary": "Calvin and Gill say the church's safety is only in God, and Gill reads the church as little birds that are harmless and weak."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Spurgeon say all deliverance must be ascribed to God and the creator is the preserver."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads the psalm off one historical deliverance, with the snare broken by an improbable providence and the poacher caught in his own trap, guesses at its author, and takes the closing name of the Chaldee version as the substantial Word."
+    "summary": "Clarke reads Haman's snare and the Chaldee 'Word of the Lord' as the substantial Word."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch make the two figures deliberate, beasts for bloodthirstiness and fowlers for cunning, and correct the construction of the bird clause from the accents; Ellicott treats the change of figure as one more rapid transition."
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the change of figure from flood to beasts to fowler."
    }
   ],
   "debates": [
-   "Why do the figures change from teeth to snare within two verses? Keil and Delitzsch make the pairing deliberate, beasts of prey standing for bloodthirstiness as the world empires do in the book of Daniel and fowlers for cunning; Clarke values the second image because it shows the weakness of the people and the craft of their enemies at once; Spurgeon marks the movement away from the flood; Ellicott sees only another rapid transition to a favourite figure.",
-   "What does the closing appeal to the name amount to? Clarke follows the Chaldee in reading the name of the Word of the Lord and takes it of the substantial Word rather than of anything spoken; Gill draws that help is in the Lord only and in no creature; Henry argues that the God of Israel is the maker of the world and will therefore have a church in it; Spurgeon takes the making of heaven and earth as two distinct pledges."
+   {
+    "question": "What is meant by the snare of the fowlers?",
+    "sides": [
+     {
+      "position": "Plots of the enemy such as Haman's",
+      "holders": [
+       "Clarke",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Satan's many methods of entrapping souls",
+      "holders": [
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "The sweetness of this life, which the martyrs overcame",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke identifies the psalm with a single deliverance so confidently that he names the book which tells that story as probably the best comment on the psalm, and guesses that its hero was the author.",
-   "Keil and Delitzsch correct the received construction from the accentuation, so that the text does not say the soul is like a bird that has escaped but that the soul is as a bird, the escape being stated on its own."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Says the martyrs who reached after this life were delivered when the Lord in them made the noise of hell and broke the net."
+   }
   ],
   "themes": [
-   "power granted to enemies only from above",
-   "the snare broken rather than avoided",
-   "the weakness of the rescued",
-   "providence working through improbable means",
-   "help located in the name of the maker"
+   "blessed be the Lord who hath not given us as a prey",
+   "our soul is escaped as a bird out of the snare",
+   "the snare is broken",
+   "our help is in the name of the Lord",
+   "who made heaven and earth"
   ],
+  "range": "6-8",
+  "pericope_label": "Blessed be the Lord: the prey delivered from the teeth, the bird from the snare, and the help that is in his name",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -153,8 +210,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  }

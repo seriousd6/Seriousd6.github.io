@@ -2,13 +2,16 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-3",
   "pericope_label": "I cried unto the Lord with my voice: the complaint poured out and the path known to God",
@@ -16,48 +19,66 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine distinguishes the voice of the body from a man own voice and makes thought itself the cry, and reads the pouring out before God as pouring out where he alone sees."
+    "summary": "Augustine reads the inner voice that cries with the heart, the prayer poured out where God alone sees, and the martyr whose failing spirit teaches that his strength is God's."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin prefers the second cave and treats the psalm as a recollection of prayers offered there, and makes the pouring out the reverse both of brooding anxiety and of frantic lamentation, holding that only such prayer could account for the restraint shown; Gill argues that the cave was large enough for the prayer to be spoken aloud and makes the complaint one of the psalmist own unbelief."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry dismisses the question of which cave as immaterial, holds that the sufferer dared not speak aloud and that mental prayer is vocal to God, and warns against showing our trouble more to ourselves than to him; Spurgeon holds that in the loneliness of the cave the voice could be used freely, and watches the cry grow into an ordered supplication."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reviews the two caves and prefers the second if the inscription holds, would otherwise refer the psalm to the captivity, and rejects a bishop reading of it as a prayer of the Messiah for want of evidence."
+    "summary": "Calvin and Gill read David's presence of mind, a voice that may be of the soul, and God who knows the way when David cannot."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott renders the overwhelming of the spirit as a muffling that hid the path from the man while God knew it; Keil and Delitzsch identify the caves and describe the unexplored labyrinth of the second."
+    "summary": "Barnes, Ellicott and Keil and Delitzsch read the title, the meditation poured out and the muffled spirit of verse 3."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon read the cave as a closet and the complaint poured out to God alone."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke weighs the two caves and the possible reference to Babylon."
    }
   ],
   "debates": [
-   "Which cave does the title mean, and does the title hold? Keil and Delitzsch allow either of two and describe the labyrinth of the second; Clarke prefers the second if the inscription can be depended on and would otherwise refer the psalm to the captives in Babylon; Calvin prefers the second and adds that the psalm must be a later recollection of prayers offered there; Henry says the question is not material.",
-   "Was the cry uttered aloud? Gill argues that it was, since the cave was large enough to hold six hundred men unseen and to let them speak unheard; Spurgeon agrees, since in that loneliness the voice could be used freely; Henry answers that the fugitive dared not speak audibly lest it betray him, and that mental prayer is vocal to God; Augustine sets the question aside, holding that a man thought is his cry to the Lord."
+   {
+    "question": "Was the psalm made in the cave?",
+    "sides": [
+     {
+      "position": "Composed in the cave, or afterward from what he prayed there",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Occasioned by his life of hiding, not composed in the cave itself",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke rejects the title a prayer of the Messiah taken and deserted, given the psalm by a bishop, allowing that it may be so but asking where the evidence is except in a conjectural system of interpretation.",
-   "Keil and Delitzsch describe the cave of Engedi as opening from a narrow concealed entrance into so labyrinthine a maze of passages and vaults that the torches and lines of explorers have not to the present time reached its extremities."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears the martyr, and the inner man who cries with the thought and not the lungs."
+   }
   ],
   "themes": [
-   "a cry that needs no audible voice",
-   "trouble told to God rather than to oneself",
-   "prayer as the restraint upon revenge",
-   "a path hidden from the walker and known to God",
-   "snares laid in the way"
+   "with my voice",
+   "I poured out my complaint",
+   "thou knewest my path",
+   "the cave as closet"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -75,66 +96,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "4": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "4-7",
   "pericope_label": "I looked on my right hand: no man cared for my soul, and the prayer to be brought out of prison",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry supplies the history of the desertion and calls such friends swallow-friends who are gone when winter comes, and makes the refuge and the portion answer to the poor cave and the poor crown."
+    "summary": "Augustine reads the right hand as looking for God's promises, the land of the living as the portion who is God himself, and the prison as the corruption of the body, not the body."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports and rejects the imperative rendering of the verbs and the reading that addresses the right hand of God, and denies that the prison means either purgatory or the body, taking it of the cave or of the straits that pressed him."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps the prison to the cave whose mouth the enemy held, quotes an old Psalter that takes it of the corruption of the body, and renders the closing verb as crowning, with the pious joining to make him king; Wesley explains the right hand as the place of a patron and has the righteous flock to him rejoicing."
+    "summary": "Calvin and Gill read the abandonment as God's purpose, the refuge and portion as God and Christ, and the prison as distress."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott restores the Hebrew imperatives against the ancient versions for the sake of liveliness, prefers the sense that the righteous are waiting rather than compassing, and suggests that the word prison gave rise to the inscription; Keil and Delitzsch note that this is the only place in the Psalter where distress is called a prison and find the poet less alone than he seemed."
+    "summary": "Barnes, Ellicott and Keil and Delitzsch read the rhetorical imperative, the figurative prison and the companions waiting for David."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon read the friend forsaken, the cry as gain and the prisoner released to praise."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read the disparity of forces and the righteous who come to crown or join him."
    }
   ],
   "debates": [
-   "Are the verbs of the fourth verse past or imperative? Gill reports that some render them as imperatives addressed either to the psalmist own soul or to God, and that one commentator addressed them to the right hand of God, which he rejects since looking cannot be ascribed to a hand; Ellicott takes the rejected side, holding that the received version follows the ancient versions in turning Hebrew imperatives into historic tenses and that the psalm loses in liveliness by the change.",
-   "What do the righteous do at the close? Ellicott notes that the verb is used in a hostile sense elsewhere and follows the old Greek in rendering that the righteous are waiting until God deals bountifully; Clarke renders that they shall crown him and suggests that the pious would join to make him king once the persecutor was dead; Wesley has them flock to him to rejoice; Keil and Delitzsch make them a whole congregation joining in praise, so that the poet is not so alone as he seemed."
+   {
+    "question": "What is the land of the living in verse 5?",
+    "sides": [
+     {
+      "position": "This life, where David expects to see God's goodness",
+      "holders": [
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The life to come, where God himself is the portion",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the prison of verse 7?",
+    "sides": [
+     {
+      "position": "The cave, or his distress",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "This world, or the corruption of the body",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott turns the word prison against the inscription, holding that since the expression must be figurative of distress it was probably this very word that gave rise to the title about the cave.",
-   "Clarke old Psalter takes the prison to be the corruption of the body, which corruption is bodily pain in which the soul is in anguish, and looks for all praise to follow in the house of God."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the prison as the world or the body's corruption, and the portion in the land of the living as God himself."
+   }
   ],
   "themes": [
-   "a look for help that finds none",
-   "friends who fail in adversity",
-   "God taken as refuge and as portion",
-   "distress described as imprisonment",
-   "the righteous gathered at the deliverance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "no man would know me",
+   "thou art my refuge",
+   "I am brought very low",
+   "bring my soul out of prison"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -152,8 +218,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

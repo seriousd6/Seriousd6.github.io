@@ -2,13 +2,15 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "1-4",
   "pericope_label": "Praise ye the name of the Lord: the summons to his servants and the choosing of Jacob",
@@ -16,52 +18,69 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine presses the fact of standing within rather than without, and argues that servants who might yet gain the privilege of sons owe praise all the more."
+    "summary": "Augustine takes the choice of Jacob as grace without merit, as the wild olive is grafted in."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds that the people and not the Levites only are addressed, while allowing the priests the lead, and prefers the reading that makes the singing rather than the name the pleasant thing; Gill takes the chosen Jacob for the whole church of Jews and Gentiles rather than for the person or the nation."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry includes both priests and worshippers, makes the work its own wages since praising God is a heaven upon earth, and holds the seed of Jacob most ungrateful if they do not praise; Spurgeon counts the threefold call and turns the servants into court-musicians."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke connects the psalm with the one before it and with an earlier psalm and a prophet, infers a date after the captivity and a possible use at the dedication of the second temple, and numbers the reasons for praise as they come."
+    "summary": "Calvin and Gill read the election as free mercy; Gill takes it as the church chosen from eternity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott takes the address as priestly and calls the wider application possible but unproved, prefers play to sing, and glosses the covenant-name for Israel; Keil and Delitzsch describe the psalm as mosaic work assembled from the Law, the Prophets and the Psalms."
+    "summary": "Barnes, Ellicott and Keil and Delitzsch read the choice as Israel's and the mosaic of earlier Scripture."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon press praise as the people's due, and Spurgeon takes election as the strongest ground for it."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the choice as the nation, now brought home from captivity."
    }
   ],
   "debates": [
-   "Who is summoned to praise? Ellicott takes the priestly class to be addressed as in the psalm before and calls the wider application possible but not proved; Calvin argues that the people generally are addressed since the reasons apply to all and the night watching is not mentioned, while still allowing the priests the lead and finding the people implied in the plural courts; Henry includes priests, Levites and worshippers together.",
-   "What is it that is pleasant? Calvin allows both that the name is sweet and that singing praise is sweet, and prefers the latter because the word properly signifies what is seemly or beautiful; Ellicott agrees it is the singing of the hallelujah while noting that others make the name the subject; Henry answers that the work is its own wages; Clarke counts it simply as the second reason for praise."
+   {
+    "question": "Whom does the choice of Jacob and Israel in verse 4 name?",
+    "sides": [
+     {
+      "position": "The nation chosen from all peoples, with no merit of its own",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The spiritual Israel, the church chosen from eternity by free grace",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch describe the psalm as mosaic work, borrowing from a Latin poet the image of words fitted together like little tesserae, and observe that this one draws its pieces from the Law, the Prophets and the Psalms alike.",
-   "Ellicott notes that the Prayer Book rendering of this verse suggested to Crashaw the hymn beginning Come lovely name."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears the call as a duty owed even if we were servants for ever, and the Lord as neither increased by praise nor diminished by reproach."
+   }
   ],
   "themes": [
-   "praise urged upon those nearest the house",
-   "a psalm assembled out of older psalms",
-   "the pleasure of praising as its own reward",
-   "a people chosen as a peculiar treasure",
-   "ingratitude as the only alternative"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a mosaic of Scripture",
+   "servants who stand in the courts",
+   "the Lord is good",
+   "the choice of Jacob"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -78,64 +97,72 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "5": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "5-7",
   "pericope_label": "For I know that the Lord is great: his pleasure done in heaven and earth, and the vapours from the ends of the earth",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry makes greatness the matter of awful praise as goodness was of cheerful, grounds the assertion in experience and a holy defiance of pretenders, holds that God does what he pleases because he pleases and gives no account, and finds fire and water reconciled in the lightnings that bring rain."
+    "summary": "Augustine points from the works of God to his greatness: lightning that frightens, rain that gladdens, winds whose cause is hidden."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill distributes the greatness through the persons of the Godhead with a different ground of knowledge for each, contrasts divine sovereignty with the limits of despotic princes, and reports three older readings of the vapours including a mystical one."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke numbers the reasons for praise as they come, reverses the order of pleasure and rightness in the divine will, and prefers clouds to vapours on the authority of a traveller account of the autumnal rains; Wesley extends the range to the invisible depths of earth and water."
+    "summary": "Calvin and Gill hold a special providence ordering everything, and Gill adds the Son and Spirit as great."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott refers the vapours to the mist of the creation story and defends the identification against the difference of term, explains the lightnings as bringing rain after the eastern notion, and compares the treasuries of the wind with the classical caves of the winds; Keil and Delitzsch guard the phrase from meaning that lightnings are turned into rain."
+    "summary": "Keil and Delitzsch, Barnes and Ellicott read the verses against Jeremiah and Genesis and the natural facts."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon set God's sovereign will over the heathen gods and over natural law."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read the rain as an instance of providence, with Clarke adding the eastern weather."
    }
   ],
-  "debates": [
-   "What are the vapours that ascend? Gill reports an older reading that takes them for the mist which went up out of the earth, another that takes them for clouds named from their elevation, and a father who expounds the clouds of the apostles and prophets; Ellicott judges the mist of the creation story undoubtedly right and answers the objection that a different term is used there; Clarke prefers clouds on the strength of a traveller account of the autumnal rains, where a squall of wind and clouds of dust forerun the first rain.",
-   "Why does God do whatsoever he pleases? Henry answers that he does what he pleases because he pleases and gives not an account of any of his matters; Clarke reverses it, holding that all he has done is right and therefore pleasing in his sight; Gill approaches by contrast, that even the most arbitrary princes cannot do everything they please while he can and does."
-  ],
+  "debates": [],
   "outliers": [
-   "Gill reports a father who expounds the clouds mystically of the apostles and prophets, raised from a low and mean estate to carry good doctrine about the world.",
-   "Henry finds in the lightnings made for rain a reconciliation of fire and water by divine omnipotence, the two coming together without the water quenching the fire or the fire licking up the water."
+   {
+    "voice": "John Gill",
+    "note": "Reads the great Lord and the Lord of verse 5 as the Father, the Son and the Spirit."
+   }
   ],
   "themes": [
-   "greatness as the matter of awful praise",
-   "a will that gives no account of itself",
-   "sovereignty reaching the invisible depths",
-   "the origin of cloud, rain and wind",
-   "wind kept in treasuries"
+   "the Lord is great above all gods",
+   "whatever he pleases",
+   "providence over nature",
+   "clouds, lightning and wind"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -152,60 +179,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "8": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "8-14",
   "pericope_label": "Who smote the firstborn of Egypt: the plagues, the conquest, and the enduring name",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill expounds the plagues and the conquest typically, with the passover blood an emblem and the conqueror and the lawgiver both types, yet steps back at one verse to prefer an older Jewish reading of the kings, and offers two constructions of the judging of his people."
+    "summary": "Augustine learns from God's judgments to cleanse oneself, and reads the deeds as still done in the spirit."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Clarke declines to comment on the smiting of the firstborn and refers the reader to the parallel passages; Wesley divides the closing verse between a cause pleaded in due time and a severe sentence recalled."
+    "summary": "Calvin sees the deeds as God's love for his chosen and the church as the orchestra of his works; Gill reads Moses, Joshua and the land as types of Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott traces the abrupt turn from nature to history to the next psalm and identifies two verses as taken from the law, and renders the judging as seeing the people righted; Keil and Delitzsch show the language of the conquest to be Deuteronomic throughout, correct the nations from many to great, and make the enduring name the hinge of the psalm."
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch trace the sources in Exodus and Deuteronomy and read the history plainly."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the plagues as justice and as exposure of false gods, and the repentance as God speaking after the manner of men."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes the repentance as the recalling of a sentence passed for their sins."
    }
   ],
   "debates": [
-   "Are the nations many or great? Keil and Delitzsch insist on great rather than many, since the parallel word is meant not of a powerful number but of powerful might, while Gill takes the other reading and counts the seven nations by name with their kings at thirty-one.",
-   "What is meant by the Lord judging his people? Gill offers two constructions, that he rules, protects and avenges them, or that he chastises them in a fatherly way so that they may not be condemned with the world; Ellicott compresses it into seeing them righted; Wesley makes it the pleading of their cause in due time, with the repenting a recall of the sentence passed for their sins."
+   {
+    "question": "What does it mean that God will repent concerning his servants?",
+    "sides": [
+     {
+      "position": "God speaks after the manner of men; he stays or recalls his judgment",
+      "holders": [
+       "Barnes",
+       "Spurgeon",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Several readings: he will be entreated, comfort himself, or judge in fatherly chastisement",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill steps back from his own typological expansion at the mention of the great nations, reporting that an older Jewish commentator refers the words to the kings of Midian or to those next named, and judging that reading best.",
-   "Ellicott traces the abrupt change from the miracles of nature to the marvels of history to imitation, saying it is apparently copied from the psalm that follows this one."
+   {
+    "voice": "John Gill",
+    "note": "Reads the conquest and its leaders as types of Christ victorious, and the land as the heavenly inheritance."
+   }
   ],
   "themes": [
-   "plagues remembered as deliverance",
-   "a conquest recounted in borrowed words",
-   "a name outlasting the generations",
-   "judgment as vindication or as chastening",
-   "the living God set against idols"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the firstborn of Egypt",
+   "the conquest of Canaan",
+   "the name that endures",
+   "God judges and repents"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -223,66 +281,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "15": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "15-18",
   "pericope_label": "The idols of the heathen are silver and gold: the senseless gods and their senseless makers",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry argues from the making that the idols can return no power to their makers, calls the giving of eyes and nostrils to them a jest, and draws the moral that senseless worship makes senseless worshippers; Spurgeon calls the worship of metallic manufactures insanity, thinks idols fitter for children to play with than for men to adore, and turns the comparison against lukewarm believers."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the likeness to idols as inner blindness to the sweet savour of Christ."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill works from the material of the idols to the God who owns the metals, and records that the closing verse may be read either as a statement that the makers are as senseless as their work or as a wish that they may become so."
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the verses as a warning against false worship and trust in one's own righteousness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB and Keil and Delitzsch read the passage as the same as Psalm 115 and as the contrast of the living God and dead idols."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Spurgeon argue against idols as made by men, and Spurgeon turns the verses to religious invention."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke declines to expound the passage since it repeats an earlier psalm almost word for word, and notes a manuscript that restores the two verses this psalm omits."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch show the passage following the earlier psalm with abridgments and find in the surviving particle and in the denial of breath the traces of what was dropped, and render the clause as denying any being of breath at all."
+    "summary": "Clarke refers to the parallel passage and its notes."
    }
   ],
-  "debates": [
-   "What has been abridged in this passage, and does it matter? Clarke declines to comment because the verses repeat an earlier psalm almost word for word, and reports one manuscript that adds the omitted verses back in this place; Keil and Delitzsch describe the same abridgment from within, finding in the particle used here a trace of the organ of smell mentioned there and in the denial of breath a trace of the denial of smelling; Henry notes that the earlier psalm draws from the same argument the duty of trusting where this one draws the duty of blessing.",
-   "Is the closing verse a statement or a wish? Gill records that the words may be read either as saying that those who make idols are as blind and senseless as their work, or, with some versions and interpreters, as a prayer that they may become so; Henry and Spurgeon take the plain statement, Henry extending it from the makers to those who trust in them."
-  ],
+  "debates": [],
   "outliers": [
-   "Clarke reports a manuscript which restores into this psalm the two verses that the parallel passage contains and this one leaves out.",
-   "Spurgeon judges idols fitter to be played with like dolls by babes than to be adored by grown men, and holds that hands are better used in breaking such objects than in making them."
+   {
+    "voice": "C.H. Spurgeon",
+    "note": "Turns the verse against religious invention and a baptismal regeneration that, he says, does not renew the nature."
+   }
   ],
   "themes": [
-   "gods made of metal by hand",
-   "organs of sense without sense",
-   "worship shaping the worshipper",
-   "a description or an imprecation",
-   "a passage repeated from another psalm"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "idols of silver and gold",
+   "mouths that do not speak",
+   "those who make them are like them",
+   "the living God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -299,66 +362,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "19": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "19-21",
   "pericope_label": "Bless the Lord, O house of Israel: the fourfold summons and the blessing out of Zion",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Spurgeon reads the four groups as rings that narrow to the house of Aaron and widen again through Levi to all who fear the Lord, so that adoration may spread from man to man until the whole lump is leavened."
+    "summary": "Augustine reads the houses as the nations, leaders and servants of one people, and Zion and Jerusalem as the church now and the city to come."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill distinguishes the two priestly houses by office and reports a Jewish reading that confines the Levites to the singers, and takes the closing formula as pointing both to the persons who bless and to the place, adding that even doorkeepers have reason to bless God for a place there."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke declines to comment on the summons and refers the reader to the parallel psalm, and reads the closing verse as the praise of a people whose temple and city have been restored."
+    "prevalence": "several",
+    "summary": "Calvin and Gill take Zion as the place of God's gracious presence, the church; Gill adds the New Jerusalem."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott makes the blessing out of Zion the reciprocal of a blessing given from Zion and notes the emphasis added by naming the city as well as the hill; Keil and Delitzsch count the call as fourfold where earlier psalms have three, and treat Zion as the place from which the attestation of God by the mouth of men is to spread."
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the fourfold call and the reciprocal blessing out of Zion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon draw the duty of the favoured and the leaders to bless the Lord first."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads Zion and Jerusalem as the restored temple and city."
    }
   ],
   "debates": [
-   "How is the closing summons arranged? Keil and Delitzsch count it as fourfold where two earlier psalms have a threefold call, the house of the Levites being added here, and note that a blessing merely wished in the short psalm before has become an ascription of praise; Spurgeon reads the groups as rings narrowing to the house of Aaron and widening again until adoration spreads through the whole lump of humanity; Gill separates the houses by office and reports a reading that confines the Levites to the temple singers.",
-   "What is meant by blessing the Lord out of Zion? Ellicott makes it the answer to a blessing given from Zion, the place where the relation between God and his people is best realised; Keil and Delitzsch make Zion the place from which the attestation of God by human mouths is to be spread abroad, and say history has realized it; Gill reports an older view that the words are the formula of blessing itself; Clarke reads them of a restored temple and city."
+   {
+    "question": "Who are the houses called to bless?",
+    "sides": [
+     {
+      "position": "The people of Israel, the priests, the Levites and those who fear the Lord",
+      "holders": [
+       "Barnes",
+       "Spurgeon",
+       "Henry",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The whole people of God, nations, leaders and servants, sons of Abraham by faith",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Spurgeon turns the four groups into narrowing and widening rings, ending with the hope that reverence will spread from man to man until the whole lump of humanity is leavened.",
-   "Gill observes that even doorkeepers in the house of the Lord have reason to bless his name for a place there."
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Takes the Jerusalem where the Lord now dwells as the city above, and Zion as watching."
+   }
   ],
   "themes": [
-   "a summons widened to include the Levites",
-   "office as a reason for leading praise",
-   "fear of God as the last qualification",
-   "blessing given and returned at one place",
-   "a city restored and inhabited"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the house of Israel, Aaron and Levi",
+   "those who fear the Lord",
+   "out of Zion",
+   "the Lord who dwells at Jerusalem"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -375,8 +466,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.32
    }
   }
  }

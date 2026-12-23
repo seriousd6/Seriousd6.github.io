@@ -1,73 +1,90 @@
 {
  "1": {
   "voices": [
-   "Adam Clarke",
    "Augustine of Hippo",
-   "C.H. Spurgeon",
+   "Albert Barnes",
    "John Calvin",
+   "Adam Clarke",
    "John Gill",
+   "Hilary of Poitiers",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine takes the psalm for the voice not of one man singing but of the whole body of Christ, so that as it were one man speaks and he is one who also is many; and he reads the humility professed here as itself a sacrifice offered, a troubled spirit being the sacrifice of God, offered through the High Priest who entered within the veil."
+    "prevalence": "several",
+    "summary": "Augustine hears the whole body of Christ and humility as the sacrifice offered; Hilary reads David's meekness as a king who loved and spared his enemies."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the psalm David's proof that he sought the crown by no ambition of his own, and draws from it the lesson to be contented with the lot God has marked out, avoid rash undertakings and keep cheerfully within our own sphere — since it is pride that drives men to presumptuous flights and throws the world into confusion; Gill sets against David's protest the natural state of every heart, which civil life only makes haughtier."
+    "summary": "Calvin reads David proving himself the lawful prince of the people by his quiet submission and draws the lesson of contentment with one's lot; Gill places the psalm in Saul's court."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read heart, eyes and walk and the Hebrew antitheses; Barnes and JFB read the charge of ambition and the verb meddle."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry finds a piece of self-knowledge in three parts — no conceited opinion of himself, neither a scornful nor an aspiring look, and no employment in things above his station — noting that humble saints cannot think so well of themselves as others do; Spurgeon weighs what such an appeal costs, since a man should be slow to make it, and begins with the heart because pride there defiles everything, as mire in the spring muddies all the streams."
+    "summary": "Henry and Poole set the psalm against the charge of ambition under Saul; Spurgeon starts from the heart as the spring of every stream."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reports two guesses at the occasion, a vindication against Saul's courtiers or a psalm of the captivity, and defines the great matters by the Hebrew as wonderful or sublime things, alien from a man in David's situation."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch note only that the psalm designedly precedes the next, having grown out of the memory of what David said when he brought home the Ark."
+    "summary": "Clarke weighs a defence of David against a captives' account and reads neither looking up in envy nor down in contempt."
    }
   ],
   "debates": [
    {
-    "question": "What occasioned the psalm?",
+    "question": "On what occasion was the psalm written?",
     "sides": [
      {
-      "position": "David's vindication of himself when accused of aiming at the crown",
+      "position": "Under Saul, answering the charge of ambition for the throne",
       "holders": [
-       "Calvin",
-       "Clarke",
+       "Poole",
+       "Gill",
+       "Barnes",
        "Henry"
       ]
      },
      {
-      "position": "a psalm of the captivity, describing how the captives bore themselves under their oppressors",
+      "position": "As David proving himself the lawful ruler of the people",
       "holders": [
-       "some, reported by Clarke"
+       "Calvin"
+      ]
+     },
+     {
+      "position": "As a pattern for Israel after the Exile, or the captives' own account",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears one voice for the whole body of Christ, praying in the peace of the Church."
+   }
+  ],
   "themes": [
-   "my heart is not haughty",
-   "nor mine eyes lofty",
-   "matters too high for me",
-   "humility as a sacrifice"
+   "a heart not haughty",
+   "eyes not lofty",
+   "great matters",
+   "humility as sacrifice"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -86,69 +103,99 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.09
    }
   }
  },
  "2": {
   "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
    "John Gill",
+   "Hilary of Poitiers",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "2-3",
   "pericope_label": "The weaned child, and Israel bidden to hope",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the opening particle as an oath or imprecation with Kimchi and Aben Ezra — if I have not so behaved, let it come to me so and so — while noting Noldius turns it into a question; he takes the behaviour outwardly, as quiet and peaceable even towards inferiors in Saul's court, and reads the closing exhortation as David commending to others what he had found good himself, with perhaps an eye to friends impatient to see him on the throne."
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary reads the weaning as the passage from milk to the perfect's bread and Augustine as milk and meat with hope reaching eternity."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Clarke gives the submission a harder edge, having been under the rod of others and not complaining when chastised, and foregoing comforts once enjoyed without demurring; on the last verse he turns it outward to any sufferer, and calls this, short as it is, a most instructive psalm. Wesley compresses the figure to a line, weaned meaning wholly dependent on God's providence as a helpless infant on its mother."
+    "summary": "Calvin takes the child as Christ's simplicity and the call to Israel as bound to David's divine appointment; Gill makes it a weaning from self and the world."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott draws out the figure of a baby's first real sorrow, quieted at last by the love which can soothe even when it must deny, and quotes Herbert that if goodness lead a man not, weariness may toss him to God's breast; he is exact and dissatisfied about the rendering, since the verb means to make like, so that the idiom says 'I made my soul as quiet as'. Keil and Delitzsch sort the three denials into pride of soul, of countenance and of endeavour, and reject both the conditional and the adversative readings of the particle in favour of an asseveration drawn from the formula of an oath."
+    "summary": "Keil and Delitzsch and Barnes weigh the verb to level, a smooth lake, and the oath form; Ellicott gives the baby's first sorrow."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the weaning as a fretful day or two; Poole prefers dependence on God's providence; Spurgeon hears love for others from one weaned from self."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read dependence on providence and silent endurance under chastisement."
    }
   ],
   "debates": [
    {
-    "question": "What is the force of the particle opening the verse?",
+    "question": "What does the weaned child mean?",
     "sides": [
      {
-      "position": "an asseveration drawn from the oath formula — neither a conditional protasis nor an adversative",
+      "position": "Free of ambition and malice, innocent",
       "holders": [
-       "Keil and Delitzsch",
-       "Ellicott"
+       "Poole (first reading)",
+       "Gill"
       ]
      },
      {
-      "position": "an imprecation: if I have not so behaved, let such and such come upon me",
+      "position": "Depending wholly on God's providence",
       "holders": [
-       "Gill",
-       "Kimchi and Aben Ezra, reported by Gill"
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Passing from milk to strong food, the perfect",
+      "holders": [
+       "Hilary",
+       "Augustine"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Hilary of Poitiers",
+    "note": "Reads the weaning through Isaac and the Apostle as the reward of the perfect, heavenly bread."
+   }
+  ],
   "themes": [
-   "I have quieted my soul",
-   "as a weaned child",
-   "the force of \"if not\"",
-   "let Israel hope in the Lord"
+   "weaned child",
+   "quieted soul",
+   "the levelled soul",
+   "let Israel hope"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -167,7 +214,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.11
    }
   }
  }

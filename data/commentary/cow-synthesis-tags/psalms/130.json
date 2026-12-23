@@ -2,99 +2,64 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
    "John Gill",
    "Keil and Delitzsch",
    "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
+   "Matthew Poole",
    "C.H. Spurgeon",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-4",
   "pericope_label": "Out of the depths have I cried unto thee, O Lord... But there is forgiveness with thee, that thou mayest be feared",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch reports Luther's judgment that this is among the Pauline psalms and places it sixth of the seven penitential; Ellicott alone works the philology of the third verse, showing that the word rendered mark is the one rendered watch two verses later, corrects the conjunction of the fourth verse from but to for, and raises the possibility that the fear intended is struck in the heathen rather than in the forgiven."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the depths as mortal life, the propitiation as the sacrifice of innocent blood, and the question of verse 3 as the cry of every conscience."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill refuses the literal reading of the depths and settles on a deep sense of sin, and runs through what it would mean for God to mark iniquities; Calvin allows either the psalmist or the whole Church, and turns aside to attack the recitation of the psalm for the dead."
+    "summary": "Calvin takes the prayer as the confession of the whole race and the knowledge of grace as certain; Gill reads the propitiation as Christ."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Clarke dates the psalm to the captivity on the ground that it has no title in any version, and answers the third verse with the warning that but for the fourth none could be saved; Wesley specifies a childlike rather than a slavish fear and calls this mercy the foundation of all religion."
+    "summary": "Keil and Delitzsch and Ellicott treat the depths as distress and the verb mark as the watchman's word; Barnes sets the Hebrew pardon beside the Septuagint propitiation."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry hears in the doubled naming of God a dread of his wrath and draws three lessons from it, and insists that the forgiveness is given not to be presumed upon but that God may be worshipped; Spurgeon makes the location of the prayer the point, since deep places beget deep devotion."
+    "summary": "Henry lists the dungeon, the den and the fish; Spurgeon hears a blessed but; Poole takes the stand as a judicial word."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine takes Jonah as the pattern and then turns the deep inward, holding that this mortal life is the deep and that those are furthest down in it who do not cry from it at all."
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke finds the doctrine of John and of a just justifier; Wesley glosses fear as childlike."
    }
   ],
   "debates": [
    {
-    "question": "What are the depths?",
-    "positions": [
+    "question": "What does the fear of verse 4 spring from?",
+    "sides": [
      {
-      "view": "This mortal life itself; the deepest are those who do not cry out of it.",
-      "held_by": [
-       "Augustine of Hippo"
+      "position": "Gratitude for pardon, a childlike fear",
+      "holders": [
+       "Spurgeon",
+       "Poole",
+       "Wesley",
+       "JFB"
       ]
      },
      {
-      "view": "A deep sense of sin, under which a man sees himself unworthy.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The captivity, the exiles being as men in a pit.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Extreme danger of body or mind, whether the psalmist's own or the Church's.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "A recurrent image for overwhelming distress, used literally of the sea.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why is there forgiveness, that God may be feared?",
-    "positions": [
-     {
-      "view": "So that God may be worshipped, since sinners could have no dealings with a master who passed by nothing.",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "A childlike and not a slavish fear; this mercy is the foundation of all religion.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Either that the forgiven become more profoundly religious, or that the heathen are struck with fear at the mercy shown to Israel.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Either the forgiven grow devout, or the heathen are awed by mercy to Israel",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -103,23 +68,21 @@
   "outliers": [
    {
     "voice": "John Calvin",
-    "note": "Interrupts the exposition to attack the Roman recitation of this psalm for the dead, arguing that once the deep was taken for purgatory the psalm was believed to be of no use to the living."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "note": "Observes that the word for marking iniquities is the same as the word for watching for the dawn, so that God watching for men's lapses would be the mirror image of the psalmist watching for him."
+    "note": "Charges that praying this psalm for the dead has wrested it from the living."
    }
   ],
   "themes": [
-   "Out of the depths have I cried unto thee, O Lord.",
-   "Lord, hear my voice: let thine ears be attentive to the voice of my supplications.",
-   "If thou, Lord, shouldest mark iniquities, O Lord, who shall stand?",
-   "But there is forgiveness with thee, that thou mayest be feared."
+   "out of the depths",
+   "who shall stand",
+   "propitiation",
+   "forgiveness with thee",
+   "that thou mayest be feared",
+   "the dead"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -138,97 +101,91 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.06
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
    "John Wesley"
   ],
   "range": "5-8",
   "pericope_label": "I wait for the Lord, my soul doth wait, and in his word do I hope... And he shall redeem Israel from all his iniquities",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott catches the tense of the waiting, that the psalmist has been waiting and waits still, offers the Levite sentinel who signalled the dawn for the temple rites, presses the emphatic pronoun of the last verse, and argues from a parallel psalm that this one deliberately asks deliverance from sin and not only from its consequences."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the waiting as inward quiet founded on the promise and the redeemed as God's chosen people; Gill reads the Word as the Messiah and Israel as the elect."
    },
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill lists what is waited for and suggests David may have waited for the coming of Christ, and extends the iniquities of the last verse to the original and the actual, the secret and the open."
+    "summary": "Augustine reads the morning watch as Christ's rising and the hope as a rising to come in the members."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Ellicott set the Septuagint reading of the watch beside the Hebrew; Ellicott takes redemption as from sin as well as punishment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the verses as a climax of dependence, Poole as a redemption sufficient for the returning; Spurgeon hears two comings."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke derives the verb for waiting from the stretching of a cord between two points, suspects the text of the sixth verse and canvasses three renderings of it, fastens on the emphatic Hebrew article in mercy and redemption, and refuses to restrict the closing promise to Israel in Babylon; Wesley allows the watchers to be either soldiers or temple priests."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears the repetition as a climax proper to a song of ascents, grounds the hope strictly on what God has promised, works the comparison with the watchers in two directions, and divides the redemption into its nature, its riches and its persons."
+    "summary": "Clarke reads the waiting as a stretched cord and the redemption as open to every believer; Wesley as sufficient for all who accept it."
    }
   ],
   "debates": [
    {
-    "question": "Who are they that watch for the morning?",
-    "positions": [
+    "question": "For whom is the plenteous redemption?",
+    "sides": [
      {
-      "view": "Sentinels on the walls, watchers with the sick, and travellers abroad at night.",
-      "held_by": [
-       "Matthew Henry"
+      "position": "God's chosen people, the elect",
+      "holders": [
+       "Calvin",
+       "Gill"
       ]
      },
      {
-      "view": "Either soldiers keeping the night watches or the priests who did so in the temple.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Perhaps the Levite sentinel who signalled the first ray of dawn, though the figure is striking taken generally.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The text itself is doubtful; it may mean those observing the watches in order to offer the oblation, or from morning watch to morning watch, that is, day and night.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Sufficient for all who accept it on God's terms",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "question": "How far does the closing promise of redemption reach?",
-    "positions": [
+    "question": "Who are the watchers for the morning?",
+    "sides": [
      {
-      "view": "To the whole elect, from iniquities original and actual, secret and open.",
-      "held_by": [
-       "John Gill"
+      "position": "Guards of city or camp, or watchers by the sick",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Wesley"
       ]
      },
      {
-      "view": "Not to Israel in Babylon only; every believer may take it to himself.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "To deliverance from sin itself and not merely from its consequences, which is what marks the psalm as penitential.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "To Israel according to the spirit, and from the commanding as well as the condemning power of sin.",
-      "held_by": [
-       "Matthew Henry"
+      "position": "Priests and Levites waiting for the morning sacrifice",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Ellicott",
+       "Spurgeon"
       ]
      }
     ]
@@ -236,24 +193,20 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Derives the verb for waiting from the extension of a cord from one point to another, making God one point and the human heart the other with believing desire stretched between them."
-   },
-   {
-    "voice": "Matthew Henry",
-    "note": "Records a quite different rendering of the sixth verse under which the soul hastens to the Lord from the morning guards, meaning daily prayer at the hour of the morning sacrifice."
+    "voice": "Augustine of Hippo",
+    "note": "Reads the morning watch as the Lord rising at dawn, with the hope of the members running to death."
    }
   ],
   "themes": [
-   "I wait for the Lord, my soul doth wait, and in his word do I hope.",
-   "My soul waiteth for the Lord more than they that watch for the morning: I say, more than they that watch for the morning.",
-   "Let Israel hope in the Lord: for with the Lord there is mercy, and with him is plenteous redemption.",
-   "And he shall redeem Israel from all his iniquities."
+   "I wait for the Lord",
+   "more than watchers for the morning",
+   "plenteous redemption",
+   "from all his iniquities"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -272,7 +225,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.07
    }
   }
  }
