@@ -1,61 +1,210 @@
 {
  "1": {
   "voices": [
+   "C.H. Spurgeon",
+   "Matthew Poole",
    "John Gill",
-   "Matthew Henry",
-   "John Wesley",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Henry",
    "Keil and Delitzsch",
-   "John Calvin",
-   "Augustine of Hippo",
-   "C.H. Spurgeon"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the question as 'in vain' and the rebels' cry as a refusal of the Christian religion."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports and then rejects the reading that makes the raging nations the Jews, preferring the Gentiles on apostolic authority, and Calvin reads the psalm as typical of Christ's kingdom while holding that both domestic and foreign enemies are meant."
+    "summary": "Calvin takes the psalm as typical of David and prophetic of Christ; Gill names Herod, Pilate and the rulers who plotted against Christ."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry sees no David in the psalm at all, only hell and heaven contesting the kingdom of Christ with this earth for the seat of war, and calls the unbelieving Jews heathen here; Spurgeon notes that the leaders, not the people, foment the rebellion."
+    "summary": "Spurgeon, Henry and Poole read the psalm as Messiah the Prince, opposed by Satan and by rulers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke supposes the psalm written for the capture of Jerusalem from the Jebusites and then typically of Christ, and hears the first verb's meaning in its very sound."
+    "summary": "Wesley and Clarke take David first and Christ ultimately; Clarke quotes Horne on rebellious nature."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott would render the verb band together or muster and the second mutter, of whispered treasons, while Keil and Delitzsch treat the poem as drama rather than lyric, the poet's discourse working like a Greek chorus."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine takes the opening why to mean in vain, since the destruction of Christ which the rebels wished was never accomplished, and reads the bonds as men's endeavour to keep the Christian religion from binding them."
+    "summary": "Ellicott, Keil and Delitzsch, Barnes and JFB work from the Hebrew verbs of banding together and muttering."
    }
   ],
   "debates": [
-   "What the psalm is about and who speaks it, Henry finding only Christ, Clarke and Calvin reading David first and Christ typically, and Keil and Delitzsch making the Anointed in the middle of the poem a figure distinct from the anonymous poet.",
-   "Whether the raging nations are Gentiles or Jews, Gill preferring Gentiles against a reading he reports, Henry asserting the unbelieving Jews, and Clarke taking both at once.",
-   "How the opening verb should be rendered, Gill settling on a tumultuous gathering like a mob, Clarke on the gnashing and rushing he hears in the sound, and Ellicott on banding together, with the Greek having them grown restive like horses."
+   {
+    "question": "Whose enemies are the kings of verse 2?",
+    "sides": [
+     {
+      "position": "David's enemies first, Christ's ultimately",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Poole (first reading)"
+      ]
+     },
+     {
+      "position": "Herod, Pilate and the rulers who opposed Christ",
+      "holders": [
+       "Poole (preferred)",
+       "Wesley",
+       "Gill",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill alone argues against a reading that would make the defiant words of the third verse those of the apostles urging each other to break the yoke of Jewish ceremony."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Thinks the distinctive expectation of an anointed prince probably dates from this psalm."
+   }
   ],
   "themes": [
-   "the tumult of the nations",
-   "the conspiracy of kings",
-   "the casting off of bonds",
-   "the psalm's dramatic form"
+   "the Lord's Anointed",
+   "the kings set themselves",
+   "the bands and cords",
+   "Messiah the Prince"
   ],
+  "range": "1-3",
+  "pericope_label": "Why do the heathen rage, and the kings take counsel against his Anointed",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads God's laughter as foresight given to his saints, wrath as just avenging, and verse 6 as Christ's own word of the Church."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read God's speech as deeds and Zion as the Church under the gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the quiet derision, the speech as acts, and the anointed king."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the vexing in the Roman history and Zion as the starting place of the gospel; Wesley follows Poole."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch take the Hebrew verb of verse 6 as poured out or set firmly."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the verb in verse 6 mean?",
+    "sides": [
+     {
+      "position": "Set firmly, as metal poured into a mould",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Anointed",
+      "holders": [
+       "Poole",
+       "Gesenius and Ewald (as reported by Ellicott)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who speaks in verse 6?",
+    "sides": [
+     {
+      "position": "God, answering the rebels",
+      "holders": [
+       "Barnes",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Anointed himself (Septuagint and Vulgate)",
+      "holders": [
+       "Augustine",
+       "Ellicott (reporting)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone reads the vexing of the enemies in the history of Roman emperors and Constantine."
+   }
+  ],
+  "themes": [
+   "he that sitteth in the heavens laughs",
+   "the wrath of God",
+   "I have set my king",
+   "Zion"
+  ],
+  "range": "4-6",
+  "pericope_label": "He that sitteth in the heavens shall laugh: yet have I set my king",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -76,137 +225,126 @@
     "checked_by": "self",
     "expansion": 0.09
    }
-  },
-  "range": "1-3",
-  "pericope_label": "Why do the heathen rage, and the kings take counsel against his Anointed",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "C.H. Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill treats the divine laughter as an anthropopathy of the same order as God's repenting, and resolves Zion wholly into the church under the Gospel dispensation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke likewise guards the laughter as spoken after the manner of men, keeps Zion on the map as the place where the Gospel was first preached, and carries the wrath forward through the Roman emperors to Constantine."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the Hebrew ascribe irony to God himself and explains the verb of the sixth verse from the pouring of melted metal, while Keil and Delitzsch rule out the rendering anointed on the ground that the verb means to pour out but not to pour upon."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon presses the point practically, that the Omnipotent has not troubled to rise up and do battle with the rebels but simply despises them."
-   }
-  ],
-  "debates": [
-   "Whether the laughter is a figure to be guarded or a truth to be owned, Gill and Clarke treating it as spoken after the manner of men where Ellicott ascribes the irony to God as controller of events.",
-   "When the wrath was spoken, Gill referring it to the destruction of Jerusalem and Clarke running it on through the contending emperors to the conversion of Constantine.",
-   "Whether the verb of the sixth verse means anointed or established, Ellicott reporting Gesenius, Ewald and Symmachus for the first and Keil and Delitzsch ruling for the second on grammatical grounds.",
-   "What Zion stands for, Gill resolving it into the church, Clarke keeping it the literal starting point of the Gospel, and Wesley laying out the whole ladder from fort to Christian church without choosing a rung."
-  ],
-  "outliers": [
-   "The Greek and Latin make the Anointed begin speaking a verse early, at the setting of the king, where Keil and Delitzsch find the transition only at the next verse and note that no introductory word marks it."
-  ],
-  "themes": [
-   "the laughter of God",
-   "the thunder of wrath",
-   "the king set upon Zion",
-   "the senses of Zion"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.32
-   }
-  },
-  "range": "4-6",
-  "pericope_label": "He that sitteth in the heavens shall laugh: yet have I set my king"
+  }
  },
  "7": {
   "voices": [
+   "Augustine of Hippo",
    "John Gill",
    "Matthew Henry",
    "John Wesley",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "C.H. Spurgeon"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill insists the declared decree looks backward and not forward, lest the Son's generation be made to depend on decree and will rather than on nature, and is careful that the invitation to ask implies no inequality between the persons."
+    "summary": "Augustine takes 'today' as eternal presentiality and the eternal generation of the Only-begotten, and the nations as Christ's inheritance by his sacrifice."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the day as manifestation, Gill the begetting as eternal and of the person, Barnes denies the verse proves it."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry makes the kingdom rest on an eternal decree and takes the title of Son as inheritance, begotten and not adopted; Spurgeon declines to fathom the words at all, a truth reverently received but not irreverently scanned."
+    "summary": "Henry, Poole and Spurgeon hold the eternal sonship shown forth in the resurrection."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke denies that today can ever express eternity and rests the verse on the apostolic application to the resurrection, while Wesley allows both that reading and the eternal one, and both apply the rod first to the Jewish nation."
+    "summary": "Wesley reads eternity or manifestation; Clarke reads the day of resurrection and denies that 'today' expresses eternity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott traces the word for decree to a root meaning to engrave and keeps to the historical plane, calling the day the new birthday of the monarch or of the monarchy; Keil and Delitzsch note the closing exhortation addresses kings in general."
+    "summary": "Ellicott reads a coronation day with larger fulfilment; JFB reads the inauguration as Mediatorial King, not impugning eternal sonship."
    }
   ],
   "debates": [
-   "What this day have I begotten thee means, Clarke denying outright that today can bear any reference to eternity and Wesley defending that very reading on the ground that eternity has no succession, two voices of one school in flat opposition.",
-   "Whether the rod is to break or to shepherd, Gill recording that most versions render feed or rule and reconciling them by making the shepherding severe, where Ellicott weighs crook against sceptre against rod of correction and decides for the last."
+   {
+    "question": "What does 'this day have I begotten thee' mean?",
+    "sides": [
+     {
+      "position": "The eternal generation of the Son",
+      "holders": [
+       "Augustine",
+       "Gill",
+       "Henry",
+       "Wesley (first reading)",
+       "Poole (first reading)"
+      ]
+     },
+     {
+      "position": "The manifestation or declaration of his sonship in time, chiefly the resurrection",
+      "holders": [
+       "Poole (preferred)",
+       "Wesley",
+       "Calvin",
+       "Clarke",
+       "Spurgeon",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A coronation day of the anointed king",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'this day' prove the eternal generation?",
+    "sides": [
+     {
+      "position": "It does not",
+      "holders": [
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "It describes eternity as one continued day",
+      "holders": [
+       "Augustine",
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke stakes his position unusually hard, holding that a man would be bold indeed to gloss the text differently from the apostle and refusing to recede a hair's breadth from his earlier note."
+   {
+    "voice": "Adam Clarke",
+    "note": "Denies that 'today' can express eternity and holds to his own opinion at [[Luke 1:35|Luke 1:35]]."
+   }
   ],
   "themes": [
-   "the decree declared",
-   "divine sonship",
-   "the nations given for inheritance",
-   "the rod of iron"
+   "Thou art my Son",
+   "this day have I begotten thee",
+   "eternal generation",
+   "the resurrection",
+   "ask of me",
+   "rod of iron"
   ],
+  "range": "7-9",
+  "pericope_label": "I will declare the decree: Thou art my Son, this day have I begotten thee",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -224,65 +362,98 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.05
    }
-  },
-  "range": "7-9",
-  "pericope_label": "I will declare the decree: Thou art my Son, this day have I begotten thee",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "10": {
   "voices": [
-   "John Gill",
+   "Keil and Delitzsch",
+   "John Calvin",
    "Matthew Henry",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Matthew Poole",
+   "John Gill",
    "Adam Clarke",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Wesley",
    "Charles Ellicott",
-   "C.H. Spurgeon"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill refers the address to rulers under the Gospel dispensation rather than David's contemporaries, keeps the Son in the disputed clause, and reads the kiss as love, subjection and adoration."
+    "summary": "Augustine reads the kings as those who govern the old man in themselves and 'lay hold of discipline'."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read 'Kiss the Son' as honour to the Son, Calvin as true service of God in Christ."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry levels the rank addressed, holding that kings and judges stand on a footing with common persons before God; Spurgeon balances the pairing, that fear without joy is torment and joy without holy fear presumption."
+    "summary": "Henry, Spurgeon and Poole press the kings to submit, and read the trembling as a safeguard against presumption."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke surrenders the familiar rendering because the word is Chaldee and absent from every version but the Syriac, and turns the exhortation into a legislative programme, the Gospel as the basis of the law of the land; Wesley keeps the Son and the eastern token of homage."
+    "summary": "Wesley follows Poole on the kiss; Clarke notes the versions that read discipline."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott declares the familiar translation must go and builds a grammatical case for proffering pure homage, ending on the psalm's belief that the rebels must be conquered by being drawn into the kingdom."
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes, Keil and Delitzsch, and JFB weigh the Hebrew word bar against the ancient versions."
    }
   ],
   "debates": [
-   "Whether the clause should be rendered kiss the Son at all, Clarke and Ellicott both surrendering it for discipline or pure homage on the weight of the versions, while Gill and Wesley keep it and read the kiss as subjection.",
-   "What the address to kings is for, Gill making it a matter of their influence on subjects, Henry levelling their rank before God, and Clarke making it a prescription for the law of the land."
+   {
+    "question": "Is verse 12 'Kiss the Son'?",
+    "sides": [
+     {
+      "position": "Yes, homage to the Son",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "No, the ancient versions read discipline or pure homage",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Augustine (his text)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott dismisses Delitzsch's insistence that the verb means to kiss and nothing else as wide of the mark, which sets one voice of this catena directly against another.",
-   "Ellicott records that the Latin of the exhortation to the kings supplied the legend of the medal struck in England after the execution of Charles I."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Argues the familiar translation must be surrendered, in favour of 'proffer pure homage'."
+   }
   ],
   "themes": [
-   "the warning to kings",
-   "fear mingled with joy",
-   "the kiss of homage",
-   "the blessedness of trust"
+   "be wise, O ye kings",
+   "serve the Lord with fear",
+   "kiss the Son",
+   "perish from the way",
+   "blessed are all that trust in him"
   ],
+  "range": "10-12",
+  "pericope_label": "Be wise now therefore, O ye kings: kiss the Son, lest he be angry",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-06",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -300,10 +471,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.05
    }
-  },
-  "range": "10-12",
-  "pericope_label": "Be wise now therefore, O ye kings: kiss the Son, lest he be angry"
+  }
  }
 }

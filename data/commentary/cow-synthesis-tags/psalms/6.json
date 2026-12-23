@@ -1,91 +1,107 @@
 {
  "1": {
   "voices": [
+   "C.H. Spurgeon",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Augustine of Hippo",
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin"
+   "Albert Barnes",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine takes the title's reference to the eighth as the day of judgment only to refuse the computation: since no one may claim knowledge of the times, a day reachable by counting seven thousand years could not be hidden from anyone."
+    "summary": "Augustine reads the prayer as the Church's, in fear of the day of judgment, asking to be healed now and not reproved."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds that those who restrict the chastisement to bodily disease adduce no argument of sufficient weight, reads the word for weak as a figure, and has David decline not punishment but wrath, tacitly opposing a fatherly correction to anger; Gill insists God's rebukes of his own people are always in love, so that what is deprecated is the manner and not the rebuke."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch read the psalm as looking back on a sleepless, tearful night in three strophes, and note that it contains no confession of sin at all; Ellicott glosses weak as withering and vexed as affrighted, calls the unfinished question of v.3 belief in unbelief, and denies that the chastisement is being accepted as a discipline of love."
+    "summary": "Calvin and Gill read the psalm as a sinner owning chastisement as just and pleading mercy without merit."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry observes that the prayer asks not to be spared rebuke but to be spared anger, since as many as God loves he rebukes as a father does a favoured son, and divides the complaint into the bodily and the inward, reckoning the second far worse."
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry read the prayer as that of a contrite man who asks to be chastened in mercy and not in anger."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke takes the psalm for the first of the seven penitential psalms, written in a grievous disease after the transgression with Bath-sheba, and reports the Chaldee on the inscription while conceding that nothing is really known about it."
+    "summary": "Clarke reads it as the language of a true penitent facing an angry God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Poole, Barnes, JFB, Ellicott and Keil and Delitzsch read the chastisement and the broken sentence in David's own distress."
    }
   ],
   "debates": [
    {
-    "question": "Does the psalm deprecate the chastisement itself, or only the anger in it?",
-    "positions": [
+    "question": "Is chastisement itself asked away?",
+    "sides": [
      {
-      "voices": [
-       "Matthew Henry",
-       "John Calvin"
-      ],
-      "summary": "Only the anger: punishment is not declined, and to be without it would be more hurtful than beneficial; what is dreaded is wrath."
+      "position": "Only chastisement in anger and hot displeasure",
+      "holders": [
+       "Spurgeon",
+       "Poole",
+       "Calvin"
+      ]
      },
      {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "The context shows the sufferer praying for the chastisement to be removed altogether, so the thought of sorrow as a discipline of love cannot be found here."
+      "position": "The chastisement itself is to be removed",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
      }
     ]
    },
    {
-    "question": "Was the affliction a bodily disease?",
-    "positions": [
+    "question": "Is the suffering bodily, mental, or both?",
+    "sides": [
      {
-      "voices": [
-       "Adam Clarke"
-      ],
-      "summary": "A grievous disease following the sin with Bath-sheba."
+      "position": "Disease and distress of conscience together",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Gill"
+      ]
      },
      {
-      "voices": [
-       "John Calvin"
-      ],
-      "summary": "More probably a figure: some severe calamity presenting the shadow of death on every side."
+      "position": "Not clear, perhaps not bodily disease",
+      "holders": [
+       "Calvin",
+       "Barnes"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the psalm as the Church's prayer in view of the day of judgment, the eighth day."
+   }
+  ],
   "themes": [
    "rebuke me not in thine anger",
-   "the eighth, and the day of judgment",
-   "the first of the penitential psalms",
-   "my bones are vexed",
-   "thou, O LORD, how long?"
+   "the penitential psalms",
+   "have mercy, for I am weak",
+   "how long",
+   "chastisement in mercy"
   ],
+  "range": "1-3",
+  "pericope_label": "O LORD, rebuke me not in thine anger",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -103,144 +119,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.05
    }
-  },
-  "range": "1-3",
-  "pericope_label": "O LORD, rebuke me not in thine anger"
+  }
  },
  "4": {
   "voices": [
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill denies that departing and returning can properly be ascribed to an omnipresent God, referring both to sensible communion, and reads the silence of the grave as a dead man's uselessness to those on earth."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch have the prayer addressed to a God who has turned away, asking him to rescue a soul in which affliction has taken deep root, and note that the plea rests on the sufferer's longing to go on praising; Ellicott grounds the dread of death in the covenant, treats the grave as long only a magnified grave holding good and bad alike, and argues from that undeveloped doctrine against a late date."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke hears in 'Return' the admission of a backsliding, and finds the mercy in the fact that a backslider may return at all; Wesley confines the remembrance to the celebration of grace in the land of the living, and makes the tears a credit to the greatest spirits rather than a weakness."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voices": [
-     "Charles Ellicott"
-    ],
-    "summary": "Ellicott alone turns the verse into an argument about the history of doctrine and the dating of the psalm, rather than a devotional plea."
-   }
-  ],
-  "themes": [
-   "Return, O LORD, deliver my soul",
-   "in death there is no remembrance of thee",
-   "the grave and the covenant",
-   "I make my bed to swim",
-   "mine eye is consumed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.42
-   }
-  },
-  "range": "4-7",
-  "pericope_label": "Return, O LORD, deliver my soul"
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Matthew Poole",
    "John Wesley",
-   "C.H. Spurgeon"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill explains the sudden joy as a frame that can change as quickly for the better as for the worse, identifies the workers of iniquity as open enemies or hypocritical courtiers, and allows the closing verse to be read as a simple future."
+    "summary": "Augustine reads the turning as the soul's labour to turn, the couch as bodily pleasure washed with tears, and hell as the place of retribution."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the plea as mercy alone, and the dead's silence as the loss of praise in this life, not extinction."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry marks the abrupt change for the better and reads the dismissal as a recovered assurance that the psalmist's lot is among the chosen rather than with the workers of iniquity, noting that the answer is claimed while the prayer is still being made; Spurgeon turns the relief into exhortation — the harps come down from the willows, and repentance is practical."
+    "summary": "Spurgeon, Henry and Poole read the verses as a penitent's pleading of mercy and weeping in secret."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes that the enemies had upbraided him with his transgressions to drive him to despair, and prefers to read the last verse as a prayer for their sudden conversion; Wesley reads it the same way and adds that silent tears are no speechless ones."
+    "summary": "Clarke and Wesley read the return as a backslider's recovery and the tears as no diminution of David."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott figures the turn as morning after a night of sorrow, and glosses the enemies' returning as retiring discomfited in failure rather than repenting."
+    "prevalence": "several",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch read the death and Sheol verses as the loss of praise among the living."
    }
   ],
   "debates": [
    {
-    "question": "Is the last verse a prayer for the enemies’ conversion or for their defeat?",
-    "positions": [
+    "question": "Does verse 5 deny a life after death?",
+    "sides": [
      {
-      "voices": [
-       "Adam Clarke",
-       "John Wesley"
-      ],
-      "summary": "For their conversion: may they deplore their sins as deeply, may they be suddenly converted — which the original will bear and which is most congenial to Christian principles."
+      "position": "No: David speaks of praise among the living",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "JFB"
+      ]
      },
      {
-      "voices": [
-       "Charles Ellicott"
-      ],
-      "summary": "For their defeat: the returning is a retiring discomfited and in failure, seen by the eye of faith as already answered."
+      "position": "Death is the time of retribution, and hell does not confess in gratitude",
+      "holders": [
+       "Augustine",
+       "Spurgeon"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "depart from me, all ye workers of iniquity",
-   "the LORD hath heard the voice of my weeping",
-   "a voice in weeping",
-   "let all mine enemies be ashamed",
-   "shame, or sudden conversion"
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the couch as bodily gratification and the eye disordered by anger as blindness of mind."
+   }
   ],
+  "themes": [
+   "return, O Lord",
+   "for thy mercies' sake",
+   "in death no remembrance of thee",
+   "weeping at night",
+   "my eye is consumed"
+  ],
+  "range": "4-7",
+  "pericope_label": "Return, O LORD, deliver my soul",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -259,10 +224,121 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.07
    }
-  },
+  }
+ },
+ "8": {
+  "voices": [
+   "Matthew Henry",
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Augustine of Hippo",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the departing as a separation at the judgment or in this life, and the shame as either the judgment or conversion."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the turn as God's deliverance and the clauses of verse 10 as prophecy of what would be."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry read verse 10 as prophecy, or as a prayer for conversion, not for revenge."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read verse 10 as a prayer that enemies repent and return."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Poole, Ellicott and Keil and Delitzsch read the confidence and the shame of the enemies in David's own case."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is asked for the enemies in verse 10?",
+    "sides": [
+     {
+      "position": "Their repentance and conversion",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Henry",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Their punishment and turning back",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A prophecy of what will come to them",
+      "holders": [
+       "Spurgeon",
+       "Gill",
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Takes the departing of the workers of iniquity as the separation of wheat from chaff."
+   }
+  ],
+  "themes": [
+   "depart from me",
+   "the Lord hath heard",
+   "sudden change",
+   "enemies ashamed",
+   "imprecation as prophecy or prayer for conversion"
+  ],
   "range": "8-10",
-  "pericope_label": "The LORD hath heard the voice of my weeping"
+  "pericope_label": "The LORD hath heard the voice of my weeping",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
  }
 }

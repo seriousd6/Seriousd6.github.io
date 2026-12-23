@@ -1,58 +1,85 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Gill",
-   "Adam Clarke",
-   "Matthew Henry",
-   "John Calvin",
+   "C.H. Spurgeon",
    "John Wesley",
-   "Charles Ellicott"
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "Hilary of Poitiers",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads the verse of Christ, the Lord Man, who unlike the man of earth went not away in the counsel of the ungodly, came in the way of sinners by being born yet stood not therein, and sat not in the seat of pestilence, which he takes for the pride of rule or for hurtful doctrine."
+    "prevalence": "several",
+    "summary": "Augustine and Hilary take the blessed man of Christ, or of one conformed to his assumed body; Augustine distinguishes being in the law from being under it."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill renders 'O the blessednesses of the man' (plural) — doubly blessed, temporal and spiritual — noting the psalm opens like the Sermon on the Mount; Calvin sets it as the Psalter's preface, reading counsel/way/seat as wickedness hidden, then habitual, then obdurate, though he doubts the three nouns really mount."
+    "summary": "Calvin takes the law as the whole of Scripture and the first step as leaving the company of the ungodly; Gill reads the law as Scripture and gospel doctrine."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry traces three mounting characters (ungodly, sinner, scornful) and the descent of walk/stand/sit, 'none reach the height of vice at once' — the good man shuns them as a plague-house."
+    "prevalence": "several",
+    "summary": "Henry, Spurgeon and Poole read the three steps as a descent in sin and the man as the godly believer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke fixes ashrey (plural) and haish (emphatic, 'that man'), and a double climax — reshaim, chattaim, letsim, matched by walk, stand, sit; Wesley agrees standing exceeds walking and sitting standing, the scornful worst of sinners."
+    "summary": "Wesley and Clarke stress the emphatic Hebrew and a double climax in the verse."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott cautions that the apparent gradation 'was a necessity of the rhythm,' not an epitome of sin's history, though the three terms keep distinct senses (Aquila 'mockers,' Symmachus 'impostors'), and 'seat' may be 'assembly.'"
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch work from the Hebrew words; Ellicott attributes the apparent gradation to rhythm."
    }
   ],
   "debates": [
    {
-    "question": "Is the double triad (walk/stand/sit; ungodly/sinner/scornful) a deliberate climax charting the progress of sin, or merely a feature of the poetic rhythm?",
+    "question": "Is the first verse a descent from walking to standing to sitting?",
     "sides": [
      {
-      "position": "a studied gradation — sin's downward progress from careless counsel to settled scorn",
+      "position": "Yes, a gradation in sin",
       "holders": [
+       "Augustine",
        "Henry",
        "Clarke",
-       "Wesley",
-       "Gill"
+       "Spurgeon"
       ]
      },
      {
-      "position": "the apparent gradation was a necessity of the rhythm, not an epitome of the history of sin",
+      "position": "No, a necessity of the rhythm",
       "holders": [
        "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the blessed man?",
+    "sides": [
+     {
+      "position": "Christ, or one conformed to his body",
+      "holders": [
+       "Augustine",
+       "Hilary"
+      ]
+     },
+     {
+      "position": "The godly believer",
+      "holders": [
+       "Henry",
+       "Spurgeon",
+       "Calvin",
+       "Barnes"
       ]
      }
     ]
@@ -60,23 +87,147 @@
   ],
   "outliers": [
    {
-    "voice": "Augustine of Hippo",
-    "note": "Reads the whole verse Christologically, of Christ the 'Lord Man' contrasted with the man of earth (Adam), taking 'the seat of pestilence' for the pride of rule or for a spreading, cankerous doctrine."
+    "voice": "Charles Ellicott",
+    "note": "Denies that the three verbs mark a descent, and suggests 'seat' may be 'assembly'."
    }
   ],
   "themes": [
-   "the two ways",
-   "O the blessedness of the man",
-   "walk, stand, sit",
-   "ungodly, sinner, scornful",
-   "the progress of sin",
-   "separation from the wicked"
+   "blessedness",
+   "walking, standing, sitting",
+   "the law of the Lord",
+   "meditation day and night"
   ],
+  "range": "1-2",
+  "pericope_label": "Blessed is the man that walketh not in the counsel of the ungodly",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.01
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "C.H. Spurgeon",
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Hilary of Poitiers",
+   "John Calvin",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads the tree as Christ who establishes Churches; Hilary reads the fruit as the changed body and the ungodly as dust to be punished."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads planted as grafted into Christ and the church; Calvin sets the ungodly like proud cedars with no root against the rooted tree."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon, Poole and Henry read the tree as the fruitful believer and the chaff as the worthless ungodly."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke stresses cultivation and the upbringing of a child; Wesley reads the leaf as lasting happiness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch explain the irrigation channels, the palm and the eastern threshing-floor."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'in his season' mean?",
+    "sides": [
+     {
+      "position": "His active goodness in each occasion",
+      "holders": [
+       "Poole (first reading)"
+      ]
+     },
+     {
+      "position": "His certain happiness in due time, here or hereafter",
+      "holders": [
+       "Poole (preferred)",
+       "Spurgeon"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the tree?",
+    "sides": [
+     {
+      "position": "Christ",
+      "holders": [
+       "Augustine",
+       "Hilary"
+      ]
+     },
+     {
+      "position": "The godly believer",
+      "holders": [
+       "Spurgeon",
+       "Gill",
+       "Calvin",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Weighs which tree is meant, rejecting the oleander for want of fruit and preferring the palm."
+   }
+  ],
+  "themes": [
+   "tree planted by water",
+   "fruit in season",
+   "the unwithering leaf",
+   "chaff driven by the wind"
+  ],
+  "range": "3-4",
+  "pericope_label": "He shall be like a tree planted by the rivers of water",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -96,133 +247,84 @@
     "checked_by": "self",
     "expansion": 0.07
    }
-  },
-  "range": "1-2",
-  "pericope_label": "Blessed is the man that walketh not in the counsel of the ungodly"
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "C.H. Spurgeon",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the vau as 'for then shall he be' and the tree as 'planted' — not self-grown but transplanted, broken off the wild olive and grafted into the good, planted in Christ and the church, Israel's removal into Canaan an emblem."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke stresses the cultivated (not wild) tree and unfolds palgey mayim as eastern irrigation, the 'watering with the foot' (Deut. 11:10) — fruit in season, leaf unwithered, deeper-rooting prosperity; Wesley: the leaf that withers not means happiness ever green, not transitory."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders 'So is he,' sets the image in its eastern climate (Ps. 92:12; Jer. 17:7-8), canvasses which tree is meant (rejecting the fruitless oleander for the palm), and reads the obscure last clause 'all that he doeth he maketh to prosper.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon dwells on the security of the planting (kept from the final uprooting, Matt. 15:13) and the never-failing rivers of pardon, grace, promise, and communion, warning that the prospering is not to be judged by sight, for the tried believer may feel, like Jacob, that all is against him."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Canvasses which tree the poet had in mind, rejecting Dean Stanley's oleander for its want of fruit and settling on the palm as best fitting every condition."
-   }
-  ],
-  "themes": [
-   "the tree planted by the waters",
-   "fruit in its season",
-   "the leaf that withers not",
-   "whatsoever he doeth shall prosper",
-   "rootedness in the word"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  },
-  "range": "3-4",
-  "pericope_label": "He shall be like a tree planted by the rivers of water",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
    "John Wesley",
-   "C.H. Spurgeon"
+   "Matthew Poole",
+   "John Gill",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Augustine of Hippo",
+   "Hilary of Poitiers",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes it of both a temporal and the final judgment (Targum, Kimchi): the wicked are arraigned but shall not stand with the righteous nor with any confidence, and are condemned to everlasting punishment."
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine and Hilary read the Septuagint and Vulgate 'rise' and hold that the wicked rise but not to be judged, and exist as dust to be punished."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch ground the 'therefore' in the chaff — inner worthlessness means they cannot stand in the mishpat, the judgment of just recompense; Ellicott marks the contrast with v.1 and reads 'shall not stand' as 'shall not rise / hold up his head,' shrinking away like the man without a wedding garment (Matt. 22:12)."
+    "summary": "Calvin, Gill and Barnes read the judgment as the final day, and the way known as approved."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon hold both a temporal and a final judgment and no acquittal for the ungodly."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the versional 'shall not rise again' and the annihilation opinion built on it, which he dismisses, taking the plain sense that the wicked will be condemned with nothing to plead; Wesley: not to stand is not to endure the trial, in the general judgment of the world."
+    "summary": "Wesley and Clarke read the great and general judgment, Clarke rejecting annihilation."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon presses the second line — earthly congregations are mixed (tares among wheat, one devil in every church), but no unrenewed soul enters the congregation of the righteous above, a sinner being as out of his element there as a fish upon a tree."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch work from the Hebrew verbs and the congregation of the righteous."
    }
   ],
   "debates": [
    {
-    "question": "Does 'shall not stand in the judgment' mean the wicked fail to be acquitted or hold up their head in a judgment they must face, or does the versional 'shall not rise again' bear on the resurrection itself?",
+    "question": "Does 'stand in the judgment' mean the last day only?",
     "sides": [
      {
-      "position": "judicial — they shall not be acquitted or endure the trial that all alike must face",
+      "position": "Both temporal and final judgment",
       "holders": [
-       "Gill",
-       "Ellicott",
-       "Wesley",
-       "Spurgeon"
+       "Poole",
+       "Gill"
       ]
      },
      {
-      "position": "the Septuagint/Vulgate 'shall not rise again' was pressed by some into a denial of the wicked's resurrection (annihilation)",
+      "position": "The great and general judgment",
       "holders": [
-       "some Jews and Christians (as reported and rejected by Clarke)"
+       "Wesley",
+       "Barnes (probably included)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the Septuagint 'shall not rise' mean?",
+    "sides": [
+     {
+      "position": "They rise, but not to be judged, and are punished",
+      "holders": [
+       "Augustine",
+       "Hilary"
+      ]
+     },
+     {
+      "position": "A claim of no resurrection is unfounded",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -230,22 +332,23 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Reports the opinion of some Jews and Christians that the impious are never raised but annihilated, and dismisses it as 'unworthy of refutation.'"
+    "voice": "Hilary of Poitiers",
+    "note": "Distinguishes the ungodly, already judged, from sinners who are to be judged hereafter."
    }
   ],
   "themes": [
-   "shall not stand in the judgment",
+   "the judgment",
    "the congregation of the righteous",
-   "stand or rise",
-   "no place among the good",
-   "the exclusion of the wicked"
+   "the Lord knows the way",
+   "the way that perishes"
   ],
+  "range": "5-6",
+  "pericope_label": "The ungodly shall not stand in the judgment",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -263,10 +366,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.1
    }
-  },
-  "range": "5-6",
-  "pericope_label": "The ungodly shall not stand in the judgment"
+  }
  }
 }

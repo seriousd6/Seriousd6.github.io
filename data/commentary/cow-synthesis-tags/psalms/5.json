@@ -1,66 +1,74 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Gill",
+   "C.H. Spurgeon",
    "Keil and Delitzsch",
-   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
+   "Matthew Henry",
    "John Wesley",
-   "Charles Spurgeon"
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch deny the title is a motto of the contents — it bears on the music, and nechiloth, if from nachal, may mean 'swarms' of bees, a melody; Ellicott glosses 'meditation' as a word cognate with 'meditate' in Ps. 1:2, a whispered muttering."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke derives nechiloth from a root 'to bore through' (wind-instruments) but records the LXX 'her who obtains the inheritance' (from nachal); Wesley reads 'meditation' as prayer with deep thoughts and fervent affections."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry calls Nehiloth 'a word nowhere else used,' conjecturing wind-instruments; Spurgeon distinguishes two sorts of prayer — words and unuttered longings — 'words are not the essence but the garments of prayer.'"
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the Septuagint title as the Church called to her inheritance, who is also God's inheritance."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reads 'give ear to my words' of vocal prayer (the boldness/parrhesia of the saints), set against the silent meditation of the heart; Calvin declines to solve the title's riddle and hears in the 'meditation' dove-like mournings and sighing."
+    "summary": "Calvin and Gill read the psalm as David's prayer against the malice of enemies, with the title as an instrument."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine hears the whole psalm as the voice of the Church, called to her inheritance that she may herself become the inheritance of the Lord."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon, Henry and Poole read the title as wind instruments, and meditation as deep, fervent prayer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley note the Septuagint inheritance and a prayer of deep affection."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB, Ellicott, Scofield and Keil and Delitzsch discuss the title, the numbering and the murmured prayer."
    }
   ],
   "debates": [
    {
-    "question": "What does the title 'Nehiloth' signify?",
+    "question": "What does 'Nehiloth' mean?",
     "sides": [
      {
-      "position": "wind-instruments (flutes, from a root 'to be hollow, to bore through')",
+      "position": "Wind instruments, as the pipe or flute",
       "holders": [
-       "Henry",
-       "Clarke"
+       "Spurgeon",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "JFB"
       ]
      },
      {
-      "position": "a musical tune or melody, perhaps 'swarms' of bees (a hummed air)",
-      "holders": [
-       "Keil and Delitzsch",
-       "Calvin"
-      ]
-     },
-     {
-      "position": "'inheritances' (from nachal, to inherit) — read of the Church that inherits through Christ",
+      "position": "Inheritance, as in the Septuagint",
       "holders": [
        "Augustine",
-       "Clarke"
+       "Scofield",
+       "Clarke (reporting)"
+      ]
+     },
+     {
+      "position": "Swarms or a melody like bees",
+      "holders": [
+       "Keil and Delitzsch (reporting)",
+       "Gill (reporting)"
       ]
      }
     ]
@@ -69,20 +77,237 @@
   "outliers": [
    {
     "voice": "Augustine of Hippo",
-    "note": "Reads the whole psalm allegorically as the voice of the Church called to her inheritance, that she may herself become the inheritance of the Lord."
+    "note": "Reads the psalm as the voice of the Church called to her inheritance."
    }
   ],
   "themes": [
    "the title Nehiloth",
-   "morning prayer",
+   "Hebrew verse numbering",
    "give ear to my words",
-   "meditation as whispered prayer",
-   "words and unspoken longings"
+   "consider my meditation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "C.H. Spurgeon",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the cry as the spiritual voice of the heart, and the address as one God in Father, Son and Holy Ghost."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads King as civil, natural and spiritual; Barnes and Poole a king answers his subjects."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry make 'my King and my God' the greatest plea in prayer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke traces seven steps in David's mind from sleep to importunate cry."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB read the cry as rising to a vox clamoris and the king as representative of the Invisible King."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'my King' add to the plea?",
+    "sides": [
+     {
+      "position": "God owes the appeals of his own people, as their King",
+      "holders": [
+       "Spurgeon",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "David is only the representative of the Invisible King",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Traces David's thought from rest to cry in seven steps."
+   }
+  ],
+  "themes": [
+   "the voice of my cry",
+   "my King and my God",
+   "the chamber of the heart",
+   "covenant relation"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.32
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "C.H. Spurgeon",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the optative of haste, Gill morning as confidence or resolve, Barnes a habit with special reason in danger."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read prayer as a resolution made at morning, the archer who looks up for the answer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read every morning and the archer's aim."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read set in order as the priest laying the offering, and the watch-tower look."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'in the morning' mean?",
+    "sides": [
+     {
+      "position": "Early and seasonably, as soon as he is heard",
+      "holders": [
+       "Gill",
+       "Poole (first)"
+      ]
+     },
+     {
+      "position": "Every morning, a habit of prayer",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Barnes",
+       "Clarke",
+       "Spurgeon",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'direct' mean aim or set in order?",
+    "sides": [
+     {
+      "position": "Aim, as an archer",
+      "holders": [
+       "Spurgeon",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Set in order, as an offering",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads 'direct' as a priest's laying out of the offering, suggesting the author may himself have been a priest."
+   }
+  ],
+  "themes": [
+   "my voice shalt thou hear in the morning",
+   "I will direct my prayer",
+   "I will look up",
+   "the archer",
+   "the morning offering"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -105,133 +330,86 @@
    }
   }
  },
- "2": {
+ "4": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry makes 'my King and my God' the most commanding principle and prevailing plea of prayer — kings must yet be beggars at God's throne; Spurgeon calls the little pronouns 'the pith and marrow of the plea,' ours by covenant, promise, oath, and blood."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill hears in 'the voice of my cry' a loud outcry of a soul in distress, and the first argument — David's own interest in and relation to the Lord."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch note the grammar — the adjective for 'having pleasure' takes the accusative, the verb 'to sojourn' governs its object directly — so that evil, as a person, cannot lodge with a holy God."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke traces the waking soul's process to importunate prayer, and preserves Jarchi's turn: when able, 'give ear to my words'; when fear seizes the heart, 'consider my meditation.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the voice of my cry",
-   "my King and my God",
-   "the plea of covenant relation",
-   "the resolve to pray"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.46
-   }
-  }
- },
- "3": {
-  "voices": [
+   "John Calvin",
+   "C.H. Spurgeon",
    "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley",
-   "Charles Spurgeon"
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads a morning hymn answering the evening hymn, and the archer's image in 'direct my prayer' — aim, shoot, and look up; Wesley: 'every morning; as soon as I wake … the first thing I do is pray to thee.'"
-   },
-   {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott renders 'direct' as 'prepare' — the priest laying the sacrifice in order (hinting the author was a priest, 'offering' the word to supply) — and 'look up' from the root of Mizpeh, a watch-tower, as the seer looks up in Hab. 2:1."
+    "summary": "Augustine reads the verses as the night of sin which must pass before God can be seen in the morning."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes 'in the morning' as confidence of a seasonable hearing and a resolve to seek God first of all, giving him the first of the day."
+    "prevalence": "several",
+    "summary": "Calvin and Gill ground the prayer in God's holiness; Calvin adds that God is not the author of sin."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon reads not a prayer but a resolution: David will not be dumb; morning is the fittest hour ('an hour in the morning is worth two in the evening'), prayer 'the key of the day and the lock of the night.'"
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole argue from God's hatred of sin that he will deliver David from it."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read God as having no fellowship with evil men."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch read the verb as lodging or being a guest in the divine presence."
    }
   ],
   "debates": [
    {
-    "question": "What is the figure behind 'I will direct my prayer'?",
+    "question": "Is 'evil' a person or wickedness itself?",
     "sides": [
      {
-      "position": "an archer aiming his arrow at the mark and then looking up to see it strike",
+      "position": "The evil man",
       "holders": [
+       "Gill",
        "Clarke",
-       "Spurgeon"
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "a priest arranging and preparing the pieces of the morning sacrifice on the altar",
+      "position": "Wickedness itself",
       "holders": [
-       "Ellicott",
-       "Spurgeon"
+       "Calvin"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Distinguishes God's decree and permission of sin from his lack of pleasure in it."
+   }
+  ],
   "themes": [
-   "morning prayer",
-   "directing prayer like an arrow",
-   "prayer as a laid-out sacrifice",
-   "looking up for the answer"
+   "God has no pleasure in wickedness",
+   "evil shall not dwell with thee",
+   "argument from God's holiness",
+   "the judge of the world"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -249,490 +427,110 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Charles Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry sets the verse under 'a sin-hating God' — a warning that if we regard iniquity he will not hear (Ps. 66:18), and an encouragement against wicked enemies; Spurgeon turns it into the plea, praying against 'the very things which thou thyself abhorrest.'"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke renders 'the evil man shall not even sojourn with thee'; Wesley: God does not approve of or delight in the wicked or their prayers, nor have any fellowship with them."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders 'the wicked man is not thy guest,' pointing to God's dwelling with the contrite (Isa. 57:15) and the acceptable worshipper of Ps. 15."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: sin is the abominable thing God's righteous soul hates, yet his hatred of the sin is not inconsistent with his delight in the persons of his elect in Christ."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "God takes no pleasure in wickedness",
-   "evil cannot dwell with God",
-   "the plea from God's holiness",
-   "no fellowship for the wicked"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.66
+    "expansion": 0.28
    }
   }
  },
  "5": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes 'the foolish' morally — the proud self-praisers, boasters elated with their own excellency (Syriac 'the proud,' Chaldee 'mockers'); 'shall not stand' denotes God's abhorrence and denial of favour."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: the wicked man is a fool and madman fighting the Almighty; on 'thou hatest all workers of iniquity' he marvels at their portion, 'the hatred of God Almighty.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders 'foolish' literally as 'shiners' — displayers of self, boasters — and glosses 'shall not stand' by men standing before kings (Prov. 22:29) and angels in the heavenly court (Job 1:6)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: sin is folly and sinners the greatest fools, not of God's making but of their own; wicked people hate God, and justly are hated of him to their ruin."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the foolish shall not stand",
-   "folly as self-praise and pride",
-   "God hates all workers of iniquity",
-   "no standing before a holy God"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.79
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes 'leasing' as a lie, doctrinal or common; God destroys liars by disease (Gehazi), sudden death (Ananias and Sapphira), or everlasting destruction, for all liars have their part in the lake of fire."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke traces 'leasing' to the Anglo-Saxon for falsity, and reads 'the bloody man' as 'the man of bloods,' for a murderer's spirit rarely ends with one bloodshedding."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes 'bloody' is literally 'of bloods and deceit,' as the ancient versions render, joining violence and treachery in the one man."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks two sorts of sinner — the false, hateful to the God of truth, and the cruel, hateful to the God of mercy — liars and murderers resembling the devil, the very characters of David's enemies."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "them that speak leasing",
-   "the man of bloods",
-   "the God of truth and the God of mercy",
-   "liars and murderers as the devil's children"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.74
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Matthew Henry",
-   "John Gill",
    "Keil and Delitzsch",
+   "C.H. Spurgeon",
    "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Charles Spurgeon"
+   "Augustine of Hippo",
+   "John Calvin"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads God's hatred in the light of the sinner's hatred of the truth, which cannot abide it."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the hatred as God's continued aversion and just punishment; Gill distinguishes sin in believers from those who make it their business."
+   },
+   {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry: God's holiness invites rather than terrifies the upright, who worships publicly ('the closet prepares us for, not excuses us from, public ordinances') and reverently 'in thy fear' (Heb. 12:28); Spurgeon turns the eyes spiritually to the heavenly temple — 'we open our hearts towards heaven.'"
+    "summary": "Spurgeon and Poole read the foolish as madmen, and the hatred as thorough and settled."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: it is 'in the multitude of thy mercy,' not merit, that David approaches, prostrate in self-abasement, taking 'temple' of the holy of holies or the heavenly temple in Christ; Wesley glosses holy boldness, trust only in mercy, holy dread."
+    "prevalence": "single",
+    "summary": "Clarke reads the fool and madman and the workers of iniquity by degrees, hated even by the God of infinite love."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott insists 'house … temple' be taken literally, not spiritually (against Hupfeld), the titles not framed with historical exactness; Keil and Delitzsch: David has access 'by the greatness and fulness of divine favour' to the tabernacle on Zion where the ark stood."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fixes the 'house' as the tabernacle of Moses (the temple not yet built), which David, in a kind of exile, was confident to enter again."
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch weigh 'foolish' as insolent boasters or shiners."
    }
   ],
   "debates": [
    {
-    "question": "How can David worship 'toward thy holy temple' when only the tabernacle yet stood?",
+    "question": "Who are 'the foolish'?",
     "sides": [
      {
-      "position": "take 'house … temple' literally of the sanctuary; the psalm-titles were not framed with historical exactness",
+      "position": "The madmen, those who fight God",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "'temple' means the holy of holies within the tabernacle, or the heavenly temple where God is met in Christ",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "David turned his eyes spiritually to the temple of God's holiness in heaven",
-      "holders": [
-       "Spurgeon"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "I will come into thy house",
-   "worship in reverence and mercy",
-   "the tabernacle and the temple",
-   "looking toward the holy temple"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs 'thy righteousness' as God's imputed righteousness, or his righteous statutes, or his leading 'for his righteousness' sake' — for the way of man is not in himself."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott fixes 'enemies' as 'those watching for' or lying in wait (Aquila and Jerome, 'those lying in ambush'); to walk in God's way is to walk in safety."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: the watchers' malice made David more cautious, that they 'find no occasion against him' (answered in 1 Sam. 18:14); Spurgeon: led as a child by its father or a blind man by his friend, learning to give up our own way."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: we need God not only to bring us to his house but 'to keep our feet while we are there,' and to make his way straight before us; Wesley glosses 'the way' as the way God would have him walk, 'plain' to discern and follow."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "lead me in thy righteousness",
-   "because of the watching enemies",
-   "make thy way straight",
-   "God's way is safety"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.53
-   }
-  }
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry",
-   "Charles Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads 'wickedness' as 'an abyss' (root 'to fall'), an introverted parallelism with 'mouth' answering 'tongue,' and 'flatter' as 'make smooth the tongue' (Ps. 12:2, cf. Milton's dissembling fiend)."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the throat 'gaping for the dead,' effluvia destructive to the living, a picture of the whole human race; Wesley: the throat 'wide opened, ready to devour,' a metaphor from wild beasts gaping for prey."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: the throat 'an open sepulchre, cruel as the grave' that never says 'enough' (Prov. 30:15-16), quoted in Rom. 3:13 for the corruption of mankind; Spurgeon presses Paul's use of it for 'all men by nature,' with the comfort of a resurrection of characters."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: no steadfastness, nothing sure or firm in their mouth; true of Christ's enemies and of false teachers who handle the word deceitfully — 'an assembly of treacherous men.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "no faithfulness in their mouth",
-   "the throat an open sepulchre",
-   "make smooth the tongue",
-   "quoted by Paul in Romans 3:13"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.55
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Charles Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders 'destroy' literally 'make or count guilty,' 'transgressions' as 'revolts,' and notes the LXX/Vulgate 'let their plots fail'; Keil and Delitzsch dwell on the verb uniting guilt, the feeling of guilt, and expiation, and on God called Elohim here 'as being God the Judge.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: cast them out of the heritage and land of the living, fallen 'by their own counsels' (Ps. 7:15), his prayer 'from a spirit of prophecy, not of revenge,' resting on 'they have rebelled against thee'; Spurgeon: 'against thee, not against me,' the psalmist speaking as a judge ex officio, God's mouth."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads 'destroy thou them' as a prayer, weighing 'make them guilty' — that they appear guilty to themselves or be condemned — and destroyed soul and body."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke would translate the imprecatory verbs in the future tense as prophetic: 'Thou wilt destroy them; thou wilt cast them out.'"
-   }
-  ],
-  "debates": [
-   {
-    "question": "Are the words 'destroy thou them' an imprecation (petition) or a prophecy (declaration)?",
-    "sides": [
-     {
-      "position": "a petition asking God to make the enemies guilty and destroy them",
-      "holders": [
-       "Gill",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "a prophecy to be read in the future tense — 'Thou wilt destroy them'",
-      "holders": [
+       "Poole",
        "Clarke",
        "Spurgeon"
       ]
      },
      {
-      "position": "both a prayer and a spirit of prophecy, grounded on their rebellion against God",
+      "position": "The proud boasters or self-displayers",
       "holders": [
-       "Matthew Henry"
+       "Gill",
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is God's hatred of workers of iniquity?",
+    "sides": [
+     {
+      "position": "A continued aversion, and punishment",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Not sin in believers, but wickedness as a business",
+      "holders": [
+       "Gill",
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads God's hatred through the sinner's hatred of the truth."
+   }
+  ],
   "themes": [
-   "destroy thou them, O God",
-   "make them guilty",
-   "fall by their own counsels",
-   "imprecation or prophecy"
+   "the foolish",
+   "shall not stand in thy sight",
+   "thou hatest all workers of iniquity",
+   "the holy love of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -751,53 +549,709 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.93
+    "expansion": 0.46
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "C.H. Spurgeon",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Augustine of Hippo",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the sins as the night that must pass, and a lie as speech of what is not."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read liars and the bloody as destroyed by temporal or eternal destruction; Calvin sees God the avenger at last."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the liars and bloody men as those who dig their own graves and calumniate David."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke explains 'man of bloods' and the old word leasing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch read the Hebrew phrases and the sevenfold description."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whom does verse 6 describe?",
+    "sides": [
+     {
+      "position": "David's enemies, as liars and murderers in the rebellion",
+      "holders": [
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "All liars and bloody men, in religion and in common life",
+      "holders": [
+       "Gill",
+       "Spurgeon",
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Defines a lie as speech that relates to what is not."
+   }
+  ],
+  "themes": [
+   "thou shalt destroy them that speak leasing",
+   "the bloody and deceitful man",
+   "the Lord abhors",
+   "the judge of the world"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.46
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Augustine of Hippo"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the house as the building of the blessed, the stone set in the cornerstone Christ, and the worship as progress, not perfection."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the verse as David's promise of thanks and his trust in mercy, not merit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry set the worshipper's approach in the multitude of mercy, and Henry urges public as well as private worship."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the verse as holy boldness and reverence, and Clarke urges constant attendance on the means of grace."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB, Ellicott, Poole and Keil and Delitzsch discuss the tabernacle and the posture toward the holy place."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the house and temple?",
+    "sides": [
+     {
+      "position": "The tabernacle, with the holy place faced in worship",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "JFB",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The building of the blessed, with Christ the cornerstone",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the house as the city of God built of the blessed, and the worship as progress."
+   }
+  ],
+  "themes": [
+   "the multitude of thy mercy",
+   "I will come into thy house",
+   "in thy fear",
+   "public worship",
+   "toward thy holy temple"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Augustine of Hippo"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads God's righteousness as unlike human retaliation and the prayer as that of one in progress, not perfection."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads God's righteousness as his faithfulness and mercy; Gill reads it first as the imputed righteousness of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry read the prayer as the believer's guidance and watchfulness before his enemies."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the prayer as a need of God's keeping not only on the way to the house but in it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Poole, Barnes, JFB and Ellicott read the enemies as watchers, and the prayer as for a plain way."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is 'thy righteousness'?",
+    "sides": [
+     {
+      "position": "God's faithfulness and mercy in defending his people",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The righteousness of God imputed through faith",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "God's righteous laws",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Contrasts God's justice with the human idea of returning evil for evil."
+   }
+  ],
+  "themes": [
+   "lead me in thy righteousness",
+   "because of mine enemies",
+   "make thy way straight",
+   "guidance"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.25
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Gill",
+   "C.H. Spurgeon",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley",
+   "Augustine of Hippo"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the open sepulchre as gluttony and as flatterers who devour those they lead into sin."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the verse as David's complaint against treacherous enemies, Gill extending it to Christ's enemies and false teachers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon reads the description as true of all men by nature, as Paul copied it."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads it as a picture of the whole human race corrupt until grace changes the heart."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Poole, JFB, Ellicott and Wesley read the figures of the throat, tongue and sepulchre."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whom does verse 9 describe?",
+    "sides": [
+     {
+      "position": "David's enemies, such as Saul or Absalom's party",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "All men by nature, as Paul applies it",
+      "holders": [
+       "Spurgeon",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the open sepulchre as gluttony."
+   }
+  ],
+  "themes": [
+   "no faithfulness in their mouth",
+   "an open sepulchre",
+   "they flatter with their tongue",
+   "Paul's use of the psalm"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Augustine of Hippo",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the verse as prophecy, not a curse: God's foreseen judgment on those who choose their sins."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the clauses as cause and effect and as predictions of the portion of the wicked."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry read the verse as a judge's sentence and as prophecy, not private revenge."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke translates these imprecations in the future tense, as prophecy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Poole, JFB, Ellicott and Keil and Delitzsch weigh 'make guilty' or 'condemn' and read the prayer as zeal for God's government."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How does the verse speak?",
+    "sides": [
+     {
+      "position": "Prophecy of what will happen, not a wish",
+      "holders": [
+       "Augustine",
+       "Clarke",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A judge's sentence in God's cause, without private revenge",
+      "holders": [
+       "Spurgeon",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Offers a second reading of the falling as a wish for their good, then sets it aside because of the driving out."
+   }
+  ],
+  "themes": [
+   "destroy thou them",
+   "imprecation as prophecy",
+   "they have rebelled against thee",
+   "not private revenge",
+   "fall by their own counsels"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "11": {
   "voices": [
+   "C.H. Spurgeon",
+   "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Matthew Henry",
-   "Charles Spurgeon"
+   "Keil and Delitzsch",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry unfolds the fulness of the joy — 'joyful in thee … not in any creature,' defended as by the pillar of cloud and fire — and draws a rule of intercession, to pray for all who trust God and love his name; Spurgeon: joy is the believer's privilege, weeping now but rejoicing eternally, God the well-spring of bliss."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the joy as the just becoming God's temple and inheritance, with God dwelling in them."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the glad ones trust not in themselves but in the name, righteousness, and strength of the Lord, rejoicing in his salvation and the hope of eternal glory."
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the joy as the common fruit of deliverance and as the everlasting joy of those who trust the Lord."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the verse as the believer's joy founded in God, with David praying for all good men."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke again reads the words declaratively and prophetically: 'all those who put their trust in thee shall rejoice, shall ever shout for joy.'"
+    "summary": "Clarke reads the expressions as declarative prophecy: all who trust in God shall rejoice."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes 'rejoice' from a root whose primary sense is 'bright,' echoing 'the light of the righteous rejoiceth' (Prov. 13:9)."
+    "prevalence": "several",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch read the verbs as wish or consequence."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Is the verse a wish or a promise?",
+    "sides": [
+     {
+      "position": "A prayer that they may rejoice",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A prophecy that they shall rejoice",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch",
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the joy as God dwelling in the just as his inheritance."
+   }
+  ],
   "themes": [
-   "let those that trust rejoice",
-   "joy that terminates in God",
-   "because thou defendest them",
-   "praying for all who love God's name"
+   "let all that put their trust in thee rejoice",
+   "joy of the believer",
+   "thou defendest them",
+   "love thy name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "C.H. Spurgeon",
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Augustine of Hippo"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the blessing as being inhabited by God, given after a calling that is of grace and not of merit."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the blessing as God's fatherly love, and Gill as the imputed righteousness of God and free favour in Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the promise as covenant blessing, and the shield as full defence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the favour as God's love, which is the believer's defence."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB and Ellicott read the shield and the favour as acceptance and protection."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the blessing of the righteous?",
+    "sides": [
+     {
+      "position": "God's fatherly love and prosperity",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The imputed righteousness of God and every spiritual blessing",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Being inhabited by God, after a calling of grace",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Ties the blessing to a calling that goes before, not of merit."
+   }
+  ],
+  "themes": [
+   "thou, Lord, wilt bless the righteous",
+   "favour as a shield",
+   "the love of God",
+   "calling and grace"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -816,70 +1270,6 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.31
-   }
-  }
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Charles Spurgeon"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: the righteous trust God and love his name; a shield guards one side, but God's favour is a defence on every side, like the hedge about Job (Job 1:10); Spurgeon hears in the encircling shield both glory and guard, the people 'heirs of blessedness,' crowned as with a royal helmet (Ainsworth)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill unfolds the blessing — imputed righteousness, forgiveness, all spiritual blessings, grace here and glory hereafter — whence the righteous have just reason to rejoice."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott names the shield tsinnah, the long large shield fit for a giant (1 Sam. 17:7) that covers the whole body, recalling Luther's 'under the shield of heaven.'"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads 'with favour' as 'like a shield, thy favour will crown him,' God's love their defence in all times, bidding us 'keep yourselves in the love of God' (Jude 21) — the morning's devotion 'a model by which every Christian may frame his own.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "thou wilt bless the righteous",
-   "compassed with favour as a shield",
-   "the giant's shield tsinnah",
-   "a defence on every side"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.26
    }
   }
  }

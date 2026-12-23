@@ -252,6 +252,9 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
   (Catechism 1601; Confession of Dositheus 15); Lutheran, Reformed and Anglican teaching holds it a holy estate
   ordained by God but not a sacrament of the Gospel (Thirty-Nine Articles 25; Westminster Confession 27.4).
   Elsewhere, point to Genesis 1:26.
+- *Providence and sin* (seat: Genesis 45:5; N - theology, 2026-12-22). Firm: God governs all things and is never
+  the author of sin (Catechism 311-312; Westminster Confession 5.4; Confession of Dositheus 4; Augsburg Confession 19).
+  Elsewhere, point to Genesis 45:5.
 
 ## 3. Reviewing a batch (N - theology)
 
