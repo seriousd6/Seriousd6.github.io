@@ -53,6 +53,9 @@ LEAK = re.compile(r'\b(per the brief|your brief|in the brief|as an ai|language m
 
 SLUR = re.compile(r'\b(popish|papists?|romish|romanists?|heretics? of rome)\b', re.I)
 problems = []
+warnings = []
+# A whole-people sentence (N - theology, 2026-12-23): read each hit; John's own narrative use of 'the Jews' is fine.
+PEOPLE = re.compile(r'\bthe Jews (had|were|held|counted|rejected|killed)\b')
 
 
 def strings(x, path=''):
@@ -76,6 +79,8 @@ def check_text(name, data):
         m = LEAK.search(text)
         if m:
             problems.append(f'{name}: {where}: leaked wording "{m.group(0)}"')
+        for m in PEOPLE.finditer(text):
+            warnings.append(f'{name}: {where}: "{text[max(0, m.start() - 40):m.end() + 40].strip()}": a whole people? name the persons or group')
         m = SLUR.search(text)
         if m:
             problems.append(f'{name}: {where}: "{m.group(0)}": name the tradition plainly ("the Catholic theologians of his day")')
@@ -144,6 +149,8 @@ def main():
         words += w
         print(f'  {book} {ch}: {w} words, {n} quotations')
     bad = len(vc.fails) - before + len(problems)
+    for w in warnings:
+        print('WARN ', w)
     for p in problems:
         print('FAIL', p)
     print(f'{book}: {len(chs)} chapter(s), {words} words; ' + (f'{bad} problem(s)' if bad else 'ok'))
