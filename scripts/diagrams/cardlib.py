@@ -104,8 +104,10 @@ def cards(id, title, caption, groups, **kw):
 # A file sets DIAGRAM (usually cards(...), or any kind the renderer draws), BLURB (one line for the browse page),
 # ORDER (a number: where it sits in its period) and, if it is not a "Teaching pictures" one, PERIOD (another browse period).
 DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "teaching")
-PERIOD = "Passages drawn"          # the default; PLACE puts most drawings in the browse period that fits them
+PERIOD = "Chiasms and passages drawn"   # the default; PLACE puts most drawings in the browse period that fits them
 PLACE = {
+    "Judges and kings": ["elijah-and-elisha", "jonah-in-four-scenes"],
+    "Key words": ["names-of-god"],
     "Jesus' life": ["i-am-sayings", "signs-in-john", "parables-of-jesus", "kingdom-parables-matthew-13", "miracles-of-jesus", "names-of-jesus",
                     "beatitudes", "sermon-on-the-mount", "lords-prayer", "three-temptations", "vine-and-branches", "sayings-from-the-cross"],
     "The gospel": ["salvation-pictures", "law-and-gospel", "romans-road", "two-ways", "two-adams"],
@@ -117,7 +119,6 @@ PLACE = {
                                 "faith-works-and-james", "catechism-shapes", "dispensational-and-covenant", "prophet-priest-and-king", "pictures-of-the-spirit", "pictures-of-the-church"],
     "The Christian life": ["topical-prayer", "body-of-christ", "means-of-growth", "prayers-in-the-bible", "great-commission", "one-another"],
 }
-NEW_PERIODS = ["The gospel", "Passages drawn", "The Christian life"]   # added to the browse page's "Across Scripture" section
 _PLACE = {i: per for per, ids in PLACE.items() for i in ids}
 
 def load(name, folder=None):

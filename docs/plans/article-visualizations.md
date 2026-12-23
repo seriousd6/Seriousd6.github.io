@@ -94,6 +94,29 @@ councils with which churches receive each. The full list is in inventory.md, sec
 - **Order:** the tree renderer first (it makes about 12 diagrams cheap), then lanes, then plans,
   then the one-off concept drawings.
 
+## The Diagrams page (2026-12-23)
+
+David: "we need a better organization scheme for the diagrams." By then the catalog held 281 drawings, 132 of them each
+book's shape and poster, all under "Across Scripture" beside the hand-made ones, with five type filters that said little
+("Plans and pictures" held 145 unlike things). The page now has three doors:
+
+- **By book** (`?cat=diagrams&dv=books`): 66 tiles in Bible order, each opening `/biblepedia/books/<book>/`, the book on one
+  page, which draws its shape and poster and lists every other drawing that reads the book ("More drawings").
+- **By subject** (the default): the hand-made drawings in three sections. *The Bible story*, in order: Beginnings;
+  Patriarchs and the Exodus; Tabernacle and worship; Judges and kings; Exile and return; Between the Testaments; Jesus'
+  life; the world of the New Testament; the apostles and the church. *Teaching*: the gospel; doctrine and the church; the
+  Christian life; reasons for faith; prophecy and last things. *Words and passages*: key words; chiasms and passages
+  drawn; the Bible as a whole. Each "Across Scripture" drawing was moved where a reader would look for it: Jerusalem
+  growing, Elijah and Elisha, and Jonah to Judges and kings; the church's family tree, the seven councils and the
+  Reformation era to the apostles and the church (church history, not doctrine); the names of God to key words.
+- **Explorers** (`dv=explore`): the cross-reference explorer, the people network, and Maps and timeline (`/history/`).
+
+Six chips filter by type: family trees, timelines, maps and buildings, comparisons and tables, teaching pictures, book
+shapes and posters. The kind ("Reigns in lanes", "Views side by side") stays as free text under each title and is not a
+filter. The search, `dq`, `df`, `db` and `d` addresses work as before, so old links, Back and the viewer's previous and
+next keep working. Where it is set: `PERIODS`, `FAMILY` and `FAMILY_BY_ID` in `scripts/build-biblepedia-diagrams.py`,
+`PLACE` in `scripts/diagrams/cardlib.py`, the page in `assets/js/biblepedia.js` (`_dgList`).
+
 ## For David
 
 1. Pick which to build first. Suggested: the kings and prophets lanes, the patriarchs tree and the

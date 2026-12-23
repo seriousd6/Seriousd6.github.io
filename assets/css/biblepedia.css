@@ -2315,6 +2315,31 @@ a.bp-dg-letter-g:hover .bp-dg-letter, a.bp-dg-letter-g:focus .bp-dg-letter { tex
 .bp-dgx-meta .bp-dgx-icon svg { width: 1.1rem; height: 1.1rem; }
 .bp-dgx-mount .bp-diagram { margin: 0; }
 .bp-dgx-in { margin: .8rem 0 0; font-size: .9rem; }
+/* the three doors: By book, By subject, Explorers */
+.bp-browse-sub + .bp-dgx-search { display: block; width: 100%; max-width: 40rem; box-sizing: border-box; margin: .5rem 0 .2rem; }
+.bp-dgx-doors { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 .5rem; border-bottom: 1px solid var(--color-border, #e0e0e0); }
+.bp-dgx-door { padding: .45rem .9rem; margin-bottom: -1px; font-weight: 700; text-decoration: none; color: var(--color-text, #1a1a1a);
+  border: 1px solid transparent; border-bottom: 0; border-radius: var(--radius-card, 8px) var(--radius-card, 8px) 0 0; }
+.bp-dgx-door span { font-weight: 400; font-size: .8rem; color: var(--color-text-muted, var(--color-muted, #666)); }
+.bp-dgx-door:hover, .bp-dgx-door:focus-visible { color: var(--color-primary, #55682f); }
+.bp-dgx-door[aria-current="page"] { color: var(--color-primary, #55682f); background: var(--color-surface, #fff);
+  border-color: var(--color-border, #e0e0e0); }
+.bp-dgx-lead { margin: .6rem 0; font-size: .92rem; }
+.bp-dgx-books { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(30%, 8.6rem), 1fr)); gap: .45rem; margin: .4rem 0 0; padding: 0; list-style: none; }
+.bp-dgx-bookdoor { display: flex; flex-direction: column; gap: .2rem; height: 100%; box-sizing: border-box; padding: .45rem; text-decoration: none;
+  border: 1px solid var(--color-border, #e0e0e0); border-radius: var(--radius-card, 8px); background: var(--color-surface, #fff); }
+.bp-dgx-bookdoor:hover, .bp-dgx-bookdoor:focus-visible { border-color: var(--color-primary, #55682f); }
+.bp-dgx-bookdoor .bp-dgx-thumb { width: 100%; }
+.bp-dgx-bookn { font-size: .78rem; color: var(--color-text-muted, var(--color-muted, #666)); }
+@media (max-width: 40rem) {
+  .bp-dgx-doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: .2rem; }
+  .bp-dgx-door { padding: .4rem .3rem; text-align: center; font-size: .92rem; }
+  .bp-dgx-door span { display: block; }
+  .bp-dgx-bookdoor { padding: .3rem; }
+  .bp-dgx-bookdoor .bp-dgx-title { font-size: .88rem; }
+}
+.bp-dgx-tools .bp-dgx-thumb { width: 8rem; }
+.bp-dgx-tools .bp-dgx-blurb { display: block; -webkit-line-clamp: unset; overflow: visible; }
 
 /* tree tone: Saul's house beside David's */
 .bp-dg-node.is-tone-saul rect { stroke: var(--dg-mixed); stroke-width: 2.2; }

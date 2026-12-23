@@ -115,12 +115,18 @@ export function bookInfographics() {
     const pl = countPlaces(b, coords, bpIndex).slice(0, 14);
     const map = pl.length ? drawMap(base, pl, c) : null;
 
+    // Every other drawing in the Diagrams catalog that reads this book, in the browse page's order (its shape and poster are drawn above).
+    const door = (dgIndex.books || []).find((x) => x.id === b.id);
+    const more = door ? dgIndex.catalog.filter((x) => x.section !== dgIndex.bookSection && (x.books || []).includes(door.name))
+      .map((x) => ({ id: x.id, title: x.title, kind: x.kind, thumb: !!x.thumb, href: `/biblepedia/?cat=diagrams&db=${encodeURIComponent(door.name)}&d=${encodeURIComponent(x.id)}` })) : [];
+
     const st = studies[b.id] || {};
     const guides = [].concat(st.group_guide || []).filter((x) => x && x.exists);
     return {
       book: b, intro, ctx: c, keys, quoted, counts, pick, topBooks, total: ech.length, places: pl, map,
       differ: differ[b.id] || null,
       zoomId: zoom.id, posterId: poster.id, stats: poster.stats || [],
+      more, drawingsHref: door ? `/biblepedia/?cat=diagrams&db=${encodeURIComponent(door.name)}` : null,
       article: article ? { id: articleId, title: article.term || article.title || b.name } : null,
       guides, treatment: st.commentary && st.commentary.exists ? st.commentary : null,
       diagrams: (dgIndex.articles[articleId] || []).concat(dgIndex.members[articleId] || []).filter((id) => id !== zoom.id && id !== poster.id),

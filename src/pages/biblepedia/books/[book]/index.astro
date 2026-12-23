@@ -3,7 +3,7 @@
 //
 // INTENT: a reader opens one book and sees, in order, who wrote it and why, the key passages, its shape, its place in
 //   the whole Bible, how the rest of Scripture uses it, its places and its time, where readers differ, and where to
-//   go deeper. Static, so it prints and opens offline; only the two diagrams (the zoom and the poster) draw in the
+//   go deeper, with every other drawing of the book from the Diagrams page (#drawings). Static, so it prints and opens offline; only the two diagrams (the zoom and the poster) draw in the
 //   browser, into .bp-diagrams[data-diagram] (assets/js/entries/generic.js).
 // CHANGE? The cards' data: src/lib/book-infographic.mjs (it names each card's source). The look:
 //   assets/css/book-infographic.css. Where readers differ: data/books/differ.json (N - theology reads it).
@@ -57,7 +57,7 @@ const verses = p.stats[1], minutes = p.stats[2];
       </p>
       <nav class="bk-ig-nav" aria-label="On this page">
         <a href="#setting">Setting</a><a href="#key">Key passages</a><a href="#shape">Shape</a><a href="#whole">In the whole Bible</a>
-        <a href="#uses">Across Scripture</a><a href="#places">Places and time</a>{p.differ && <a href="#differ">Where readers differ</a>}<a href="#deeper">Go deeper</a>
+        <a href="#uses">Across Scripture</a><a href="#places">Places and time</a>{p.differ && <a href="#differ">Where readers differ</a>}{p.more.length > 0 && <a href="#drawings">More drawings</a>}<a href="#deeper">Go deeper</a>
       </nav>
     </header>
 
@@ -175,6 +175,21 @@ const verses = p.stats[1], minutes = p.stats[2];
             </div>
           ))}
         </div>
+      </section>
+    )}
+
+    {p.more.length > 0 && (
+      <section id="drawings" class="bk-ig-part">
+        <h2>More drawings of {b.name}</h2>
+        <p class="bk-ig-lead">{p.more.length === 1 ? 'One more drawing reads' : `${p.more.length} more drawings read`} {b.name}: family trees, plans, timelines and teaching pictures from the <a href={p.drawingsHref}>Diagrams</a> page. Each opens with previous and next through this list.</p>
+        <ul class="bk-ig-drawings">
+          {p.more.map((d) => (
+            <li><a href={d.href}>
+              {d.thumb && <span class="bk-ig-thumb" aria-hidden="true"><img class="is-light" src={`/data/biblepedia/diagrams/thumbs/${d.id}.webp`} alt="" loading="lazy" width="320" height="200" /><img class="is-dark" src={`/data/biblepedia/diagrams/thumbs/${d.id}-dark.webp`} alt="" loading="lazy" width="320" height="200" /></span>}
+              <b>{d.title}</b><span>{d.kind}</span>
+            </a></li>
+          ))}
+        </ul>
       </section>
     )}
 

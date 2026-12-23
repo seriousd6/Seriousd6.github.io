@@ -650,36 +650,52 @@ function _showGroups(container) {
 }
 
 // ── Diagrams view (browse every diagram) ──────────────────────────────────────
-// INTENT: A home "Diagrams" tile lands here. The list is every diagram in diagrams/index.json
-//   "catalog", grouped by testament and period, narrowed by a search box (titles, blurbs, the
-//   articles each opens in, Bible books), a type filter and a Bible-book filter. Choosing one opens
-//   the viewer, ?cat=diagrams&d=ID, drawn with the same renderer the articles use, with previous and
-//   next inside the current filter. The filters ride in the address (dq, df, db), so Back, reload and
-//   sharing keep them. Old links, ?cat=diagrams#diagram-ID, open the viewer.
+// INTENT: A home "Diagrams" tile lands here. Three doors, chosen in the address as dv (David approved, 2026-12-23):
+//   "By book" (dv=books): the 66 books in Bible order, each opening its page /biblepedia/books/<book>/, which draws the
+//   book's shape and poster and lists every other drawing of it. "By subject" (the default): the hand-made diagrams in
+//   diagrams/index.json "catalog" by section and period (the Bible story, Teaching, Words and passages), narrowed by a
+//   search box (titles, blurbs, the articles each opens in, Bible books), six type chips and a Bible-book filter.
+//   "Explorers" (dv=explore): the interactive tools. The books' own shapes and posters ("Book by book") stay out of the
+//   subject list unless the reader searches, picks a book or the "Book shapes and posters" chip. Choosing one opens the
+//   viewer, ?cat=diagrams&d=ID, drawn with the same renderer the articles use, with previous and next inside the current
+//   filter. The filters ride in the address (dq, df, db), so Back, reload and sharing keep them. Old links,
+//   ?cat=diagrams#diagram-ID, open the viewer. The sections, periods and families are set in
+//   scripts/build-biblepedia-diagrams.py (PERIODS, FAMILY).
 var DG_FAMILIES = [
-  { id: 'tree',    label: 'Family trees',       icon: '<rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="17" width="6" height="4" rx="1"/><rect x="15" y="17" width="6" height="4" rx="1"/><path d="M12 7v5M6 17v-5h12v5"/>' },
-  { id: 'time',    label: 'Timelines',          icon: '<path d="M3 4v16"/><rect x="5" y="5" width="10" height="3" rx="1"/><rect x="8" y="10.5" width="12" height="3" rx="1"/><rect x="5" y="16" width="7" height="3" rx="1"/>' },
-  { id: 'plan',    label: 'Plans and pictures', icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="1"/><path d="M3.5 12h9v8.5M12.5 3.5V8"/>' },
-  { id: 'compare', label: 'Comparisons',        icon: '<rect x="3" y="4" width="7.5" height="16" rx="1"/><rect x="13.5" y="4" width="7.5" height="16" rx="1"/><path d="M5.5 9h2.5M5.5 13h2.5M16 9h2.5M16 13h2.5"/>' },
-  { id: 'wheel',   label: 'Wheels and charts',  icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/>' }
+  { id: 'tree',    label: 'Family trees',            icon: '<rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="17" width="6" height="4" rx="1"/><rect x="15" y="17" width="6" height="4" rx="1"/><path d="M12 7v5M6 17v-5h12v5"/>' },
+  { id: 'time',    label: 'Timelines',               icon: '<path d="M3 4v16"/><rect x="5" y="5" width="10" height="3" rx="1"/><rect x="8" y="10.5" width="12" height="3" rx="1"/><rect x="5" y="16" width="7" height="3" rx="1"/>' },
+  { id: 'place',   label: 'Maps and buildings',      icon: '<rect x="3.5" y="3.5" width="17" height="17" rx="1"/><path d="M3.5 12h9v8.5M12.5 3.5V8"/>' },
+  { id: 'compare', label: 'Comparisons and tables',  icon: '<rect x="3" y="4" width="7.5" height="16" rx="1"/><rect x="13.5" y="4" width="7.5" height="16" rx="1"/><path d="M5.5 9h2.5M5.5 13h2.5M16 9h2.5M16 13h2.5"/>' },
+  { id: 'teach',   label: 'Teaching pictures',       icon: '<rect x="3" y="4" width="8" height="7" rx="1"/><rect x="13" y="4" width="8" height="7" rx="1"/><rect x="3" y="13" width="8" height="7" rx="1"/><rect x="13" y="13" width="8" height="7" rx="1"/>' },
+  { id: 'book',    label: 'Book shapes and posters', icon: '<path d="M3 5.5c3-1.2 6-1 9 1 3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z"/><path d="M12 6.5v13"/>' }
 ];
+var DG_OLD_FAMILY = { plan: 'place', wheel: '' };          // the five chips before 2026-12-23, for old ?df= links
+var DG_DOORS = [['books', 'By book'], ['', 'By subject'], ['explore', 'Explorers']];
 function _dgIcon(fam) {
   var f = DG_FAMILIES.find(function (x) { return x.id === fam; }) || DG_FAMILIES[3];
   return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + f.icon + '</svg>';
 }
 function _dgState() {
   var p = new URLSearchParams(window.location.search);
-  return { q: p.get('dq') || '', f: p.get('df') || '', b: p.get('db') || '', d: p.get('d') || '' };
+  var f = p.get('df') || '';
+  if (f in DG_OLD_FAMILY) f = DG_OLD_FAMILY[f];
+  var v = p.get('dv') || '';
+  return { q: p.get('dq') || '', f: f, b: p.get('db') || '', d: p.get('d') || '', v: v === 'books' || v === 'explore' ? v : '' };
 }
 function _dgUrl(st, id) {
-  return BIBLEPEDIA_URL + '?cat=diagrams' + (st.q ? '&dq=' + encodeURIComponent(st.q) : '') + (st.f ? '&df=' + encodeURIComponent(st.f) : '') +
+  return BIBLEPEDIA_URL + '?cat=diagrams' + (st.v && !id ? '&dv=' + st.v : '') + (st.q ? '&dq=' + encodeURIComponent(st.q) : '') + (st.f ? '&df=' + encodeURIComponent(st.f) : '') +
     (st.b ? '&db=' + encodeURIComponent(st.b) : '') + (id ? '&d=' + encodeURIComponent(id) : '');
 }
 function _dgFold(t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
 function _dgArticleName(a) { var e = _bpIdxMap && _bpIdxMap[a]; return (e && e.term) || a.replace(/-/g, ' '); }
+// The subject list leaves the books' own shapes and posters out until the reader asks for them.
+function _dgPool(catalog, st) {
+  var bookSec = catalog.bookSection;
+  return (st.q || st.b || st.f === 'book') ? catalog : catalog.filter(function (c) { return c.section !== bookSec; });
+}
 function _dgFilter(catalog, st) {
   var words = _dgFold(st.q).split(/\s+/).filter(Boolean);
-  return catalog.filter(function (c) {
+  return _dgPool(catalog, st).filter(function (c) {
     if (st.f && c.family !== st.f) return false;
     if (st.b && (c.books || []).indexOf(st.b) < 0) return false;
     if (!words.length) return true;
@@ -688,6 +704,11 @@ function _dgFilter(catalog, st) {
   });
 }
 function _dgSlug(t) { return 'dgp-' + _dgFold(t).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+function _dgThumb(id, fam) {
+  return '<span class="bp-dgx-thumb" aria-hidden="true"><img class="is-light" src="' + BP_DG_THUMBS + escHtml(id) + '.webp" alt="" loading="lazy" width="320" height="200">' +
+    '<img class="is-dark" src="' + BP_DG_THUMBS + escHtml(id) + '-dark.webp" alt="" loading="lazy" width="320" height="200">' +
+    (fam ? '<span class="bp-dgx-icon">' + _dgIcon(fam) + '</span>' : '') + '</span>';
+}
 
 function _showDiagrams(container) {
   _bpSetTitle('Diagrams');
@@ -700,11 +721,14 @@ function _showDiagrams(container) {
 
   Promise.all([import('./biblepedia-diagrams.js'), _bpTagIdx()]).then(function (res) {
     var dg = res[0];
-    return dg.loadCatalog().then(function (catalog) {
+    return dg.loadBrowse().then(function (ix) {
+      var catalog = (ix && ix.catalog) || [];
       if (!catalog.length) {
         container.querySelector('.bp-loading-init').textContent = 'No diagrams could be loaded.';
         return;
       }
+      catalog.bookSection = ix.bookSection || '';
+      catalog.bookDoors = ix.books || [];
       var st = _dgState();
       var m = /^#diagram-(.+)$/.exec(window.location.hash || '');
       if (m && !st.d) {                                      // an old link: open that diagram in the viewer
@@ -720,6 +744,37 @@ function _showDiagrams(container) {
   });
 }
 
+// The "By book" door: Old and New Testament shelves of book tiles, each its shape in small.
+function _dgBooksHtml(catalog) {
+  var doors = catalog.bookDoors, books = BIBLEPEDIA_URL + 'books/';
+  var shelf = function (t, name) {
+    return '<h3 class="bp-dgx-section">' + name + '</h3><ul class="bp-dgx-books">' + doors.filter(function (b) { return b.t === t; }).map(function (b) {
+      return '<li><a class="bp-dgx-bookdoor" href="' + escHtml(books + b.id + '/') + '">' + _dgThumb(b.zoom) +
+        '<span class="bp-dgx-title">' + escHtml(b.name) + '</span>' +
+        '<span class="bp-dgx-bookn">' + (b.n ? b.n + ' more drawing' + (b.n > 1 ? 's' : '') : 'Its shape and poster') + '</span></a></li>';
+    }).join('') + '</ul>';
+  };
+  return '<p class="bp-dgx-lead">Each book on its own page: its shape drawn, its place in the whole Bible, and every other drawing that reads it. ' +
+    '<a href="' + escHtml(books) + '">Books on one page</a> has each book’s setting in a line.</p>' +
+    shelf('OT', 'Old Testament') + shelf('NT', 'New Testament');
+}
+// The "Explorers" door: the tools a reader works with, not a picture to look at.
+function _dgExploreHtml(st) {
+  var tools = [
+    { href: BIBLEPEDIA_URL + 'crossrefs/', thumb: 'cross-reference-arcs', title: 'Cross-references, explored',
+      text: 'Pick a book, then a verse or another book: every cross-reference both ways, down to the verse, with quotations, prophecies and types marked.' },
+    { href: _dgUrl({}, 'people-network'), thumb: 'people-network', title: 'Who appears with whom', wire: true,
+      text: 'Pick a person and see who shares the most verses with them; tap a name to move them to the middle and walk the web.' },
+    { href: BIBLEPEDIA_URL.replace(/biblepedia\/$/, 'history/'), title: 'Maps and timeline',
+      text: 'Bible and church history on a timeline, the Bible’s places on maps, and a map that moves through the centuries.' }
+  ];
+  return '<p class="bp-dgx-lead">Tools to work with rather than pictures to look at.</p><ul class="bp-dgx-list bp-dgx-tools">' + tools.map(function (t) {
+    return '<li><a class="bp-dgx-item' + (t.wire ? ' bp-dgx-wire' : '') + '" href="' + escHtml(t.href) + '">' +
+      (t.thumb ? _dgThumb(t.thumb) : '<span class="bp-dgx-icon">' + _dgIcon('place') + '</span>') +
+      '<span class="bp-dgx-text"><span class="bp-dgx-title">' + escHtml(t.title) + '</span><span class="bp-dgx-blurb">' + escHtml(t.text) + '</span></span></a></li>';
+  }).join('') + '</ul>';
+}
+
 function _dgList(container, catalog, st) {
   var books = [];                                            // Bible books in canonical order (the catalog keeps that order per diagram)
   var bookCount = {};
@@ -727,19 +782,27 @@ function _dgList(container, catalog, st) {
   books.sort(function (x, y) { return _dgCanon(x) - _dgCanon(y); });
   var famCount = {};
   catalog.forEach(function (c) { famCount[c.family] = (famCount[c.family] || 0) + 1; });
+  var subjects = _dgPool(catalog, {}).length;
 
   var loadingEl = container.querySelector('.bp-loading-init');
   if (loadingEl) loadingEl.remove();
   container.insertAdjacentHTML('beforeend',
     '<div class="bp-browse-header"><h1>' + SPECIAL_TILES.find(function (t) { return t.id === 'diagrams'; }).icon + ' Diagrams</h1></div>' +
-    '<p class="bp-browse-sub">Family trees, plans, timelines and charts drawn from the text of Scripture. Search or filter, then choose one to open it.</p>' +
+    '<p class="bp-browse-sub">Family trees, maps, timelines and teaching pictures drawn from the text of Scripture. Open a book, browse by subject, or use an explorer.</p>' +
+    '<input type="search" class="bp-dgx-search" placeholder="Search every drawing: a name, a place, a topic" aria-label="Search the diagrams" value="' + escHtml(st.q) + '">' +
+    '<nav class="bp-dgx-doors" aria-label="Ways in">' + DG_DOORS.map(function (d) {
+      var n = d[0] === 'books' ? catalog.bookDoors.length + ' books' : d[0] === 'explore' ? '3 tools' : subjects + ' drawings';
+      return '<a class="bp-dgx-door" data-v="' + d[0] + '" href="' + escHtml(_dgUrl({ v: d[0] })) + '">' + escHtml(d[1]) + ' <span>' + n + '</span></a>';
+    }).join('') + '</nav>' +
+    '<div class="bp-dgx-panel" data-v="books" hidden>' + _dgBooksHtml(catalog) + '</div>' +
+    '<div class="bp-dgx-panel" data-v="explore" hidden>' + _dgExploreHtml(st) + '</div>' +
+    '<div class="bp-dgx-panel" data-v="">' +
     '<div class="bp-dgx-bar">' +
-      '<input type="search" class="bp-dgx-search" placeholder="Search: a name, a place, a topic" aria-label="Search the diagrams" value="' + escHtml(st.q) + '">' +
       '<select class="bp-dgx-book" aria-label="Bible book"><option value="">Any book of the Bible</option>' +
         books.map(function (b) { return '<option value="' + escHtml(b) + '"' + (b === st.b ? ' selected' : '') + '>' + escHtml(b) + ' (' + bookCount[b] + ')</option>'; }).join('') +
       '</select>' +
       '<div class="bp-dgx-chips" role="group" aria-label="Kind of diagram">' +
-        '<button type="button" class="bp-dgx-chip" data-f="" aria-pressed="' + (!st.f) + '">All <span>' + catalog.length + '</span></button>' +
+        '<button type="button" class="bp-dgx-chip" data-f="" aria-pressed="' + (!st.f) + '">All <span>' + subjects + '</span></button>' +
         DG_FAMILIES.map(function (f) {
           return '<button type="button" class="bp-dgx-chip" data-f="' + f.id + '" aria-pressed="' + (st.f === f.id) + '">' + _dgIcon(f.id) + escHtml(f.label) + ' <span>' + (famCount[f.id] || 0) + '</span></button>';
         }).join('') +
@@ -747,12 +810,18 @@ function _dgList(container, catalog, st) {
     '</div>' +
     '<p class="bp-dgx-count" aria-live="polite"></p>' +
     '<nav class="bp-dgx-jump" aria-label="Periods"></nav>' +
-    '<div class="bp-dgx-results"></div>');
+    '<div class="bp-dgx-results"></div></div>');
 
   var input = container.querySelector('.bp-dgx-search'), sel = container.querySelector('.bp-dgx-book');
   var out = container.querySelector('.bp-dgx-results'), count = container.querySelector('.bp-dgx-count'), jump = container.querySelector('.bp-dgx-jump');
   var keep = function () {                                    // the filters into the address, without a new history entry
     try { history.replaceState(null, '', _dgUrl(st)); _bpRouted = window.location.pathname + window.location.search; } catch (err) { /* ignore */ }
+  };
+  var door = function () {
+    container.querySelectorAll('.bp-dgx-door').forEach(function (a) {
+      if (a.getAttribute('data-v') === st.v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    container.querySelectorAll('.bp-dgx-panel').forEach(function (p) { p.hidden = p.getAttribute('data-v') !== st.v; });
   };
   var render = function () {
     var hits = _dgFilter(catalog, st), html = '', jumps = [], section = null, period = null;
@@ -767,10 +836,7 @@ function _dgList(container, catalog, st) {
         period = c.period;
       }
       html += '<li><a class="bp-dgx-item" data-id="' + escHtml(c.id) + '" href="' + escHtml(_dgUrl(st, c.id)) + '">' +
-        (c.thumb ? '<span class="bp-dgx-thumb" aria-hidden="true"><img class="is-light" src="' + BP_DG_THUMBS + escHtml(c.id) + '.webp" alt="" loading="lazy" width="320" height="200">' +
-          '<img class="is-dark" src="' + BP_DG_THUMBS + escHtml(c.id) + '-dark.webp" alt="" loading="lazy" width="320" height="200">' +
-          '<span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span></span>'
-        : '<span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span>') + '<span class="bp-dgx-text">' +
+        (c.thumb ? _dgThumb(c.id, c.family) : '<span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span>') + '<span class="bp-dgx-text">' +
         '<span class="bp-dgx-title">' + escHtml(c.title) + '</span>' +
         '<span class="bp-dgx-blurb">' + escHtml(c.blurb) + '</span>' +
         '<span class="bp-dgx-kind">' + escHtml(c.kind) + '</span></span></a></li>';
@@ -778,14 +844,18 @@ function _dgList(container, catalog, st) {
     if (period !== null) html += '</ul>';
     out.innerHTML = html || '<p class="bp-dgx-empty">No diagram matches. <button type="button" class="bp-dgx-clear">Clear the search and filters</button></p>';
     var filtered = st.q || st.f || st.b;
-    count.innerHTML = (filtered ? hits.length + ' of ' + catalog.length + ' diagrams' : catalog.length + ' diagrams') +
+    count.innerHTML = (filtered ? hits.length + ' found' : subjects + ' drawings by subject; each book’s shape and poster are under By book') +
       (filtered && hits.length ? ' · <button type="button" class="bp-dgx-clear">Clear</button>' : '');
     jump.innerHTML = jumps.length > 1 ? jumps.map(function (j) { return '<a href="#' + _dgSlug(j) + '">' + escHtml(j) + '</a>'; }).join('') : '';
   };
   var timer = null;
   input.addEventListener('input', function () {
     clearTimeout(timer);
-    timer = setTimeout(function () { st.q = input.value.trim(); keep(); render(); }, 120);
+    timer = setTimeout(function () {
+      st.q = input.value.trim();
+      if (st.q && st.v) { st.v = ''; door(); }                  // a search shows its results, from any door
+      keep(); render();
+    }, 120);
   });
   sel.addEventListener('change', function () { st.b = sel.value; keep(); render(); });
   container.querySelector('.bp-dgx-chips').addEventListener('click', function (ev) {
@@ -796,6 +866,15 @@ function _dgList(container, catalog, st) {
     keep(); render();
   });
   container.addEventListener('click', function (ev) {
+    var d = ev.target.closest('.bp-dgx-door');                // a door: a new history entry, so Back returns to the last door
+    if (d) {
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return;
+      ev.preventDefault();
+      st.v = d.getAttribute('data-v');
+      try { history.pushState(null, '', _dgUrl(st)); _bpRouted = window.location.pathname + window.location.search; } catch (err) { /* ignore */ }
+      door();
+      return;
+    }
     if (ev.target.closest('.bp-dgx-clear')) {
       st.q = st.f = st.b = ''; input.value = ''; sel.value = '';
       container.querySelectorAll('.bp-dgx-chip').forEach(function (b) { b.setAttribute('aria-pressed', String(!b.getAttribute('data-f'))); });
@@ -809,13 +888,14 @@ function _dgList(container, catalog, st) {
       return;
     }
     var item = ev.target.closest('.bp-dgx-item');
-    if (item) { try { sessionStorage.setItem('bp-dgx-from', item.getAttribute('data-id')); } catch (err) { /* ignore */ } }
+    if (item) { try { sessionStorage.setItem('bp-dgx-from', item.getAttribute('data-id') || ''); } catch (err) { /* ignore */ } }
   }, true);
-  _bpWireLinks(container, '.bp-dgx-item', container);
+  _bpWireLinks(container, '.bp-dgx-results .bp-dgx-item, .bp-dgx-wire', container);
+  door();
   render();
   var from = null;                                           // back from the viewer: return to the diagram just seen
   try { from = sessionStorage.getItem('bp-dgx-from'); sessionStorage.removeItem('bp-dgx-from'); } catch (err) { /* ignore */ }
-  var back = from && out.querySelector('.bp-dgx-item[data-id="' + CSS.escape(from) + '"]');
+  var back = from && !st.v && out.querySelector('.bp-dgx-item[data-id="' + CSS.escape(from) + '"]');
   if (back) setTimeout(function () { back.scrollIntoView({ block: 'center' }); back.focus({ preventScroll: true }); }, 0);
 }
 
@@ -843,7 +923,9 @@ function _dgViewer(container, dg, catalog, st) {
   if (crumb) crumb.outerHTML = '<a href="' + escHtml(listUrl) + '" class="bp-dgx-back">Diagrams</a><span class="bp-breadcrumb__sep">›</span><span>' + escHtml(c.title) + '</span>';
   var list = _dgFilter(catalog, st);
   var filtered = (st.q || st.f || st.b) && list.indexOf(c) >= 0;
-  if (!filtered) list = catalog;
+  var isBook = c.section === catalog.bookSection;           // unfiltered, previous and next stay among the subject drawings, or among the books' own
+  if (!filtered) list = catalog.filter(function (x) { return (x.section === catalog.bookSection) === isBook; });
+  var bookPage = isBook && /^(?:zoom|poster)-(.+)$/.exec(c.id);
   var i = list.indexOf(c), prev = list[i - 1], next = list[i + 1];
   var nav = function (where) {
     return '<nav class="bp-dgx-nav bp-dgx-nav--' + where + '" aria-label="Diagrams">' +
@@ -857,9 +939,11 @@ function _dgViewer(container, dg, catalog, st) {
     return '<a class="wiki-link" href="' + escHtml(_bpArticleUrl(a)) + '">' + escHtml(_dgArticleName(a)) + '</a>';
   }).join(' · ');
   container.insertAdjacentHTML('beforeend',
+    '<h1 class="sr-only">' + escHtml(c.title) + '</h1>' +                  // the drawing's own summary shows the title
     nav('top') +
     '<p class="bp-dgx-meta"><span class="bp-dgx-icon">' + _dgIcon(c.family) + '</span>' + escHtml(c.kind) + ' · ' + escHtml(c.section) + ', ' + escHtml(c.period) + '</p>' +
     '<div class="bp-dgx-mount"><p class="bp-loading-init">Loading…</p></div>' +
+    (bookPage ? '<p class="bp-dgx-in"><a class="bp-dgx-bookpage" href="' + escHtml(BIBLEPEDIA_URL + 'books/' + bookPage[1] + '/') + '">The whole book on one page</a>: its shape, its poster and every other drawing of it.</p>' : '') +
     (arts ? '<p class="bp-dgx-in">Also in these articles: ' + arts + '</p>' : '') +
     nav('bottom'));
   try { sessionStorage.setItem('bp-dgx-from', c.id); } catch (err) { /* ignore */ }

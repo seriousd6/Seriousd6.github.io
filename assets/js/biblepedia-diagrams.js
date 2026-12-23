@@ -2046,9 +2046,9 @@ export function renderDiagrams(mount, slug) {
   });
 }
 
-// The list of every diagram, for the browse page: [{section, id, title, kind, blurb, articles}].
-export function loadCatalog() {
-  return _loadIndex().then(function (ix) { return ix.catalog || []; });
+// The browse page's whole index: the catalog, the "Book by book" section name and the 66 book doors.
+export function loadBrowse() {
+  return _loadIndex();
 }
 
 // Draw one diagram, open, into mount (the browse page). Resolves false when it cannot be loaded.

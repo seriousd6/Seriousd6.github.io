@@ -105,3 +105,21 @@
   .bk-ig-part { break-inside: auto; padding-top: .8rem; }
   .bk-ig-card, .bk-ig-links li { break-inside: avoid; }
 }
+
+/* More drawings of the book: every other catalog drawing that reads it, as thumbnails */
+.bk-ig-drawings { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr)); gap: .6rem; }
+.bk-ig-drawings a { display: flex; flex-direction: column; gap: .25rem; height: 100%; box-sizing: border-box; padding: .5rem; text-decoration: none;
+  background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card, 12px); }
+.bk-ig-drawings a:hover, .bk-ig-drawings a:focus-visible { border-color: var(--color-primary, #55682f); }
+.bk-ig-drawings b { font-family: var(--font-ui); line-height: 1.3; }
+.bk-ig-drawings span:not(.bk-ig-thumb) { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--color-text-muted, #666); }
+.bk-ig-thumb { display: block; aspect-ratio: 8 / 5; overflow: hidden; border: 1px solid var(--color-border); border-radius: 4px; background: var(--color-surface); }
+.bk-ig-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bk-ig-thumb .is-dark { display: none; }
+[data-theme="dark"] .bk-ig-thumb .is-light { display: none; }
+[data-theme="dark"] .bk-ig-thumb .is-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .bk-ig-thumb .is-light { display: none; }
+  :root:not([data-theme="light"]) .bk-ig-thumb .is-dark { display: block; }
+}
+@media print { .bk-ig-thumb { display: none; } }

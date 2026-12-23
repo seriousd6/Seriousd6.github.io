@@ -2,7 +2,7 @@
 
 Run after building diagrams, before committing:  python -X utf8 scripts/diagrams/checklist.py
 "Built in" is the commit that first added the diagram's JSON; a diagram not yet committed shows "this push".
-Everything from "## Parked" down is kept as it is: edit that part by hand.
+Everything from the first "## " heading down (Open, Parked, ...) is kept as it is: edit that part by hand.
 """
 import json, os, subprocess
 
@@ -20,7 +20,7 @@ for c in cat:
     rows.append(f"| {c['section']} | {c['title']} | `{c['id']}` | {c['kind']} | {ans} | {h} |")
 head = """# Biblepedia diagrams: checklist
 
-Every diagram on the browse page. Lane guide: [biblepedia-diagrams.md](biblepedia-diagrams.md). The table is written by
+Every diagram on the browse page (Biblepedia > Diagrams; the Section column is its browse section). Lane guide: [biblepedia-diagrams.md](biblepedia-diagrams.md). The table is written by
 `scripts/diagrams/checklist.py`; run it with every push. Held by: the Biblepedia diagrams session (all of them, since
 2026-12-21, called B - Visuals by other sessions; the first 23 were built by B - Biblepedia). "Built in" is the commit that
 first added the diagram; later fixes are in git log. "Answers pages" are the /answers/ pages it is drawn on (its `answers`
@@ -30,6 +30,7 @@ list); the others open only in Biblepedia articles and the browse page. Live = o
 |---|---|---|---|---|---|
 """
 old = open(DOC, encoding="utf8").read() if os.path.exists(DOC) else ""
-tail = old[old.index("## Parked"):] if "## Parked" in old else "## Parked\n\n## Picked, not built\n"
+_cut = old.find("\n## ")                     # every section after the table ("Open...", "Parked", ...) is kept as written
+tail = old[_cut + 1:] if _cut >= 0 else "## Parked\n\n## Picked, not built\n"
 open(DOC, "w", encoding="utf8", newline="\n").write(head + "\n".join(rows) + "\n\n" + tail)
 print(len(rows), "diagrams in", os.path.relpath(DOC, ROOT))

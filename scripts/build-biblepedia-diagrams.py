@@ -4535,31 +4535,34 @@ KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
               "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step", "chiasm": "Mirror pattern", "arcs": "Links as arcs", "network": "People linked", "poster": "Book poster"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "tabernacle-walk": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
-# Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
+# Browse order (Biblepedia > Diagrams, "By subject"): section, then period, then story order. Every diagram sits in
+# exactly one period. "Book by book" holds each book's zoom and poster: the "By book" door opens /biblepedia/books/<book>/
+# for those, so the subject list leaves them out (search, the book filter and old ?d= links still find them).
 PERIODS = [
-    ("Old Testament", "Beginnings", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations"]),
-    ("Old Testament", "Patriarchs and the Exodus", ["patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel"]),
-    ("Old Testament", "Tabernacle and worship", ["tabernacle", "tabernacle-walk", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests",
-                                                 "priestly-courses", "feasts"]),
-    ("Old Testament", "Judges and kings", ["judges", "house-of-saul", "house-of-david", "five-books-of-psalms", "solomons-temple", "kings-and-prophets",
-                                           "prophets-and-empires", "house-of-omri"]),
-    ("Old Testament", "Exile and return", ["exile", "ezekiels-temple", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
-    ("Old Testament", "Between the Testaments", ["between-the-testaments", "hasmoneans"]),
-    ("New Testament", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
-    ("New Testament", "The world of the New Testament", ["herods", "judea-under-rome", "alive-in-jesus-day", "herods-temple", "jewish-parties", "money-in-wages", "weights-and-measures"]),
-    ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
-    ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes", "cross-reference-arcs", "people-network", "chiasms"]),
-    ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
-    ("Across Scripture", "Books in the whole Bible", [d["id"] for d in POSTERS]),
-    ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
-                                                       "word-covenant", "word-righteousness", "word-glory", "word-redeem", "word-peace", "word-mercy", "word-light"]),
-    ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "church-family-tree", "reformation-era", "baptism-views", "lords-supper-views", "order-of-salvation"]),
-    ("Across Scripture", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
-    ("Across Scripture", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
+    ("The Bible story", "Beginnings", ["lifespans-adam-to-abraham", "noahs-ark", "table-of-nations"]),
+    ("The Bible story", "Patriarchs and the Exodus", ["patriarchs", "twelve-tribes", "ten-plagues", "ten-commandments-numbered", "camp-of-israel"]),
+    ("The Bible story", "Tabernacle and worship", ["tabernacle", "tabernacle-walk", "high-priest-garments", "day-of-atonement-route", "five-offerings", "levi-and-the-priests",
+                                                   "priestly-courses", "feasts"]),
+    ("The Bible story", "Judges and kings", ["judges", "house-of-saul", "house-of-david", "jerusalem-growing", "five-books-of-psalms", "solomons-temple", "kings-and-prophets",
+                                             "prophets-and-empires", "house-of-omri"]),
+    ("The Bible story", "Exile and return", ["exile", "ezekiels-temple", "daniel-four-kingdoms", "daniel-11", "nehemiahs-gates"]),
+    ("The Bible story", "Between the Testaments", ["between-the-testaments", "hasmoneans"]),
+    ("The Bible story", "Jesus' life", ["synoptic-gospels-shared", "genealogy-of-jesus", "life-of-christ", "passion-week"]),
+    ("The Bible story", "The world of the New Testament", ["herods", "judea-under-rome", "alive-in-jesus-day", "herods-temple", "jewish-parties", "money-in-wages", "weights-and-measures"]),
+    ("The Bible story", "The apostles and the church", ["twelve-apostles", "acts-and-letters", "seven-councils", "church-family-tree", "reformation-era"]),
+    ("Teaching", "The gospel", []),
+    ("Teaching", "Doctrine and the church", ["shield-of-the-trinity", "baptism-views", "lords-supper-views", "order-of-salvation"]),
+    ("Teaching", "The Christian life", []),
+    ("Teaching", "Reasons for faith", ["apol-case-at-a-glance", "apol-witnesses-timeline", "apol-resurrection-matrix", "apol-telephone-game", "apol-family-tree-of-error"]),
+    ("Teaching", "Prophecy and last things", ["seventy-weeks", "already-not-yet", "revelation-seals-trumpets-bowls", "millennium-views"]),
+    ("Words and passages", "Key words", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
+                                         "word-covenant", "word-righteousness", "word-glory", "word-redeem", "word-peace", "word-mercy", "word-light"]),
+    ("Words and passages", "Chiasms and passages drawn", ["chiasms"]),
+    ("Words and passages", "The Bible as a whole", ["covenants", "canon-bookshelf", "canon-shelves", "book-shapes", "cross-reference-arcs", "people-network"]),
+    ("Book by book", "Each book's shape", [d["id"] for d in ZOOMS]),
+    ("Book by book", "Each book in the whole Bible", [d["id"] for d in POSTERS]),
 ]
-_doc = [i for i, p in enumerate(PERIODS) if p[1] == "Doctrine and the church"][0]
-for _k, _np in enumerate(cardlib.NEW_PERIODS):     # the teaching drawings' own periods, before "Doctrine and the church"
-    PERIODS.insert(_doc + _k, ("Across Scripture", _np, []))
+BOOK_SECTION = "Book by book"
 for _per, _ord, _d in TEACH:
     _hit = [p for p in PERIODS if p[1] == _per]
     assert _hit, f"{_d['id']}: no browse period {_per!r}"
@@ -4570,11 +4573,15 @@ for _sec, _per, _ids in PERIODS:
     if not SECTIONS or SECTIONS[-1][0] != _sec: SECTIONS.append((_sec, []))
     SECTIONS[-1][1].extend(_ids)
 PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
-# The browse page's type filter: each renderer kind falls in one of five families.
-FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
-          "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan", "cards": "compare",
-          "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
-          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel", "chiasm": "compare", "arcs": "compare", "network": "tree", "poster": "plan"}
+# The browse page's type filter: each renderer kind falls in one of six families (FAMILY_BY_ID for the ones that differ).
+FAMILY = {"tree": "tree", "network": "tree",
+          "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time", "wheel": "time", "cycle": "time",
+          "plan": "place", "ark": "place",
+          "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare", "ring": "compare",
+          "money": "compare", "measures": "compare", "chiasm": "compare", "arcs": "compare",
+          "cards": "teach", "shield": "teach",
+          "zoom": "book", "poster": "book", "shapes": "book", "shelf": "book"}
+FAMILY_BY_ID = {"nehemiahs-gates": "place", "apol-telephone-game": "teach", "apol-family-tree-of-error": "teach"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
 BOOK_NAMES = [b["n"] for b in SHELF_OT + SHELF_NT]
 _BOOK_ALIAS = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}
@@ -4680,14 +4687,24 @@ assert sorted(k for k in BLURB if k not in HELD) == sorted(_byid), "every diagra
 # The browse page shows a thumbnail when both pictures exist (node scripts/diagrams/thumbs.mjs makes them).
 def _thumb(i): return all(os.path.exists(f"{OUT}/thumbs/{i}{s}.webp") for s in ("", "-dark"))
 catalog = [{"section": sec, "period": PERIOD_OF[i], "id": i, "title": _byid[i]["title"], "kind": KIND_BY_ID.get(i) or KIND_LABEL[_byid[i]["kind"]],
-            "family": FAMILY[_byid[i]["kind"]], "books": _books(_byid[i]),
+            "family": FAMILY_BY_ID.get(i) or FAMILY[_byid[i]["kind"]], "books": _books(_byid[i]),
             **({"answers": [[a, ANSWER_TITLE[a]] for a in _byid[i]["answers"]]} if _byid[i].get("answers") else {}),
             **({"thumb": True} if _thumb(i) else {}),
             "blurb": BLURB[i], "articles": _byid[i]["articles"]} for sec, ids in SECTIONS for i in ids]
+# The "By book" door: each book's page id (/biblepedia/books/<id>/), its name as the catalog writes it, its testament,
+# and how many other drawings read it (the book page lists those under "More drawings").
+_bk_json = json.load(open("data/bible/books.json", encoding="utf8"))
+assert len(_bk_json) == len(BOOK_NAMES) == 66
+book_doors = []
+for _bj, _bn in zip(_bk_json, BOOK_NAMES):
+    assert f"zoom-{_bj['id']}" in _byid and f"poster-{_bj['id']}" in _byid, _bj["id"]
+    book_doors.append({"id": _bj["id"], "name": _bn, "t": _bj["testament"], "zoom": f"zoom-{_bj['id']}",
+                       "n": sum(_bn in c["books"] for c in catalog if c["section"] != BOOK_SECTION)})
 json.dump({"_doc": "articles: article id -> diagram ids drawn open after the intro; members: articles that appear in a diagram, "
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
-           "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
+           "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog,
+           "bookSection": BOOK_SECTION, "books": book_doors}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures", "chiasm", "arcs", "network", "poster") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

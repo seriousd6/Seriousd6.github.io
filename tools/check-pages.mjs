@@ -935,6 +935,35 @@ CHECKS.push({ name: 'Library: subjects and search', url: '/library/', ready: `do
     return bad; })()` });
 CHECKS.push({ name: 'Library: an old address opens the full list', url: '/library/?author=John+Bunyan', ready: `document.readyState === 'complete' && performance.now() > 2500`,
   test: `document.getElementById('browse').open ? [] : ['the full list stays closed']` });
+// Biblepedia > Diagrams (biblepedia.js _dgList): three doors, By book, By subject and Explorers (David, 2026-12-23).
+CHECKS.push({ name: 'Diagrams by book: 66 books, each to its page', url: '/biblepedia/?cat=diagrams&dv=books', ready: `document.querySelectorAll('.bp-dgx-bookdoor').length > 0`,
+  test: `(() => { const bad = [], a = [...document.querySelectorAll('.bp-dgx-panel[data-v="books"]:not([hidden]) .bp-dgx-bookdoor')];
+    if (a.length !== 66) bad.push(a.length + ' books shown');
+    if (a[0]?.pathname !== '/biblepedia/books/genesis/' || a[65]?.pathname !== '/biblepedia/books/revelation/') bad.push('not Genesis to Revelation: ' + a[0]?.pathname);
+    if (!document.querySelector('.bp-dgx-door[data-v="books"][aria-current="page"]')) bad.push('the By book door is not marked');
+    return bad; })()` });
+CHECKS.push({ name: 'Diagrams by subject: the hand-made drawings, without the book shapes and posters', url: '/biblepedia/?cat=diagrams', ready: `document.querySelectorAll('.bp-dgx-results .bp-dgx-item').length > 0`,
+  test: `(async () => { const bad = [], items = () => [...document.querySelectorAll('.bp-dgx-results .bp-dgx-item')], secs = [...document.querySelectorAll('.bp-dgx-results .bp-dgx-section')].map(h => h.textContent);
+    if (secs.join('|') !== 'The Bible story|Teaching|Words and passages') bad.push('sections: ' + secs.join('|'));
+    if (items().some(a => /^(zoom|poster)-/.test(a.dataset.id))) bad.push('a book shape or poster is in the subject list');
+    if (document.querySelectorAll('.bp-dgx-chip').length !== 7) bad.push(document.querySelectorAll('.bp-dgx-chip').length + ' chips, not All and six');
+    const i = document.querySelector('.bp-dgx-search'); i.value = 'ruth'; i.dispatchEvent(new Event('input', { bubbles: true }));
+    for (let n = 0; n < 50 && !items().some(a => a.dataset.id === 'zoom-ruth'); n++) await new Promise(r => setTimeout(r, 100));
+    if (!items().some(a => a.dataset.id === 'zoom-ruth')) bad.push('a search does not find the shape of Ruth');
+    if (!/[?&]dq=ruth/.test(location.search)) bad.push('the search is not in the address');
+    return bad; })()` });
+CHECKS.push({ name: 'Diagrams explorers: cross-references, people, maps', url: '/biblepedia/?cat=diagrams&dv=explore', ready: `document.querySelectorAll('.bp-dgx-tools a').length > 0`,
+  test: `(() => { const h = [...document.querySelectorAll('.bp-dgx-panel:not([hidden]) .bp-dgx-tools a')].map(a => a.getAttribute('href')).join(' ');
+    return (h + ' ').includes('/biblepedia/crossrefs/ ') && h.includes('d=people-network') && h.includes('/history/') ? [] : ['the explorers are ' + h]; })()` });
+CHECKS.push({ name: 'Diagrams: an old ?cat=diagrams&d= link opens its drawing', url: '/biblepedia/?cat=diagrams&df=plan&d=tabernacle', ready: `!!document.querySelector('.bp-dgx-mount .bp-diagram')`,
+  test: `(() => { const bad = [];
+    if (!/tabernacle/i.test(document.querySelector('.bp-breadcrumb')?.textContent || '')) bad.push('the breadcrumb does not name the tabernacle');
+    if (!document.querySelector('.bp-dgx-next[href*="d="]')) bad.push('no next drawing');
+    if (!/df=place/.test(document.querySelector('.bp-dgx-back')?.getAttribute('href') || '')) bad.push('the old "plan" filter is not read as "Maps and buildings"');
+    return bad; })()` });
+CHECKS.push({ name: 'A book page lists its other drawings', url: '/biblepedia/books/ruth/', ready: `document.readyState === 'complete'`,
+  test: `(() => { const a = [...document.querySelectorAll('#drawings .bk-ig-drawings a')];
+    return a.length >= 2 && a.every(x => /cat=diagrams&db=Ruth&d=/.test(x.getAttribute('href'))) && !a.some(x => /d=(zoom|poster)-/.test(x.getAttribute('href'))) ? [] : ['Ruth lists ' + a.length + ' drawings: ' + a.slice(0, 2).map(x => x.getAttribute('href')).join(' ')]; })()` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
