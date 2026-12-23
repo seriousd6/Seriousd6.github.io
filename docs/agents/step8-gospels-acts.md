@@ -221,7 +221,7 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
   text (Nova Vulgata) reads "it". Catholic and Orthodox teaching, from Irenaeus, sees in Mary the new Eve,
   the woman whose offspring is Christ. Protestants read the woman as Eve and her line. Use the *Mary*
   sentence as well.
-- *Who wrote Isaiah 40-66* (and critical dating generally). The churches and the synagogue received the whole
+- *Who wrote Isaiah 40-66* (and critical dating generally). Jewish and Christian tradition received the whole
   book as Isaiah's, and the New Testament quotes both halves as "Isaiah" (John 12:38-41, quoting 53:1 and
   6:10). Since the late eighteenth century most critical scholars assign chapters 40-66 to later prophets in
   and after the exile; others, and many conservative scholars, hold one author. Catholic teaching does not
@@ -308,8 +308,8 @@ seat" are readings among the voices rather than church positions: give the readi
   (Israel, then the Church) for most; Catholic teaching also Mary, in whom the Church is pictured (Pius X, Ad diem
   illum, 1904; the liturgy of the Assumption); some Orthodox writers too (Andrew of Caesarea mentions it). *The
   144,000 and the two witnesses*: attribute every identification.
-- *Daniel: date and author* (seat: Daniel 1:1). Christ calls him "Daniel the prophet" (Matthew 24:15), and the
-  churches and the synagogue received the book as his. Porphyry in the third century, and most critical scholars
+- *Daniel: date and author* (seat: Daniel 1:1). Christ calls him "Daniel the prophet" (Matthew 24:15), and
+  Jewish and Christian tradition received the book as his. Porphyry in the third century, and most critical scholars
   since the nineteenth, date it to about 165 BC under Antiochus IV; Jerome answered Porphyry (Commentary on Daniel,
   prologue), and many conservative scholars hold that Daniel wrote it in the sixth century BC. Attribute critical
   datings, never state them as fact, and never present prophecy as impossible (Daniel 2:28). The Greek additions
@@ -322,7 +322,7 @@ seat" are readings among the voices rather than church positions: give the readi
   of Antiochus, the anointed one being the high priest Onias III (most critical scholars). Jewish interpreters read
   the anointed of a king or priest of Israel. Attribute each.
 - *Who wrote the Pentateuch* (seat: Exodus 24:4). Christ and the apostles call the Law Moses' (Mark 12:26; John
-  5:46), and the churches and the synagogue received it as his. Jewish tradition gives the last verses on his death
+  5:46), and Jewish and Christian tradition received it as his. Jewish tradition gives the last verses on his death
   to Joshua (Talmud, Bava Batra 14b-15a), and many hold that Moses wrote the books in substance, with small later
   notes. Since the nineteenth century most critical scholars hold that the books were joined from several sources
   or grew over centuries (the documentary hypothesis, Wellhausen). Catholic teaching once required substantial

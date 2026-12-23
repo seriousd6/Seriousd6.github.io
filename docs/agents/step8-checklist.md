@@ -136,9 +136,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 112 | isaiah 60 (4); isaiah 61 (5); isaiah 62 (2); isaiah 63 (8); isaiah 64 (5); isaiah 65 (9); isaiah 66 (10) | 43 | live | f4c6a2ab8 |
 | 113 | revelation 1 (6); revelation 2 (8); revelation 3 (7); revelation 4 (9); revelation 5 (8) | 38 | live | 90818a405 |
 | 114 | revelation 6 (8); revelation 7 (6); revelation 8 (7); revelation 9 (7); revelation 10 (6) | 34 | live | 90818a405 |
-| 115 | revelation 11 (9); revelation 12 (8); revelation 13 (10); revelation 14 (6); revelation 15 (4) | 37 | live | this push |
+| 115 | revelation 11 (9); revelation 12 (8); revelation 13 (10); revelation 14 (6); revelation 15 (4) | 37 | live | d27208134 |
 | 116 | revelation 16 (11); revelation 17 (6); revelation 18 (6); revelation 19 (7); revelation 20 (10) | 40 | assigned | B - Reader helper, 2026-12-23 |
-| 117 | revelation 21 (12); revelation 22 (5) | 17 | live | this push |
+| 117 | revelation 21 (12); revelation 22 (5) | 17 | live | d27208134 |
 | 118 | exodus 1 (6); exodus 2 (6); exodus 3 (9); exodus 4 (8); exodus 5 (7) | 36 | live | 90818a405 |
 | 119 | exodus 6 (6); exodus 7 (8); exodus 8 (6); exodus 9 (7); exodus 10 (7); exodus 11 (3) | 37 | live | 90818a405 |
 | 120 | exodus 12 (12); exodus 13 (10); exodus 14 (7); exodus 15 (6) | 35 | live | 90818a405 |
