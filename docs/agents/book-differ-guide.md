@@ -24,7 +24,7 @@ every entry with its push (as with the teaching drawings) and their fixes go in 
 }
 ```
 
-- 2 or 3 points a book; never more than 3. Each point has 2 to 4 views.
+- 2 or 3 points a book; never more than 3. Each point has 2 to 4 views (5 where a church would otherwise be left out, as N - theology asked for Hebrews and the Supper).
 - `q`: one plain question, under 110 characters, about the book itself (what a passage means, how the book is read).
 - `common`: what all the views share, in one or two sentences. It comes first, always.
 - `who`: a tradition, a church, a school of reading or a named teacher, with a source where one is certain
