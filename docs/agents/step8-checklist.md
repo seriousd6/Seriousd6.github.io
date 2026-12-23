@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 259 batches live, 0 written and awaiting review, 3 assigned, 120 open; 4743 of 8858 keys live.**
+**136 of 256 batches live, 0 written and awaiting review, 3 assigned, 117 open; 4743 of 8749 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,12 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 155 | joshua 6 (6); joshua 7 (6); joshua 8 (5); joshua 9 (6); joshua 10 (10) | 33 | assigned | B - Reader helper, 2026-12-23 |
-| 156 | joshua 11 (10); joshua 12 (24); joshua 13 (5) | 39 | assigned | B - Reader helper, 2026-12-23 |
-| 157 | joshua 14 (4); joshua 15 (16); joshua 16 (3); joshua 17 (9); joshua 18 (5) | 37 | assigned | B - Reader helper, 2026-12-23 |
-| 158 | joshua 19 (18); joshua 20 (2) | 20 | open |  |
-| 159 | joshua 21 (45); joshua 22 (4); joshua 23 (3); joshua 24 (6) | 58 | open |  |
-| 160 | judges 1 (5); judges 2 (5); judges 3 (9); judges 4 (8); judges 5 (11) | 38 | open |  |
+| 158 | joshua 19 (18); joshua 20 (2) | 20 | assigned | B - Reader helper, 2026-12-23 |
+| 159 | joshua 21 (45); joshua 22 (4); joshua 23 (3); joshua 24 (6) | 58 | assigned | B - Reader helper, 2026-12-23 |
+| 160 | judges 1 (5); judges 2 (5); judges 3 (9); judges 4 (8); judges 5 (11) | 38 | assigned | B - Reader helper, 2026-12-23 |
 | 161 | judges 6 (17); judges 7 (6); judges 8 (8); judges 9 (6) | 37 | open |  |
 | 162 | judges 10 (4); judges 11 (10); judges 12 (2); judges 13 (6); judges 14 (5); judges 15 (5); judges 16 (7) | 39 | open |  |
 | 163 | judges 17 (4); judges 18 (6); judges 19 (7); judges 20 (9); judges 21 (5) | 31 | open |  |
