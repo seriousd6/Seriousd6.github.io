@@ -23,6 +23,11 @@ const desc = s ? `Session ${n} of ${g.title}: ${nice(s.ref)}. Questions to look,
   : `Every session of ${g.title} on one page, to print.`;
 ---
 <Base title={`${title} — Kingdom Bible Study`} description={desc} bodyAttrs={{ class: 'tg-study' }}>
+<Fragment slot="head">
+<!-- The guides' italics (verse notes, book names) came after the text and re-wrapped it: a layout shift of 0.16 at
+     desktop width on Romans 1-8, session 1. The file now starts loading with the page. -->
+<link rel="preload" href="/assets/fonts/literata-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+</Fragment>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="/assets/css/topic-guide.css"><link rel="stylesheet" href="/assets/css/study-guide.css"><link rel="stylesheet" href="/assets/css/study-print.css"><link rel="stylesheet" href="/assets/css/study-guide2.css">
 </Fragment>

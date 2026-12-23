@@ -3,9 +3,12 @@
 // workshop.js takes its mode from the path, so the markup is the same for both.
 import Base from '../layouts/Base.astro';
 const { title } = Astro.props;
+// workshop.js adds these from the path once it runs (_solo); here from the start, since the solo
+// page has no top padding and the late class moved the whole page up 64 px.
+const solo = Astro.url.pathname.startsWith('/ol/word') ? 'word' : Astro.url.pathname.startsWith('/ol/verse') ? 'verse' : null;
 ---
 
-<Base title={title} bodyAttrs={{"class":"ws-body"}} bibleUi={false} appJs={false} footer={false}>
+<Base title={title} bodyAttrs={{"class": solo ? `ws-body sw-solo sw-solo-${solo}` : "ws-body"}} bibleUi={false} appJs={false} footer={false}>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="../../assets/css/workshop.css">
 </Fragment>
@@ -58,7 +61,7 @@ const { title } = Astro.props;
                   <button type="button" class="sw-tab-btn" data-tab="dossier">Word</button>
                 </div>
                 <div class="sw-tab-content" id="sw-tab-content" hidden=""></div>
-                <details class="sw-passage-notes" id="sw-passage-notes">
+                <details class="sw-passage-notes" id="sw-passage-notes" hidden="">
                   <summary class="sw-passage-notes__summary">My Notes</summary>
                   <textarea id="sw-passage-notes-ta" class="sw-passage-notes__ta" rows="4" placeholder="Study notes, observations, questions… Saved automatically."></textarea>
                 </details>

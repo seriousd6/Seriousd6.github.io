@@ -1,5 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
+import fs from 'node:fs';
+/* The category cards are drawn here so the list holds its height from the first paint; the
+   script fills in sizes and state once the lists of files and pages arrive (about 3 MB, so
+   seconds on a phone), and the Sync section below no longer jumps down when they do. */
+const offlineGroups = JSON.parse(fs.readFileSync('data/offline-manifest.json', 'utf8')).groups
+  .map((g) => ({ id: g.id, label: g.label, desc: g.desc }));
 ---
 
 <Base entry="settings" title={"Settings — Kingdom Bible Study"} description={"Settings — manage offline data and download Bible study features for use without a connection."} footer={false}>
@@ -69,6 +75,10 @@ import Base from '../../layouts/Base.astro';
     @media (max-width: 540px) {
       .set-grp { flex-direction: column; gap: 0.6rem; }
       .set-grp__side { align-items: flex-start; width: 100%; }
+      /* Each fact on its own line, the buttons below them, from the start: filled in, the sizes no
+         longer fit on one line and pushed everything under them down (a 32-38 px jump). */
+      .set-summary__fact { flex-basis: 100%; }
+      .set-summary__spacer, .set-summary__dot { display: none; }
     }
     [data-theme="dark"] .set-grp__status--done { color: #5fc98a; }
   </style>
@@ -120,13 +130,24 @@ import Base from '../../layouts/Base.astro';
 
         <div class="set-summary">
           <span class="set-summary__fact">Offline storage: <strong id="set-storage">—</strong></span>
-          <span class="set-summary__fact">· Whole site: <strong id="set-total">—</strong></span>
+          <span class="set-summary__fact"><span class="set-summary__dot">· </span>Whole site: <strong id="set-total">—</strong></span>
           <span class="set-summary__spacer"></span>
           <button class="set-btn set-btn--primary" id="set-dl-all" type="button">Download everything</button>
           <button class="set-btn set-btn--danger" id="set-purge-all" type="button">Remove all</button>
         </div>
 
-        <div id="set-groups"></div>
+        <div id="set-groups">{offlineGroups.map((g) => (
+          <div class="set-grp" data-grp={g.id}>
+            <div class="set-grp__main">
+              <div class="set-grp__head"><span class="set-grp__label" set:html={g.label}></span><span class="set-grp__size">&nbsp;</span></div>
+              <div class="set-grp__desc" set:html={g.desc}></div>
+            </div>
+            <div class="set-grp__side">
+              <span class="set-grp__status">&nbsp;</span>
+              <div class="set-grp__btns"><button class="set-btn set-btn--dl" type="button" disabled>Download</button><button class="set-btn set-btn--rm" type="button" disabled>Remove</button></div>
+            </div>
+          </div>
+        ))}</div>
       </section>
 
       <section class="set-section" id="sync-section">

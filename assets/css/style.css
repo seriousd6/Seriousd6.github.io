@@ -855,6 +855,11 @@ span.term { font-weight: bold; color: var(--color-primary); }
 .topic-card p  { font-size: 0.95rem; color: var(--color-muted); margin: 0; }
 
 /* ── Footer ── */
+/* The page's content is at least a screen tall, so the footer starts below the screen. Pages that draw their
+   content in the browser (search, compare, the language lessons, the Apocrypha, reading plans) began with a short
+   placeholder: the footer showed under it and was pushed off the screen when the content came, a layout shift of
+   0.3 to 0.9. A short page (About) has its footer at the foot of the window. */
+body:has(> .site-footer) > main { min-height: 100vh; min-height: 100svh; }
 .site-footer {
   /* Candlelight: quiet hairline footer instead of the old oak slab */
   background: none;

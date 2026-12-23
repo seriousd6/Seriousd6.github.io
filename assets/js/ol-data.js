@@ -240,7 +240,7 @@ export async function _loadIdioms() {
 // VERIFY: After studying a Hebrew passage, DevTools → Network shows one request to
 //   cognate-families-hebrew.json and one to cognate-index-hebrew.json. No re-fetch on
 //   subsequent passages in the same language.
-export async function _loadCognates(lang) {
+async function _loadCognates_(lang) {
   var prefix = lang === 'greek' ? 'G' : 'H';
   if (_cognatesFamilies[prefix] !== null && _cognatesIndex[prefix] !== null) return;
   var langSlug = lang === 'greek' ? 'greek' : 'hebrew';
@@ -265,7 +265,7 @@ export async function _loadCognates(lang) {
 //   If the path moves, update the fetch URL.
 // VERIFY: After studying Matt 1:23, DevTools → Network shows one request to quotations.json.
 //   Click G3933 (παρθένος) in passage → "OT Source" section appears with three-column compare.
-export async function _loadOTinNT() {
+async function _loadOTinNT_() {
   if (_otInNtCache !== null) return;
   try {
     var arr = await fetch(_resolve('../../data/ot-in-nt/quotations.json')).then(function(r) { return r.ok ? r.json() : []; });
@@ -289,7 +289,7 @@ export async function _loadOTinNT() {
 //   to avoid loading OT author data when studying NT passages.
 // CHANGE? If author-freq-*.json path or schema changes, update _renderAuthorFreqSection().
 // VERIFY: Click G26 (ἀγάπη) in passage view → Author Frequency section appears at Student depth.
-export async function _loadAuthorFreq(lang) {
+async function _loadAuthorFreq_(lang) {
   var key = lang === 'greek' ? 'greek' : 'hebrew';
   if (_authorFreqCache[key] !== null) return;
   try {
@@ -303,7 +303,7 @@ export async function _loadAuthorFreq(lang) {
 // INTENT: Load semantic field (PMI co-occurrence) data for the given language.
 // CHANGE? If semantic-fields-*.json schema changes, update _renderSemanticSection().
 // VERIFY: Click H2617 (חֶסֶד) → Semantic Neighborhood shows אֱמֶת and אֱמוּנָה chips.
-export async function _loadSemanticFields(lang) {
+async function _loadSemanticFields_(lang) {
   var key = lang === 'greek' ? 'greek' : 'hebrew';
   if (_semanticCache[key] !== null) return;
   try {
@@ -318,7 +318,7 @@ export async function _loadSemanticFields(lang) {
 // CHANGE? If second-temple/context.json schema changes (strongs_keys or trigger_passages),
 //   update _renderSTContext() accordingly.
 // VERIFY: After studying any passage, DevTools → Network shows one request to context.json.
-export async function _loadSTContext() {
+async function _loadSTContext_() {
   if (_stContextCache !== null) return;
   try {
     var arr = await fetch(_resolve('../../data/second-temple/context.json')).then(function(r) { return r.ok ? r.json() : []; });
@@ -353,3 +353,15 @@ export async function _loadSynthesis(bookId) {
     _synthesisCache[bookId] = [];
   }
 }
+
+// The verse page now draws its tiles first and fetches the word panel's files after them, so a
+// panel opened meanwhile asks again while the first fetch is still running: these share it.
+var _inflight = {};
+function _share(key, fn) {
+  return _inflight[key] || (_inflight[key] = Promise.resolve(fn()).finally(function () { delete _inflight[key]; }));
+}
+export function _loadCognates(lang) { return _share('_loadCognates:' + lang, function () { return _loadCognates_(lang); }); }
+export function _loadOTinNT() { return _share('_loadOTinNT', _loadOTinNT_); }
+export function _loadSTContext() { return _share('_loadSTContext', _loadSTContext_); }
+export function _loadAuthorFreq(lang) { return _share('_loadAuthorFreq:' + lang, function () { return _loadAuthorFreq_(lang); }); }
+export function _loadSemanticFields(lang) { return _share('_loadSemanticFields:' + lang, function () { return _loadSemanticFields_(lang); }); }

@@ -1321,10 +1321,26 @@ function _wireRange(bookId, bookName, ch, key) {
 }
 function _refillScoped(bookId, bookName, ch, key) {
   _destroyMaps();
-  _fillKeywords(bookId, ch, key);
-  // "Where & when" maps moved to the Places tab (_renderPlaceTimeBlade) — built on demand there.
-  _fillConnections(bookId, bookName, ch, key);
+  // Key words and Connections fetch about 900 KB (the lexicon, the book's interlinear, echoes and
+  // cross-references). Started at once they held up the small files the outline and speakers
+  // wait for (the page's largest text, painted at about 5 s on a phone); they now start when the
+  // browser is idle after the panel is drawn, with their "Loading…" line in place from the start.
+  ['sd-keywords', 'sd-connections'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.innerHTML = '<p class="study-empty">Loading…</p>';
+  });
+  _afterPaint(function () {
+    if (_curKey !== key) return;
+    _fillKeywords(bookId, ch, key);
+    // "Where & when" maps moved to the Places tab (_renderPlaceTimeBlade) — built on demand there.
+    _fillConnections(bookId, bookName, ch, key);
+  });
   _fillBiblepedia(bookId, ch, key);
+}
+function _afterPaint(fn) {
+  var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 200); };
+  if (document.hidden) { setTimeout(fn, 0); return; }
+  requestAnimationFrame(function () { setTimeout(function () { idle(fn, { timeout: 1500 }); }, 0); });
 }
 
 // ── Main render ────────────────────────────────────────────────────────────

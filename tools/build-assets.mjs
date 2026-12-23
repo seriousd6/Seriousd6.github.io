@@ -398,3 +398,8 @@ await import('./build-search-index.mjs');
 // ── 8. Site index (docs/plans/search-site-wide.md, step 2) ─────────────────
 // Every page of the site, for the search window and the Search page's "On the site" group (assets/js/site-search.js).
 await import('./build-site-index.mjs');
+
+// ── 9. Module preloads ─────────────────────────────────────────────────────
+// Each page names the script files its entry imports, so they load with the page instead of
+// after the entry has been parsed (tools/modulepreload.mjs). Last: the file names come from step 1.
+(await import('./modulepreload.mjs')).writeModulePreloads();

@@ -416,6 +416,12 @@ function _getNextBook(bookId) {
 
 // ── Navigation ────────────────────────────────────────────────────────────────
 
+// The reader starts hidden (apocrypha.css .apoc-wait) and is shown whole once the first chapter is drawn.
+function _apocReveal() {
+  var l = document.querySelector('.apoc-layout.apoc-wait');
+  if (l) l.classList.remove('apoc-wait');
+}
+
 function _navigateTo(bookId, ch) {
   // INTENT: Central navigation handler — updates URL, controls, and renders text.
   //   Loads from APO_DATA_ROOT which contains all books (canonical + apocryphal).
@@ -435,8 +441,10 @@ function _navigateTo(bookId, ch) {
       _renderChapter(bookId, ch, chapters);
       var chSel = _getEl('apoc-ch-select');
       if (chSel) chSel.value = String(ch);
+      _apocReveal();
     })
     .catch(function () {
+      _apocReveal();
       if (!resultsEl) return;
       var verName = (_apoVersions.find(function (v) { return v.id === _currentVer; }) || {}).name || _currentVer;
       resultsEl.innerHTML = '<p class="apoc-msg apoc-msg--error">'
@@ -553,6 +561,7 @@ export function initApocryphaReader() {
     if (initBook) _navigateTo(initBook, initCh);
 
   }).catch(function (err) {
+    _apocReveal();
     var el = _getEl('apoc-reader-results');
     if (el) el.innerHTML = '<p class="apoc-msg apoc-msg--error">Failed to load reader: ' + escHtml(String(err)) + '</p>';
   });

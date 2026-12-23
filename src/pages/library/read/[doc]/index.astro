@@ -20,7 +20,7 @@ export async function getStaticPaths() {
   const root = path.resolve('./data/library');
   const index = JSON.parse(fs.readFileSync(path.join(root, 'index.json'), 'utf8'));
   return index.map(entry => {
-    let sections;
+    let sections, doc = null;
     if (entry.html_url) {
       // v2 format: the file root is a bare sequence of <section data-heading="…">
       // blocks; split on section starts (no closing-tag matching needed).
@@ -30,17 +30,40 @@ export async function getStaticPaths() {
         return { heading: m ? m[1] : '', html: chunk };
       });
     } else {
-      const doc = JSON.parse(fs.readFileSync(path.join(root, 'docs', `${entry.id}.json`), 'utf8'));
+      doc = JSON.parse(fs.readFileSync(path.join(root, 'docs', `${entry.id}.json`), 'utf8'));
       sections = (doc.sections || []).map(s => ({ heading: s.heading || '', html: s.html || '' }));
     }
     // What the reader needs from the catalog (lib-reader.js): this entry and its series' volumes.
     const series = entry.series ? index.filter(d => d.series === entry.series)
       .map(({ id, series, volume, volume_label, title }) => ({ id, series, volume, volume_label, title })) : [];
-    return { params: { doc: entry.id }, props: { entry, sections, series } };
+    // What the reader's own header shows (lib-reader.js _render: doc, else the catalog entry).
+    const head = { title: (doc && doc.title) || entry.title, type: (doc && doc.type) || entry.type || '', year: (doc && doc.year) || entry.year || null };
+    return { params: { doc: entry.id }, props: { entry, sections, series, head } };
   });
 }
 
-const { entry, sections, series } = Astro.props;
+const { entry, sections, series, head } = Astro.props;
+// The header is drawn as lib-reader.js _render draws it, so the reader's own replaces it without
+// moving the text below (it had a different title row and no text-size buttons: a 45 px jump).
+// Keep these in step with _TYPE_BADGE, _TYPE_LABEL, _sectionLabel and _textControlsHtml there.
+const TYPE_BADGE = {
+  creed: 'ecumenical', confession: 'reformed', catechism: 'reformed', canons: 'reformed',
+  council: 'ecumenical', encyclical: 'roman-catholic', father: 'patristic',
+  apologetics: 'patristic', commentary: 'reformed', devotional: 'ecumenical',
+  history: 'ecumenical', liturgy: 'ecumenical', sermon: 'ecumenical',
+};
+const TYPE_LABEL = {
+  creed: 'Creed', confession: 'Confession', catechism: 'Catechism', canons: 'Canons',
+  council: 'Council', encyclical: 'Encyclical', father: 'Church Father',
+  apologetics: 'Apologetics', commentary: 'Commentary', devotional: 'Devotional',
+  history: 'History', liturgy: 'Liturgy', sermon: 'Sermon', reference: 'Reference',
+  apocrypha: 'Apocrypha', philosophy: 'Philosophy',
+};
+const badge = entry.tradition || TYPE_BADGE[head.type] || 'ecumenical';
+const badgeLabel = TYPE_LABEL[head.type] || head.type;
+const partsLabel = head.type === 'catechism' ? (sections.length === 1 ? 'Question' : 'Questions') : (sections.length === 1 ? 'Part' : 'Parts');
+const FONT_LABELS = { sm: 'A−', md: 'A', lg: 'A+', xl: 'A++' };
+const volumes = series.length >= 2 ? [...series].sort((a, b) => (a.volume || 0) - (b.volume || 0)) : [];
 // Inline JSON: "<" escaped so no text in it can close the script element.
 const pageJson = JSON.stringify({ entry, series }).replace(/</g, '\\u003c');
 const STATIC_CAP = 120_000; // chars of section HTML rendered statically
@@ -53,7 +76,6 @@ for (const s of sections) {
   shown.push(s);
 }
 const truncated = shown.length < sections.length;
-const meta = [entry.author, entry.year ? String(entry.year) : null].filter(Boolean).join(' · ');
 const TYPE_NOTES = {
   overview: 'A study overview written for this site, with quotations — not the work itself.',
   selections: 'Selections — not the complete work.',
@@ -61,9 +83,17 @@ const TYPE_NOTES = {
 };
 const typeNote = TYPE_NOTES[entry.textType] || '';
 const description = (entry.desc ||`${entry.title} — full text in the Kingdom Bible Study library.`).slice(0, 158);
+// The reader (lib-reader.js) asks for the work's file only once its modules and the Bible list
+// have loaded: about 2 s after the page on a phone. Preloaded, it is here by then. Not for the
+// few very large works, which would compete with the page's own files for the connection.
+const srcRel = entry.html_url ? `html/${entry.html_url}` : `docs/${entry.id}.json`;
+let srcBytes = Infinity;
+try { srcBytes = fs.statSync(path.resolve('./data/library', srcRel)).size; } catch {}
+const preloadSrc = srcBytes < 600_000 ? `/data/library/${srcRel}` : null;
 ---
 
 <Base entry="lib-reader" title={`${entry.title} — Library — Kingdom Bible Study`} description={description}>
+{preloadSrc && <Fragment slot="head"><link rel="preload" href={preloadSrc} as="fetch" crossorigin="anonymous"></Fragment>}
 <Fragment slot="head-end">
 <link rel="stylesheet" href="/assets/css/library.css"><link rel="stylesheet" href="/assets/css/lib-reader.css"><link rel="stylesheet" href="/assets/css/notes.css" />
 </Fragment>
@@ -72,11 +102,19 @@ const description = (entry.desc ||`${entry.title} — full text in the Kingdom B
 
       <div class="lr-header" id="lib-reader-header">
         <a class="lr-back" href="/library/">← Library</a>
-        <h1 class="lr-title">{entry.title}</h1>
-        {meta && <p class="lr-meta">{meta}</p>}
-        {entry.desc && <p class="lr-desc">{entry.desc}</p>}
+        <div class="lr-title-row">
+          <h1 class="lr-doc-title">{head.title}</h1>
+          <button class="lr-find-btn" id="lr-find-btn" title="Find in document" aria-label="Find in document">&#x1F50D;</button>
+        </div>
+        <div class="lib-meta">
+          <span class={`lib-badge lib-badge--${badge}`}>{badgeLabel}</span>
+          {head.year && <span>{String(head.year)}</span>}
+          {entry.author && <span>{entry.author}</span>}
+          {sections.length > 1 && <span>{sections.length} {partsLabel}</span>}
+          <span class="lr-section-counter" id="lr-section-counter"></span>
+        </div>
         {typeNote && <p class={`lr-texttype lr-texttype--${entry.textType}`}>{typeNote}</p>}
-        {(entry.readingLevel || entry.modernVersion || entry.modernOf) && (
+        {(entry.readingLevel || entry.language || entry.modernVersion || entry.modernOf) && (
           <div class="lr-about-row">
             {entry.readingLevel && <span class={`lr-level lr-level--${entry.readingLevel.toLowerCase()}`}>{entry.readingLevel} · grade {entry.readingGrade}</span>}
             {entry.language && <span class="lr-lang-note">{entry.language}</span>}
@@ -104,6 +142,18 @@ const description = (entry.desc ||`${entry.title} — full text in the Kingdom B
             </ul>
           </div>
         )}
+        <div class="lr-text-controls" role="group" aria-label="Text size and spacing">
+          {Object.entries(FONT_LABELS).map(([k, l]) => <button class="lr-text-btn" data-font={k} aria-pressed={String(k === 'md')} aria-label={`Text size ${l}`}>{l}</button>)}
+          <button class="lr-text-btn lr-lh-btn" data-lh="next" aria-label="Line spacing: normal (change)" title="Line spacing: normal">&#8801;</button>
+        </div>
+        {volumes.length > 0 && (
+          <div class="lr-reader-volumes">
+            {volumes.map(v => <a class={`lr-vol-chip${v.id === entry.id ? ' lr-vol-chip--active' : ''}`} href={`?doc=${encodeURIComponent(v.id)}`}>{v.volume_label || v.title}</a>)}
+          </div>
+        )}
+        {/* lib-notes.js adds this bar when the reader opens the work (in the same task that redraws
+            the header); drawn here too, so its arrival does not push the text down 44 px. */}
+        <div class="nb-bar"><button type="button" class="nb-menu__btn" id="nb-place">Save my place</button><span class="nb-tip">Select any words to highlight, note or save them.</span><details class="nb-here" id="nb-here" hidden><summary></summary><ol></ol></details></div>
       </div>
 
       <div class="lr-layout">
@@ -115,6 +165,12 @@ const description = (entry.desc ||`${entry.title} — full text in the Kingdom B
             </ol>
           </div>
         </aside>
+        {sections.length > 1 && (
+          /* The reader shows a work of several parts one part at a time, with its own menu, and hides
+             this list (lib-reader.js _render); hidden as the page is read, the text no longer slides
+             220 px sideways when it does. Without scripts the list stays. */
+          <script is:inline>document.currentScript.previousElementSibling.hidden = true;</script>
+        )}
 
         <div class="lr-main" id="lib-reader-content">
           {shown.map((s, i) => (

@@ -19,6 +19,12 @@
   .apoc-main    { grid-column: 2; grid-row: 1; }
 }
 
+/* The reader is shown once its first chapter, chapter list and tradition chips are drawn
+   (apocrypha-reader.js _apocReveal). They began empty and pushed the text down as they filled (a layout
+   shift of 0.9 on a phone). Without scripts, or if they fail, it shows after 3 s anyway. */
+.apoc-layout.apoc-wait { visibility: hidden; animation: apoc-reveal 0s 3s forwards; }
+@keyframes apoc-reveal { to { visibility: visible; } }
+
 /* ── Sidebar ─────────────────────────────────────────────── */
 .apoc-sidebar {
   position: sticky;

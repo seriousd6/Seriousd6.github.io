@@ -139,11 +139,16 @@
 
   function renderGroups() {
     var host = $('set-groups');
-    host.innerHTML = '';
+    // The page draws a card for each category (src/pages/settings/index.astro) so the list keeps
+    // its height while the lists load; each is filled in place here, an empty category removed.
+    var built = {};
+    Array.prototype.forEach.call(host.querySelectorAll('.set-grp[data-grp]'), function (el) { built[el.dataset.grp] = el; });
     manifest.groups.forEach(function (g) {
-      if (!g.count) return;
+      var card = built[g.id];
+      delete built[g.id];
+      if (!g.count) { if (card) card.remove(); return; }
       var stored = isStored(g.id), current = isCurrent(g.id);
-      var card = document.createElement('div');
+      if (!card) { card = document.createElement('div'); host.appendChild(card); }
       card.className = 'set-grp';
       card.innerHTML =
         '<div class="set-grp__main">' +
@@ -164,11 +169,11 @@
             '<button class="set-btn set-btn--rm" id="grp-rm-' + g.id + '" type="button">Remove</button>' +
           '</div>' +
         '</div>';
-      host.appendChild(card);
       $('grp-dl-' + g.id).addEventListener('click', function () { download(g.id); });
       $('grp-rm-' + g.id).addEventListener('click', function () { purge(g.id); });
       refreshButtons(g.id);
     });
+    Object.keys(built).forEach(function (id) { built[id].remove(); });
   }
 
   function totalBytes() { return manifest.groups.reduce(function (s, g) { return s + g.bytes; }, 0); }

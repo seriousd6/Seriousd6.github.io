@@ -94,7 +94,9 @@ export function initLibReaderPage() {
     return;
   }
 
-  content.innerHTML = '<p class="lr-loading">Loading…</p>';
+  // The built page already shows the text (src/pages/library/read/[doc]): keep it on screen until
+  // the paged reader is ready, rather than a "Loading…" line for two to five seconds on a phone.
+  if (!content.querySelector('.lr-doc-section')) content.innerHTML = '<p class="lr-loading">Loading…</p>';
 
   // Retry up to 2 times with 900ms delay — handles transient network errors on large files
   function fetchRetry(url, retries) {

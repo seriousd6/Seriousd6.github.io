@@ -45,8 +45,7 @@ import Base from '../../layouts/Base.astro';
 
     <!-- ══════════════════════════ PLANS PANEL ══════════════════════════════ -->
     <div id="disc-plans" class="disc-panel disc-body" role="tabpanel" aria-labelledby="disc-tab-plans" hidden="">
-      <p class="plans-loading" id="plans-list-msg">Loading plans…</p>
-      <div id="plans-list"></div>
+      <div id="plans-list"><p class="plans-loading" id="plans-list-msg">Loading plans…</p></div>
     </div>
 
     <!-- ══════════════════════════ DEVOTIONALS PANEL ════════════════════════ -->
@@ -832,13 +831,12 @@ import Base from '../../layouts/Base.astro';
     function unenrollPlan(id){if(!confirm('Remove this reading plan and all progress?'))return;PS().stopPlan(id);loadAndRenderPlans();}
 
     function loadAndRenderPlans() {
-      var listEl=document.getElementById('plans-list');
-      if (listEl) listEl.innerHTML='<p class="plans-loading">Loading…</p>';
+      /* The first message sits inside the list and the cards replace it in place; on a
+         reload (after Start or Unenroll) the old cards stay until the new ones are ready.
+         A separate message above the list moved the cards up when it was hidden. */
       Promise.all(PLAN_IDS.map(function(id){
         return fetch(PLANS_ROOT+'/'+id+'.json').then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
       })).then(function(plans){
-        var msg=document.getElementById('plans-list-msg');
-        if (msg) msg.setAttribute('hidden','');
         _planCache=plans.filter(Boolean);
         renderAllPlans(_planCache);
       });

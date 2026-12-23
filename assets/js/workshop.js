@@ -821,8 +821,8 @@ async function _studyPassage(refStr) {
   // CHANGE? If the dossier selector (#ws-dossier) changes, update the querySelector below.
   // VERIFY: Study Romans 8:1, click "Export Study Sheet" → print dialog opens; preview shows
   //   passage ref, word tiles, current dossier entry, user notes.
-  const actionsBar = document.getElementById('sw-passage-actions');
-  if (actionsBar) actionsBar.hidden = false;
+  // The notes and the export bar are shown with the tiles (_showPassageExtras): shown before them,
+  // they sat at the top of the column and were pushed 670 px down when the tiles and tabs came.
   const exportBtn = document.getElementById('sw-export-sheet-btn');
   if (exportBtn) {
     exportBtn.onclick = function() { _exportStudySheet(parsed, noteKey); };
@@ -830,7 +830,11 @@ async function _studyPassage(refStr) {
 
   try {
     const lang = NT_BOOKS.has(parsed.bookId) ? 'greek' : 'hebrew';
-    const [interData, strongsDict, particles, bibleBook] = await Promise.all([
+    // The tiles, their banner and the default tab need only these; the word panel's own data
+    // (cognates, quotations, author counts, related words, context: about 300 KB) loads once the
+    // tiles are drawn. The word panel and the Intertextual tab wait for theirs, so a quick tap
+    // still sees everything. Before, the tiles waited for all thirteen files (LCP about 4 s).
+    const [interData, strongsDict, particles, bibleBook, , , , , parsing] = await Promise.all([
       loadInterlinear(parsed.bookId),
       loadStrongs(lang),
       _loadParticles(lang),
@@ -839,17 +843,25 @@ async function _studyPassage(refStr) {
       _loadLiterary(),
       _loadIdioms(),
       _loadCultural(),
-      _loadCognates(lang),
-      _loadOTinNT(),
-      _loadSTContext(),
-      _loadAuthorFreq(lang),
-      _loadSemanticFields(lang),
+      loadParsing(),
     ]);
     _interData = interData;
-    _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook, await loadParsing());
+    _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBook, parsing);
+    _showPassageExtras();
+    setTimeout(function () {
+      [_loadCognates(lang), _loadOTinNT(), _loadSTContext(), _loadAuthorFreq(lang), _loadSemanticFields(lang)]
+        .forEach(function (p) { Promise.resolve(p).catch(function () {}); });
+    }, 0);
   } catch (err) {
     if (tilesEl) tilesEl.innerHTML = '<span class="sw-ptile-loading">Could not load interlinear data.</span>';
+    _showPassageExtras();
   }
+}
+function _showPassageExtras() {
+  ['sw-passage-notes', 'sw-passage-actions'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.hidden = false;
+  });
 }
 
 // INTENT: Render the Literary Structure tab content for the current passage.
@@ -1518,15 +1530,23 @@ function _renderPassageTiles(parsed, interData, strongsDict, particles, bibleBoo
           } else if (btn.dataset.tab === 'cultural') {
             tabCont.innerHTML = _renderCulturalTab(parsed);
           } else if (btn.dataset.tab === 'intertextual') {
-            // SW-K: Render OT-in-NT panel for the current passage
-            var quotations = _findRelevantQuotations();
-            if (quotations.length) {
-              tabCont.innerHTML = _renderOTinNTPanel(quotations);
-              // Re-wire any .ref links the panel introduced
-              if (window.wireRefLinks) window.wireRefLinks(tabCont);
-            } else {
-              tabCont.innerHTML = '<p class="sw-tab-stub">No formal OT quotations identified in this passage. '
-                + 'See the Literary Structure tab for allusions and echoes.</p>';
+            // SW-K: Render OT-in-NT panel for the current passage (its file loads after the tiles)
+            var showQuotes = function () {
+              if (!btn.classList.contains('sw-tab-btn--active')) return;   // another tab since
+              var quotations = _findRelevantQuotations();
+              if (quotations.length) {
+                tabCont.innerHTML = _renderOTinNTPanel(quotations);
+                // Re-wire any .ref links the panel introduced
+                if (window.wireRefLinks) window.wireRefLinks(tabCont);
+              } else {
+                tabCont.innerHTML = '<p class="sw-tab-stub">No formal OT quotations identified in this passage. '
+                  + 'See the Literary Structure tab for allusions and echoes.</p>';
+              }
+            };
+            if (_otInNtCache) showQuotes();
+            else {
+              tabCont.innerHTML = '<p class="sw-tab-stub sw-tab-stub--loading">Loading quotations…</p>';
+              Promise.resolve(_loadOTinNT()).catch(function () {}).then(showQuotes);
             }
           } else if (btn.dataset.tab === 'synthesis') {
             // SW-M: Load per-book synthesis data lazily, then render
