@@ -4,8 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: 09f00a213 (2026-12-22; B - Mgr updates this line after each refresh). Everything sent so far is on
-  it: Step 8 through Jude, all of Genesis and Psalms 1-77 (B - Reader), all 66 book zooms and book-shapes (B - Visuals), site-wide and faster search (N - Bible Study).
+- Box at: 58c31a081 (2026-12-22 21:00; B - Mgr updates this line after each refresh). Everything sent so far is on
+  it: Step 8 through Jude, all of Genesis and Psalms 1-88 (B - Reader), all 66 book zooms and book-shapes (B - Visuals), site-wide and faster search (N - Bible Study).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -30,6 +30,7 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## Watch
 
+- Step 14 (Answers become Biblepedia Questions, N - Bible Study): when piece 1 is on the box, run their checks and tell the apologist.
 - [x] Dependabot: 6 domutils alerts (#66-71, 2 high, 4 moderate) dismissed 2026-12-22 on David's word as "code not used".
   domutils 3.2.2 comes only via astro > svgo > css-select; Astro loads svgo only if `svgoOptimizer` is set in astro.config.mjs,
   which the site doesn't do. Build-time only. If SVG optimizing is ever turned on, re-check (fix is domutils 4.1+, needs css-select 7).
