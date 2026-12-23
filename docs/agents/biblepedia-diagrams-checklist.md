@@ -95,12 +95,12 @@ to add to our diagrams library". Smallest first; doctrine goes to N - theology.
 
 - [x] Who was alive in Jesus' day (`alive-in-jesus-day`, live 2026-12-22): lifespans of the Herods, governors, high priests, John, Jesus, the apostles, Paul
 - [x] Weights and measures ladders (`weights-and-measures`, new kind `measures`): length, dry, liquid, NT distance; solid where Scripture gives the step, outlined where later writings do. Weights stay on `money-in-wages`. Not done: length drawn on a human figure
-- [ ] More word barcodes: redeem, peace, mercy, light
+- [x] More word barcodes: redeem, peace, mercy, light (8ba32426e)
 - [x] Creeds' structure (`apostles-creed`, with the Nicene wording in its views): Apostles' and Nicene by their three articles, each line with its Scripture
 - [x] Dispensational and covenant theology side by side (`dispensational-and-covenant`)
-- [ ] Church history tree: East and West, the Reformation, the main traditions (the councils are `seven-councils`)
-- [ ] Chiasms: a few well-attested passages, each with who proposed it
-- [ ] Cross-reference arcs: the whole Bible, and one book's arcs on its article
+- [x] Church history tree (`church-family-tree`, a844c291c): East and West, the Reformation, the main traditions (the councils are `seven-councils`)
+- [x] Chiasms (`chiasms`, new kind `chiasm`; 8ba32426e): a few well-attested passages, each with who proposed it
+- [x] Cross-reference arcs (`cross-reference-arcs`, new kind `arcs`): the strongest 5,000 chapter pairs from OpenBible's votes; a book picker, and each book's article opens it with that book picked
 - [ ] People network: who appears with whom, for a person's article
 - [x] Gospel illustrations: the idea only, inside `salvation-pictures`, `two-ways` and `romans-road` (with Romans' whole argument)
 - [ ] A book poster that does not repeat the zooms: one sample, shown to David before more

@@ -1733,6 +1733,67 @@ function _glyph(g) {
 // d.ladders: [{title, sub?, rows: [{unit, size, ref, src: 'text'|'later', parts?, of?, a?, note?}]}]
 // ── Chiasm (a passage whose parts mirror each other: A B C ... C' B' A', set in by depth) ───
 // d.figures: [{title, ref, by, note?, lines: [{k: 'A' | "A'" | 'X', t, ref?}]}]; X is the centre.
+// ── Arcs (cross-references: the books end to end, an arc for each strong link between two chapters) ──
+// d.axis, d.total as for barcodes; d.arcs: flat [x1, x2, weight class 0-3, ...] in verse positions; d.top: [{n, books, pairs}].
+var ARC_W = 1000, ARC_X0 = 12, ARC_X1 = 988, ARC_BASE = 500;
+function _arcX(d, v) { return ARC_X0 + (ARC_X1 - ARC_X0) * v / d.total; }
+function _arcPath(d, i) {
+  var a = _arcX(d, d.arcs[i]), b = _arcX(d, d.arcs[i + 1]), r = ((b - a) / 2).toFixed(1);
+  return 'M' + a.toFixed(1) + ' ' + ARC_BASE + 'A' + r + ' ' + r + ' 0 0 1 ' + b.toFixed(1) + ' ' + ARC_BASE;
+}
+function _arcBook(books, v) { for (var i = books.length - 1; i >= 0; i--) if (v >= books[i].at) return i; return 0; }
+function _arcPicked(d, pick) {             // one path: every drawn arc with an end in book pick
+  if (pick < 0) return '';
+  var books = _bcBooks(d), out = [];
+  for (var i = 0; i < d.arcs.length; i += 3)
+    if (_arcBook(books, d.arcs[i]) === pick || _arcBook(books, d.arcs[i + 1]) === pick) out.push(_arcPath(d, i));
+  return out.join('');
+}
+function _arcsSvg(d, pick) {
+  var books = _bcBooks(d), paths = ['', '', '', ''], out = [];
+  for (var i = 0; i < d.arcs.length; i += 3) paths[d.arcs[i + 2]] += _arcPath(d, i);
+  paths.forEach(function (p, w) { out.push('<path class="bp-dg-arc is-w' + w + '" d="' + p + '"/>'); });
+  out.push('<path class="bp-dg-arc-on" d="' + _arcPicked(d, pick) + '"/>');
+  books.forEach(function (o, k) {
+    var x0 = _arcX(d, o.at), x1 = _arcX(d, o.at + o.b.v);
+    out.push('<rect class="bp-dg-shelf-book is-' + _e(o.b.k) + (k === pick ? ' is-picked' : '') + '" data-book="' + k + '" x="' + x0.toFixed(2) +
+      '" y="' + (ARC_BASE + 4) + '" width="' + Math.max(0.6, x1 - x0).toFixed(2) + '" height="14"><title>' + _e(o.b.n) + '</title></rect>');
+  });
+  var nt = books.filter(function (o) { return o.b.n === 'Matthew'; })[0], xn = _arcX(d, nt.at);
+  out.push('<text class="bp-dg-bc-testament" x="' + ((ARC_X0 + xn) / 2).toFixed(1) + '" y="' + (ARC_BASE + 34) + '">Old Testament</text>' +
+    '<text class="bp-dg-bc-testament" x="' + ((xn + ARC_X1) / 2).toFixed(1) + '" y="' + (ARC_BASE + 34) + '">New Testament</text>');
+  return '<svg xmlns="' + SVGNS + '" class="bp-dg bp-dg--arcs' + (pick >= 0 ? ' is-picking' : '') + '" viewBox="0 0 ' + ARC_W + ' ' + (ARC_BASE + 42) +
+    '" width="' + ARC_W + '" height="' + (ARC_BASE + 42) + '" role="img" aria-label="' +
+    _e('Arcs joining chapters that cross-reference each other, ' + d.arcs.length / 3 + ' pairs; the list below gives each book\u2019s strongest links') + '">' + out.join('') + '</svg>';
+}
+function _arcsHtml(d, slug) {
+  var books = _bcBooks(d), pick = -1;
+  books.forEach(function (o, k) { if (o.b.a && o.b.a === slug) pick = k; });
+  var opts = '<option value="-1">All books</option>' + books.map(function (o, k) {
+    return '<option value="' + k + '"' + (k === pick ? ' selected' : '') + '>' + _e(o.b.n) + '</option>';
+  }).join('');
+  var list = d.top.map(function (t) {
+    return '<li><b>' + _e(t.n) + '</b>: most linked with ' + _e(t.books.join(', ')) + (t.pairs.length ? '; strongest: ' + _e(t.pairs.join('; ')) : '') + '</li>';
+  }).join('');
+  return '<p class="bp-dg-arcs-pick"><label>Show the links of <select class="bp-dg-arcs-select">' + opts + '</select></label></p>' +
+    '<div class="bp-diagram__scroll" tabindex="0">' + _arcsSvg(d, pick) + '</div>' +
+    '<details class="bp-dg-words"><summary>Each book\u2019s strongest links, in words</summary><ul class="bp-dg-arcs-list">' + list + '</ul></details>';
+}
+function _wireArcs(fig, d) {
+  if (!fig) return;
+  var sel = fig.querySelector('.bp-dg-arcs-select'), svg = fig.querySelector('svg.bp-dg--arcs');
+  var set = function (k) {
+    sel.value = String(k);
+    svg.classList.toggle('is-picking', k >= 0);
+    svg.querySelector('.bp-dg-arc-on').setAttribute('d', _arcPicked(d, k));
+    svg.querySelectorAll('rect[data-book]').forEach(function (r) { r.classList.toggle('is-picked', +r.getAttribute('data-book') === k); });
+  };
+  sel.addEventListener('change', function () { set(+sel.value); });
+  svg.querySelectorAll('rect[data-book]').forEach(function (r) {
+    r.addEventListener('click', function () { var k = +r.getAttribute('data-book'); set(+sel.value === k ? -1 : k); });
+  });
+}
+
 function _chiasmHtml(d, slug) {
   var ABC = 'ABCDEFGHIJ';
   return '<div class="bp-dg-chiasms">' + d.figures.map(function (f) {
@@ -1810,6 +1871,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'cards' ? _cardsHtml(d, slug)
            : d.kind === 'measures' ? _measuresHtml(d, slug)
            : d.kind === 'chiasm' ? _chiasmHtml(d, slug)
+           : d.kind === 'arcs' ? _arcsHtml(d, slug)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
            : d.kind === 'zoom' ? '<div class="bp-diagram__scroll" tabindex="0">' + _zoomSvg(d) + '</div>' + _zoomList(d)
            : d.kind === 'shapes' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shapesSvg(d, slug) + '</div>' + _shapesList(d, slug)
@@ -1904,6 +1966,7 @@ function _mount(mount, ds, slug) {
       mount.innerHTML = ds.map(function (x) { return _figureHtml(x[0], x[1], slug); }).join('');
       ds.forEach(function (x) {
         if (x[0].kind === 'plan' || x[0].kind === 'wheel') _wirePlan(mount.querySelector('#diagram-' + x[0].id), x[0]);
+        if (x[0].kind === 'arcs') _wireArcs(mount.querySelector('#diagram-' + x[0].id), x[0]);
       });
       wireRefLinks(mount);
       // a folded diagram opened later: bring the marked member into view inside its scroller

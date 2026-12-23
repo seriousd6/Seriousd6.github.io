@@ -2864,3 +2864,18 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 .bp-dg-chi__k { display: inline-block; min-width: 1.6em; color: var(--c); }
 .bp-dg-chi__line.is-mid { border-left-width: 5px; font-weight: 600; background: var(--color-surface-2, rgba(0,0,0,.04)); }
 .bp-dg-chi__note { margin: .35rem 0 0; font-size: .82rem; font-style: italic; color: var(--color-text-muted, #666); }
+
+/* ── Arcs: cross-references between chapters ── */
+.bp-dg--arcs .bp-dg-arc { fill: none; stroke: var(--color-text, #222); stroke-width: .6; }
+.bp-dg--arcs .bp-dg-arc.is-w0 { stroke-opacity: .05; }
+.bp-dg--arcs .bp-dg-arc.is-w1 { stroke-opacity: .1; }
+.bp-dg--arcs .bp-dg-arc.is-w2 { stroke-opacity: .2; }
+.bp-dg--arcs .bp-dg-arc.is-w3 { stroke-opacity: .4; stroke-width: .9; }
+.bp-dg--arcs.is-picking .bp-dg-arc { stroke-opacity: .03; }
+.bp-dg--arcs .bp-dg-arc-on { fill: none; stroke: #b7791f; stroke-width: .9; stroke-opacity: .55; }
+[data-theme="dark"] .bp-dg--arcs .bp-dg-arc-on { stroke: #e0a84a; }
+.bp-dg--arcs rect[data-book] { cursor: pointer; }
+.bp-dg--arcs rect.is-picked { stroke: var(--color-text, #222); stroke-width: 1.5; }
+.bp-dg-arcs-pick { margin: .5rem 1rem 0; font-size: .9rem; }
+.bp-dg-arcs-select { margin-left: .4rem; font: inherit; }
+.bp-dg-arcs-list { columns: 2 22rem; font-size: .85rem; margin: .4rem 1rem; padding-left: 1rem; }
