@@ -4,8 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: f486f870f (2026-12-22 18:20; B - Mgr updates this line after each refresh). Everything sent so far is on
-  it: Step 8 through Jude plus Genesis 1-29 (B - Reader), all 66 book zooms and book-shapes (B - Visuals), site-wide and faster search (N - Bible Study).
+- Box at: c0518604c (2026-12-22 19:05; B - Mgr updates this line after each refresh). Everything sent so far is on
+  it: Step 8 through Jude plus Genesis 1-44 (B - Reader), all 66 book zooms and book-shapes (B - Visuals), site-wide and faster search (N - Bible Study).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -27,6 +27,11 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 - [x] B - Reader finished David's 2026-12-21 list of study guides; B - Visuals the diagram queue (57); B - Biblepedia maps step 3
   (Leaflet gone); N - theology Step 8 items 1-3.
 - [x] Lane guides: every running session asked to bring its guide up to date (2026-12-22).
+
+## Watch
+
+- Search benchmark 96 (was 97), noted 2026-12-22 by N - Bible Study: the drop comes from the Step 8 Genesis refresh's data
+  (79bac2108, 333fb804c), not search code; old and new code score the same on the same data. They re-tune when Step 8 ends.
 
 ## Waiting for David
 
