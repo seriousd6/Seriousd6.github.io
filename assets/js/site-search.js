@@ -69,6 +69,12 @@ export function createSiteSearch(getJson) {
     return Promise.all(list.map(function (k) {
       if (kd[k]) return kd[k];
       return get('d/' + k + '.json').then(function (f) {
+        // The Library's sections come by work ({ l: [[work id, work, [titles]]] }): each row's address is made here.
+        if (f && f.l && !f.d) {
+          var rows = [];
+          f.l.forEach(function (w) { w[2].forEach(function (t, i) { rows.push([t, '/library/read/?doc=' + w[0] + '&section=' + i, w[1]]); }); });
+          f = { d: rows };
+        }
         if (!f || !f.d) return null;
         if (!kd[k]) kd[k] = { k: k, first: head.ranges[k][0], d: f.d, low: f.d.map(function (x) { return fold(x[0]); }) };
         return kd[k];

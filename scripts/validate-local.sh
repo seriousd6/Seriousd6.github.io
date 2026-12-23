@@ -32,6 +32,6 @@ echo "[$js_ok] node --check (every module)"; [ $js_ok -ne 0 ] && fail=$((fail+1)
 step npm run build
 step node tools/test-sw-data-cache.mjs
 step grep -q "stamped by tools/stamp-data-versions.mjs" dist/sw.js
-if [ "$1" = "--pages" ]; then step node tools/check-pages.mjs; grep -E "pages pass|questions find|^FAIL" "$LOG" | sed 's/^/    /' | head -8; fi
+if [ "$1" = "--pages" ]; then step node tools/check-pages.mjs; grep -E "pages pass|questions .*find|^FAIL" "$LOG" | sed 's/^/    /' | head -10; fi
 
 echo "DONE rc=$fail"

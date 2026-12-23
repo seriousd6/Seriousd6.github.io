@@ -7,7 +7,8 @@
  * Output: dist/assets/search-index/site/
  *   head.json        { kinds: {code: [label, plural]}, works: [title…], ranges: {code: [first id, count]},
  *                      split: [every prefix whose word piece was cut again] }: small, read first by every search
- *   d/<code>.json    one kind's documents, ids first … first+count-1: { d: [[title, address, work?, names?], …] }; a
+ *   d/<code>.json    one kind's documents, ids first … first+count-1: { d: [[title, address, work?, names?], …] }
+ *                    (d/l.json, the Library's sections, by work instead: { l: [[work id, work?, [titles…]], …] }); a
  *                    site page's names are the phrases of its description, matched whole or as their start.
  *                    The documents are sorted by kind, so a search kept to some kinds reads only theirs
  *                    (Biblepedia's a + b: about 45 KB compressed of the whole site's 220).
@@ -116,7 +117,9 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/biblepedia/articles'))) {
   const first = text(a.intro).split(/(?<=[.!?])\s/)[0].slice(0, 300);
   const head = secs.map((s) => s.title || s.heading || '').join(' ') + ' ' + (a.aliases || []).join(' ') + ' ' + first;
   const body = [a.intro, ...secs.map((s) => s.html || s.text || s.body || '')].map(text).join(' ');
-  add('b', a.term, '/biblepedia/' + a.id + '/', a.intro, { title: a.term + ' ' + (a.hitchcock_meaning || ''), head, body });
+  // An id that is not safe in a path ("athanasian;-creed") has no page of its own: ?a=<id>, as biblepedia.js links it.
+  const bpUrl = /^[a-z0-9.-]+$/.test(a.id) ? '/biblepedia/' + a.id + '/' : '/biblepedia/?a=' + encodeURIComponent(a.id);
+  add('b', a.term, bpUrl, a.intro, { title: a.term + ' ' + (a.hitchcock_meaning || ''), head, body });
 }
 
 /* ── The Library: each work, and each of its sections with the whole of its text ── */
@@ -213,9 +216,24 @@ const ranges = {}, byKind = {};
 docs.forEach((d, id) => { if (!ranges[d.k]) ranges[d.k] = [id, 0]; ranges[d.k][1]++; byKind[d.k] = (byKind[d.k] || 0) + 1; });
 fs.writeFileSync(path.join(OUT, 'head.json'), JSON.stringify({ _v: V, kinds: KINDS, works, ranges, split: split.sort() }));
 let docBytes = 0;
+// The Library's sections, the largest list (7,459 rows, about two thirds of the whole site's), are written by work:
+// [[work id, the work's line beneath, [title of section 0, 1, …]], …]; site-search.js makes each row's address from
+// them. A title is cut at 120 letters, which is more than a row shows; all its words stay in the word index.
+function libraryRows(list) {
+  const out = []; let cur = null;
+  for (const d of list) {
+    const m = /^\/library\/read\/\?doc=([^&]+)&section=(\d+)$/.exec(d.u);
+    if (!m) return null;
+    if (!cur || cur[0] !== m[1]) { if (out.some((w) => w[0] === m[1])) return null; cur = [m[1], d.work == null ? null : d.work, []]; out.push(cur); }
+    if (+m[2] !== cur[2].length) return null;   // sections in order from 0, or the plain list is written
+    cur[2].push(d.t.length > 120 ? d.t.slice(0, 120).replace(/\s\S*$/, '') + '…' : d.t);
+  }
+  return out;
+}
 for (const k in ranges) {
-  const [first, n] = ranges[k];
-  const json = JSON.stringify({ _v: V, d: docs.slice(first, first + n).map((d) => d.names ? [d.t, d.u, d.work == null ? null : d.work, d.names] : d.work == null ? [d.t, d.u] : [d.t, d.u, d.work]) });
+  const [first, n] = ranges[k], list = docs.slice(first, first + n), lib = k === 'l' ? libraryRows(list) : null;
+  if (k === 'l' && !lib) console.warn('[site-index] Library sections out of order: written as a plain list');
+  const json = JSON.stringify(lib ? { _v: V, l: lib } : { _v: V, d: list.map((d) => d.names ? [d.t, d.u, d.work == null ? null : d.work, d.names] : d.work == null ? [d.t, d.u] : [d.t, d.u, d.work]) });
   fs.writeFileSync(path.join(OUT, 'd', k + '.json'), json); docBytes += json.length;
 }
 for (let i = 0; i * 100 < docs.length; i++) fs.writeFileSync(path.join(OUT, 'ds', i + '.json'), JSON.stringify({ _v: V, d: docs.slice(i * 100, i * 100 + 100).map((d) => d.d) }));

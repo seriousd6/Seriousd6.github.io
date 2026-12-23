@@ -1125,7 +1125,25 @@ async function measureSlips() {
   }
   return out;
 }
-if (process.argv.includes('--slips')) { const r = await measureSlips(); for (const k in r) { console.log(r[k].miss.join('\n')); console.log(`${k}: ${r[k].top3} of ${r[k].n}`); } ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
+/* Every row of the site index leads somewhere: its page is built, a ?a= article is in Biblepedia, a ?doc= work is in the
+   Library. Search rows are not crawled, so a row could otherwise lead nowhere unseen (four Biblepedia rows did, 2026-12-23). */
+async function checkSiteRows() {
+  const B = path.join(DIST, 'assets/search-index/site'), head = JSON.parse(fs.readFileSync(path.join(B, 'head.json'), 'utf8'));
+  const bp = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/biblepedia/index.json'), 'utf8')).map((e) => e.id));
+  const lib = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/library/index.json'), 'utf8')).map((w) => w.id));
+  const bad = [];
+  for (const k of Object.keys(head.ranges)) {
+    const f = JSON.parse(fs.readFileSync(path.join(B, 'd', k + '.json'), 'utf8'));
+    const rows = f.d || f.l.flatMap((w) => w[2].map((t, i) => [t, '/library/read/?doc=' + w[0] + '&section=' + i]));
+    for (const [t, u] of rows) {
+      const x = new URL(u, 'http://x'), file = path.join(DIST, decodeURIComponent(x.pathname), x.pathname.endsWith('/') ? 'index.html' : '');
+      const a = x.searchParams.get('a'), doc = x.searchParams.get('doc');
+      if (!fs.existsSync(file) || (a && !bp.has(a)) || (doc && !lib.has(doc))) bad.push(`${t} → ${u}`);
+    }
+  }
+  return bad;
+}
+if (process.argv.includes('--slips')) { const dead = await checkSiteRows(); console.log(`dead rows: ${dead.length}`, dead.slice(0, 10)); const r = await measureSlips(); for (const k in r) { console.log(r[k].miss.join('\n')); console.log(`${k}: ${r[k].top3} of ${r[k].n}`); } ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
 if (process.argv.includes('--site')) { const r = await measureSite(); console.log(`Total: ${r.found} of ${r.n}`); ws.close(); chrome.kill(); server.close(); await tidy(); process.exit(0); }
 
 /* ── No note may be lost ──────────────────────────────────────
@@ -1592,6 +1610,10 @@ if (!only) {
   const site = await siteDone, siteGood = site.found >= SITE_LEAST;
   console.log(`${siteGood ? 'ok    ' : 'FAIL  '}Search window: ${site.found} of ${site.n} whole-site questions find their page in the first three rows (at least ${SITE_LEAST})`);
   failed += siteGood ? 0 : 1;
+  const deadRows = await checkSiteRows();
+  console.log(`${deadRows.length ? 'FAIL  ' : 'ok    '}Every row of the site search leads to a page that exists`);
+  if (deadRows.length) console.log(deadRows.slice(0, 10).map((m) => '        ' + m).join('\n'));
+  failed += deadRows.length ? 1 : 0;
   const slips = await measureSlips();
   for (const [k, label] of [['cut', 'cut short while typing'], ['typo', 'misspelt']]) {
     const good = slips[k].top3 >= SLIP_LEAST[k];

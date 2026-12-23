@@ -121,10 +121,12 @@ Library each have their own, which search only themselves, in their own way.
    **Torrey's topics** (live 2026-12-23): the Topics row reads `torrey-titles.json` (slug, title, count: 8 KB) instead
    of the whole book (126 KB).
 
-   **Left whole, on purpose:** the Library's section titles (137 KB, read by every whole-site search: ranking needs
-   the title of every section the words find). Tried on 120 queries: each touched all 15 blocks of 500, so blocks
-   would save nothing; addresses rebuilt from doc and section would save 18 KB. With the window reading on opening,
-   a reader who takes a second to type does not wait for them.
+   **Left whole, on purpose:** the Library's section titles (read by every whole-site search: ranking needs the title
+   of every section the words find). Tried on 120 queries: each touched all 15 blocks of 500, so blocks would save
+   nothing. *Smaller since 2026-12-23:* written by work (`{ l: [[work id, work, [titles]]] }`, each address made in
+   the reader) and titles cut at 120 letters for showing (their words stay in the word index): 143 KB → 100 KB as sent.
+   A cold whole-site search on slow 4G, typed at once: 1.40 s → 1.10 s (median of 3). With the window reading on
+   opening, a reader who takes a second to type does not wait for them.
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.
