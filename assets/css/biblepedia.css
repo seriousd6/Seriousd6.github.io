@@ -2901,8 +2901,14 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 @media screen {
   body:has(#bp-container > .bp-loading-init) .site-footer,
   body:has(#bp-alpha-results > .bp-loading-init) .site-footer,
-  body:has(#bp-alpha-wrap > .bp-loading-init) .site-footer { display: none; }
+  body:has(#bp-alpha-wrap > .bp-loading-init) .site-footer,
+  body:has(#bp-article-body > .bp-loading-init) .site-footer { display: none; }
 }
+/* A view drawn in the page starts short ("Loading…"), so the scroll bar appeared only when the article or list
+   arrived, narrowing the page by its width and re-wrapping the text (a layout shift of 0.08). Its room is kept. */
+html:has(#bp-container) { scrollbar-gutter: stable; }
+/* An article drawn in the page holds its side column until the panels are in (_bpHoldSidebar). */
+.bp-article__sidebar.bp-wait { visibility: hidden; }
 
 /* Arcs: the picked book's arcs are links to the verse at their far end (a wide clear stroke makes them easy to tap) */
 .bp-dg--arcs .bp-dg-arc-hit { fill: none; stroke: transparent; stroke-width: 8; pointer-events: stroke; }

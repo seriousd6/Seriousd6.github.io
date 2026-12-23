@@ -1408,7 +1408,7 @@ function _showArticle(container, slug) {
         var hitch = meaning ? { meaning: meaning } : null;
         var get = function (fn, id) { return id ? fn(id).catch(function () { return null; }) : Promise.resolve(null); };
         _addRecent(s, term);
-        if (!prerendered) _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
+        if (!prerendered) { _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx); _bpHoldSidebar(container); }
         return Promise.all([get(_dictLoadEntry, sid.easton), get(_smithLoadEntry, sid.smith), get(_isbeLoadEntry, sid.isbe)])
           .then(function (b) {
             if (prerendered) _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
@@ -1479,6 +1479,7 @@ function _showArticleSlow(container, slug) {
 
     _addRecent(slug, displayTerm);
     _renderArticleShell(container, slug, displayTerm, hitch, eastonMeta, smithMeta, isbeMeta, bpIdx);
+    _bpHoldSidebar(container);
 
     var loads = [
       eastonMeta ? _dictLoadEntry(eastonMeta.id || slug)  : Promise.resolve(null),
@@ -1575,6 +1576,24 @@ function _renderArticleShell(container, slug, term, hitch, eastonMeta, smithMeta
   _bpWireLinks(container.querySelector('.bp-breadcrumb'), 'a', container);
 }
 
+// An article drawn in the page (?a=, no built page) starts its side column as "Loading…" lines; Quick Info,
+// the location panel and Connections then fill in one after another, each pushing the next down (a layout
+// shift of up to 0.14). The column stays invisible until Connections, the last of them, has changed, then
+// shows whole; never longer than 2.5 s.
+function _bpHoldSidebar(container) {
+  var aside = container.querySelector('.bp-article__sidebar'), rel = container.querySelector('#bp-related-body');
+  if (!aside || !rel) return;
+  aside.classList.add('bp-wait');
+  var mo = null, timer = null;
+  var show = function () {
+    if (mo) mo.disconnect();
+    clearTimeout(timer);
+    requestAnimationFrame(function () { aside.classList.remove('bp-wait'); });
+  };
+  if ('MutationObserver' in window) { mo = new MutationObserver(show); mo.observe(rel, { childList: true }); }
+  timer = setTimeout(show, 2500);
+}
+
 // The breadcrumb's category: its list's id and label (an unknown category falls back to Concepts).
 function _crumbCat(cat) {
   var c = _normCat(cat);
@@ -1587,7 +1606,7 @@ function _crumbCat(cat) {
 // map is near the view. One long task used to build all of it while the page could not respond.
 function _bpNextTier(fn) {
   return new Promise(function (resolve) {
-    var go = function () { try { fn(); } catch (err) { if (window.console) console.error('[biblepedia]', err); } resolve(); };
+    var go = function () { var r; try { r = fn(); } catch (err) { if (window.console) console.error('[biblepedia]', err); } resolve(r); };
     if (document.hidden) setTimeout(go, 0);   // a hidden tab draws no frames
     else requestAnimationFrame(function () { setTimeout(go, 0); });
   });
@@ -1732,9 +1751,8 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
     // "In the Library" panel — surfaces full-text Library docs for articles that ARE a Library
     // work (e.g. a creed) or are a church father whose writings are in the Library.
     _renderLibraryPanel(container, bpArticle);
-    _renderAskedPanel(container, slug);
     // "Location" panel — interactive mini-map for place articles (coords from place-coords.json).
-    _renderLocationPanel(container, slug, cat, term);
+    var panels = [_renderAskedPanel(container, slug), _renderLocationPanel(container, slug, cat, term)];
     // After the whole article body (Nave's and Original Languages sections are added to it later).
     var encAlso = container.querySelector('.bp-enc-also') || document.createElement('div');
     encAlso.className = 'bp-enc-also';
@@ -1793,28 +1811,29 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
 
     // Render the Quick Info sidebar, then add the async "Member of" row into it
     _renderQuickInfo(container, cat, hitch, eastonFull, smithFull, isbeFull, bpArticle, bpIdx);
-    _renderMemberOf(container, slug);
-    _renderRegionOf(container, slug);
-    _renderGroupMembers(container, slug);
     // Cross-cutting motif overlay: secondary badge + Quick Info row + "Fulfilled in" panel.
     // Called here (after Quick Info is built) so its async row injects into a populated panel,
-    // matching _renderMemberOf's timing contract.
-    _renderMotif(container, slug);
+    // matching _renderMemberOf's timing contract. Their promises say when the rows are in.
+    return [_renderMemberOf(container, slug), _renderRegionOf(container, slug),
+            _renderGroupMembers(container, slug), _renderMotif(container, slug)];
   };
 
-  var pageNave = _bpPageData(slug) && _bpPageData(slug).nave;
+  var pageNave = _bpPageData(slug) && _bpPageData(slug).nave, rows;
   if (pageNave) {
-    doWithNave(pageNave);
+    rows = Promise.resolve(doWithNave(pageNave));
   } else if (naveSlugs.length) {
-    _naveLoad().then(function () {
+    rows = _naveLoad().then(function () {
       var topics = naveSlugs
         .map(function (s) { return _naveMap && _naveMap[s]; })
         .filter(Boolean);
-      if (live()) doWithNave(topics);
-    }).catch(function () { if (live()) doWithNave([]); });
+      return live() ? doWithNave(topics) : [];
+    }).catch(function () { return live() ? doWithNave([]) : []; });
   } else {
-    doWithNave([]);
+    rows = Promise.resolve(doWithNave([]));
   }
+  // Tier 3 is done when its panels and Quick Info rows are in (each settles, found or not).
+  var settle = function (p) { return Promise.resolve(p).catch(function () {}); };
+  return Promise.all(panels.map(settle).concat([rows.then(function (list) { return Promise.all((list || []).map(settle)); })]));
   }); }).then(live);
 }
 
@@ -1868,7 +1887,7 @@ function _openFacet(container, anchor) {
 function _renderMemberOf(container, slug) {
   var panel = container.querySelector('#bp-quickinfo-body');
   if (!panel) return;
-  _bpGroupsLoad().then(function (data) {
+  return _bpGroupsLoad().then(function (data) {
     var groups = (data && data.groups) || [];
     var belongs = groups.filter(function (g) {
       return (g.members || []).indexOf(slug) !== -1;
@@ -1901,7 +1920,7 @@ function _renderMemberOf(container, slug) {
 function _renderRegionOf(container, slug) {
   var panel = container.querySelector('#bp-quickinfo-body');
   if (!panel) return;
-  _bpRegionsLoad().then(function (data) {
+  return _bpRegionsLoad().then(function (data) {
     if ((data.regions || {})[slug]) return;   // a region article doesn't link to itself
     var hits = _bpRegionsByMember(data)[slug] || [];
     if (!hits.length || !panel.isConnected) return;
@@ -1932,7 +1951,7 @@ function _renderRegionOf(container, slug) {
 function _renderGroupMembers(container, slug) {
   var panel = container.querySelector('#bp-quickinfo-body');
   if (!panel) return;
-  _bpGroupsLoad().then(function (data) {
+  return _bpGroupsLoad().then(function (data) {
     var groups = (data && data.groups) || [];
     var grp = null;
     for (var i = 0; i < groups.length; i++) {
@@ -1969,7 +1988,7 @@ function _renderGroupMembers(container, slug) {
 //   row; a "Fulfilled in Christ" panel shows the Passover-lamb shadow and John 1:29 etc. as links.
 //   Open ?a=heart → "Motif · Body & Garment" badge, Motif row, but NO fulfillment panel (not a type).
 function _renderMotif(container, slug) {
-  _bpMotifsLoad().then(function (data) {
+  return _bpMotifsLoad().then(function (data) {
     var m = data && data.motifs && data.motifs[slug];
     if (!m) return;
     var families = data.families || {};
@@ -2110,7 +2129,7 @@ function _renderLibraryPanel(container, bpArticle) {
 // article text to a moved /answers/<slug>/ address are pointed at the Question.
 function _qUrl(s) { return _resolve('../../biblepedia/q/' + s + '/'); }
 function _renderAskedPanel(container, slug) {
-  fetch(BP_ANSWERS_URL).then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+  return fetch(BP_ANSWERS_URL).then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
     var moved = all._moved || [];
     container.querySelectorAll('#bp-article-body a[href*="/answers/"]').forEach(function (a) {
       var m = /\/answers\/([a-z0-9-]+)\/(#.*)?$/.exec(a.getAttribute('href') || '');
@@ -2161,7 +2180,7 @@ function _renderLocationPanel(container, slug, cat, term) {
   if (cat !== 'places') return;
   var qi = container.querySelector('#bp-quickinfo-panel');
   if (!qi) return;
-  _placeCoordsLoad().then(function (coords) {
+  return _placeCoordsLoad().then(function (coords) {
     var e = coords[slug];
     if (!e) return;  // unknown location → no map panel
 

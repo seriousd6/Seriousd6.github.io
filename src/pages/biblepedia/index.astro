@@ -4,6 +4,11 @@ import BpSearchBar from '../../components/BpSearchBar.astro';
 ---
 
 <Base entry="biblepedia" title={"Biblepedia — Kingdom Bible Study"} description={"Biblepedia — a wiki-style Bible reference with 4,500+ articles on Biblical people, places, concepts, and topics."} footer={false}>
+<Fragment slot="head">
+<!-- The view is drawn in the page (?a=, lists, search): its italics came after the text and re-wrapped it (a layout
+     shift of 0.08). The "Loading…" line is italic, so every view reads this file anyway; it now starts at once. -->
+<link rel="preload" href="/assets/fonts/literata-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+</Fragment>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="../assets/css/dictionary.css"><link rel="stylesheet" href="../assets/css/biblepedia.css"><link rel="stylesheet" href="../assets/css/questions.css">
 </Fragment>
