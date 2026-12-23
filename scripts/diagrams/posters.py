@@ -93,7 +93,7 @@ p("Nehemiah", [("H2346", "wall", "Hebrew chomah: Jerusalem's wall, rebuilt in fi
   ["nehemiahs-gates", "jerusalem-growing", "between-the-testaments"], person="nehemiah", drop=['meshullam', 'eliashib', 'jeshua', 'shemaiah', 'bani', 'hezekiah', 'hanan', 'maaseiah'])
 p("Esther", [("H1881", "edict", "Hebrew dath, decree or law: one edict to destroy the Jews, a second to let them defend themselves."),
              ("H4960", "feast", "Hebrew mishteh: the book turns on its banquets, from Xerxes' to Purim.")],
-  "In Persia, a Jewish queen and her cousin save their people from Haman's plot (Esther 4:14); God is not named in the book.",
+  "In Persia, a Jewish queen and her cousin save their people from Haman's plot (Esther 4:14); God is not named in the Hebrew book (the Greek additions, in Catholic and Orthodox Bibles, name him).",
   ["Exile", "Xerxes' feast", "Esther made queen", "Haman's edict", "The reversal", "Purim"],
   ["exile", "prophets-and-empires"], person="esther")
 # ── Poetry and wisdom ──
@@ -119,7 +119,7 @@ p("Ecclesiastes", [("H1892", "futility", "Hebrew hevel, breath or vapour: \"Futi
   ["wisdom-and-folly"])
 p("Song of Songs", [("H1730", "beloved", "Hebrew dod: \"my beloved\", the bride's word for the groom."),
                     ("H160", "love", "Hebrew ahavah: \"love is as strong as death\" (Song of Songs 8:6).")],
-  "A love song between a bride and her beloved; many Christians have also read in it Christ and the church (Ephesians 5:31-32).",
+  "A love song between a bride and her beloved; many Christians have also read in it Christ and the church (compare Ephesians 5:31-32), as Jewish readers have read in it God and Israel.",
   ["Solomon", "The bride", "Her beloved", "The wedding", "Ephesians 5:31-32", "Revelation 19:7"],
   ["pictures-of-the-church", "wisdom-and-folly"])
 # ── Prophets ──
@@ -138,7 +138,7 @@ p("Lamentations", [("H341", "enemy", "Hebrew oyev: the enemy who has triumphed o
   "Five laments over Jerusalem after Babylon burned it (2 Kings 25:8-10); the first four are alphabet acrostics.",
   ["Jerusalem falls", "Five laments", "Lamentations 3:22-23", "Exile", "Return"],
   ["alphabet-acrostics", "exile"])
-p("Ezekiel", [("H1544", "idol", "Hebrew gillul, a contemptuous word for idols, almost all of its uses in Ezekiel."),
+p("Ezekiel", [("H1544", "idol", "Hebrew gillul, a contemptuous word for idols; most of its uses are in Ezekiel."),
               ("H4058", "measure", "Hebrew madad, to measure: the new temple measured cubit by cubit (Ezekiel 40-42).")],
   "A priest among the exiles in Babylon (Ezekiel 1:1-3) sees the LORD's glory leave the temple and come back (Ezekiel 10:18; 43:2-5).",
   ["Exile of 597 BC", "The vision of glory", "The glory leaves", "Jerusalem falls", "Dry bones", "The new temple", "Revelation 21:22"],
@@ -205,7 +205,7 @@ p("Zechariah", [("H4397", "angel", "Hebrew mal'ak, angel or messenger: the angel
   ["passion-week", "names-of-jesus"])
 p("Malachi", [("H898", "faithless", "Hebrew bagad, to deal faithlessly: with one another, and with the wife of one's youth (Malachi 2:10-16)."),
               ("H1285", "covenant", "Hebrew berith: the covenant with Levi, the covenant of marriage, and \"the messenger of the covenant\" (Malachi 3:1).")],
-  "The last Old Testament prophet; the next to come is the messenger who prepares the way (Malachi 3:1; Mark 1:2).",
+  "The last of the Twelve, and the last book of the prophets; the next to come is the messenger who prepares the way (Malachi 3:1; Mark 1:2).",
   ["The temple rebuilt", "Nehemiah", "Malachi 3:1", "Between the Testaments", "Mark 1:2", "Luke 1:17"],
   ["between-the-testaments", "hasmoneans"])
 # ── Gospels and Acts ──

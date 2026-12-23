@@ -4242,7 +4242,7 @@ def _ps_people(book, want, drop):
     assert want in cnt, f"poster {book}: {want} has no verses here"
     who = want
     tie = collections.Counter(x for ps in vs if who in ps for x in ps if x != who and x not in drop)
-    nb = [(w, x) for x, w in tie.most_common() if w >= 2][:8]
+    nb = sorted(((w, x) for x, w in tie.items() if w >= 2), key=lambda t: (-t[0], t[1]))[:8]   # ties by name: the same every build
     assert len(nb) >= 2, f"poster {book}: too few people with {who}"
     return {"people": [[who, _pn_term[who], cnt[who]]] + [[x, _pn_term[x], cnt[x]] for _, x in nb],
             "ties": [[[k + 1, w] for k, (w, _) in enumerate(nb)]], "start": 0}
@@ -4295,7 +4295,7 @@ for _i, _b in enumerate(SHELF_OT + SHELF_NT):
                    "Standard Bible's word tags, and every sense of a word is counted.",
         "stats": [len(_ch), _b["v"], f"{_min} min" if _min < 60 else f"{_min // 60} h {_min % 60} min"],
         "arcs": {"axis": _BC_AXIS, "total": _BC_TOTAL, "arcs": _arcs, "vp": _vp, "ch": _XR_CH, "pick": _i},
-        "most": [x for x, _ in _xr_book[_n].most_common(3)], "pairs": _pairs, **({"gospel": True} if _n in _PS_GOSPELS else {}),
+        "most": [x for x, _ in sorted(_xr_book[_n].items(), key=lambda t: (-t[1], t[0]))[:3]], "pairs": _pairs, **({"gospel": True} if _n in _PS_GOSPELS else {}),
         "net": _net, "words": _words, "place": _ps_curly(_e["place"]), "story": [_ps_curly(x) for x in _e["story"]], "next": _e["next"],
         "refs": [], "articles": [], "first_on": [], "members": [_b["a"]] if _b["a"] and has(_b["a"]) else [],
     })
