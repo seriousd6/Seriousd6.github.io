@@ -382,7 +382,8 @@ const CHECKS = [
       if (!/whom God has called to speak his word/.test(document.getElementById('bp-article-body').textContent)) bad.push('our own article is missing'); return bad; })()` },
   { name: 'Biblepedia, a subject inside a larger article', url: '/biblepedia/?a=pentecost', ready: `!!document.querySelector('#bp-article-body details[open]')`,
     test: `/Pentecost/.test(document.querySelector('#bp-article-body details[open]').textContent) ? [] : ['the Pentecost section did not open']` },
-  { name: 'Biblepedia place', url: '/biblepedia/?a=bethlehem', ready: `document.body.innerText.includes('Bethlehem') && (${MAP_READY})`, test: MAP_TEST },
+  // The location map is the last tier of an article: built once the page is idle and the map is near the view.
+  { name: 'Biblepedia place', url: '/biblepedia/?a=bethlehem', ready: `document.body.innerText.includes('Bethlehem') && (document.querySelector('.bp-loc-map')?.scrollIntoView({ block: 'center' }), ${MAP_READY})`, test: MAP_TEST },
   { name: 'Apocrypha', url: '/apocrypha/', ready: `!!document.querySelector('.apoc-chapter-title')`,
     test: `(() => { const t = document.querySelector('.apoc-chapter-title').textContent; return t === 'Tobit 1' ? [] : ['opens at ' + t + ', not at Tobit']; })()` },
   { name: 'Compare, John 3:16', url: '/compare/?ref=John+3:16', ready: `document.querySelectorAll('.cmp-row').length > 3`,

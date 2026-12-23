@@ -1412,9 +1412,9 @@ function _showArticle(container, slug) {
         return Promise.all([get(_dictLoadEntry, sid.easton), get(_smithLoadEntry, sid.smith), get(_isbeLoadEntry, sid.isbe)])
           .then(function (b) {
             if (prerendered) _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
-            _populateArticleBody(container, s, term, b[0], b[1], b[2], hitch, file, bpIdx);
-            _loadConnections(container, s, [b[0], b[1], b[2], file]);
+            var tiers = _populateArticleBody(container, s, term, b[0], b[1], b[2], hitch, file, bpIdx);
             if (anchor) _openFacet(container, anchor);
+            tiers.then(function (still) { if (still) _loadConnections(container, s, [b[0], b[1], b[2], file]); });
           });
       });
   }).catch(function () {
@@ -1503,13 +1503,13 @@ function _showArticleSlow(container, slug) {
       });
       return Promise.all(more).then(function () { return bodies; });
     }).then(function (bodies) {
-      _populateArticleBody(
+      var tiers = _populateArticleBody(
         container, slug, displayTerm,
         bodies[0], bodies[1], bodies[2],
         hitch, bodies[3], bpIdx
       );
-      _loadConnections(container, slug, bodies);
       if (_facetAnchor) _openFacet(container, _facetAnchor);
+      tiers.then(function (still) { if (still) _loadConnections(container, slug, bodies); });
     }).catch(function () {
       var bodyEl = container.querySelector('#bp-article-body');
       if (bodyEl) bodyEl.innerHTML = '<p>Could not load article content.</p>';
@@ -1581,9 +1581,44 @@ function _crumbCat(cat) {
   return CATEGORY_TILES.find(function (t) { return t.id === c; }) || CATEGORY_TILES.find(function (t) { return t.id === 'concepts'; });
 }
 
+// An article loads in tiers, each in its own task after the browser has drawn the one before: (1) the text,
+// (2) links in the text, diagrams and pictures, (3) the Nave's and original-language sections, Quick Info
+// and the other side panels, then Connections, (4) the location maps, last, once the page is idle and the
+// map is near the view. One long task used to build all of it while the page could not respond.
+function _bpNextTier(fn) {
+  return new Promise(function (resolve) {
+    var go = function () { try { fn(); } catch (err) { if (window.console) console.error('[biblepedia]', err); } resolve(); };
+    if (document.hidden) setTimeout(go, 0);   // a hidden tab draws no frames
+    else requestAnimationFrame(function () { setTimeout(go, 0); });
+  });
+}
+function _bpWhenNear(el, fn) {
+  var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 200); };
+  var run = function () { idle(function () { if (el.isConnected) fn(); }, { timeout: 2000 }); };
+  // A hidden page (a tab opened behind) reports no views: there it is built on idle, as nobody waits on it.
+  if (!('IntersectionObserver' in window) || document.hidden) { run(); return; }
+  var io = new IntersectionObserver(function (entries) {
+    if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); run(); }
+  }, { rootMargin: '400px 0px' });
+  io.observe(el);
+}
+// Links in the text: now for what shows, and for a folded section on its first opening.
+function _bpWikifyWhenShown(el, slug) {
+  var fold = el.parentElement && el.parentElement.closest('details');
+  if (!fold || fold.open) { _wikifyLinks(el, slug); return; }
+  var once = function () {
+    if (!fold.open) return;
+    fold.removeEventListener('toggle', once);
+    _wikifyLinks(el, slug);
+  };
+  fold.addEventListener('toggle', once);
+}
+
+// → Promise of true once tier 3 is in, false if the reader has moved on to another view by then.
 function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbeFull, hitch, bpArticle, bpIdx) {
   var bodyEl = container.querySelector('#bp-article-body');
-  if (!bodyEl) return;
+  if (!bodyEl) return Promise.resolve(false);
+  var live = function () { return bodyEl.isConnected; };
 
   // Prefer the article FILE's own category over index.json. The index is rebuilt only in the
   // deferred post-loop batch, so a freshly promoted region (egypt: places→regions in its file but
@@ -1595,14 +1630,6 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   if (bpArticle && bpArticle.category && (!bpIdx || bpIdx.category !== bpArticle.category)) {
     _syncCatBadges(container, cat);
   }
-
-  // "In the Library" panel — surfaces full-text Library docs for articles that ARE a Library
-  // work (e.g. a creed) or are a church father whose writings are in the Library.
-  _renderLibraryPanel(container, bpArticle);
-  _renderAskedPanel(container, slug);
-
-  // "Location" panel — interactive mini-map for place articles (coords from place-coords.json).
-  _renderLocationPanel(container, slug, cat, term);
 
   // Collect refs (prefer BP key_refs)
   var allRefs  = [];
@@ -1677,29 +1704,42 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
     '</details>';
   }
 
+  // Tier 1: the text. A region's map frame sits above the verses, so it is started now, as before (its
+  // map is drawn in tier 4), and the #verses jump (wireVerses) lands right.
   bodyEl.innerHTML = html;
-  // After the whole article body (Nave's and Original Languages sections are added to it later).
-  var encAlso = container.querySelector('.bp-enc-also') || document.createElement('div');
-  encAlso.className = 'bp-enc-also';
-  bodyEl.parentNode.appendChild(encAlso);
-  encycLookup(encAlso, term);
   if (cat === 'regions') _renderRegionMap(container, slug, term);
-  import('./biblepedia-diagrams.js').then(function (m) {
-    m.renderDiagrams(bodyEl.querySelector('.bp-diagrams'), slug);
-  }).catch(function () { /* offline without the module: the article reads fine without it */ });
-  wireRefLinks(bodyEl);
-  if (bodyEl.querySelector('#verses')) wireVerses(bodyEl.querySelector('#verses'));
-  bodyEl.querySelectorAll('[data-wikilink-src]').forEach(function (srcBody) {
-    _wikifyLinks(srcBody, slug);
+
+  // Tier 2: verse links and article links in the text, diagrams and pictures.
+  var tier2 = _bpNextTier(function () {
+    if (!live()) return;
+    import('./biblepedia-diagrams.js').then(function (m) {
+      if (live()) m.renderDiagrams(bodyEl.querySelector('.bp-diagrams'), slug);
+    }).catch(function () { /* offline without the module: the article reads fine without it */ });
+    wireRefLinks(bodyEl);
+    if (bodyEl.querySelector('#verses')) wireVerses(bodyEl.querySelector('#verses'));
+    // Auto-wikify the source dictionary bodies, the synthesis intro and the folded facet sections, so
+    // article mentions become links. _wikifyLinks skips text already inside a/.wiki-link/[data-ref], so
+    // hand-authored wiki-links and the verse refs wired just above are left untouched. Each block gets
+    // its own first-occurrence set, so a folded block linked on opening comes out the same.
+    bodyEl.querySelectorAll('[data-wikilink-src], .bp-synthesis, .bp-facet__body').forEach(function (el) {
+      _bpWikifyWhenShown(el, slug);
+    });
   });
-  // Auto-wikify the synthesis intro and any folded facet sections too — not just the source
-  // dictionary bodies — so internal article mentions in the AI-written overview become navigable
-  // links like everywhere else. _wikifyLinks skips text already inside a/.wiki-link/[data-ref],
-  // so hand-authored wiki-links and the verse refs wired just above are left untouched. Each
-  // block gets its own first-occurrence set (matching how each source section is wikified).
-  bodyEl.querySelectorAll('.bp-synthesis, .bp-facet__body').forEach(function (proseEl) {
-    _wikifyLinks(proseEl, slug);
-  });
+
+  // Tier 3: the sections and side panels from other sources (tier 4, the maps, wait inside them).
+  return tier2.then(function () { return _bpNextTier(function () {
+    if (!live()) return;
+    // "In the Library" panel — surfaces full-text Library docs for articles that ARE a Library
+    // work (e.g. a creed) or are a church father whose writings are in the Library.
+    _renderLibraryPanel(container, bpArticle);
+    _renderAskedPanel(container, slug);
+    // "Location" panel — interactive mini-map for place articles (coords from place-coords.json).
+    _renderLocationPanel(container, slug, cat, term);
+    // After the whole article body (Nave's and Original Languages sections are added to it later).
+    var encAlso = container.querySelector('.bp-enc-also') || document.createElement('div');
+    encAlso.className = 'bp-enc-also';
+    bodyEl.parentNode.appendChild(encAlso);
+    encycLookup(encAlso, term);
 
   // Nave's section + Quick Info: load together to avoid double fetch
   var naveSlugs = (bpArticle && bpArticle.nave_slugs) ||
@@ -1770,11 +1810,12 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
       var topics = naveSlugs
         .map(function (s) { return _naveMap && _naveMap[s]; })
         .filter(Boolean);
-      doWithNave(topics);
-    }).catch(function () { doWithNave([]); });
+      if (live()) doWithNave(topics);
+    }).catch(function () { if (live()) doWithNave([]); });
   } else {
     doWithNave([]);
   }
+  }); }).then(live);
 }
 
 // ── Facet sections (umbrella folds: sub-topics as collapsible anchored <details>) ──────────────
@@ -2153,7 +2194,8 @@ function _renderLocationPanel(container, slug, cat, term) {
       '</div>';
     qi.insertAdjacentElement('afterend', panel);
 
-    Promise.resolve().then(function () {
+    // Tier 4: the map is built once the page is idle and the panel is near the view (its height is fixed).
+    new Promise(function (res) { _bpWhenNear(panel.querySelector('.bp-loc-map'), res); }).then(function () {
       var mapEl = panel.querySelector('.bp-loc-map');
       // scrollWheelZoom off so the map doesn't trap page scroll on a long article
       var map = L.map(mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false });
@@ -2256,7 +2298,9 @@ function _renderRegionMap(container, slug, term) {
         '</span>' +
       '</div>';
 
-    var geomP = reg.map_region ? _mapsRegionsLoad() : Promise.resolve(null);
+    // Tier 4: the map is built once the page is idle and the map is near the view (its height is fixed).
+    var geomP = new Promise(function (res) { _bpWhenNear(mount, res); })
+      .then(function () { return reg.map_region ? _mapsRegionsLoad() : null; });
     geomP.then(function (g) { return [null, g]; }).then(function (r2) {
       var mapsDoc = r2[1];
       var mapEl = mount.querySelector('.bp-region-map');
