@@ -33,6 +33,11 @@ function _unpack(q) {
   return out;
 }
 
+function _viewKey(z, b) {
+  var sw = b.getSouthWest(), ne = b.getNorthEast();
+  return [z, sw.lat.toFixed(4), sw.lng.toFixed(4), ne.lat.toFixed(4), ne.lng.toFixed(4)].join(' ');
+}
+
 export function addBaseMap(map) {
   var L = KL;   // our own map engine (kbs-map.js); Leaflet is gone
   map.setMinZoom(1);           // the globe sheet covers the whole world, so world-wide maps can zoom out
@@ -56,14 +61,19 @@ export function addBaseMap(map) {
       return { from: s.from, layer: L.imageOverlay(_ROOT + s.file, s.bounds, { pane: 'kbsPaper', interactive: false, alt: '' }) };
     });
     var pen = L.canvas({ pane: 'kbsInk', padding: 0.3 });
-    function line(q, color, weight, opacity) {
-      return L.polyline(_unpack(q), { renderer: pen, pane: 'kbsInk', interactive: false, color: color, weight: weight, opacity: opacity, smoothFactor: 1 });
+    function line(qs, color, weight, opacity) {   // qs: one packed line, or a list of them
+      return L.polyline(typeof qs[0] === 'number' ? _unpack(qs) : qs.map(_unpack), { renderer: pen, pane: 'kbsInk', interactive: false, color: color, weight: weight, opacity: opacity, smoothFactor: 1 });
     }
-    d.coast.forEach(function (q) { line(q, '#6f95a6', 1, 0.9).addTo(map); });
-    d.lakes.forEach(function (q) {
-      L.polygon(_unpack(q), { renderer: pen, pane: 'kbsInk', interactive: false, color: '#6f95a6', weight: 1, fillColor: '#bed3db', fillOpacity: 1 }).addTo(map);
+    // The coast, the lakes and each kind of river are one layer each, of many lines: adding about 1,300
+    // layers one by one froze a page for a third of a second on a slow phone (the Jerusalem article).
+    line(d.coast, '#6f95a6', 1, 0.9).addTo(map);
+    if (d.lakes.length) L.polygon(d.lakes.map(_unpack), { renderer: pen, pane: 'kbsInk', interactive: false, color: '#6f95a6', weight: 1, fillColor: '#bed3db', fillOpacity: 1 }).addTo(map);
+    var riverSets = {};
+    d.rivers.forEach(function (r) {
+      var from = r[0] <= 2 ? 0 : r[0] <= 5 ? 5 : 7, weight = r[0] <= 3 ? 1.6 : 1.1, k = from + ' ' + weight;
+      (riverSets[k] = riverSets[k] || { from: from, weight: weight, lines: [] }).lines.push(r[1]);
     });
-    var rivers = d.rivers.map(function (r) { return { from: r[0] <= 2 ? 0 : r[0] <= 5 ? 5 : 7, layer: line(r[1], '#7fa6b8', r[0] <= 3 ? 1.6 : 1.1, 0.95) }; });
+    var rivers = Object.keys(riverSets).map(function (k) { var x = riverSets[k]; return { from: x.from, layer: line(x.lines, '#7fa6b8', x.weight, 0.95) }; });
     var labels = d.labels.map(function (l) {
       return { from: l[3], to: l[4], layer: L.marker([l[1], l[2]], { pane: 'kbsNames', interactive: false, keyboard: false,
         icon: L.divIcon({ className: 'kbs-map-name', html: '<span>' + l[0] + '</span>', iconSize: [0, 0] }) }) };
@@ -95,11 +105,16 @@ export function addBaseMap(map) {
       });
       return { names: names, boxes: boxes, dots: dots };
     }
+    // Only the names in or near the view are placed (and again after a pan): placing all of them made a
+    // marker for every Bible place on each map, most of them far off the edge.
+    var placedFor = '';
     function placeNames() {
-      var z = map.getZoom(), th = theirs(), taken = th.boxes.slice();
+      var z = map.getZoom(), view = map.getBounds().pad(0.5);
+      placedFor = _viewKey(z, view);
+      var th = theirs(), taken = th.boxes.slice();
       var hit = function (box) { return taken.some(function (b) { return box[0] < b[2] && b[0] < box[2] && box[1] < b[3] && b[1] < box[3]; }); };
       places.forEach(function (x) {
-        var p = x.p, on = z >= p[3] && z <= p[4] && !th.names[p[0].toLowerCase()], dotted = true, shift = 0;
+        var p = x.p, on = z >= p[3] && z <= p[4] && view.contains([p[1], p[2]]) && !th.names[p[0].toLowerCase()], dotted = true, shift = 0;
         if (on) {
           var q = map.project([p[1], p[2]], z), reg = p[5] === 'region';
           var mine = reg ? [] : th.dots.filter(function (b) { return Math.abs((b[0] + b[2]) / 2 - q.x) < 16 && Math.abs((b[1] + b[3]) / 2 - q.y) < 16; });
@@ -147,8 +162,15 @@ export function addBaseMap(map) {
     // the map's own layers come and go (another map chosen, a route shown): place the names again once they settle
     var again = null;
     map.on('layeradd layerremove', function (e) {
-      if (e.layer && e.layer.options && e.layer.options.pane === 'kbsNames') return;
+      var pane = e.layer && e.layer.options && e.layer.options.pane;
+      if (pane === 'kbsNames' || pane === 'kbsInk' || pane === 'kbsPaper') return;   // the background's own layers
       clearTimeout(again); again = setTimeout(placeNames, 120);
+    });
+    map.on('moveend', function () {
+      clearTimeout(again);
+      again = setTimeout(function () {
+        if (_viewKey(map.getZoom(), map.getBounds().pad(0.5)) !== placedFor) placeNames();
+      }, 120);
     });
     map.whenReady(sync);
   }).catch(function (e) {
