@@ -174,6 +174,29 @@ const CHECKS = [
       return bad; })()` },
   { name: 'Biblepedia home: the Questions tile', url: '/biblepedia/', ready: `!!document.querySelector('.bp-category-tile')`,
     test: `/\\/biblepedia\\/q\\/$/.test(document.querySelector('.bp-category-tile')?.href || '') ? [] : ['Questions is not the first tile']` },
+  // Biblepedia without its whole index (index.json, 460 KB compressed) or link graph (links.json): the home, a list, the
+  // search box and a move to another article inside the page use bp-tag.json, assets/bp-brief/, the site index and
+  // /biblepedia/<id>/data.json (biblepedia.js _bpTagIdx, _bpBriefs, _bpContentMatches, _bpPageFetch).
+  { name: 'Biblepedia home and search without the whole index', url: '/biblepedia/', ready: `!!document.querySelector('.bp-featured__excerpt') && !!document.getElementById('bp-home-search')`,
+    test: `(async () => { const bad = [], heavy = () => performance.getEntriesByType('resource').map(r => r.name).filter(n => /\\/data\\/biblepedia\\/(index|links)\\.json/.test(n));
+      const i = document.getElementById('bp-home-search'); i.focus(); i.value = 'covenant'; i.dispatchEvent(new Event('input', { bubbles: true }));
+      for (let n = 0; n < 100 && !(document.querySelector('.bp-search-dropdown') && !document.querySelector('.bp-drop-pending')); n++) await new Promise(r => setTimeout(r, 100));
+      const d = document.querySelector('.bp-search-dropdown'); if (!d || d.querySelector('.bp-drop-pending')) return ['no search results for "covenant"'];
+      if (![...d.querySelectorAll('.bp-drop-item__term')].some(t => t.textContent === 'Covenant')) bad.push('"Covenant" is not among the title matches');
+      if (!d.querySelector('.bp-drop-item--body .bp-drop-item__brief')) bad.push('no content matches with a description');
+      if (heavy().length) bad.push('loaded ' + heavy().join(', '));
+      return bad; })()` },
+  { name: 'Biblepedia list, then an article in place, without the whole index', url: '/biblepedia/?cat=people', ready: `!!document.querySelector('a.bp-browse-item[data-slug="aaron"]')`,
+    test: `(async () => { const bad = [], heavy = () => performance.getEntriesByType('resource').map(r => r.name).filter(n => /\\/data\\/biblepedia\\/(index|links)\\.json/.test(n));
+      if (document.querySelectorAll('a.bp-browse-item').length < 500) bad.push('the People list is short: ' + document.querySelectorAll('a.bp-browse-item').length);
+      document.querySelector('a.bp-browse-item[data-slug="aaron"]').click();
+      for (let n = 0; n < 100 && !document.querySelector('#bp-related-body .bp-related-item'); n++) await new Promise(r => setTimeout(r, 100));
+      if (location.pathname !== '/biblepedia/aaron/') bad.push('the address is ' + location.pathname);
+      if (!/Aaron/.test(document.querySelector('.bp-article__title')?.textContent || '')) bad.push('the Aaron article is not shown');
+      if (!document.querySelector('#bp-related-body .bp-related-item')) bad.push('Aaron has no Connections');
+      if (!performance.getEntriesByType('resource').some(r => /\\/biblepedia\\/aaron\\/data\\.json/.test(r.name))) bad.push('aaron/data.json was not read');
+      if (heavy().length) bad.push('loaded ' + heavy().join(', '));
+      return bad; })()` },
   { name: 'An article carries its question', url: '/biblepedia/trinity/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,
     test: `document.querySelector('#bp-article-body a.bp-qcard[href$="/biblepedia/q/trinity/"] .bp-qcard__a')?.textContent.length > 40 ? [] : ['the Trinity card has no short answer']` },
   { name: 'An article with several questions lists them', url: '/biblepedia/creation/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,

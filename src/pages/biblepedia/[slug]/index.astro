@@ -19,23 +19,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../../../layouts/Base.astro';
 import { questionUrl, questionsAbout, rewriteLinks } from '../../../lib/questions.mjs';
+import { biblepediaPages } from '../../../lib/biblepedia-pages.mjs';
 
 export async function getStaticPaths() {
-  const root = path.resolve('./data/biblepedia');
-  const index = JSON.parse(fs.readFileSync(path.join(root, 'index.json'), 'utf8'));
-  const files = new Set(fs.readdirSync(path.join(root, 'articles')).map(f => f.replace(/\.json$/, '')));
-  const safe = /^[a-z0-9.-]+$/;
   const written = JSON.parse(fs.readFileSync('./data/answers/written.json', 'utf8')).answers;
-  // What the article view would otherwise fetch whole (links.json, nave.json): this article's share.
-  const links = JSON.parse(fs.readFileSync(path.join(root, 'links.json'), 'utf8')).links || {};
-  const naveBySlug = new Map(JSON.parse(fs.readFileSync('./data/topical/nave.json', 'utf8')).map(t => [t.slug, t]));
-  return index
-    .filter(e => e.has_article !== false && files.has(e.id) && safe.test(e.id))
-    .map(e => {
-      const article = JSON.parse(fs.readFileSync(path.join(root, 'articles', `${e.id}.json`), 'utf8'));
-      // Same rule as biblepedia.js _populateArticleBody.
-      const naveSlugs = article.nave_slugs || (e.nave_topics || []).map(t => t.slug);
-      const pageData = { entry: e, links: links[e.id] || null, nave: naveSlugs.map(s => naveBySlug.get(s)).filter(Boolean) };
+  // The page data (index entry, link-graph row, Nave's topics) is also served as [slug]/data.json.
+  return biblepediaPages().map(({ e, article, pageData }) => {
       // The Questions whose subject this article is (plan Step 14): one gets a card with its short answer, several a list.
       const about = questionsAbout(e.id);
       const lead = about.find(a => a.slug === e.id) || (about.length === 1 ? about[0] : null);

@@ -204,10 +204,22 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
   // bp-tag.json (P11): the tagging layer needs term/id/link fields on nearly
   // every content page but briefs only on an actual hover/tap — dropping
   // brief + hitchcock_meaning cuts the on-load fetch to ~a third.
-  const tag = lite.map(({ brief, hitchcock_meaning, ...rest }) => rest);
+  // hm: 1 marks an entry with a name meaning, which the Names list keeps (biblepedia.js _getItemsByCategory).
+  const tag = lite.map(({ brief, hitchcock_meaning, ...rest }) => (hitchcock_meaning ? { ...rest, hm: 1 } : rest));
   const tagJson = JSON.stringify(tag);
   fs.writeFileSync(path.join(DIST, 'assets', 'bp-tag.json'), tagJson);
   console.log(`[build-assets] bp-tag.json: ${(tagJson.length / 1024).toFixed(0)} KB`);
+
+  // bp-brief/<first two letters of the id>.json: { id: brief }. Biblepedia's home, lists and search show the
+  // descriptions of the few entries in view from these (biblepedia.js _bpBriefs), about 1 KB each compressed,
+  // instead of loading index.json (460 KB compressed) for them. An id's file: its first two characters, '_' for none.
+  const briefDir = path.join(DIST, 'assets', 'bp-brief');
+  fs.rmSync(briefDir, { recursive: true, force: true });
+  fs.mkdirSync(briefDir, { recursive: true });
+  const briefs = {};
+  for (const e of lite) if (e.brief) (briefs[e.id.slice(0, 2).padEnd(2, '_')] ||= {})[e.id] = e.brief;
+  for (const [k, v] of Object.entries(briefs)) fs.writeFileSync(path.join(briefDir, `${k}.json`), JSON.stringify(v));
+  console.log(`[build-assets] bp-brief: ${Object.keys(briefs).length} files`);
 }
 
 // ── 6.4 Echo counts ─────────────────────────────────────────────────────────
