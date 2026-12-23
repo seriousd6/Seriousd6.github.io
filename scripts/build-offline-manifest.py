@@ -44,7 +44,7 @@ GROUPS = [
     ('interlinear', 'Original languages', 'The Hebrew, Aramaic and Greek Bible, word by word, with both lexicons',
      ['data/bible/HEB-GRK/', 'data/interlinear/', 'data/grammar/', 'data/strongs/', 'data/lexicons/', 'data/idioms'],
      ['ol/']),
-    ('crossrefs', 'Cross-references', 'Treasury of Scripture Knowledge links for every verse', ['data/crossrefs/'], []),
+    ('crossrefs', 'Cross-references', 'Treasury of Scripture Knowledge links for every verse', ['data/crossrefs/', 'data/crossrefs-ways/'], []),
     ('study-aids', 'Study aids', 'Red letters, parallels, Old Testament echoes and quotations, background notes, the word cloud',
      ['data/echoes/', 'data/parallels/', 'data/red-letter', 'data/ot-in-nt/', 'data/cultural/', 'data/literary/',
       'data/second-temple/', 'data/study/', 'data/wordcloud/', 'data/provenance.json'],

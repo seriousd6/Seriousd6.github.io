@@ -20,7 +20,7 @@ const b = p.book;
 const axis = JSON.stringify(explorerAxis());
 const top = p.most.length ? p.most[0].n : 1;
 const readHref = (r) => `/read/?ref=${encodeURIComponent(r)}`;
-const desc = `Every cross-reference from ${b.name} to the rest of the Bible, drawn and written out: ${p.total.toLocaleString('en')} links, weighed by readers' votes.`;
+const desc = `Every cross-reference between ${b.name} and the rest of the Bible, both ways, drawn and written out: ${p.total.toLocaleString('en')} links, weighed by readers' votes.`;
 ---
 
 <Base entry="generic" title={`${b.name}: its cross-references — Biblepedia — Kingdom Bible Study`} description={desc}>
@@ -77,7 +77,7 @@ const desc = `Every cross-reference from ${b.name} to the rest of the Bible, dra
           </li>
         ))}
       </ol>
-      <p class="bk-ig-small">Cross-references from OpenBible.info (CC BY 4.0), which starts from the Treasury of Scripture Knowledge and lets readers vote on each link. Verse text: Berean Standard Bible.</p>
+      <p class="bk-ig-small">Cross-references from OpenBible.info (CC BY 4.0), which starts from the Treasury of Scripture Knowledge and lets readers vote on each link; a link listed on either side shows on both. The kinds of link (quotation, prophecy and fulfilment, type, allusion, shared theme, parallel account) come from the site's own Old Testament quotation, echo and parallel notes, which are AI-assisted (<a href="/about/">how</a>); "same words" marks a marked pair whose two passages share five or more words in a row in the BSB. Verse text: Berean Standard Bible.</p>
     </section>
 
     <section class="bk-ig-part">

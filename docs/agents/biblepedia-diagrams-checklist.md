@@ -128,6 +128,11 @@ to add to our diagrams library". Smallest first; doctrine goes to N - theology.
   `scripts/people/`); the people web and the posters use it. People who share a name on the web carry their whole label
   ("Joseph, husband of Mary"); one alone keeps the short name. The web went from 266 to 237 people: names that had merged
   several men (Azariah, Shemaiah, ...) fell below 12 verses or 2 ties once split, which is the honest count
+- [x] Cross-reference explorer, both sides and kinds (David 2026-12-23: "both sides of the cross reference available, and ... what
+  type of reference?"): data/crossrefs-ways/<book>.json from scripts/crossrefs/build-ways.py adds the 255,880 links other books
+  hold into a book and marks kinds from ot-in-nt, echoes and parallels (quotation, same words, prophecy and fulfilment, type,
+  allusion, shared theme, parallel account); ?kind= filters; the tap card shows the kind and the note, badged AI-assisted.
+  Rerun build-ways.py when crossrefs, echoes, parallels or ot-in-nt change
 - [ ] People web explorer at `/biblepedia/people/web/`, on top of the name split
 - [x] Survey of teaching drawings for the library: `docs/plans/article-visualizations/teaching-drawings.md` (64 candidates)
 - [x] **Build every teaching drawing in the survey, then more.** Built: 52 live (110dbd0de), then 17 more, `reformation-era` and `weights-and-measures`; the survey's "More" section says what was skipped and why. Each drawing is a file in `scripts/diagrams/teaching/`, checked by `teach-check.py`; N - theology read the first 52 on 2026-12-22 and their fixes are in. David 2026-12-22: "all of th eteachign drawings, and do more please".

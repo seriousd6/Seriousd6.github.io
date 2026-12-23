@@ -32,9 +32,12 @@ export function crossrefPages() {
   if (cache) return cache;
   cache = BOOKS.map((b, bi) => {
     const data = JSON.parse(fs.readFileSync(`./data/crossrefs/${b.id}.json`, 'utf8'));
+    // Both sides: the links other books' files hold into this one (scripts/crossrefs/build-ways.py)
+    const waysPath = `./data/crossrefs-ways/${b.id}.json`;
+    const ways = fs.existsSync(waysPath) ? JSON.parse(fs.readFileSync(waysPath, 'utf8')).in || {} : {};
     const toBook = new Array(BOOKS.length).fill(0);
     const all = [];
-    for (const [ch, vs] of Object.entries(data)) {
+    for (const src of [data, ways]) for (const [ch, vs] of Object.entries(src)) {
       for (const [v, list] of Object.entries(vs)) {
         for (const [ref, votes] of list) {
           const m = REF.exec(ref);
