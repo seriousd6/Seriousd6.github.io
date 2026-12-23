@@ -1,67 +1,80 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-3",
   "pericope_label": "Make thee bonds and yokes, and put them upon thy neck",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry weigh the date and the sign, Henry noting that the prophet wears what he preaches."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin holds that the prophecy was laid up in Jeremiah's bosom until the time; Gill describes the yokes and bonds."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB take Zedekiah as the true reading and set the sign beside Isaiah's and the ambassadors' embassy."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke and Wesley read the yoke as a type of the nations' bondage and the wisdom of submitting."
    }
   ],
   "debates": [
-   "Whether the name in the heading is a transcriptional error",
-   "Why a sign is used rather than a spoken warning",
-   "What brought the foreign ambassadors to Jerusalem"
+   {
+    "question": "How can the chapter open under Jehoiakim and yet speak of Zedekiah?",
+    "sides": [
+     {
+      "position": "The word came under Jehoiakim but was kept back and repeated until Zedekiah",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Henry (Lightfoot)",
+       "JFB (Calvin's view)"
+      ]
+     },
+     {
+      "position": "A slip in the Hebrew text: it should read Zedekiah",
+      "holders": [
+       "Ellicott",
+       "JFB (as possible)",
+       "Henry (some)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin defends the received heading by holding the prophecy concealed for years, a solution the others decline"
+   {
+    "voice": "John Calvin",
+    "note": "Says the prophecy was kept back like a treasure deposited in the prophet's bosom."
+   }
   ],
   "themes": [
-   "A date that contradicts the narrative three verses later",
-   "A prophet made to wear what he predicts",
-   "Confederacy formed out of separate defeats",
-   "Foreign empire described as part of God&rsquo;s order"
+   "bonds and yokes",
+   "the date of the prophecy",
+   "envoys at Jerusalem",
+   "the prophet as sign"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -79,17 +92,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "4-6",
   "pericope_label": "I have made the earth, and give it to whom it seemeth meet",
@@ -97,47 +112,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the sign needs the doctrine as its soul and takes the beasts as a rebuke to men; Gill reads the clause as God's right as Creator to dispose of the earth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says wicked men are God's servants as the hawk is the falconer's."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB weigh the emphatic pronoun, the Deuteronomic phrase and the meanings of the beasts of the field."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke calls God Creator and Governor who disposes the kingdoms as he sees fit."
    }
   ],
   "debates": [
-   "Whether the verb about giving the earth is past or future",
-   "Why the message is sent by the ambassadors themselves",
-   "Why the beasts of the field are included in the grant"
+   {
+    "question": "What are \"the beasts of the field\" given to Nebuchadnezzar?",
+    "sides": [
+     {
+      "position": "The horses and oxen of his army",
+      "holders": [
+       "JFB (Grotius)"
+      ]
+     },
+     {
+      "position": "The deserts and woods where beasts dwell, so an unlimited empire",
+      "holders": [
+       "JFB (Estius)"
+      ]
+     },
+     {
+      "position": "The beasts themselves, submitting by a mysterious instinct",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "A reference to the levies of horses and cattle the nations resisted",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin would render the giving of the earth as future where the received version and most others make it past"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Links the stress on beasts to the nations' resistance to Babylonian levies."
+   }
   ],
   "themes": [
-   "Creation urged as the title to dispose of kingdoms",
-   "A sign held dead unless doctrine gives it life",
-   "Confidence in allies dismantled before the threat is stated",
-   "Instinct in animals shaming the obstinacy of men"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "I have made the earth",
+   "to whom it seemed meet",
+   "Nebuchadnezzar my servant",
+   "beasts of the field"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -155,18 +194,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "7-8",
   "pericope_label": "All nations shall serve him, and his son, and his son&rsquo;s son",
@@ -174,45 +215,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill names the successors from Scripture, Ptolemy and Berosus; Calvin counts two, three or five and takes verse 8 as a threat to make Judah submit willingly."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB and Ellicott explain the direct line, the phrase \"his son's son\" and the \"time of his land\"."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole reads the period as the seventy years, after which Babylon falls."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke and Wesley name Evil-merodach and Belshazzar and say it was literally fulfilled."
    }
   ],
   "debates": [
-   "How many successors the phrase son and son&rsquo;s son allows",
-   "Whether the clause warns the nations or the king",
-   "Why a threat is added to a decree already announced"
+   {
+    "question": "Who are \"his son\" and \"his son's son\"?",
+    "sides": [
+     {
+      "position": "Evil-merodach and Belshazzar, with intermediate rulers omitted",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A set number of generations, or an undefined prolongation with a fixed limit",
+      "holders": [
+       "Ellicott",
+       "Calvin (others count five)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott notes that the whole verse is absent from the Greek, perhaps because the translators found the succession historically awkward"
+   {
+    "voice": "John Gill",
+    "note": "Cites Ptolemy's canon and Berosus for the names of the Babylonian rulers."
+   }
   ],
   "themes": [
-   "A dynasty given a term at the moment it is granted",
-   "Kingdoms held to have fixed limits like individual lives",
-   "Threat added because warning alone had not been received",
-   "An argument from the lesser nations to the greater guilt"
+   "his son, and his son's son",
+   "the time of his land",
+   "sword, famine and pestilence",
+   "the nation that will not serve"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -230,18 +289,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "9-11",
   "pericope_label": "Hearken not to your prophets, nor to your diviners",
@@ -249,45 +310,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill identify the false prophets and diviners and say the nations' prophets or Judah's were meant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB explain the five Hebrew terms, the wordplay on serve and till, and the conquerors' practice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds both audiences possible and reads the promise as those who yield at once remain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke gives the Hebrew derivations of the five kinds of diviner."
    }
   ],
   "debates": [
-   "Whether the warning against diviners is addressed to the nations or to the Jews",
-   "What the five names for diviners severally mean",
-   "Why submission is promised a milder outcome than resistance"
+   {
+    "question": "To whom are verses 9 and 10 addressed?",
+    "sides": [
+     {
+      "position": "To Judah especially, though the nations are mentioned",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "To the nations' kings, who also had prophets and diviners",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Either, since Judah had such diviners too",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott suggests each of the five names was characteristic of one of the five nations addressed"
+   {
+    "voice": "Adam Clarke",
+    "note": "Gives the Hebrew roots of each of the five kinds of diviner."
+   }
   ],
   "themes": [
-   "A catalogue of ways of guessing at the future",
-   "Uncertainty about the future as the appetite such men feed",
-   "Conquest ordinarily content with tribute",
-   "One verb carrying both service and cultivation"
+   "hearken not to your prophets",
+   "diviners, dreamers, enchanters and sorcerers",
+   "to remove you far from your land",
+   "serve and till"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -305,19 +387,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "12-14",
   "pericope_label": "Bring your necks under the yoke of the king of Babylon, and live",
@@ -325,55 +409,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says Jeremiah did not exempt himself from the king's authority yet preached above kings, and that the offer was paternal chastisement."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry sets the yoke of Babylon beside Christ's easy yoke; Poole reads wicked princes as never lacking false prophets."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB explain the plural, the party of resistance in Judah and the appeal to live."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke sets out the plain alternative of resistance and submission."
    }
   ],
   "debates": [
-   "Why the king is addressed in the plural",
-   "Whether submission to a conqueror can be counselled as wisdom",
-   "What the prophetic office implies about a prophet&rsquo;s standing before a king"
+   {
+    "question": "Was this spoken at the same time as the message to the envoys?",
+    "sides": [
+     {
+      "position": "The same occasion, in the same words",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A separate application to Zedekiah and his people",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry turns the counsel of submission into an argument for accepting a different yoke altogether"
+   {
+    "voice": "Matthew Henry",
+    "note": "Sets the heavy yoke of Babylon beside the easy yoke of Christ."
+   }
   ],
   "themes": [
-   "A national message narrowed to one nation",
-   "Surrender urged as the way to preserve life",
-   "Warning added because kindness had not moved them",
-   "Deceivers perishing with those they deceive"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "bring your necks under the yoke",
+   "and live",
+   "why will ye die",
+   "hearken not to the prophets"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -391,17 +481,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "15-16",
   "pericope_label": "They prophesy a lie in my name",
@@ -409,44 +503,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the people must test what is offered under God's name; Gill calls using God's name to cover a lie the worst."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole explains how belief in them hardens hearts toward ruin; Henry notes the prophet's goodwill to his enemies the priests."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch explain the vessels, their removal and the credit staked on their return."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke says the false prophets' promise is a lie, the vessels returning only under Cyrus."
    }
   ],
   "debates": [
-   "What distinguishes a true prophet from a false one",
-   "Whether the temple vessels were ever partly restored before the exile ended",
-   "Why the king was addressed before the priests and people"
+   {
+    "question": "What marks a prophet as false in this passage?",
+    "sides": [
+     {
+      "position": "He speaks in the Lord's name without being sent and promises what God has not said",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott records an apocryphal tradition of an early restoration of the vessels and judges it unhistorical"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sets the false prophets' \"shortly\" beside the vessels being used at Belshazzar's feast."
+   }
   ],
   "themes": [
-   "A lie made worse by the name attached to it",
-   "Willing credulity treated as a chosen blindness",
-   "Priests failing at the discrimination their office required",
-   "A prediction on which the rival prophets staked their credit"
+   "I have not sent them",
+   "prophesy a lie in my name",
+   "the vessels of the Lord's house",
+   "shortly"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -464,18 +570,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "17-19",
   "pericope_label": "If they be prophets, let them make intercession",
@@ -483,54 +591,55 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin explains the repetition by the contention with the false prophets, and Gill reads the call to intercede as the mark of a true prophet."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read serve and live as being content with providence, and the promise of return as God's time."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Clarke identify the pillars, the sea and the bases and the stakes on the vessels."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke gives the dimensions of the columns and the sea."
    }
   ],
   "debates": [
-   "What the verb rendered make intercession properly means",
-   "Whether the list of temple furniture is original to the Hebrew text",
-   "Why the same counsel is repeated at such length"
+   {
+    "question": "What should a true prophet do with the false prophets' promise?",
+    "sides": [
+     {
+      "position": "Pray that the remaining vessels not be carried away, rather than prophesy return",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott notes that the specific inventory is missing from the Greek, which some critics take as evidence of a later addition"
+   {
+    "voice": "Adam Clarke",
+    "note": "Supplies the dimensions of the temple pillars and the sea."
+   }
   ],
   "themes": [
-   "Prolixity forced on a speaker by opposition",
-   "A prediction used as an incentive to rebellion",
-   "Rival prophets invited to pray rather than predict",
-   "Teaching and intercession treated as one office"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "serve the king of Babylon and live",
+   "if they be prophets, let them make intercession",
+   "the pillars, the sea and the bases",
+   "God's time of return"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -548,17 +657,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "20-22",
   "pericope_label": "They shall be carried to Babylon until the day that I visit them",
@@ -566,44 +679,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads what Nebuchadnezzar left as God's restraint of the enemy and Judah's ingratitude; Gill says only the gold was taken before."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the visit as the end of the seventy years and the return as God's time."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB set the fulfilment in 2 Kings 25 and the return under Cyrus and Artaxerxes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke says the remaining vessels were taken because the people did not submit."
    }
   ],
   "debates": [
-   "Whether the pronoun in the closing promise refers to the vessels or to the people",
-   "Whether the particle opening the twenty-first verse is affirmative or causal",
-   "Why the vessels were left when the king and nobles were taken"
+   {
+    "question": "When does \"the day that I visit them\" come?",
+    "sides": [
+     {
+      "position": "At the end of the seventy years, when Cyrus restored the vessels",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin refers the promised visitation to the people rather than the vessels, since the restoration of the one depended on the other"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the vessels left in the temple as a mercy of God restraining the enemy."
+   }
   ],
   "themes": [
-   "Restraint on a conqueror read as an unnoticed mercy",
-   "Repetition used to penetrate obduracy",
-   "A promise deliberately left without a date",
-   "Vessels valued for the sake of the people, not the reverse"
+   "vessels that remain",
+   "carried to Babylon",
+   "until the day that I visit them",
+   "restored under Cyrus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -621,8 +746,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.3
    }
   }
  }
