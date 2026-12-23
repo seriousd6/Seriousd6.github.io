@@ -2902,3 +2902,25 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
   body:has(#bp-alpha-results > .bp-loading-init) .site-footer,
   body:has(#bp-alpha-wrap > .bp-loading-init) .site-footer { display: none; }
 }
+
+/* Arcs: the picked book's arcs are links to the verse at their far end (a wide clear stroke makes them easy to tap) */
+.bp-dg--arcs .bp-dg-arc-hit { fill: none; stroke: transparent; stroke-width: 8; pointer-events: stroke; }
+.bp-dg--arcs .bp-dg-arc-link { cursor: pointer; }
+.bp-dg--arcs .bp-dg-arc-link:hover .bp-dg-arc-on, .bp-dg--arcs .bp-dg-arc-link:focus .bp-dg-arc-on { stroke-opacity: 1; stroke-width: 2.6; }
+
+/* Book posters: the book in the whole Bible, in cards */
+.bp-dg-poster { padding: .3rem 1rem .6rem; }
+.bp-dg-pst-stats { display: flex; flex-wrap: wrap; gap: .4rem 1.6rem; margin: .2rem 0 .8rem; font-size: .9rem; }
+.bp-dg-pst-stats b { display: block; font-size: 1.5rem; line-height: 1.1; color: #8a5a14; }
+[data-theme="dark"] .bp-dg-pst-stats b { color: #e0a84a; }
+.bp-dg-pst-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: .9rem; }
+.bp-dg-pst-card { min-width: 0; border: 1px solid var(--color-border, #e3dccb); border-radius: 10px; padding: .75rem .9rem; }
+.bp-dg-pst-card h4 { margin: 0; font-size: 1.05rem; }
+.bp-dg-pst-sub { margin: .15rem 0 .5rem; font-size: .85rem; opacity: .8; }
+.bp-dg-pst-fact { margin: .45rem 0 0; font-size: .88rem; }
+.bp-dg-poster svg.bp-dg--arcs { width: 100%; height: auto; min-width: 420px; display: block; }
+.bp-dg-poster svg.bp-dg--barcode { min-width: 460px; }
+.bp-dg-poster .bp-dg-net-box svg.bp-dg--net { min-width: 0; max-width: 460px; }
+.bp-dg-pst-line { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .45rem; margin: .4rem 0 0; }
+.bp-dg-pst-line span { background: rgba(183, 121, 31, .14); border-radius: 1rem; padding: .15rem .65rem; }
+.bp-dg-pst-line i { font-style: normal; color: #b7791f; }

@@ -4105,21 +4105,39 @@ import collections
 _XR_ALIAS = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}
 _xr_keys = sorted(_BC_START, key=_BC_START.get)
 _XR_MID = {k: _BC_START[k] + ((_BC_START[_xr_keys[i + 1]] if i + 1 < len(_xr_keys) else _BC_TOTAL) - _BC_START[k]) // 2 for i, k in enumerate(_xr_keys)}
-_xr_pairs = collections.Counter()
+_xr_pairs = collections.Counter(); _xr_vbest = {}
 for _b in SHELF_OT + SHELF_NT:
     for _c, _vs in json.load(open(os.path.join(ROOT, "data", "crossrefs", _bsb_file(_b["n"]) + ".json"), encoding="utf8")).items():
         _ka = (_b["n"], int(_c))
-        for _refs in _vs.values():
+        for _v, _refs in _vs.items():
             for _r in _refs:
                 _m = re.match(r"(.+?) (\d+):", _r[0])
                 _kb = (_XR_ALIAS.get(_m.group(1), _m.group(1)), int(_m.group(2)))
                 assert _kb in _XR_MID, _r[0]
-                if _kb != _ka: _xr_pairs[tuple(sorted((_ka, _kb), key=_BC_START.get))] += max(_r[1], 1)
+                if _kb == _ka: continue
+                _pk = tuple(sorted((_ka, _kb), key=_BC_START.get)); _xr_pairs[_pk] += max(_r[1], 1)
+                _va = _BC_START[_ka] + int(_v) - 1; _vb = _BC_START[_kb] + int(_r[0].split(":")[1].split("-")[0]) - 1
+                if _pk[0] != _ka: _va, _vb = _vb, _va
+                if _r[1] > _xr_vbest.get(_pk, (-1e9,))[0]: _xr_vbest[_pk] = (_r[1], _va, _vb)    # the pair's best-voted verse link
 _xr_top = _xr_pairs.most_common(5000)
 _xr_cut = [_xr_top[int(len(_xr_top) * q) - 1][1] for q in (0.05, 0.2, 0.5)]        # weight classes: top 5%, next 15%, next 30%, the rest
-_xr_arcs = []
+# A small book (Ruth, Jude) has few or no pairs in the top 5,000, so picking it would show nothing: add each book's own 25
+# strongest links to other books, whatever their rank.
+_xr_drawn = {p for p, _ in _xr_top}; _xr_own = collections.defaultdict(list)
+for _p, _w in _xr_pairs.items():
+    if _p[0][0] != _p[1][0]:
+        _xr_own[_p[0][0]].append((_w, _p)); _xr_own[_p[1][0]].append((_w, _p))
+for _l in _xr_own.values():
+    for _w, _p in sorted(_l, reverse=True)[:25]:
+        if _p not in _xr_drawn: _xr_drawn.add(_p); _xr_top.append((_p, _w))
+_xr_top.sort(key=lambda t: -t[1])
+_xr_arcs, _xr_vp = [], []
 for (_ka, _kb), _w in reversed(_xr_top):                                            # faint first, strong drawn last
     _xr_arcs += [_XR_MID[_ka], _XR_MID[_kb], 3 if _w >= _xr_cut[0] else 2 if _w >= _xr_cut[1] else 1 if _w >= _xr_cut[2] else 0]
+    _xr_vp += list(_xr_vbest[(_ka, _kb)][1:])
+# Verses per chapter, book by book, so the page can turn a verse's place on the axis back into its reference.
+_XR_LEN = {k: (_BC_START[_xr_keys[i + 1]] if i + 1 < len(_xr_keys) else _BC_TOTAL) - _BC_START[k] for i, k in enumerate(_xr_keys)}
+_XR_CH = [[_XR_LEN[k] for k in _xr_keys if k[0] == _b["n"]] for _b in SHELF_OT + SHELF_NT]
 _xr_book = collections.defaultdict(collections.Counter); _xr_best = collections.defaultdict(list)
 for (_ka, _kb), _w in _xr_pairs.items():
     if _ka[0] == _kb[0]: continue
@@ -4130,10 +4148,10 @@ cross_arcs = {
     "title": "Cross-references: how the Bible's chapters point to each other",
     "caption": "The books lie end to end along the bottom, each as wide as its number of verses. Each arc joins two chapters that cross-reference "
                "each other; the more and the better-attested the links between them, the darker the arc. Only the strongest 5,000 of about 140,000 "
-               "linked pairs of chapters are drawn. Choose a book, or tap it on the strip, to see its own links. The links are OpenBible.info's "
+               "linked pairs of chapters are drawn, with each book's own 25 strongest links to other books. Choose a book, or tap it on the strip, to see its own links. The links are OpenBible.info's "
                "cross-references, weighed by readers' votes; they show where readers have found one passage echo, quote or explain another, and a "
                "link is a reading aid, not a claim that one writer meant the other.",
-    "axis": _BC_AXIS, "total": _BC_TOTAL, "arcs": _xr_arcs,
+    "axis": _BC_AXIS, "total": _BC_TOTAL, "arcs": _xr_arcs, "vp": _xr_vp, "ch": _XR_CH,
     "top": [{"n": _b["n"], "books": [x for x, _ in _xr_book[_b["n"]].most_common(3)],
              "pairs": [f"{a} and {b}" for _, a, b in sorted(_xr_best[_b["n"]], reverse=True)[:2]]} for _b in SHELF_OT + SHELF_NT],
     "refs": ["Luke 24:27", "Luke 24:44", "Acts 17:11"],
@@ -4164,12 +4182,15 @@ def _pn_expand(ref):
     return [(b, c, v) for c in range(c1, int(x) + 1) if (b, c) in _pn_len
             for v in range(v1 if c == c1 else 1, (int(v2) if c == int(x) else _pn_len[(b, c)]) + 1)]
 _pn_people, _pn_inv = {}, collections.defaultdict(set)
+_pn_term, _pn_inv_all = {}, collections.defaultdict(set)
 for _f in sorted(os.listdir(os.path.join(ROOT, "data", "biblepedia", "articles"))):
     _d = json.load(open(os.path.join(ROOT, "data", "biblepedia", "articles", _f), encoding="utf8"))
-    if _d.get("category") != "people" or _d["id"] in _PN_GROUPS or _d["id"].endswith("ites"): continue
+    if _d.get("category") != "people" or _d["id"] in _PN_GROUPS or _d["id"].endswith(("ites", "ite")): continue
     _ns = _d.get("nave_slugs") or []
     if isinstance(_ns, str): _ns = ast.literal_eval(_ns)
     _vs = {v for s in _ns for r in _pn_nave.get(s, []) for v in _pn_expand(r)}
+    _pn_term[_d["id"]] = _d["term"]                                    # every person, for the book posters (section 70)
+    for _v in _vs: _pn_inv_all[_v].add(_d["id"])
     if len(_vs) < 12: continue
     _pn_people[_d["id"]] = (_d["term"], len(_vs))
     for _v in _vs: _pn_inv[_v].add(_d["id"])
@@ -4199,6 +4220,86 @@ people_network = {
     "first_on": [],
     "members": [p for p in _pn_ids if has(p)],
 }
+
+# ── 70. Book posters: each book in the whole Bible (its inside is on its zoom) ─────────────────────
+# Hand-chosen parts (two words, the place in the story, drawings to open next) are in scripts/diagrams/posters.py; the rest is
+# counted here: the book's 60 strongest links to other books with their best-voted verse pairs, the person Nave's lists most
+# in the book (or the one posters.py names) with those who share most verses with them, and each word's fact.
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "diagrams"))
+import bisect, cardlib as _cl, posters as _posters
+_cl.use([(b["n"], _bsb_file(b["n"]), b["a"], b["k"]) for b in SHELF_OT + SHELF_NT])
+_PS_STARTS = [_BC_START[k] for k in _xr_keys]
+def _ps_ref(v):
+    k = _xr_keys[bisect.bisect_right(_PS_STARTS, v) - 1]
+    return f"{k[0]} {k[1]}:{v - _BC_START[k] + 1}"
+def _ps_curly(t): return re.sub(r'"([^"]*)"', "\u201c\\1\u201d", t).replace("'", "\u2019")
+def _ps_people(book, want, drop):
+    """The person Nave's lists most in this book (or want), and those who share most of its verses with them."""
+    vs = [ps for (b, c, v), ps in _pn_inv_all.items() if b == book and len(ps) <= 40]
+    cnt = collections.Counter(x for ps in vs for x in ps)
+    if book not in [b["n"] for b in SHELF_NT]: drop = drop | {"jesus-christ"}   # in the Old Testament Nave's lists the prophecies of Christ under him
+    assert want in cnt, f"poster {book}: {want} has no verses here"
+    who = want
+    tie = collections.Counter(x for ps in vs if who in ps for x in ps if x != who and x not in drop)
+    nb = [(w, x) for x, w in tie.most_common() if w >= 2][:8]
+    assert len(nb) >= 2, f"poster {book}: too few people with {who}"
+    return {"people": [[who, _pn_term[who], cnt[who]]] + [[x, _pn_term[x], cnt[x]] for _, x in nb],
+            "ties": [[[k + 1, w] for k, (w, _) in enumerate(nb)]], "start": 0}
+_PS_GOSPELS = {"Matthew", "Mark", "Luke", "John"}
+POSTERS = []
+for _i, _b in enumerate(SHELF_OT + SHELF_NT):
+    _n, _e = _b["n"], _posters.P[_b["n"]]
+    _own, _per = [], collections.Counter()                           # the 60 strongest, at most 12 to any one book, so a Gospel's
+    for _w, _pk in sorted(((w, pk) for pk, w in _xr_pairs.items() if (pk[0][0] == _n) != (pk[1][0] == _n)), reverse=True):
+        _ob = _pk[1][0] if _pk[0][0] == _n else _pk[0][0]               # parallels do not crowd out its quotations
+        if _per[_ob] < (4 if {_n, _ob} <= _PS_GOSPELS else 12): _own.append((_w, _pk)); _per[_ob] += 1   # Gospel parallels: 4 a Gospel
+        if len(_own) == 60: break
+    _arcs, _vp = [], []
+    for _r, (_w, _pk) in enumerate(reversed(_own)):                    # faint first, strongest drawn last
+        _arcs += [_XR_MID[_pk[0]], _XR_MID[_pk[1]], 3 if _r >= len(_own) - 10 else 2 if _r >= len(_own) - 30 else 1]
+        _vp += list(_xr_vbest[_pk][1:])
+    _pairs = []
+    for _w, _pk in _own:                                                 # the strongest link to each of three books
+        _va, _vb = _xr_vbest[_pk][1:]
+        _ra, _rb = _ps_ref(_va), _ps_ref(_vb)
+        _pr = [_ra, _rb] if _ra.startswith(_n + " ") else [_rb, _ra]
+        _bk = lambda r: r.rsplit(" ", 1)[0]
+        if _n in _PS_GOSPELS and _bk(_pr[1]) in _PS_GOSPELS and any(_bk(q[1]) in _PS_GOSPELS for q in _pairs): continue
+        if all(_bk(_pr[1]) != _bk(q[1]) for q in _pairs): _pairs.append(_pr)
+        if len(_pairs) == 3: break
+    _net = _ps_people(_n, _e["person"], set(_e["drop"])) if _e["person"] else None
+    _start = _BC_START[(_n, 1)]
+    _words = []
+    for _code, _head, _sub in _e["words"]:
+        _row = _bc_row(_code)
+        _k = sum(1 for h in _row["hits"] if _start <= h < _start + _b["v"])
+        assert _k, f"poster {_n}: {_code} is not in the book"
+        _ratio = (_k / _row["verses"]) / (_b["v"] / _BC_TOTAL)
+        _fact = (f"{_k} of the {_row['verses']:,} verses where this word stands are in {_n}"
+                 + (f": {'over 40' if _ratio >= 40 else 'about ' + str(round(_ratio))} times what its length would give." if _ratio >= 2 else "."))
+        _cl.check_quotes(_sub, f"poster {_n}")
+        _words.append({"head": _head, "sub": _ps_curly(_sub), "row": _row, "fact": _fact})
+    _cl.check_quotes(_e["place"], f"poster {_n}")
+    for _st in _e["story"]:
+        if re.search(r"\d+:\d+", _st): assert _cl.verses(_st), f"poster {_n}: {_st}"
+    _ch = _XR_CH[_i]
+    _wc = sum(len(t.split()) for c in json.load(open(os.path.join(ROOT, "data", "bible", "BSB", _bsb_file(_n) + ".json"), encoding="utf8"))["chapters"].values() for t in c.values())
+    _min = max(1, round(_wc / 160))
+    POSTERS.append({
+        "id": "poster-" + _bsb_file(_n), "kind": "poster", "book": _n, "slug": _b["a"],
+        "title": f"{_n} in the whole Bible",
+        "caption": f"{_n} set in the whole Bible: where it points, who it is most about, two words that mark it, and its place in the story. "
+                   "Its inside is drawn on the book's zoom. The arcs are OpenBible.info's cross-references, weighed by readers' votes: a reading "
+                   "aid, not a claim that one writer meant the other. The people are from Nave's Topical Bible; the words follow the Berean "
+                   "Standard Bible's word tags, and every sense of a word is counted.",
+        "stats": [len(_ch), _b["v"], f"{_min} min" if _min < 60 else f"{_min // 60} h {_min % 60} min"],
+        "arcs": {"axis": _BC_AXIS, "total": _BC_TOTAL, "arcs": _arcs, "vp": _vp, "ch": _XR_CH, "pick": _i},
+        "most": [x for x, _ in _xr_book[_n].most_common(3)], "pairs": _pairs, **({"gospel": True} if _n in _PS_GOSPELS else {}),
+        "net": _net, "words": _words, "place": _ps_curly(_e["place"]), "story": [_ps_curly(x) for x in _e["story"]], "next": _e["next"],
+        "refs": [], "articles": [], "first_on": [], "members": [_b["a"]] if _b["a"] and has(_b["a"]) else [],
+    })
+assert len(POSTERS) == 66 and set(_posters.P) == {b["n"] for b in SHELF_OT + SHELF_NT}
 
 # ── 57. Contemporaries: the prophets beside the kings of the nations, 800-560 BC ──────────────
 # Israel's and Judah's kings and the prophets come from kings-and-prophets (Thiele), so the two drawings agree;
@@ -4344,10 +4445,14 @@ book_shapes = {"id": "book-shapes", "kind": "shapes", "title": "Every book by it
                               "a dot marks a turning point (tap it to read the verse); \"zoom\" opens the book's zoom.",
                "groups": [{"title": t, "sub": sub, "rows": [_shape_line(f) for f in fs]} for t, sub, fs in SHAPE_GROUPS],
                "articles": ["old-testament", "new-testament"] + sorted({d["a"] for d in ZOOMS}), "first_on": []}
-ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era, word_redeem, word_peace, word_mercy, word_light, chiasms, church_tree, cross_arcs, people_network) + tuple(t[2] for t in TEACH)
+ALL = (patriarchs, kings, tabernacle, herods, genealogy, passion, covenants, feasts, weeks, camp, omri, judges, levi, acts, apostles, life, david, temple, noahs_ark, tribes, exile, herods_temple, shield, canon, money, supper, baptism_v, millennium_v, saul_house, offerings, parties, commandments, plagues, lifespans, between, hasmoneans, rome, courses_ring, psalm_books, councils, garments, atonement, nehemiah_gates, nations, daniel11, daniel_kingdoms, revelation_sevens, already, ordo, synoptics, shelf, jerusalem_growth, apol_case, apol_witnesses, apol_resurrection, apol_telephone, apol_error_tree, ezekiel_temple, word_love, word_grace, word_spirit, word_holy, word_kingdom, word_covenant, word_right, word_glory, prophets_empires, book_shapes, alive_in_jesus_day) + tuple(ZOOMS) + (tabernacle_walk, measures, reformation_era, word_redeem, word_peace, word_mercy, word_light, chiasms, church_tree, cross_arcs, people_network) + tuple(t[2] for t in TEACH) + tuple(POSTERS)
 # Built but waiting for a doctrine read (N - theology) before it goes live: empty this set once approved.
 HELD = set()
 ALL = tuple(d for d in ALL if d["id"] not in HELD)
+_ttl = {d["id"]: d["title"] for d in ALL}
+for _d in POSTERS:
+    for _x in _d["next"]: assert _x in _ttl, f"{_d['id']}: no diagram {_x}"
+    _d["next"] = [{"id": x, "title": _ttl[x]} for x in _d["next"]]
 def _items(d):   # every linked person, event or part in a diagram
     if d["kind"] == "shapes":
         return [r for g in d["groups"] for r in g["rows"]]
@@ -4362,7 +4467,7 @@ def _items(d):   # every linked person, event or part in a diagram
         return out
     if d["kind"] in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "ring", "ages", "venn", "barcode"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
-    if d["kind"] in ("chiasm", "arcs", "network"):
+    if d["kind"] in ("chiasm", "arcs", "network", "poster"):
         return [{"a": a} for a in d.get("members", []) if has(a)]
     if d["kind"] == "measures":
         return [r for L in d["ladders"] for r in L["rows"] if r.get("a")] + [{"a": a} for a in d.get("members", []) if has(a)]
@@ -4405,7 +4510,7 @@ for d in ALL:
 KIND_LABEL = {"tree": "Family tree", "lanes": "Reigns in lanes", "plan": "Plan", "parallel": "Two lists side by side",
               "days": "Day by day", "chain": "Chain of cards", "wheel": "Year wheel", "weeks": "Readings compared",
               "cycle": "Cycle and chart", "acts": "Rings and timeline", "compare": "Four lists compared", "life": "Phases to scale", "ark": "To scale, with the flood year",
-              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step", "chiasm": "Mirror pattern", "arcs": "Links as arcs", "network": "People linked"}
+              "timeline": "Timeline to scale", "shield": "Diagram with Scripture", "money": "Chart in days' wages", "ring": "Ring", "ages": "Two ages, overlapping", "venn": "Circles that overlap", "shelf": "Bookshelf", "barcode": "Where a word falls", "shapes": "One line a book, by shape", "zoom": "A book's own shape", "cards": "Teaching picture", "measures": "Units, step by step", "chiasm": "Mirror pattern", "arcs": "Links as arcs", "network": "People linked", "poster": "Book poster"}
 KIND_BY_ID = {"twelve-tribes": "Six lists compared", "canon-shelves": "Three churches compared", "baptism-views": "Views side by side", "lords-supper-views": "Views side by side", "millennium-views": "Views side by side", "five-offerings": "Five offerings compared", "jewish-parties": "Five parties compared", "ten-commandments-numbered": "Three numberings compared", "ten-plagues": "Pattern in a table", "five-books-of-psalms": "Five books compared", "seven-councils": "Seven councils compared", "high-priest-garments": "Drawing", "day-of-atonement-route": "Route on a plan", "tabernacle-walk": "Route on a plan", "nehemiahs-gates": "Gates in a ring", "table-of-nations": "Family tree, read across", "daniel-11": "Two dynasties in lanes", "daniel-four-kingdoms": "Three visions compared", "revelation-seals-trumpets-bowls": "Three sevens compared", "order-of-salvation": "Four traditions compared", "jerusalem-growing": "Plan, not to scale", "ezekiels-temple": "Plan, after the usual reconstruction", "apol-case-at-a-glance": "Ten steps, in order", "apol-resurrection-matrix": "Seven explanations compared", "apol-telephone-game": "Lines of copying, a schematic", "apol-family-tree-of-error": "Eight teachings, grouped"}
 # Browse order: testament, then period, then story order. Every diagram sits in exactly one period.
 PERIODS = [
@@ -4422,6 +4527,7 @@ PERIODS = [
     ("New Testament", "The apostles and the church", ["twelve-apostles", "acts-and-letters"]),
     ("Across Scripture", "The Bible as a whole", ["jerusalem-growing", "covenants", "canon-bookshelf", "canon-shelves", "book-shapes", "cross-reference-arcs", "people-network", "chiasms"]),
     ("Across Scripture", "Book by book", [d["id"] for d in ZOOMS]),
+    ("Across Scripture", "Books in the whole Bible", [d["id"] for d in POSTERS]),
     ("Across Scripture", "Key words across the Bible", ["word-love", "word-grace-and-faith", "word-spirit", "word-holy", "word-kingdom",
                                                        "word-covenant", "word-righteousness", "word-glory", "word-redeem", "word-peace", "word-mercy", "word-light"]),
     ("Across Scripture", "Doctrine and the church", ["shield-of-the-trinity", "seven-councils", "church-family-tree", "reformation-era", "baptism-views", "lords-supper-views", "order-of-salvation"]),
@@ -4445,7 +4551,7 @@ PERIOD_OF = {i: per for _, per, ids in PERIODS for i in ids}
 FAMILY = {"tree": "tree", "timeline": "time", "lanes": "time", "life": "time", "days": "time", "acts": "time", "weeks": "time", "ages": "time",
           "plan": "plan", "ark": "plan", "shield": "plan", "shelf": "plan", "shapes": "plan", "zoom": "plan", "cards": "compare",
           "compare": "compare", "parallel": "compare", "venn": "compare", "chain": "compare", "barcode": "compare",
-          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel", "chiasm": "compare", "arcs": "compare", "network": "tree"}
+          "ring": "wheel", "cycle": "wheel", "wheel": "wheel", "money": "wheel", "measures": "wheel", "chiasm": "compare", "arcs": "compare", "network": "tree", "poster": "plan"}
 # Bible books a diagram reads, from its refs, in canonical order (the bookshelf's names).
 BOOK_NAMES = [b["n"] for b in SHELF_OT + SHELF_NT]
 _BOOK_ALIAS = {"Psalm": "Psalms", "Song of Solomon": "Song of Songs"}
@@ -4546,6 +4652,7 @@ BLURB = {
 }
 BLURB.update(ZOOM_BLURB)
 BLURB.update(TEACH_BLURB)
+BLURB.update({d["id"]: f"{d['book']}: where it points across the Bible, its people, two words that mark it, and its place in the story." for d in POSTERS})
 assert sorted(k for k in BLURB if k not in HELD) == sorted(_byid), "every diagram needs a browse blurb"
 # The browse page shows a thumbnail when both pictures exist (node scripts/diagrams/thumbs.mjs makes them).
 def _thumb(i): return all(os.path.exists(f"{OUT}/thumbs/{i}{s}.webp") for s in ("", "-dark"))
@@ -4558,6 +4665,6 @@ json.dump({"_doc": "articles: article id -> diagram ids drawn open after the int
                    "shown folded with that member marked (assets/js/biblepedia-diagrams.js). Data written by hand from the Bible text; "
                    "see docs/plans/article-visualizations.md.",
            "articles": idx, "members": members, "answers": ans_idx, "catalog": catalog}, open(f"{OUT}/index.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
-missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures", "chiasm", "arcs", "network") for x in _items(d) if not x.get("a")]
+missing = [(d["id"], x.get("k") or x.get("label") or x.get("n")) for d in ALL if not d.get("answers") and d["kind"] not in ("days", "chain", "wheel", "weeks", "cycle", "acts", "compare", "life", "ark", "shield", "money", "timeline", "ages", "venn", "barcode", "cards", "measures", "chiasm", "arcs", "network", "poster") for x in _items(d) if not x.get("a")]
 print("no article:", missing)
 print(len(idx), "articles;", len(members), "members")

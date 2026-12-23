@@ -101,9 +101,15 @@ to add to our diagrams library". Smallest first; doctrine goes to N - theology.
 - [x] Church history tree (`church-family-tree`, a844c291c): East and West, the Reformation, the main traditions (the councils are `seven-councils`)
 - [x] Chiasms (`chiasms`, new kind `chiasm`; 8ba32426e): a few well-attested passages, each with who proposed it
 - [x] Cross-reference arcs (`cross-reference-arcs`, new kind `arcs`): the strongest 5,000 chapter pairs from OpenBible's votes; a book picker, and each book's article opens it with that book picked
-- [ ] People network: who appears with whom, for a person's article
+- [x] People network: who appears with whom, for a person's article (people-network, 1128ad792; the arcs also got each book's own 25 strongest links)
 - [x] Gospel illustrations: the idea only, inside `salvation-pictures`, `two-ways` and `romans-road` (with Romans' whole argument)
-- [ ] A book poster that does not repeat the zooms: one sample, shown to David before more
+- [x] A book poster that does not repeat the zooms: Ruth sample shown 2026-12-22; David: "i like this poster, lets make one per book"
+- [x] Book posters for all 66 (kind `poster`, section 70; hand parts in scripts/diagrams/posters.py, quotes and refs checked by the build).
+  People card only where the list was read and holds: Nave's person articles share one name across several people
+  (Joseph, John, Mary, Judas, James, Simon, Shemaiah...), so posters.py names the centre and drops ambiguous names.
+- [x] Cross-reference arcs link to verses (David 2026-12-22): each drawn chapter pair carries its best-voted verse pair (`vp`,
+  with `ch` to turn places back into references); a picked book's arcs open the verse at the far end
+- [ ] People network (the live one) has the same name problem: a Joseph or John link may mix people; needs per-article Nave sub-entries
 - [x] Survey of teaching drawings for the library: `docs/plans/article-visualizations/teaching-drawings.md` (64 candidates)
 - [x] **Build every teaching drawing in the survey, then more.** Built: 52 live (110dbd0de), then 17 more, `reformation-era` and `weights-and-measures`; the survey's "More" section says what was skipped and why. Each drawing is a file in `scripts/diagrams/teaching/`, checked by `teach-check.py`; N - theology read the first 52 on 2026-12-22 and their fixes are in. David 2026-12-22: "all of th eteachign drawings, and do more please".
   Order: the survey's top 12, then the rest by group (A-F), then new ideas added to the survey's end under "More". Keep the survey's

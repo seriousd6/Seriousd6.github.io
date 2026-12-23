@@ -1742,18 +1742,30 @@ function _arcPath(d, i) {
   return 'M' + a.toFixed(1) + ' ' + ARC_BASE + 'A' + r + ' ' + r + ' 0 0 1 ' + b.toFixed(1) + ' ' + ARC_BASE;
 }
 function _arcBook(books, v) { for (var i = books.length - 1; i >= 0; i--) if (v >= books[i].at) return i; return 0; }
-function _arcPicked(d, pick) {             // one path: every drawn arc with an end in book pick
+function _arcRef(d, v) {                    // a verse's place on the axis back to its reference, from d.ch (verses a chapter, book by book)
+  var books = _bcBooks(d), k = _arcBook(books, v), r = v - books[k].at, ch = d.ch[k], c = 0;
+  while (c < ch.length - 1 && r >= ch[c]) { r -= ch[c]; c++; }
+  return books[k].b.n + ' ' + (c + 1) + ':' + (r + 1);
+}
+function _arcPicked(d, pick) {             // every drawn arc with an end in book pick; with verse pairs (d.vp), each a link to the verse at its far end
   if (pick < 0) return '';
   var books = _bcBooks(d), out = [];
-  for (var i = 0; i < d.arcs.length; i += 3)
-    if (_arcBook(books, d.arcs[i]) === pick || _arcBook(books, d.arcs[i + 1]) === pick) out.push(_arcPath(d, i));
+  for (var i = 0; i < d.arcs.length; i += 3) {
+    var ia = _arcBook(books, d.arcs[i]) === pick, ib = _arcBook(books, d.arcs[i + 1]) === pick, p;
+    if (!ia && !ib) continue;
+    p = _arcPath(d, i);
+    if (!d.vp) { out.push('<path class="bp-dg-arc-on" d="' + p + '"/>'); continue; }
+    var ra = _arcRef(d, d.vp[i / 3 * 2]), rb = _arcRef(d, d.vp[i / 3 * 2 + 1]);
+    out.push('<g class="bp-dg-arc-link" data-ref="' + _e(ia && !ib ? rb : ra) + '" aria-label="' + _e(ra + ' and ' + rb) + '">' +
+      '<path class="bp-dg-arc-hit" d="' + p + '"/><path class="bp-dg-arc-on" d="' + p + '"/></g>');
+  }
   return out.join('');
 }
 function _arcsSvg(d, pick) {
   var books = _bcBooks(d), paths = ['', '', '', ''], out = [];
   for (var i = 0; i < d.arcs.length; i += 3) paths[d.arcs[i + 2]] += _arcPath(d, i);
   paths.forEach(function (p, w) { out.push('<path class="bp-dg-arc is-w' + w + '" d="' + p + '"/>'); });
-  out.push('<path class="bp-dg-arc-on" d="' + _arcPicked(d, pick) + '"/>');
+  out.push('<g class="bp-dg-arc-picked">' + _arcPicked(d, pick) + '</g>');
   books.forEach(function (o, k) {
     var x0 = _arcX(d, o.at), x1 = _arcX(d, o.at + o.b.v);
     out.push('<rect class="bp-dg-shelf-book is-' + _e(o.b.k) + (k === pick ? ' is-picked' : '') + '" data-book="' + k + '" x="' + x0.toFixed(2) +
@@ -1785,7 +1797,7 @@ function _wireArcs(fig, d) {
   var set = function (k) {
     sel.value = String(k);
     svg.classList.toggle('is-picking', k >= 0);
-    svg.querySelector('.bp-dg-arc-on').setAttribute('d', _arcPicked(d, k));
+    var g = svg.querySelector('.bp-dg-arc-picked'); g.innerHTML = _arcPicked(d, k); wireRefLinks(g);
     svg.querySelectorAll('rect[data-book]').forEach(function (r) { r.classList.toggle('is-picked', +r.getAttribute('data-book') === k); });
   };
   sel.addEventListener('change', function () { set(+sel.value); });
@@ -1794,9 +1806,40 @@ function _wireArcs(fig, d) {
   });
 }
 
+// ── Book posters (one a book: the book in the whole Bible; its inside is on the zoom) ─────────────────
+// d.arcs is a small arcs drawing (the book's own strongest links, with verse pairs); d.net a small network (one person and
+// those around them); d.words barcode rows with a fact each; d.place, d.story and d.next the book's place in the story.
+function _posterCard(cls, head, sub, body) {
+  return '<section class="bp-dg-pst-card' + (cls ? ' bp-diagram--' + cls : '') + '"><h4>' + _e(head) + '</h4>' + (sub ? '<p class="bp-dg-pst-sub">' + _e(sub) + '</p>' : '') + body + '</section>';
+}
+function _posterStep(s) { return /\d+:\d+/.test(s) ? _refSpan(s) : _e(s); }
+function _posterHtml(d) {
+  var a = d.arcs, cards = [];
+  cards.push(_posterCard('arcs', 'Where ' + d.book + ' points',
+    'Its ' + (a.arcs.length / 3) + ' strongest links to other books, by readers\u2019 votes (at most 12 to any one book' + (d.gospel ? ', 4 to each other Gospel, so its quotations show beside its parallels' : '') + '). Most linked with ' + d.most.join(', ') + '. Tap an arc to read the verse it points to.',
+    '<div class="bp-diagram__scroll" tabindex="0">' + _arcsSvg(a, a.pick) + '</div>' +
+    '<p class="bp-dg-pst-fact">Strongest: ' + d.pairs.map(function (p) { return _refSpan(p[0]) + ' and ' + _refSpan(p[1]); }).join('; ') + '.</p>'));
+  if (d.net) cards.push(_posterCard('network', 'Who is with whom',
+    'From Nave\u2019s Topical Bible: the people who share the most verses of ' + d.book + ' with ' + d.net.people[0][1] + ' (the number is the verses they share).',
+    '<div class="bp-dg-net-box">' + _netSvg(d.net, 0, true) + '</div>'));
+  d.words.forEach(function (w, k) {
+    cards.push(_posterCard('barcode', k ? 'And ' + w.head : 'A word that marks the book: ' + w.head, w.sub,
+      '<div class="bp-diagram__scroll" tabindex="0">' + _barcodeSvg({ title: 'Where \u201c' + w.head + '\u201d falls across the Bible', total: a.total, axis: a.axis, rows: [w.row] }, d.slug) + '</div>' +
+      '<p class="bp-dg-pst-fact">' + _e(w.fact) + '</p>'));
+  });
+  cards.push(_posterCard('', 'Its place in the story', d.place,
+    '<p class="bp-dg-pst-line">' + d.story.map(function (s) { return '<span>' + _posterStep(s) + '</span>'; }).join('<i aria-hidden="true">\u2192</i>') + '</p>' +
+    (d.next.length ? '<p class="bp-dg-pst-fact">Drawings to open next: ' + d.next.map(function (n) {
+      return '<a href="' + _e(BIBLEPEDIA_URL + '?cat=diagrams&d=' + encodeURIComponent(n.id)) + '">' + _e(n.title) + '</a>';
+    }).join(', ') + '.</p>' : '')));
+  return '<div class="bp-dg-poster"><p class="bp-dg-pst-stats"><span><b>' + d.stats[0] + '</b> chapter' + (d.stats[0] > 1 ? 's' : '') + '</span><span><b>' +
+    d.stats[1].toLocaleString('en') + '</b> verses</span><span><b>\u2248 ' + _e(d.stats[2]) + '</b> to read aloud</span></p>' +
+    '<div class="bp-dg-pst-grid">' + cards.join('') + '</div></div>';
+}
+
 // ── Network (one person in the middle, the people who share the most verses with them around) ──
 // d.people: [[id, name, verses]]; d.ties[i]: [[j, shared], ...] strongest first; d.start: who to show first.
-function _netSvg(d, i) {
+function _netSvg(d, i, link) {
   var C = 290, R = 200, out = [], L = d.ties[i] || [], max = L.length ? L[0][1] : 1, me = d.people[i];
   L.forEach(function (l, k) {
     var t = -Math.PI / 2 + 2 * Math.PI * k / L.length, x = C + R * Math.cos(t), y = C + R * Math.sin(t);
@@ -1807,9 +1850,10 @@ function _netSvg(d, i) {
     var p = d.people[l[0]], t = -Math.PI / 2 + 2 * Math.PI * k / L.length, x = C + R * Math.cos(t), y = C + R * Math.sin(t);
     var lx = C + (R + 16) * Math.cos(t), ly = C + (R + 16) * Math.sin(t) + 4, anchor = Math.cos(t) > 0.2 ? 'start' : Math.cos(t) < -0.2 ? 'end' : 'middle';
     if (anchor === 'middle') ly += Math.sin(t) > 0 ? 10 : -6;
-    out.push('<g class="bp-dg-net-node" data-i="' + l[0] + '" tabindex="0" role="button" aria-label="' + _e(p[1] + ', ' + l[1] + ' shared verses; show their links') + '">' +
-      '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="9"/><text class="bp-dg-net-label" x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) +
-      '" text-anchor="' + anchor + '">' + _e(p[1]) + ' <tspan class="bp-dg-net-n">' + l[1] + '</tspan></text></g>');
+    var node = '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="9"/><text class="bp-dg-net-label" x="' + lx.toFixed(1) + '" y="' + ly.toFixed(1) +
+      '" text-anchor="' + anchor + '">' + _e(p[1]) + ' <tspan class="bp-dg-net-n">' + l[1] + '</tspan></text>';
+    out.push(link ? '<a class="bp-dg-net-node" href="' + _e(_href(p[0])) + '" aria-label="' + _e(p[1] + ', ' + l[1] + ' shared verses') + '">' + node + '</a>'
+      : '<g class="bp-dg-net-node" data-i="' + l[0] + '" tabindex="0" role="button" aria-label="' + _e(p[1] + ', ' + l[1] + ' shared verses; show their links') + '">' + node + '</g>');
   });
   var mw = 9.6 * me[1].length + 30;
   out.push('<rect class="bp-dg-net-me" x="' + (C - mw / 2).toFixed(1) + '" y="' + (C - 20) + '" width="' + mw.toFixed(1) + '" height="40" rx="20"/><text class="bp-dg-net-mename" x="' + C + '" y="' + (C + 5) + '" text-anchor="middle">' + _e(me[1]) + '</text>');
@@ -1923,6 +1967,7 @@ function _figureHtml(d, open, slug) {
            : d.kind === 'chiasm' ? _chiasmHtml(d, slug)
            : d.kind === 'arcs' ? _arcsHtml(d, slug)
            : d.kind === 'network' ? _netHtml(d, slug)
+           : d.kind === 'poster' ? _posterHtml(d)
            : d.kind === 'shelf' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shelfSvg(d, slug) + '</div>' + _shelfList(d, slug)
            : d.kind === 'zoom' ? '<div class="bp-diagram__scroll" tabindex="0">' + _zoomSvg(d) + '</div>' + _zoomList(d)
            : d.kind === 'shapes' ? '<div class="bp-diagram__scroll" tabindex="0">' + _shapesSvg(d, slug) + '</div>' + _shapesList(d, slug)
