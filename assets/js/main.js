@@ -62,6 +62,7 @@
   //   Open on a book with no content; banner is hidden.
   var BOOK_STUDIES   = {};
   var _bookContent   = null;
+  var _bookContentDone = false; // books-content.json loaded or failed: the banner can be judged
   var _readerUpdate  = null;
 
   // Nav data now lives in src/components/Sidebar.astro (statically rendered).
@@ -313,9 +314,13 @@
             if (best) BOOK_STUDIES[bookId] = { href: _r(best), label: bookId };
           });
         }
+        _bookContentDone = true;
         if (_readerUpdate) _readerUpdate();
       })
-      .catch(function () {});
+      .catch(function () {
+        _bookContentDone = true;
+        if (_readerUpdate) _readerUpdate();
+      });
   }
 
   /* ── Load topics.json — fallback BOOK_STUDIES for books not in books-content ── */
@@ -403,7 +408,9 @@
     function update() {
       var state  = window._readerNavState;
       // The kept room waits for the passage: before it is drawn there is no book to judge by.
-      if (!state && banner.classList.contains('reader-study-banner--pending')) return;
+      // Nor before books-content.json has answered: hiding the room and then showing it again
+      // when the file lands would move the passage twice.
+      if ((!state || !_bookContentDone) && banner.classList.contains('reader-study-banner--pending')) return;
       banner.classList.remove('reader-study-banner--pending');
       banner.removeAttribute('aria-hidden');
       var bookId = (state && state.bookId) || bookSel.value;
