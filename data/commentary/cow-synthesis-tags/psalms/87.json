@@ -1,128 +1,87 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
+   "Matthew Poole",
    "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "John Calvin",
+   "John Gill",
+   "Augustine of Hippo"
   ],
   "range": "1-3",
   "pericope_label": "His foundation is in the holy mountains: glorious things are spoken of thee, O city of God",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Jamieson, Fausset and Brown treat the opening as the Jerusalem built on its hills, praise of the city of God."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin reads the psalm as the Church's glory in affliction after the return; Gill reads the subject as the church in Gospel times."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry and Spurgeon read the foundation as Christ and the gates as the assemblies of the saints."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley glosses the foundation as that of the temple of God."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the city of God as the heavenly city whose citizens we are as Christians, founded on Christ."
    }
   ],
   "debates": [
    {
-    "q": "Why does the psalm begin so abruptly?",
+    "question": "What is the \"foundation\"?",
     "sides": [
      {
-      "view": "It is probably a fragment of a longer psalm, or a sudden exclamation",
-      "who": [
-       "Adam Clarke"
+      "position": "The temple or city of Zion",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "Nothing is missing &mdash; neglect the accents and the clause construes",
-      "who": [
-       "Charles Ellicott"
+      "position": "Christ, the foundation of the Church",
+      "holders": [
+       "Henry",
+       "Augustine"
       ]
      },
      {
-      "view": "The Jewish writers join the opening words to the title as the psalm&rsquo;s subject",
-      "who": [
-       "John Gill",
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Which city is praised?",
-    "sides": [
-     {
-      "view": "The church, of which the literal Jerusalem was the type",
-      "who": [
-       "John Gill",
-       "Adam Clarke",
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "A city we are absent from while mortal and only long towards",
-      "who": [
-       "Augustine of Hippo"
-      ]
-     },
-     {
-      "view": "Zion itself, as prophecy of the nations gathering into it",
-      "who": [
-       "Keil and Delitzsch"
+      "position": "Part of the title",
+      "holders": [
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "Adam Clarke",
-    "view": "Declares it would be very absurd to pretend to have found out the psalm&rsquo;s true meaning, and offers only its literal sense"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Zion",
-   "foundation",
-   "election",
-   "the church",
-   "longing",
-   "prophecy"
+   "foundation in the holy mountains",
+   "gates of Zion",
+   "glorious things spoken",
+   "city of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -140,116 +99,119 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "4": {
   "voices": [
+   "Albert Barnes",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Calvin",
+   "Adam Clarke",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo",
+   "Keil and Delitzsch"
   ],
   "range": "4-6",
   "pericope_label": "I will make mention of Rahab and Babylon to them that know me",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Keil and Delitzsch take Rahab as Egypt and read the verse of the honour of birth in Zion or of nations coming in."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read it of the nations ingrafted into the Church and of a register of the saints, with Calvin on effectual calling."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Spurgeon read it as the Gentiles coming to Zion, born there by regeneration."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads all sorts of men without difference of nations as born in Zion."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads Rahab as the Church of the Gentiles, the man born in her as Christ."
    }
   ],
   "debates": [
    {
-    "q": "Whose birth is meant by this man was born there?",
+    "question": "What does \"this man was born there\" say?",
     "sides": [
      {
-      "view": "A native of each nation named &mdash; the psalm asserts the home-born Jew&rsquo;s superiority over those born abroad",
-      "who": [
-       "Charles Ellicott"
+      "position": "The honour of birth in Zion beats birth in the great places",
+      "holders": [
+       "Barnes",
+       "Clarke"
       ]
      },
      {
-      "view": "Gentiles reckoned as born in Zion, standing level with a native Jew",
-      "who": [
-       "Matthew Henry",
-       "John Wesley"
+      "position": "Gentile nations born again into Zion",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Spurgeon",
+       "Henry",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Nothing but Jerusalem&rsquo;s pre-eminence &mdash; birth anywhere else is no privilege",
-      "who": [
-       "Adam Clarke"
+      "position": "Christ born in the city he founded",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "What is the writing up of the people?",
+    "question": "Who is Rahab?",
     "sides": [
      {
-      "view": "A civic census or birth-register, such as governors kept",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
+      "position": "Egypt",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley"
       ]
      },
      {
-      "view": "God&rsquo;s enrolment of the born-again, at calling or at the last day",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
+      "position": "Rahab the harlot of Jericho, the Church of the Gentiles",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "Charles Ellicott",
-    "view": "Reads the verse as a Palestinian Jew asserting his superiority over Jews of his own race born abroad"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "nations",
-   "birth",
-   "Zion",
-   "register",
-   "citizenship",
-   "pre-eminence"
+   "Rahab and Babylon",
+   "born in Zion",
+   "register of the peoples",
+   "spiritual birth",
+   "Gentiles brought in"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -266,104 +228,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
+   "Albert Barnes",
+   "C.H. Spurgeon",
+   "Matthew Poole",
    "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo"
   ],
   "range": "7",
   "pericope_label": "As well the singers as the players on instruments shall be there: all my springs are in thee",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Jamieson, Fausset and Brown read the procession and the \"springs\" in their Hebrew sense, with Zion as the source of joy."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the praises of the Church as the purpose of God's gifts and the springs as eyes fixed on Christ; Gill reads Christ as the fountain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole say the converted nations' joy is rooted in the Lord, source of all supply."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley glosses the verse as the burden of the singers' song, all springs of mercy, grace and glory."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the verse as the last home of joy, where no works of mercy are needed and God is all in all."
    }
   ],
   "debates": [
    {
-    "q": "What are the springs?",
+    "question": "Who speaks \"all my springs are in thee\"?",
     "sides": [
      {
-      "view": "Posterity &mdash; the city addressed as the cradle of the family",
-      "who": [
-       "Charles Ellicott",
-       "Adam Clarke"
+      "position": "The people of Zion",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "The springs of mercy, grace and glory, which flow only in and through Zion",
-      "who": [
-       "John Wesley",
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who is singing?",
-    "sides": [
-     {
-      "view": "Uncertain &mdash; many copies read princes for singers, and the line may mean leading up a dance",
-      "who": [
-       "Adam Clarke"
+      "position": "God, of the blessings in Zion",
+      "holders": [
+       "Poole"
       ]
      },
      {
-      "view": "The temple choir and players, used to describe evangelical worship in legal phrases",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "The psalmist, looking to the Lord alone",
+      "holders": [
+       "Spurgeon"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "Adam Clarke",
-    "view": "Abandons annotation for this psalm and prints a literal version of the whole of it with interpolations, on the ground that it is obscure and difficult throughout"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "song",
-   "posterity",
-   "obscurity",
-   "translation",
-   "worship",
-   "Zion"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "singers and players",
+   "procession",
+   "all my springs",
+   "the heavenly Zion",
+   "joy of the redeemed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -381,8 +329,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

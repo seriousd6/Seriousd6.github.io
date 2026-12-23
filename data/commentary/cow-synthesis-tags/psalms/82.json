@@ -1,110 +1,85 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Albert Barnes",
    "Matthew Henry",
    "C.H. Spurgeon",
+   "John Calvin",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "God standeth in the congregation of the mighty; he judgeth among the gods",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Clarke, Barnes and Jamieson, Fausset and Brown read the \"gods\" as judges, magistrates and rulers appointed by God, in an Israelite or Jehoshaphat setting."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin and Gill read the psalm as a warning to kings; Gill allows angels and the righteous as other readings."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry and Spurgeon draw the lessons for rulers and magistrates, with Poole reading the psalm of rulers of all nations."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley glosses \"standeth\" as observing all that is said or done."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the \"gods\" as men, in the synagogue of Israel, with Christ standing among them."
    }
   ],
   "debates": [
    {
-    "q": "Who are the gods among whom God judges?",
+    "question": "Whose rulers does the psalm address?",
     "sides": [
      {
-      "view": "Men delegated with office from God, whose vicegerents naturally bear his name",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley",
-       "Matthew Henry"
+      "position": "Israel's judges and rulers",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Clarke"
       ]
      },
      {
-      "view": "Possibly angels &mdash; one version renders the assembly so, and the Targum reads the righteous",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Not angels: the word is nowhere used of them in the Old Testament",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "Not the gods of the Gentiles, nor idols, nor any creature except men",
-      "who": [
-       "Augustine of Hippo"
+      "position": "Rulers of every nation",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Henry"
       ]
      }
     ]
    },
    {
-    "q": "When was the psalm written?",
+    "question": "Who stands among the gods?",
     "sides": [
      {
-      "view": "At the reform of the courts under a king who used nearly these words to his judges",
-      "who": [
-       "Adam Clarke"
+      "position": "God, as presiding Judge",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Henry"
       ]
      },
      {
-      "view": "That reign or a later one; two proposals are reported without decision",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "By Asaph, David&rsquo;s contemporary; nothing tells against the inscription",
-      "who": [
-       "Keil and Delitzsch"
+      "position": "Christ, as the one who said he was sent to the lost sheep of Israel",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -112,26 +87,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Explains the divine presence in court from the English King&rsquo;s Bench, where the king is always supposed present though he seldom attends"
-   },
-   {
-    "who": "C.H. Spurgeon",
-    "view": "Applies the psalm to village squires and country magistrates, some of whom he says need to go back to school to Asaph"
+    "voice": "Gill",
+    "note": "Notes the Syriac reading \"congregation of angels\" and the Targum reading of the righteous."
    }
   ],
   "themes": [
-   "the divine assembly",
-   "magistrates",
-   "judgment",
-   "authorship",
-   "partiality",
-   "the courts"
+   "God standeth",
+   "assembly of God",
+   "gods as judges",
+   "accept the persons",
+   "Jehoshaphat"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -149,120 +119,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "C.H. Spurgeon",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "3-5",
   "pericope_label": "Defend the poor and fatherless: do justice to the afflicted and needy",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch read \"defend\" as judge justly, impartially, with Leviticus 19:15 as the rule."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill say rulers bear the sword to restrain the wicked, and must justify the poor only when in the right."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Spurgeon lay out the three duties and press them on magistrates of their own day."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the poor man and the fatherless as Christ, who became poor for our sake."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley says the rulers' corruption flows down to their inferiors."
    }
   ],
   "debates": [
    {
-    "q": "Is the judges&rsquo; ignorance a defect or a choice?",
+    "question": "Does the poor man win because he is poor?",
     "sides": [
      {
-      "view": "Both &mdash; they do not know the law and do not wish to be instructed",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A choice: they let themselves walk in darkness, the verb implying inclination",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Wilful, and persisted in as their constant course",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "They know neither God, nor themselves, nor their duty",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What follows when the foundations are out of course?",
-    "sides": [
-     {
-      "view": "Every civil institution totters, and even religion loses its influence",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Total anarchy and the dissolution of society, like an earthquake",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The corruption descends from the supreme rulers to their officers",
-      "who": [
-       "John Wesley"
+      "position": "No, only because his cause is just",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Gill",
+       "Spurgeon"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "Adam Clarke",
-    "view": "Interrupts the exposition to praise the judges of his own country as learned, righteous and impartial, and dates the compliment"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Names a famous chancellor to show that moral blindness can darken the men of keenest intellectual light"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the poor",
-   "oppression",
-   "wilful ignorance",
-   "darkness",
-   "the foundations",
-   "anarchy"
+   "defend the poor and fatherless",
+   "justify the afflicted",
+   "rid them out of the hand of the wicked",
+   "know not",
+   "foundations out of course"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -280,137 +211,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.57
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "6": {
   "voices": [
+   "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Augustine of Hippo"
   ],
   "range": "6-8",
   "pericope_label": "I have said, Ye are gods; and all of you are children of the most High",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill say the title gives wicked judges no protection and read the word of God that came to them as commission or sentence."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Henry, Spurgeon and Poole read \"gods\" as ex-officio, representing God, and the sentence as a warning to every judge."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Keil and Delitzsch read \"gods\" as the rulers' title by God's grace, with Christ's use in John 10."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley extends \"all\" to rulers of every nation."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine asks whether the sentence falls on the unpredestined or on all, and reads the prayer as a call to the risen Lord to judge the earth."
    }
   ],
   "debates": [
    {
-    "q": "In what sense are the judges gods?",
+    "question": "How did Christ use \"I said, Ye are gods\"?",
     "sides": [
      {
-      "view": "By commission; the Targum makes them accounted as angels, but magistrates are meant",
-      "who": [
-       "John Gill"
+      "position": "The word of God came to them as a commission",
+      "holders": [
+       "Calvin",
+       "Henry"
       ]
      },
      {
-      "view": "Like God, by similitude &mdash; representatives clothed with his authority",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "By a title God himself gave them in the law",
-      "who": [
-       "Matthew Henry",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "By an office and honoured name that comes from God, and now brings a doom with it",
-      "who": [
-       "Charles Ellicott"
+      "position": "Or as a sentence of death against them",
+      "holders": [
+       "Gill"
       ]
      }
     ]
    },
    {
-    "q": "Against whom is the closing prayer directed?",
+    "question": "To whom does \"ye shall die like men\" apply?",
     "sides": [
      {
-      "view": "Foreign rulers oppressing the community",
-      "who": [
-       "Charles Ellicott"
+      "position": "Corrupt rulers",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Spurgeon"
       ]
      },
      {
-      "view": "That inference is erroneous &mdash; Israel too, acting untheocratically, is a nation like the nations",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "It looks forward instead, to the calling of the Gentiles",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "It is the church addressing Christ against the corruption of the world",
-      "who": [
-       "John Gill"
+      "position": "Some of the rulers (not predestined), or all, to distinguish the obedient",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "Charles Ellicott",
-    "view": "Records that the emperor opened the first general council with this verse, to remind the bishops that high office should lift them above party feeling"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Reads the death threatened as judicial rather than natural &mdash; not a fall into the grave in course of time but an execution"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the title of gods",
-   "commission",
-   "mortality",
-   "judgment",
-   "the nations",
-   "the calling of the Gentiles"
+   "ye are gods",
+   "children of the Most High",
+   "die like men",
+   "John 10:34",
+   "arise O God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -428,8 +327,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }

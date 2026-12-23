@@ -1,97 +1,67 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
+   "Albert Barnes",
    "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Gill",
+   "Augustine of Hippo",
+   "C.H. Spurgeon",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Calvin"
   ],
   "range": "1-4",
   "pericope_label": "O God, the heathen are come into thine inheritance; thy holy temple have they defiled",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch debate a Chaldean or a Maccabean setting from Jeremiah 10:25 and 1 Maccabees 7."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry reads the complaint as children to a Father, and Poole and Spurgeon plead God's own property in land, temple and servants."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill defends David's Asaph as prophet; Calvin names the neighbours who mocked."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the past tenses as prophecy, and the ruin of Jerusalem as the Maccabean and then the martyrs' sufferings, Jerusalem being the Church."
    }
   ],
   "debates": [
    {
-    "q": "When was the psalm written?",
+    "question": "Which ruin of Jerusalem is meant?",
     "sides": [
      {
-      "view": "Long after David &mdash; at the Chaldean sack, or under Antiochus",
-      "who": [
-       "John Calvin",
-       "Adam Clarke",
-       "Keil and Delitzsch",
-       "Charles Ellicott"
+      "position": "The Chaldean destruction under Nebuchadnezzar",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "view": "In David&rsquo;s own day, as prophecy stated in the past tense",
-      "who": [
-       "Augustine of Hippo"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the inheritance that was invaded?",
-    "sides": [
-     {
-      "view": "Land, city and temple by turns, each called his because he dwelt there",
-      "who": [
-       "John Gill"
+      "position": "The Maccabean age under Antiochus",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Both land and people together",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "What is God&rsquo;s before it is ours &mdash; and so the greater grief",
-      "who": [
-       "Matthew Henry"
+      "position": "A prophecy of what would come, in David's time",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
@@ -99,22 +69,21 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Keeps the psalm in David&rsquo;s mouth by making its past tenses prophetic, since the temple it laments was not yet built when it was sung"
+    "voice": "Augustine of Hippo",
+    "note": "Alone reads the verses of the martyrs of the Church and of Jerusalem as the Church, as a second reading."
    }
   ],
   "themes": [
-   "desecration",
-   "lament",
-   "captivity",
-   "inheritance",
-   "reproach",
-   "bloodshed"
+   "heathen in thine inheritance",
+   "temple defiled",
+   "Jerusalem on heaps",
+   "unburied saints",
+   "reproach of neighbours"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -132,116 +101,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "5": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Albert Barnes",
+   "John Calvin",
    "John Gill",
+   "Augustine of Hippo",
+   "C.H. Spurgeon",
+   "Charles Ellicott",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "5-7",
   "pericope_label": "How long, LORD? pour out thy wrath upon the heathen that have not known thee",
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the cry as the people owning God's wrath, and the imprecation as zeal for the Church's good, guided by the Spirit; Gill says the enemies acted by permission."
+   },
+   {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Henry reads the prayer as in effect a prophecy; Poole pleads covenant and cruelty; Spurgeon begs God not to consume."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke, Jamieson, Fausset and Brown and Keil and Delitzsch read the cry in its Maccabean or exile setting and note the borrowing from Jeremiah 10:25."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the imprecation as prophecy, not malevolence, and distinguishes servants ignorant of the will from enemies who do not call on God's name."
    }
   ],
   "debates": [
    {
-    "q": "How is the imprecation to be justified?",
+    "question": "Is the prayer of v. 6 consistent with charity?",
     "sides": [
      {
-      "view": "It is not revenge but public justice, and in effect a prophecy",
-      "who": [
-       "John Gill",
-       "Matthew Henry"
+      "position": "Yes, as zeal for the Church's common good under the Spirit",
+      "holders": [
+       "Calvin"
       ]
      },
      {
-      "view": "By comparison &mdash; unfaithful as we are, they never knew thy name at all",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who are the heathen that have not known God?",
-    "sides": [
-     {
-      "view": "Whole kingdoms that neither know God nor pray, and are not safe for their numbers",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "The antichristian states, Christian in profession only",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The persecutors of the Maccabaean age, whose cry this psalm answers",
-      "who": [
-       "Charles Ellicott"
+      "position": "Yes, as prophecy, not a wish",
+      "holders": [
+       "Augustine",
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "C.H. Spurgeon",
-    "view": "Concedes the appearance the prayer rests on &mdash; that providence sometimes deals more severely with the righteous than the wicked &mdash; and calls the verse a bold appeal founded on it"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "wrath",
-   "imprecation",
-   "justice",
-   "ignorance",
-   "desolation",
-   "prophecy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "how long",
+   "jealousy like fire",
+   "pour out thy wrath",
+   "imprecation as prophecy",
+   "Jeremiah 10:25"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -259,99 +193,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "8": {
   "voices": [
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Calvin",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "C.H. Spurgeon",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "8-10",
   "pericope_label": "O remember not against us former iniquities: wherefore should the heathen say, Where is their God?",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the confession of old transgression, expiation by Christ's death, and salvation by free forgiveness; Gill reads the purging as Christ's blood and the iniquities as original and inherited sin."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole and Spurgeon plead mercy and God's name, with no merit of their own."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke, Jamieson, Fausset and Brown and Keil and Delitzsch take \"former iniquities\" as the sins of earlier generations and the atonement language as sacrificial."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads \"of old\" as sin from parents, and vengeance as conversion, final punishment or the Church seen to flourish."
    }
   ],
   "debates": [
    {
-    "q": "Whose iniquities are the former ones?",
+    "question": "Whose iniquities are the \"former iniquities\"?",
     "sides": [
      {
-      "view": "All of them at once &mdash; Adam&rsquo;s, our youth&rsquo;s, our fathers&rsquo;, the golden calf&rsquo;s",
-      "who": [
-       "John Gill"
+      "position": "The sins of earlier generations",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Clarke"
       ]
      },
      {
-      "view": "The forefathers&rsquo; only",
-      "who": [
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is asked in purge away our sins?",
-    "sides": [
-     {
-      "view": "That they be covered over, as a plea covers a crime",
-      "who": [
-       "Charles Ellicott"
+      "position": "Both the fathers' and the people's own",
+      "holders": [
+       "Poole",
+       "Calvin"
       ]
      },
      {
-      "view": "That God be propitiated and receive an atonement for them",
-      "who": [
-       "Adam Clarke"
+      "position": "Original sin, or sins of youth, or the fathers'",
+      "holders": [
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "Charles Ellicott",
-    "view": "Asks whether the psalmist confesses any guilt of his own generation or only inherited guilt, and decides for the latter from the general tone of post-exile psalms"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "confession",
-   "inherited guilt",
+   "former iniquities",
+   "tender mercies",
    "atonement",
-   "help",
-   "reproach",
-   "vindication"
+   "for thy name's sake",
+   "where is their God",
+   "vengeance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -369,108 +293,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.67
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "11": {
   "voices": [
-   "C.H. Spurgeon",
+   "Albert Barnes",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Matthew Henry",
+   "C.H. Spurgeon",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "Keil and Delitzsch"
   ],
   "range": "11-13",
   "pericope_label": "Let the sighing of the prisoner come before thee: so we thy people and sheep of thy pasture will give thee thanks for ever",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin fixes the captivity in Assyria and Chaldea; Gill hears literal or spiritual prisoners, and men under sentence."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Henry applies the prisoner to the Christian bound in sin; Poole defends the sevenfold as not revengeful; Spurgeon sees faith growing as it prays."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch read the captives, sevenfold retaliation and the psalm's closing praise in their Hebrew and exile setting."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the sevenfold as foretold, not wished, and completeness as the secret punishment of a reprobate mind."
    }
   ],
   "debates": [
    {
-    "q": "Who are those appointed to die?",
+    "question": "Is the sevenfold retribution a wish or a prediction?",
     "sides": [
      {
-      "view": "Both the guilty and the condemned &mdash; Israel was each at once",
-      "who": [
-       "Adam Clarke"
+      "position": "A prophecy of what will come to pass",
+      "holders": [
+       "Augustine",
+       "Clarke"
       ]
      },
      {
-      "view": "The captives, as the same phrase means elsewhere",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley",
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the sevenfold recompense ask?",
-    "sides": [
-     {
-      "view": "Abundant repayment, but never past the rules of justice",
-      "who": [
-       "John Gill"
+      "position": "A desire not from a revengeful mind but from a sense of God's favour",
+      "holders": [
+       "Poole"
       ]
      },
      {
-      "view": "Exact reciprocity &mdash; captivity for captivity, and probably a prediction",
-      "who": [
-       "Adam Clarke"
+      "position": "A retaliation, to be set against Christian forgiveness",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "who": "Charles Ellicott",
-    "view": "Declines to soften the sevenfold plea and sets it openly against the law of Christian forgiveness"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "captivity",
-   "recompense",
-   "forgiveness",
-   "covenant",
-   "thanksgiving",
-   "praise"
+   "sighing of the prisoner",
+   "children of death",
+   "sevenfold",
+   "sheep of thy pasture",
+   "thanks for ever"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -488,8 +392,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }

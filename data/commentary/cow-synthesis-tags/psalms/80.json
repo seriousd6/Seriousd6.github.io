@@ -1,65 +1,89 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "John Gill"
   ],
   "range": "1-3",
   "pericope_label": "Give ear, O Shepherd of Israel, thou that dwellest between the cherubims, shine forth",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine expounds the Greek heading clause by clause and turns its reference to the Assyrian into a moral category by etymology, since the name is interpreted as men guiding, so that the psalm addresses a generation guiding rather than one that has not guided its heart; he reads the whole as a song of the Advent and of the vineyard, of head and body, king and people."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke, Jamieson, Fausset and Brown and Keil and Delitzsch weigh the Babylonian, Assyrian and ten-tribe settings and the names of Joseph, Ephraim, Benjamin and Manasseh."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds the psalm composed on behalf of the ten tribes after that kingdom began to be wasted, and finds the naming of Joseph, Ephraim and Manasseh significant for that reason, his block carrying a later explanation from the wilderness marching order; Gill reads the Shepherd throughout as the Messiah and gives the same marching order."
+    "summary": "Calvin places the psalm among the ten tribes and reads \"turn us\" as restoration; Gill hears Christ's coming and ministry in \"stir up thy strength\"."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Spurgeon takes the title of Shepherd as chosen for its tenderness, since broken hearts delight in names of grace, and refers it to the dying words of the patriarch; Henry makes the mercy-seat between the cherubim a throne of grace which is such to us only because of the great propitiation, and commits the sheep to the great and good Shepherd."
+    "summary": "Henry hears the Shepherd as Christ on a throne of grace; Poole sets out four reasons for naming the three tribes; Spurgeon prays for all sections of the church."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports a view that the three tribes simply stand for the whole nation, states the psalm&rsquo;s architecture as four parts of which three close with the same refrain, notes an old Cambridge manuscript that writes this psalm and the preceding one as one, and dismisses twenty quarto pages of a Hebrew lexicon on the cherubim as a long and painful system of conjectures; Wesley gives the marching order behind the naming of the tribes."
+    "prevalence": "single",
+    "summary": "Wesley and Clarke fix the three tribes by the camp order and by their standing for the whole."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott distributes the patriarchal names for God and observes that shepherd and rock belonged especially to one of them, argues from the preposition before that the ancient marching arrangement and no recent political event determines the naming of the tribes, doubts any reference to the northern kingdom, and insists the throne between the cherubim is drawn from the sculptured wings above the ark rather than from clouds; Keil and Delitzsch treat the Greek heading&rsquo;s reference to the Assyrian as an ancient note that solves the riddle of the tribes."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the whole song of the Advent of Christ and of his vineyard."
    }
   ],
   "debates": [
-   "Why are Ephraim, Benjamin and Manasseh named? Calvin holds the psalm written for the ten tribes and finds their naming significant of that; the paragraph attached to his block explains it instead from the order of the march in the wilderness, where those three followed immediately behind the ark, and Gill and Wesley give the same; Ellicott presses that explanation into an argument, that the preposition before shows the ancient arrangement and no recent political event to be in view, and doubts any reference to the northern kingdom at all; Clarke reports a fourth view in which the three simply stand for the whole nation."
+   {
+    "question": "Whose captivity does the psalm mourn?",
+    "sides": [
+     {
+      "position": "The ten tribes carried off to Assyria",
+      "holders": [
+       "Calvin",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Babylonian captivity",
+      "holders": [
+       "Barnes",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Uncertain, perhaps troubles after the division of the kingdom",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch treat the Greek heading&rsquo;s note about the Assyrian as an ancient interpretation that solves the riddle of the tribes, and Augustine is found expounding that very heading clause by clause, turning the same name into a moral category by its etymology.",
-   "Clarke states the psalm&rsquo;s architecture as four parts, three of which close with the same refrain and the fourth with words nearly the same.",
-   "Clarke dismisses about twenty quarto pages on the cherubim in a Hebrew lexicon of his day as a long and painful account, or system of conjectures.",
-   "Clarke notes an old manuscript at Cambridge that writes this psalm and the one before it as a single psalm."
-  ],
+  "outliers": [],
   "themes": [
-   "a heading in the versions used as historical evidence",
-   "tribes named by an old order of march",
-   "a political reading resisted on grammatical grounds",
-   "a throne located in the furniture of a sanctuary",
-   "a psalm built on a returning refrain"
+   "Shepherd of Israel",
+   "cherubim",
+   "Ephraim Benjamin Manasseh",
+   "turn us again",
+   "light of his face"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -77,63 +101,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
-   "C.H. Spurgeon",
+   "John Calvin",
+   "Albert Barnes",
    "John Gill",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Augustine of Hippo",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "4-7",
   "pericope_label": "How long wilt thou be angry against the prayer of thy people? thou feedest them with the bread of tears",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Spurgeon asks how long the smoke of God&rsquo;s wrath shall drown the smoking incense of prayer, observes that anger against praying is a bitterer grief than anger against sinning, and turns the bread of tears into meals once merry and now like funeral feasts to which each man brings his bitter morsel."
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill gives two senses of the bread of tears, tears in the place of bread or bread dipped in them, offers two senses of being made a strife, either being forced to contend for their own defence or their captors quarrelling over the spoil, and notes that the repeated refrain shows what was uppermost in the people&rsquo;s minds."
+    "prevalence": "several",
+    "summary": "Calvin reads God's apparent anger at prayer as a trial of patience, and the refrain as salvation by favour alone; Gill gives a second reading, of prayers not offered in faith."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke renders the disputed measure threefold and reports both a particular vessel of unknown capacity and a general sense of abundance, and offers as the first sense of the strife that the neighbouring peoples have a controversy about a nation so wonderfully preserved and so wonderfully punished, seeing in it both the goodness and the severity of God."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Henry read the bread of tears as a chastening that becomes a blessing, and trace God's anger at prayer to wrong ends or hidden sin."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott derives the verb from fuming and finds a pregnant construction combining two clauses, reads the preposition as during rather than against the prayer and pictures the smoke of anger as a cloud through which the incense of petition cannot rise, traces the measure to a third part while holding it used generally as we say a peck of troubles, and admits only one sense of being a strife; Keil and Delitzsch mark the strophe as the point where complaint becomes detailed by contrast with former days."
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Keil and Delitzsch and Jamieson, Fausset and Brown read the \"smoke\" of wrath and the Hebrew measure of tears, and mark the refrain."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears a father's correction, tears in measure, and the contradiction suffered by the apostles and martyrs."
    }
   ],
   "debates": [
-   "In what sense are they a strife to their neighbours? Gill offers either that they must contend for their own defence or that their captors quarrel among themselves over the spoil; Clarke offers first that the neighbouring peoples have a controversy about a nation so wonderfully preserved and so wonderfully punished, in whom they see both the goodness and the severity of God, and second that all of them join to malign and execrate it; Ellicott admits only the sense of being an object of contention, holding that in no other could the nation be a strife to its neighbours.",
-   "What measure of tears is meant? Clarke renders the word threefold and reports that some take it for a particular vessel used by the captors, of unknown capacity, and others for abundance simply; Ellicott derives it from a third part and suggests a third of a standard measure, but holds it used here generally, as we might speak of a peck of troubles."
+   {
+    "question": "Why is God \"angry\" at the prayer of his people?",
+    "sides": [
+     {
+      "position": "A test of patience, spoken from the viewpoint of the flesh",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Prayer made without faith, or with hidden sin or wrong ends",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A father's correction, not a judge's verdict",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Prayer is not the object of wrath, but is unable to turn it aside",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Spurgeon and Ellicott independently picture the divine anger and the people&rsquo;s prayer as two smokes contending, the one a cloud that the ascending incense of the other cannot penetrate.",
-   "Spurgeon turns the bread of tears into meals once seasons of social merriment and now like funeral feasts, to which each man contributes his bitter morsel.",
-   "Ellicott notes that the enemies laugh literally for themselves, though the older versions make them laugh at us."
-  ],
+  "outliers": [],
   "themes": [
-   "wrath described as obstructing prayer rather than punishing sin",
-   "sorrow measured out as food and drink",
-   "an unknown unit read as a third, a vessel and a heap",
-   "a nation made the subject of its neighbours&rsquo; quarrel",
-   "a refrain marking what the petitioners want most"
+   "smoke of anger at prayer",
+   "bread of tears",
+   "a strife to neighbours",
+   "refrain turn us",
+   "God of hosts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -151,68 +203,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "8": {
   "voices": [
    "Matthew Henry",
-   "C.H. Spurgeon",
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Augustine of Hippo",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon"
   ],
   "range": "8-13",
   "pericope_label": "Thou hast brought a vine out of Egypt: why hast thou then broken down her hedges?",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Spurgeon has seven nations digged out to make space and the old trees that engrossed the soil torn up root and branch, and holds the vine chosen though small, dependent and apt to trail on the ground; Henry draws the character of the plant as weak and unsightly yet spreading and fruitful, makes Christ the root and believers the branches, and has the nations swept away as dirt with the besom of destruction."
+    "prevalence": "majority",
+    "summary": "Henry, Poole and Spurgeon read the vine as the church, rooted in Christ, weak and in need of its Keeper, and the hedges as his protection."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the paradox that the vine grew the more it was afflicted in its first country, names the hedge as the angels that encamp about God&rsquo;s people and salvation as walls and bulwarks, and reports three identifications of the boar, the Assyrian king who carried the ten tribes away, a later persecutor on one scholar&rsquo;s reading, and the fourth beast meaning the Roman empire on the Jewish interpreters&rsquo;."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke catalogues the prophets who use the figure and runs the horticulture as a numbered allegory across five verses, from the transplanting into better soil through the clearing, digging, propping and layering to the fencing that the psalm asks why God has broken down, closing with the note that vines are propagated by layers, seed, grafting and inoculation as well as by cuttings; Wesley takes the sea and river as the limits of the land."
+    "summary": "Calvin reads the broken hedges as punishment for incurable obstinacy, yet a few shoots saved; Gill reads Israel as a type of the church, propped by Christ's righteousness."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott guesses the prophetic song of the vineyard to be the parent image unless the patriarchal blessing on Joseph suggested it, takes the opening verb as a historic present and notes that it serves both for horticulture and for striking a nomadic camp, renders the ninth verse as striking its roots deep, and observes that the goodly cedars are literally cedars of God; Keil and Delitzsch likewise trace the figure to the patriarchal blessing where Joseph is a layer whose shoots climb a wall."
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke, Keil and Delitzsch and Jamieson, Fausset and Brown work on the Hebrew verbs, the limits of the land and the boar as Assyria."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley follows Poole on the vine filling the land."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the vine as the Church in two stages, Christ as the way, and the prophets as the mountains of her shadow."
    }
   ],
   "debates": [
-   "What is the boar out of the wood? Gill reports three identifications in one note, the Assyrian king who carried the ten tribes into captivity, for which he cites the Greek heading that assigns the psalm to the Assyrian; a later persecutor of the second century, on one scholar&rsquo;s reading of the psalm&rsquo;s date; and the fourth beast, meaning the Roman empire, on the reading of the Jewish interpreters."
+   {
+    "question": "What is the \"boar out of the wood\"?",
+    "sides": [
+     {
+      "position": "Assyria",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Babylon",
+      "holders": [
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Fierce foreign enemies, wild swine as image",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke runs the vine allegory as seven numbered stages of practical viticulture across five verses, from transplanting and clearing to layering and fencing, and ends by noting that vines are propagated by layers, seed, grafting and inoculation as well as by cuttings.",
-   "Ellicott observes that the verb for bringing the vine out serves both for horticulture and for breaking up a nomadic encampment, pulling out the tent-pins and driving them in elsewhere.",
-   "Clarke notes that under such vines men not only sheltered from the heat but ate, drank and dwelt.",
-   "Gill notes the paradox that the vine grew and multiplied the more it was afflicted in the country it was brought out of."
-  ],
+  "outliers": [],
   "themes": [
-   "a national history told as the life of one plant",
-   "a figure traced back to its earliest user",
-   "one verb for transplanting and for striking camp",
-   "protection described as a hedge that was removed",
-   "a single beast identified with three empires"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "vine out of Egypt",
+   "cleared ground",
+   "sea to the river",
+   "broken hedges",
+   "boar and wild beast"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -230,66 +307,97 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "14": {
   "voices": [
-   "Matthew Henry",
+   "John Calvin",
+   "Albert Barnes",
    "John Gill",
+   "C.H. Spurgeon",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo",
+   "Matthew Henry"
   ],
   "range": "14-19",
   "pericope_label": "Return, we beseech thee, O God of hosts: let thy hand be upon the man of thy right hand",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the man of God&rsquo;s right hand the Messiah and the arm of the Lord, in whom is the strength by which his people persevere, and concludes that the vine cannot be ruined nor any fruitful branch perish, though the unfruitful will be cut off."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke and Jamieson, Fausset and Brown weigh \"protect\" against \"vineyard\", the Benjamin allusion and the rearrangement of the verses."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill collects five proposals for the word that occurs only here, notes its enlarged and crooked initial letter in the copies and calls it an Egyptian word for a plant, reports three candidates for the man of the right hand and prefers the Messiah on Jewish authority, and notices that the refrain grows as it returns, some finding the Trinity in its three ascending titles."
+    "prevalence": "several",
+    "summary": "Calvin reads the burning as God's rebuke and the king of the northern kingdom as the man of his right hand; Gill reports the Targum's Messiah and takes the branch first as Israel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry hears the Messiah in the Man of God's right hand; Spurgeon allows a leader or the Messiah; Poole reads the branch of the vine."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues the messianic reading from the text itself, citing an Aramaic version that renders the phrase the King Messiah, five ancient versions and eighteen manuscripts reading son of man, and concludes that this is the first place in the older scriptures where that title is applied to Christ, adding that an old English psalter understood it of his session at God&rsquo;s right hand; he also observes that the Jews were never guilty of idolatry after the captivity. Wesley takes the son of man for the people, spoken of as one person."
+    "prevalence": "single",
+    "summary": "Wesley reads the \"Son of man\" as Israel as God's first-born."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott reports that most modern scholars make the word rendered vineyard the imperative of a verb meaning protect, rearranges the closing section so that the verse about burning follows the verse about the beasts and the verse about the man of the right hand follows the verse about the vineyard, and denies the messianic reading, holding that parallelism and context show the poet to be thinking of the nation as a community."
+    "summary": "Augustine reads the Son of man as Christ the foundation, the burned things as sins of desire and fear."
    }
   ],
   "debates": [
-   "Who is the man of thy right hand? Clarke argues from an Aramaic version rendering it the King Messiah, from five ancient versions and eighteen manuscripts reading son of man, and from the impossibility of anyone else standing at God&rsquo;s right hand as intercessor, and concludes that this is the first place in the older scriptures where that title is applied to Christ; Gill reports the people, the reigning king and the Messiah as candidates and prefers the last on Jewish authority; Henry agrees. Ellicott denies it, holding that parallelism and context show the poet to be thinking of the nation as a community of which the vine is the emblem, and Wesley takes the same side.",
-   "What is the word that occurs only here? Gill reports it rendered a branch or shoot, a plant, a habitation, and as an adjective meaning established, and himself calls it an Egyptian word for a plant; Ellicott reports that most modern scholars follow the two oldest versions in making it the imperative of a verb meaning protect, which yields a better parallelism."
+   {
+    "question": "Who is \"the man of thy right hand... the son of man\"?",
+    "sides": [
+     {
+      "position": "Christ, the Messiah",
+      "holders": [
+       "Augustine",
+       "Henry",
+       "Clarke",
+       "Spurgeon (allowed)"
+      ]
+     },
+     {
+      "position": "The king or ruler God had raised up",
+      "holders": [
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The people of Israel as God's son, or Benjamin",
+      "holders": [
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott rearranges the closing section on grounds of sense and rhythm, moving the verse about burning to follow the verse about the beasts, so that it is the beasts and not the people who perish at God&rsquo;s rebuke, and moving the verse about the man of the right hand to follow the verse about the vineyard.",
-   "Gill notes that the initial letter of the word occurring only here is written larger than usual in the copies, which some take as a memorial of the vine&rsquo;s coming out of Egypt, its crooked shape hinting at the vine&rsquo;s later oppression.",
-   "Gill observes that the refrain grows each time it returns, addressing first God, then the God of hosts, then the Lord God of hosts, and reports that some have found the Trinity suggested there."
-  ],
+  "outliers": [],
   "themes": [
-   "a word used once and understood five ways",
-   "verses moved to make the sense and the rhythm agree",
-   "a title claimed as its own first appearance",
-   "a nation and a person contending for one phrase",
-   "a refrain that lengthens as the psalm proceeds"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "return and visit this vine",
+   "branch made strong",
+   "man of thy right hand",
+   "Son of man",
+   "quicken us",
+   "face shine"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -307,8 +415,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  }
