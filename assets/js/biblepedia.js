@@ -324,7 +324,34 @@ export function initBiblepediaPage() {
       _bpRoute(container); window.scrollTo(0, 0);
     });
   }
+  _wireSearchBar(container);
   _bpRoute(container);
+}
+
+// The search bar at the top of every Biblepedia page (src/components/BpSearchBar.astro): typing shows
+// the dropdown, Enter opens the results in place, Escape closes the dropdown. Its value is the query
+// on the results page and empty elsewhere (_bpRoute).
+function _wireSearchBar(container) {
+  var bar = document.getElementById('bp-bar-q');
+  if (!bar || bar._bpWired) return;
+  bar._bpWired = true;
+  _ensureDocListener();
+  var timer;
+  bar.addEventListener('input', function () {
+    clearTimeout(timer);
+    var q = bar.value.trim().toLowerCase();
+    if (q.length < 2) { _closeDrop(); return; }
+    timer = setTimeout(function () {
+      _bpTagIdx().then(function () { if (bar.value.trim().toLowerCase() === q) _showSearchDropdown(bar, container, q); });
+    }, 150);
+  });
+  bar.addEventListener('keydown', function (e) { if (e.key === 'Escape') _closeDrop(); });
+  bar.form.addEventListener('submit', function (e) {
+    var q = bar.value.trim();
+    e.preventDefault();
+    _closeDrop();
+    if (q.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(q));
+  });
 }
 
 var _bpPopBound = false, _bpRouted = '';
@@ -370,6 +397,9 @@ function _bpSetTitle(text) {
 function _bpRoute(container) {
   _bpRouted = window.location.pathname + window.location.search;
   var params   = new URLSearchParams(window.location.search);
+  // The search bar holds the query on the results page and is empty on every other view.
+  var barEl = document.getElementById('bp-bar-q');
+  if (barEl && document.activeElement !== barEl) barEl.value = params.get('q') || '';
   // Reference encyclopedias (encyclopedia.js): ?enc=CODE browses a work, &e=ID opens an article.
   var encCode  = params.get('enc');
   if (encCode) {
@@ -421,11 +451,6 @@ function _showHome(container) {
         '<h1 class="bp-home__title">Biblepedia</h1>' +
         '<p class="bp-home__sub" id="bp-home-count">Articles on Biblical people, places, concepts, and topics</p>' +
       '</div>' +
-      '<div class="bp-home__search-wrap">' +
-        '<span class="bp-home__search-icon">🔍</span>' +
-        '<input id="bp-home-search" type="search" class="bp-home__search" ' +
-          'placeholder="Search people, places, concepts, topics…" autocomplete="off" spellcheck="false" />' +
-      '</div>' +
       (recent.length ? _recentHtml(recent) : '') +
       '<div class="bp-category-tiles" id="bp-cat-tiles">' +
         [QUESTIONS_TILE].concat(CATEGORY_TILES, SPECIAL_TILES).map(function (c) {
@@ -437,7 +462,15 @@ function _showHome(container) {
           '</a>';
         }).join('') +
       '</div>' +
-      '<div id="bp-featured-wrap"></div>' +
+      // Drawn with the page, its description's two lines kept: arriving later it pushed the A–Z list down.
+      '<div id="bp-featured-wrap">' +
+        '<div class="bp-featured">' +
+          '<p class="bp-featured__label">Featured Article</p>' +
+          '<p class="bp-featured__title">' + escHtml(featured.charAt(0).toUpperCase() + featured.slice(1).replace(/-/g, ' ')) + '</p>' +
+          '<p class="bp-featured__excerpt"></p>' +
+          '<a class="bp-featured__link" href="' + escHtml(BIBLEPEDIA_URL + '?a=' + encodeURIComponent(featured)) + '">Read article →</a>' +
+        '</div>' +
+      '</div>' +
       '<div id="bp-enc-home"></div>' +
       '<div id="bp-alpha-wrap">' +
         '<p class="bp-loading-init">Loading A–Z index…</p>' +
@@ -445,27 +478,6 @@ function _showHome(container) {
     '</div>';
 
   fillEncycHome(container.querySelector('#bp-enc-home'));
-  var searchEl = container.querySelector('#bp-home-search');
-  if (searchEl) {
-    _ensureDocListener();
-    var _srTimer;
-    searchEl.addEventListener('input', function () {
-      clearTimeout(_srTimer);
-      var q = searchEl.value.trim().toLowerCase();
-      if (q.length < 2) { _closeDrop(); return; }
-      _srTimer = setTimeout(function () {
-        _bpTagIdx().then(function () { _showSearchDropdown(searchEl, container, q); });
-      }, 150);
-    });
-    searchEl.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') {
-        var q = searchEl.value.trim();
-        _closeDrop();
-        if (q.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(q));
-      }
-      if (e.key === 'Escape') _closeDrop();
-    });
-  }
 
   _bpTagIdx().then(function () {
     // AUD-23: report the real article count (rounded down to the nearest 100) instead of
@@ -480,19 +492,8 @@ function _showHome(container) {
     var featuredWrap = container.querySelector('#bp-featured-wrap');
     if (featuredWrap) {
       var entry = _bpIdxMap && _bpIdxMap[featured];
-      if (entry) _bpBriefs([featured]).then(function (b) {
-        var brief = b[featured];
-        if (!brief) return;
-        featuredWrap.innerHTML =
-          '<div class="bp-featured">' +
-            '<p class="bp-featured__label">Featured Article</p>' +
-            '<p class="bp-featured__title">' + escHtml(entry.term) + '</p>' +
-            '<p class="bp-featured__excerpt">' + escHtml(brief) + '</p>' +
-            '<a class="bp-featured__link" href="' +
-              escHtml(BIBLEPEDIA_URL + '?a=' + encodeURIComponent(featured)) +
-            '">Read article →</a>' +
-          '</div>';
-      });
+      if (entry) featuredWrap.querySelector('.bp-featured__title').textContent = entry.term;
+      _bpBriefs([featured]).then(function (b) { featuredWrap.querySelector('.bp-featured__excerpt').textContent = b[featured] || ''; });
     }
     _renderAlphaStrip(container.querySelector('#bp-alpha-wrap'), container);
   });
@@ -1036,28 +1037,7 @@ function _showSearchResults(container, query) {
       '<span class="bp-breadcrumb__sep">›</span>' +
       '<span>Search</span>' +
     '</nav>' +
-    '<div class="bp-results-search-row">' +
-      '<span class="bp-home__search-icon">🔍</span>' +
-      '<input id="bp-results-search" type="search" class="bp-home__search" ' +
-        'value="' + escHtml(query) + '" autocomplete="off" spellcheck="false" />' +
-    '</div>' +
     '<p class="bp-loading-init">Searching…</p>';
-
-  var refineEl = container.querySelector('#bp-results-search');
-  if (refineEl) {
-    var _rTimer;
-    refineEl.addEventListener('input', function () {
-      clearTimeout(_rTimer);
-      var nq = refineEl.value.trim();
-      _rTimer = setTimeout(function () { if (nq.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(nq), true); }, 200);
-    });
-    refineEl.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') { var nq = refineEl.value.trim(); if (nq.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(nq)); }
-      if (e.key === 'Escape') _bpGo(container, BIBLEPEDIA_URL);
-    });
-    refineEl.focus();
-    refineEl.select();
-  }
 
   var titleMatches, titleIds;
   _bpTagIdx().then(function () {
@@ -1067,6 +1047,13 @@ function _showSearchResults(container, query) {
     return _bpContentMatches(q, titleIds);
   }).then(function (c) {
     if (!c || token !== _searchToken) return;
+    // The page is drawn once, with the descriptions of the rows it first shows: drawn before them, the
+    // rows grew and moved what was under them (a layout shift of up to 0.2).
+    var first = titleMatches.slice(0, 50).concat(c.arts.slice(0, 50)).map(function (e) { return e.id; });
+    return _bpBriefs(first).then(function (b) { return { c: c, b: b }; });
+  }).then(function (got) {
+    if (!got || token !== _searchToken) return;
+    var c = got.c;
     var bodyMatches  = c.arts, qMatches = c.qs;
     var totalCount   = titleMatches.length + bodyMatches.length + qMatches.length;
 
@@ -1098,7 +1085,7 @@ function _showSearchResults(container, query) {
     var wrap = document.createElement('div');
     wrap.innerHTML = html;
     container.appendChild(wrap);
-    var groups = { q: qMatches, title: titleMatches, body: bodyMatches }, briefs = {};
+    var groups = { q: qMatches, title: titleMatches, body: bodyMatches }, briefs = got.b;
     function qItem(item) {
       return '<a class="bp-result-item bp-result-item--q" href="' + escHtml(item.url) + '">' +
         '<span class="bp-result-item__head"><span class="bp-result-item__term">' + _highlightMatch(item.term, q) + '</span></span>' +
@@ -1134,8 +1121,9 @@ function _showSearchResults(container, query) {
         var more = wrap.querySelector('.bp-results-more[data-kind="' + kind + '"]');
         if (more) more.hidden = all;
       };
-      draw();   // names now, the descriptions when their small files are in
-      if (kind !== 'q') _bpBriefs(items.map(function (e) { return e.id; })).then(function (b) {
+      // With their descriptions: the first rows' are in already; "Show all" fetches the rest first.
+      if (kind === 'q' || items.every(function (e) { return e.id in briefs; })) { draw(); return; }
+      _bpBriefs(items.map(function (e) { return e.id; })).then(function (b) {
         if (token !== _searchToken) return;
         for (var k in b) briefs[k] = b[k];
         draw();
@@ -1182,8 +1170,7 @@ function _ensureDocListener() {
   _docListenOnce = true;
   document.addEventListener('mousedown', function (e) {
     if (!_srDrop) return;
-    var inp = document.getElementById('bp-home-search');
-    if (inp && inp.contains(e.target)) return;
+    if (e.target.closest && e.target.closest('.bp-bar')) return;
     if (_srDrop.contains(e.target)) return;
     _closeDrop();
   });
@@ -1192,7 +1179,7 @@ function _ensureDocListener() {
 // Title matches show at once (the light index); the content matches and Questions follow when the site
 // index answers (_bpContentMatches), with the descriptions of those in view (_bpBriefs).
 function _showSearchDropdown(searchEl, container, q) {
-  var wrap = searchEl.closest('.bp-home__search-wrap');
+  var wrap = searchEl.closest('.bp-bar, .bp-home__search-wrap');
   if (!wrap) return;
 
   var titleMatches = _searchTitleMatches(q);

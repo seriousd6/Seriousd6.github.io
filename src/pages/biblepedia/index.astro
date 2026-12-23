@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import BpSearchBar from '../../components/BpSearchBar.astro';
 ---
 
 <Base entry="biblepedia" title={"Biblepedia — Kingdom Bible Study"} description={"Biblepedia — a wiki-style Bible reference with 4,500+ articles on Biblical people, places, concepts, and topics."} footer={false}>
@@ -7,6 +8,7 @@ import Base from '../../layouts/Base.astro';
 <link rel="stylesheet" href="../assets/css/dictionary.css"><link rel="stylesheet" href="../assets/css/biblepedia.css"><link rel="stylesheet" href="../assets/css/questions.css">
 </Fragment>
 <main>
+  <BpSearchBar />
     <div id="bp-container" class="container bp-page">
       <p class="bp-loading-init">Loading Biblepedia…</p>
     </div>

@@ -1,0 +1,24 @@
+---
+// The Biblepedia search, at the top of every Biblepedia page: the home, lists, articles, the Questions.
+// A plain form first: Enter opens /biblepedia/?q=…, with or without scripts, and its room is in the page
+// before the first paint. Where biblepedia.js runs (assets/js/biblepedia.js _wireSearchBar) typing shows the
+// dropdown of title matches, content matches and Questions, and the results page fills it with its query.
+// The styles are here, not in biblepedia.css, because some Questions pages do not load that file.
+---
+<div class="container bp-bar-row">
+  <form class="bp-bar" action="/biblepedia/" method="get" role="search" aria-label="Biblepedia">
+    <span class="bp-bar__icon" aria-hidden="true">🔍</span>
+    <input id="bp-bar-q" class="bp-bar__input" name="q" type="search" placeholder="Search Biblepedia — people, places, concepts, questions…"
+      aria-label="Search Biblepedia" autocomplete="off" spellcheck="false" required minlength="2" />
+  </form>
+</div>
+<style is:global>
+  .bp-bar-row { max-width: 1200px; padding-top: 1rem; }
+  .bp-bar { position: relative; margin: 0; }
+  .bp-bar__icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--color-muted, #777); font-size: 1rem; pointer-events: none; }
+  .bp-bar__input { box-sizing: border-box; width: 100%; height: 2.875rem; padding: 0 1.1rem 0 3rem; border: 1.5px solid var(--color-border, #ccc);
+    border-radius: 12px; font: inherit; font-size: 1rem; background: var(--color-bg, #fff); color: var(--color-text, inherit); }
+  .bp-bar__input:focus { outline: 2px solid var(--color-accent, #8a5a2b); outline-offset: 1px; border-color: transparent; }
+  /* The bar is the page's search: the view below it starts closer. */
+  .bp-bar-row + .bp-page, .bp-bar-row + main .bp-page { padding-top: 1rem; }
+</style>

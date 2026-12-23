@@ -258,6 +258,7 @@
   color: var(--color-muted, #777);
   margin: 0 0 .5rem;
   line-height: 1.5;
+  min-height: 3em;   /* its two lines, kept while the description loads (biblepedia.js _showHome) */
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -2894,3 +2895,10 @@ a.bp-dg-sh-zoom:hover text, a.bp-dg-sh-zoom:focus-visible text { text-decoration
 [data-theme="dark"] .bp-dg--net .bp-dg-net-mename { fill: #1b1b1b; }
 .bp-dg-net-words { margin: .3rem 1rem .6rem; font-size: .88rem; }
 .bp-dg-net-box svg.bp-dg--net { width: 100%; min-width: 440px; max-width: 720px; height: auto; display: block; margin: 0 auto; }
+/* The footer waits while a Biblepedia view is loading. Shown under the short "Loading…" line, it was pushed down
+   off the screen when the list or article arrived: a layout shift of about 0.18 on every list page. */
+@media screen {
+  body:has(#bp-container > .bp-loading-init) .site-footer,
+  body:has(#bp-alpha-results > .bp-loading-init) .site-footer,
+  body:has(#bp-alpha-wrap > .bp-loading-init) .site-footer { display: none; }
+}

@@ -2,6 +2,7 @@
 // /biblepedia/q/teachings/ (was /answers/teachings/ until Step 14) — the directory of teachings, movements and other faiths (Step 13).
 // It lists only answers that are live; the full list it will grow into is docs/plans/apologetics-pages.md.
 import Base from '../../../../layouts/Base.astro';
+import BpSearchBar from '../../../../components/BpSearchBar.astro';
 import { teachings } from '../../../../lib/apologetics-hub.mjs';
 import { questionUrl } from '../../../../lib/questions.mjs';
 import { answerDiagrams } from '../../../../lib/answer-diagrams.mjs';
@@ -24,6 +25,7 @@ const { own, early } = teachings();
 </style>
 </Fragment>
 <main>
+  <BpSearchBar />
   <div class="tmv">
     <p class="tmv-eyebrow"><a href="/biblepedia/">Biblepedia</a> · <a href="/biblepedia/q/">Questions</a> · Teachings and movements</p>
     <h1>Teachings and movements</h1>

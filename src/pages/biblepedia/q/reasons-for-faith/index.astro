@@ -1,6 +1,7 @@
 ---
 // /biblepedia/q/reasons-for-faith/ (was /answers/reasons-for-faith/ until Step 14) — the front door to the apologetics answers (Step 13, Phase 1).
 import Base from '../../../../layouts/Base.astro';
+import BpSearchBar from '../../../../components/BpSearchBar.astro';
 import { hub } from '../../../../lib/apologetics-hub.mjs';
 import { questionUrl } from '../../../../lib/questions.mjs';
 import { answerDiagrams } from '../../../../lib/answer-diagrams.mjs';
@@ -23,6 +24,7 @@ const groups = hub();
 </style>
 </Fragment>
 <main>
+  <BpSearchBar />
   <div class="rff">
     <p class="rff-eyebrow"><a href="/biblepedia/">Biblepedia</a> · <a href="/biblepedia/q/">Questions</a> · Reasons for faith</p>
     <h1>Reasons for faith</h1>

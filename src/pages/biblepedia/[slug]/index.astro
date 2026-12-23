@@ -18,6 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../../../layouts/Base.astro';
+import BpSearchBar from '../../../components/BpSearchBar.astro';
 import { questionUrl, questionsAbout, rewriteLinks } from '../../../lib/questions.mjs';
 import { biblepediaPages } from '../../../lib/biblepedia-pages.mjs';
 
@@ -78,6 +79,7 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
 <link rel="stylesheet" href="/assets/css/dictionary.css"><link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/questions.css">
 </Fragment>
 <main data-bp-slug={slug} data-bp-words={hasWords ? '1' : '0'}>
+  <BpSearchBar />
     <div id="bp-container" class="container bp-page">
       <nav class="bp-breadcrumb">
         <a href="/biblepedia/">Biblepedia</a>

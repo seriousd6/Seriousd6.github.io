@@ -177,9 +177,9 @@ const CHECKS = [
   // Biblepedia without its whole index (index.json, 460 KB compressed) or link graph (links.json): the home, a list, the
   // search box and a move to another article inside the page use bp-tag.json, assets/bp-brief/, the site index and
   // /biblepedia/<id>/data.json (biblepedia.js _bpTagIdx, _bpBriefs, _bpContentMatches, _bpPageFetch).
-  { name: 'Biblepedia home and search without the whole index', url: '/biblepedia/', ready: `!!document.querySelector('.bp-featured__excerpt') && !!document.getElementById('bp-home-search')`,
+  { name: 'Biblepedia home and search without the whole index', url: '/biblepedia/', ready: `!!document.querySelector('.bp-featured__excerpt') && !!document.getElementById('bp-bar-q')`,
     test: `(async () => { const bad = [], heavy = () => performance.getEntriesByType('resource').map(r => r.name).filter(n => /\\/data\\/biblepedia\\/(index|links)\\.json/.test(n));
-      const i = document.getElementById('bp-home-search'); i.focus(); i.value = 'covenant'; i.dispatchEvent(new Event('input', { bubbles: true }));
+      const i = document.getElementById('bp-bar-q'); i.focus(); i.value = 'covenant'; i.dispatchEvent(new Event('input', { bubbles: true }));
       for (let n = 0; n < 100 && !(document.querySelector('.bp-search-dropdown') && !document.querySelector('.bp-drop-pending')); n++) await new Promise(r => setTimeout(r, 100));
       const d = document.querySelector('.bp-search-dropdown'); if (!d || d.querySelector('.bp-drop-pending')) return ['no search results for "covenant"'];
       if (![...d.querySelectorAll('.bp-drop-item__term')].some(t => t.textContent === 'Covenant')) bad.push('"Covenant" is not among the title matches');
@@ -197,6 +197,22 @@ const CHECKS = [
       if (!performance.getEntriesByType('resource').some(r => /\\/biblepedia\\/aaron\\/data\\.json/.test(r.name))) bad.push('aaron/data.json was not read');
       if (heavy().length) bad.push('loaded ' + heavy().join(', '));
       return bad; })()` },
+  // The search bar is on every Biblepedia page (src/components/BpSearchBar.astro): on an article it searches in place;
+  // on a Question (no biblepedia.js) it is a plain form to /biblepedia/?q=.
+  { name: 'Biblepedia search bar on an article', url: '/biblepedia/aaron/', ready: `!!document.querySelector('#bp-related-body .bp-related-item') && !!document.getElementById('bp-bar-q')`,
+    test: `(async () => { const bad = [], i = document.getElementById('bp-bar-q');
+      i.focus(); i.value = 'moses'; i.dispatchEvent(new Event('input', { bubbles: true }));
+      for (let n = 0; n < 100 && !(document.querySelector('.bp-bar .bp-search-dropdown') && !document.querySelector('.bp-drop-pending')); n++) await new Promise(r => setTimeout(r, 100));
+      if (![...document.querySelectorAll('.bp-bar .bp-drop-item__term')].some(t => t.textContent === 'Moses')) bad.push('typing "moses" does not offer the Moses article');
+      i.form.requestSubmit();
+      for (let n = 0; n < 100 && !document.querySelector('.bp-results-header'); n++) await new Promise(r => setTimeout(r, 100));
+      if (location.search !== '?q=moses') bad.push('Enter went to ' + location.pathname + location.search);
+      if (!/Results for "moses"/.test(document.querySelector('.bp-results-header')?.textContent || '')) bad.push('no results page for "moses"');
+      if (i.value !== 'moses') bad.push('the bar does not hold the query on the results page');
+      return bad; })()` },
+  { name: 'Biblepedia search bar on a Question', url: '/biblepedia/q/trinity/', ready: `document.readyState === 'complete'`,
+    test: `(() => { const f = document.querySelector('form.bp-bar'), i = document.getElementById('bp-bar-q');
+      return f && i && i.name === 'q' && /\\/biblepedia\\/$/.test(f.action) && i.getBoundingClientRect().height > 30 ? [] : ['no search bar to /biblepedia/ on the Question page']; })()` },
   { name: 'An article carries its question', url: '/biblepedia/trinity/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,
     test: `document.querySelector('#bp-article-body a.bp-qcard[href$="/biblepedia/q/trinity/"] .bp-qcard__a')?.textContent.length > 40 ? [] : ['the Trinity card has no short answer']` },
   { name: 'An article with several questions lists them', url: '/biblepedia/creation/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,

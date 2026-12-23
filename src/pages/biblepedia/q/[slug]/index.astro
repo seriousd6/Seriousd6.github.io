@@ -6,6 +6,7 @@
 // .bp-diagrams, and assets/js/question-peek.js shows what a linked article is when the pointer rests on it.
 // The old address /answers/<slug>/ sends the reader here (src/pages/answers/[slug]/index.astro).
 import Base from '../../../../layouts/Base.astro';
+import BpSearchBar from '../../../../components/BpSearchBar.astro';
 import { buildAnswerTopics } from '../../../../lib/answers-topics.mjs';
 import { answerDiagrams } from '../../../../lib/answer-diagrams.mjs';
 import { versePreview } from '../../../../lib/bsb-text.mjs';
@@ -53,6 +54,7 @@ const lower = groupName.charAt(0).toLowerCase() + groupName.slice(1);
 <link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/questions.css">
 </Fragment>
 <main class="bp-q" data-question={slug}>
+  <BpSearchBar />
   <div class="container bp-page">
     <nav class="bp-breadcrumb">
       <a href="/biblepedia/">Biblepedia</a>

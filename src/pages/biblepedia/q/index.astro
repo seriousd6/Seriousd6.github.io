@@ -2,6 +2,7 @@
 // /biblepedia/q/ — every Question (written answer), by group: Biblepedia's Questions category (plan Step 14).
 // The Biblepedia home's Questions tile comes here. Group anchors are #g-<group> (questions.mjs groupUrl).
 import Base from '../../../layouts/Base.astro';
+import BpSearchBar from '../../../components/BpSearchBar.astro';
 import { questions, questionGroups, questionUrl } from '../../../lib/questions.mjs';
 
 const groups = Object.entries(questionGroups)
@@ -14,6 +15,7 @@ const groups = Object.entries(questionGroups)
 <link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/questions.css">
 </Fragment>
 <main>
+  <BpSearchBar />
   <div class="container bp-page bp-qx">
     <nav class="bp-breadcrumb">
       <a href="/biblepedia/">Biblepedia</a>
