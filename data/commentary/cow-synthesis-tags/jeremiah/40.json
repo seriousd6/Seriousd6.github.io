@@ -2,12 +2,13 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-4",
   "pericope_label": "The word that came to Jeremiah after that Nebuzaradan had let him go from Ramah",
@@ -15,57 +16,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says Nebuzaradan took up a prophet's office and that Nebuchadnezzar knew Jeremiah's uprightness; Gill reads the chains as put on by the Chaldeans in error and gives the captain's confession"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole says the captain gives God the glory and acknowledges his justice; Henry says the captain solemnly owns Jeremiah a true prophet"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley says Jeremiah was carried off by mistake"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch take the heading as covering Jeremiah 40 to 45 and read the broken oath in the captain's words; JFB say God makes the heathen testify against his people and that Jeremiah alone had the option; Ellicott treats the verse as a heading to the prophecies after the capture"
    }
   ],
   "debates": [
-   "What the opening title belongs to",
-   "Whether the prophet was bound by accident or by design",
-   "How much the confession of the captain of the guard means"
+   {
+    "question": "What does the heading cover?",
+    "sides": [
+     {
+      "position": "A series of prophecies after the capture, Jeremiah 40 to 45, though the first word is at chapter 42",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A heading misapplied to a historical introduction to the word at Jeremiah 42:7",
+      "holders": [
+       "Henry",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why was he in chains at Ramah?",
+    "sides": [
+     {
+      "position": "By mistake of inferior officers, contrary to the king's order",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds the prophet was brought out in chains deliberately, to expose the ingratitude of the nation",
-   "Ellicott limits the confession of the Chaldean general to the ordinary belief that each nation has its own guardian deity"
+   {
+    "voice": "John Calvin",
+    "note": "Alone says the captain took on the prophet's office as a teacher God raised up to reprove those who had rejected the word for forty years"
+   },
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone says the captain seems to glory in having been God's instrument to fulfil what Jeremiah foretold"
+   }
   ],
   "themes": [
-   "A heading with no prophecy under it",
-   "A prophet bound among those he had warned",
-   "Sentence pronounced from the bench instead of the pulpit",
-   "Liberty offered where captivity was expected"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The word that came after Ramah",
+   "Bound in chains among the captives",
+   "The Lord thy God hath pronounced this evil",
+   "Because ye have sinned",
+   "Loosed from the chains"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,8 +108,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -92,10 +117,10 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "5-6",
   "pericope_label": "Go back also to Gedaliah, and dwell with him among the people",
@@ -103,47 +128,88 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the prophet's refusal of Babylon showed more concern for God's Church than for favours of men; Gill sets out the readings of the obscure words and judges Jeremiah's choice of affliction with God's people"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives the two possible speakers and notes the building of Mizpah"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads that Jeremiah's inclination to stay moved the captain"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "JFB read the words as Nebuzaradan's inference from Jeremiah's hesitation and praise his patriotism; Ellicott reads the food and present as honouring a guest"
    }
   ],
   "debates": [
-   "Whose words the opening clause is",
-   "Where Mizpah stood",
-   "Whether it would have gone better with the prophet had he left"
+   {
+    "question": "Who speaks the obscure words \"while he was not yet gone back\"?",
+    "sides": [
+     {
+      "position": "Nebuzaradan, answering Jeremiah's hesitation or silence",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Wesley",
+       "Ellicott",
+       "Gill (reporting the Targum)"
+      ]
+     },
+     {
+      "position": "God, in Jarchi's reading, or of Gedaliah or Zedekiah in other readings",
+      "holders": [
+       "Gill (reporting Jarchi and Cocceius)",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Jeremiah right to stay?",
+    "sides": [
+     {
+      "position": "Yes: he preferred affliction with God's people to ease in a foreign court",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It might have been better for him had he gone to Babylon",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reads the title given to Gedaliah as evidence that the capital was treated as blotted out and needing no superintendence",
-   "Calvin holds that the prophet remaining in the land was itself a standard raised to invite the captives back"
+   {
+    "voice": "John Calvin",
+    "note": "Alone says Jeremiah risked giving offence by declining Chaldea and was, by staying, raising a standard to invite the exiles to return"
+   },
+   {
+    "voice": "John Gill",
+    "note": "Alone says it might have been better for Jeremiah had he gone to Babylon"
+   }
   ],
   "themes": [
-   "A discharge amended on second thoughts",
-   "Office under a conqueror defended as patriotism",
-   "A refusal that might have given offence",
-   "A site disputed between two ridges"
+   "Go back also to Gedaliah",
+   "Victuals and a present",
+   "Mizpah in Benjamin",
+   "Jeremiah chooses the land",
+   "Affliction with the people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -161,20 +227,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "7-8",
   "pericope_label": "When all the captains of the forces heard that the king of Babylon had made Gedaliah governor",
@@ -182,57 +250,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin identifies the captains and says Ishmael envied Gedaliah; Gill gives the captains' whereabouts and their reason for coming"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry sees a bright sky opening on the remnant; Poole says these were commanders of small parties that the Chaldeans disregarded"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke says Ishmael was employed by Baalis; Wesley says they came when they learned the matter was over"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott says the captains found continued resistance hopeless and turned to Gedaliah; Keil and Delitzsch say many had fled to hard places and to Moab, Ammon and Edom; JFB place the captains scattered after Zedekiah's capture"
    }
   ],
   "debates": [
-   "Where the captains had been during the siege",
-   "Where the places named in the list lay",
-   "Whether the parallel list gives the same names"
+   {
+    "question": "Who were these captains?",
+    "sides": [
+     {
+      "position": "Commanders of small parties, either in the city till it fell or in the country, left alone by the Chaldeans",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Those driven out of the cities at the Chaldeans' first entry, not those who fled with the king",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did they come to Gedaliah?",
+    "sides": [
+     {
+      "position": "Resistance was hopeless, and a Judahite governor offered protection",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Henry",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the common view that the captains fled with the king when the city fell, since the king and his companions were all overtaken together",
-   "Henry observes that the prophet had nowhere foretold the brief peace that follows here"
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone says Jeremiah had spoken of no such good days after the captivity, yet Providence raised the expectation of peace"
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone notes that the Maachathite was probably a naturalised alien"
+   }
   ],
   "themes": [
-   "A governor chosen from among the conquered",
-   "Scattered men gathering to one place",
-   "Names that reappear later in the story",
-   "A brief calm that no prophecy promised"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The captains of the forces in the fields",
+   "Gedaliah made governor",
+   "Ishmael, Johanan, Seraiah, Jezaniah",
+   "The sons of Ephai the Netophathite",
+   "Hope after the fall"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -250,17 +343,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "9": {
   "voices": [
    "John Calvin",
+   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "9-12",
   "pericope_label": "Fear not to serve the Chaldeans: dwell in the land, and it shall be well with you",
@@ -268,45 +365,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the oath showed Gedaliah's humanity and was needed in a time of danger; Gill says Gedaliah would plead their cause and be their advocate"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sets out the terms of the new government and says in wrath God remembered mercy; Poole says Mizpah served for receiving orders from the king"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley says many fled and returned to a governor of their own religion"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the oath promised protection on condition of recognising Babylon; JFB see an artful appeal and a tempered vengeance; Ellicott reads an amnesty and autumn gleaning"
    }
   ],
   "debates": [
-   "Why an oath was needed at all",
-   "What the clause about the cities means",
-   "Why the settlement did not last"
+   {
+    "question": "Why did Gedaliah swear?",
+    "sides": [
+     {
+      "position": "Because they feared Chaldean jealousy, and their lives hung by a thread in a disturbed time",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A promise of amnesty from a governor acting for the king",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was it right to tell them to serve the Chaldeans?",
+    "sides": [
+     {
+      "position": "Yes: God's sentence had bound them to it, and it was no disgrace to comply with him",
+      "holders": [
+       "Henry",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Gedaliah artfully described the burden as falling on him, while the produce was in effect for Babylon's tribute",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that the governor risked his own life in receiving men the conquerors would rather not have left in the land",
-   "Ellicott dates the whole scene to the autumn from the fruits that are named"
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone notes that Gedaliah required no oath from them in return, so the later mischief might have been prevented"
+   },
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone says the grant of vineyards would give hope to the discontented of the best fruits, though the fruits were to be tribute"
+   }
   ],
   "themes": [
-   "An oath required by the state of the times",
-   "Power used for the public good rather than for favour",
-   "Plenty gathered from fields whose owners were gone",
-   "A settlement destroyed from within"
+   "Gedaliah swears to the captains",
+   "Fear not to serve the Chaldeans",
+   "I will dwell at Mizpah",
+   "Gather wine and summer fruits",
+   "The scattered return from Moab, Ammon and Edom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -324,17 +461,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "13": {
   "voices": [
+   "Adam Clarke",
+   "Matthew Poole",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "13-16",
   "pericope_label": "Dost thou certainly know that Baalis hath sent Ishmael to slay thee? But Gedaliah believed them not",
@@ -342,42 +482,102 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin asks why God let the good man fall and says he should have inquired; Gill says Gedaliah forbade the secret killing as unlawful without process"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole calls it an excellent temper without the prudence a chief magistrate needs"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke says Gedaliah's greatness of soul made him believe no evil; Wesley says they came to discover a conspiracy against his life"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB call it generous but unwise unsuspiciousness and a mystery of providence; Ellicott sees Ishmael plotting with Baalis and Gedaliah too trusting to sanction a crime"
    }
   ],
   "debates": [
-   "Whether the refusal to believe the warning was greatness of soul or a fault",
-   "What the king of the Ammonites hoped to gain",
-   "Whether the governor should have acted on the information"
+   {
+    "question": "Was Gedaliah to blame?",
+    "sides": [
+     {
+      "position": "Yes: charity thinks no ill, but a chief magistrate should have been watchful and inquired",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "He showed a great soul in measuring others by himself",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Johanan's offer to kill Ishmael secretly right to refuse?",
+    "sides": [
+     {
+      "position": "Yes: it was unlawful to kill without process; and the cause was not yet proved",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "He ought to have inquired, and then punished a public pest as ruler",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did God let him fall?",
+    "sides": [
+     {
+      "position": "God's judgments are just; his purpose was to take him and to finish the judgment on the remnant",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A mystery of providence, perhaps solved by Isaiah 57:1",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke holds that a little soul is ever suspicious and a great mind the contrary, and makes the credulity a proof of greatness",
-   "Calvin answers the question why God allowed so good a man to be killed by saying that death came to him as a mercy before worse things could"
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone says that God \"dementates\" those he designs to destroy, so that Gedaliah ignored the warning"
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone says a little soul is ever suspicious while a great mind acts the contrary"
+   }
   ],
   "themes": [
-   "A warning given twice and refused twice",
-   "Virtue and fault mixed in one act",
-   "A medium sought between simplicity and cruelty",
-   "A death that undid a settlement"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Dost thou certainly know",
+   "Baalis king of the Ammonites",
+   "Johanan speaks to Gedaliah secretly",
+   "Let me slay Ishmael",
+   "Thou speakest falsely of Ishmael"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -395,8 +595,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

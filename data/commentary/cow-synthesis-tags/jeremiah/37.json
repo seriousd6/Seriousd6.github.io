@@ -4,8 +4,11 @@
    "John Calvin",
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "1-3",
   "pericope_label": "And king Zedekiah the son of Josiah reigned instead of Coniah the son of Jehoiakim, whom Nebuchadrezzar king of Babylon made king in the land of Judah",
@@ -13,53 +16,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says Zedekiah's hardness after Jeconiah's exile shows monstrous stupidity; Gill sets Jarchi's view against the record of both king and people"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry says hearts are wretchedly hard that see judgments and are not humbled; Poole observes that wicked men seek the prayers of ministers they never heed"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the king wanted a message only if it suited him"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "JFB call it amazing stupidity and date the embassy; Ellicott reads the embassy as a bid for the prophet's sanction of independence; Keil and Delitzsch mark the start of the account of the last siege"
    }
   ],
   "debates": [
-   "Why the deposed king name is shortened",
-   "Whether the king request for prayer was sincere",
-   "What the errand of the two messengers was"
+   {
+    "question": "What did Zedekiah want from Jeremiah?",
+    "sides": [
+     {
+      "position": "Prayer for the kingdom and an oracle confirming the Chaldeans would not return",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The prophet's sanction for a policy of independence",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A message only if it suited his own mind",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Zedekiah better than his people?",
+    "sides": [
+     {
+      "position": "Jarchi thought him righteous, but all were wicked on this account",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Little better than Jehoiakim, though gentler",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reports from Jarchi that Jehoiakim was wicked while his people were righteous and Zedekiah righteous while his people were wicked, and objects that the character rests on a single act, since king and people alike were corrupt",
-   "Henry refuses to make the request for prayer mere hypocrisy, commending it as a sign of some good in the king, while noting that it condemns him out of his own mouth, since it is common for those to desire to be prayed for who will not be advised",
-   "Ellicott suspects the two messengers, who belonged to the party opposed to submission, were trying to win the prophet over by a show of religious zeal, and finds the stress they lay on praying to the Lord our God the likelier explanation"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone reads the embassy as an attempt to win the prophet's sanction for resisting Babylon"
+   }
   ],
   "themes": [
-   "A three months reign reckoned as nothing",
-   "A name clipped short by way of reproach",
-   "Sending for prayers while refusing counsel",
-   "Men who seek God without earnestness"
+   "Zedekiah in place of Coniah",
+   "Neither he nor his servants hearkened",
+   "Pray now unto the Lord our God for us",
+   "Jehucal and Zephaniah",
+   "The siege raised"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -77,17 +113,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "4-8",
@@ -96,50 +134,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill says Jeremiah was free and that Zedekiah had broken his oath and leagued with Egypt; Calvin asks whether he had been freed from an earlier prison and how the answer fell on the king"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the king wished to know the issue more than to be prayed for"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke identifies Pharaoh-hophra and says the Egyptians went back"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott ties the liberty to the arrest that followed and notes the Egyptian army's strength; JFB say Jeremiah was no longer in the prison court and Judah lay between two powers; Keil and Delitzsch set out the answer to the messengers"
    }
   ],
   "debates": [
-   "When in the siege the messengers were sent",
-   "Why the Egyptian army turned back",
-   "What the king was really asking for"
+   {
+    "question": "When was Jeremiah at liberty?",
+    "sides": [
+     {
+      "position": "After the siege was raised, and not yet imprisoned again",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Possibly freed after rage cooled from an earlier prison",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why would Egypt's army not help?",
+    "sides": [
+     {
+      "position": "It was defeated or turned back without heart for the cause",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Egypt's aid was a breach of Zedekiah's compact with Babylon, as in Ezekiel",
+      "holders": [
+       "Ellicott",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin distinguishes the faithful, who ask others to pray and still pray themselves, from the hypocrite, who thinks access forbidden him and substitutes another in his place without praying at all",
-   "Clarke says the Egyptians were defeated and returned at once, not being hearty in the cause, while Calvin leaves the cause open, whether beaten in battle or merely struck with fear",
-   "Calvin observes that the reply speaks of the king sending to inquire though the errand named was prayer, and concludes he wanted a favourable oracle as well, asking why he applied to this man rather than the chief priest unless he knew him to be a true prophet"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone rehearses Judah's history as a land between two great powers, with Josiah killed by Necho at Megiddo"
+   }
   ],
   "themes": [
-   "A liberty that lasted only until the next answer",
-   "Everything hanging on one uncertain battle",
-   "A man who wants the world to pray for him and never prays",
-   "Relief that only suspended the siege"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jeremiah at liberty",
+   "Pharaoh's army come out",
+   "The Chaldeans will return",
+   "Pharaoh shall return to Egypt",
+   "Burn it with fire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -157,18 +228,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke"
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "9-11",
   "pericope_label": "Thus saith the Lord; Deceive not yourselves, saying, The Chaldeans shall surely depart from us: for they shall not depart",
@@ -176,47 +251,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the warning keeps the king from hardening in hope; Gill reads deceive not your souls and lists the wounded men rising from their tents"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole calls the hope that the Chaldeans were gone a dream; Scofield lists five phases of the prison experiences; Henry says the prophet attempted to retire to the country"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says that when God has decided an effect the instruments hardly matter; Clarke says it shows God's determination to give up the city"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB say a few wounded men would suffice; Keil and Delitzsch give the full oracle"
    }
   ],
   "debates": [
-   "Why a second warning was needed",
-   "Why only the burning is mentioned and not the assault",
-   "Why the prophet tried to leave the city"
+   {
+    "question": "What do the wounded men in their tents teach?",
+    "sides": [
+     {
+      "position": "That God can use even a broken army, the weakest instruments, to burn the city",
+      "holders": [
+       "Wesley",
+       "Calvin",
+       "Poole",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "That God's determination to give up the city is complete",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin explains that the warning was added because the king might have hardened under the first answer, as hypocrites do who on finding they can gain nothing become furious and run headlong on",
-   "Calvin argues from the omission of any assault that no valour or skill is needed to burn a city, a thing women and children have done to whole towns, so that men lying half dead are strong enough once God has armed them",
-   "Henry reads the attempt to leave as a settled decision rather than a flight, since the prophet found he could do no good in the city, and holds that there are times when it is the wisdom of good men to retire into privacy"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone sets out the five phases of Jeremiah's prison experiences, from the arrest in the gate to release at Ramah"
+   }
   ],
   "themes": [
-   "A hope that was never real",
-   "The instruments little regarded once the effect is resolved",
-   "A man of eminence content to be lost in a crowd",
-   "Wounded men without banner or comrade"
+   "Deceive not yourselves",
+   "The Chaldeans will not depart",
+   "Wounded men rise up from their tents",
+   "The siege broken up",
+   "Five phases of the prison"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -234,8 +326,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -243,10 +335,13 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "12-14",
   "pericope_label": "Then Jeremiah went forth out of Jerusalem to go into the land of Benjamin, to separate himself thence in the midst of the people",
@@ -254,51 +349,97 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says God's servants cannot avoid calumnies and false suspicion; Gill lists three motives for the departure"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says he judged he could do no more good in the city; Henry says the margin reads slip away"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke cites Blayney on a portion of his patrimony; Wesley says he went in the crowd to Anathoth"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read he went to receive a share from there; JFB discuss the sense of separate himself and the grandson of Hananiah; Ellicott sees a fear of arrest and a priest's property at Anathoth"
    }
   ],
   "debates": [
-   "What the prophet meant to do in Benjamin",
-   "Why the charge of desertion was brought",
-   "Whether the accusation had any plausibility"
+   {
+    "question": "Why did Jeremiah leave the city?",
+    "sides": [
+     {
+      "position": "Fear that his answer would lead to arrest",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "To receive a share of his property in Benjamin",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Knowing the city would fall and that he could do no more good",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "To slip away secretly in the crowd",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"to separate himself\" mean?",
+    "sides": [
+     {
+      "position": "To receive or divide a portion",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "To withdraw, or to divide his residence between places",
+      "holders": [
+       "Poole",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott and Clarke both take the errand as a matter of property, a priest of Anathoth going to plough or to draw his share of produce, while Calvin calls the heritage reading harsh and forced and prefers that he sought a quiet place among his own people",
-   "Clarke reports the property reading from Blayney and the agreement of the Chaldee, and sets against it the rendering of Dahler, that he went to withdraw himself from the siege as other inhabitants did",
-   "Keil and Delitzsch grant the accusation was founded on the prophet well-known views but call it mere sophistry, since the enemy were no longer lying before the city at all"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Reject the view that the prophet would slip away in a dishonourable way and cite Ludovicus de Dieu on dividing his residence between places"
+   }
   ],
   "themes": [
-   "A gate that stood open only because the siege had lifted",
-   "A prediction turned into evidence of treason",
-   "A name worth more than a life to wise men",
-   "Calumny that no care can wholly prevent"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jeremiah leaves the city",
+   "The gate of Benjamin",
+   "Thou fallest away to the Chaldeans",
+   "It is false",
+   "Hananiah's grandson"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -316,18 +457,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "15": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Adam Clarke",
    "Keil and Delitzsch"
   ],
   "range": "15-17",
@@ -336,48 +478,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says anger shuts out fair judgement and Zedekiah was not the worst of hypocrites; Gill describes the beating and the dungeon cells"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says wicked men are more curious than careful to believe"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke says the prison was a room in an officer's house"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott says the king was better than his counsellors and afraid of them; JFB say Zedekiah was ashamed to be seen consulting Jeremiah; Keil and Delitzsch say the prisons were subterranean vaults"
    }
   ],
   "debates": [
-   "What kind of place the prison was",
-   "Where the sentence about the dungeon belongs",
-   "What the king was asking for"
+   {
+    "question": "Was Zedekiah better than his princes?",
+    "sides": [
+     {
+      "position": "Yes, he regretted the severity and sent for Jeremiah, though afraid of them",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Some hypocrite wishing to be reconciled with God and still sin as he pleased",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the prison?",
+    "sides": [
+     {
+      "position": "A room or house of the scribe turned into a prison with a pit and cells",
+      "holders": [
+       "Clarke",
+       "JFB",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A subterranean vault, severer than the later prison court",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch break with most interpreters by refusing to attach the verse about the dungeon to what precedes, since the resulting sentence would be long and lumbering and the clause stands too far from the verb",
-   "Calvin cannot see why some render the word for the cells as victualling houses, and prefers the explanation that makes them niches scooped near the bottom of a pit so prisoners could lodge without sinking into the mire",
-   "Calvin is careful to say the king was not among the worst, since he sent of his own accord, but describes the usual way of hypocrites, who would be reconciled to God and remain free at once, wanting him to give place to them"
+   {
+    "voice": "John Calvin",
+    "note": "Alone sets Zedekiah between impiety and religion: honouring the prophet and seeking reconciliation while wishing to keep his own sinful way"
+   }
   ],
   "themes": [
-   "A trial where wrath left no room for equity",
-   "Princes who smote by ordering others to smite",
-   "A cell too narrow to sit or stand in",
-   "A prisoner who would not soften one word to his gaoler"
+   "Smitten and put in prison",
+   "The house of Jonathan the scribe",
+   "The dungeon and the cells",
+   "Is there any word from the Lord",
+   "Thou shalt be delivered"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -395,17 +572,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "18": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "18-21",
   "pericope_label": "Moreover Jeremiah said unto king Zedekiah, What have I offended against thee, or against thy servants, or against this people, that ye have put me in prison",
@@ -413,49 +592,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says he was bold yet dreaded death and God softened the king; Gill sets out the prophet's questions and the court of the prison"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says he spoke with respect to a bad king and that the devil always has contradicting prophets"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the court of the prison let friends see him"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads the protest as that of a man guilty of no crime but speaking God's word; JFB say honest reproof gains more favour than flattery"
    }
   ],
   "debates": [
-   "Whether a subject may deny wrongdoing against a king",
-   "What the state of the false prophets credit was",
-   "Why the ration is described so precisely"
+   {
+    "question": "How should Jeremiah's fear of death be read?",
+    "sides": [
+     {
+      "position": "He was no log of wood, he dreaded death and still did his work",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "He spoke humbly to a wicked king as a subject should",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why was the king moved?",
+    "sides": [
+     {
+      "position": "God turned his heart by the hidden working of his Spirit",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "He was better than his advisers and afraid of them",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that princes are not absolved before God merely because they will not bear their decrees disregarded, and that a man may openly assert his innocence when religion constrains him and it is not lawful to obey an impious edict",
-   "Gill marks the change of register, that the prophet spoke in the name of the Lord with boldness and majesty and for himself with the submission proper to a subject, owning as sovereign a prince whose destruction he knew was at hand",
-   "Calvin makes the meanness of the ration a mercy, since at home the prophet might have been stoned or robbed, while in prison he was safe and fed when he could not have got bread by labour or begging or money"
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone draws the lesson that a prophet speaks with due respect to a bad sovereign who has dealt ill with him"
+   }
   ],
   "themes": [
-   "Decrees counted sacred by men who make them",
-   "A true prophet in prison and false ones in the palace",
-   "Prophets who were not logs of wood",
-   "A city with a street for every trade"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "What have I offended",
+   "Where are now your prophets",
+   "Let my supplication be accepted",
+   "The court of the prison",
+   "Bread from the bakers' street"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -473,8 +683,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

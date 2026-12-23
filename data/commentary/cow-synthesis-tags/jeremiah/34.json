@@ -1,13 +1,15 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "1-5",
   "pericope_label": "The word to Zedekiah in the siege: thou shalt not escape, yet thou shalt die in peace with the burnings of thy fathers",
@@ -15,57 +17,88 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill dates the word before the imprisonment it caused; Calvin reads the king's blindness as a sign of God's wrath on the whole people"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry draws Zedekiah's mixed sentence of wrath and mercy; Poole reads the death in peace as a natural death with royal honours"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke compares the burnings with funeral piles; Wesley gives the Jewish lament over Zedekiah"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch deny that the word was the cause of the imprisonment; Ellicott sees a fuller statement of Jeremiah 32:3-4 and a plea to submit; JFB call the rejection of the warning amazing blindness"
    }
   ],
   "debates": [
-   "Why a sentence of capture is mixed with a promise of peace",
-   "Whether the burnings of the fathers mean cremation",
-   "Whether a violent death is worse than a lingering one"
+   {
+    "question": "Was this word the cause of Jeremiah's imprisonment?",
+    "sides": [
+     {
+      "position": "Yes, it was the ground of his commitment",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "No, it is a warning from the start of the siege, not an appendix explaining the prison",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the burnings of the fathers?",
+    "sides": [
+     {
+      "position": "Spices and perfumes burnt in honour of kings",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Funeral piles like those of other ancient peoples",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke illustrates the burnings from funeral piles that consume the body, where Ellicott says flatly that the Hebrews never adopted cremation and embalmed their dead",
-   "Keil and Delitzsch reject the view of several scholars that these three chapters are appendixes, saying it accounts for neither their position nor their connection"
+   {
+    "voice": "Adam Clarke",
+    "note": "Illustrates the burnings from funeral piles and urns found where the Romans were stationed, where Ellicott says the Hebrews never burned their dead but embalmed them"
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in answering at length the view that chapters 32 to 34 are appendixes"
+   }
   ],
   "themes": [
-   "A prophecy that put its own author in prison",
-   "Eyes that behold a conqueror and are then put out",
-   "Mercy offered as an inducement to surrender",
-   "Burial argued as a token of the resurrection"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The siege and the word to the king",
+   "Mercy mixed with judgment",
+   "Dying in peace",
+   "Burnings of the fathers",
+   "A faithful messenger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,8 +116,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
@@ -92,8 +125,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "6-7",
   "pericope_label": "Jeremiah spake all these words unto Zedekiah, while the army fought against Jerusalem, Lachish and Azekah",
@@ -101,44 +138,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin praises the prophet's courage and mocks the king's remaining confidence; Gill notes that only Jerusalem and two cities still stood"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry values those who tell great men the truth; Poole counts three fortified places left"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says Jeremiah feared God and no other"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott gives the history of Lachish; Keil and Delitzsch name the strong towns and their sites; JFB say these alone were retained"
    }
   ],
   "debates": [
-   "What the naming of two surviving cities is meant to convey",
-   "Why these cities alone had not fallen",
-   "What it cost the prophet to deliver the message"
+   {
+    "question": "What does naming only three cities show?",
+    "sides": [
+     {
+      "position": "The king's confidence was absurd, a ridicule of his vain hopes",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Simply that fortified towns held out longest, the rest having fallen",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reads the list of surviving cities as quiet ridicule of the confidence of Zedekiah, where Ellicott and Clarke treat it as plain topography"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the naming of the two cities as an indirect mockery of Zedekiah's pride, where the others record only the military facts"
+   }
   ],
   "themes": [
-   "A message delivered at the risk of the messenger life",
-   "Two names that mark how little was left",
-   "Fortification as the only reason for survival",
-   "Obstinacy read as a sign of a mind already gone"
+   "Jeremiah's courage",
+   "Lachish and Azekah",
+   "The last fortified cities",
+   "Faithful warning of kings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -156,18 +210,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "8-11",
   "pericope_label": "Zedekiah makes a covenant to proclaim liberty to the Hebrew servants, and the people turn and bring them back into subjection",
@@ -175,55 +232,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill dates it after the Chaldeans left the siege and sees an aim to win God's favour; Calvin says hearing the law left them without excuse"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole calls the reform a partial one made to serve a turn; Henry draws the lesson that God's mercies oblige ours"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke ties the covenant to the sabbatical year"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott sets the covenant in the law of debt and the siege; Keil and Delitzsch read it as a vow in the temple to free Hebrew slaves, perhaps also to defend the city; JFB place the reversal in the lull when Pharaoh-hophra advanced"
    }
   ],
   "debates": [
-   "When this second prophecy was delivered",
-   "Whether the release was tied to the sabbatical year",
-   "What moved the people to reform and then to relapse"
+   {
+    "question": "Why did Zedekiah and the people free their slaves?",
+    "sides": [
+     {
+      "position": "To obey the law of the seventh year as a reparation for past neglect",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Also to turn away the calamity and to have the freed men defend the city",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What changed their minds?",
+    "sides": [
+     {
+      "position": "The Chaldeans withdrew to meet Pharaoh's army, and the danger seemed past",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "They had agreed to free them only at the end of the seventh year and recalled the engagement when it was over",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke ties the manumission to the sabbatical year, and Gill answers that the sabbatical year released debts and not servants",
-   "Gill dates the relapse to the lifting of the siege, where Clarke dates it to the expiry of the seventh year"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone reads the turning back as a recall of the engagement when the seventh year had ended, where others place it in the lull of the siege"
+   }
   ],
   "themes": [
-   "A law kept in the book and not in the house",
-   "Freedom granted under pressure and withdrawn under relief",
-   "Preaching needed because the written word goes unread",
-   "Excuses that satisfy men and not God"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Liberty proclaimed to Hebrew slaves",
+   "A reform made in fear",
+   "The law of the seventh year",
+   "The covenant in the temple",
+   "The slaves brought back"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -241,17 +327,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry"
   ],
   "range": "12-16",
   "pericope_label": "I made a covenant with your fathers: ye turned and did right, and ye turned and polluted my name",
@@ -259,48 +349,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill notes the Lord's covenant at the exodus and the breach in the temple; Calvin says men mock God when they feign obedience"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole counts a double aggravation in the broken covenant; Henry says profit swayed the fathers more than God's command"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the covenant was made in God's name"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch set the new offence beside the fathers' older breach; Ellicott sees a sin against God as well as the brethren, a breach of the third and eighth commandments; JFB note the sabbatical year of Zedekiah's last year and the retribution"
    }
   ],
   "debates": [
-   "What at the end of seven years means when six years of service are named",
-   "Why a people just delivered from bondage were forbidden to hold it",
-   "Whether the brief obedience deserves praise or aggravates the crime"
+   {
+    "question": "What does at the end of seven years mean?",
+    "sides": [
+     {
+      "position": "Within the seventh year, at its beginning, after six years' service",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A reference to the law of release, repeated as a rebuke",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin would have followed two versions in reading the seven years differently, and gives up that course only because the same words stand in two other places",
-   "Gill commends the people for turning from the ways of their fathers, where Calvin says the commendation is given only to show how detestable hypocrisy is"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Notes that the last year of Zedekiah was a sabbatical year and sees justice in the bond-servants receiving the freedom from the foe that their countrymen denied them"
+   }
   ],
   "themes": [
-   "A law grounded in the memory of slavery",
-   "No man a master who is not first free",
-   "Ears deliberately closed rather than merely dull",
-   "An oath sworn in the Temple and broken outside it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The covenant at the exodus",
+   "Remember you were slaves",
+   "A covenant sworn and broken",
+   "Profaning the name",
+   "Forced return to bondage"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -318,18 +423,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "17": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "17-18",
   "pericope_label": "Behold, I proclaim a liberty for you to the sword: the men that cut the calf in twain and passed between the parts",
@@ -337,45 +445,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says God counts only liberty carried out; Gill sees the cut calf as a sacrifice making God a party"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole links the rite to Genesis 15:9-10"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke describes the calf rite step by step and the answering punishment; Wesley says they asked God to cut them like the beast if they failed"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads the proclaimed liberty as ironical and the calf as a patriarchal rite; Keil and Delitzsch discuss the grammar of verse 18; JFB say they prayed to be cut in sunder"
    }
   ],
   "debates": [
-   "Whether the proclaimed liberty is granted to them or against them",
-   "Where the rite of the divided calf came from",
-   "What covenant is meant when God calls it his own"
+   {
+    "question": "What is the calf cut in two and passed between?",
+    "sides": [
+     {
+      "position": "A covenant rite going back to Abraham, with an imprecation of being so cut asunder",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Poole",
+       "JFB",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A rite performed at this particular covenant to free the slaves, probably with a sacrifice",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is verse 18 construed?",
+    "sides": [
+     {
+      "position": "I will make the men like the calf",
+      "holders": [
+       "Luther (as reported by Keil and Delitzsch)"
+      ]
+     },
+     {
+      "position": "I will give the men who broke the covenant, the covenant they made by cutting the calf",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin distinguishes the Roman rite, in which the victim was killed with a stone and not divided, from the eastern rite of cutting in two, where Ellicott adduces the Roman ceremony as a parallel to it"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Takes up a grammatical question the others do not touch: whether the calf is a second object of the verb, as Luther took it"
+   }
   ],
   "themes": [
-   "A word of release turned into a sentence",
-   "Freedom from divine service described as bondage",
-   "An oath sworn between the halves of a victim",
-   "Signs given to wake men who will not attend"
+   "I proclaim liberty for you",
+   "Punishment fitting the crime",
+   "The calf cut in two",
+   "Genesis 15 covenant rite",
+   "Sword, famine and pestilence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -393,17 +540,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "19-22",
   "pericope_label": "The princes and the eunuchs that passed between the parts of the calf: the army that is gone up from you shall return",
@@ -411,47 +560,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill lists the princes, eunuchs, priests and people who made the covenant; Calvin says rank gives no exemption and the Chaldeans are God's instruments"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole notes that those who passed between the parts are the ones threatened"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says Nebuchadnezzar met and defeated the Egyptians then returned"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads the eunuchs as court officials who lent money to the poor; JFB say the breakers will be cut in pieces like the calf"
    }
   ],
   "debates": [
-   "Whether the eunuchs named are literally such or a title of court officers",
-   "Why the sentence on Zedekiah is milder than on the princes",
-   "In what sense God commands an army that does not mean to obey him"
+   {
+    "question": "Who are the eunuchs?",
+    "sides": [
+     {
+      "position": "Court officials, probably of foreign birth, who held high place and lent money to the poor",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Chief men called by that name, not men literally emasculated",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why do the Chaldeans return?",
+    "sides": [
+     {
+      "position": "God commands them by secret providence",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "They defeated the Egyptians and then re-invested the city",
+      "holders": [
+       "Clarke",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott takes the eunuchs literally and traces their alien birth and court position, where Calvin denies that emasculated men are meant and makes the word a title of the chief men"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the sentence on Zedekiah as milder because he was too weak to stop the evil but not actively prominent in the breach"
+   }
   ],
   "themes": [
-   "A judgment that names ranks so none may plead exemption",
-   "A besieging army withdrawn only to be recalled",
-   "Allies whose help was calculated for their own defence",
-   "Masters sentenced to the servitude they imposed"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The list of those who passed between the parts",
+   "Corpses for the birds",
+   "The Chaldeans withdraw and return",
+   "God commands armies",
+   "Fulfilment in the fall of the city"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -469,8 +651,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }

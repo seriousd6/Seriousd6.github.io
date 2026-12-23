@@ -1,12 +1,15 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "The word came the second time, while he was shut up in the court of the prison",
@@ -14,55 +17,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the repetition as witness to hearers who pleaded ignorance; Gill reads the church of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB read the maker as the doer of what he promises."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole and Henry read promise upon promise, in prison."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley read the maker as the doer or as of the promises."
    }
   ],
   "debates": [
-   "What the pronoun in the second verse refers to",
-   "Whether the verbs of making are past or future",
-   "Why the promise is repeated a second time"
+   {
+    "question": "Who or what is 'the maker thereof'?",
+    "positions": [
+     {
+      "view": "Jerusalem, formed to be established",
+      "held_by": [
+       "John Calvin",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the promises, or what he is about to perform: the doer of it",
+      "held_by": [
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown",
+       "John Wesley",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "the church of God in gospel times",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke would replace the word Lord with the divine name in all such places, and prefers the doer of it to the maker thereof"
+   {
+    "voice": "C.I. Scofield",
+    "note": "His only note at verse 1 refers the reader to Jeremiah 37:11."
+   }
   ],
   "themes": [
-   "Comfort delivered to a prisoner",
-   "Repetition required by distrust as much as by disobedience",
-   "A city exempted by privilege from the common lot of cities",
-   "A promise grounded on the titles of the one who makes it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the second time",
+   "shut up in the court of the prison",
+   "the word not bound",
+   "the maker thereof",
+   "Jehovah is his name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,18 +99,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "3-5",
   "pericope_label": "Call unto me, and I will answer thee, and shew thee great and mighty things",
@@ -99,45 +119,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads a prophecy of ruin by their own fault and of restoration by God alone; Gill reads a pledge of spiritual blessings."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "JFB and Ellicott read the grammar and the siege."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reports the readings of the mounts and of the verse."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the invitation against the idolaters."
    }
   ],
   "debates": [
-   "Whether the invitation to call is addressed to the prophet alone",
-   "Whether the houses were pulled down for materials or destroyed by the engines",
-   "Where the division between the fourth and fifth verses should fall"
+   {
+    "question": "Who threw down the houses of Jerusalem?",
+    "positions": [
+     {
+      "view": "the besiegers' missiles",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "more probably the besieged, to erect a counter-work",
+      "held_by": [
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "pulled down to supply materials for the war engines",
+      "held_by": [
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To whom is verse 3 spoken?",
+    "positions": [
+     {
+      "view": "the prophet, encouraging him to pray",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the prophet as representative, and all the godly",
+      "held_by": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the people or the prophet on their behalf",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds the verse division faulty and joins the participle of the fifth verse to the sword of the fourth"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the invitation against idolaters who go to their gods for information about the future."
+   }
   ],
   "themes": [
-   "A promise of answer given to a man already praying",
-   "Grief traced to slowness in asking",
-   "Houses demolished by the defenders themselves",
-   "Courage described in order to be ridiculed"
+   "call unto me, and I will answer thee",
+   "great and mighty things",
+   "houses thrown down by the mounts",
+   "they come to fight with the Chaldeans",
+   "to fill them with the dead bodies"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -155,18 +221,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "6": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Keil and Delitzsch"
   ],
   "range": "6-7",
   "pericope_label": "I will bring it health and cure, and will reveal abundance of peace",
@@ -174,49 +243,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the promise to the exiles; Gill reads the healing of sin and the spiritual Israel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott and JFB read the language and the whole covenant people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads peace and truth and the building as opposed to the throwing down."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke read a restored peaceable state; Clarke looks to latter times."
    }
   ],
   "debates": [
-   "Whether the healing promised is national or spiritual",
-   "Whether the second noun means truth, peace or access to prayer",
-   "Whether the return of both kingdoms fixes the date beyond the exile"
+   {
+    "question": "Whom does the return of 'Judah and Israel' embrace?",
+    "positions": [
+     {
+      "view": "the spiritual Israel of God, released from the captivity of sin by the Messiah",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the whole covenant people, in a restoration still future or only fully future",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "the exiles returning to the land to remain secure",
+      "held_by": [
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reports and rejects a rendering that would make the verse promise an access to prayer, calling it far-fetched"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the healing as a plaister as large as the sore, repairing the losses of families by numerous births."
+   }
   ],
   "themes": [
-   "A plaster made as large as the sore",
-   "Sickness of the body used for sickness of the state",
-   "Correction moderated before mercy is promised",
-   "Two kingdoms named where only one returned"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "health and cure",
+   "I will cure them",
+   "abundance of peace and truth",
+   "the captivity of Judah and of Israel",
+   "build them as at the first"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -233,19 +323,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.53
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  },
  "8": {
   "voices": [
+   "Matthew Poole",
    "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "8-9",
   "pericope_label": "I will cleanse them from all their iniquity, and will pardon",
@@ -253,46 +345,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read the pardon through Christ; Calvin refers verse 9 to the kingdom of Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole, JFB, Keil and Delitzsch and Ellicott read expiation, the new covenant and the fear of the nations."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads cleansing as pardon and fear as of a nation beloved by God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke refers the promises of pardon and holiness to the state under the Gospel."
    }
   ],
   "debates": [
-   "Whether the first verb means cleansing or expiation",
-   "Why forgiveness is stated twice over",
-   "Whether the trembling of the nations is fear or awe"
+   {
+    "question": "Is 'cleanse' regeneration or pardon?",
+    "positions": [
+     {
+      "view": "pardon, the expiation of sin",
+      "held_by": [
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "the cleansing blood of Christ, with pardon for his sake",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose coming does verse 9 look to?",
+    "positions": [
+     {
+      "view": "the kingdom of Christ, since the favour was to be known among all nations",
+      "held_by": [
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "the restored Jerusalem, a name of delight",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "their state under the Gospel, when they have received Jesus as Messiah",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that the word for cleansing means regeneration, calling that a mistake of those unacquainted with scriptural usage"
+   {
+    "voice": "Adam Clarke",
+    "note": "Refers the promises of pardon and holiness to Israel's state under the Gospel after receiving Jesus as the promised Messiah."
+   }
   ],
   "themes": [
-   "Guilt enlarged in order to enlarge the pardon",
-   "Forgiveness made the basis of the promised covenant",
-   "A name that becomes a cause of joy when spoken",
-   "Nations moved by what was done rather than by what was built"
+   "I will cleanse them from all their iniquity",
+   "I will pardon all their iniquities",
+   "a name of joy, a praise and an honour",
+   "they shall fear and tremble",
+   "all the nations of the earth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -310,19 +441,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "10": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "10-11",
   "pericope_label": "The voice of joy and the voice of gladness shall be heard again",
@@ -330,52 +462,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads marriages and an end of calamity; Gill reads the voice of the gospel."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB read the words of the temple praise and the restoration."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read joy after sorrow and the former state returning."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the voice of the Levites in the sacred service."
    }
   ],
   "debates": [
-   "Where the sentence division between the tenth and eleventh verses falls",
-   "What the streets named are",
-   "Whether the joy promised is domestic, liturgical or evangelical"
+   {
+    "question": "What is the voice of joy and gladness?",
+    "positions": [
+     {
+      "view": "marriages and the gladness of the city restored",
+      "held_by": [
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "the Levites' praise in the rebuilt temple",
+      "held_by": [
+       "Adam Clarke",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the voice of the Gospel to sensible sinners",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin hears in the description of the desolation a reproach to those who by despairing shut out the deliverance offered them"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Say the sacrifice of praise shall continue when all other sacrifices shall be at an end."
+   }
   ],
   "themes": [
-   "A promise made concrete by naming the place",
-   "Despair treated as an obstacle to its own remedy",
-   "Marriage songs and temple songs restored together",
-   "Restoration counted the people&rsquo;s honour because God gets the glory"
+   "again there shall be heard in this place",
+   "ye say it shall be desolate",
+   "the voice of joy and the voice of gladness",
+   "the voice of the bridegroom and the bride",
+   "Praise the Lord of hosts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -393,18 +542,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "12": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "John Gill"
   ],
   "range": "12-13",
   "pericope_label": "A habitation of shepherds causing their flocks to lie down",
@@ -412,48 +563,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads the flock in peace; Gill reads the apostles as shepherds and the elect as the flock."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB read the shepherds and the counting literally."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the pastoral picture of the restored land."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads flocks and herds again tended as in former times."
    }
   ],
   "debates": [
-   "Why shepherds are chosen as the image of the restored state",
-   "Whether the promise is confined to herdsmen",
-   "What the counting of the flocks signifies"
+   {
+    "question": "Is the shepherd's counting literal or mystical?",
+    "positions": [
+     {
+      "view": "a sign of peace in the land restored",
+      "held_by": [
+       "John Calvin",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "the apostles and the Messiah counting the elect flock",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin anticipates the objection that the promise would be limited to shepherds, and answers that the image stands for a general guardianship"
+   {
+    "voice": "John Gill",
+    "note": "Reads the flocks as the elect of God, known in eternal election, counted under the King Messiah."
+   }
   ],
   "themes": [
-   "Peace measured by whether flocks dare go out",
-   "Spies looking for herdsmen as a sign of plunder",
-   "Every district of the land named in turn",
-   "Ordinary work resumed as the proof of security"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a habitation of shepherds",
+   "causing their flocks to lie down",
+   "the cities of the mountains, the vale and the south",
+   "pass again under the hands of him that telleth them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -471,19 +636,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.58
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  },
  "14": {
   "voices": [
+   "Matthew Poole",
    "John Calvin",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "range": "14-15",
   "pericope_label": "Behold, the days come that I will perform that good thing which I have promised",
@@ -491,52 +659,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read the Branch as the Messiah in whom all promises stand; Gill rules out Zerubbabel."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, JFB and Clarke read the good word and the Davidic monarchy re-established."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the Branch as Christ and his everlasting kingdom."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley reads a righteous branch of David after the captivity."
    }
   ],
   "debates": [
-   "Whether the passage from this verse to the end is genuine",
-   "Whether the verb means to raise up or to establish",
-   "Why the promise is set at so long a distance"
+   {
+    "question": "Who is the Branch of righteousness?",
+    "positions": [
+     {
+      "view": "the Messiah, not Zerubbabel",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "a righteous king of David's line after the captivity",
+      "held_by": [
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "the Messiah, with the Davidic covenant and the kingdom of the Old and New Testaments (Scofield's notes)",
+      "held_by": [
+       "C.I. Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch report four scholars who treat the rest of the chapter as spurious or interpolated, and five who defend it"
+   {
+    "voice": "C.I. Scofield",
+    "note": "His only note at verse 15 gathers cross-references on the Davidic Covenant, the Kingdom and the Branch."
+   }
   ],
   "themes": [
-   "A section absent from the Greek and disputed on that ground",
-   "Promises described as lying dormant before they appear",
-   "Righteousness imparted rather than achieved",
-   "A priesthood widened to all who offer themselves"
+   "I will perform that good thing which I have promised",
+   "the days come",
+   "the Branch of righteousness",
+   "in Christ yea and amen",
+   "he shall execute judgment and righteousness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -554,19 +738,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Matthew Henry"
   ],
   "range": "16-17",
   "pericope_label": "In those days shall Judah be saved, and this is the name wherewith she shall be called",
@@ -574,54 +760,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read Judah saved and the kingdom as Christ's; Gill reads the righteousness as imputed."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the name given to the city and the throne fulfilled in the Son of David."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the salvation as typical of the spiritual and the three covenants fulfilled in the New Testament."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads Jesus proclaimed as Justifier."
    }
   ],
   "debates": [
-   "Whether the name belongs to the city or to the King",
-   "Whether the salvation promised is temporal or spiritual",
-   "Whether the pronoun is feminine or a masculine affix in the Chaldaic form"
+   {
+    "question": "What does the name 'The Lord our righteousness' mean for Jerusalem?",
+    "positions": [
+     {
+      "view": "the righteousness a gift of Jehovah, the city's motto",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "Christ's own name, shared by the Church through mystical oneness",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the one who calls her, Christ proclaimed as Justifier",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the salvation of Judah temporal or spiritual?",
+    "positions": [
+     {
+      "view": "primarily temporal, typical of the spiritual",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "the spiritual and eternal salvation of Christ's kingdom",
+      "held_by": [
+       "John Calvin",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke calls the received translation ignorant and almost impious and prefers the conjecture of Blayney",
-   "Wesley denies that the name is anywhere given to the church, Jewish or Christian"
+   {
+    "voice": "Adam Clarke",
+    "note": "Calls the common English translation of the name 'ignorant, and almost impious', and gives his own reading."
+   }
   ],
   "themes": [
-   "A title transferred between a King and a city",
-   "Three covenants renewed after the captivity",
-   "A promise uttered when the line that carried it seemed to be dying out",
-   "Kingship and priesthood as the marks of a true church"
+   "In those days shall Judah be saved",
+   "Jerusalem shall dwell safely",
+   "The Lord our righteousness",
+   "David shall never want a man to sit upon the throne",
+   "the throne of the house of Israel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -638,18 +857,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "18": {
   "voices": [
    "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "18-19",
   "pericope_label": "Neither shall the priests the Levites want a man before me",
@@ -657,48 +878,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads the priest to come as the only true Mediator, the offerings as symbols; Gill reads Christ's one priesthood."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the fulfilment in Christ's priesthood and the spiritual priesthood of his people."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole reads a ministry in the church to the end of the world."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads a ministry abiding in the church; Clarke links the promise to Phinehas."
    }
   ],
   "debates": [
-   "What the combination naming the priests the Levites signifies",
-   "How a promise of a perpetual Levitical priesthood is fulfilled",
-   "Whether the ceremonies named are to be taken for the realities they signified"
+   {
+    "question": "Who or what takes the place of the Levitical priests?",
+    "positions": [
+     {
+      "view": "Christ's priesthood, and his people a spiritual priesthood",
+      "held_by": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "John Gill",
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "a ministry abiding in the church to the end of the world",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are Gospel ministers the successors of the Levites?",
+    "positions": [
+     {
+      "view": "no: never called priests and Levites in the New Testament",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "a ministry abides in the church to the end of the world",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the priesthood had become so corrupt that the sacerdotal name itself was a profanation of sacred things"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the verse as a repetition of the promise made to Phinehas (Numbers 25:13)."
+   }
   ],
   "themes": [
-   "A promise fulfilled otherwise than its words appeared to imply",
-   "A corrupted institution pointing beyond itself",
-   "A part named where the whole is meant",
-   "The order of nature offered as the measure of a promise"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the priests the Levites shall not want a man",
+   "burnt offerings and meat offerings",
+   "a priest after the order of Melchizedek",
+   "a ministry to abide in the church",
+   "the word of the Lord came unto Jeremiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -716,17 +971,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.59
+    "checked_by": "self",
+    "expansion": 0.47
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Calvin"
   ],
   "range": "20-22",
   "pericope_label": "If ye can break my covenant of the day, then may my covenant with David be broken",
@@ -734,39 +991,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the covenant with David and Levi fulfilled in Christ; Calvin extends it to the whole Church."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "JFB read the covenant of the day as a covenant with the day and the blessing restricted to David and Levi."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the multiplication of the church, the members of Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the spiritual David, Christians and a faithful ministry multiplied."
    }
   ],
   "debates": [
-   "Whether the challenge carries a reproof of the people",
-   "Why the promise is narrowed from all the tribes to two families",
-   "What the multiplied seed of David refers to"
+   {
+    "question": "Who are the seed of David and the Levites that are multiplied?",
+    "positions": [
+     {
+      "view": "Christ's spiritual seed and true believers",
+      "held_by": [
+       "John Gill",
+       "Adam Clarke",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Christians and faithful ministers under the gospel",
+      "held_by": [
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "the whole Church, in which David and Levi stand for the head and the Mediator",
+      "held_by": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues from the extinction of both priestly families that the priesthood promised here can only be a spiritual one"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes that no priest offering sacrifice has served in Israel for nearly eighteen hundred years, so the promise must be of the spiritual priesthood."
+   }
   ],
   "themes": [
-   "The order of nature made the measure of a covenant",
-   "Complaint treated as an attempt to unmake the world",
-   "A part named for the whole",
-   "Rulers and priests held to exist for the people and not for themselves"
+   "my covenant of the day and my covenant of the night",
+   "my covenant with David my servant",
+   "with the Levites my priests",
+   "as the host of heaven cannot be numbered",
+   "the seed of David and the Levites that minister unto me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -783,15 +1070,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.56
+    "checked_by": "self",
+    "expansion": 0.29
    }
   }
  },
  "23": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Adam Clarke"
   ],
@@ -801,43 +1090,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the rejection as temporary and the seed within the Church; Gill reads the spiritual seed of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "JFB read the saying of those who supposed Israel was no more a nation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the body of the nation and a ruler of David's seed in the Messiah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the two families as David and Aaron or Levi."
    }
   ],
   "debates": [
-   "Which two families the people meant",
-   "Whether the scornful saying came from the Chaldeans or from the Jews themselves",
-   "Whether Jacob stands in the place of Aaron at the last verse"
+   {
+    "question": "Who are the two families the Lord chose?",
+    "positions": [
+     {
+      "view": "the families of David and of Aaron, the kingdom and the priesthood",
+      "held_by": [
+       "John Gill",
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "the kingdoms of Israel and of Judah",
+      "held_by": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "David and Levi, if not the priestly families",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the seed of Jacob and of David in verse 26?",
+    "positions": [
+     {
+      "view": "the spiritual seed of Christ, the spiritual Israel whether Jews or Gentiles",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the body of the nation, with a ruler of David's line fulfilled in the Messiah",
+      "held_by": [
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke rejects both the two kingdoms and the families of Jacob and David as not being distinct families at all",
-   "Gill reports and rejects a rabbinic reading that puts Jacob in the place of Aaron"
+   {
+    "voice": "John Gill",
+    "note": "Reads the rulers taken from the seed as spiritual rulers and ministers of the Gospel."
+   }
   ],
   "themes": [
-   "A saying of despair answered rather than rebuked",
-   "Repetition defended as necessary against hopelessness",
-   "The order of nature offered a second time as the measure of a promise",
-   "Patience required until an appointed term"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Considerest thou not what this people have spoken",
+   "the two families which the Lord hath chosen",
+   "my covenant with day and night",
+   "the seed of Jacob and David my servant",
+   "I will cause their captivity to return"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -854,8 +1187,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  }

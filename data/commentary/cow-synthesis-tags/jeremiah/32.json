@@ -1,12 +1,14 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry",
    "John Calvin",
+   "John Gill",
+   "Matthew Poole",
    "John Wesley"
   ],
   "range": "1-5",
@@ -14,66 +16,45 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch lay out the chapter's plan before expounding it, dividing introduction, purchase, prayer, refusal and restoration; Ellicott reconstructs the imprisonment from the later chapters, dates it six years after the earlier prophecy, explains the transfer from a scribe's house to the palace dungeon by the king's wish to consult him, and reads the closing clause of visiting as deliverance rather than punishment, noting that nothing is known of the king afterwards."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB fix the date, the siege and the court of the guard."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill dates the siege to the tenth day of the tenth month of the ninth year; Calvin makes the confinement the point, since the word of God was not bound and the prophet was no less free than if he had walked the streets, explains the royal anger twice over from the prediction of the king's own fall and from the wish of kings to be held sacred while the people are reproved, proposes reading the four verses after the first as a parenthesis, and inclines to a mitigation in the visiting."
+    "summary": "Calvin makes the prison a lesson that God's Word is not bound; Gill reads the king's hardness of heart."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the nearness of the fatal year and the king's part in the imprisonment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke gives the same division of the chapter more briefly, reckons the siege at about eighteen months and twenty-seven days, and reads the promised interview as a picture of abject servitude, the slave obliged to watch every motion of a master who gave orders by dumb signs; Wesley says only that the visiting may be in mercy."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry supplies the temper of both parties, besiegers pressing with vigour and besieged resolved to hold out to the last extremity, and observes that the judgments came gradually, the ruin proceeding only because they would not meet God by repentance."
+    "summary": "Clarke and Wesley read abject servitude and a visitation in mercy."
    }
   ],
   "debates": [
    {
-    "question": "What does the closing promise to visit the king mean?",
+    "question": "What is 'until I visit him'?",
     "positions": [
      {
-      "position": "Deliverance rather than punishment: a general mitigation for the exiles, with the hope, not the prediction, that the king was not excluded.",
+      "view": "his death, perhaps a visitation in mercy",
+      "held_by": [
+       "John Gill",
+       "John Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "a general deliverance or mitigation for the exiles",
       "held_by": [
        "Charles Ellicott"
       ]
      },
      {
-      "position": "Probably his death at first sight, since his condition was never improved; but more likely some alleviation, if a death not by the sword may be called a favour.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Perhaps in mercy.",
-      "held_by": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How long did the siege run?",
-    "positions": [
-     {
-      "position": "It began on the tenth day of the tenth month of the ninth year.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "It began the year before this word came and ran a year after, about eighteen months and twenty-seven days in all.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The army came up near the end of the ninth year, two months of siege that year, the vision in the tenth, a year and a half in all.",
+      "view": "some alleviation, though not restoration",
       "held_by": [
        "John Calvin"
       ]
@@ -83,25 +64,25 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "claim": "Reads speaking mouth to mouth and meeting the conqueror's eyes as the posture of abject slavery, the slave watching for orders given by dumb signs."
+    "voice": "John Calvin",
+    "note": "Makes the prison a proof that the Word of God is not bound."
    },
    {
-    "voice": "John Calvin",
-    "claim": "Proposes reading the four verses after the first as a parenthesis reciting circumstances."
+    "voice": "Matthew Poole",
+    "note": "Thinks the prison may have been a favourable one, the king accountable for his ministers' acts."
    }
   ],
   "themes": [
-   "The word that came to Jeremiah from the Lord in the tenth year of Zedekiah king of Judah, which was the eighteenth year of Nebuchadrezzar.",
-   "For then the king of Babylon’s army besieged Jerusalem: and Jeremiah the prophet was shut up in the court of the prison, which was in the king of Judah’s house.",
-   "For Zedekiah king of Judah had shut him up, saying, Wherefore dost thou prophesy, and say, Thus saith the Lord, Behold, I will give this city into the hand of the king of Babylon, and he shall take it;",
-   "And Zedekiah king of Judah shall not escape out of the hand of the Chaldeans, but shall surely be delivered into the hand of the king of Babylon, and shall speak with him mouth to mouth, and his eyes shall behold his eyes;",
-   "And he shall lead Zedekiah to Babylon, and there shall he be until I visit him, saith the Lord: though ye fight with the Chaldeans, ye shall not prosper."
+   "the tenth year of Zedekiah",
+   "shut up in the court of the prison",
+   "the Word is not bound",
+   "mouth to mouth",
+   "until I visit him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -120,87 +101,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.07
    }
   }
  },
  "6": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Keil and Delitzsch",
-   "Adam Clarke",
+   "C.I. Scofield",
    "Charles Ellicott",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Wesley"
   ],
   "range": "6-15",
   "pericope_label": "And Jeremiah said, The word of the Lord came unto me, saying, Behold, Hanameel the son of Shallum thine uncle shall come unto thee, saying, Buy thee my field that is in Anathoth: for the right of redemption is thine to buy it. So Hanameel mine uncle’s son came to me in the court of the prison according to the word of the Lord, and said unto me, Buy my field, I pray thee, that is in Anathoth, which is in the country of Benjamin: for the right of inheritance is thine, and the redemption is thine; buy it for thyself. Then I knew that this was the word of the Lord. And I bought the field of Hanameel my uncle’s son, that was in Anathoth, and weighed him the money, even seventeen shekels of silver. And I subscribed the evidence, and sealed it, and took witnesses, and weighed him the money in the balances. So I took the evidence of the purchase, both that which was sealed according to the law and custom, and that which was open: And I gave the evidence of the purchase unto Baruch the son of Neriah, the son of Maaseiah, in the sight of Hanameel mine uncle’s son, and in the presence of the witnesses that subscribed the book of the purchase, before all the Jews that sat in the court of the prison. And I charged Baruch before them, saying, Thus saith the Lord of hosts, the God of Israel; Take these evidences, this evidence of the purchase, both which is sealed, and this evidence which is open; and put them in an earthen vessel, that they may continue many days. For thus saith the Lord of hosts, the God of Israel; Houses and fields and vineyards shall be possessed again in this land.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch insist the conveyance was completed in full legal form, written, sealed, witnessed and the silver weighed on the balance as is still done in the East, and take the sealing as a closing up rather than a signature, since two copies existed so that a defaced open one left a perfect original; Ellicott guesses at the seller's motive, compares the price with other recorded purchases and finds it far under value, takes the odd phrasing for conveyancing formula, wonders whether seven and ten were chosen because their product gives the years of captivity, and thinks the open copy held matter that did not concern the witnesses."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill draws from the forewarning that contingent events are foreknown and sure to God while the will remains free, and finds the purchase strange in a poor imprisoned prophet; Calvin settles from the context that the transaction was real and not a naked vision, explains the smallness of the sum by the Levites holding no farmland but only a suburban meadow, defends the confession that the prophet then knew the word by distinguishing revealed from experimental knowledge, wants the disputed noun rendered roll rather than evidence, and would repunctuate so that the sealing follows the witnessing and weighing."
+    "summary": "Calvin reads a real purchase confirming the return; Gill draws God's foreknowledge and the liberty of the will."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "K&D, Ellicott and JFB give the legal form, the two deeds and the jar."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield read the buying as a pledge of restoration and a sign of faith."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke states the law of the kinsman behind the offer, notes that money was weighed rather than counted because none was yet coined, enumerates the steps of the legal act, and explains that both copies went into the jar only because the city was about to burn; Wesley observes that prices had strangely fallen with the enemy at the capital, and that the open copy was for the judges to ratify."
+    "summary": "Wesley and Clarke read the fall in price, weighed money and the sign of return."
    }
   ],
   "debates": [
    {
-    "question": "Why was the price so small?",
+    "question": "Was the purchase a real transaction or a vision?",
     "positions": [
      {
-      "position": "The seller was glad to be rid of a ravaged field at any price, or the sale conveyed only the term remaining to the next jubilee.",
+      "view": "a real purchase with witnesses and a sealed deed",
       "held_by": [
-       "Charles Ellicott"
+       "John Calvin",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "The plot was a small suburban meadow such as every Levite held, not acres of farmland.",
+      "view": "a symbolical act for the people",
       "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Land was valued by the years remaining to jubilee, the field was in enemy hands, and money was scarce.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The price of land had strangely fallen with the enemy besieging the capital.",
-      "held_by": [
-       "John Wesley"
+       "Adam Clarke",
+       "C.I. Scofield"
       ]
      }
     ]
    },
    {
-    "question": "Why were there two documents, one sealed and one open?",
+    "question": "How could a Levite sell the field at Anathoth?",
     "positions": [
      {
-      "position": "So that a defaced or lost open copy still left a perfect sealed original.",
+      "view": "it was a suburban field, of small extent",
       "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "More probably the open one held matter the witnesses had no part in: the price, the terms of resumption, perhaps the seventy years.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "The sealed copy was kept by the purchaser, the open one shown to the judges and ratified.",
-      "held_by": [
-       "John Wesley"
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -208,30 +176,257 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "claim": "Asks whether the numbers seven and ten were chosen because their product yields the years of the captivity, an artifice in character for a writer who used acrostics and a cypher alphabet."
+    "voice": "John Calvin",
+    "note": "Insists the purchase was real, since the seller, witnesses and Baruch are named as present."
    },
    {
-    "voice": "John Calvin",
-    "claim": "Would repunctuate the tenth verse so that the sealing follows the witnessing and the weighing rather than preceding them."
+    "voice": "Matthew Poole",
+    "note": "Draws from Hanameel's coming a proof of future contingencies known to God."
    }
   ],
   "themes": [
-   "And Jeremiah said, The word of the Lord came unto me, saying,",
-   "Behold, Hanameel the son of Shallum thine uncle shall come unto thee, saying, Buy thee my field that is in Anathoth: for the right of redemption is thine to buy it.",
-   "So Hanameel mine uncle’s son came to me in the court of the prison according to the word of the Lord, and said unto me, Buy my field, I pray thee, that is in Anathoth, which is in the country of Benjamin: for the right of inheritance is thine, and the redemption is thine; buy it for thyself. Then I knew that this was the word of the Lord.",
-   "And I bought the field of Hanameel my uncle’s son, that was in Anathoth, and weighed him the money, even seventeen shekels of silver.",
-   "And I subscribed the evidence, and sealed it, and took witnesses, and weighed him the money in the balances.",
-   "So I took the evidence of the purchase, both that which was sealed according to the law and custom, and that which was open:",
-   "And I gave the evidence of the purchase unto Baruch the son of Neriah, the son of Maaseiah, in the sight of Hanameel mine uncle’s son, and in the presence of the witnesses that subscribed the book of the purchase, before all the Jews that sat in the court of the prison.",
-   "And I charged Baruch before them, saying,",
-   "Thus saith the Lord of hosts, the God of Israel; Take these evidences, this evidence of the purchase, both which is sealed, and this evidence which is open; and put them in an earthen vessel, that they may continue many days.",
-   "For thus saith the Lord of hosts, the God of Israel; Houses and fields and vineyards shall be possessed again in this land."
+   "buy thee my field that is in Anathoth",
+   "the right of redemption",
+   "seventeen shekels of silver",
+   "the sealed deed and the open copy",
+   "put them in an earthen vessel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott"
+  ],
+  "range": "16-19",
+  "pericope_label": "Now when I had delivered the evidence of the purchase unto Baruch the son of Neriah, I prayed unto the Lord, saying, Ah Lord God! behold, thou hast made the heaven and the earth by thy great power and stretched out arm, and there is nothing too hard for thee: Thou shewest lovingkindness unto thousands, and recompensest the iniquity of the fathers into the bosom of their children after them: the Great, the Mighty God, the Lord of hosts, is his name, Great in counsel, and mighty in work: for thine eyes are open upon all the ways of the sons of men: to give every one according to his ways, and according to the fruit of his doings:",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, JFB and Ellicott read the prayer as the answer to the perplexity of buying land under siege."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin makes the prophet confess his perplexity and set God's power and right judgments before his own mind; Gill finds assurance in loving-kindness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the prayer as ease in perplexity and for a clearer revelation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke praises the prayer and God's omniscience."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What troubled Jeremiah in this prayer?",
+    "positions": [
+     {
+      "view": "how to reconcile the threat of destruction with the command to buy land",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "the improbability to the people of a return, for whom he prays",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "he sought a clearer revelation of the meaning",
+      "held_by": [
+       "Matthew Poole",
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Says the prophets were not seized with ecstasies like the heathen soothsayers but were disciples, and that Jeremiah was himself perplexed."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Gives an extended eulogy of the prayer."
+   }
+  ],
+  "themes": [
+   "Ah Lord God",
+   "there is nothing too hard for thee",
+   "lovingkindness unto thousands",
+   "great in counsel and mighty in work",
+   "eyes open upon all the ways of men"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke",
+   "C.I. Scofield"
+  ],
+  "range": "20-25",
+  "pericope_label": "Which hast set signs and wonders in the land of Egypt, even unto this day, and in Israel, and among other men; and hast made thee a name, as at this day; And hast brought forth thy people Israel out of the land of Egypt with signs, and with wonders, and with a strong hand, and with a stretched out arm, and with great terror; And hast given them this land, which thou didst swear to their fathers to give them, a land flowing with milk and honey; And they came in, and possessed it; but they obeyed not thy voice, neither walked in thy law; they have done nothing of all that thou commandedst them to do: therefore thou hast caused all this evil to come upon them: Behold the mounts, they are come unto the city to take it; and the city is given into the hand of the Chaldeans, that fight against it, because of the sword, and of the famine, and of the pestilence: and what thou hast spoken is come to pass; and, behold, thou seest it. And thou hast said unto me, O Lord God, Buy thee the field for money, and take witnesses; for the city is given into the hand of the Chaldeans.",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, Ellicott and JFB weigh the meaning of \"unto this day\" and the mounts."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin links the miracles to the covenant and the confession of just judgment; Gill reads the land as pure gift."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads wonders of justice and mercy and the particle \"though\"."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the wonders of justice and the engines of siege."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is meant by 'unto this day'?",
+    "positions": [
+     {
+      "view": "the signs remembered to this day, as Calvin explains",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "signs of power from the Exodus down to the present",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "neither continuing in Egypt nor merely remembered",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the mounts?",
+    "positions": [
+     {
+      "view": "banks or terraces for the siege engines",
+      "held_by": [
+       "Adam Clarke",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the engines or battering rams themselves",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole",
+       "C.I. Scofield"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Says the prophet put on a bridle in the long introduction lest he be petulant against God."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Conjectures that the plagues of Egypt were perpetuated in what Jeremiah had heard of the land."
+   }
+  ],
+  "themes": [
+   "signs and wonders in the land of Egypt",
+   "a land flowing with milk and honey",
+   "they obeyed not thy voice",
+   "the mounts are come unto the city",
+   "buy thee the field for money"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -254,60 +449,211 @@
    }
   }
  },
- "16": {
+ "26": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
+   "Matthew Poole",
    "John Calvin",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
-  "range": "16-19",
-  "pericope_label": "Now when I had delivered the evidence of the purchase unto Baruch the son of Neriah, I prayed unto the Lord, saying, Ah Lord God! behold, thou hast made the heaven and the earth by thy great power and stretched out arm, and there is nothing too hard for thee: Thou shewest lovingkindness unto thousands, and recompensest the iniquity of the fathers into the bosom of their children after them: the Great, the Mighty God, the Lord of hosts, is his name, Great in counsel, and mighty in work: for thine eyes are open upon all the ways of the sons of men: to give every one according to his ways, and according to the fruit of his doings:",
+  "range": "26-30",
+  "pericope_label": "Then came the word of the Lord unto Jeremiah, saying, Behold, I am the Lord, the God of all flesh: is there any thing too hard for me? Therefore thus saith the Lord; Behold, I will give this city into the hand of the Chaldeans, and into the hand of Nebuchadrezzar king of Babylon, and he shall take it: And the Chaldeans, that fight against this city, shall come and set fire on this city, and burn it with the houses, upon whose roofs they have offered incense unto Baal, and poured out drink offerings unto other gods, to provoke me to anger. For the children of Israel and the children of Judah have only done evil before me from their youth: for the children of Israel have only provoked me to anger with the work of their hands, saith the Lord.",
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch sum the opening clauses as greatness shown twice, in the wisdom that watches what men do and the power that executes what is decreed, so that each is repaid by his own deeds; Ellicott places the prayer beside the great confessions of the scribe, the sick king and the exile as the Old Testament's chief specimen of a devout Israelite opening his heart, makes omnipotence the standing ground of prayer and an axiom since patriarchal times, hears in the mercy clause an echo of the commandments and of the proclamation of the divine glory, and finds in the last verse the note of individual recompense."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes that the deeds were handed over before the prayer, teaching that religious duty should be entered free of worldly concern, and reads the thousands as generations rather than persons, adding that omnipotence alone proves nothing about grace, so that the experienced kindness is what grounds hope; Calvin takes the confession of perplexity as evidence that prophetic knowledge was partial by design, explains the long preface as a bridle against petulance, and distinguishes counsel from execution, the wisdom being invisible except in works while the open eyes mean a providence nothing escapes."
+    "summary": "Calvin reads God's power in \"nothing too hard\", promise confined to the faithful, and the city thought impregnable; Gill reads the consistency of judgment and promise."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read God's sovereignty and the two words both true."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "K&D, JFB and Ellicott read the retort and the ranges of \"children of Israel\"."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke can hardly get past his admiration, cataloguing weight of matter, sublimity, veneration, unction, pleading and faith, and calling the prayer historical without flatness and condensed without obscurity; he compresses the closing clauses to omniscience and omnipresence."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the occasion: the two disclosed purposes, to pull the nation down and later build it up, puzzled the man who had faithfully delivered both, and what troubled him was his people's case rather than his own bad bargain, so that he hoped mercy stored up hereafter meant less severity now."
+    "summary": "Clarke reads incense to Baal on the flat roofs."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does 'nothing too hard for me' mean?",
+    "positions": [
+     {
+      "view": "God's power surmounting every obstacle",
+      "held_by": [
+       "John Calvin",
+       "Matthew Poole",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "God's knowledge, that nothing is hid",
+      "held_by": [
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To whom does the promise of mercy belong?",
+    "positions": [
+     {
+      "view": "the elect and faithful alone",
+      "held_by": [
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "the exiles and the generations to come",
+      "held_by": [
+       "Matthew Henry",
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
    {
     "voice": "John Calvin",
-    "claim": "Denies that the prophets were seized with ecstasies like heathen soothsayers who claimed to be carried beyond their senses; they were disciples passing on what was committed to them, and their knowledge was compatible with ignorance of much."
-   },
-   {
-    "voice": "Matthew Henry",
-    "claim": "Reads the handing over of the deeds before prayer as a hint that minds should be cleared of business before worship."
+    "note": "Says the answer first fills the despisers of the law with dread and then confines mercy to the elect and faithful."
    }
   ],
   "themes": [
-   "Now when I had delivered the evidence of the purchase unto Baruch the son of Neriah, I prayed unto the Lord, saying,",
-   "Ah Lord God! behold, thou hast made the heaven and the earth by thy great power and stretched out arm, and there is nothing too hard for thee:",
-   "Thou shewest lovingkindness unto thousands, and recompensest the iniquity of the fathers into the bosom of their children after them: the Great, the Mighty God, the Lord of hosts, is his name,",
-   "Great in counsel, and mighty in work: for thine eyes are open upon all the ways of the sons of men: to give every one according to his ways, and according to the fruit of his doings:"
+   "I am the Lord, the God of all flesh",
+   "is there anything too hard for me",
+   "the Chaldeans shall set fire on this city",
+   "incense on the roofs to Baal",
+   "the children of Israel and Judah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Adam Clarke"
+  ],
+  "range": "31-35",
+  "pericope_label": "For this city hath been to me as a provocation of mine anger and of my fury from the day that they built it even unto this day; that I should remove it from before my face, Because of all the evil of the children of Israel and of the children of Judah, which they have done to provoke me to anger, they, their kings, their princes, their priests, and their prophets, and the men of Judah, and the inhabitants of Jerusalem. And they have turned unto me the back, and not the face: though I taught them, rising up early and teaching them, yet they have not hearkened to receive instruction. But they set their abominations in the house, which is called by my name, to defile it. And they built the high places of Baal, which are in the valley of the son of Hinnom, to cause their sons and their daughters to pass through the fire unto Molech; which I commanded them not, neither came it into my mind, that they should do this abomination, to cause Judah to sin.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the severity as just and the contempt as premeditated; Gill traces the city's history of provocation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott read the grammar and the recurring images."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Solomon's toleration and the corruption of every order."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads morning preaching."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How is 'a provocation of mine anger' to be read?",
+    "positions": [
+     {
+      "view": "this city was to me an object for my anger, that I should remove it",
+      "held_by": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "it was in God's purpose long ago, now carried out",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When did the city begin to provoke him?",
+    "positions": [
+     {
+      "view": "from the day it was built",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "already under David and Solomon, when it fell short of holiness",
+      "held_by": [
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Says that even in Judah, except in David's time, the worship of God could hardly be kept pure through one king's reign."
+   },
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Draw the lesson that though ministers apostatize, the faithful must remain faithful."
+   }
+  ],
+  "themes": [
+   "a provocation of mine anger",
+   "kings, princes, priests and prophets",
+   "they have turned unto me the back",
+   "abominations set in the house",
+   "the high places of Baal in the valley of Hinnom"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -330,285 +676,91 @@
    }
   }
  },
- "20": {
+ "36": {
   "voices": [
    "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
    "Keil and Delitzsch",
    "Charles Ellicott",
-   "John Calvin",
    "John Wesley",
-   "Adam Clarke"
+   "C.I. Scofield"
   ],
-  "range": "20-25",
-  "pericope_label": "Which hast set signs and wonders in the land of Egypt, even unto this day, and in Israel, and among other men; and hast made thee a name, as at this day; And hast brought forth thy people Israel out of the land of Egypt with signs, and with wonders, and with a strong hand, and with a stretched out arm, and with great terror; And hast given them this land, which thou didst swear to their fathers to give them, a land flowing with milk and honey; And they came in, and possessed it; but they obeyed not thy voice, neither walked in thy law; they have done nothing of all that thou commandedst them to do: therefore thou hast caused all this evil to come upon them: Behold the mounts, they are come unto the city to take it; and the city is given into the hand of the Chaldeans, that fight against it, because of the sword, and of the famine, and of the pestilence: and what thou hast spoken is come to pass; and, behold, thou seest it. And thou hast said unto me, O Lord God, Buy thee the field for money, and take witnesses; for the city is given into the hand of the Chaldeans.",
+  "range": "36-40",
+  "pericope_label": "And now therefore thus saith the Lord, the God of Israel, concerning this city, whereof ye say, It shall be delivered into the hand of the king of Babylon by the sword, and by the famine, and by the pestilence; Behold, I will gather them out of all countries, whither I have driven them in mine anger, and in my fury, and in great wrath; and I will bring them again unto this place, and I will cause them to dwell safely: And they shall be my people, and I will be their God: And I will give them one heart, and one way, that they may fear me for ever, for the good of them, and of their children after them: And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me.",
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch reject both the continuing-wonders and the continuing-memory readings of the phrase until this day, along with Jerome's attempt to attach it to what follows, and hold that grammatically the words belong to the verb in a pregnant construction paralleled earlier in the book; Ellicott allows that reports of frogs and lice might have looked like a partial continuance but settles for effect and reputation, strikes out the word other for which the Hebrew has nothing, and prefers mounds to mounts, identifying them with the banks and wooden towers of ancient siegecraft."
-   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill treats the plagues as public facts open to the senses whose tradition survived in Egypt, refuses surviving physical traces, notes the oath kept and the land given as pure gift from one with the right to dispose of it, and offers ramparts or batteries for the siege works; Calvin finds in the miracles a father's care confirming the covenant rather than bare power, argues that without an unmistakable display the escape might have been credited to men, says the land's fruitfulness doubles the debt, refuses Jerome's plea that the fathers had merit, and explains the long preface as a bridle before the difficulty is finally stated."
+    "summary": "Calvin and Gill read the covenant as the covenant of grace for the elect, Calvin setting it against the law."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott and JFB identify it with the new covenant of Jeremiah 31 and look past the return from Babylon."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sees huge terraces raised so that missiles could be thrown into the city and infers a noble defence from the siege running most of another year; Wesley takes the phrase of wonders still remembered, and the siege works for engines of war rather than earthworks."
+    "summary": "Wesley and Clarke read a union of heart and way among those who receive Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the promise of those who received Christ, unless of a national conversion yet to come."
    }
   ],
   "debates": [
    {
-    "question": "In what sense did the signs done in Egypt continue until that day?",
+    "question": "To whom does the everlasting covenant of verse 40 belong?",
     "positions": [
      {
-      "position": "In memory: God did not work miracles in every age, but these deserved perpetual remembrance.",
+      "view": "the elect and those who receive Christ, in the covenant of grace",
       "held_by": [
        "John Calvin",
-       "John Wesley"
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "In effect and reputation; the name outlived the signs themselves.",
+      "view": "Israel in a restoration still to come, more universal than the return from Babylon",
       "held_by": [
-       "Charles Ellicott"
+       "Jamieson, Fausset and Brown",
+       "John Gill"
       ]
      },
      {
-      "position": "Neither; grammatically the phrase belongs to the verb, in a pregnant construction.",
+      "view": "a covenant identical with the new covenant of Jeremiah 31:31",
       "held_by": [
+       "Charles Ellicott",
        "Keil and Delitzsch"
       ]
      }
     ]
    },
    {
-    "question": "What are the siege works before the walls?",
+    "question": "Is the gathering of verse 37 fulfilled in the return from Babylon?",
     "positions": [
      {
-      "position": "Ramparts or batteries thrown up to annoy the city, though some read engines for casting stones and others rams.",
+      "view": "yes, in the seventy years, with a fuller accomplishment later",
       "held_by": [
        "John Gill"
       ]
      },
      {
-      "position": "Huge terraces raised so that darts and stones could be thrown in.",
+      "view": "a return from all countries, more universal than from Babylon",
       "held_by": [
-       "Adam Clarke"
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Mounds rather than mounts: the banks and wooden towers that were the chief instrument of ancient siegecraft.",
+      "view": "a return of the exiles from captivity",
       "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "The engines of war themselves, used to batter walls or shoot great stones.",
-      "held_by": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "claim": "Rejects as fabulous the report that the tracks of the royal chariot wheels could still be seen in the sea bed, whatever historian repeats it."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Notes that the hope came when the darkness was thickest, and that the command was so strange the prayer ends by leaving the matter where it belongs."
-   }
-  ],
-  "themes": [
-   "Which hast set signs and wonders in the land of Egypt, even unto this day, and in Israel, and among other men; and hast made thee a name, as at this day;",
-   "And hast brought forth thy people Israel out of the land of Egypt with signs, and with wonders, and with a strong hand, and with a stretched out arm, and with great terror;",
-   "And hast given them this land, which thou didst swear to their fathers to give them, a land flowing with milk and honey;",
-   "And they came in, and possessed it; but they obeyed not thy voice, neither walked in thy law; they have done nothing of all that thou commandedst them to do: therefore thou hast caused all this evil to come upon them:",
-   "Behold the mounts, they are come unto the city to take it; and the city is given into the hand of the Chaldeans, that fight against it, because of the sword, and of the famine, and of the pestilence: and what thou hast spoken is come to pass; and, behold, thou seest it.",
-   "And thou hast said unto me, O Lord God, Buy thee the field for money, and take witnesses; for the city is given into the hand of the Chaldeans."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.13
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Charles Ellicott",
-   "John Calvin",
-   "Adam Clarke"
-  ],
-  "range": "26-30",
-  "pericope_label": "Then came the word of the Lord unto Jeremiah, saying, Behold, I am the Lord, the God of all flesh: is there any thing too hard for me? Therefore thus saith the Lord; Behold, I will give this city into the hand of the Chaldeans, and into the hand of Nebuchadrezzar king of Babylon, and he shall take it: And the Chaldeans, that fight against this city, shall come and set fire on this city, and burn it with the houses, upon whose roofs they have offered incense unto Baal, and poured out drink offerings unto other gods, to provoke me to anger. For the children of Israel and the children of Judah have only done evil before me from their youth: for the children of Israel have only provoked me to anger with the work of their hands, saith the Lord.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott takes the answer's echo of the prayer as the prophet's vindication, since the phrase he used was more to him than a formula, lets the judgment fall on the very roofs turned from true worship so that the smoke of false offering ends as the smoke of burning beams, and finds the closing name used with two different ranges, first of the northern kingdom against Judah and then of the undivided nation."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill hears in the title of all flesh both weakness and corruption, prefers to say the besiegers will enter rather than come since they were already at the walls, and notes that survivors of the ten tribes were by then mixed among Judah and Benjamin; Calvin prefers to read the verb of power rather than of nothing escaping notice, insists the reply has two parts aimed at two audiences, vengeance to terrify hypocrites already claiming restoration and mitigation reserved for the elect, and explains the insistent repetition of the word city as an assault on the belief that sanctuary and royal seat made the place impregnable."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke supposes the deity honoured on the roofs was the sun, which is why flat parapeted roofs were chosen for incense at his rising, and calls the nation transgressors from their earliest history, idolaters beyond others who worshipped what their own hands had made."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the reply as a lesson in singing of mercy and judgment at once, warns that assurances of future mercy are no security against present trouble, takes the promised fields as a figure of spiritual blessings worth incomparably more, adds that a God of all flesh could raise a people to his name out of any nation, and presses the effrontery of worship offered in the open purely to dare a jealousy the offenders knew was there."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the name children of Israel cover in the closing charge?",
-    "positions": [
-     {
-      "position": "Two different ranges in the two clauses: first the northern kingdom set against Judah, then the whole undivided nation.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "A rule holds: joined with Judah the name means the ten tribes, standing alone it takes in every child of the patriarch.",
-      "held_by": [
+       "Matthew Poole",
        "John Calvin"
-      ]
-     },
-     {
-      "position": "The ten tribes.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "They are named to justify God's dealings, and because survivors of theirs were mixed among Judah and Benjamin.",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Turns the judgment into an irony of smoke: the incense of false worship on the roofs ends as the smoke of the roofs burning."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Reads the reply as two answers to two audiences, the threat aimed at hypocrites who claimed restoration without repentance and the mitigation reserved for the elect alone."
-   }
-  ],
-  "themes": [
-   "Then came the word of the Lord unto Jeremiah, saying,",
-   "Behold, I am the Lord, the God of all flesh: is there any thing too hard for me?",
-   "Therefore thus saith the Lord; Behold, I will give this city into the hand of the Chaldeans, and into the hand of Nebuchadrezzar king of Babylon, and he shall take it:",
-   "And the Chaldeans, that fight against this city, shall come and set fire on this city, and burn it with the houses, upon whose roofs they have offered incense unto Baal, and poured out drink offerings unto other gods, to provoke me to anger.",
-   "For the children of Israel and the children of Judah have only done evil before me from their youth: for the children of Israel have only provoked me to anger with the work of their hands, saith the Lord."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.09
-   }
-  }
- },
- "31": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "John Calvin",
-   "Adam Clarke"
-  ],
-  "range": "31-35",
-  "pericope_label": "For this city hath been to me as a provocation of mine anger and of my fury from the day that they built it even unto this day; that I should remove it from before my face, Because of all the evil of the children of Israel and of the children of Judah, which they have done to provoke me to anger, they, their kings, their princes, their priests, and their prophets, and the men of Judah, and the inhabitants of Jerusalem. And they have turned unto me the back, and not the face: though I taught them, rising up early and teaching them, yet they have not hearkened to receive instruction. But they set their abominations in the house, which is called by my name, to defile it. And they built the high places of Baal, which are in the valley of the son of Hinnom, to cause their sons and their daughters to pass through the fire unto Molech; which I commanded them not, neither came it into my mind, that they should do this abomination, to cause Judah to sin.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott dates the offence from the united monarchy, holds that even then the city fell short of the holiness its royal founder sought for it, denies that any Hebrew word stands behind the rendering provocation, and excuses the prophet's speaking as though Israel built a place taken from older inhabitants, since the enlargement after the capture made the description nearly literal; he also notes that both the turned back and the rising early are favourite images of the book."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill puts the sentence as long-deferred purpose, the destruction resolved on and postponed while the provocation continued, pictures the pupil who should have faced his master and the subject his prince, and takes the two names of the valley shrine for one power whose titles mean master and king; Calvin uses the dating clause to forestall the complaint that burning a capital was excessive, rejects the version that has the city reduced to its God, reads the whole indictment as a diagnosis of a body with no sound member left, makes the turned back a deliberate slight rather than ignorance, and holds that the pollution of the sanctuary is what ends hope."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke draws a quiet inference from the repeated phrase about rising early and teaching, supposing that morning preaching must have been common in that country."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does dating the offence from the building of the city mean?",
-    "positions": [
-     {
-      "position": "It reaches back to the united monarchy, when the city already fell short of the holiness sought for it.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "It means the place was as if devoted to provoking, ceaselessly inflaming vengeance against itself, so that the severity kept within due measure.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "The destruction had long been resolved on and merely deferred while the inhabitants went on provoking.",
-      "held_by": [
-       "John Gill"
       ]
      }
     ]
@@ -617,24 +769,24 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "claim": "Infers from the repeated phrase about rising up early to teach that morning preaching prevailed in that country."
+    "note": "Reads one object of worship and one way of salvation in the one heart and one way."
    },
    {
-    "voice": "John Calvin",
-    "claim": "Argues that the covenant with the shrine in the valley shows the first idol name covers idols of every sort, the people meaning to leave supreme sovereignty in place while inventing patrons of their own."
+    "voice": "C.I. Scofield",
+    "note": "His only note here refers the reader to Psalms 19:9 on the fear."
    }
   ],
   "themes": [
-   "For this city hath been to me as a provocation of mine anger and of my fury from the day that they built it even unto this day; that I should remove it from before my face,",
-   "Because of all the evil of the children of Israel and of the children of Judah, which they have done to provoke me to anger, they, their kings, their princes, their priests, and their prophets, and the men of Judah, and the inhabitants of Jerusalem.",
-   "And they have turned unto me the back, and not the face: though I taught them, rising up early and teaching them, yet they have not hearkened to receive instruction.",
-   "But they set their abominations in the house, which is called by my name, to defile it.",
-   "And they built the high places of Baal, which are in the valley of the son of Hinnom, to cause their sons and their daughters to pass through the fire unto Molech; which I commanded them not, neither came it into my mind, that they should do this abomination, to cause Judah to sin."
+   "I will gather them out of all countries",
+   "they shall be my people",
+   "one heart and one way",
+   "an everlasting covenant",
+   "I will put my fear in their hearts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -653,157 +805,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
-   }
-  }
- },
- "36": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "range": "36-40",
-  "pericope_label": "And now therefore thus saith the Lord, the God of Israel, concerning this city, whereof ye say, It shall be delivered into the hand of the king of Babylon by the sword, and by the famine, and by the pestilence; Behold, I will gather them out of all countries, whither I have driven them in mine anger, and in my fury, and in great wrath; and I will bring them again unto this place, and I will cause them to dwell safely: And they shall be my people, and I will be their God: And I will give them one heart, and one way, that they may fear me for ever, for the good of them, and of their children after them: And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott sets the promise of one heart against the discords the prophet could see, some serving the Lord and some the idols of the valley, some urging surrender and some intriguing abroad, and finds promised a unity of faith showing itself in unity of action; he identifies the everlasting covenant with the new covenant of the preceding chapter and the promised fear with the fear that begins wisdom, the lack of which had been the national curse."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the gathering on two horizons, the end of the seventy years and a fuller accomplishment later, calls the covenant formula a compact summary of the covenant of grace, expands one heart into a portrait of what converted souls share whatever their nation, and pushes the everlasting covenant back before time as an eternal transaction concerning the elect; Calvin marks the hinge at which a case fully proved turns to promise, denies the finality the besieged read into their own words, explains why a piecemeal scattering made the promise look incredible, and makes the covenant formula the first blessing rather than one among many, temporal benefits being steps to the fountain rather than the fountain."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke notes that the promise of gathering recurs often in the book, and adds to one heart and one way the adjectives clean and safe, with one object of worship and one salvation, calling the blessing a profitable inheritance running on to the children; Wesley reduces the promise to concord in judgment and worship by the given rule, and applies the everlasting covenant to those who received Christ, unless a national conversion still unaccomplished is meant."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Whom does the promise of gathering and covenant reach?",
-    "positions": [
-     {
-      "position": "The return at the end of the seventy years and a fuller accomplishment later, when the nation is converted and brought back from a wider dispersion.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The remnant that survived as the Church, the exile being temporary for them.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Those who received Christ, unless a national conversion still unaccomplished is meant.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "A unity of faith not yet realised, reappearing transfigured in the prayer that all may be one, and still waiting.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Admits plainly that the hope of unity has never yet been realised, and that the prayers which took it up are still waiting."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Holds that the failure of the covenant of the law was accidental to it, since the law would have held had anyone kept it."
-   }
-  ],
-  "themes": [
-   "And now therefore thus saith the Lord, the God of Israel, concerning this city, whereof ye say, It shall be delivered into the hand of the king of Babylon by the sword, and by the famine, and by the pestilence;",
-   "Behold, I will gather them out of all countries, whither I have driven them in mine anger, and in my fury, and in great wrath; and I will bring them again unto this place, and I will cause them to dwell safely:",
-   "And they shall be my people, and I will be their God:",
-   "And I will give them one heart, and one way, that they may fear me for ever, for the good of them, and of their children after them:",
-   "And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.06
    }
   }
  },
  "41": {
   "voices": [
-   "John Gill",
+   "John Calvin",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
    "Charles Ellicott",
-   "John Calvin"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "41-44",
   "pericope_label": "Yea, I will rejoice over them to do them good, and I will plant them in this land assuredly with my whole heart and with my whole soul. For thus saith the Lord; Like as I have brought all this great evil upon this people, so will I bring upon them all the good that I have promised them. And fields shall be bought in this land, whereof ye say, It is desolate without man or beast; it is given into the hand of the Chaldeans. Men shall buy fields for money, and subscribe evidences, and seal them, and take witnesses in the land of Benjamin, and in the places about Jerusalem, and in the cities of Judah, and in the cities of the mountains, and in the cities of the valley, and in the cities of the south: for I will cause their captivity to return, saith the Lord.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott takes the adverb rendered assuredly in its plain sense of in truth and prefers to hear in it an attestation of the one who promises rather than a guarantee about the tenure, close in form and force to the verily of the Gospels."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill fills in the delight as a love of complacency resting on the people as they stand in Christ, expressed in acts rather than words, treats the purchase as pledge and earnest of both the literal repopulating and the spiritual promises behind it, records the reading that makes the singular field the field of the Church, and sees money plentiful enough to be put into ground long untilled; Calvin takes the pleasure in doing good as borrowed speech, draws the contrast that there had been delight in the punishing too since a right judgment satisfies its author, argues that the centuries down to the exile were no plantation because the stock never struck root, restricts the promise to the elect remnant, explains that signs are conceded to our weakness, and notes that the despairing sentence about a land emptied of man and beast was never the language of the leading men."
+    "summary": "Calvin confines the promise to the elect remnant; Gill reads God's love of delight for his covenant people."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the word \"assuredly\" and see the return as a foretaste."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke marvels at the condescension of a God waiting to give with his whole heart, denies that anything resembling the promised good arrived after the return from Babylon so that a rest still remains for that people under the Christian dispensation, and reads the closing purchases as the symbolic act made good, restoring each family to its own inheritance."
+    "summary": "Clarke says the good promised has never yet been received, so a rest remains."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads God's constant delight and the purchase as the assurance given to Jeremiah."
    }
   ],
   "debates": [
    {
-    "question": "Has the promised good been given?",
+    "question": "To whom does the promise of verse 42 belong?",
     "positions": [
      {
-      "position": "Yes, in the surviving remnant, to whom the promise properly belongs rather than to all twelve tribes.",
+      "view": "especially the elect remnant, as Paul interprets it",
       "held_by": [
        "John Calvin"
       ]
      },
      {
-      "position": "No; nothing resembling it followed the return from Babylon, so a rest still remains for that people under the Christian dispensation.",
+      "view": "Israel at last, through Christ; the return from Babylon only a foretaste",
       "held_by": [
+       "Jamieson, Fausset and Brown",
        "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'assuredly' mean in verse 41?",
+    "positions": [
+     {
+      "view": "in truth, an attestation of the faithfulness of the promiser",
+      "held_by": [
+       "Charles Ellicott"
       ]
      },
      {
-      "position": "Yes temporally after the return, and that fulfilment is the earnest of the spiritual promises in Gospel times.",
+      "view": "in stability, permanently",
       "held_by": [
-       "John Gill"
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -811,24 +881,21 @@
   ],
   "outliers": [
    {
-    "voice": "John Calvin",
-    "claim": "Argues that the first possession of the land was not strictly a plantation at all, since the stock was torn up by the roots, so that what is promised here is new and perpetual."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Links the word rendered assuredly to the verily of the Gospels, hearing an oath about the promiser rather than a claim about the tenure."
+    "voice": "John Gill",
+    "note": "Notes that some understand the buying of fields spiritually, of churches planted throughout the world."
    }
   ],
   "themes": [
-   "Yea, I will rejoice over them to do them good, and I will plant them in this land assuredly with my whole heart and with my whole soul.",
-   "For thus saith the Lord; Like as I have brought all this great evil upon this people, so will I bring upon them all the good that I have promised them.",
-   "And fields shall be bought in this land, whereof ye say, It is desolate without man or beast; it is given into the hand of the Chaldeans.",
-   "Men shall buy fields for money, and subscribe evidences, and seal them, and take witnesses in the land of Benjamin, and in the places about Jerusalem, and in the cities of Judah, and in the cities of the mountains, and in the cities of the valley, and in the cities of the south: for I will cause their captivity to return, saith the Lord."
+   "I will rejoice over them to do them good",
+   "plant them in this land assuredly",
+   "like as I have brought all this evil",
+   "fields shall be bought",
+   "I will cause their captivity to return"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -847,7 +914,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.11
    }
   }
  }

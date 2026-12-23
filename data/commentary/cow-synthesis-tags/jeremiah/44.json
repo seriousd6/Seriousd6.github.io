@@ -1,13 +1,14 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Calvin",
+   "John Gill"
   ],
   "range": "1-3",
   "pericope_label": "The word that came to Jeremiah concerning all the Jews which dwell in the land of Egypt: ye have seen all the evil that I have brought upon Jerusalem",
@@ -15,58 +16,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads the reproof as a charge of insensibility after judgment and the going to burn incense as wandering from the law; Gill says God never punishes without a cause."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch place the cities, the gathering in Pathros and the time of the last prophecy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "minority",
+    "summary": "Poole stresses the patience of God in sending Jeremiah once more and the remnant as a brand plucked from the fire."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke and Wesley identify Migdol, Noph and Pathros; Clarke reports a date seventeen or eighteen years after the fall."
    }
   ],
   "debates": [
-   "Where Pathros lay",
-   "How long after the arrival in Egypt the discourse was delivered",
-   "Whether Migdol is the fortress of the older books or a later settlement"
+   {
+    "question": "Why does Jeremiah begin with what they had seen?",
+    "sides": [
+     {
+      "position": "To appeal to their own experience that idolatry caused the ruin",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Their unbelief alone hid the cause from a remnant plucked from the fire",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reports that Lepsius distinguishes the Migdol of this verse from the older fortress and identifies it with the camp which Herodotus says Psammetichus founded for his mercenaries",
-   "Clarke reports Dahler as placing the discourse in the seventeenth or eighteenth year after the taking of Jerusalem, where Ellicott says there is no certain note of the interval",
-   "Calvin observes that the word was directly given to Jeremiah alone, God not favouring the Jews with the honour of speaking to them but sending the Prophet as his messenger"
+   {
+    "voice": "John Calvin",
+    "note": "Reads \"to go\" as the diligence of false worship and turns the charge of idolatry on the Catholics of his own day."
+   }
   ],
   "themes": [
-   "A people scattered over the principal parts of a foreign country",
-   "A festival used as the occasion for a warning",
-   "Fools who are beaten and do not become wise",
-   "Upstart deities whose origin was not worth noticing"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Migdol, Tahpanhes, Noph and Pathros",
+   "ye have seen all the evil",
+   "Jerusalem a desolation",
+   "to go and burn incense",
+   "strange gods whom they knew not"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -84,17 +89,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "4-8",
   "pericope_label": "Howbeit I sent unto you all my servants the prophets, rising early and sending them: but they hearkened not, nor inclined their ear",
@@ -102,49 +109,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin reads the many prophets as leaving them without excuse, the refusal as designed deafness and the fear of men as the root of their idolatry; Gill gives the answer on the works of their hands."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB note the language of idolatry, the Egyptian worship adopted and the argument that the sin was against their own souls."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole counts the sin against light an aggravation and asks how the queen of heaven can be the work of men's hands."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke reads the entreaty as a father's tender plea and gives four causes of their refusal."
    }
   ],
   "debates": [
-   "What kind of language the rising early describes",
-   "Whether the word abominable is a general or a specialised term",
-   "What the great evil against their souls is"
+   {
+    "question": "How is \"the works of your hands\" said of the queen of heaven?",
+    "sides": [
+     {
+      "position": "The homage was paid before images made by hands",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The sacrifices and drink offerings were the work of their hands",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did they refuse the prophets?",
+    "sides": [
+     {
+      "position": "Designed refusal, closing their ears like rebels",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "They loved what God hated, and disregarded a father's entreaty",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke calls the entreaty one of the finest figures of poetry when judiciously managed, the ascribing of human passions to God, and lists grief, mourning, compassion, repentance and anger among its instances",
-   "Calvin observes that the law needs only two or three witnesses to condemn, whereas a whole succession of prophets had been sent, so that the people were convicted by a great number",
-   "Calvin insists that God receives no loss from their wickedness, since nothing is taken from his greatness when men rob him of worship, and they become only the authors of their own destruction"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes \"O, do not this abominable thing\" as a figure in which God is spoken of with human feeling, a Father's entreaty."
+   }
   ],
   "themes": [
-   "A commandment softened into an entreaty",
-   "Prophets sent one after another as witnesses",
-   "Ears deliberately closed rather than merely inattentive",
-   "Wrath poured out like something molten"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "rising early and sending the prophets",
+   "O, do not this abominable thing",
+   "fury poured forth",
+   "against your own souls",
+   "works of your hands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -162,18 +198,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "9-14",
   "pericope_label": "Have ye forgotten the wickedness of your fathers, and the wickedness of their wives? they are not humbled even unto this day",
@@ -181,50 +219,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads \"evils\" as sins and punishments both, the lack of humbling as incurable, and the argument from Jerusalem to Egypt; Gill reads the fathers as the near generation and the remnant as those who went willingly."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB note the queens as patrons of idolatry, the desire to return and the remnant who escape."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says reformation is the first-fruit of true humiliation and reads the shifts between you and they."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke says the women led in worship of the queen of heaven, the moon; Wesley limits the escape to those forced to go."
    }
   ],
   "debates": [
-   "Whether the wickedness mentioned means their sins or their punishments",
-   "Who the few that escape are",
-   "Whether the limiting clause at the end of the passage is original"
+   {
+    "question": "Who escapes the judgment: \"none shall return but such as shall escape\"?",
+    "sides": [
+     {
+      "position": "Those taken to Egypt against their will, such as Jeremiah and Baruch, and those who left Egypt before the Chaldeans came",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Perhaps the exiles in Babylon, to whom the emigrants thought return closed",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A small remnant, as in earlier judgments",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reports that some critics have looked on the clause about those who escape as an interpolation, inserted to bring the verse into agreement with a later one",
-   "Calvin offers two ways of reconciling the verse with itself, either that the few preserved are those carried into Egypt against their will, or that the end of the verse looks to the exiles in Babylon",
-   "Clarke and Ellicott both make the women the chief agents of the idolatry, the queens burning incense to the queen of heaven and their example followed by the wives of the nobles"
+   {
+    "voice": "Matthew Poole",
+    "note": "Reads the change from \"you\" to \"they\" as meaning both Jeremiah's hearers and their fathers, and true humiliation as shown first in reformation."
+   }
   ],
   "themes": [
-   "Wives named among the wicked alongside kings",
-   "A people broken and still not humbled",
-   "A nation used as the form of an oath",
-   "Exiles still lifting up their souls to return"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wickedness of their wives",
+   "not humbled",
+   "set my face against you",
+   "none shall escape",
+   "a desire to return"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -242,19 +299,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "15": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Gill"
   ],
   "range": "15-17",
   "pericope_label": "Then all the men which knew that their wives had burned incense unto other gods answered Jeremiah: we will not hearken unto thee",
@@ -262,54 +321,97 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin calls this the fountain of all superstitions, will-worship against the word, and lists the Hebrew derivations of \"queen of heaven\"; Gill gives the moon, the Targum and Kimchi."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole gives their three arguments and Henry seven pleas, answering that God's law, not men's practice, must rule."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the vows, the festival and the post hoc reasoning about Josiah; JFB gives Astarte and Proverbs 1:32."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke says the women made common cause with their husbands and that the queen of heaven was the moon."
    }
   ],
   "debates": [
-   "Whether the husbands knew of the idolatry of their wives",
-   "Whether the refusal denies that the message came from God or defies it",
-   "Where superstition begins"
+   {
+    "question": "Who was the queen of heaven?",
+    "sides": [
+     {
+      "position": "The moon, as the queen of heaven as the sun is king",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Ashtaroth or Astarte",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "The sun, the feminine word in Hebrew",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The whole host or framework of heaven",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did prosperity under the idols prove the worship right?",
+    "sides": [
+     {
+      "position": "No: it misread providence; God had often chastised them, and the law of God must rule",
+      "holders": [
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "They reasoned post hoc from adversity after Josiah's reform",
+      "holders": [
+       "K&D"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley holds that the women did it with some privacy, so that all their husbands did not know of it, where Gill and Henry say the husbands knew and winked at it",
-   "Calvin makes the wilfulness of men the fountain of all superstitions, so that religion remains pure only by adopting nothing but what God prescribes",
-   "Ellicott sets the arrangement beside the practice of imperial Rome, where the women kept a worship in which their husbands acquiesced without joining"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the queen of heaven as the whole host of the heavens, a framework worshipped for its glory."
+   }
   ],
   "themes": [
-   "Men indifferent enough to let their wives worship anything",
-   "Guilt that makes reproof intolerable",
-   "A prophet proved by the calamities he foretold",
-   "Men making themselves legislators in the worship of God"
+   "the queen of heaven",
+   "we will not hearken unto thee",
+   "whatsoever goeth out of our own mouth",
+   "custom, kings and plenty",
+   "women and husbands in one answer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -327,18 +429,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "18": {
   "voices": [
+   "Matthew Poole",
    "John Calvin",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "18-20",
   "pericope_label": "But since we left off to burn incense to the queen of heaven, we have wanted all things: did we make her cakes without our men?",
@@ -346,56 +450,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says they covered over God's judgments, reads \"without our men\" of the whole multitude of the old days and turns their appeal to the fathers against them; Gill gives the Targum, Abarbinel, Kimchi and Jarchi."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "several",
+    "summary": "Poole says they were bad interpreters of providence, reading their losses as punishment for leaving off the worship that caused them."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB set out the rites, the crescent cakes and the Roman parallel; Keil and Delitzsch read the post hoc reasoning after Josiah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke reads the worship as imitating that of the true God and the women as speaking for their husbands' consent."
    }
   ],
   "debates": [
-   "Whether the speakers in the nineteenth verse are the women or the men",
-   "When, if ever, the people left off the worship",
-   "Why the calamities followed"
+   {
+    "question": "Did their troubles come from leaving the queen of heaven?",
+    "sides": [
+     {
+      "position": "No: the true cause was the idolatry; they misread providence",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Calamities are marks of God's favour to his people at the latter end",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is speaking in \"without our men\"?",
+    "sides": [
+     {
+      "position": "The women, vindicating themselves by their husbands' consent",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The whole multitude of the old days against Jeremiah alone",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that the women are the speakers in the nineteenth verse, since the masculine gender is used and the context shows men are meant, and takes the clause as an appeal to the consent of a whole people",
-   "Gill reports Kimchi as holding that they never ceased from the worship at all, but said whenever evil came that it was because they had ceased or slackened",
-   "Ellicott compares the argument with the one the Romans used when calamities fell on the Empire, that they suffered because they had left off the old worship"
+   {
+    "voice": "John Calvin",
+    "note": "Reads \"without our men\" of the whole multitude of the old days, not of the women speaking."
+   }
   ],
   "themes": [
-   "Prosperity remembered and its cause mistaken",
-   "Cakes shaped like a crescent",
-   "Sins that left the sinner rather than the sinner his sins",
-   "A boast admitted and then turned round"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "left off to burn incense",
+   "plenty and no evil",
+   "cakes to the queen of heaven",
+   "without our husbands",
+   "Jeremiah's reply"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -413,16 +543,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
    "Keil and Delitzsch"
   ],
   "range": "21-25",
@@ -431,49 +562,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the retort as turning their appeal to the fathers against them and says an inconsiderate vow should be retracted at once; Gill says God had forborne long and the address is a direct message from the Lord."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says antiquity and prescription never justify error, and that the vow was no bond of iniquity; he notes the feminine verbs."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the feminine verbs, the irony and the freedom of vows; JFB reads law, statutes and testimonies as moral, ceremonial and judicial."
    }
   ],
   "debates": [
-   "Why incense in particular is named",
-   "What the forbearance of God shows",
-   "Whether the Law alone would have sufficed without the prophets"
+   {
+    "question": "Whom did Jeremiah address in verse 25?",
+    "sides": [
+     {
+      "position": "The women chiefly, the verbs being feminine; the men guilty by connivance",
+      "holders": [
+       "Poole",
+       "K&D"
+      ]
+     },
+     {
+      "position": "Both men and women together",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did vows to the queen of heaven bind them?",
+    "sides": [
+     {
+      "position": "No: a vow cannot be a bond of iniquity, and obstinacy in keeping it is as displeasing to God",
+      "holders": [
+       "Poole",
+       "Calvin",
+       "K&D",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues from two principles, that God is not angry without reason and that he was always propitious even to the unworthy seed of Abraham, so that the atrocity of the punishment shows the atrocity of the sin",
-   "Calvin holds that the naming of incense is a part put for the whole, covering all false and corrupt modes of worship",
-   "Keil and Delitzsch call the twenty-third verse an emphatic and brief repetition of what has already been said, and note a variant form of one word in it"
+   {
+    "voice": "Matthew Poole",
+    "note": "Draws from the retort that antiquity and prescription never justify error in worship."
+   }
   ],
   "themes": [
-   "A calamity traced back past chance to a decree",
-   "Peace and plenty enjoyed during a delay mistaken for approval",
-   "A part named to stand for a whole worship",
-   "Vows kept that ought to have been broken"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "did not the Lord remember",
+   "the Lord could no longer bear it",
+   "law, statutes and testimonies",
+   "ye and your wives have spoken",
+   "perform your vows"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -491,15 +643,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "26": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Keil and Delitzsch",
    "John Wesley"
   ],
   "range": "26-29",
@@ -507,40 +662,77 @@
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says God swears because they are like stones and hypocrites think he sleeps; he reads the sign as coinciding with the event and the escapees as separated from the residue; Gill names Jeremiah and Baruch."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says God is as resolved as they and that the escape in verse 28 justifies the restricted reading of verse 14."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Keil and Delitzsch read whose words shall stand as threats against their promises, and Hophra's fall as the sign."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "prevalence": "minority",
+    "summary": "Wesley says the sign here attends the thing signified, not goes before it."
    }
   ],
   "debates": [
-   "Why God confirms a threatening with an oath",
-   "How the promise that a few shall escape agrees with the earlier word that none should",
-   "What kind of sign is meant"
+   {
+    "question": "Whose words shall stand, mine or theirs?",
+    "sides": [
+     {
+      "position": "God's threats of destruction against their claim that all good came from their gods",
+      "holders": [
+       "JFB",
+       "Poole",
+       "K&D"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What kind of sign is the fall of Hophra?",
+    "sides": [
+     {
+      "position": "A sign that attends the event, not one that goes before it",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A forerunner: as he falls before his enemy, so will they before Nebuchadnezzar",
+      "holders": [
+       "JFB (Grotius)",
+       "K&D"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin distinguishes signs that precede an event, like the fleece of Gideon, from signs coincident with it, like the word to Moses about sacrificing in the mountain, and puts this one in the second class",
-   "Calvin holds that those who escape cease to be counted among the residue, having separated themselves, so that there would be Jews no more in Egypt",
-   "Gill names Jeremiah and Baruch among the few who escape, on the authority of two Jewish commentators"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the few who escape as no longer counted among the residue, having separated themselves from it."
+   }
   ],
   "themes": [
-   "An oath used because plain speech had failed",
-   "A watchfulness that is dreadful rather than comforting",
-   "A remnant that leaves off being a remnant",
-   "A sign that only proves itself afterwards"
+   "I have sworn by my great name",
+   "watch over them for evil",
+   "a small number that escape",
+   "whose words shall stand, mine or theirs",
+   "the sign of Hophra"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -558,56 +750,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "30": {
   "voices": [
-   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Adam Clarke"
+   "Matthew Poole",
+   "John Calvin"
   ],
   "range": "30",
   "pericope_label": "Behold, I will give Pharaoh-hophra king of Egypt into the hand of his enemies, as I gave Zedekiah king of Judah into the hand of Nebuchadrezzar",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the sign as looking to the future, the argument from Zedekiah to the lesser king, and Jeremiah's courage; Gill gives the two fulfilments and the Targum and Syriac readings of Hophra."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB give the Herodotus narrative of Apries, Amasis and the strangling, and Ellicott the tradition of Jeremiah's martyrdom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "minority",
+    "summary": "Poole says it is uncertain when the prophecy was fulfilled but that the king's overthrow was a sign of the remnant's fate."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "minority",
+    "summary": "Clarke reads the whole prophecy as literally fulfilled in Apries, Amasis and Nebuchadnezzar."
    }
   ],
   "debates": [
-   "What the surname of the king means",
-   "How the prophecy was fulfilled",
-   "Why a sign was needed at all"
+   {
+    "question": "How was Hophra given into his enemies' hand?",
+    "sides": [
+     {
+      "position": "By his own subjects under Amasis, who strangled him at Sais, with Nebuchadnezzar then invading",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "By Nebuchadnezzar, who in his twenty-third year slew the king, as Josephus says",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It is not certain when or how",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin admits he does not know the meaning of the surname, thinking it probably an Egyptic word since there is none such in Hebrew, and adds that it is not known whence the word Pharaoh itself has come",
-   "Clarke follows the ancient historians in tracing the fall of the king to the revolt of his own subjects under Amasis, whom they proclaimed king while he was still speaking to them",
-   "Calvin notes that the Jews thought Egypt unassailable, especially from the side of Pelusium, so that they reckoned themselves beyond the reach of danger"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reports a tradition that Jeremiah was stoned in Egypt and sees a reference to it in Hebrews 11:37."
+   }
   ],
   "themes": [
-   "A royal title borne like the name of a Caesar",
-   "A general crowned in the middle of his own speech",
-   "A sign left buried until its time",
-   "Confidence in a fortress laughed to scorn"
+   "Pharaoh-hophra",
+   "given into the hand of his enemies",
+   "as Zedekiah was given to Nebuchadnezzar",
+   "Apries and Amasis",
+   "the last word of Jeremiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -625,8 +851,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  }

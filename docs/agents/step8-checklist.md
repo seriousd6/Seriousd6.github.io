@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 273 batches live, 0 written and awaiting review, 3 assigned, 134 open; 4743 of 9339 keys live.**
+**136 of 270 batches live, 0 written and awaiting review, 3 assigned, 131 open; 4743 of 9233 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,12 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 141 | jeremiah 30 (8); jeremiah 31 (12); jeremiah 32 (8); jeremiah 33 (11) | 39 | assigned | B - Reader helper, 2026-12-23 |
-| 142 | jeremiah 34 (6); jeremiah 35 (6); jeremiah 36 (5); jeremiah 37 (6); jeremiah 38 (4); jeremiah 39 (5); jeremiah 40 (5) | 37 | assigned | B - Reader helper, 2026-12-23 |
-| 143 | jeremiah 41 (6); jeremiah 42 (3); jeremiah 43 (2); jeremiah 44 (8); jeremiah 45 (2); jeremiah 46 (5); jeremiah 47 (4) | 30 | assigned | B - Reader helper, 2026-12-23 |
-| 144 | jeremiah 48 (12); jeremiah 49 (12); jeremiah 50 (13) | 37 | open |  |
-| 145 | jeremiah 51 (17); jeremiah 52 (5) | 22 | open |  |
-| 146 | deuteronomy 1 (9); deuteronomy 2 (10); deuteronomy 3 (4) | 23 | open |  |
+| 144 | jeremiah 48 (12); jeremiah 49 (12); jeremiah 50 (13) | 37 | assigned | B - Reader helper, 2026-12-23 |
+| 145 | jeremiah 51 (17); jeremiah 52 (5) | 22 | assigned | B - Reader helper, 2026-12-23 |
+| 146 | deuteronomy 1 (9); deuteronomy 2 (10); deuteronomy 3 (4) | 23 | assigned | B - Reader helper, 2026-12-23 |
 | 147 | deuteronomy 4 (32); deuteronomy 5 (5) | 37 | open |  |
 | 148 | deuteronomy 6 (7); deuteronomy 7 (6); deuteronomy 8 (6); deuteronomy 9 (5); deuteronomy 10 (9); deuteronomy 11 (7) | 40 | open |  |
 | 149 | deuteronomy 12 (5); deuteronomy 13 (5); deuteronomy 14 (8); deuteronomy 15 (6); deuteronomy 16 (7); deuteronomy 17 (6) | 37 | open |  |

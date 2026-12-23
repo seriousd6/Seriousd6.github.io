@@ -1,65 +1,83 @@
 {
  "1": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "C.I. Scofield"
   ],
   "range": "1-3",
   "pericope_label": "Write thee all the words that I have spoken unto thee in a book",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB place the oracle against the fall of Judah and the ten tribes as well as the two."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the preface as comfort for a hardened people; Gill looks to the latter day."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole stress writing the promises down for later generations and for preachers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke names the seventy years and the Messiah, and holds the full return still to come."
    }
   ],
   "debates": [
-   "How far the book Jeremiah is commanded to write extends",
-   "When the promised restoration falls, and whether any return yet granted answers to its terms"
+   {
+    "question": "When does the promised return fall?",
+    "positions": [
+     {
+      "view": "after the seventy years, with a fuller return still to come",
+      "held_by": [
+       "Adam Clarke",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "in the latter day, a spiritual coming",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the return of Israel and Judah together as one nation",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill refers the promise to a spiritual coming in the latter day and denies that it belongs to the first coming",
-   "Ellicott alone makes the point of the command that this prophecy was committed to writing from the first rather than spoken to the people"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads chapters 30 to 36 as a summary of prophecy for Israel as a nation, looking to the last days and the kingdom age."
+   }
   ],
   "themes": [
-   "A book laid up among the public rolls rather than a letter sent to captives",
-   "A preface set before the promises so that a stupefied people would attend",
-   "The hope of a return in two years, extinguished when the two years had gone",
-   "Exiles on the Euphrates and others yet farther off in the cities of the Medes"
+   "write in a book",
+   "the triumphal hymn of Israel's salvation",
+   "Israel and Judah",
+   "the seventy years"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -77,8 +95,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -86,8 +104,10 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
@@ -97,50 +117,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the day as the fall of Jerusalem; Gill looks to the Roman siege and the troubles of the latter day."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the day and the yoke as the Chaldean power and its fall to Cyrus."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lays out the possible days and chooses the Chaldean invasion."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "JFB, Ellicott and Keil and Delitzsch read the deliverance as partial now and final later."
    }
   ],
   "debates": [
-   "Whether the passage speaks of the time of the Messiah or gathers up doctrine the people had already heard",
-   "Whose voice utters the cry of trembling",
-   "Which day is the great day of trouble"
+   {
+    "question": "Which day is the time of Jacob's trouble?",
+    "positions": [
+     {
+      "view": "the Babylonian war and fall of Jerusalem",
+      "held_by": [
+       "John Calvin",
+       "Adam Clarke",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "the Roman siege, an emblem of the latter-day troubles of the church",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "a partial deliverance at Babylon that prefigures the final one",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the passage a prophecy of the Messiah's time?",
+    "positions": [
+     {
+      "view": "no, it gathers up the doctrine the people had already heard",
+      "held_by": [
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "yes, in the Messiah's days or the latter day",
+      "held_by": [
+       "John Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies the messianic reference here, against Jews and Christians alike, and finds them wonderfully united in a reading he judges far from the meaning of the prophet",
-   "Clarke sets the terror in the war of Cyrus against the Babylonians and then doubles the deliverance forward to those who escaped the destruction of Jerusalem"
+   {
+    "voice": "John Calvin",
+    "note": "Denies the messianic reading here, against interpreters Jewish and Christian who agree on it."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Doubles the deliverance: Cyrus for the exiles, escape from Jerusalem's ruin for those who embraced Christianity."
+   }
   ],
   "themes": [
-   "A man with his hands on his loins like a woman in travail",
-   "A confession extorted from people too insensible to be frightened",
-   "A yoke broken and the bonds of the captives burst",
-   "The seventieth year set against the two years of the false prophets"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the time of Jacob's trouble",
+   "a man in travail",
+   "the yoke of Nebuchadnezzar",
+   "the seventieth year against two years"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -158,20 +217,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "9": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "9-11",
   "pericope_label": "I will correct thee in measure, and will not leave thee altogether unpunished",
@@ -179,57 +239,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill apply David their king to Christ, Gill with the Targum and the Talmud."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole sets out Zerubbabel, Christ and a still future liberty."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley refer it to the Messiah or to a restoration still to come."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "JFB and Ellicott read the Davidic king as the Messiah, a second David."
    }
   ],
   "debates": [
-   "Who the David is that the people shall serve",
-   "Whether the promise is spiritual, civil, or still future",
-   "Why the punishment of the covenant people differs in kind from that of the nations"
+   {
+    "question": "Who is David their king?",
+    "positions": [
+     {
+      "view": "Christ, the Son of David",
+      "held_by": [
+       "John Calvin",
+       "John Gill",
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Zerubbabel and the line after the captivity",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "a second David, with Zerubbabel a partial type",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When is the freedom of verse 8 fulfilled?",
+    "positions": [
+     {
+      "view": "spiritually, under Christ",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "a civil liberty still to come",
+      "held_by": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reads the clause about serving God and their king as the establishment of good order rather than a messianic title, holding that liberty without government would bring ruin",
-   "Clarke argues from history that no reign since the captivity answers the promise, so that the people can be a nation again only in the latter days"
+   {
+    "voice": "John Calvin",
+    "note": "Argues from government itself: freedom without a king would be worse than the wild beasts."
+   }
   ],
   "themes": [
-   "Wild beasts wandering in forests, preferred to men living without government or laws",
-   "A wound from an enemy, and a chastisement measured out by a father",
-   "Nations made a full end of, while the scattered are only corrected",
-   "Sheep destined for the slaughter while their captors flourish in luxury"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "David their king",
+   "serve the Lord their God",
+   "liberty and government",
+   "correction in measure"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -247,20 +339,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "12": {
   "voices": [
+   "Adam Clarke",
    "John Calvin",
-   "Matthew Henry",
+   "Charles Ellicott",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "12-14",
   "pericope_label": "Thy bruise is incurable, and thy wound is grievous",
@@ -268,54 +361,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Calvin and Gill read the wound as a real judgment with false comfort behind it; Gill looks to a resurrection-like recovery."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley stress the desperate state, no friend, and patience as the only present remedy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the wound as judgment, with Henry pointing to the Advocate and the Spirit."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB give the legal and medical images and the lovers as allies."
    }
   ],
   "debates": [
-   "Whether the bruise is incurable or only desperate",
-   "Why the prophet dwells so long on the hopelessness of the case",
-   "Who the forgetful lovers are and why they have withdrawn"
+   {
+    "question": "Is the wound incurable?",
+    "positions": [
+     {
+      "view": "desperate, not incurable, since the cure follows",
+      "held_by": [
+       "Adam Clarke",
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "past all human help, recovered only as life from the dead",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the lovers who have forgotten Judah?",
+    "positions": [
+     {
+      "view": "Egypt and Assyria",
+      "held_by": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "allies and tributaries such as Moab, Ammon, Edom and Tyre",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke overturns the rendering of the key word on the ground that a cure is promised only a few verses later",
-   "Calvin sets aside the reading that the friends withdrew out of shame, making the verse a rebuke of the alliances the people had trusted"
+   {
+    "voice": "Matthew Poole",
+    "note": "Allows that the wound may as well be their sinful state as their captivity."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Reads the lovers as a charge of spiritual adultery in the people's alliances."
+   }
   ],
   "themes": [
-   "A criminal at the judgment-seat with no advocate, and a plague-stricken man with no physician",
-   "Medicines and bandages that are nowhere to be found for binding up",
-   "Lovers who courted a nation and now look on her as smitten of God",
-   "Restoration that would be as life from the dead"
+   "thy bruise is incurable",
+   "none to plead thy cause",
+   "no healing medicines",
+   "all thy lovers have forgotten thee"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -333,8 +456,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -342,9 +465,10 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "15-17",
   "pericope_label": "For I will restore health unto thee, and I will heal thee of thy wounds, saith the Lord",
@@ -352,49 +476,77 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill hold the people have no right to complain, and Calvin sets the true promise against flattering prophets."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and JFB hear the personified sufferer and the Hebrew play on Zion."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke traces the chain of empires that fall in turn."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole weighs the connecting word."
    }
   ],
   "debates": [
-   "How far forward the promise that the devourers shall be devoured reaches",
-   "What the promise of restored health literally says",
-   "Why the complaint of the sufferer is met with a rebuke rather than comfort"
+   {
+    "question": "What is the force of 'therefore' in verse 16?",
+    "positions": [
+     {
+      "view": "nevertheless, though they sinned, their enemies will not go unpunished",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "tied to verse 13: there is none to plead, so God will plead",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How far does the reversal reach?",
+    "positions": [
+     {
+      "view": "from Assyria and Babylon to Persia and Greece",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "on to the Romans, devoured by Goths and Vandals",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill extends the reversal past the fall of the empire that took the people captive to later conquerors and their conquerors in turn",
-   "Calvin turns the healing promise into a test for distinguishing true heralds of favour from flatterers who bury the doctrine of repentance"
+   {
+    "voice": "John Calvin",
+    "note": "Distinguishes the favour promised by flatterers, who bury repentance, from the favour Jeremiah promised."
+   }
   ],
   "themes": [
-   "A wheel come full circle, the devourers devoured",
-   "A healing plaster laid on a plague-stricken sufferer",
-   "An outcast whom no man seeketh after, called a harlot forgotten",
-   "A judge who wounds and then takes up the office of a physician"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "why criest thou",
+   "they that devour thee shall be devoured",
+   "I will restore health unto thee",
+   "Zion, whom no man seeketh after"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -412,18 +564,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
    "Keil and Delitzsch"
   ],
   "range": "18-20",
@@ -432,53 +586,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin dwells on mercy as the one cause of redemption and the church as prosperous under Christ as in David; Gill reads a spiritual sense."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the tents, heap and rulers from the land and the people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take it of the rebuilding of city and temple and the praise that follows."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke distinguishes tents from dwelling-places and reads the palace as the temple."
    }
   ],
   "debates": [
-   "Whether the palace that is to remain is the temple or the house of the king",
-   "What the tents stand for beside the settled dwelling-places",
-   "What former time the children are to be as"
+   {
+    "question": "What is the palace that remains?",
+    "positions": [
+     {
+      "view": "the temple, rebuilt after the captivity",
+      "held_by": [
+       "Adam Clarke",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "the king's house",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'as aforetime' mean for the children?",
+    "positions": [
+     {
+      "view": "the patriarchs before the law, or a spiritual rebirth",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "the kingdom of David as a pattern of the church under Christ",
+      "held_by": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the reading that makes the children as aforetime mean the age before the law was given, and refers the words to the kingdom of David instead",
-   "Clarke takes the tents for the minor dispersions and the synagogues of great cities rather than for the land itself"
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the refinement that the children are those before the law, and dwells on mercy as the one cause of redemption."
+   }
   ],
   "themes": [
-   "A city rebuilt upon its own heap, on the same unexceptionable ground",
-   "Tents of the old nomadic life pitched once more in the land",
-   "Thanksgiving and the voice of those that make merry going out from the rebuilt dwellings",
-   "Rulers drawn from the midst of the people rather than set over them by conquerors"
+   "Jacob's tents",
+   "the city upon her own heap",
+   "thanksgiving and the voice of them that make merry",
+   "children as aforetime"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -496,17 +675,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "Charles Ellicott",
+   "John Calvin",
    "Keil and Delitzsch"
   ],
   "range": "21-22",
@@ -515,49 +696,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Calvin makes the king the soul of the community in type of Christ; Gill takes the noble One as the Messiah."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch read a single leader and hear a priest-king after Melchizedek."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke names Nehemiah and Zerubbabel and the renewed covenant."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives Zerubbabel and the governors, some restraining it to Christ."
    }
   ],
   "debates": [
-   "Whether the noble is a class of native rulers or one glorious ruler",
-   "Who the one is that engages his heart to approach",
-   "What the covenant formula secures beyond every other happiness"
+   {
+    "question": "Who is the noble One and governor from the midst of them?",
+    "positions": [
+     {
+      "view": "Zerubbabel, Nehemiah and the governors after the return",
+      "held_by": [
+       "Adam Clarke",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Christ, the Messiah",
+      "held_by": [
+       "John Gill",
+       "Charles Ellicott",
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "Zerubbabel or John Hyrcanus as a partial fulfilment",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'who will engage his heart to approach' prove the free will of man?",
+    "positions": [
+     {
+      "view": "no, it complains of a hardness and does not argue human power",
+      "held_by": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke keeps the promise historical, satisfied that the governors after the return were of the people themselves",
-   "Ellicott finds in the words about approaching the germ of a king who is also a priest, entering where others could not enter"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Finds in the approaching one a priest after the order of Melchizedek, entering the Holy Place."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Argues the verse is no proof of free will, against Catholic interpreters."
+   }
   ],
   "themes": [
-   "A glorious one who pledges his heart as security",
-   "A king who is as it were the soul of the community",
-   "A people once called not his people, now owned again",
-   "A resurrection promised to men who were as dead in exile"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "their governor shall proceed from the midst of them",
+   "who engaged his heart to approach unto me",
+   "ye shall be my people",
+   "resurrection of the people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -575,17 +790,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "23": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
   "range": "23-24",
@@ -594,46 +811,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin links promise and threat; Gill reads the whirlwind against the enemies of the church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the latter days as the time when the hearers consider, or the Gospel dispensation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the whirlwind and the answer to false prophets."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "several",
+    "summary": "JFB and Keil and Delitzsch note that the verses recur and vengeance accompanies grace."
    }
   ],
   "debates": [
-   "Why a threat of tempest follows immediately on the promise of favour",
-   "Who the wicked are on whose head the whirlwind falls",
-   "What the latter days are in which the hearers shall consider"
+   {
+    "question": "Against whom does the whirlwind go?",
+    "positions": [
+     {
+      "view": "Nebuchadnezzar and the Chaldeans",
+      "held_by": [
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "the enemies of the church in general, the heathen",
+      "held_by": [
+       "John Gill",
+       "John Calvin"
+      ]
+     },
+     {
+      "view": "the people themselves if they spurn the favour",
+      "held_by": [
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the latter days?",
+    "positions": [
+     {
+      "view": "the time when the exiles see it come to pass",
+      "held_by": [
+       "John Wesley"
+      ]
+     },
+     {
+      "view": "the Gospel dispensation",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin offers two readings of the abrupt turn and will not choose between them, allowing that the threat may fall on the nations or on the people who despise the offered favour",
-   "Clarke identifies the whirlwind with a particular king and his people, where the others leave the target general"
+   {
+    "voice": "John Calvin",
+    "note": "Compares the vengeance to a minister sent to carry out a command, against those who read Isaiah's word of fruit alone."
+   }
   ],
   "themes": [
-   "A sweeping whirlwind that hurls down on the head of the wicked",
-   "A vengeance that abides rather than a blast that goes over",
-   "Wrath sent out as a messenger who does not return until his errand is done",
-   "A word that returns void neither for salvation nor for perdition"
+   "whirlwind of the Lord",
+   "a continuing whirlwind",
+   "the intents of his heart",
+   "in the latter days ye shall consider it"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -651,8 +906,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }

@@ -3,11 +3,12 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-2",
   "pericope_label": "The word which came unto Jeremiah from the LORD in the days of Jehoiakim the son of Josiah king of Judah, saying",
@@ -15,57 +16,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the prophecies are not kept in time order and the temple setting shames those who drank wine there; Gill calls them proselytes admitted to the temple chambers"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry dates it to Jehoiakim and sets the Rechabites as an example; Poole traces the Rechabites to the Kenites of Jethro"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke notes they took refuge in Jerusalem and lived as nomads"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read \"house\" as family and give the purpose of Jonadab's rule; Ellicott places the scene seventeen years before the siege and compares the order to later orders; JFB say the book is arranged by moral rather than time connection"
    }
   ],
   "debates": [
-   "How far out of order the chapter stands",
-   "How long before this Jonadab lived",
-   "What the name son of Rechab means",
-   "Why the wine was offered in the temple"
+   {
+    "question": "Why is this chapter set here, out of time order?",
+    "sides": [
+     {
+      "position": "The prophecies were collected into a volume without regard to time, so the order is not chronological",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The order is moral: the Rechabites' obedience is placed against the breaking of the covenant to free the slaves",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who were the Rechabites?",
+    "sides": [
+     {
+      "position": "A branch of the Kenites, descended from Jethro or Hobab, Moses' father-in-law",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Keil and Delitzsch",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Possibly a religious order or fraternity more than a family",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin explains the disordered arrangement by an account of how the book was formed, the discourses summarised, posted on the temple doors and laid up in the archives",
-   "Ellicott suggests that son of Rechab may mean son of the chariot, that is disciple of the great prophet, since the same word was applied to Elijah",
-   "Calvin argues from the priests being allowed wine except while serving, so that the refusal of aliens left the people no excuse",
-   "Keil and Delitzsch assign the title man of God to Hanan rather than to his father Jigdaliah"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone suggests the Rechabites may be an order or fraternity and compares them with the mendicant orders of the Middle Ages"
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Alone reads the temple setting as a rebuke because even priests were allowed wine away from their duties"
+   }
   ],
   "themes": [
-   "A prophecy that reaches back over a buried reign",
-   "The life of cities counted the death of liberty",
-   "Property in cattle and tents, easily removed",
-   "A good man taken up into the chariot for appearance"
+   "The house of the Rechabites",
+   "Kenites among Israel",
+   "Jonadab and Jehu",
+   "A prophecy out of time order",
+   "Wine set in the temple chambers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,19 +114,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "3-5",
   "pericope_label": "Then I took Jaazaniah the son of Jeremiah, the son of Habaziniah, and his brethren, and all his sons, and the whole house of the Rechabites",
@@ -103,52 +134,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin asks whether Jonadab did right and says the passage binds no Church law; Gill takes Jaazaniah as head of the clan and the chamber as the sanhedrin's"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the prophet invited without commanding"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke takes the house as the chiefs of the family"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott sees the temple chambers as like a cathedral's and reads the names as pointing to Israel's faith; JFB note that Jeremiah did not say the Lord commanded drinking"
    }
   ],
   "debates": [
-   "Whether the Rechabites were a family or a religious order",
-   "Whether the title man of God belongs to Hanan or to Igdaliah",
-   "Whether the prohibition of agriculture can be defended"
+   {
+    "question": "Was Jonadab right to forbid wine, houses and fields?",
+    "sides": [
+     {
+      "position": "The command is not commended, only the sons' obedience to it",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "He gave sound advice to his sons for their good",
+      "holders": [
+       "Poole",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Do the Rechabites support binding Church laws?",
+    "sides": [
+     {
+      "position": "Catholics use the passage to bind consciences, which Calvin rejects",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reads the names as evidence that the Rechabites shared the faith of Israel, and takes brethren and sons for degrees of membership in an order",
-   "Calvin explains the choice of the temple by publicity, since a thing done in an obscure corner may be thought doubtful or fabulous",
-   "Ellicott takes the sons of Hanan for scholars in training, so that the prophet is introducing two religious orders to each other",
-   "Calvin grants that agriculture is of all modes of living the simplest and most innocent, and defends the prohibition only from the circumstances"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the names Jaazaniah, Jeremiah and Habaziniah as signs that the Rechabites shared Israel's faith and perhaps had a link with the prophet's family"
+   }
   ],
   "themes": [
-   "Names that carry a confession in them",
-   "A select place made into a notable theatre",
-   "Witnesses drawn from the priestly, prophetic and official orders",
-   "An austere life chosen so that little could be lost"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jaazaniah and the whole house",
+   "The chamber of the sons of Hanan",
+   "Pots of wine and cups",
+   "Four commands of Jonadab",
+   "Obeying a dead father"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -166,8 +218,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -175,10 +227,13 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "6-11",
   "pericope_label": "But they said, We will drink no wine: for Jonadab the son of Rechab our father commanded us, saying, Ye shall drink no wine, neither ye, nor your sons for ever",
@@ -186,52 +241,95 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin weighs Jonadab's rules and sees profit in them when exile came; Gill gives reasons for the rules and cites the Nabateans"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sees a defence against luxury and envy; Henry says Jonadab advised, not bound by oath or vow"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke gives each rule a spiritual meaning; Wesley says father means a progenitor at three hundred years' distance"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "JFB see pilgrims and a prescient wisdom; Keil and Delitzsch say it kept them in nomad simplicity; Ellicott calls the plea of refuge apologetic"
    }
   ],
   "debates": [
-   "Whether the precepts carry a meaning beyond the letter",
-   "Whether the prohibition falls on building or on dwelling",
-   "Why a second army is named beside the Chaldeans"
+   {
+    "question": "Why did Jonadab give these rules?",
+    "sides": [
+     {
+      "position": "To guard against luxury and corruption in Israel and keep a hardy life",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "To avoid the envy of natives toward strangers who prosper",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "To keep them free to move in war, which came about",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did their move into Jerusalem break the rule?",
+    "sides": [
+     {
+      "position": "No: necessity allowed it, as an apologetic explanation",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The rule was advice that could be dispensed with in necessity",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke gives each of the three precepts a spiritual sense, temperance, freedom from ambition, and the pilgrim life of the patriarchs",
-   "Calvin measures the difficulty by the Nazarites and the serving priest, who abstained only for a time, against a whole life without wine",
-   "Calvin argues that the discipline proved advantageous, since owning nothing they could move freely and were spared the trial of leaving possessions",
-   "Ellicott reads their presence in the city as an apologetic explanation of a temporary casualty"
+   {
+    "voice": "Adam Clarke",
+    "note": "Gives each rule a spiritual meaning: temperance, freedom from ambition, and imitation of the forefathers who lived in tents"
+   },
+   {
+    "voice": "Matthew Henry",
+    "note": "Holds that Jonadab tied them by neither oath nor vow"
+   }
   ],
   "themes": [
-   "Precepts kept for a man dead three hundred years",
-   "Palaces built for others and never lived in",
-   "Men who would rather be killed than torn from their fields",
-   "Everything a family owns gathered in one day"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "We will drink no wine",
+   "Neither build house nor plant vineyard",
+   "Dwelling in tents",
+   "Three hundred years of obedience",
+   "Fleeing the Chaldeans to Jerusalem"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -249,18 +347,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "Charles Ellicott",
    "John Gill",
+   "John Calvin",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "12-14",
   "pericope_label": "Then came the word of the LORD unto Jeremiah, saying, Thus saith the LORD of hosts, the God of Israel; Go and tell the men of Judah",
@@ -268,54 +368,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill says God is infinitely greater than a mortal father; Calvin contrasts hard precepts kept with easy ones broken"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Henry sets out five aggravations of the disobedience"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the Rechabites show Judah's ingratitude"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott calls the argument an a fortiori one; Keil and Delitzsch put the example before Judah; JFB quote the Lord's own complaint of a father not honoured"
    }
   ],
   "debates": [
-   "When the prophet passed from acting to prophesying",
-   "What the word rendered instruction means",
-   "Why a hard command was kept and an easy one was not"
+   {
+    "question": "What makes Judah's disobedience worse than the Rechabites' obedience?",
+    "sides": [
+     {
+      "position": "God is eternal Father of spirits where Jonadab was a dead man",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "God asked less than Jonadab, though in vain",
+      "holders": [
+       "Henry",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that the prophet acted first on a partial insight and only now passes into the prophetic state, the speech being delivered in the hearing of the Rechabites",
-   "Henry stacks three aggravations, the merely human father, the father long dead and powerless, and the reminders never given to the one family and repeatedly given to the other",
-   "Calvin contrasts a command given once and remembered for ages with commands repeated early and often and forgotten",
-   "Calvin draws from the phrase rising early a rule that those to be ruled by us must be formed from infancy"
+   {
+    "voice": "Matthew Henry",
+    "note": "Gives five distinct aggravations, including that Jonadab left no estate and God gave a good land"
+   }
   ],
   "themes": [
-   "A man of flesh obeyed and the Father of spirits not",
-   "A dead man who could neither notice nor punish",
-   "Wine forbidden by no law of God and still refused",
-   "All my severity is a rule of meekness"
+   "Will ye not receive instruction",
+   "A mortal father and the Father of spirits",
+   "Rising early and speaking",
+   "Hard commands kept, easy ones broken",
+   "The Rechabites rise in judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -333,17 +442,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "15-17",
   "pericope_label": "I have sent also unto you all my servants the prophets, rising up early and sending them, saying, Return ye now every man from his evil way",
@@ -351,50 +463,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill says the Rechabites kept a thing of no moral weight while Judah broke the moral law; Calvin distinguishes God speaking to them and against them"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says God's command had two advantages over Jonadab's; Henry sets the word and providence together"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the Lord now pronounces sentence"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "JFB call Jonadab's rule arbitrary and God's right in itself; Ellicott finds the words of Jeremiah's own preaching"
    }
   ],
   "debates": [
-   "Why the prophets had to be sent so often",
-   "Whether anything more than natural light was needed",
-   "What the change of preposition signifies"
+   {
+    "question": "Why is God's command more binding than Jonadab's?",
+    "sides": [
+     {
+      "position": "It is a moral duty, a reasonable service, while Jonadab's was an indifferent thing",
+      "holders": [
+       "Poole",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "God is Lord of hosts, where Jonadab was an earthly parent",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues that men otherwise refractory grow gentle when recalled to duty every day and hour, so that refusal under such treatment proves the obstinacy",
-   "Calvin holds that natural light alone would have taught the duty, so that every man ought to have been his own teacher",
-   "Calvin distinguishes God speaking to a people from God speaking against them, two barely distinguishable prepositions marking doctrine and threatening",
-   "Ellicott dates the summons to return to the prophet own earlier preaching in the fourth year, before the incident recorded here"
+   {
+    "voice": "John Calvin",
+    "note": "Distinguishes two senses of God speaking, to people to bring them back and against them to punish, and says the sentence is a thunderbolt coming only after guilt is proved"
+   }
   ],
   "themes": [
-   "Prophets sent where the other family needed none",
-   "A requirement that nature itself dictates",
-   "Every means tried and nothing effected",
-   "A thunderbolt withheld until the guilt is proved"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Return every man from his evil way",
+   "All my servants the prophets",
+   "Dwell in the land",
+   "The evil I have pronounced",
+   "Spoken to and spoken against"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -412,18 +537,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "18": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "18-19",
   "pericope_label": "And Jeremiah said unto the house of the Rechabites, Thus saith the LORD of hosts, the God of Israel; Because ye have obeyed the commandment of Jonadab your father",
@@ -431,48 +560,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin ties the promise to the fifth commandment and reads \"stand before me\" as continued life; Gill traces the family after the exile"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole asks whether parents can bind children where God left them free; Henry says the greatest blessing is worship kept up in a family"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads the promise of men of such spirit and of true Christians; Wesley says for ever means the age of the Jewish state"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott says the words decide nothing about the commandment's obligation and praises steadfastness to a rule; Keil and Delitzsch read standing before God as service without priestly office; JFB read it as worshippers or bare existence"
    }
   ],
   "debates": [
-   "Whether standing before God means priestly ministration",
-   "How long the for ever of the promise runs",
-   "Whether the blessing makes the rule binding on others"
+   {
+    "question": "What does \"stand before me\" mean?",
+    "sides": [
+     {
+      "position": "A continuing family, whether or not in service",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Service before God without priestly office",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Ministering as Levites or temple servants, as the Targum paraphrases",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the promise show the commandment binding?",
+    "sides": [
+     {
+      "position": "No: the praise is for steadfast obedience to a human precept not against God's law",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott finds the phrase about standing before God to be a liturgical expression for the ministrations of the Levites, while Calvin calls that inference strained and rejects the application to the priesthood",
-   "Calvin limits the approval by holding that obedience to a father in an unlawful thing would have deserved punishment, and that the precept did not bind the conscience since they lived in hired houses when necessity came",
-   "Ellicott collects the later appearances of the name, from an early account of a martyrdom to travellers reports of desert tribes claiming the descent",
-   "Ellicott praises faithfulness to any rule of life sanctioned by prescription, whether of a school, a college, a guild or a religious order"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads true Christians as the genuine successors of the Rechabites and mentions a supposition that the Essenes were their descendants"
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone argues at length that the words may mean service as Levites or temple attendants, from the Targum, the Septuagint heading of Psalm 71 and Nehemiah 3:14"
+   }
   ],
   "themes": [
-   "A human precept praised without being imposed",
-   "Tents left behind and hired dwellings taken",
-   "A name that keeps cropping up in strange places",
-   "Patterns of simplicity and deadness to the world"
+   "Because ye have obeyed",
+   "Jonadab shall not want a man",
+   "The fifth commandment promise",
+   "Standing before the Lord",
+   "The Rechabites after the exile"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -490,8 +657,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }

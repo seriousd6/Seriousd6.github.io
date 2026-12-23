@@ -1,12 +1,13 @@
 {
  "1": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Baruch writes the roll, and cries woe is me",
@@ -14,60 +15,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin explains the whole book's arrangement — prophets fixed written summaries to the Temple doors, and scribes collected them into the volumes we now have — so that this is not Jeremiah's own ordering; he is the least indulgent to Baruch, condemning ingratitude in a man who complained of misery when the office of scribe to a prophet was itself a singular favour, like receiving words from an angel's mouth. Gill notes Baruch was the amanuensis and that Jeremiah spoke not of himself but in the Lord's name."
+    "summary": "Calvin reads Baruch's complaint as ingratitude and too much care for himself, and rejects the readings of a desire for prophecy or pure sorrow for his country; Gill lists the troubles of his office."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry offers a reason for the chapter's misplacement rather than a complaint — having reference to a private person it is thrown to the end of the book, as Philemon is put after Paul's other epistles — and reads Baruch's cry with sympathy: a young man setting out in the world, willing to serve God and his prophet, who stood fair for preferment and found himself driven into a corner instead."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the chapter an appendage to the thirty-sixth and the arrangement a shameless transposition, the discourse having been delivered years before Jerusalem fell; he observes that Jeremiah's enemies became Baruch's too. Wesley supplies the occasion, that on Baruch's reading the prophecies both men were advised to hide themselves."
+    "summary": "Henry draws three lessons from Baruch's discouragement; Poole compares the letter to Paul writing to Philemon."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch date the word to the fourth year of Jehoiakim and argue over a participle — the infinitive need not mean the word came while Baruch was still writing, since it may equally mean when he was ready with the writing, Hitzig being wrong to reject Movers's rendering — and report the inference that this small piece stood last in the roll originally prepared under Jehoiakim."
+    "prevalence": "several",
+    "summary": "JFB date the word eighteen years before the fall and see Jeremiah, once himself complaining, now counselling Baruch; Keil and Delitzsch read the chapter as concerning an individual."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "minority",
+    "summary": "Clarke ties the grief to the royal command to take both men; Wesley says Baruch was advised to hide."
    }
   ],
   "debates": [
    {
-    "question": "Why does this chapter stand at the end of the book?",
+    "question": "What caused Baruch's grief?",
     "sides": [
      {
-      "position": "a shameless transposition — it belongs with the thirty-sixth chapter, where it should have been inserted",
+      "position": "Fear for his own life and care for himself",
       "holders": [
-       "Clarke"
+       "Calvin",
+       "Gill",
+       "Clarke",
+       "Poole",
+       "Wesley"
       ]
      },
      {
-      "position": "placed last because it concerns a private person, as Philemon follows Paul’s other epistles",
+      "position": "Sorrow for his country, or desire for the prophetic gift",
+      "holders": [
+       "Calvin (reporting others, whom he rejects)"
+      ]
+     },
+     {
+      "position": "A hope of preferment disappointed",
       "holders": [
        "Henry"
-      ]
-     },
-     {
-      "position": "no disorder at all — the book is collected summaries, never ordered by Jeremiah himself",
-      "holders": [
-       "Calvin"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Rejects both a pure sorrow for his country and a desire for prophecy as the cause of Baruch's grief."
+   }
+  ],
   "themes": [
-   "the word spoken unto Baruch",
-   "the roll written in the fourth year",
-   "woe is me now",
-   "I find no rest"
+   "Baruch the scribe",
+   "the fourth year of Jehoiakim",
+   "Woe is me now",
+   "sorrow added to grief",
+   "the king's anger at the roll"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -86,16 +97,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.1
    }
   }
  },
  "4": {
   "voices": [
-   "Adam Clarke",
-   "John Calvin",
    "John Gill",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "4-5",
   "pericope_label": "Seekest thou great things for thyself?",
@@ -103,37 +117,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the comparison the whole point of the reproof: God sets Baruch in one scale and in the other the whole people with the temple and divine worship, asking whether his state shall be eminent while the temple is burnt and the land laid waste, and having made Baruch his own judge immediately restrains him, since men from self-love seek their own indulgence. Gill lists the great things as riches, honour, peace and prosperity, and guesses Baruch had expected the reading of the roll to prefer him at court, though the roll itself foretold the nation's ruin."
+    "summary": "Calvin reads \"for thyself\" as setting Baruch against the people and temple, and the promise of his life as comfort after reproof; Gill gives the great things as riches and preferment and reports the Jewish teachers' view."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the great things cannot be known and may mean only what no fearer of God meets with; Wesley follows."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Keil and Delitzsch read worldly prosperity and a life as booty, with flight implied."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reduces the message to its certainty, that God will fulfil the threatenings contained in the very roll Baruch had written, divides the refusal between vain hopes for the nation and sufficient mercy to the man, and reads the closing promise as a proverb — a life given for a prey is kept like a spoil won from a beaten enemy, the proof and reward of a man's own valour. Wesley puts the rebuke as a question, whether Baruch expects what none who fears God is like to meet with."
+    "prevalence": "minority",
+    "summary": "Clarke reads the promise as the proof and reward of Baruch's service, and says no national amendment is to be expected before judgment."
    }
   ],
   "debates": [
    {
-    "question": "What were the great things Baruch sought?",
+    "question": "What were the \"great things\" Baruch sought?",
     "sides": [
      {
-      "position": "preferment at court — wealth, applause, and a life of plenty",
+      "position": "Riches, honour and preferment at court",
       "holders": [
        "Gill",
-       "Clarke"
+       "JFB",
+       "K&D"
       ]
      },
      {
-      "position": "the gift of prophecy, which the Jews say could not be enjoyed outside the land of Canaan",
+      "position": "Perhaps the gift of prophecy, as some Jewish teachers say",
       "holders": [
-       "the Jews, reported by Gill"
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not determined; perhaps only what no fearer of God meets with",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Safety for himself at the cost of the people's weal",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Holds that what Baruch sought cannot be determined with certainty and may mean only what no fearer of God is likely to meet."
+   }
+  ],
   "themes": [
-   "that which I have built I will break down",
+   "what I have built I will break down",
+   "seekest thou great things for thyself",
    "seek them not",
    "evil upon all flesh",
    "thy life for a prey"
@@ -141,7 +185,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-17",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -160,7 +204,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.4
+    "expansion": 0.14
    }
   }
  }

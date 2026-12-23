@@ -2,12 +2,13 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "1-3",
   "pericope_label": "In the ninth year of Zedekiah king of Judah, in the tenth month, came Nebuchadrezzar king of Babylon and all his army against Jerusalem",
@@ -15,57 +16,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the chapter seals Jeremiah's earlier prophecies and shows the false hope of Zedekiah; Gill dates the breach and gives the rabbis' readings of the middle gate"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole explains why the princes paused at the gate and counts the years of the kingdom; Henry says the city could not hold out when God himself fought against it"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke describes the two hills and the entry from the north"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch say the events are told to show Jeremiah's announcements fulfilled; JFB place the middle gate between the upper and lower city; Ellicott sees the middle gate as a forum from which the generals commanded both quarters"
    }
   ],
   "debates": [
-   "Where the middle gate stood",
-   "Whether six princes are named or three with their titles",
-   "Why the opening verses stand here at all"
+   {
+    "question": "What was the middle gate?",
+    "sides": [
+     {
+      "position": "A gate between the upper and lower city, in the heart of Jerusalem",
+      "holders": [
+       "JFB",
+       "Clarke",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A temple gate, in Jarchi's reading, or one of the city's gates, in Kimchi's",
+      "holders": [
+       "Gill (reporting Jarchi and Kimchi)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did the generals pause there?",
+    "sides": [
+     {
+      "position": "Caution against ambush, and to command the city from its centre",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The place of judgment where the Chaldeans took their seat",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reduces the six names to three and suspects a copying error in the first of them",
-   "Calvin declines the whole question of the names as doubtful and of no great moment"
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone counts the years of the kingdom, 380 from Rehoboam and 250 for Israel after the division"
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone reads the first verses as a summary that Jeremiah inserted to show his announcements fulfilled"
+   }
   ],
   "themes": [
-   "A prophet turning historian to seal his own words",
-   "A city that bore eighteen months of famine",
-   "Strength gone the way of a shorn Samson",
-   "A forum taken as an encampment"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The ninth year, the tenth month",
+   "The city broken up",
+   "The princes of Babylon in the middle gate",
+   "Nergal-sharezer and the others",
+   "Prophecy fulfilled"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,8 +114,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -92,9 +123,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "C.I. Scofield"
   ],
   "range": "4-7",
   "pericope_label": "when Zedekiah the king of Judah saw them, and all the men of war, then they fled, and went forth out of the city by night",
@@ -102,47 +135,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the ungodly flee in terror after despising the truth, and that Zedekiah was taken by a hidden impulse from above; Gill follows Josephus on the night flight and the pursuit"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the capture as God fulfilling his threat by Ezekiel and gives reasons for the trial at Riblah; Scofield sees here the beginning of the times of the Gentiles"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke suggests an underground passage and an intended flight beyond Jordan"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "JFB read the trial as that of a common criminal who had broken his oath and reconcile the two prophecies about his eyes; Ellicott places the gate by Siloam and notes the cruelty of the sons' death"
    }
   ],
   "debates": [
-   "How the king got out of a besieged city",
-   "Where he was trying to go",
-   "Why Riblah was the place of judgment",
-   "Why he was blinded rather than killed"
+   {
+    "question": "How did Zedekiah get out?",
+    "sides": [
+     {
+      "position": "Through an underground passage or the gate between the two walls by the king's garden",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Gill",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "By breaking an opening in the wall",
+      "holders": [
+       "JFB (citing Ezekiel 12:12)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was his capture chance, betrayal or God's doing?",
+    "sides": [
+     {
+      "position": "God's hidden guidance, though betrayal by his own men is probable",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Chaldeans, told by deserters, pursued where they knew he must go",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke has the king making for Egypt across the Jordan, where Ellicott has him making for the open country of Gilead",
-   "Calvin reads the sparing of the king life as a way of killing him a hundred times over"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Alone marks Babylon as the beginning of the times of the Gentiles, when Jerusalem is trodden down under Gentile overlordship"
+   },
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone explains that a conquered tributary king was tried because he had covenanted with the king of Babylon"
+   }
   ],
   "themes": [
-   "A tower used to watch an enemy arrive",
-   "A road chosen because it was quicker",
-   "A plain empty enough to hide a king",
-   "Two prophecies fulfilled by one cruelty"
+   "Zedekiah flees by night",
+   "The king's garden, between the two walls",
+   "Taken in the plains of Jericho",
+   "Judgment at Riblah",
+   "The sons slain and the eyes put out"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -160,8 +232,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -169,9 +241,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "8-10",
   "pericope_label": "And the Chaldeans burned the king’s house, and the houses of the people, with fire, and brake down the walls of Jerusalem",
@@ -179,49 +253,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says nothing failed of Jeremiah's prediction and that poverty is often an advantage; Gill explains the singular 'house of the people' and why the poor were left"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the Holy Ghost is punctual in recording fulfilments"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke calls those left the very refuse of the inhabitants"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch say the destruction came a month later under Nebuzaradan; JFB explain the delay and the providential compensation of the poor; Ellicott notes the arrival of Nebuzaradan and his title"
    }
   ],
   "debates": [
-   "What the title of the captain of the guard means",
-   "Why the deserters were carried off along with the defenders",
-   "Why the poorest of the people were left in the land"
+   {
+    "question": "Who were the deserters carried away?",
+    "sides": [
+     {
+      "position": "Those suspected as traitors, or removed at their own request for safety",
+      "holders": [
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Those who fell to Nebuchadnezzar during the siege, taken with the rest",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the house of the people\"?",
+    "sides": [
+     {
+      "position": "The houses of the common people as distinct from the king's house",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The temple, no longer called the house of God, or a public house of the common people",
+      "holders": [
+       "Gill (reporting Abarbinel and Adrichomius)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin suggests the deserters may themselves have asked to be taken, since they would not have been safe at home once the army withdrew",
-   "Calvin reads the leaving of the poor as evidence that God shows care by keeping men low"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone says the delay of a month was probably for the princes to send to Riblah for the king's pleasure"
+   },
+   {
+    "voice": "John Gill",
+    "note": "Alone reports the rabbis' reading of the burned houses as synagogues, which he does not accept"
+   }
   ],
   "themes": [
-   "A singular house standing for every house",
-   "An officer whose title means chief of the slayers",
-   "Land given away to secure a tribute",
-   "Beggars left owning the fields of nobles"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The king's house burned",
+   "The walls broken down",
+   "Nebuzaradan the captain of the guard",
+   "The poor left in the land",
+   "Vineyards and fields given"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -239,19 +349,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "11-14",
   "pericope_label": "Now Nebuchadrezzar king of Babylon gave charge concerning Jeremiah to Nebuzar–adan the captain of the guard",
@@ -259,54 +371,88 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says God rules even a heathen king's mind to rescue his servant; Gill sets out the king's charge and the princes' names"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole says the hand of God is to be noticed and explains the chains at Ramah; Henry says here we sing of mercy after judgment"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley says the king had been informed of Jeremiah's counsel"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the names of the officers and the order to Nebuzaradan; JFB say Nebuchadnezzar learned of Jeremiah from deserters and exiles and discuss Maurer's view of two releases; Ellicott sees Gedaliah's house as the natural choice"
    }
   ],
   "debates": [
-   "How the king of Babylon came to know of Jeremiah",
-   "What looking well to him required",
-   "Why Gedaliah was chosen as his keeper",
-   "Whether he was released at the prison or at Ramah"
+   {
+    "question": "How did Nebuchadnezzar know of Jeremiah?",
+    "sides": [
+     {
+      "position": "From deserters who told that he had counselled surrender",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "From the exiles carried to Babylon with Jeconiah, or perhaps from Zedekiah himself",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is this release the same as the one at Ramah?",
+    "sides": [
+     {
+      "position": "The same, with the prophet first freed from the prison and then found among captives and chained at Ramah",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Two distinct releases",
+      "holders": [
+       "JFB (reporting Maurer)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin illustrates the danger to the prophet from the death of Archimedes at the storming of Syracuse, killed by a common soldier despite orders to spare him",
-   "Henry reads the order as a reproach, since the prophet found better usage from a heathen king than from his own princes"
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone compares Jeremiah's redemption drawing nigh to Christ's followers lifting up their heads at the second destruction of Jerusalem"
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Alone compares the danger of death in a stormed city to the death of Archimedes at Syracuse"
+   }
   ],
   "themes": [
-   "Mercy sung after a chapter of judgment",
-   "A great soul noticing the meanest sufferer",
-   "A pagan king serving a purpose he never intended",
-   "Three generations of one house friendly to prophets"
+   "Nebuchadnezzar's charge",
+   "Take him and look well to him",
+   "The princes send to the court of the prison",
+   "Gedaliah son of Ahikam",
+   "Preserved in the ruin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -324,8 +470,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -333,10 +479,12 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "15-18",
   "pericope_label": "Now the word of the Lord came unto Jeremiah, while he was shut up in the court of the prison",
@@ -344,56 +492,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says God does not forget an alien who risked himself and that the promise strengthens against fear; Gill places the prophecy before the fall and says it was given to a good man"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry says God recompenses services according to their principles; Poole draws two lessons: God's kindness to those kind to his ministers, and that faith is the root of rewarded works"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley says the verses relate what happened earlier"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the word came very soon after the rescue; JFB link the reward to Ebedmelech's deed and to trust as the root of his fearlessness; Ellicott sees the promise in the same terms as to Baruch"
    }
   ],
   "debates": [
-   "Why an earlier word is placed at the end of the chapter",
-   "Why the promise is grounded on trust rather than on the kindness shown",
-   "What a life given for a prey means"
+   {
+    "question": "Why is this promise told after the fall of the city?",
+    "sides": [
+     {
+      "position": "It belongs to the time before the capture, set here as the reward of Ebedmelech's deed",
+      "holders": [
+       "JFB",
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Written when the prophet knew it had been fulfilled",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whom did Ebedmelech fear?",
+    "sides": [
+     {
+      "position": "The princes he had angered by his complaint, or the Chaldeans",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "JFB",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin hears in the promise to a foreigner an indirect reproof of the children of Abraham after the flesh",
-   "Ellicott argues that the prophet would not have recorded the prediction unless he already knew it had come true"
+   {
+    "voice": "John Calvin",
+    "note": "Alone says God rebuked, through the alien, those in Judah who despised him, since children of Abraham by the flesh alone had by impiety renounced him"
+   },
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone sees in the stranger's kindness a type of the calling of the Gentiles"
+   }
   ],
   "themes": [
-   "A prophet who cannot leave his prison to deliver a message",
-   "One man standing out when others were silenced by fear",
-   "A promise given early so that its hearer would not run",
-   "Bare life counted as spoil after a shipwreck"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The word to Ebedmelech the Ethiopian",
+   "Thy life for a prey",
+   "Because thou hast put thy trust in me",
+   "Delivered in that day",
+   "Not given into the hand of the men thou fearest"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -411,8 +584,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }
