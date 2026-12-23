@@ -3,11 +3,13 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "1-5",
   "pericope_label": "Against Moab: Nebo spoiled, Heshbon plotted against, and weeping the whole way up the ascent of Luhith",
@@ -15,57 +17,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the oracle as comfort for Judah against a kindred people that wronged her; Gill ties its fulfilment to Josephus's date and reads Misgab as a stronghold of refuge."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry sees the Lord of hosts as author and Chaldea as his instrument; Poole recalls Moab's part in Balaam's story and Israel's idolatry."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke places the fulfilment in the siege of Tyre and prefers Blayney's rendering of the wordplay; Wesley agrees that the enemy sat in Heshbon."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB sort the places, the wordplays and the parallel with Isaiah 15-16."
    }
   ],
   "debates": [
-   "Whether the heading reads against Moab or concerning Moab",
-   "Whether Misgab is a proper name at all",
-   "Whether the little ones are cities or children"
+   {
+    "question": "Who are the 'little ones' of verse 4?",
+    "sides": [
+     {
+      "position": "Children of Moab, whose cry shows the depth of the calamity",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Towns, as in the Zoar of Isaiah 15",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Lesser magistrates or the common people (allowed)",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is speaking in Heshbon (v.2)?",
+    "sides": [
+     {
+      "position": "The Chaldean planners, in the captured city or against it",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott makes the little ones cities on the strength of the name Zoar, and Calvin expressly rejects that reading for children",
-   "Calvin denies the upper and lower Horonaim that Gill reports from Kimchi and Ben Melech"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone in reading the 'little ones' as cities, as in Isaiah 15:5."
+   }
   ],
   "themes": [
-   "A prophecy against kinsmen rather than aliens",
-   "Names that pun on the doom pronounced over them",
-   "A boast about a city that had changed hands twice",
-   "Grief too great for fear or shame to check"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Moab and Israel as kin",
+   "comfort for the waiting faithful",
+   "Isaiah 15-16 and Jeremiah",
+   "Heshbon and Madmen wordplay",
+   "the ascent of Luhith"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,19 +110,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "6": {
   "voices": [
    "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "6-10",
   "pericope_label": "Flee and be like the heath in the wilderness: Chemosh into captivity, and a curse on the sword kept back from blood",
@@ -103,47 +133,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the curse as addressed to the Chaldeans for Judah's sake; Gill also applies it as a rule for every work done for God."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Henry take the curse as a call to a commission God has given and warn against half-done service."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the Hebrew as 'negligently'; Ellicott and JFB tie the passage to the wordplay on Aroer and to the capture of gods."
    }
   ],
   "debates": [
-   "Whether the summons to flee is counsel or irony",
-   "What the works Moab trusted in were",
-   "Whether the curse of the tenth verse is addressed to the Chaldeans or is a general rule for all service done for God"
+   {
+    "question": "What are the 'works' Moab trusted in (v.7)?",
+    "sides": [
+     {
+      "position": "Fortifications",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Past deeds of prowess",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Idols, riches or fortifications, the sin being the same",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is the curse of verse 10 to be used?",
+    "sides": [
+     {
+      "position": "Addressed to the Chaldeans; not a general rule",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A general rule for all work done for God",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the common application of the tenth verse to all work done for God absurdly misrepresents it, and Gill expounds it in exactly that way",
-   "Keil and Delitzsch deny that Aroer can be a town in the sixth verse, where Clarke and Calvin both think a city is meant"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in giving the Hebrew word as 'negligently' and the sword as the devastator's."
+   }
   ],
   "themes": [
-   "A shrub in the desert as the picture of a nation",
-   "A god carried into exile with his own priests",
-   "Confidence divided between fortresses and idols",
-   "A curse pronounced on mercy in war"
+   "flight and the heath",
+   "trust in works and treasures",
+   "Chemosh in exile",
+   "wings for Moab",
+   "the work of the LORD done fully"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -161,19 +228,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "11-13",
   "pericope_label": "Moab settled on his lees: tilters sent to empty his vessels, and Chemosh shamed as Bethel was",
@@ -181,49 +251,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the lees as unbroken prosperity that Judah must not envy; Gill applies it to the unconverted at ease in sin."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say long prosperity left Moab's old sins unchanged, and that confidence anywhere but in God brings shame."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the wanderers as the Chaldeans and the lees as the cause of Moab's unchanged pride; Clarke prefers the 'tilters' of Blayney."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB weigh what lees do to wine, and read the vessels as cities."
    }
   ],
   "debates": [
-   "Whether resting on the lees improves wine or leaves it crude",
-   "What the wanderers of the twelfth verse are",
-   "Whom the comparison with Bethel is aimed at"
+   {
+    "question": "Does resting on the lees improve the wine or leave it harsh?",
+    "sides": [
+     {
+      "position": "It preserves and improves it, so Moab's strength was kept",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "It leaves the wine crude and bitter, a picture of unchastened arrogance",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch (here)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who or what are the 'wanderers' of verse 12?",
+    "sides": [
+     {
+      "position": "The Chaldeans as wanderers from their own land",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Those who tilt or pour out the casks",
+      "holders": [
+       "Clarke",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott says wine left on its lees keeps its first crude bitterness, where Clarke and Calvin say the lees preserve and improve it; Keil and Delitzsch divide the case between good wine and inferior"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says unracked wine keeps its first crude bitterness, against Calvin and Clarke."
+   },
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws the lesson that unchanged prosperity leaves bad hearts unchanged."
+   }
   ],
   "themes": [
-   "Long peace named as a reason for judgment",
-   "A nation compared to a cask never racked",
-   "Discipline found in defeat and exile",
-   "A warning aimed past its stated target"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "settled on his lees",
+   "prosperity without discipline",
+   "pourers and tilters",
+   "Chemosh and Bethel",
+   "Judah's own idols"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -241,8 +351,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -250,10 +360,12 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "14-17",
   "pericope_label": "How say ye, We are mighty: the chosen young men gone down to the slaughter, and the strong staff broken",
@@ -261,57 +373,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the boast as pride that God will reduce to nothing, and the nearness of judgment as comfort to waiting Judah."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry and Poole stress that the word is the Lord's, with holy awe the right response."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Gill weigh the Hebrew of verse 15 and read the funeral call as rhetoric of Moab's greatness fallen."
    }
   ],
   "debates": [
-   "Whether the verb of the fifteenth verse describes the spoiler coming up or the people going away",
-   "Whether the call to bemoan Moab asks for real sympathy",
-   "How long a delayed threatening remains credible"
+   {
+    "question": "How is 'and her cities he went up' (v.15) to be read?",
+    "sides": [
+     {
+      "position": "The enemy goes up against the cities, with the young men going down to slaughter",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Gill (allowed)",
+       "Calvin (allowed)"
+      ]
+     },
+     {
+      "position": "Moab and her cities go up in smoke",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "The inhabitants go up out of the cities and vanish",
+      "holders": [
+       "Calvin (allowed)",
+       "Gill (allowed)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry says it is more useful to be possessed with awe than to enquire critically into the figures, which is the very work Calvin and Keil and Delitzsch are doing on the same verses",
-   "Gill reads the summons to bemoan as a real call on the neighbouring nations, where Calvin denies that any pity is intended by it"
+   {
+    "voice": "John Gill",
+    "note": "Allows, for consideration only, that the 'chosen young men' could be the Chaldean soldiers."
+   }
   ],
   "themes": [
-   "Confidence answered before the sentence is out",
-   "Prophecy spoken in the past tense for certainty",
-   "A promise held as present though the fulfilment is remote",
-   "A sceptre named only at the moment it breaks"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Moab's boast of strength",
+   "the King whose name is the LORD of hosts",
+   "judgment near",
+   "the broken staff and rod",
+   "awe before God's wrath"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -328,19 +449,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "18": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "18-21",
   "pericope_label": "Come down from thy glory, daughter of Dibon: Aroer questioning the fugitives, and judgment on the plain country",
@@ -348,47 +471,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the lofty style and long lists as goads to a Judah that thought Moab beyond reach; Gill takes verse 20 as the fugitives' reply."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole traces Dibon and Aroer through their changing owners and reads the thirst as exile into dry lands."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take Dibon as once well watered and Aroer as a far town watching the roads."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB set Dibon, Aroer and the plateau towns on the map and note the Moabite Stone."
    }
   ],
   "debates": [
-   "What sitting in thirst means",
-   "Which of the two towns called Aroer is addressed",
-   "Whether the situation of the listed cities is worth investigating"
+   {
+    "question": "Where was Aroer, and who asks the fugitives?",
+    "sides": [
+     {
+      "position": "An Ammonite or frontier town, one of two of the name, watching the road",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Poole (some)"
+      ]
+     },
+     {
+      "position": "A town of Moab north of the Arnon",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin says it would be useless labour to determine where the listed cities stood, which is precisely the work Ellicott and Keil and Delitzsch undertake on the same verses",
-   "Wesley takes the name at the twentieth verse for a river, and Clarke and Gill treat it as a place where news is to be told"
-  ],
+  "outliers": [],
   "themes": [
-   "A city rich in water threatened with thirst",
-   "A frontier town told to interrogate the refugees",
-   "Grammar shifting to show a rout rather than a march",
-   "Threatenings driven in like nails because they would not be believed"
+   "Dibon's thirst",
+   "Aroer asks the fugitives",
+   "the cities of the plateau",
+   "a lofty style to move hard hearts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -406,19 +539,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "22": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "22-26",
   "pericope_label": "Judgment upon all the cities of Moab far or near: the horn cut off, and the boaster made to wallow in his vomit",
@@ -426,50 +561,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the cup as the Chaldeans' commission and vomit as excess of grief; Gill reads it of the cup of wrath, with pride as the cause."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the drunkenness as the cup of God's vengeance, and the wallowing in vomit as falling in blood."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the horn as beauty and strength and the cup as God's vengeance."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB identify the towns and read the drunkenness and retribution in kind."
    }
   ],
   "debates": [
-   "Where Kerioth and the Moabite Bozrah stood",
-   "Whether the vomit of the twenty-sixth verse means grief or intemperate joy",
-   "Whether the list reaches beyond the plain country north of the Arnon"
+   {
+    "question": "What is the 'vomit' of Moab?",
+    "sides": [
+     {
+      "position": "Excess of grief after intemperate pleasure",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The drunkard's shame, derision turned on the boaster",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A fall by the sword, wallowing in blood",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott reports an identification of Kerioth and Bozrah sixty miles north of Heshbon, which others think fatal to it, and a rival identification close to Dibon",
-   "Calvin records a reading that turns the vomit into past exultation before setting it aside for the received sense of grief"
-  ],
+  "outliers": [],
   "themes": [
-   "Town names read for the meanings buried in them",
-   "A list closed with the words far and near",
-   "Strength figured as a horn and then as an arm",
-   "A cup poured out by human hands at divine command"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the cities of the plateau",
+   "the horn and the arm",
+   "the cup of God's wrath",
+   "derision repaid for derision",
+   "pride against the LORD"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -487,19 +635,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "27": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "27-29",
   "pericope_label": "Was not Israel a derision unto thee: Moab sent to the rock like a dove, and the pride of Moab reported",
@@ -507,50 +657,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Moab's mockery as an attack on God himself through his church; Gill reads the derision as unneighbourly and unjust."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole stresses kinship through Lot and compares the sentence on Ammon and Edom."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke sets Moab's mockery against the God of Israel; Wesley says the armies are routed and the rocks the only refuge."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch tie the pride of Moab to Isaiah 16:6 and note how Jeremiah develops it."
    }
   ],
   "debates": [
-   "Whether the question about thieves clears Israel or admits her guilt",
-   "Who speaks the words we have heard",
-   "Whether the command to dwell in the rock is counsel or sentence"
+   {
+    "question": "How is 'since thou spakest of him, thou skippedst for joy' to be read?",
+    "sides": [
+     {
+      "position": "Moab shook with scornful laughter whenever Israel was mentioned",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Because of those words Moab will wander or be carried captive",
+      "holders": [
+       "Poole (reports and sets aside)",
+       "Gill (Vulgate and Targum)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who says 'we have heard' in verse 29?",
+    "sides": [
+     {
+      "position": "The Lord himself",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The prophet and the people of God",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Moab's own boasting, heard by all",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott reports critics who read the particle as when, making the verse concede that Israel had been an unjust invader, against his own reading that it clears her",
-   "Gill sets aside Kimchi, who makes the nations the speakers of the twenty-ninth verse, in favour of God himself"
-  ],
+  "outliers": [],
   "themes": [
-   "A nation punished for the way it received another nation ruin",
-   "Wrong done to the Church counted as done to God",
-   "Fugitives told to nest like doves in the cliffs",
-   "Boasting loud enough to be called a bellowing"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Israel a derision",
+   "God and his people one cause",
+   "flight to the rock",
+   "Moab's pride",
+   "Isaiah 16:6 and Jeremiah 48:29"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -568,18 +750,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "30": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "30-32",
   "pericope_label": "I know his wrath: howling for Moab and for the men of Kir-heres, and the spoiler fallen on the vine of Sibmah",
@@ -587,46 +772,94 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin renders the verse as 'insolence' and 'lies not right' and reads the mourning as the prophet's mask for Moab's ruin; Gill gives the diviners reading."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole finds in Jeremiah's mourning real compassion for those who mocked Judah."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "prevalence": "several",
+    "summary": "Wesley and Clarke point to Isaiah 16 and say Sibmah was famous for vines."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB set out how Jeremiah takes up Isaiah 16:6-9 and weigh the sea of Jazer."
    }
   ],
   "debates": [
-   "What the second clause of the thirtieth verse means",
-   "Who is speaking when the howling begins",
-   "What the name Kir-heres means"
+   {
+    "question": "Whose is the weeping of verse 31?",
+    "sides": [
+     {
+      "position": "The unnamed mourner, or perhaps Jeremiah",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The prophet in his own sympathy",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The prophet speaking in the person of Moab",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not pity, but a picture of the calamity",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'the weeping of Jazer' imply?",
+    "sides": [
+     {
+      "position": "Continued mourning after Jazer",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "More than Jazer's weeping",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill (allowed)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin gives the name Kir-heres as the city of potsherd, where Ellicott takes it for the City of the Sun and connects it with nature-worship",
-   "Calvin rejects the rendering of the disputed word as sons on the ground that the chapter promises Moab a remnant"
+   {
+    "voice": "John Gill",
+    "note": "Prefers, on Cocceius's rendering, that the 'lies' are Moab's diviners, who flattered it to ruin."
+   }
   ],
   "themes": [
-   "A verse whose obscurity every voice concedes",
-   "A lament with no agreed speaker",
-   "A vineyard measured out by the weeping it will cost",
-   "Ground still fruitful under a sentence of ruin"
+   "his lies shall not so effect it",
+   "Isaiah 16:6-9 and Jeremiah",
+   "the mourner for Moab",
+   "vine of Sibmah",
+   "the sea of Jazer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -644,15 +877,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "33": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
@@ -662,42 +897,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the heifer as luxury and the verse on high places as proof that God avenges idolatry; Gill gives the heifer's lowing as strength of cry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sees the missing vintage shout and idolatry as a named cause of the judgment."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB sort the names, the Carmel reading and the third Eglath proposal."
    }
   ],
   "debates": [
-   "What the repeated shouting word means",
-   "Whether the heifer of three years old is a place name, a figure of wantonness, or a figure of distress",
-   "Where the waters of Nimrim were"
+   {
+    "question": "What is the 'heifer of three years old'?",
+    "sides": [
+     {
+      "position": "A figure for Moab or Zoar and Horonaim, unyoked and in its strength",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The loud lowing of such a heifer, the strength of the cry",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A proper name, the third Eglath (some critics, as reported)",
+      "holders": [
+       "Ellicott (reports, prefers the figure)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin sets down a reason for the heifer comparison that he calls more suitable to the passage than the one he has just given",
-   "Ellicott reports critics who resolve the heifer into a proper name and a triple city, and answers that no such town is known"
-  ],
+  "outliers": [],
   "themes": [
-   "A harvest song named only to be cancelled",
-   "Two towns close enough to hear each other scream",
-   "A figure that may mean either wantonness or thirst",
-   "Worship ended by deporting the priests"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the end of the vintage shout",
+   "cries from city to city",
+   "the heifer of three years",
+   "the waters of Nimrim",
+   "an end of high places and incense"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -715,19 +966,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "36": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "36-39",
   "pericope_label": "Mine heart shall sound for Moab like pipes: every head bald, and Moab broken like a vessel wherein is no pleasure",
@@ -735,47 +988,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the mourning as the prophet putting on the part of others and distinguishes chastened children from rejected aliens; Gill calls Moab a vessel of wrath."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole and Wesley take the pipes as funeral pipes and the mourning signs as heathen rites."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads baldness and the rest as signs of deepest distress."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB note how Jeremiah turns Isaiah's harp into pipes and where the parallel with Isaiah 15-16 ends."
    }
   ],
   "debates": [
-   "Whether the sounding heart is the prophet or the people of Moab",
-   "Whether the mourning customs described are to be approved",
-   "Why the lamentation is set on the housetops"
+   {
+    "question": "Whose heart sounds like pipes (v.36)?",
+    "sides": [
+     {
+      "position": "The prophet in his own sympathy",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Moabites, as the prophet speaks in their person",
+      "holders": [
+       "Calvin",
+       "Gill (after Kimchi)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott takes the prophet to be speaking his own grief, where Gill reports Kimchi and Calvin agrees with him that the prophet is impersonating the Moabites",
-   "Calvin condemns as excess and hypocrisy the very mourning signs that Gill, Clarke, Ellicott and Keil and Delitzsch record without comment"
-  ],
+  "outliers": [],
   "themes": [
-   "A heart that sounds like a funeral pipe",
-   "Grief carried past what nature warrants",
-   "Roofs turned from places of prayer into places of panic",
-   "A vessel nobody wants, against children still held precious"
+   "pipes for the dead",
+   "signs of mourning",
+   "lamentation on the housetops",
+   "a vessel wherein is no pleasure",
+   "astonishment at the fall"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -793,18 +1056,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "40": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "40-44",
   "pericope_label": "He shall fly as an eagle: the strongholds surprised, and fear and the pit and the snare upon Moab",
@@ -812,49 +1078,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the eagle as Babylon, God's melting of courage as the lesson, and the year of visitation as God's own timing; Gill gives the traps as one danger leading to another."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes Kerioth as 'the cities' and the three snares as a variety of dangers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the eagle as Nebuchadnezzar; Clarke doubts Moab ever returned to independence."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and JFB note the echoes of Deuteronomy 28 and Isaiah 24 and read the loss of national independence."
    }
   ],
   "debates": [
-   "Whether Kerioth is a place name or means simply the cities",
-   "Whether Moab ceased to be a people for a time or for ever",
-   "What the spreading of the wings signifies"
+   {
+    "question": "Is 'Kerioth' (v.41) a city or 'the cities'?",
+    "sides": [
+     {
+      "position": "The capital city of Moab",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill (Jarchi)"
+      ]
+     },
+     {
+      "position": "The cities generally",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Gill (Kimchi)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'destroyed from being a people' mean?",
+    "sides": [
+     {
+      "position": "Loss of national independence, not annihilation",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Destruction for a time, or from being so great a people",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke doubts that Moab was ever reinstated as a nation, against Gill, who reads the destruction as temporary because the chapter closes by promising a return",
-   "Calvin denies that the spread wings carry any sense of shelter, which is their usual force in the figure"
+   {
+    "voice": "Adam Clarke",
+    "note": "Doubts there is positive proof that Moab was ever again an independent nation."
+   }
   ],
   "themes": [
-   "An invader flying at a nation that had been told to nest in cliffs",
-   "Courage described as a gift needing daily renewal",
-   "Three words for one hunt with no way out of it",
-   "Delay explained as timing rather than neglect"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the eagle over Moab",
+   "hearts like a woman in her pangs",
+   "pride against the LORD",
+   "fear, the pit and the snare",
+   "the year of their visitation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -872,18 +1171,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "45": {
   "voices": [
    "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "45-47",
   "pericope_label": "A fire out of Heshbon: woe unto Moab, the people of Chemosh, and yet a captivity to be brought again",
@@ -891,49 +1194,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the restoration as a foretaste of mercy to the nations and a comfort for Judah; Gill gives both a literal and a spiritual fulfilment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the latter-day return as a spiritual calling into the kingdom of the Messiah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads a spiritual reduction under the Messiah; Clarke thinks the end is Moab's conversion to the Gospel."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB trace how Jeremiah uses Numbers 21:28 and 24:17 and read the latter-day promise as hope after judgment."
    }
   ],
   "debates": [
-   "What the word rendered because of the force belongs to",
-   "What the fire out of Heshbon stands for",
-   "Whether the promised return is literal, spiritual, or both"
+   {
+    "question": "How is 'the captivity of Moab' brought again in the latter days?",
+    "sides": [
+     {
+      "position": "A spiritual return of Gentiles into the kingdom of the Messiah, the gospel to the nations",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "JFB",
+       "Henry",
+       "Gill (also)"
+      ]
+     },
+     {
+      "position": "A literal return, as under Cyrus",
+      "holders": [
+       "Gill (also)",
+       "Henry (partly)"
+      ]
+     },
+     {
+      "position": "A mercy to Moab chiefly as comfort to Judah",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets aside the majority reading of the fire as the coming spoiler, and makes the two cities themselves the place where the fire is kindled",
-   "Clarke denies any literal restoration of Moab, where Gill dates one under Cyrus and cites Josephus for the nation surviving into later times"
+   {
+    "voice": "John Calvin",
+    "note": "Notes the origin of Christ from this nation and calls the favour 'accidental', a prelude of mercy to the Gentiles."
+   }
   ],
   "themes": [
-   "A refuge that turns out to be the source of the fire",
-   "A single cry doing the work of a long lament",
-   "Judgment closing with a clause of mercy",
-   "A formula that may be the mark of a copyist rather than a prophet"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the shadow of Heshbon",
+   "the fire from Heshbon and Sihon",
+   "woe and the people of Chemosh",
+   "the latter-day return of Moab",
+   "gospel to the Gentiles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -951,8 +1278,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

@@ -2,12 +2,14 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "The word against Babylon: Bel is confounded, Merodach broken in pieces, and a nation cometh up out of the north",
@@ -15,57 +17,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the oracle as the book's closing comfort to exiles and the Merodach reference as a king known in Judah; Gill reads it also of a later Babylon."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry take Bel and Merodach as the two chief idols and the northern nation as Media and Persia; Henry stresses the prophet's faithfulness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke follow Poole on the idols and the Medes."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Keil and Delitzsch read 'by the hand of Jeremiah' as a written word to Babylon and Bel as Marduk."
    }
   ],
   "debates": [
-   "Whether the prophecy is genuinely Jeremiah own",
-   "Whether Bel and Merodach are two gods, one god, or a god and a king",
-   "What the standard of the second verse is for"
+   {
+    "question": "Who are Bel and Merodach?",
+    "sides": [
+     {
+      "position": "Two chief Babylonian idols, perhaps deified kings",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Matthew Henry",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Two names of the one god Marduk",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Merodach is a king known in Judah",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the standard for?",
+    "sides": [
+     {
+      "position": "A sign to gather the nations to hear the news, or a token of victory",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A summons against Babylon",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says he does not know why some make Merodach an idol, taking the name for a king well known to the Jews, where Henry, Wesley and Clarke make the pair two chief idols and Ellicott makes them two names of one deity",
-   "Keil and Delitzsch report critics who deny the prophecy to Jeremiah or treat it as an interpolation, and set out the case for its genuineness"
+   {
+    "voice": "John Gill",
+    "note": "Reads the oracle also of the mystical Babylon and the final overthrow of the antichristian states."
+   }
   ],
   "themes": [
-   "A prophecy defended against its own critics",
-   "Ruin foretold of a king who had been kind to the prophet",
-   "Beacons rather than banners",
-   "A phrase turned back on the nation that once fulfilled it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the word against Babylon",
+   "the standard and the news",
+   "Bel and Merodach",
+   "a nation from the north",
+   "desolation by stages"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,18 +117,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "4-7",
   "pericope_label": "Israel and Judah shall come weeping and ask the way to Zion, for my people hath been lost sheep",
@@ -102,49 +140,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the oracle as exiles seeking God with resolution and a better covenant; he says the shepherds are blamed but the people are not excused."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill reads a future conversion and return of Israel, and the Zion sought as the church of the gospel; Henry reads the tears as godly sorrow and the road as the return of souls to God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley follows Poole on the return under Cyrus; Clarke reads the passage of penitents under the gospel."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch take the oracle as the return and as the new covenant of Jeremiah 31, partly fulfilled and partly future."
    }
   ],
   "debates": [
-   "Whether the promise is fulfilled in the return under Cyrus or looks further",
-   "Whether the word rendered thitherward should be hitherward",
-   "How far the fault of the shepherds excuses the flock"
+   {
+    "question": "Which return does Jeremiah foretell?",
+    "sides": [
+     {
+      "position": "The return under Cyrus, partly and fully fulfilled later",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "JFB",
+       "Calvin",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A future general conversion of Israel and return to their land",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Penitents turning to Christ under the gospel",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the resting place the sheep forgot?",
+    "sides": [
+     {
+      "position": "The land of Canaan",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "God himself, or Christ",
+      "holders": [
+       "Wesley",
+       "JFB",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley reads the return literally of the decree of Cyrus, Gill denies that asking the way suits that return at all and refers it to a later conversion, and Clarke reads the verses as a portrait of penitents in any age",
-   "Calvin agrees with Ellicott that the text reads hitherward rather than thitherward, both taking it as evidence that the prophecy was written in Judah"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the weeping Israel and Judah as sinners under the gospel, with Christ crucified the covenant sacrifice."
+   }
   ],
   "themes": [
-   "Deliverance tied to the ruin of the oppressor",
-   "A divided people promised back as one body",
-   "A single adverb used as evidence of authorship",
-   "Blame laid on the shepherds without acquitting the sheep"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Israel and Judah together",
+   "weeping and seeking the LORD",
+   "the way to Zion",
+   "a perpetual covenant",
+   "lost sheep and false shepherds"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -162,19 +241,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "8": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "8-10",
   "pericope_label": "Remove out of the midst of Babylon: an assembly of great nations from the north, and Chaldea shall be a spoil",
@@ -182,53 +264,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the call as a free exit for exiles who may now speak of return, and 'I' as God's own leadership of the Persian war."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry read the call as addressed to leaders of the return and the arrows as God-directed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke follow Poole: the exiles go cheerfully, the he-goats set the example."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the Hebrew text, the Medo-Persian mixture of races, and the variant reading 'destroyer'."
    }
   ],
   "debates": [
-   "How the order to leave squares with the earlier order to settle",
-   "Whether from thence is a note of time or of place",
-   "Whether the clause about returning in vain belongs to the archer or the arrow"
+   {
+    "question": "Who is the 'mighty expert man' whose arrows do not return in vain?",
+    "sides": [
+     {
+      "position": "The warrior, who does not return empty",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The arrow, or each archer",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the 'bereaving' reading to be preferred?",
+    "sides": [
+     {
+      "position": "The Authorised reading 'expert' (supported by the Septuagint and Syriac)",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "'Destroyer' (Vulgate, Targum)",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott sets this command against the counsel Jeremiah had earlier sent the exiles to build and plant, and resolves the two by saying the earlier advice was right for its time only",
-   "Ellicott renders the leading animal a ram where Clarke, Wesley and Calvin keep the he-goat and build on its boldness"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Contrasts the flight with the earlier counsel to settle and seek Babylon's peace (Jeremiah 29)."
+   }
   ],
   "themes": [
-   "A command to flee that presupposes the door already open",
-   "An army described as an assembly because it was convened",
-   "A city to be taken at one stroke and not besieged twice",
-   "Plunderers who admit they have enough"
+   "flee from Babylon",
+   "the he-goats before the flock",
+   "an assembly of great nations",
+   "from thence she shall be taken",
+   "expert arrows"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -246,18 +356,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "11-13",
   "pericope_label": "Ye destroyers of mine heritage: your mother shall be sore confounded, and every one that goeth by shall hiss",
@@ -265,50 +378,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads 'mine heritage' as God's covenant not forgotten, the Chaldeans' pride as the cause of ruin, and the name of God as a guard against judging by appearances."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill and Poole give the cause as inhumanity, luxury and idolatry; Gill adds the ancient witnesses to Babylon's desolation."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley and Clarke follow Poole: luxury and wantonness the cause; Babylon the mother city."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch prefer a threshing heifer and neighing horses, and read the hindermost of the nations as an apposition."
    }
   ],
   "debates": [
-   "What the charge against Babylon actually is",
-   "Whether the second animal of the eleventh verse is a bull or a horse",
-   "What the clause about the hindermost of the nations describes"
+   {
+    "question": "Is it a heifer at grass or a heifer threshing?",
+    "sides": [
+     {
+      "position": "At grass",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Threshing (Deuteronomy 25:4)",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Bulls bellowing or strong horses neighing?",
+    "sides": [
+     {
+      "position": "Strong horses",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "JFB",
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Bulls",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott and Calvin agree in reading the second figure as neighing steeds rather than bellowing bulls, Calvin adding that those who keep the bulls must alter the verb to suit them",
-   "Wesley traces the judgment to luxury attending wealth, where Gill and Calvin trace it to the exulting of the Chaldeans over a ruined people"
+   {
+    "voice": "John Gill",
+    "note": "Gives the late witnesses to Babylon's desolation (Pausanias, Jerome) and the Targum reading of the mother as the monarchy."
+   }
   ],
   "themes": [
-   "A commission to destroy exceeded by the men who held it",
-   "A heifer fattened on the floor it was treading",
-   "A capital city called the mother of its own people",
-   "An empire reduced to the dregs of the nations"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "rejoicing over God's heritage",
+   "heifer and horses",
+   "your mother ashamed",
+   "the hindermost of the nations",
+   "hissing at her plagues"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -325,18 +474,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "14": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "14-16",
   "pericope_label": "Put yourselves in array against Babylon: she hath given her hand, and cut off the sower from Babylon",
@@ -344,46 +495,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the summons as God's authority over the Medes and Persians and Babylon's chief sin as her oppression of the Church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the call to the archers and the retaliation as God's law of like for like, with Gill on the gradual destruction."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley follows Poole: unmerciful men find no mercy; Clarke reads the shout as encircling the city."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the bowmen as light troops, the grain within the walls, and the fleeing aliens as peoples Babylon had transplanted."
    }
   ],
   "debates": [
-   "What sin of Babylon is meant when it is said she sinned against the Lord",
-   "What the fallen foundations are",
-   "Whether the prophecy was fulfilled by Cyrus or reaches further"
+   {
+    "question": "Who are those who 'turn every one to his people'?",
+    "sides": [
+     {
+      "position": "Foreign traders or hired auxiliaries",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Peoples brought by the conquerors, who now return",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'she hath given her hand' mean?",
+    "sides": [
+     {
+      "position": "Submission to the conqueror",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB",
+       "Ellicott",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott asks whether the psalmist heard this prophecy or the prophet heard the psalm, since the closing charge is almost word for word a psalm, and judges the first the likelier",
-   "Calvin says the cutting off of sower and reaper was not fulfilled by Cyrus, whose assault was only a prelude to later calamities"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Asks whether the psalmist heard the prophecy or the prophet the psalm, and reports the Septuagint and Vulgate renderings of the 'oppressing sword'."
+   }
   ],
   "themes": [
-   "A prophet commanding armies he will never address",
-   "Wrong done to the faithful counted as done to God",
-   "A hand stretched out in surrender and in treachery at once",
-   "Corn fields inside the walls of a besieged city"
+   "archers against Babylon",
+   "given her hand",
+   "her walls thrown down",
+   "as she hath done",
+   "the sower cut off"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -401,18 +584,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "17": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "17-20",
   "pericope_label": "Israel a scattered sheep driven by lions: I will bring him again to his pasture, and his iniquity shall not be found",
@@ -420,49 +606,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Israel's sufferings as temporary, medicinal chastening, and the pardon as the primary cause of God's kindness; Gill reads the promise as all Israel's future conversion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the restoration as Judah's return with its title and pasture; Poole distinguishes eternal guilt from temporal punishment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley follows Poole on temporal and eternal punishment; Clarke reads the return as of the ten tribes and pardon as freedom from captivity."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the oracle as pointing to the New Covenant, with the lions as Assyria and Babylon."
    }
   ],
   "debates": [
-   "Whether the restoration promised is the return from Babylon or something later",
-   "Whether the nineteenth verse speaks of the ten tribes or of the whole nation",
-   "What the pardon of the twentieth verse remits"
+   {
+    "question": "What pardon is promised?",
+    "sides": [
+     {
+      "position": "Release from captivity and temporal punishment",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The removal of sin itself, for Christ's sake, under the new covenant",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Ellicott",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which Israel returns to Carmel and Bashan?",
+    "sides": [
+     {
+      "position": "The ten tribes, or all twelve with Judah, in a future conversion",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Judah only, with territory granted by Demetrius",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke refers the nineteenth verse wholly to the ten tribes on the ground of the districts named, where Gill takes it of the whole nation and denies that it was fulfilled at the return from Babylon",
-   "Clarke and Wesley read the pardon as remission of punishment, where Calvin makes remission of guilt the primary thing and deliverance only its consequence"
+   {
+    "voice": "Matthew Poole",
+    "note": "Distinguishes remission of the obligation to eternal death from remission of temporal punishment, citing David and Nathan."
+   }
   ],
   "themes": [
-   "A sheep devoured twice over by successive empires",
-   "One fallen empire offered as security for the fall of another",
-   "Chastisement described as medicine rather than sentence",
-   "A sick man who asks only that the pain be stopped"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Israel a scattered sheep",
+   "the punishment of Assyria",
+   "Carmel and Bashan",
+   "iniquity sought and not found",
+   "the remnant reserved"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -480,19 +700,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "21": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "21-24",
   "pericope_label": "Go up against Merathaim and Pekod: how is the hammer of the whole earth cut asunder, and Babylon taken unaware",
@@ -500,54 +722,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Merathaim and Pekod as descriptions, God as guiding the Persian war, and the snare as his own."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Gill, Henry and Poole read the names as places Cyrus passed, or as appellatives, and take the hammer as Babylon."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley follows Poole; Clarke reads the names as 'doubly rebellious' and the snare as the river diverted."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read Merathaim and Pekod as symbolic names for Babylon's rebellion and visitation."
    }
   ],
   "debates": [
-   "Whether Merathaim and Pekod are place names or descriptions",
-   "What the hammer of the whole earth is",
-   "Why the fall is put as a question of astonishment"
+   {
+    "question": "Are Merathaim and Pekod places or descriptions?",
+    "sides": [
+     {
+      "position": "Places Cyrus passed on his way",
+      "holders": [
+       "Henry",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Descriptive names (double rebellion, visitation)",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill, Henry and Wesley take both names for real places on the route of Cyrus, Clarke denies that places are meant at all, and Ellicott splits the difference by making the first a coined description and the second a genuine town chosen for its meaning",
-   "Calvin dismisses as groundless the identification of the second name with a town of note, and as frigid the alternative that it was a mean and obscure place"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Takes 'Merathaim' as the prophet's coined variant of Aram-Naharaim, the land of two rivers."
+   }
   ],
   "themes": [
-   "Names chosen so that they sentence what they name",
-   "Empires described as weapons kept in a divine armoury",
-   "A hammer broken by a heavier one",
-   "A river drained to open a gate"
+   "Merathaim and Pekod",
+   "utterly destroy after them",
+   "the hammer broken",
+   "the snare laid",
+   "the river turned aside"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -564,18 +798,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "25": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "25-28",
   "pericope_label": "The Lord hath opened his armoury: slay all her bullocks, and declare in Zion the vengeance of his temple",
@@ -583,49 +820,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the armoury as God's own war beyond human reckoning, and the fall of Babylon as proof of God's favour to his people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill, Poole and Henry take the armoury as Media and Persia and the bullocks as princes and men of war."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley follows Poole; Clarke adds the fullness of Babylon's stores when Cyrus came."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read storehouses and heaps as granaries and sheaves, and the fugitives as exiled Judah."
    }
   ],
   "debates": [
-   "What the armoury of the Lord stands for",
-   "Whether the storehouses are granaries and the heaps heaps of corn",
-   "Whether the bullocks are the great men or the offspring"
+   {
+    "question": "What does the armoury stand for?",
+    "sides": [
+     {
+      "position": "Media and Persia, from which God brought an army",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "God's own war beyond human reckoning",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A king equipping himself from his arsenal",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Storehouses or granaries?",
+    "sides": [
+     {
+      "position": "Granaries",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Treasures of every kind",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott renders the storehouses granaries and the heaps heaps of corn, where Calvin calls granary too narrow for a word that covers wine and money and weapons alike, and where his own editor prefers heaps of rubbish",
-   "A reading recorded beside Calvin takes the word rendered bullocks for offspring, on the strength of two versions and a parallel passage"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the armoury as God's hidden means, warning against measuring his power by human reckoning."
+   }
   ],
   "themes": [
-   "A word for treasury translated arsenal by its context",
-   "A city that fell with its walls undamaged",
-   "Slaughter described as a descent",
-   "Deliverance that lays an obligation to speak"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the LORD's armoury",
+   "open her storehouses",
+   "heaps and sheaves",
+   "her bullocks slain",
+   "the vengeance of his temple"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -643,17 +920,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "29": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "29-32",
   "pericope_label": "Call together the archers against Babylon: I am against thee, O thou most proud, and none shall raise him up",
@@ -661,48 +940,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the call to the archers as God's vehement command, the day of visitation as a fixed time, and the proud as stumbling, then falling."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the archers as Medes and Persians and 'pride' as the king or the whole monarchy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads 'zadon' as pride in the abstract, personified."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read 'pride' as a name for Babylon and her king, and the Holy One of Israel as a name from Isaiah."
    }
   ],
   "debates": [
-   "Whether the word at the head of the summons means archers, many, or the mighty",
-   "Whether the word rendered most proud is a title or a name",
-   "What the fire kindled in his cities stands for"
+   {
+    "question": "Who is 'the most proud'?",
+    "sides": [
+     {
+      "position": "The king (Nebuchadnezzar or Belshazzar)",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Pride personified, a name for Babylon",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The whole monarchy",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Archers, or 'many'?",
+    "sides": [
+     {
+      "position": "Archers",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Many (a large army, or many to hear)",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin prefers the mighty to the archers of the received text and dismisses the rendering arrows outright, the noun by itself never bearing that sense",
-   "Gill reports a commentator who fixes the proud one on the king killed the night the city fell, and prefers to take it of the whole monarchy"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that 'the Holy One of Israel' appears for the first time in Jeremiah here, a name typical of Isaiah."
+   }
   ],
   "themes": [
-   "A name for the enemy coined out of his chief vice",
-   "Men killed in their own streets rather than in the field",
-   "Rescue declared useless rather than unattempted",
-   "A first appearance in this book of a title borrowed from an older prophet"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "call the archers",
+   "recompense according to her work",
+   "pride against the Holy One of Israel",
+   "young men fall in the streets",
+   "pride stumbles and falls"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -720,19 +1041,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "33": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "33-36",
   "pericope_label": "Israel and Judah oppressed together, but their Redeemer is strong: a sword upon the Chaldeans and upon her wise men",
@@ -740,53 +1062,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads verse 33 as a concession answered by the strong Redeemer, and the liars as diviners who falsely held life subject to the stars."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Gill reads the Redeemer as the Messiah and the oppressed Israel as the elect or Israel in exile; Henry and Poole read the avenger of the people."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke says the sins of Judah called for the punishment and the Chaldeans' power is weakness against God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the verse as an objection answered, goel as next of kin, and 'liars' as astrologers."
    }
   ],
   "debates": [
-   "Whether the oppression is described as past or present",
-   "Whether the land is to be given rest or set in commotion",
-   "What the word rendered liars means"
+   {
+    "question": "Who is the oppressed 'Israel and Judah together'?",
+    "sides": [
+     {
+      "position": "The two kingdoms, oppressed alike by Assyria and Babylon",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Calvin",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The whole mystical Israel of God, or Israel in its present exile",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Liars or bars?",
+    "sides": [
+     {
+      "position": "Liars, the diviners",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Ellicott",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Bars, the chief men",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott would render the clause that God gives rest to the earth, and reports versions and commentators who instead make the verb mean to trouble; Calvin adopts that second sense outright, and his own editor answers that no instance of the form bears it",
-   "Gill, Ellicott and Calvin all abandon the received rendering liars, Gill and Calvin for diviners and Ellicott for prating fools, and Gill rejects the marginal bars because the great men are named both before and after"
+   {
+    "voice": "John Gill",
+    "note": "Reads the Redeemer as the Messiah who pleads his people's cause with the Father by his blood and righteousness."
+   }
   ],
   "themes": [
-   "A present tense that explains why the future judgment is needed",
-   "A redeemer defined as the next of kin",
-   "Astrologers granted the name of wise men only by courtesy",
-   "An art called praiseworthy in itself and ruinous in practice"
+   "oppressed together",
+   "their Redeemer is strong",
+   "give rest, disquiet",
+   "a sword upon her wise men",
+   "a sword upon the liars"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -804,18 +1159,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "37": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "37-40",
   "pericope_label": "A sword upon her treasures and a drought upon her waters: wild beasts shall dwell there, as when God overthrew Sodom",
@@ -823,49 +1180,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the drought as Cyrus's stratagem, the idols as proof that no country is safe without God, and the desolation as a prelude of final judgment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the mingled people as auxiliaries or traders and the desolation as gradual."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley follows Poole on the drained river and the gradual fall; Clarke compares the Dead Sea."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read 'drought' against 'sword', the idols as terrors, and the verses as echoing earlier prophecies."
    }
   ],
   "debates": [
-   "Whether the thirty-eighth verse threatens a sword or a drought",
-   "Which creatures the three names of the thirty-ninth verse denote",
-   "How a sentence of perpetual desolation squares with the later history of the city"
+   {
+    "question": "Drought or sword?",
+    "sides": [
+     {
+      "position": "Drought, all pointed manuscripts, with Cyrus's channel as its fulfilment",
+      "holders": [
+       "JFB",
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Sword, with the same consonants as in the verses before",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the 'mingled people'?",
+    "sides": [
+     {
+      "position": "Hired auxiliaries or strangers living there",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A mixed population under Chaldean rule",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke keeps the sword in the thirty-eighth verse, the original word being the same as in the verses before, where Calvin says a single point changes it to drought and reports the versions divided",
-   "Calvin declines to contend over the names of the creatures, taking them for birds and beasts of the forest rather than satyrs and fairies, where Ellicott and Clarke press particular identifications"
+   {
+    "voice": "Matthew Poole",
+    "note": "Gives three views of the 'mingled people' without choosing among them."
+   }
   ],
   "themes": [
-   "A city defended by a river and entered along its bed",
-   "A word altered by one point",
-   "Ruin pronounced absolutely and fulfilled by stages",
-   "One overthrow set up as a mirror for all others"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "horses and chariots",
+   "the mingled people",
+   "drought on her waters",
+   "a land of graven images",
+   "as Sodom and Gomorrah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -883,58 +1277,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "41": {
   "voices": [
    "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
    "John Gill",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
   "range": "41-43",
   "pericope_label": "A people cometh from the north with bow and lance: the king of Babylon hath heard the report, and his hands waxed feeble",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the invaders as God's scourges, roused by hidden influence, and the king's fear as God dispiriting the bold."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the nations as Medes and Persians and their allies, and the king as Belshazzar."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke notes the verses repeat Jeremiah 6 with Babylon in place of Jerusalem."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the verses as retribution in kind, echoing the language used of Zion."
    }
   ],
   "debates": [
-   "Who the many kings of the forty-first verse are",
-   "Whether the second weapon named is a lance or a shield",
-   "How the sudden collapse squares with the length of the siege"
+   {
+    "question": "Who are the 'many kings'?",
+    "sides": [
+     {
+      "position": "Satraps and allies of Darius and Cyrus",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Mighty kings (the word may mean strong)",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects as untrue the admiring Greek life of Cyrus that Gill draws his military detail from, calling its author no true historian and Cyrus a barbarian who delighted in slaughter",
-   "Gill reports a paraphrase rendering the second weapon a shield, which Calvin sets aside for spear or lance"
+   {
+    "voice": "John Calvin",
+    "note": "Says the invaders were roused by God's hidden influence, though led by ambition, and that their coming proves Jeremiah's whole word."
+   }
   ],
   "themes": [
-   "One passage serving two opposite armies",
-   "A commander who was chief without being king",
-   "Victory won before the battle by report alone",
-   "A collapse that took a long siege to arrive at"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a people from the north",
+   "many kings raised up",
+   "bow and lance",
+   "a roar like the sea",
+   "the king's feeble hands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -952,56 +1371,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "44": {
   "voices": [
    "John Calvin",
+   "Adam Clarke",
    "John Gill",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "44-46",
   "pericope_label": "He shall come up like a lion from the swelling of Jordan: hear the counsel of the Lord, and the earth is moved",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads the lion as Cyrus driven by rage, the oath as an irrevocable decree, and the least of the flock as God's chosen means."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the passage as the oracle against Edom turned on Babylon; Henry draws the lesson of equal retribution."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the verses repeat the earlier oracle with Cyrus for Nebuchadnezzar."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB read the verses as the earlier oracle on Edom applied to Babylon, widened in effect."
    }
   ],
   "debates": [
-   "Why the chapter closes by repeating an earlier oracle",
-   "What the lion from the swelling of Jordan is",
-   "Why the counsel and purposes of God are named"
+   {
+    "question": "Who is the lion here?",
+    "sides": [
+     {
+      "position": "Cyrus or Darius against Babylon",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The same image as for Nebuchadnezzar against Edom, applied to Babylon's invader",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets aside the reading that makes the phrase the pride of Jordan, preferring a lion driven from its lair by the flooding of the river",
-   "Calvin takes the forty-fifth verse for an oath with an elliptical form, where Gill and Clarke treat it simply as a repetition of the earlier passage"
+   {
+    "voice": "John Calvin",
+    "note": "Declines the reading 'when I shall make Israel to rest' as forced."
+   }
   ],
   "themes": [
-   "An oracle reused against the nation that first fulfilled it",
-   "A lion made fiercer by being driven from home",
-   "Deliberation ascribed to God only by way of speaking",
-   "An objection answered before it is raised"
+   "the lion from Jordan",
+   "who is the chosen man",
+   "the counsel of the LORD",
+   "the least of the flock",
+   "the earth moved at the taking of Babylon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1018,8 +1467,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  }

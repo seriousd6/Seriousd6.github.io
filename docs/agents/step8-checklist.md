@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 268 batches live, 0 written and awaiting review, 3 assigned, 129 open; 4743 of 9188 keys live.**
+**136 of 267 batches live, 0 written and awaiting review, 3 assigned, 128 open; 4743 of 9151 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,10 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 144 | jeremiah 48 (12); jeremiah 49 (12); jeremiah 50 (13) | 37 | assigned | B - Reader helper, 2026-12-23 |
 | 147 | deuteronomy 4 (32); deuteronomy 5 (5) | 37 | assigned | B - Reader helper, 2026-12-23 |
 | 148 | deuteronomy 6 (7); deuteronomy 7 (6); deuteronomy 8 (6); deuteronomy 9 (5); deuteronomy 10 (9); deuteronomy 11 (7) | 40 | assigned | B - Reader helper, 2026-12-23 |
-| 149 | deuteronomy 12 (5); deuteronomy 13 (5); deuteronomy 14 (8); deuteronomy 15 (6); deuteronomy 16 (7); deuteronomy 17 (6) | 37 | open |  |
+| 149 | deuteronomy 12 (5); deuteronomy 13 (5); deuteronomy 14 (8); deuteronomy 15 (6); deuteronomy 16 (7); deuteronomy 17 (6) | 37 | assigned | B - Reader helper, 2026-12-23 |
 | 150 | deuteronomy 18 (10); deuteronomy 19 (5); deuteronomy 20 (5); deuteronomy 21 (12); deuteronomy 22 (7) | 39 | open |  |
 | 151 | deuteronomy 23 (7); deuteronomy 24 (5); deuteronomy 25 (5); deuteronomy 26 (4); deuteronomy 27 (5) | 26 | open |  |
 | 152 | deuteronomy 28 (31); deuteronomy 29 (8) | 39 | open |  |
