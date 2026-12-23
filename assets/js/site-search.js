@@ -17,7 +17,7 @@
  */
 'use strict';
 
-import { stemWord, wordsOf, fold, editDist } from './search-index.js';
+import { stemWord, wordsOf, fold, editDist, retryable } from './search-index.js';
 import { STOP } from './search-words.js';
 
 export var KIND_ORDER = ['a', 'b', 's', 'w', 'l', 't', 'e', 'p', 'g', 'x'];
@@ -38,7 +38,12 @@ export function scopeOf(pathname) {
 
 export function createSiteSearch(getJson) {
   var cache = Object.create(null), head = null, headP = null, split = null, total = 0, stamp = 0, newer = 0, forceV = 0, kd = Object.create(null);
-  function fetchV(p, v) { return Promise.resolve(getJson('search-index/site/' + p + (v ? '?v=' + v : ''))).catch(function () { return null; }); }
+  // A file the connection failed to bring is tried once more after a moment, as search-index.js does.
+  function fetchV(p, v) {
+    var at = 'search-index/site/' + p + (v ? '?v=' + v : '');
+    return Promise.resolve(getJson(at)).catch(function (e) { if (!retryable(e)) throw e; return new Promise(function (r) { setTimeout(r, 400); }).then(function () { return getJson(at); }); })
+      .catch(function () { return null; });
+  }
   // Every file carries its build's stamp (_v). One that differs from head.json's was cached from another build (the
   // service worker answers from its cache first): it is fetched again under the stamp, which the cache has not seen. A
   // file newer than head.json means head.json itself is old; search() then starts again from a fresh head.json.

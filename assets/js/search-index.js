@@ -96,10 +96,18 @@ export function decodeVerseId(id) { return { bookIdx: id >> 16, ch: (id >> 8) & 
 function _idOf(b, c, v) { return (b << 16) | (c << 8) | v; }
 var TOTAL = 31086;
 
+// A failure worth one more try: the connection's (fetch throws a TypeError) or a body cut short (SyntaxError), not
+// an answer from the server such as 404 (the pages' readers throw Error("404")). Also used by site-search.js.
+export function retryable(e) { return e instanceof TypeError || e instanceof SyntaxError; }
+
 export function createSearch(getJson) {
   var cache = Object.create(null);
   function get(path) {
-    if (!cache[path]) cache[path] = Promise.resolve(getJson(path)).catch(function () { delete cache[path]; return null; });
+    // A file the connection failed to bring (not one the server says is missing) is tried once more after a moment: a
+    // missing base file sends the page to read every book (8-16 s on a slow phone), and a passing failure should not.
+    if (!cache[path]) cache[path] = Promise.resolve(getJson(path))
+      .catch(function (e) { if (!retryable(e)) throw e; return new Promise(function (r) { setTimeout(r, 400); }).then(function () { return getJson(path); }); })
+      .catch(function () { delete cache[path]; return null; });
     return cache[path];
   }
   function pieceOf(w) { return /^[a-z]{2}/.test(w) ? w.slice(0, 2) : /^[a-z]/.test(w) ? w[0] + '_' : '0'; }
