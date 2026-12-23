@@ -137,6 +137,17 @@ const CHECKS = [
       if (!document.querySelector('.bsw-search-result')) bad.push('the whole-site button does not search the verses');
       if (/[?&]in=/.test(location.search)) bad.push('the address still keeps to Biblepedia');
       return bad; })()` },
+  { name: 'Site menu: Learn the languages opens on a click', url: '/about/', ready: `!!document.querySelector('#site-sidebar .sb-group-btn[aria-expanded]')`,
+    open: `document.querySelector('#site-sidebar .sb-group > .sb-group-btn').click()`,
+    test: `(() => { const g = document.querySelector('#site-sidebar .sb-group'), bad = [];
+      if (g.querySelector('.sb-group-btn').getAttribute('aria-expanded') !== 'true') bad.push('the button does not open');
+      const kids = [...g.querySelectorAll('.sb-child')].filter(a => a.offsetHeight > 0).map(a => a.getAttribute('href'));
+      if (kids.join(' ') !== '/learn/greek/ /learn/hebrew/ /learn/aramaic/') bad.push('Greek, Hebrew and Aramaic are not shown: ' + kids.join(' '));
+      if (document.querySelector('#site-sidebar a[href="/biblepedia/q/"]')) bad.push('Questions is back in the menu');
+      return bad; })()` },
+  { name: 'Site menu: a Learn page opens its group', url: '/learn/hebrew/', ready: `!!document.querySelector('#site-sidebar .sb-child[aria-current]')`,
+    test: `(() => { const g = document.querySelector('#site-sidebar .sb-group');
+      return g.querySelector('.sb-group-items').hidden || g.querySelector('.sb-child[aria-current]').getAttribute('href') !== '/learn/hebrew/' ? ['the Learn group is closed or marks the wrong page'] : []; })()` },
   { name: 'A Question: the crisis line and the subject', url: '/biblepedia/q/suicide/', ready: `document.readyState === 'complete'`,
     test: `[...(/988/.test(document.querySelector('main').textContent) ? [] : ['the crisis line is missing']), ...(document.querySelector('main a[href^="/biblepedia/"]') ? [] : ['no link to Biblepedia'])]` },
   { name: 'Answers: topics by need; names once in the Bible left to Biblepedia', url: '/answers/', ready: `!!document.getElementById('by-need')`,

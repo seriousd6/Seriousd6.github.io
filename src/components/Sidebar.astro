@@ -17,8 +17,10 @@
 //   #site-sidebar, .sb-collapse-btn, .sidebar-tab, .mobile-topbar__hamburger,
 //   .sidebar-backdrop, #bsw-theme-btn, #bible-version, nav links,
 //   and (core-boot.js buildSearchNav) .sb-search__input, .mobile-topbar__search;
-//   (.sb-link/.sb-group-btn/.sb-child). The accordion (.sb-group) is gone;
-//   wireSidebar's group logic no-ops when no .sb-group exists.
+//   (.sb-link/.sb-group-btn/.sb-child). One fold-out group is back (Dec 2026,
+//   David): "Learn the languages" holds Greek, Hebrew and Aramaic; wireSidebar
+//   opens it on click and when one of its pages is shown. Questions left the
+//   menu then too: they live in Biblepedia (/biblepedia/q/) and search.
 // The pre-paint state bootstrap in Base.astro sets body classes
 // (sidebar-collapsed / sidebar-overlay / is-embedded) before this paints.
 const SECTIONS = [
@@ -38,14 +40,15 @@ const SECTIONS = [
     label: 'Study',
     items: [
       { label: 'Search', hint: 'ask, or look up', href: '/search/', icon: 'search' },
-      { label: 'Questions', hint: 'answers from Scripture', href: '/biblepedia/q/', icon: 'question' },
       { label: 'Studies', hint: 'step by step', href: '/studies/', icon: 'list' },
       { label: 'Biblepedia', hint: 'people, places, ideas', href: '/biblepedia/', icon: 'globe' },
       { label: 'Library', hint: 'older books', href: '/library/', icon: 'books' },
       { label: 'Maps & Timeline', href: '/history/', icon: 'map' },
-      { label: 'Learn Greek', hint: 'picture stories', href: '/learn/greek/', icon: 'alpha' },
-      { label: 'Learn Hebrew', hint: 'picture stories', href: '/learn/hebrew/', icon: 'alef' },
-      { label: 'Learn Aramaic', hint: 'Daniel 2–7', href: '/learn/aramaic/', icon: 'alef' },
+      { label: 'Learn the languages', hint: 'Greek, Hebrew, Aramaic', icon: 'alpha', children: [
+        { label: 'Greek', hint: 'picture stories', href: '/learn/greek/' },
+        { label: 'Hebrew', hint: 'picture stories', href: '/learn/hebrew/' },
+        { label: 'Aramaic', hint: 'Daniel 2–7', href: '/learn/aramaic/' },
+      ] },
     ],
   },
   {
@@ -115,7 +118,20 @@ const ICONS = {
     {SECTIONS.map((section) => (
       <div class="sb-section">
         {section.label && <div class="sb-section-label">{section.label}</div>}
-        {section.items.map((item) => (
+        {section.items.map((item) => item.children ? (
+          <div class="sb-group">
+            <button type="button" class="sb-group-btn sb-item" aria-expanded="false">
+              <svg class="sb-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><Fragment set:html={ICONS[item.icon]} /></svg>
+              <span class="sb-group-label">{item.label}{item.hint && <span class="sb-hint">{item.hint}</span>}</span>
+              <span class="sb-group-arrow" aria-hidden="true">&#x203A;</span>
+            </button>
+            <div class="sb-group-items" hidden>
+              {item.children.map((c) => (
+                <a class="sb-child" href={c.href}>{c.label}{c.hint && <span class="sb-hint">{c.hint}</span>}</a>
+              ))}
+            </div>
+          </div>
+        ) : (
           <a class="sb-group-btn sb-item" href={item.href} data-also={item.also}>
             <svg class="sb-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><Fragment set:html={ICONS[item.icon]} /></svg>
             <span class="sb-group-label">{item.label}{item.hint && <span class="sb-hint">{item.hint}</span>}</span>

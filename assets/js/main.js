@@ -117,8 +117,8 @@
   // CHANGE? Selector contract with Sidebar.astro: #site-sidebar,
   //   .sb-collapse-btn, .sidebar-tab, .mobile-topbar__hamburger,
   //   .sidebar-backdrop, #bsw-theme-btn, nav links (.sb-link/.sb-group-btn).
-  //   (The .sb-group accordion was retired in the Daylight IA; the group loop
-  //   below is kept as a no-op for safety.) Keep both files in sync.
+  //   One .sb-group fold-out (Learn the languages) uses the group loop below:
+  //   it opens on click and when one of its pages is shown. Keep both files in sync.
   // VERIFY: Sidebar visible with correct active link on load; collapse state
   //   persists across reloads; hamburger works < 1024px; hub-tab iframes
   //   (History/Discipline/Explore) show no sidebar inside the frame.

@@ -427,8 +427,8 @@ body.sb-open .site-sidebar {
 /* Child links */
 .sb-child {
   display: block;
-  padding: 0.35rem 1rem 0.35rem 1.5rem;
-  color: var(--sb-dim);
+  padding: 0.35rem 1rem 0.35rem 2.6rem; /* lines up under the group's label, past its icon */
+  color: var(--sb-text);
   text-decoration: none;
   font-family: var(--font-ui);
   font-size: 0.82rem;
