@@ -59,6 +59,9 @@ function _buildRail(results) {
   var old = results.querySelector('.reader-rail');
   if (old) old.remove();
   if (document.body.classList.contains('bsw-reader-mode')) { _lastTagKey = null; return; }   // "Just read"
+  // A section search ("parables") lists passages, not a chapter: the chapter chips have nothing to act on,
+  // and the rail arriving 350 ms after the list pushed it down (layout shift 0.064).
+  if (results.querySelector('.reader-sections') && !results.querySelector('.reader-result-group')) return;
 
   // Heights audit fix G: the place layer never tagged scripture (places.js
   // _TARGETS covers intros/timelines/maps/topics only). Tag each freshly
