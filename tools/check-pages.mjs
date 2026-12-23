@@ -150,6 +150,9 @@ const CHECKS = [
       return bad; })()` },
   { name: 'An old topic address arrives at its verses in Biblepedia', url: '/answers/abdi/', ready: `location.pathname === '/biblepedia/abdi/' && !!document.querySelector('#verses .bp-q-verse')`,
     test: `[...(location.hash === '#verses' ? [] : ['the address lost #verses']), ...(/2 Chronicles 29:12/.test(document.getElementById('verses').textContent) ? [] : ['the verse is missing'])]` },
+  { name: 'An old topic address shows its verses at the top', url: '/answers/sabbath/', ready: `location.pathname === '/biblepedia/sabbath/' && !!document.querySelector('#verses .bp-q-verse')`,
+    test: `(async () => { await new Promise(r => setTimeout(r, 2500)); const t = document.getElementById('verses').getBoundingClientRect().top;
+      return t >= 0 && t < 160 ? [] : ['the Verses heading is ' + Math.round(t) + ' px from the top, not at the top']; })()` },
   { name: 'An article holds its topic\'s verses', url: '/biblepedia/sabbath/', ready: `!!document.querySelector('#verses .bp-q-verse')`,
     test: `(() => { const bad = [], v = document.getElementById('verses');
       if (v.querySelectorAll('.bp-q-verse').length < 4) bad.push('fewer than four key verses');

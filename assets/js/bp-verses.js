@@ -41,7 +41,12 @@ export function versesHtml(v, term, readerUrl) {
 }
 
 // Shows the section when the address asks for it (an old topic address arrives with #verses): the article view draws
-// it after the page has loaded, so the browser's own jump has missed it.
+// it after the page has loaded, so the browser's own jump has missed it. Diagrams and cards above it load later and
+// push it down, so it is shown again twice, unless the reader has started to scroll or tap.
 export function wireVerses(section) {
-  if (location.hash === '#verses') requestAnimationFrame(function () { section.scrollIntoView({ block: 'start' }); });
+  if (location.hash !== '#verses') return;
+  var stop = false, quit = function () { stop = true; };
+  ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (e) { window.addEventListener(e, quit, { once: true, passive: true }); });
+  var go = function () { if (!stop && document.contains(section)) section.scrollIntoView({ block: 'start' }); };
+  requestAnimationFrame(go); setTimeout(go, 600); setTimeout(go, 1600);
 }
