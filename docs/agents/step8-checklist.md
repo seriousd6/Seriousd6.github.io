@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**102 of 112 batches live, 0 written and awaiting review, 4 assigned, 6 open; 3516 of 3890 keys live.**
+**106 of 112 batches live, 0 written and awaiting review, 4 assigned, 2 open; 3662 of 3890 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -124,13 +124,13 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 100 | psalms 119 (22); psalms 120 (2); psalms 121 (2); psalms 122 (2); psalms 123 (2); psalms 124 (2); psalms 125 (2); psalms 126 (2); psalms 127 (2); psalms 128 (2) | 40 | live | 14ea8c670 |
 | 101 | psalms 129 (2); psalms 130 (2); psalms 131 (2); psalms 132 (3); psalms 133 (2); psalms 134 (2); psalms 135 (5); psalms 136 (4); psalms 137 (2); psalms 138 (2); psalms 139 (4); psalms 140 (2); psalms 141 (2); psalms 142 (2); psalms 143 (2) | 38 | live | 14ea8c670 |
 | 102 | psalms 144 (4); psalms 145 (4); psalms 146 (2); psalms 147 (4); psalms 148 (3); psalms 149 (3); psalms 150 (1) | 21 | live | d7ac2ccaf |
-| 103 | isaiah 1 (8); isaiah 2 (10); isaiah 3 (9); isaiah 4 (3); isaiah 5 (7) | 37 | assigned | B - Reader helper, 2026-12-22 |
-| 104 | isaiah 6 (6); isaiah 7 (9); isaiah 8 (9); isaiah 9 (11) | 35 | assigned | B - Reader helper, 2026-12-22 |
-| 105 | isaiah 10 (8); isaiah 11 (5); isaiah 12 (3); isaiah 13 (5); isaiah 14 (7); isaiah 15 (2); isaiah 16 (6); isaiah 17 (3) | 39 | assigned | B - Reader helper, 2026-12-22 |
-| 106 | isaiah 18 (3); isaiah 19 (9); isaiah 20 (2); isaiah 21 (5); isaiah 22 (5); isaiah 23 (4); isaiah 24 (4); isaiah 25 (3) | 35 | assigned | B - Reader helper, 2026-12-22 |
-| 107 | isaiah 26 (8); isaiah 27 (4); isaiah 28 (6); isaiah 29 (6); isaiah 30 (9); isaiah 31 (4) | 37 | open |  |
-| 108 | isaiah 32 (5); isaiah 33 (6); isaiah 34 (5); isaiah 35 (3); isaiah 36 (7); isaiah 37 (7) | 33 | open |  |
-| 109 | isaiah 38 (9); isaiah 39 (2); isaiah 40 (7); isaiah 41 (5); isaiah 42 (9); isaiah 43 (5) | 37 | open |  |
-| 110 | isaiah 44 (9); isaiah 45 (7); isaiah 46 (5); isaiah 47 (6); isaiah 48 (6); isaiah 49 (4); isaiah 50 (2) | 39 | open |  |
+| 103 | isaiah 1 (8); isaiah 2 (10); isaiah 3 (9); isaiah 4 (3); isaiah 5 (7) | 37 | live | this push |
+| 104 | isaiah 6 (6); isaiah 7 (9); isaiah 8 (9); isaiah 9 (11) | 35 | live | this push |
+| 105 | isaiah 10 (8); isaiah 11 (5); isaiah 12 (3); isaiah 13 (5); isaiah 14 (7); isaiah 15 (2); isaiah 16 (6); isaiah 17 (3) | 39 | live | this push |
+| 106 | isaiah 18 (3); isaiah 19 (9); isaiah 20 (2); isaiah 21 (5); isaiah 22 (5); isaiah 23 (4); isaiah 24 (4); isaiah 25 (3) | 35 | live | this push |
+| 107 | isaiah 26 (8); isaiah 27 (4); isaiah 28 (6); isaiah 29 (6); isaiah 30 (9); isaiah 31 (4) | 37 | assigned | B - Reader helper, 2026-12-22 |
+| 108 | isaiah 32 (5); isaiah 33 (6); isaiah 34 (5); isaiah 35 (3); isaiah 36 (7); isaiah 37 (7) | 33 | assigned | B - Reader helper, 2026-12-22 |
+| 109 | isaiah 38 (9); isaiah 39 (2); isaiah 40 (7); isaiah 41 (5); isaiah 42 (9); isaiah 43 (5) | 37 | assigned | B - Reader helper, 2026-12-22 |
+| 110 | isaiah 44 (9); isaiah 45 (7); isaiah 46 (5); isaiah 47 (6); isaiah 48 (6); isaiah 49 (4); isaiah 50 (2) | 39 | assigned | B - Reader helper, 2026-12-22 |
 | 111 | isaiah 51 (3); isaiah 52 (3); isaiah 53 (4); isaiah 54 (7); isaiah 55 (3); isaiah 56 (4); isaiah 57 (4); isaiah 58 (3); isaiah 59 (8) | 39 | open |  |
 | 112 | isaiah 60 (4); isaiah 61 (5); isaiah 62 (2); isaiah 63 (8); isaiah 64 (5); isaiah 65 (9); isaiah 66 (10) | 43 | open |  |

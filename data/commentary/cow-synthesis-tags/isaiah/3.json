@@ -1,13 +1,16 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
+   "Keil and Delitzsch",
    "Matthew Henry",
-   "John Gill",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill"
   ],
   "range": "1-2",
   "pericope_label": "For, behold, the Lord, the Lord of hosts, doth take away from Jerusalem and from Judah the stay and the staff, the whole stay of bread, and the whole stay of water, the mighty man, and the man of war, the judge, and the prophet, and the prudent, and the ancient",
@@ -15,53 +18,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the removal of defences as God's wrath burning up what men trust, soldiers removed by death or softness; Gill reads famine and the removal of useful men in church and state."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads the loss of all creature-confidences, a church and kingdom grown old; Poole reads the stay and staff as the supports of state and church, and bread itself."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the judge as the civil magistrate and the ancient as the experienced; Clarke reads the chapter of the Babylonian invasion and captivity."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the supports against Uzziah and Jotham's military state and the later invasions."
    }
   ],
   "debates": [
-   "What the stay and the staff are: Clarke and Calvin take the masculine and feminine pair as every kind of support without limiting it to persons, while Ellicott suspects the explanation as bread and water is a marginal gloss and reads the phrase of the pillars of the state, the great women as well as the great men.",
-   "Whether the prudent is a good word or a bad one: Ellicott takes it as diviners who had abused a real gift, Henry allows either sense, and Calvin argues for the good sense while refusing to quarrel with those who read it of magical arts."
+   {
+    "question": "What is the 'stay and the staff'?",
+    "sides": [
+     {
+      "position": "Bread and water, as the text explains it",
+      "holders": [
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "All kinds of support, as an idiom",
+      "holders": [
+       "JFB",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is 'the prudent'?",
+    "sides": [
+     {
+      "position": "Diviners or soothsayers, sometimes the sagacious statesman",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Men whose wisdom and conduct kept them from ruin",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin distinguishes two ways God removes the staff of bread, by withholding food and by withdrawing its power to nourish, so that the belly may be filled and hunger remain.",
-   "Henry reports but declines the application of the verse to the decay of the Jewish nation after the crucifixion, preferring to read it as a warning to all nations.",
-   "Keil and Delitzsch explain the military opening of the list by the growth of Judah into a military state under Uzziah and Jotham."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Allows that 'the stay and the staff' as bread and water may be a marginal gloss."
+   }
   ],
   "themes": [
-   "Every support removed at once",
-   "Bread that does not nourish",
-   "A state stripped of its leaders"
+   "the stay and the staff",
+   "trust in man",
+   "the Lord of hosts",
+   "soldiers and judges removed",
+   "diviners"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -79,19 +110,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "John Wesley",
+   "John Gill"
   ],
   "range": "3-5",
   "pericope_label": "The captain of fifty, and the honourable man, and the counsellor, and the cunning artificer, and the eloquent orator. And I will give children to be their princes, and babes shall rule over them. And the people shall be oppressed, every one by another, and every one by his neighbour",
@@ -99,46 +133,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the loss of faithful rulers, children by mind as well as age, and the anarchy as the licence of unrestrained passion; Gill reads weak and effeminate governors and anarchy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the officers lost, the childish rulers and the oppression by their command or connivance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the people oppressed by childish rulers; Clarke reads the fulfilment in the weak princes from Josiah to Zedekiah."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the lost officers and boy-rulers against Uzziah's military state, Ahaz, Rehoboam and later kings."
    }
   ],
   "debates": [
-   "Who the children given as princes are: Ellicott and Clarke look for actual boy kings and name candidates, while Calvin refuses to limit the word to age and reads it of rulers childish in mind and conduct.",
-   "What the cunning artificer is: Ellicott argues for masters in arts, ranking with engineers or artists, but reports that some critics take the word as magician."
+   {
+    "question": "Who are the 'children' and 'babes'?",
+    "sides": [
+     {
+      "position": "Weak in ability and experience as well as age",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "JFB",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Young kings in fact, Ahaz, Manasseh, Josiah",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The weak princes down to Zedekiah",
+      "holders": [
+       "Clarke",
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'eloquent orator'?",
+    "sides": [
+     {
+      "position": "One skilled in whispering or incantation",
+      "holders": [
+       "JFB",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch observe that the king is deliberately left unnamed because he had sunk to the shadow of a king, led about by the aristocratic party around him.",
-   "Calvin turns the passage into a defence of civil government, arguing that those who would banish the use of the sword and all magistracy are enemies of the public safety.",
-   "Ellicott compares the portrait of anarchy with a famous ancient account of a corrupted democracy and says it might have been drawn from his own century."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Compares the picture of a corrupt monarchy to Thucydides on a corrupt democracy."
+   }
   ],
   "themes": [
-   "Rulers unfit to rule",
-   "Order collapsing into anarchy",
-   "Government as a gift of God"
+   "captain of fifty",
+   "children as princes",
+   "oppression everyone by another",
+   "insolence of youth",
+   "anarchy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -156,19 +227,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "6": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill"
   ],
   "range": "6-8",
   "pericope_label": "And when a man shall take hold of his brother of the house of his father, saying, Thou hast clothing, be thou our ruler ... In that day shall he swear, saying, I will not be an healer; for in my house is neither bread nor clothing: make me not a ruler of the people. For Jerusalem is ruined, and Judah is fallen",
@@ -176,41 +250,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the refusal of all to govern as the people's extreme wretchedness and the destruction as righteous judgment on their provoking God; Gill reads that only a brother might rule."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads misgovernment dissolving government, the refuser lacking provisions, and the glory as God's majesty."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the offer as to one with something left to support the dignity and the healer as repairer of the state; Clarke discusses the Hebrew and the cloud reading."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the anarchy and the refusal as the result of sin already existing, the eyes or cloud of God's glory defied."
    }
   ],
   "debates": [
-   "What the gesture of taking hold means: Clarke reads it as humble supplication, on the analogy of other places where a skirt is grasped in entreaty, while Calvin takes the verb as laying hands on a man and has the people seizing a ruler with disorder and violence.",
-   "Whether the text reads eyes or cloud in the last clause: Clarke suspects the received word is corrupt and would read cloud, following one ancient version, but allows that either gives a very good sense, and Ellicott keeps eyes as deliberate anthropomorphism."
+   {
+    "question": "What are 'the eyes of his glory'?",
+    "sides": [
+     {
+      "position": "The manifestation of God as all-knowing, almighty and all-holy",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     },
+     {
+      "position": "'The cloud of his glory', the Shekinah, by a small emendation",
+      "holders": [
+       "Clarke",
+       "JFB (reporting Lowth)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'swear' mean in verse 7?",
+    "sides": [
+     {
+      "position": "Lift up the hand in an oath",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Lift up the voice, answer",
+      "holders": [
+       "JFB",
+       "Barnes",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch trace the sequence despotism, mob-rule, anarchy, and read the coat as the last qualification left for office.",
-   "Clarke suspects a word meaning chief or head has dropped out of the text, since brother of his father&rsquo;s house is little better than a tautology.",
-   "Clarke explains the plea of having neither bread nor clothing by the Eastern expectation that a ruler keep great stores for gifts and hospitality, not by simple poverty."
+   {
+    "voice": "Adam Clarke",
+    "note": "Proposes 'head of his father's house' for the man appealed to, and quotes Chardin on eastern stocks of clothing."
+   }
   ],
   "themes": [
-   "Nobody willing to govern",
-   "A ruin past healing",
-   "Sin committed in God&rsquo;s sight"
+   "no one will rule",
+   "take hold of his brother",
+   "I will not be a healer",
+   "Jerusalem is ruined",
+   "the eyes of his glory"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -218,7 +331,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -236,20 +349,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "9": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "9-10",
   "pericope_label": "The shew of their countenance doth witness against them; and they declare their sin as Sodom, they hide it not. Woe unto their soul! for they have rewarded evil unto themselves. Say ye to the righteous, that it shall be well with him: for they shall eat the fruit of their doings",
@@ -257,53 +373,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads impudent hypocrites whose faces testify against them and God's providence distinguishing the righteous; Gill reads the righteous as those with Christ's righteousness, their works rewarded by grace."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads the shameless as ripe for ruin, sin as procured by themselves; Poole reads the looks and the open sin and the priests to comfort the righteous."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the looks as showing pride and impiety; Clarke reads the eye as the index of the mind and defines the righteous."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the shameless sin like Sodom and the contrasting fruit of the righteous, with JFB on fruit-bearing faith."
    }
   ],
   "debates": [
-   "What the rare word for their countenance means: Gill reports a derivation giving the knowledge of their faces, Keil and Delitzsch refuse a proposal that would make it mean impudence outright, and Clarke follows a rendering that gives steadfastness.",
-   "How the word to the righteous should be read: Clarke calls the text very dubious and canvasses conjectural readings, Calvin argues that to say here means to hold as settled rather than to address anyone, and Keil and Delitzsch reject the rendering praise the righteous."
+   {
+    "question": "What is 'the show of their countenance'?",
+    "sides": [
+     {
+      "position": "Their looks testify to the sin within, their impudence or pride",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "Gill",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Their hardness or partiality, other readings reported",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To whom is 'say ye' addressed?",
+    "sides": [
+     {
+      "position": "Priests and Levites",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The prophet's hearers generally, or ministers",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke compares faces that advertise their own wickedness to the sonorous rings in the tail of the rattlesnake, which announce the presence of the destroyer.",
-   "Ellicott leaves undecided whether the likeness to Sodom is general, in luxury and profligacy, or more definite and horrible.",
-   "Calvin reads the promise as an answer to the temptation that public calamities spare neither good nor bad, and takes the contrasted words as prosperous and wretched conditions rather than as virtue and wickedness."
+   {
+    "voice": "Adam Clarke",
+    "note": "Offers the Septuagint and possible emendations of verse 10."
+   }
   ],
   "themes": [
-   "Sin advertised in the face",
-   "No shame left to restrain them",
-   "The righteous distinguished in calamity"
+   "countenance witnesses",
+   "declare their sin as Sodom",
+   "woe to their soul",
+   "say to the righteous",
+   "fruit of their doings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -321,19 +468,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Henry"
   ],
   "range": "11-12",
   "pericope_label": "Woe unto the wicked! it shall be ill with him: for the reward of his hands shall be given him. As for my people, children are their oppressors, and women rule over them. O my people, they which lead thee cause thee to err, and destroy the way of thy paths",
@@ -341,41 +492,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the woe on the wicked as comfort to the godly, the people as cowardly for obeying weak rulers; Gill reads it in time and eternity, and the governors as children in understanding."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads guides who mislead by false teaching or bad example; Poole reads the woe as finding the wicked out among the righteous, with women as such or as effeminate rulers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads weak rulers civil and ecclesiastical; Clarke defines the wicked and offers an emendation."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the boy-rulers against Ahaz and his court and the guides as false prophets who flatter."
    }
   ],
   "debates": [
-   "What the word rendered children means: Keil and Delitzsch reject both maltreaters and suckling and settle on boys at play, while Clarke offers a reading that removes the children and the women altogether, giving grape-gatherers and usurers.",
-   "Who the misleaders are: Calvin weighs a rendering that would make them flatterers calling the people happy, and though he grants that false prophets did flatter, he prefers to keep the rulers themselves as the cause of the ruin."
+   {
+    "question": "Who are the 'children' and 'women' in verse 12?",
+    "sides": [
+     {
+      "position": "Ahaz and the influence of the court women",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Weak, effeminate rulers",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A different reading, collectors of grapes and usurers",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who 'lead' the people astray?",
+    "sides": [
+     {
+      "position": "False prophets who call them blessed",
+      "holders": [
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Rulers civil and ecclesiastical",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin states the difficulty the passage answers, that a calamity striking good and bad alike tempts men to think the world governed by blind chance.",
-   "Calvin says nothing worse can befall us than to be hardened against chastisement and not perceive who is chastising.",
-   "Ellicott identifies the child ruler with Ahaz and traces the corruption downwards from the throne through princes, priests and judges."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads verse 12 as 'collectors of grapes' and 'usurers' as one possible rendering."
+   }
   ],
   "themes": [
-   "Judgment that distinguishes",
-   "Rulers unfit and unresisted",
-   "Leaders who mislead"
+   "woe to the wicked",
+   "the reward of his hands",
+   "children as oppressors",
+   "those who lead you astray"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -383,7 +576,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -401,19 +594,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "13": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "John Gill",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Henry"
   ],
   "range": "13-15",
   "pericope_label": "The LORD standeth up to plead, and standeth to judge the people. The LORD will enter into judgment with the ancients of his people, and the princes thereof: for ye have eaten up the vineyard; the spoil of the poor is in your houses. What mean ye that ye beat my people to pieces, and grind the faces of the poor?",
@@ -421,46 +618,76 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads God rising to stop the unpunished crimes of magistrates and the vehement question as cruelty to the poor; Gill reads indignation and impoverishing exactions."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads judges as the greatest oppressors, ruining God's vineyard; Poole reads God shortly standing as judge and the vineyard as the church and commonwealth."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the Lord standing to judge and the ancients as rulers who took the poor's goods; Clarke gives Septuagint readings and Micah's parallel."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read Jehovah as accuser and judge, the rulers as destroyers of the vineyard and the poor ground down."
    }
   ],
   "debates": [
-   "Whom the Lord stands up to judge: Keil and Delitzsch read the nations and take the scene as the judgment of the world, Clarke notes that the old Greek version reads his people, and Gill refers the whole pleading to the rejection of the Son.",
-   "What the verb rendered eaten up means: Calvin argues that its usual sense of burning does not suit men who make a profit of what they consume, and would take it of eating down the produce as cattle eat down grass."
+   {
+    "question": "What does 'judge the people' mean?",
+    "sides": [
+     {
+      "position": "Judge the nations or people in judgment",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Defend and deliver them, as the phrase is often used",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are 'the ancients'?",
+    "sides": [
+     {
+      "position": "The princes and rulers of Israel",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch distinguish standing up, sitting down and standing as three distinct descriptions of God rising from his throne, taking the judgment-seat, and coming forward as accuser.",
-   "Keil and Delitzsch argue that the clause the divine speech answers is suppressed by God himself rather than by the prophet, since his very appearance was proof of the trust he had given.",
-   "Calvin says the palace of princes ought to resemble a sanctuary, so that filling it with the spoil of the poor is the grossest sacrilege."
+   {
+    "voice": "Adam Clarke",
+    "note": "Quotes Micah 3:1-3 in full as a stronger parallel to the grinding of the faces."
+   }
   ],
   "themes": [
-   "God taking the judgment-seat",
-   "Rulers who devoured what they guarded",
-   "The poor with no protector left"
+   "the Lord stands to plead",
+   "the ancients and the princes",
+   "eaten up the vineyard",
+   "grind the faces of the poor"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -478,20 +705,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin"
   ],
   "range": "16-17",
   "pericope_label": "Moreover the LORD saith, Because the daughters of Zion are haughty, and walk with stretched forth necks and wanton eyes, walking and mincing as they go, and making a tinkling with their feet: Therefore the Lord will smite with a scab the crown of the head of the daughters of Zion",
@@ -499,54 +729,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads excess of dress as proof of ambition and pride, and the judgment as vengeance on every part; Gill reads pride as the root of the gesture and ornament."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads the prophet as showing every sort their share in the guilt and judgment, with Moses' warning on the delicate woman; Poole reads stateliness and the loss of hair and clothing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the women reproved after the men and the ornaments on their shoes; Clarke reads painted eyes and the stripping of captives."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the luxury of Uzziah's reign shown outwardly, and the judgment of disease and captivity."
    }
   ],
   "debates": [
-   "What the phrase rendered wanton eyes means: Clarke argues at length that it describes eyes falsely set off with paint and gathers evidence for the custom, while Calvin reports the same derivation and rejects it, holding that the prophet is describing affected motions of the body rather than ornaments.",
-   "What the tinkling is: Ellicott is confident it means small silver bells fastened at the ankles, a custom he says survives, while Calvin cannot decide between ornaments that made a noise and a measured step imitating dancing women.",
-   "Whether the scab is disease or violence: Ellicott divides the threat between illness bred by captivity and the stripping of captives by invaders, and Clarke dwells on the second alone."
+   {
+    "question": "What are the 'wanton eyes'?",
+    "sides": [
+     {
+      "position": "Glancing or winking eyes",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Eyes falsely set off with paint",
+      "holders": [
+       "Clarke",
+       "JFB (Lowth)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the 'daughters of Zion'?",
+    "sides": [
+     {
+      "position": "The women of Jerusalem, especially of the court",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The towns of Judah (rejected)",
+      "holders": [
+       "Barnes (reporting)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry defends the prophet for noticing dress at all, saying God&rsquo;s law takes cognizance even of that.",
-   "Calvin explains that the indictment starts from pride rather than clothing because beginning with the signs would have invited the answer that the mind was still pure.",
-   "Calvin refuses to identify the individual ornaments, since the best Hebrew scholars cannot distinguish their forms with certainty."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests the influence of Isaiah's wife, a prophetess, may be traced in the passage."
+   }
   ],
   "themes": [
-   "Pride showing itself in the walk",
-   "An inventory of luxury",
-   "Finery exchanged for shame"
+   "daughters of Zion",
+   "pride in dress and gait",
+   "pride as the source of luxury",
+   "baldness for the crown of the head"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -564,17 +822,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Wesley",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "18-23",
   "pericope_label": "In that day the Lord will take away the bravery of their tinkling ornaments about their feet, and their cauls, and their round tires like the moon, the chains, and the bracelets, and the mufflers, the bonnets, and the ornaments of the legs ... the glasses, and the fine linen, and the hoods, and the vails",
@@ -582,40 +844,83 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill identifies the ornaments by Jewish and Arab sources, anklets, pendants and head-dresses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole judges the exact identification unnecessary, since they were ornaments of the time that fed their lusts."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley holds the exact nature of the ornaments of no concern, while Clarke identifies the anklets and nose-rings from Eastern custom."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes identify each item from the Hebrew, the versions and Eastern practice and read the stripping as plunder in the captivity."
    }
   ],
   "debates": [
-   "What the nose jewels were: Clarke insists on rings hanging from bored nostrils and calls the rival account ridiculous, while Wesley describes them as fastened to the head and hanging down the forehead.",
-   "What the crisping pins were: Ellicott makes them small embroidered purses attached to the girdle, Wesley pins of gold or silver used to curl the hair.",
-   "What the glasses were: Wesley and Ellicott read polished metal mirrors, while Gill reports an authority who takes the word for garments so thin that the flesh shows through, the sense the old Greek version adopted."
+   {
+    "question": "How exactly are the ornaments identified?",
+    "sides": [
+     {
+      "position": "Exact identification is unnecessary; the general sense is plain",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Each is identified from Hebrew, versions and Eastern custom",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "JFB",
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the 'glasses'?",
+    "sides": [
+     {
+      "position": "Mirrors of polished metal",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Transparent garments, as the Septuagint reads",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Wesley declines the whole lexical problem, saying it is of no concern to understand the differences between these ornaments exactly.",
-   "Clarke reports that the Arabic dictionaries, printed and in manuscript, yielded nothing at all for one of the words, so no help was to be had from that language.",
-   "Ellicott connects the crescent ornaments with those hung on the camels of the Midianite kings and suggests they were once tied to the worship of Ashtaroth and are now kept against the evil eye."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Suggests the crescent ornaments may have been connected with the worship of Ashtaroth."
+   }
   ],
   "themes": [
-   "A catalogue of finery",
-   "Words nobody can now identify",
-   "Luxury imported and displayed"
+   "tinkling ornaments",
+   "cauls and round tires",
+   "chains and mufflers",
+   "nose jewels",
+   "glasses and fine linen"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -623,8 +928,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -641,19 +946,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "24": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Calvin"
   ],
   "range": "24-26",
   "pericope_label": "And it shall come to pass, that instead of sweet smell there shall be stink; and instead of a girdle a rent; and instead of well set hair baldness; and instead of a stomacher a girding of sackcloth; and burning instead of beauty. Thy men shall fall by the sword, and thy mighty in the war. And her gates shall lament and mourn; and she being desolate shall sit upon the ground",
@@ -661,41 +969,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the abuse of perfumes and the contrast of ornament and ruin, and the gates as the place of assembly now desolate; Gill reads the stink of ulcers, the rent or rope, and the desolate city."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the stink from scabs and ill usage, the rent as torn garments, the burning as sunburn, and the personified gates."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the same contrasts and the gates as lamenting the lost people; Clarke adds the Eastern use of perfumes and the posture of mourners."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes read the contrasts as the lot of captives, and the address as turning to Jerusalem herself."
    }
   ],
   "debates": [
-   "What the burning is: Ellicott takes it for a brand stamped on the flesh to mark a slave, while Calvin and Wesley read it as sunburn on women who had guarded against the sun with the utmost care.",
-   "When the desolation was fulfilled: Gill refers the falling by the sword to the Romans and Keil and Delitzsch compare Roman medals struck after the city fell, but Clarke objects that the passage relates in its first and nearer view to the destruction under Nebuchadnezzar."
+   {
+    "question": "What is the 'rent' for the girdle?",
+    "sides": [
+     {
+      "position": "A rope, as of prisoners or the poor (Septuagint)",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Torn garments or a falling off of the girdle",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues that the last clause is textually damaged, the word for burning being without example, and proposes a conjectural restoration to fill a gap he thinks three or four words long.",
-   "Calvin explains the change of address by saying it would be improper to assign more than one husband to one woman, so the words must be spoken to the city.",
-   "Clarke describes a coin from his own collection showing the conquered province as a woman seated on the ground beneath a palm tree."
+   {
+    "voice": "John Calvin",
+    "note": "Remarks that perfumes and delicacies excite lust and are abused in many ways."
+   }
   ],
   "themes": [
-   "Perfume exchanged for stench",
-   "A city stripped and seated in the dust",
-   "Luxury answered by captivity"
+   "instead of sweet smell, stink",
+   "instead of a girdle a rope",
+   "men fall by the sword",
+   "her gates lament",
+   "sitting on the ground"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -703,7 +1030,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -721,8 +1048,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

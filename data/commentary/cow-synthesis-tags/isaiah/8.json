@@ -1,72 +1,104 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
   "range": "1-3",
   "pericope_label": "Moreover the Lord said unto me, Take thee a great roll, and write in it with a man pen concerning Maher-shalal-hash-baz",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes and Keil and Delitzsch set the tablet, the witnesses and the child in the Syro-Ephraimite war and read the name as a pledge."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the sign as confirmation of the earlier promise and answer objections about Uriah; Calvin takes the birth as a vision."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the large tablet as a plain public record and the prophetess as the prophet&rsquo;s wife."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole adds that the prophetess shared in the conception of the prophetic child."
    }
   ],
   "debates": [
-   "Whether the writing surface is a roll or a tablet",
-   "Whether the birth was an actual event or a vision",
-   "How an idolatrous priest can be called a faithful witness"
+   {
+    "question": "Was the birth of Maher-shalal-hash-baz real or in a vision?",
+    "sides": [
+     {
+      "position": "A real birth",
+      "holders": [
+       "Barnes",
+       "Keil and Delitzsch",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A vision, though a real son is not ruled out",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the prophetess?",
+    "sides": [
+     {
+      "position": "The prophet's wife, so called as a prophet's wife",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The prophet's wife, with a gift of her own",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Perhaps the 'virgin' of the earlier chapter, now married to him",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that the birth came to the prophet in a vision, since it is improbable the name was ever given to a real man, though he grants there would be no absurdity in a real son and will not argue hard against it",
-   "Calvin says the prophet looked not at the man but at the office, which made the testimony of an apostate priest free from every objection, while Henry allows that no exception lay against him as a witness",
-   "Ellicott takes the surface for a large tablet rather than a roll, noting the noun is the one used earlier for mirrors, and the writing for a common workman hand of the kind used on sign-boards"
+   {
+    "voice": "John Calvin",
+    "note": "Takes the birth and naming as a vision shown to the prophet to seal the earlier word."
+   }
   ],
   "themes": [
-   "A prophecy written large enough to be read at a distance",
-   "Four words a passer-by could carry home",
-   "A lifeless tablet replaced by a living one",
-   "A boy whose name announces the spoil every time it is spoken"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the great tablet",
+   "a man&rsquo;s pen",
+   "Maher-shalal-hash-baz",
+   "Uriah and Zechariah",
+   "the prophetess"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -84,69 +116,115 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Gill",
+   "John Calvin",
    "Keil and Delitzsch"
   ],
   "range": "4-6",
   "pericope_label": "Forasmuch as this people refuseth the waters of Shiloah that go softly, and rejoice in Rezin and Remaliah son",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes, Clarke and Keil and Delitzsch date the sign within three years and read Shiloah against the Euphrates as the house of David against the Assyrian."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the child&rsquo;s first words as a sign within two years and Shiloah as Judah&rsquo;s defences."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues that &rsquo;this people&rsquo; is Israel and not Judah."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Calvin and Gill read the sign as a promise to the godly and a rebuke to unbelief; Calvin takes the charge to reach all ranks."
    }
   ],
   "debates": [
-   "Which child sets the time limit",
-   "Whether this people means Israel or Judah",
-   "What the two waters stand for"
+   {
+    "question": "Who is &rsquo;this people&rsquo; that refuses the waters of Shiloah?",
+    "sides": [
+     {
+      "position": "The ten tribes of Israel",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Israel and Judah both",
+      "holders": [
+       "JFB",
+       "Barnes",
+       "Calvin",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How soon is the sign to be fulfilled?",
+    "sides": [
+     {
+      "position": "Within a year of the birth",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Within two years",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Within three years",
+      "holders": [
+       "Barnes",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin takes the child not as the prophet own son but as all children born about that time, against Gill, Ellicott and Wesley who read the boy just named",
-   "Ellicott suggests the unpopularity of Ahaz had made his own subjects welcome the invaders, so that the alliance was sought against them as much as against the confederates, and says the prophet takes neither side",
-   "Clarke sets two Roman poets beside the prophet, one on a foreign river discharging into the Tiber and one on a humbled Euphrates, and judges their uncontrasted figures unable to contend with his paired one"
+   {
+    "voice": "John Calvin",
+    "note": "Reads &rsquo;the child&rsquo; as all children soon to be born, not Isaiah&rsquo;s son."
+   }
   ],
   "themes": [
-   "A prophecy timed by a child first words",
-   "A gentle brook set against a flooding river",
-   "A king seeking foreign help against his own people",
-   "Envy of a neighbour stronger army"
+   "the waters of Shiloah",
+   "the river Euphrates",
+   "spoil of Damascus and Samaria",
+   "the child&rsquo;s first words",
+   "this people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -163,16 +241,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "John Gill",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -180,49 +262,83 @@
   "pericope_label": "Now therefore, behold, the Lord bringeth up upon them the waters of the river, strong and many, even the king of Assyria, and all his glory",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch read the flood as Assyria, the neck as Jerusalem, and the land as Immanuel&rsquo;s, with Judah saved from total ruin."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the land as Immanuel&rsquo;s because the Messiah would be born there."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole gives the metaphor of the river and the reading of Judah&rsquo;s land as a difference God would make from Israel."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the flood as a rebuke to Judah&rsquo;s desire for a mighty ally and as the Assyrian armies passing through the land."
    }
   ],
   "debates": [
-   "Why the great river was envied",
-   "What the neck of the flood stands for",
-   "Whether the closing address names the child or the Christ"
+   {
+    "question": "Is &rsquo;even the king of Assyria&rsquo; part of Isaiah&rsquo;s own text?",
+    "sides": [
+     {
+      "position": "The prophet's own gloss",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A gloss, though giving the true sense",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does &rsquo;to the neck&rsquo; mean?",
+    "sides": [
+     {
+      "position": "Jerusalem, the head of the land, in great danger but spared",
+      "holders": [
+       "Clarke",
+       "Barnes",
+       "Gill",
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A flood at its most dangerous height, with escape still possible",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers the wish with the threat, that a people envying a powerful king will be shown what it is to have one, since the more powerful kings are the more grievously they oppress and the less they restrain themselves",
-   "Calvin guards his own rule by adding that the prophet does not condemn human aid but the fear that drives men to distrust, so that help, if we have it, may lawfully be used",
-   "Ellicott takes the closing name of the earthly child and Calvin takes it of Christ, reading it as consolation that the desolation will not prevent the coming of the Redeemer"
+   {
+    "voice": "Matthew Poole",
+    "note": "Weighs and rejects &rsquo;with all his channels&rsquo; as a rendering of the Hebrew particle."
+   }
   ],
   "themes": [
-   "A nation envying its neighbour emperor",
-   "A metaphor set inside a metaphor",
-   "Water at the neck and the capital in danger",
-   "A wasted land that still belongs to its owner"
+   "the river Euphrates",
+   "wings of the flood",
+   "even to the neck",
+   "thy land O Immanuel",
+   "Judah spared"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -240,80 +356,121 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "9": {
   "voices": [
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "9-10",
   "pericope_label": "Associate yourselves, O ye people, and ye shall be broken in pieces; and give ear, all ye of far countries: gird yourselves, and ye shall be broken in pieces",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the verse as defiance of the nations, with imperatives of threat and the name of Immanuel as ground."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the challenge as confidence in Immanuel; Calvin applies it to enemies&rsquo; counsels as well as arms."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the verse as a challenge to the church&rsquo;s foes, whose plans return on themselves."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads it as a challenge to Syrians and Israelites with the repetition for assurance."
    }
   ],
   "debates": [
-   "What the opening verb means",
-   "Whether the peoples are the confederates or all nations",
-   "On what ground the boast that God is with us may be made"
+   {
+    "question": "Who is addressed in verse 9?",
+    "sides": [
+     {
+      "position": "The Syrians and Israelites, and any who conspire against Judah",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The Assyrians and the nations under them",
+      "holders": [
+       "Barnes",
+       "Gill"
+      ]
+     },
+     {
+      "position": "All the nations warring against God's people",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the first verb?",
+    "sides": [
+     {
+      "position": "Associate, or heap up",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Rage, exasperate yourselves",
+      "holders": [
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Know this",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke follows the Septuagint in reading a call to know rather than to associate, noting the parallel with give ear in the next line and that Archbishop Secker approves the change, while Keil and Delitzsch reject the association sense the Targum adopts and read a summons to exasperate themselves",
-   "Calvin warns that wicked men also boast that God is with them and grow insolent on it, so that the boast is idle unless it rests on the word and proceeds from true faith",
-   "Calvin answers the question why peoples are addressed by noting that the invading army was made up of many nations, or that the prophet looks past this stroke to the incessant contests still to come"
+   {
+    "voice": "JFB",
+    "note": "Reads the passage as looking on to the final conspiracy of Antichrist, as Horsley held."
+   }
   ],
   "themes": [
-   "A silent prayer turning into open defiance",
-   "A prophet on a watch-tower forgetting his own distress",
-   "Pains taken to roll a stone that will return on the roller",
-   "Attempts that are themselves the ruin of those who make them"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Immanuel",
+   "gird yourselves",
+   "far countries",
+   "God is with us",
+   "counsel that comes to nothing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -330,68 +487,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "11": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "11-13",
   "pericope_label": "For the Lord spake thus to me with a strong hand, and instructed me that I should not walk in the way of this people, saying, Say ye not, A confederacy, to all them to whom this people shall say, A confederacy",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB, Barnes, Keil and Delitzsch and Scofield set the verse against the league with Assyria and the dread of Syria and Ephraim, and give readings of the word &rsquo;confederacy&rsquo;."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read sanctifying the Lord as trust in his power, with Gill finding Christ in the Lord of hosts."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads sanctifying as giving God glory by trusting his promises."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets the sin of seeking Assyria beside the assurance already given."
    }
   ],
   "debates": [
-   "What the strong hand describes",
-   "What the people are told not to say",
-   "What it means to sanctify the Lord"
+   {
+    "question": "What is the &rsquo;confederacy&rsquo; the people were not to call so?",
+    "sides": [
+     {
+      "position": "The league with Assyria that the people were seeking",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A conspiracy of Israel with Syria against Judah, or the cry of the Assyrian party against the prophet",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A text to read 'holy' (Secker's conjecture)",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke adopts a conjecture of Archbishop Secker, offered with great diffidence and almost withdrawn for want of authority, that the disputed word should be read as holy, since the two differ by transposing letters hardly distinguishable in many copies",
-   "Ellicott lists three readings of the disputed word and prefers the charge of conspiracy raised by the pro-Assyrian party against the prophet and his followers",
-   "Calvin thinks the commentators have missed the figure of the strong hand, which is a teacher seizing the hand of a pupil whose words have not taken effect, and holding it fast to compel obedience"
+   {
+    "voice": "Adam Clarke",
+    "note": "Adopts Archbishop Secker&rsquo;s conjecture &rsquo;say not, It is holy&rsquo; as the only satisfactory sense."
+   }
   ],
   "themes": [
-   "A servant of God held to his duty by force",
-   "Public opinion as a cloak for what is plainly wrong",
-   "Fear allowed but terror forbidden",
-   "A God conceived as a dead idol"
+   "a strong hand",
+   "confederacy or conspiracy",
+   "fear not their fear",
+   "sanctify the Lord of hosts",
+   "Immanuel as refuge"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -409,69 +592,113 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill"
   ],
   "range": "14-15",
   "pericope_label": "And he shall be for a sanctuary; but for a stone of stumbling and for a rock of offence to both the houses of Israel, for a gin and for a snare to the inhabitants of Jerusalem",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch read the sanctuary as asylum or place of grace and the stone as the Lord who becomes a stumbling-block to those without faith."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the stone as Christ, prefigured and then revealed, with Calvin warning the godly that multitudes will stumble."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the sanctuary as a refuge and the stone as a stumbling-block, with many but not all falling."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole reads both houses as the two kingdoms or the two royal families, with a remnant spared."
    }
   ],
   "debates": [
-   "Who or what the sanctuary is",
-   "Whether the two houses divide the godly from the unbelieving",
-   "Whether the fall described is final"
+   {
+    "question": "Who are the &rsquo;two houses of Israel&rsquo;?",
+    "sides": [
+     {
+      "position": "The two kingdoms, Israel and Judah",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Barnes",
+       "Calvin",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The two royal families, David's and Ephraim's",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Pekah's company and Shebna's, as Jarchi held",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the stone the Messiah?",
+    "sides": [
+     {
+      "position": "Yes, Immanuel or Christ",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The Lord who was to be sanctuary and stumbling stone, applied to Christ by the New Testament",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies the reading that makes God partly a sanctuary and partly a stone according to which house is meant, holding that both kingdoms are named because the whole nation is meant",
-   "Clarke judges the words unto you necessary to the sense and lost from the text, preferring the Vulgate reading over emending sanctuary to snare or following the Chaldee judgment",
-   "Ellicott joins the two halves by making the stone the threshold of the sanctuary, so that the same stone is asylum to the seeing and a stumbling block to the blind"
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that &rsquo;unto you&rsquo; has dropped out of the Hebrew, or that &rsquo;snare&rsquo; should replace &rsquo;sanctuary&rsquo;."
+   }
   ],
   "themes": [
-   "A sanctuary that is also a citadel",
-   "A threshold stone that saves or trips according to the eye",
-   "An animal in a trap waiting for a helper",
-   "Bruised but not ground to powder"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "sanctuary",
+   "a stone of stumbling",
+   "both houses of Israel",
+   "a gin and a snare",
+   "the remnant"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -489,20 +716,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Henry"
   ],
   "range": "16-17",
   "pericope_label": "Bind up the testimony, seal the law among my disciples. And I will wait upon the Lord, that hideth his face from the house of Jacob, and I will look for him",
@@ -510,55 +740,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read the sealed testimony as the word held by a few disciples, with Gill finding Christ in it and Calvin urging teachers to persevere."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes and Keil and Delitzsch read the testimony and law as the prophet&rsquo;s revelation, bound and sealed, with the prophet waiting on God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the testimony and law as the doctrine of the Messiah and waiting as casting care on God."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Henry read the sealing as security and secrecy and the word as God&rsquo;s treasure entrusted to his people."
    }
   ],
   "debates": [
-   "Whose words the command is",
-   "What binding and sealing describe",
-   "Why the prophet waits rather than enquires"
+   {
+    "question": "Who speaks in verse 16?",
+    "sides": [
+     {
+      "position": "The Lord, to the prophet",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill",
+       "Calvin",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The prophet, in prayer",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the hiding of God&rsquo;s face mean?",
+    "sides": [
+     {
+      "position": "A withdrawal of favour from the house of Jacob",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "JFB",
+       "Calvin",
+       "Barnes",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Christ hidden as God before his manifestation in the flesh",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill denies that these are the words of the prophet, as Kimchi held, making them the words of the Lord to him, and Ellicott agrees that God is the speaker",
-   "Calvin makes the word a letter which many handle but only the addressee reads, and defends the rendering bind from the ancient custom of tying a thread round a letter before sealing it",
-   "Clarke reports from Bishop Chandler, by way of Archbishop Secker, that the Septuagint appear to have read a different word here, meaning that it be not understood"
+   {
+    "voice": "John Gill",
+    "note": "Takes the hiding of the face as the hidden God, Christ before he took flesh."
+   }
   ],
   "themes": [
-   "A letter that stays shut to everyone but its addressee",
-   "A proclamation sealed under the broad seal",
-   "Faith shaken worst when enemies take the name of the Church",
-   "Grace hidden behind the wrath"
+   "bind up the testimony",
+   "seal the law",
+   "my disciples",
+   "wait upon the Lord",
+   "he hides his face"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -576,68 +838,113 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Keil and Delitzsch",
+   "John Gill",
+   "John Calvin",
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "range": "18-19",
   "pericope_label": "Behold, I and the children whom the Lord hath given me are for signs and for wonders in Israel from the Lord of hosts, which dwelleth in mount Zion",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch read the children&rsquo;s names as signs and the quotation in Hebrews as the Messiah&rsquo;s fulfilment, with necromancy forbidden."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the given children as those the Father gives to the Son, with Calvin tracing it to election."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the words as literally Isaiah&rsquo;s and mystically Christ&rsquo;s."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole and Henry read the children as spiritual children and the prophet as a type of Christ."
    }
   ],
   "debates": [
-   "Who is speaking of himself and his children",
-   "What the signs and wonders are",
-   "Whether the question about seeking God argues from the nations or from Israel"
+   {
+    "question": "Who are &rsquo;the children&rsquo;?",
+    "sides": [
+     {
+      "position": "Isaiah's natural children, whose names were signs",
+      "holders": [
+       "Barnes",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "His spiritual children or disciples",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Christ's children, given him in the covenant of grace",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are &rsquo;the dead&rsquo; in verse 19?",
+    "sides": [
+     {
+      "position": "Idols or the spirits of dead men",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The departed spirits of the dead, called up by necromancers",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill takes the words as those of Christ and his spiritual offspring, Wesley as the prophet literally and Christ mystically, Calvin and Ellicott as the prophet alone; and Ellicott adds that the New Testament citation chiefly shows how little its writer cared for the original sense as the context fixed it",
-   "Calvin rejects the reading that refers signs and wonders to miracles, holding instead that the godly are looked on with abhorrence as monsters, and not only by strangers but by their own countrymen",
-   "Calvin refuses the common reading that argues from the nations consulting their false gods to how much more Israel should consult the true one, which is the reading Wesley gives, and applies the words to the adopted people themselves"
+   {
+    "voice": "John Gill",
+    "note": "Reads the whole of verses 18 and 19 as the words of Christ, not of the prophet."
+   }
   ],
   "themes": [
-   "Children given for something beyond family enjoyment",
-   "A teacher who goes before rather than sends ahead",
-   "A chirping voice that thrilled the nerves",
-   "Asking the dead about the living"
+   "I and the children",
+   "Hebrews 2:13",
+   "signs and wonders",
+   "familiar spirits",
+   "the living God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -655,19 +962,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "20": {
   "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "20-22",
   "pericope_label": "To the law and to the testimony: if they speak not according to this word, it is because there is no light in them",
@@ -675,51 +985,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read the law and testimony as the sufficient rule against inventions and traditions, Calvin saying everything added to the word is rejected."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes and Keil and Delitzsch read the law and testimony as the prophet&rsquo;s revelation and the &rsquo;no dawn&rsquo; as a sentence on those who seek the dead."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the law and testimony as the test of the dispute and the darkness as blindness of mind."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole reads the law and testimony as God&rsquo;s word settling the dispute, and allows the &rsquo;no light&rsquo; as a prediction of misery."
    }
   ],
   "debates": [
-   "Whether the appeal to the law is an oath",
-   "What the closing clause about light means",
-   "What the people curse in their hunger"
+   {
+    "question": "What does &rsquo;no light in them&rsquo; mean?",
+    "sides": [
+     {
+      "position": "They are in darkness of mind, blind to the word",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Barnes",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "No morning of hope will dawn for them",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The word in which there is no obscurity",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whom do the people curse?",
+    "sides": [
+     {
+      "position": "Their idol, which passes for king and god",
+      "holders": [
+       "Keil and Delitzsch",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The true God, as the looking upward suggests",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke denies that the disputed word means morning at all, holding that it serves elsewhere for dark or obscure, so that the clause should say there is no obscurity in the word; Ellicott, Keil and Delitzsch keep the dawn, and Wesley takes the darkness to be in the minds of the hearers",
-   "Ellicott reports that the abruptness of the opening has led critics such as Cheyne to transpose the last two verses, and suspects the hunger is figurative, a famine not of bread but of hearing the word of the Lord",
-   "Clarke retails from Michaelis a passage in the Koran built on the same figure of light and storm, and the story of Labid, one of the seven Arabian poets whose verses hung at Mecca, who judged no man could have written it without inspiration"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads &rsquo;no light&rsquo; as &rsquo;no obscurity&rsquo; in the word itself, after Lowth and Deschamps."
+   }
   ],
   "themes": [
-   "A watchword given in time of battle",
-   "Soldiers on a night march fasting before the battle",
-   "An upward look made of defiance rather than hope",
-   "A man already in the dark driven further into it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "to the law and to the testimony",
+   "no morning dawn",
+   "necromancy",
+   "hunger and cursing",
+   "darkness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -737,8 +1087,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

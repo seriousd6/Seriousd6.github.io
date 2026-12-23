@@ -1,71 +1,80 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Jamieson Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "Send the lamb, and the scattered birds",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the lamb as the tribute Moab once paid and the birds as the fugitives at the Arnon."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin rejects both the lamb as Christ and the lamb as tribute and reads a warning against late repentance; Gill lists the readings."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the advice as just dealing with David’s house or peace with God by sacrifice, and God as not delighting in the ruin of sinners."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the advice as making peace with God by sacrifice, with Sela as a city on a rock."
    }
   ],
   "debates": [
-   "Whether the ruler of the land is the king of Judah, the king of Moab, or God",
-   "Whether the lamb is tribute or a sacrifice",
-   "Whether the counsel is sincere or spoken in irony",
-   "Whether the text reads a lamb or a son"
+   {
+    "question": "What is the lamb sent to the ruler of the land?",
+    "sides": [
+     {
+      "position": "Tribute due to the king of Judah",
+      "holders": [
+       "Albert Barnes",
+       "Charles Ellicott",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "A warning against late repentance; no tribute was ever owed",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Christ, from the Moabite line (Jerome, as reported by Calvin)",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin rejects both the tribute reading and the christological one, and takes the whole verse as mockery of late repentance"
-  ],
+  "outliers": [],
   "themes": [
-   "Late repentance condemned",
-   "A summons to submit",
-   "Birds driven from the nest",
-   "Terror without a refuge"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "lamb sent to the ruler of the land",
+   "tribute to Judah",
+   "Sela and Petra",
+   "wandering bird and forsaken nest",
+   "fords of the Arnon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -83,66 +92,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
+   "Albert Barnes",
+   "Jamieson Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Adam Clarke",
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "range": "3-5",
   "pericope_label": "Shelter asked, and a throne established in mercy",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the verses as the fugitive Moabites’ petition to Zion and the throne as the ideal Davidic king, of whom Hezekiah was a partial type."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the throne as Hezekiah’s typifying Christ; Calvin says it cannot be explained of any other than Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield read the kindness to the outcasts and the mercy of the throne, with the tabernacle of David."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the shadow as concealing God’s people and the throne as Hezekiah’s."
    }
   ],
   "debates": [
-   "Whether Moab pleads with Zion or Zion is asked to shelter Moab",
-   "Whether the counsel of the third verse is sincere or ironic",
-   "Whether the throne is Hezekiahs or Christs"
+   {
+    "question": "Who is speaking in verses 3-5?",
+    "sides": [
+     {
+      "position": "Moab, to Judah",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "The prophet, to Moab",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose throne is established in mercy?",
+    "sides": [
+     {
+      "position": "Hezekiah as a partial type; the ideal king",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Christ alone, with Hezekiah a type",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin denies the verse can refer to Hezekiah at all, against the Jewish reading and against Gill and Clarke"
-  ],
+  "outliers": [],
   "themes": [
-   "Shade at noon",
-   "Outcasts still owned",
-   "Marks of a good ruler",
-   "A kingdom without gold"
+   "shadow as the night at noon",
+   "outcasts of Moab or of Judah",
+   "extortioner at an end",
+   "throne established in mercy",
+   "tabernacle of David"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -160,75 +204,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Albert Barnes",
+   "Jamieson Fausset and Brown",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Calvin"
   ],
   "range": "6-7",
   "pericope_label": "The pride of Moab, and the wailing that follows",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the verse as the prophet’s own or as the Jews’ word; Keil and Delitzsch deny it is Zion’s answer."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the pride as the cause of the destruction."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the verse as the prophet turning from Moab to God’s people and the pride as the ruin of souls."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the prophet as turning to God’s people, and the foundations as the men of Kirhares."
    }
   ],
   "debates": [
-   "Whether the second noun means wrath or outrage",
-   "Whether the mourning is for foundations, for men, or for grape-cakes",
-   "What the closing clause about lies denies"
+   {
+    "question": "Is verse 6 Zion’s answer to Moab?",
+    "sides": [
+     {
+      "position": "Yes, the Jews refuse Moab’s supplication",
+      "holders": [
+       "Jamieson Fausset and Brown",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "No, a new stage of the prophecy begins with Moab’s sin",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "Pride refusing counsel",
-   "Boasts of no worth",
-   "A city with nothing left",
-   "Mourning in concert"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "we have heard of the pride of Moab",
+   "lies not so",
+   "Moab howls for Moab",
+   "Kir-hareseth",
+   "foundations or men"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -246,16 +295,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "8": {
   "voices": [
+   "Albert Barnes",
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
    "Keil and Delitzsch"
@@ -264,49 +316,59 @@
   "pericope_label": "Vineyards wasted, and the shout that falls on them",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the vineyards of Heshbon and Sibmah as ruined by the invaders and the prophet as truly weeping."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the vines allegorically and the weeping as the prophet taking on the person of a Moabite."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the lords of the heathen as the Assyrians or Chaldeans and the weeping of Jazer as proverbial."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the plants as the choicest vines and people, Clarke noting corruption in the Hebrew text."
    }
   ],
   "debates": [
-   "Whether the lords broke down the vines or the wine overcame the lords",
-   "Whether the reach described is the vineyards or the invaders",
-   "Whether the shout is the enemys cry, the vintagers song ceasing, or a corruption for the destroyer",
-   "Whether the weeping is the prophets own or impersonation"
+   {
+    "question": "Does the prophet weep in his own person?",
+    "sides": [
+     {
+      "position": "Yes, in true compassion though the people are another nation",
+      "holders": [
+       "Albert Barnes",
+       "Charles Ellicott",
+       "Jamieson Fausset and Brown"
+      ]
+     },
+     {
+      "position": "He takes the person of a Moabite to confirm the promise to the Jews",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin denies the tears are the prophets, making them a dramatic impersonation of Moab"
-  ],
+  "outliers": [],
   "themes": [
-   "Fruitfulness as a divine gift",
-   "Vines that overcame kings",
-   "A cry in place of a song",
-   "Grief put on for instruction"
+   "fields of Heshbon languish",
+   "vine of Sibmah",
+   "lords of the heathen",
+   "weeping of Jazer",
+   "shouting on the harvest"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -324,66 +386,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "10": {
   "voices": [
+   "Albert Barnes",
    "John Calvin",
-   "John Gill",
+   "Jamieson Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "10-12",
   "pericope_label": "Songs ended, bowels sounding, prayers unheard",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the end of the vintage as God’s judgment and the bowels as the seat of pity, and the prayer at Chemosh’s high place as in vain."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the silencing of the vintage and the prophet as assuming a Moabite’s lament."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the bowels as compassion and the sanctuary as that of Chemosh."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the bowels as compassion and the speaker as other than God."
    }
   ],
   "debates": [
-   "Whether God or the prophet speaks at the end of the tenth verse",
-   "Whether the harp-like grief is the prophets, Gods, or Moabs own",
-   "Whether not prevailing means lacking strength or lacking success"
+   {
+    "question": "Who says “I have made their vintage shouting to cease”?",
+    "sides": [
+     {
+      "position": "Jehovah",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Not God; the Septuagint reads it passively",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke denies outright that God is the speaker, reading the verb as a passive with the Greek"
-  ],
+  "outliers": [],
   "themes": [
-   "Vintage songs silenced",
-   "Bowels as strings",
-   "Judging by events only",
-   "A famous shrine sought in extremity"
+   "joy taken from the plentiful field",
+   "vintage shouting ceases",
+   "bowels sound like a harp",
+   "weary on the high place",
+   "prayer in the sanctuary of Chemosh"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -401,70 +476,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "13": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Albert Barnes",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "13-14",
   "pericope_label": "A word long spoken, and a term of three years",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the word spoken of old as earlier prophecy or revelation and the three years as exact."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the oath-like fixing of the term as God’s own decree and the three years as exact."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the word as God’s revelation concerning Moab from the beginning to the present."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the word as the beginning of the revelation to the prophet and the three years as determined now."
    }
   ],
   "debates": [
-   "Whether the earlier part reproduces an older prophets burden",
-   "Whether the text fixes three years exactly or only about three years",
-   "Which invasion fulfilled the prediction",
-   "Whether the remnant left is of the same kind as Israels"
+   {
+    "question": "What does “since that time” refer to?",
+    "sides": [
+     {
+      "position": "Earlier prophecies of Moab’s ruin",
+      "holders": [
+       "Albert Barnes",
+       "Jamieson Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The prophet’s own earlier revelation concerning Moab",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "An older prophecy Isaiah has reproduced",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott alone concedes that history is silent as to how the prophecy was fulfilled"
-  ],
+  "outliers": [],
   "themes": [
-   "A word ratified",
-   "Exactness of a hireling term",
-   "A term fixed against fainting",
-   "Remnant without promise"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the word the Lord spoke of old",
+   "three years as a hireling",
+   "a remnant small and feeble",
+   "glory of Moab contemned",
+   "date of fulfilment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -482,8 +573,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  }

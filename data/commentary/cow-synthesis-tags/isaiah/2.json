@@ -1,13 +1,17 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "C.I. Scofield"
   ],
   "range": "1-2",
   "pericope_label": "The word Isaiah saw, and the mountain exalted",
@@ -15,53 +19,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the vision as confirmation of the Church's restoration and the last days as ours since Christ came; Gill reads the mountain as the church of Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read gospel times as the last days and the mountain as the church; Scofield reads a mountain as a kingdom."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the last days as the Messiah's time and the mountain as the church; Clarke notes Kimchi and Micah's dependence."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes work from the Hebrew expression and date; Keil and Delitzsch hold to an outward elevation of Moriah."
    }
   ],
   "debates": [
-   "When the prophecy was delivered",
-   "Whether Isaiah or Micah is the borrower",
-   "Whether the mountain is the temple or the church"
+   {
+    "question": "Is the mountain the literal temple hill or the church?",
+    "sides": [
+     {
+      "position": "Mystically the church, which the material temple could not be",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A real elevation of Moriah, with the temple hill as type of the Gospel",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which text is original: Isaiah 2:2-4 or Micah 4:1-3?",
+    "sides": [
+     {
+      "position": "Micah took it from Isaiah",
+      "holders": [
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Both from an earlier prophet",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Ellicott argue from the same commercial evidence to different reigns"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Insist on a physical elevation of the temple mountain, blended with the new Jerusalem of the new earth."
+   }
   ],
   "themes": [
-   "A word that is seen",
-   "A vision given as a seal on a promise",
-   "A little hill exalted above the mountains",
-   "Nations flowing rather than driven"
+   "the word he saw",
+   "the last days",
+   "the mountain of the LORD's house",
+   "all nations flow to it",
+   "Micah 4"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -79,19 +112,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Albert Barnes"
   ],
   "range": "3-5",
   "pericope_label": "Let us go up, and let us walk",
@@ -99,41 +135,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the many peoples as strangers joining the Church and 'judge' as reign in Christ; Gill reads the verses of Gentile conversions and kings as nursing fathers in the latter day."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads mutual encouragement among converts, the gospel as law, and a partial and promised fuller peace; Poole reads Christ's rule as conquering hearts."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the law as the new law of the gospel and the light as that even Gentiles see."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes work from the pilgrim speech, the verb 'judge' and the peace; JFB holds a literal future conversion at Jerusalem."
    }
   ],
   "debates": [
-   "Who the judge among the nations is",
-   "Whether the promise of peace is fulfilled, partly fulfilled, or future",
-   "Who speaks the closing exhortation"
+   {
+    "question": "How is the peace of verse 4 fulfilled?",
+    "sides": [
+     {
+      "position": "Partly now, as the gospel makes peace, with fuller peace hoped for",
+      "holders": [
+       "Henry",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "In the Messiah's spiritual or future reign",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To whom is 'house of Jacob' addressed?",
+    "sides": [
+     {
+      "position": "The prophet's own hearers",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The converted Gentiles speaking to Jacob's children",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott finds a partial fulfilment in the history of Christendom where Calvin locates the peace in changed dispositions"
+   {
+    "voice": "Albert Barnes",
+    "note": "Suggests God may stir the heathen to anxious inquiry before the gospel reaches them."
+   }
   ],
   "themes": [
-   "Pilgrims who come to be taught",
-   "Teachers who walk with those they teach",
-   "Disputes settled by a word rather than a war",
-   "A light disregarded by those nearest it"
+   "come let us go up",
+   "teach us his ways",
+   "the law from Zion",
+   "swords into plowshares",
+   "walk in the light"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -141,7 +214,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -159,74 +232,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "6": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "6-7",
   "pericope_label": "Forsaken, replenished from the east, and full of treasure",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Calvin reads the verse as the prophet breaking off to God and the three sins as idolatry, then covetousness, then false trust."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verses as a reason for the warning, aimed first at the prophet's own generation, with foreign customs, alliances and heaped riches as the sins."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the eastern customs, foreign alliances and heaped treasure as breaches of the law of the king, with Clarke citing Deuteronomy 17."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes read the address to Jehovah and the sins against the background of Uzziah and Ahaz."
    }
   ],
   "debates": [
-   "Whether the verse addresses God or the people",
-   "What the soothsaying charge describes",
-   "Whether wealth is condemned in itself or the trust placed in it"
+   {
+    "question": "To whom is verse 6 addressed?",
+    "sides": [
+     {
+      "position": "To Jehovah, as the prophet turns from the people",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin",
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A reason for the warning of verse 5",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'replenished from the east' mean?",
+    "sides": [
+     {
+      "position": "Filled with the customs of Syria and Mesopotamia",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The sense is uncertain, and may also mean antiquity",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill applies the passage to a later ecclesiastical power where the others read it of Judah under Uzziah and Ahaz"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reports a variant reading, 'joined themselves to the children of strangers', and Michaelis's sense of a spurious brood."
+   }
   ],
   "themes": [
-   "A prophet turning aside to God mid-sentence",
-   "Preaching continued where no hope appears",
-   "Separateness worn away by commerce",
-   "A law given as a standing trial of trust"
+   "replenished from the east",
+   "soothsayers",
+   "silver and gold",
+   "horses and chariots",
+   "trust in man"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -244,18 +350,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "8": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill"
   ],
   "range": "8-9",
   "pericope_label": "A land full of no-gods, and a people bowed down",
@@ -263,45 +372,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the idols as empty things, answers the plea that they are the books of the unlearned, and reads verse 9 as judgment; Gill reads the bowing of men of every rank to idols."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the worship of creatures in place of the Creator, and 'forgive them not' as inspired zeal or prediction."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the idolatry against the high places left standing and verse 9 as the idolaters brought low."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes read the idolatry against Uzziah, Jotham and Ahaz, and 'forgive them not' as a statement or a prayer of the prophet."
    }
   ],
   "debates": [
-   "Whether the idolatry described was public or private",
-   "Whether the bowing is the sin or the punishment",
-   "Whether the last clause is a prayer or a statement"
+   {
+    "question": "Is verse 9 the sin or the judgment?",
+    "sides": [
+     {
+      "position": "Men of every rank bow before idols",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "They shall be bowed down by God",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is 'forgive them not' a prayer or a statement?",
+    "sides": [
+     {
+      "position": "A prediction or statement of what God will do",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Calvin",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A prayer of the prophet in step with God's will",
+      "holders": [
+       "JFB",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke argues from the records of Uzziah and Jotham that public idolatry was not permitted then, so the idols must be domestic"
+   {
+    "voice": "Albert Barnes",
+    "note": "Compares the household idols with those he saw in India."
+   }
   ],
   "themes": [
-   "A word for gods that means nothing",
-   "Workmanship honoured with a title its maker lacks",
-   "Punishment shaped in the words of the sin",
-   "A remnant reserved without being named"
+   "idols",
+   "work of their own hands",
+   "private idolatry",
+   "mean and great man",
+   "forgive them not"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -319,20 +469,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "10": {
   "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "10-11",
   "pericope_label": "Into the rock, and the lofty looks brought down",
@@ -340,53 +492,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the rock-hiding as a lively picture of a judgment worse than death and the humbling of pride as God alone exalted; Gill reads the fear as servile fear of punishment."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads God as awakening secure sinners; Poole reads the command as irony and the punishment as fitting the sin of bowing to idols."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the command as showing the coming calamity; Clarke supplies a line from the Septuagint and offers an emendation."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Barnes read the caverns and the humbling against Uzziah's earthquake and Israel's history, with Barnes thinking the Babylonian captivity is meant."
    }
   ],
   "debates": [
-   "Whether a line has dropped out of the tenth verse",
-   "Whether the lofty looks belong to man generally or to the mean and the great in turn",
-   "What day the refrain refers to"
+   {
+    "question": "What day is meant in verse 11?",
+    "sides": [
+     {
+      "position": "The captivity at Babylon",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "A general day of God's judgments on pride",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Calvin",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke adds a whole line to the text on the authority of the versions, against the manuscript evidence he himself cites"
+   {
+    "voice": "Adam Clarke",
+    "note": "Adds a line to verse 10 from the Septuagint and Arabic, and proposes a Hebrew emendation in verse 11."
+   }
   ],
   "themes": [
-   "Terror used to wake a drowsy conscience",
-   "No shelter in the earth when the earth is shaken",
-   "A rock to hide in and a rock to trust",
-   "Impunity as a cloud over the glory of God"
+   "enter into the rock",
+   "fear of the Lord",
+   "eyes of pride",
+   "the Lord alone exalted"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -404,19 +565,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "12": {
   "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "C.I. Scofield",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "12-13",
   "pericope_label": "A day appointed for everything lofty",
@@ -424,46 +589,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads pride lifted by wealth and the trees as a picture of God's power to bring it down; Gill reads a day of converting grace or a day of the kings' war."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the day as God's vengeance on sinners and the trees as either the proud or literal things that fall."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the day as vengeance and the trees as thrown down by wind, earthquake or lightning; Clarke reads the trees as princes."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Barnes, JFB and Scofield read the day as a world-wide judgment on everything lofty, with the trees as nature and as a figure for the proud."
    }
   ],
   "debates": [
-   "Whether the cedars and oaks are literal trees or figures for men",
-   "Whether the preposition marks an appointed day of trial",
-   "Whether pride is charged against the great only"
+   {
+    "question": "Are the cedars and oaks figures or literal?",
+    "sides": [
+     {
+      "position": "Figures for the proud, princes and nobles",
+      "holders": [
+       "Clarke",
+       "JFB",
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Literal nature as well as the proud",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch resist the reading that makes the trees stand for the buildings made from them, which Clarke defends as the settled idiom"
+   {
+    "voice": "John Gill",
+    "note": "Reads the day as possibly a day of converting grace, and the cedars as the kings in the last war against the Lamb."
+   }
   ],
   "themes": [
-   "A day already fixed as for a trial",
-   "Pride found at the bottom of society as well as the top",
-   "A poetic vocabulary with settled equivalents",
-   "God not angry with trees"
+   "the day of the Lord",
+   "everything lifted up",
+   "the root evil of pride",
+   "cedars of Lebanon",
+   "oaks of Bashan"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -481,18 +665,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill"
   ],
   "range": "14-16",
   "pericope_label": "Towers, walls, ships and imagery of delight",
@@ -500,45 +687,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads towers and walls as the object of false confidence, and the ships of Tarshish as trade that breeds pride and cruelty; Gill reads the mountains and towers of the Roman and antichristian system."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the hills, towers and ships as the places of refuge, defence and wealth trusted in."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley reads the hills as places men used to betake themselves to in danger and the ships as the fetching of riches from afar."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes read the mountains, towers, ships and imagery against the fortifications and commerce of Uzziah and Jotham."
    }
   ],
   "debates": [
-   "Whether the towers and walls are figurative like the trees",
-   "What the pleasant pictures are",
-   "Whether commerce is condemned or only its effects"
+   {
+    "question": "What do the mountains and hills stand for?",
+    "sides": [
+     {
+      "position": "Literal heights, places of refuge and defence",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The high places of worship and fastnesses",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Kingdoms and cities under Roman jurisdiction",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin defends navigation in itself before condemning what it brought in"
+   {
+    "voice": "John Calvin",
+    "note": "Says navigation and trade are not condemned of themselves but become a source of pride and cruelty."
+   }
   ],
   "themes": [
-   "Fortification as a nest built above providence",
-   "Art collected as a mania",
-   "Luxuries unknown until they were imported",
-   "A refrain returning with its terms reversed"
+   "high mountains",
+   "every high tower",
+   "ships of Tarshish",
+   "imagery of delight",
+   "false confidence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -556,18 +767,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "17-18",
   "pericope_label": "Loftiness bowed down, and the no-gods gone",
@@ -575,40 +789,54 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the humbling as aimed at men and not at the mountains, and meets the objection of Pharaoh; Gill reads the abolition of idols as coming with the spiritual reign of Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the repetition as fixing the certainty deeper in men's minds, and the idols as shown powerless."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke notes the plural reading of the verb in the ancient versions and a manuscript."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, JFB and Barnes read the repetition as solemn emphasis and the idols as nothings that pass away."
    }
   ],
   "debates": [
-   "Why the refrain is repeated",
-   "Whether the threat fails when the proud are not humbled",
-   "What the brevity of the idol verse conveys"
+   {
+    "question": "When is the abolition of idols fulfilled?",
+    "sides": [
+     {
+      "position": "Largely after the Babylonian captivity, with more to come",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "In the spiritual reign of Christ",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers the objection that chastisement often hardens rather than humbles"
+   {
+    "voice": "John Calvin",
+    "note": "Replies to the objection that chastisement often hardens, as with Pharaoh."
+   }
   ],
   "themes": [
-   "Repetition as emphasis and as explanation",
-   "Judgment aimed at men and not at mountains",
-   "Punishment continued though hearts are unchanged",
-   "A verse of three words for the end of the gods"
+   "loftiness bowed down",
+   "repetition as emphasis",
+   "idols pass away",
+   "no-gods"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -616,7 +844,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -634,19 +862,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.64
+    "checked_by": "self",
+    "expansion": 0.49
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "John Calvin",
+   "John Gill"
   ],
   "range": "19-21",
   "pericope_label": "Into the caves, and the idols flung to the moles",
@@ -654,46 +885,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the entering of the rocks as a denunciation, the Assyrians and Chaldeans as God's instruments and the casting away of idols as stripping the idolater's cloak; Gill reads the fall of the antichristian state."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the idolaters' flight to the caves and the casting away of idols as repentance, conviction or fear of heavier judgment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the idolatrous Israelites fleeing to caves; Clarke describes the caves of Judea and the idols given to moles and bats."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the caves and the casting away of idols against Uzziah's earthquake and Israel's history, with Barnes pointing to the Babylonian captivity."
    }
   ],
   "debates": [
-   "Whether the caves are a figure or a remembered landscape",
-   "Who is said to go into the clefts, the idolaters or their idols",
-   "What the moles and bats contribute to the picture"
+   {
+    "question": "Why do the idolaters cast away their idols?",
+    "sides": [
+     {
+      "position": "True repentance, or conviction of the idols' vanity, or fear of heavier judgment",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Their uselessness proved by the terror; the idols left to blind creatures",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Christ's spiritual coming and the end of antichrist",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill weighs whether the idols or their owners are the ones put into the rocks"
+   {
+    "voice": "Adam Clarke",
+    "note": "Cites Josephus and Strabo on cave-dwellers and travellers on huge bats in the Great Pyramid."
+   }
   ],
   "themes": [
-   "A command turned into a prediction",
-   "Enemies promoting a glory they do not intend",
-   "Worship used as a cloak for crime",
-   "Panic driving men from large caves to small"
+   "holes of the rocks",
+   "shake terribly the earth",
+   "idols to the moles and bats",
+   "clefts of the rocks"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -711,18 +963,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "22": {
   "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Gill"
   ],
   "range": "22",
   "pericope_label": "Cease ye from man",
@@ -730,45 +986,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the verse as the end of the discourse and the lesson that all the glory of the flesh is nothing, with trust in God alone; Gill reads it of men in general and of antichrist."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads cease from man as never admiring or trusting him, since his breath is quickly taken away."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the same; Clarke reads trust in neither man nor the gods he has invented."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, JFB and Barnes read the verse as the close of the discourse, with Ellicott weighing the doubt of its authenticity."
    }
   ],
   "debates": [
-   "Whether the verse is genuine",
-   "Whether it closes this chapter or opens the next",
-   "Whether the breath in the nostrils is human frailty or divine anger"
+   {
+    "question": "Does the verse belong to the text?",
+    "sides": [
+     {
+      "position": "Yes: the natural close, with the Septuagint omission not decisive",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Some critics reject it as a marginal comment",
+      "holders": [
+       "Ellicott (reporting)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the 'man'?",
+    "sides": [
+     {
+      "position": "Man in general, weak and short-lived",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "Barnes",
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Christ, or men in general who kill the body (rejected by Calvin)",
+      "holders": [
+       "Calvin (reporting)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott makes the verse the natural close of the discourse where Calvin makes it the opening of what follows"
+   {
+    "voice": "John Gill",
+    "note": "Also reads the verse of the antichrist, as a mere frail mortal."
+   }
   ],
   "themes": [
-   "A verse defended against its omission",
-   "A confidence that no argument can reach",
-   "Life measured as a breath",
-   "Trust withdrawn from man and from his gods"
+   "cease from man",
+   "breath in his nostrils",
+   "what is he worth",
+   "trust in the Lord alone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -786,8 +1080,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.34
    }
   }
  }

@@ -1,66 +1,93 @@
 {
  "1": {
-  "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
   "range": "1-2",
   "pericope_label": "The burden of Egypt. Behold, the Lord rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence ... and I will set the Egyptians against the Egyptians",
+  "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Hippolytus of Rome",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
+  ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch set the oracle in the political history of Egypt: Ethiopian rule, Sargon, the nomes and the dodecarchy."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry take the oracle as a warning to a people trusted by Judah; Henry draws the fear of God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the swift cloud and the strife; Clarke points to Babylonian and Persian rule."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Calvin marks the steps of discord from brother to kingdoms; Gill adds the conversion to come."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads Egypt as the world, its idols as idolatry, and the light cloud as Christ's coming in the flesh."
    }
   ],
   "debates": [
-   "What caused the civil discord: Ellicott and Wesley trace it to the overthrow of the Ethiopian power and the breaking up of Egypt into a rule of twelve, Clarke gives the same sequence at length, while Calvin refuses to let the political cause stand alone and insists that nations never rise in sedition unless God sets them against one another."
+   {
+    "question": "What is the discord of verse 2?",
+    "sides": [
+     {
+      "position": "Dynasty against dynasty, or the dodecarchy, after Ethiopian rule ended",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "JFB",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The steps of civil war from brother to province",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Egypt as the world, strife of idolatry against itself",
+      "holders": [
+       "Hippolytus"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin dismisses without refutation the application of the first verse to the idols said to have fallen at the coming of the infant Christ, and says the passage has been perverted to prove it.",
-   "Keil and Delitzsch read three consecutive prophecies as a trilogy, on the ruling nation, the conquered nation, and both together, and explain the attention paid to Egypt by its long entanglement with the history of the kingdom of God.",
-   "Clarke sets out the political history from the anarchy after the Assyrian defeat through the twelve princes, a single fifty-four-year reign, and the Babylonian and Persian conquests."
+   {
+    "voice": "Hippolytus of Rome",
+    "note": "Reads Egypt allegorically as the world and the light cloud as the Lord, the Word, coming in the flesh."
+   }
   ],
   "themes": [
-   "A prophecy aimed at Judah&rsquo;s confidence",
-   "God coming without a foreign army",
-   "Egypt divided against itself"
+   "burden of Egypt",
+   "swift cloud",
+   "idols shake",
+   "civil strife",
+   "dodecarchy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -78,463 +105,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "3": {
-  "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
   "range": "3-5",
   "pericope_label": "And the spirit of Egypt shall fail in the midst thereof ... and the Egyptians will I give over into the hand of a cruel lord ... and the waters shall fail from the sea, and the river shall be wasted and dried up",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   "Who the cruel lord is: Gill rejects the Assyrian and the Babylonian and offers the twelve tyrants or the ruler who conquered them; Wesley names the same man; Clarke reads the Babylonian and then the whole Persian succession; Ellicott declines to choose among five candidates; Calvin attends to the plural noun rather than the name.",
-   "Whether the failing waters are literal or figurative: Gill reports a reading that makes them a figure for conquest and another for the failure of sea trade, and prefers the literal; Wesley works out the mechanics of the seven mouths."
-  ],
-  "outliers": [
-   "Calvin notes that the Egyptians claimed to have invented learning and would have laughed at this prophecy, thinking the sea would dry up sooner than their prudence fail.",
-   "Calvin compares Egyptian confidence in the sea and the river to the people of Venice in his own day supposing themselves impregnable behind deep ditches.",
-   "Ellicott suggests the mutterers were distinguished by some form of ventriloquism, and that panic breeds oracles in Egypt as at Athens."
-  ],
-  "themes": [
-   "Wisdom taken away after courage",
-   "A bondage not easily thrown off",
-   "The river that made the land fail"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
-   }
-  }
- },
- "6": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "6-8",
-  "pericope_label": "And they shall turn the rivers far away; and the brooks of defence shall be emptied and dried up ... the paper reeds by the brooks ... the fishers also shall mourn, and all they that cast angle into the brooks shall lament",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   "How the sixth verse should be rendered: Ellicott reads that the river stagnates and treats the second noun as a proper name for Lower Egypt rather than brooks of defence; Clarke proposes from a cognate language that the verb means to become putrid, and notes the form is very irregular."
-  ],
-  "outliers": [
-   "Calvin acknowledges that the Nile was not in fact laid dry, denies that the prophet foretold what was never accomplished, and answers that such calamities are painted in a lively manner because our stupidity needs a picture set before the eyes.",
-   "Gill corrects the account that credits the twelve tyrants with a great lake and two pyramids, since only the labyrinth was theirs and the lake, made centuries earlier, helped the river rather than hurt it.",
-   "Gill dates the manufacture of paper from the reed to the prophet&rsquo;s own age, against those who assign it a much later origin."
-  ],
-  "themes": [
-   "A river turned aside or left to stagnate",
-   "A prediction painted larger than the event",
-   "Trades that failed with the water"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
-   }
-  }
- },
- "9": {
-  "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "9-11",
-  "pericope_label": "Moreover they that work in fine flax, and they that weave networks, shall be confounded ... surely the princes of Zoan are fools, the counsel of the wise counsellers of Pharaoh is become brutish",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   "What the tenth verse means: Clarke lays out three unreconciled readings without choosing, one making the first word granaries, one taking the second for nets or enclosures, and the Greek turning it into strong drink, so that the mourners are makers of barley wine; Gill prefers nets on a later Hebrew usage; Ellicott abandons the fishery and reads the pillars of the state broken and the wage-earners troubled; Calvin keeps the fish-ponds.",
-   "Whether the ninth verse is about netting or weaving: Calvin hesitates, noting that nets and fishing go together, but proposes that the word means costly openwork linen and that the prophet taunts the Egyptians for clothing themselves as if in a net."
-  ],
-  "outliers": [
-   "Ellicott sketches the princes as priest-magicians boasting of wisdom and ancestry and claiming to be the only counsellors, a claim the prophet challenges by asking whether they can disclose the future as he can.",
-   "Clarke notes that the eleventh verse wants a verb, reports a conjectural transposition, and thinks the Latin translator had a copy with the verb supplied."
-  ],
-  "themes": [
-   "Trades that depended on the river",
-   "A verse nobody can settle",
-   "Hereditary wisdom exposed"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
-   }
-  }
- },
- "12": {
-  "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
   ],
-  "range": "12-14",
-  "pericope_label": "Where are they? where are thy wise men? ... the princes of Zoan are become fools, the princes of Noph are deceived ... the Lord hath mingled a perverse spirit in the midst thereof",
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   "Which cities are meant: Ellicott and Wesley identify Noph with Memphis, Ellicott weighing two derivations of the name; Calvin admits he cannot determine them and reports an opinion naming Alexandria, whose antiquity he argues against those who make Alexander its founder.",
-   "What the last phrase of the thirteenth verse means: Ellicott reads the corner-stone of the castes, describing the superiority claimed by the priest-rulers; Calvin takes it for the chief part of a building bearing the weight; Wesley for the chief counsellors; Clarke would point the word as a plural, pillars."
-  ],
-  "outliers": [
-   "Calvin distinguishes three ways of knowing the future, the revelation of the Spirit, astronomy, and comparison of past events, allows the stars only conjecture, and complains of astrologers who in his own day insinuate themselves into the confidence of princes.",
-   "Calvin denies that the prophet makes God the author of the folly, calls a dispute about predestination superfluous here since open vice is being punished, and says the giddiness is strictly mingled by the adversary to whom men are delivered.",
-   "Clarke reports two manuscripts supplying a missing verb in the twelfth verse, which he thinks genuine because the following conjunction is otherwise embarrassing."
-  ],
-  "themes": [
-   "Diviners asked to prophesy",
-   "Counsellors who ruined the state",
-   "A judicial blindness poured out"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "15-17",
-  "pericope_label": "Neither shall there be any work for Egypt, which the head or tail, branch or rush, may do. In that day shall Egypt be like unto women ... and the land of Judah shall be a terror unto Egypt",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   "Whether the comparison to women alludes to an Egyptian custom: Calvin knows the reading that takes it of women transacting affairs of state while men did women&rsquo;s work, grants the prophet may have had it in view, and rejects the conjecture since the verse threatens a judgment rather than charging a habit.",
-   "Why Judah should terrify Egypt: Gill and Clarke explain it by the road lying open after the invasion, Calvin by the Egyptians having drawn the Jews from their confidence in God and being punished for the solicitation."
-  ],
-  "outliers": [
-   "Clarke reports an opinion, on a rabbi&rsquo;s authority, that head and tail mean the dragon&rsquo;s head and tail and are aimed at those conversant in astronomy and astrology.",
-   "Calvin compares the relation of Egypt and Judah to the look of a woman bringing a blush to the man who seduced her, once the shame is uncovered and God appears as avenger of the marriage bond.",
-   "Keil and Delitzsch note that the fear here is only slavish, but is the beginning of a turn to something better."
-  ],
-  "themes": [
-   "A nation with nothing left to do",
-   "Courage struck out of a warlike people",
-   "Fear that begins a change"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "18-19",
-  "pericope_label": "In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the Lord of hosts; one shall be called, The city of destruction. In that day shall there be an altar to the Lord in the midst of the land of Egypt",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the loss of counsel, the recourse to charmers, a conqueror of Egypt and the failing Nile in the history of Egypt."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole weighs courage or understanding, three candidates for the fierce king, and the figurative or plain sense of the waters."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley names Psammetichus; Clarke names Nebuchadnezzar and the Persian kings and stresses the Nile's inundation."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the spirit as wisdom and says drought or the princes dried the Nile."
    }
   ],
   "debates": [
-   "What the five cities are: Gill reports and rejects a reading making Egypt stand for Rome and the five for the kingdoms that broke away at the Reformation; Ellicott allows a round number or the actual royal cities; Calvin and Wesley read five out of six saved and only the sixth part destroyed; Henry offers both a named city and a proportion.",
-   "Whether the name is city of destruction or city of the sun: Clarke lays out manuscripts, editions and versions on both sides, a proposed identification with Leontopolis from a cognate language, and a Greek reading giving city of righteousness, and concludes that no one can say what city was meant; Ellicott is confident of a deliberate play on words announcing the demolition of the sun-idols; Calvin says those who read sun have confused two similar letters.",
-   "Whether the altar was fulfilled in the temple Onias built: Keil and Delitzsch identify this verse as the text he appealed to; Henry and Gill both refuse the fulfilment, Henry because the pious regarded it as an affront to Jerusalem, Gill because the altar meant is Christ; Calvin calls the appeal a wicked perversion; Ellicott takes the altar for one of witness rather than rival worship."
+   {
+    "question": "Who is the cruel lord of verse 4?",
+    "sides": [
+     {
+      "position": "Nebuchadnezzar and the Persian kings",
+      "holders": [
+       "Clarke",
+       "JFB (Newton)"
+      ]
+     },
+     {
+      "position": "Sargon, Esarhaddon, Psammetichus or Cambyses",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Psammetichus",
+      "holders": [
+       "Wesley",
+       "Poole (one option)"
+      ]
+     },
+     {
+      "position": "The king of Assyria or Chaldea, or the twelve kings",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Henry writes that converting grace, by changing the heart, changes the language, since out of the abundance of the heart the mouth speaks.",
-   "Calvin warns against seeking harmony by a middle course, as those do who overturn religion and still wish to be thought peace-makers.",
-   "Ellicott traces four stages of Jewish influence in Egypt, from settlers on the frontier to the emigration to Alexandria and the Greek translation of the Scriptures."
-  ],
+  "outliers": [],
   "themes": [
-   "Comfort breaking out of the clouds",
-   "A city named for the sun or for ruin",
-   "An altar claimed and disowned"
+   "spirit of Egypt",
+   "charmers and wizards",
+   "cruel lord",
+   "the Nile fails",
+   "famine"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -552,64 +208,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
- "20": {
+ "6": {
+  "range": "6-8",
+  "pericope_label": "And they shall turn the rivers far away; and the brooks of defence shall be emptied and dried up ... the paper reeds by the brooks ... the fishers also shall mourn, and all they that cast angle into the brooks shall lament",
   "voices": [
+   "Albert Barnes",
    "John Calvin",
-   "John Gill",
-   "John Wesley",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
   ],
-  "range": "20-22",
-  "pericope_label": "And it shall be for a sign and for a witness unto the Lord of hosts in the land of Egypt ... and the Lord shall be known to Egypt ... and the Lord shall smite Egypt: he shall smite and heal it",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and JFB take the verb as stagnation, the \"brooks of defence\" as the canals or Lower Egypt, and the fishers as dependent on the canal and river."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole follows the Nile branches, the reeds for boats and the paper-reeds for writing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley follows Poole on the rivers, brooks, reeds and paper-reeds."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Calvin treats the dried embankments and the vivid threat as a lesson; Gill rejects the view that the kings turned the river."
    }
   ],
   "debates": [
-   "Whether the sacrifice and oblation are literal or symbolic: Ellicott poses it as a question, notes that the builders of the rival temple took the literal view, and inclines to the other; Calvin answers outright that sacrifices would be useless after the manifestation of Christ and reads confession of faith under the shadow of the ceremonies.",
-   "How the smiting is to be construed: Calvin rejects the rendering that God will strike with a wound that may be healed as weakening the sense, since the wounds themselves are the means of recovery; Ellicott answers the apparent change of tone by looking past the chastisement."
+   {
+    "question": "What does \"turn the rivers far away\" mean?",
+    "sides": [
+     {
+      "position": "The streams become putrid or stagnant",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Water is drunk from the sea (Septuagint)",
+      "holders": [
+       "JFB (Horsley)"
+      ]
+     },
+     {
+      "position": "The kings turned the river by their works",
+      "holders": [
+       "Gill (reports and refutes)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch find at least a magnificent prelude to the fulfilment in the state of Egypt before it fell to Islam in the seventh century.",
-   "Ellicott marks what he calls the catholicity of the prophet&rsquo;s mind, that the highest blessing was not the exclusive inheritance of Israel but shared with a hereditary enemy.",
-   "Calvin turns the promise on his own age, wishing the world would learn the lesson after calamities enough to bring it to the brink."
-  ],
+  "outliers": [],
   "themes": [
-   "A saviour promised to the oppressor&rsquo;s victims",
-   "Knowledge as the foundation of worship",
-   "Wounds that are the means of recovery"
+   "rivers stagnate",
+   "brooks of defence",
+   "paper reeds",
+   "fishers mourn",
+   "the Nile fails"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -627,68 +306,175 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
- "23": {
+ "9": {
+  "range": "9-11",
+  "pericope_label": "Moreover they that work in fine flax, and they that weave networks, shall be confounded ... surely the princes of Zoan are fools, the counsel of the wise counsellers of Pharaoh is become brutish",
   "voices": [
+   "Albert Barnes",
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
-  "range": "23-25",
-  "pericope_label": "In that day shall there be a highway out of Egypt to Assyria ... in that day shall Israel be the third with Egypt and with Assyria ... blessed be Egypt my people, and Assyria the work of my hands, and Israel mine inheritance",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the loss of the flax and cotton trades, the broken props of the state and the challenge to Pharaoh's counsellors against the history of Egypt."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole identifies Zoan and the counsellors who flatter Pharaoh."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
+    "summary": "Calvin reads the shame of the weavers and the pride of lineage; Gill reports the Targum, Jarchi and Kimchi on the flax."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke weighs the Hebrew words for the flax and the fish-ponds and a reading of the counsel."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What are \"the purposes\" of verse 10?",
+    "sides": [
+     {
+      "position": "The pillars or foundations: nobles and props of the state",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Sluices and ponds, or gain from them",
+      "holders": [
+       "Clarke"
+      ]
+     }
     ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "fine flax and linen",
+   "pillars broken",
+   "princes of Zoan",
+   "counsellors of Pharaoh",
+   "son of the wise"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "12": {
+  "range": "12-14",
+  "pericope_label": "Where are they? where are thy wise men? ... the princes of Zoan are become fools, the princes of Noph are deceived ... the Lord hath mingled a perverse spirit in the midst thereof",
+  "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the challenge to Pharaoh's counsellors, Noph as Memphis, the corner-stone of the castes and the judicial giddiness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole names three candidates for the \"stay\" and says God acts by darkening the wisdom he gave."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin mocks divination and condemns it as unlawful and deceptive; Gill describes the diviners the king consulted."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley glosses Noph, the tribes and the poured-out spirit; Clarke weighs variants."
    }
   ],
   "debates": [
-   "What the last clause of the twenty-third verse means: Calvin sets out both readings, that the two nations will serve God and that those who once burned to injure one another will now desire to do each other kindness, and expressly leaves every reader to take what he thinks best.",
-   "When the prophecy is fulfilled: Clarke and Ellicott point to the period when the three countries lived under one government, Ellicott adding that like other bright ideals it still waits for complete fulfilment; Gill and Wesley refer it chiefly to the gospel; Clarke says at the close that it remains partly to be fulfilled."
+   {
+    "question": "Who is \"the stay of the tribes\"?",
+    "sides": [
+     {
+      "position": "The corner-stone of the castes: priests and warriors",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The king, a statesman or the chief counsellors",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The pillars of the state",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch observe that Israel&rsquo;s position between the two empires had hitherto been nothing but a disadvantage, as the history of both its kingdoms proves.",
-   "Calvin distinguishes the three titles, the people of God sharing an honour once peculiar to the Jews, the work of his hands being the title proper to the Church, and Israel keeping the prerogative of the first-born."
-  ],
+  "outliers": [],
   "themes": [
-   "Old enemies given a road between them",
-   "A league of three with Israel the third",
-   "Titles once exclusive shared out"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "where are thy wise men",
+   "princes of Noph",
+   "corner-stone of the castes",
+   "spirit of giddiness",
+   "the drunkard"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -706,8 +492,437 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "15": {
+  "range": "15-17",
+  "pericope_label": "Neither shall there be any work for Egypt, which the head or tail, branch or rush, may do. In that day shall Egypt be like unto women ... and the land of Judah shall be a terror unto Egypt",
+  "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the helplessness of all ranks, the terror of the shaken hand, and Judah as a source of dread."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives two reasons Judah is a terror: its own fall as bulwark, or Egypt's injuries to it."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley follows Poole; Clarke explains the threatening hand from Judea."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin sees the loss of counsel as the just punishment of pride; Gill reads head and tail as king and people."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why is Judah a terror to Egypt?",
+    "sides": [
+     {
+      "position": "Egypt remembers Judah's prophets, or knows the God of Judah is acting",
+      "holders": [
+       "JFB (Vitringa)",
+       "Barnes",
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Judah as active ally of Assyria in its invasion",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Judah's own fall removes Egypt's bulwark",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "head or tail",
+   "branch or rush",
+   "shaking of the hand",
+   "fear of Jehovah",
+   "land of Judah"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "18": {
+  "range": "18-19",
+  "pericope_label": "In that day shall five cities in the land of Egypt speak the language of Canaan, and swear to the Lord of hosts; one shall be called, The city of destruction. In that day shall there be an altar to the Lord in the midst of the land of Egypt",
+  "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch treat the five cities, the language of Canaan and the altar and pillar against Egypt's history, with Onias's temple at Leontopolis as a historical use of the verse."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole takes it of gospel times and a profession of the true religion; Henry sees the sun of righteousness and Mark in Egypt."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the altar as Christ and the language of Canaan as repentance and faith; Calvin counts five of six cities saved."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley takes the altar as worship and the five cities as a considerable number; Clarke thinks the reading and the city uncertain."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the altar in Egypt?",
+    "sides": [
+     {
+      "position": "A memorial altar of witness, not for sacrifice",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Christ, or gospel worship",
+      "holders": [
+       "Gill",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Onias's temple at Leontopolis, as he and Josephus claimed",
+      "holders": [
+       "Gill (reports)",
+       "Clarke (doubts)",
+       "Barnes (reports)",
+       "Ellicott (as the later use)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When is this fulfilled?",
+    "sides": [
+     {
+      "position": "In the Ptolemaic age and the first churches of Egypt",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "In the gospel age, by Mark and the Egyptian church",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Doubts that Onias, Heliopolis or Leontopolis has anything to do with the passage and holds that the true reading is uncertain."
+   }
+  ],
+  "themes": [
+   "five cities",
+   "language of Canaan",
+   "city of destruction or of the sun",
+   "altar and pillar",
+   "conversion of Egypt"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "20": {
+  "range": "20-22",
+  "pericope_label": "And it shall be for a sign and for a witness unto the Lord of hosts in the land of Egypt ... and the Lord shall be known to Egypt ... and the Lord shall smite Egypt: he shall smite and heal it",
+  "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the cry under oppression, a saviour in history (Psammetichus, Alexander) and the smiting that heals."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the saviour as Christ and the affliction as the means of conversion."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads grace going before and chastisements as the scourge; Gill reads the saviour as Christ and healing as forgiveness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the saviour as Christ and the sacrifice as spiritual worship."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the saviour?",
+    "sides": [
+     {
+      "position": "Christ, the great Saviour",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB (ultimately)"
+      ]
+     },
+     {
+      "position": "A deliverer in Egypt's history: Alexander, Psammetichus or the angel",
+      "holders": [
+       "JFB",
+       "Barnes (Gesenius, Grotius)",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "sign and witness",
+   "cry because of the oppressors",
+   "a Saviour and a great one",
+   "the Lord shall be known",
+   "smite and heal"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "23": {
+  "range": "23-25",
+  "pericope_label": "In that day shall there be a highway out of Egypt to Assyria ... in that day shall Israel be the third with Egypt and with Assyria ... blessed be Egypt my people, and Assyria the work of my hands, and Israel mine inheritance",
+  "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch read the highway against the Persian and Alexandrian empires and the common worship of Jehovah; Ellicott says it waits fulfilment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the sacred league and the titles of Israel given to all nations."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley takes Israel as the fountain of the blessing; Clarke says conversion to Christ is partly still to come."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the calling of all nations and Israel's rank by promise; Gill takes gospel communion and reports the Targum on Israel."
+   }
+  ],
+  "debates": [
+   {
+    "question": "When and how does the highway come?",
+    "sides": [
+     {
+      "position": "In the Persian and Alexandrian empires and the Jewish dispersion",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "JFB",
+       "Ellicott (nearest approximation)"
+      ]
+     },
+     {
+      "position": "In gospel times, the communion of Christian nations",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "JFB (type)"
+      ]
+     },
+     {
+      "position": "Still partly to come",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reports the Targum, which reads verse 25 wholly of Israel."
+   }
+  ],
+  "themes": [
+   "highway out of Egypt to Assyria",
+   "Israel the third",
+   "blessed be Egypt my people",
+   "work of my hands",
+   "calling of the nations"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

@@ -1,68 +1,78 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Gill"
   ],
   "range": "1-2",
   "pericope_label": "And it came to pass in the days of Ahaz the son of Jotham, the son of Uzziah, king of Judah, that Rezin the king of Syria, and Pekah the son of Remaliah, king of Israel, went up toward Jerusalem to war against it, but could not prevail against it. And it was told the house of David, saying, Syria is confederate with Ephraim. And his heart was moved, and the heart of his people, as the trees of the wood are moved with the wind",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley notes that comforting prophecies came under a wicked king and that the message was sent for David&rsquo;s sake."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry trace the fear to guilt and weak faith and read the message as grace to the unworthy and covenant mercy."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read the second war, the alliance, and Ephraim as the ten tribes; Calvin says Ahaz had no strength left."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Barnes and Keil and Delitzsch set the invasion in its history: the league, Assyrian records, the besieged city."
    }
   ],
   "debates": [
-   "How the sign later in the chapter should be read: Ellicott sets out one view that keeps it within the prophet&rsquo;s own horizon and another that takes the evangelist&rsquo;s citation as settling the whole meaning, lists the difficulties of the second at length, and proposes a third way in which the facts being given, the prophecy was shown to have a meaning that need never have been present to the prophet&rsquo;s mind.",
-   "What the verb rendered is confederate with means: Keil and Delitzsch take it as settled down upon, denoting elsewhere a hostile invasion but here one army arriving to support another, while Calvin reports three different derivations, one giving that the one king leans on the other as on a friend&rsquo;s arm."
+   {
+    "question": "What does &rsquo;Syria is confederate with Ephraim&rsquo; mean?",
+    "sides": [
+     {
+      "position": "Syria is allied with and rests on Ephraim",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Syria is encamped on Ephraim's land",
+      "holders": [
+       "JFB (Maurer)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott says the theory that the mother of the child was one of the king&rsquo;s household and that she bore Hezekiah breaks down under the test of dates, Hezekiah being already a boy of nine.",
-   "Ellicott turns the absence of any later Jewish tradition about a virgin birth into an argument for the historical character of the nativity narratives, since they ran contrary to prevailing expectation.",
-   "Calvin insists this is the second war and not the first, and that the two kings came again because they judged Ahaz worn out, which is what makes the deliverance a miracle.",
-   "Henry supposes many useful sermons were preached under the previous reign and never published, and that under a wicked king the prophet may have had less opportunity at court and so wrote the more."
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Hold that the Kings account copies and interprets Isaiah&rsquo;s words."
+   }
   ],
   "themes": [
-   "A conspiracy against Jerusalem",
-   "A court shaken like trees in wind",
-   "The question the chapter will raise"
+   "the days of Ahaz",
+   "Rezin and Pekah",
+   "the house of David",
+   "trees moved by the wind",
+   "grace to the unworthy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -80,19 +90,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "range": "3-7",
   "pericope_label": "The prophet meets Ahaz at the conduit",
@@ -100,46 +113,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Shear-jashub&rsquo;s name as a seal of captivity and return and sets faith against fear; Gill reports readings of the pool, the breach and Tabeal."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the son&rsquo;s name as a pledge of deliverance and the firebrands as small ends with more smoke than fire."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Henry read the firebrands as smoke and the message as God&rsquo;s comfort to a king who deserved none."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Keil and Delitzsch and Ellicott give the place, the contempt in &rsquo;son of Remaliah&rsquo;, and the plot."
    }
   ],
   "debates": [
-   "Whether the first imperative counsels arms or composure",
-   "Whether the son of Tabeal can be identified"
+   {
+    "question": "What is the &rsquo;breach&rsquo; the allies plan?",
+    "sides": [
+     {
+      "position": "Splitting Judah and setting up a vassal king",
+      "holders": [
+       "JFB",
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Breaking its power and subduing it",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Opening a way through fear and revolt as well as arms",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reports the Targum&rsquo;s reading of Shear-jashub&rsquo;s company as Isaiah&rsquo;s disciples."
+   }
+  ],
   "themes": [
-   "Covenant initiative",
-   "Fear and faith",
-   "Contempt for usurped power",
-   "The word against the army"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Shear-jashub",
+   "the upper pool",
+   "smoking firebrands",
+   "son of Remaliah",
+   "the son of Tabeal"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -157,64 +192,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "8": {
   "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "Albert Barnes",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "8-9",
   "pericope_label": "Bounds set, and the sixty-five years",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the limit on Damascus and Samaria; Clarke argues the lines were transposed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives two ways of counting sixty-five years and reads the last line as threat of consumption by Assyria."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill say the years cannot run from this prophecy and read the last clause as a warning to the unbelieving."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Ellicott and Keil and Delitzsch tie the years to Assyrian deportations and defend or report doubts of the verse."
    }
   ],
   "debates": [
-   "From what point the sixty-five years are counted",
-   "Whether the lines have been transposed by a copyist",
-   "Whether the two verbs at the close differ in force"
+   {
+    "question": "From when are the sixty-five years counted?",
+    "sides": [
+     {
+      "position": "From this prophecy, ending in Esar-haddon's deportation",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Poole (second option)"
+      ]
+     },
+     {
+      "position": "Not from this prophecy, which Samaria's fall preceded",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "From Amos's prophecy in Uzziah's day",
+      "holders": [
+       "Poole (first option)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the verse a gloss?",
+    "sides": [
+     {
+      "position": "Genuine, corresponding to the warning of the next verse",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott (assuming genuineness)"
+      ]
+     },
+     {
+      "position": "A later insertion, as some critics hold",
+      "holders": [
+       "Ewald (as reported by Ellicott)",
+       "Gesenius and others (as reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that a copyist transposed one of the three couplets in the verse."
+   }
+  ],
   "themes": [
-   "Limits set by God",
-   "Chronology as confirmation",
-   "Unbelief and instability",
-   "Silent refusal"
+   "head of Syria is Damascus",
+   "sixty-five years",
+   "Ephraim broken",
+   "if ye will not believe",
+   "believe or not be established"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -232,8 +314,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -241,10 +323,12 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Albert Barnes",
    "Keil and Delitzsch"
   ],
   "range": "10-12",
@@ -253,53 +337,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says a sign added to the word is a seal and that accepting God&rsquo;s offer is no tempting; Gill says refusing a sign was stubbornness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read Ahaz&rsquo;s reply as hypocrisy covering his resolve to seek Assyria."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley calls the refusal deep hypocrisy and the rebuke addressed to all the king&rsquo;s counsellors."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes and Keil and Delitzsch explain the &rsquo;depth&rsquo; and &rsquo;height&rsquo;, read the reply as hypocrisy and note the change to &rsquo;my God&rsquo;."
    }
   ],
   "debates": [
-   "Whether accepting an offered sign tempts God",
-   "Who is the speaker in the reproof"
+   {
+    "question": "Was Ahaz&rsquo;s refusal piety or pretext?",
+    "sides": [
+     {
+      "position": "A pretext for his Assyrian plan",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "JFB",
+       "Ellicott",
+       "Calvin",
+       "Henry",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Possibly bitter scorn, or hypocrisy",
+      "holders": [
+       "Barnes (reporting Hengstenberg)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "Condescension to weakness",
-   "Signs and seals",
-   "Piety as pretext",
-   "Prophetic word as divine word"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "ask a sign",
+   "I will not tempt the Lord",
+   "depth or height",
+   "weary my God",
+   "hypocrisy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -317,66 +410,125 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "C.I. Scofield",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "13-14",
   "pericope_label": "The sign the Lord himself gives",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke find the birth a sign through the Messiah&rsquo;s preservation and read the virgin as Mary."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole argues a virgin strictly; Scofield says the prophecy was to the whole house of David."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin answer the Hezekiah and Isaiah&rsquo;s-wife readings and read the virgin of the Messiah&rsquo;s miraculous conception."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch weigh the word, the near child and the Messianic fulfilment."
    }
   ],
   "debates": [
-   "Whether the noun means virgin, young woman or bride",
-   "Whether the child is the Messiah, Hezekiah, or a child of the time",
-   "How a distant birth can be a present sign"
+   {
+    "question": "Who is the child of the sign?",
+    "sides": [
+     {
+      "position": "The Messiah alone, born of the virgin",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Calvin",
+       "Clarke",
+       "Keil and Delitzsch",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "A child soon born and the Messiah more fully",
+      "holders": [
+       "Barnes",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A near child in Isaiah's day, with a later meaning found by Matthew",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Hezekiah or Isaiah's son (readings reported and answered)",
+      "holders": [
+       "Gill (reports)",
+       "Calvin (answers)",
+       "Barnes (reports)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the Hebrew word &rsquo;almah&rsquo; signify?",
+    "sides": [
+     {
+      "position": "A virgin, in every use",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A young woman of marriageable age; spotless virginity not part of the word",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Barnes"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott renders the young woman or the bride and leaves the reference open"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sets out a third reading: Matthew found in Jesus the true Immanuel, a meaning perhaps not present to the prophet."
+   }
   ],
   "themes": [
-   "Reproof and its order",
-   "The house of David",
-   "Promise underwriting promise",
-   "God with us"
+   "Behold, a virgin shall conceive",
+   "Immanuel",
+   "a sign to the house of David",
+   "almah",
+   "Matthew 1:23"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -394,15 +546,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
@@ -412,49 +568,105 @@
   "pericope_label": "Curds and honey, and the child who does not yet know",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read butter and honey as the Messiah&rsquo;s true humanity and the child of the next verse as Shear-jashub."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the food of the Messiah&rsquo;s humanity; Calvin takes the child of the next verse as children in general."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads butter as the common food of children, and the child as Shear-jashub; Clarke quotes Jubb&rsquo;s plenty reading."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott and Keil and Delitzsch read the food and the child from the Hebrew: common food, plenty, or the desert scarcity of a desolated land."
    }
   ],
   "debates": [
-   "How the particle before knowing should be rendered",
-   "Whether the food signifies plenty or scarcity",
-   "Who the child of the second verse is",
-   "Whether the knowledge meant is moral or merely of food"
+   {
+    "question": "What do &rsquo;butter and honey&rsquo; mean?",
+    "sides": [
+     {
+      "position": "The Messiah's true humanity",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Gill",
+       "Calvin",
+       "JFB (Horsley)"
+      ]
+     },
+     {
+      "position": "The usual food of children",
+      "holders": [
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The food of plenty after deliverance",
+      "holders": [
+       "Clarke (Jubb)"
+      ]
+     },
+     {
+      "position": "The scarce food of a desolated land",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is &rsquo;the child&rsquo; of the next verse?",
+    "sides": [
+     {
+      "position": "Shear-jashub",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Children in general",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Any child, the Messiah included",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says he differs from all commentators in taking the article to mark an age rather than a particular child"
+   {
+    "voice": "John Calvin",
+    "note": "Alone among the commentators reads &rsquo;the child&rsquo; of the next verse as children in general."
+   }
   ],
   "themes": [
-   "Real humanity",
-   "Irony of the promised land",
-   "Time limits on a threat",
-   "Deliverance by the feared power"
+   "butter and honey",
+   "know good and evil",
+   "Shear-jashub",
+   "the land abhorred",
+   "two kings forsaken"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -472,74 +684,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Calvin",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
   "range": "17-19",
   "pericope_label": "The hired scourge summoned",
   "schools": [
    {
-    "school": "reformed",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Wesley and Clarke read the Assyrian threat on Ahaz, and Clarke reports a textual gloss."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the fly and bee as Egypt and Assyria summoned by God, and the Assyrian ally becoming the scourge."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin takes the hiss as showing God&rsquo;s governing of all events; Gill reads Necho as the fly."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch set the threat in Assyrian and Egyptian history and the folly of both alliances."
    }
   ],
   "debates": [
-   "Whether the threat is aimed at Ahaz or at the northern king",
-   "Whether the naming of Egypt implies a second alliance in view"
+   {
+    "question": "Who is the &rsquo;fly&rsquo; of Egypt?",
+    "sides": [
+     {
+      "position": "The Egyptians, as under Pharaoh Necho",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Edomites, Philistines or Ethiopians, according to some",
+      "holders": [
+       "Gill (reports)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is &rsquo;the king of Assyria&rsquo; a gloss?",
+    "sides": [
+     {
+      "position": "Part of the text, giving the point of the verse",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A marginal gloss",
+      "holders": [
+       "Houbigant and Secker (as reported by Clarke)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "Promise and threat together",
-   "Trusting the creature",
-   "Providence over invaders",
-   "No corner left"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the hired Assyrian",
+   "the fly of Egypt",
+   "the bee of Assyria",
+   "days not come since Ephraim departed",
+   "a scourge of their own seeking"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -557,64 +794,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry"
   ],
   "range": "20-22",
   "pericope_label": "The hired razor and the little that is left",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the hired razor and the thinned herds as total desolation by Assyria."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the hired razor as Ahaz&rsquo;s own hiring and God&rsquo;s, with the leper&rsquo;s shaving as an echo."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill take the river as the Euphrates and the cow and sheep as the last poverty."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the razor as the humiliation of a nation stripped bare and the milk and honey as bitter irony."
    }
   ],
   "debates": [
-   "Whether the milk and honey promise plenty or measure desolation",
-   "Whether the man with one cow is the poor or the formerly rich",
-   "Which later devastation the passage describes"
+   {
+    "question": "Who hired the razor?",
+    "sides": [
+     {
+      "position": "Ahaz hired Tiglath-pileser, and God scourges him with it",
+      "holders": [
+       "Wesley",
+       "Poole (first sense)",
+       "JFB",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "God hired the Assyrians, paying Nebuchadnezzar as in Ezekiel",
+      "holders": [
+       "Poole (second sense)",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the cow and sheep verse a mitigation or a threat?",
+    "sides": [
+     {
+      "position": "A threat: reduction to scarcity",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Calvin",
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Some comfort for the remnant, according to others",
+      "holders": [
+       "Poole (reports)",
+       "Calvin (reports)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "Instruments hired and paid",
-   "Shame from head to foot",
-   "Irony of abundance",
-   "Land emptied of people"
+   "the hired razor",
+   "the beard shaved",
+   "the river Euphrates",
+   "one cow and two sheep",
+   "milk and honey as scarcity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -632,63 +909,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "23": {
   "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Charles Ellicott"
+   "Albert Barnes"
   ],
   "range": "23-25",
   "pericope_label": "Vineyards gone to thorns",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley reads the vineyard rent and the cattle feeding where the fences are broken."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out the readings of the price and of the thorns-and-briers clause."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill take the picture as threat and desolation, not promise; Gill notes a reading as improvement."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes and Keil and Delitzsch give the value of the vines, the hunting ground and the unclear last clause."
    }
   ],
   "debates": [
-   "Whether the thousand shekels are the rent of vines or the price of a vineyard",
-   "Why men carry bows into the wasted land",
-   "Whether the last verse relieves the desolation or completes it"
+   {
+    "question": "Why do men come with bows and arrows?",
+    "sides": [
+     {
+      "position": "To defend themselves from wild beasts that infest the thickets",
+      "holders": [
+       "Ellicott",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "To hunt wild beasts",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Because of thieves, serpents or invaders, as some Jewish voices say",
+      "holders": [
+       "Gill (reports Jarchi and Aben Ezra)",
+       "Ellicott (invaders)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the last verse threat or promise?",
+    "sides": [
+     {
+      "position": "Threat: desolation continues",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A change for the better, according to some",
+      "holders": [
+       "Gill (reports)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "Land without tillers",
-   "Cultivation reverting to wild",
-   "False security",
-   "Perseverance in an unwelcome office"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a thousand vines",
+   "briers and thorns",
+   "bows and arrows",
+   "the hills once hoed",
+   "pasture for oxen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-29",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -706,8 +1028,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }
