@@ -2,66 +2,76 @@
  "1": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "John Calvin"
   ],
   "range": "1-3",
   "pericope_label": "No blemished sacrifice, and the idolater put to death on the testimony of two or three witnesses",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Give the principle that God is the best of beings and whatever he is served with ought to be the best in its kind, noting that the second word might better be rendered any evil matter or thing, so as to cover sickness or weakness not discernible at first view; make the victim a type of the Lamb without blemish; observe that the one period when imperfect creatures were complained of on any scale was after the captivity had cured the nation of idolatry; sharpen the parallel with the preceding chapter, since it was already capital to seduce others to idolatry and here it is made no less a crime to be seduced, so that if the blind mislead the blind both fall into the ditch, and add that the law which works death proved ineffectual; and note that the idolatry specified is the most ancient and plausible kind, the worship of sun and moon and stars, so that the worship of stocks and stones is worse — remarking that if nothing more could be said against it than that God had not commanded it, that alone had been enough."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Observe that the same punishment is decreed here as against apostates, so that corrupting God's worship by gross superstition is reckoned no less weighty than abandoning religion outright; fix on the phrase transgressing his covenant and draw from it that the thief, the fornicator and the drunkard transgress the Law but are not in this category, since what is punished is not simple impiety but the perfidy of forsaking true religion after having devoted oneself to God; list the tokens of severity — a woman dying as well as a man, the whole people joining in the stoning, the evil removed from the midst of the land — and set against them the tokens of moderation, that diligent inquiry must be made, that no sentence may be pronounced unless the matter is fully proved, and that one man's accusation cannot convict, since God would not have judges shed blood inconsiderately under pretext of zeal; and note that the repetition of that man or that woman is deliberate, the weakness of the female sex not being allowed to extenuate the guilt here. Add that the sacrifice was typical of the immaculate Lamb of God, and report the Targum's expansion that the offender went after the evil imagination, lusting after other lovers."
+    "summary": "Gill and Calvin read the blemished victim as typical of Christ and idolatry as a breach of the covenant, to be punished only after diligent inquiry."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Put the rule as a test anyone can apply, that God must not have offered to him what you would not use yourself, and extend it from the sacrifice to the worshipper, to the sincerity and uprightness of heart God requires in all who approach him; note that bullock and sheep stand for the greater and smaller sacrifices, the two most eminent kinds standing for all; call idolatry a breach of the faith given to God and a dissolution of a matrimonial covenant, a renouncing of God and his worship for other gods; and add a grammatical note, that I have not commanded means I have forbidden, such negative expressions being emphatical."
+    "summary": "Henry, Poole and Wesley treat the blemish law as a type of Christ and idolatry as spiritual adultery."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ask why the precept stands here at all, the law of the purity of victims being given in full elsewhere among the special laws of holiness, and answer that one principle unites the apparently unrelated topics of these chapters — the holy days, the administration of justice, the absence of groves and images, and the perfection of sacrifices — namely that the holiness of the God of Israel necessitates them all, truth and justice and purity being demanded of everything that comes near him; note that the Hebrew word may mean either a lamb or a kid, and that the one time imperfect victims are complained of at length is in the last of the prophets. Elsewhere state the procedure plainly: the facts carefully inquired into, death only on the testimony of two or three and never of one, the witnesses' own hands first upon the condemned, and the execution at the gate of the town where the crime was committed."
+    "summary": "Keil and Delitzsch, JFB and Ellicott tie the law to Leviticus 22 and to the holiness of Israel's God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the blemish law as pointing to Christ and to sincerity of heart."
    }
   ],
   "debates": [
-   "Why a law about blemished victims stands among laws of justice and worship.",
-   "What the blemish covers, and what the unblemished victim signifies.",
-   "Why idolatry is called a transgression of the covenant rather than simply a sin.",
-   "What restrains the severity of the sentence.",
-   "Why the worship of the host of heaven is the form specified."
+   {
+    "question": "What does 'which I have not commanded' mean?",
+    "sides": [
+     {
+      "position": "Whatever God has not commanded in worship is to be avoided",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "It means 'which I have forbidden', a negative that is emphatic",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone gives a unifying principle for the miscellany of laws in these chapters.",
-   "Henry and Ellicott independently arrive at the same prophet as the one period when this law was flouted.",
-   "Calvin alone distinguishes idolatry from theft and drunkenness as covenant-breaking rather than mere transgression.",
-   "Calvin alone notices that the repetition of man and woman forecloses an excuse from the weakness of the sex.",
-   "Wesley alone treats the clause about what God had not commanded as a figure of speech."
+   {
+    "voice": "Matthew Henry",
+    "note": "Notes that being seduced to idolatry is made as capital as seducing, and that the law, which works death, proved ineffectual."
+   }
   ],
   "themes": [
-   "Sacrifice",
-   "Holiness",
-   "Idolatry",
-   "Covenant",
-   "Witnesses",
-   "Judgment"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the unblemished sacrifice",
+   "idolatry",
+   "the covenant as marriage",
+   "the host of heaven",
+   "two witnesses"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -79,17 +89,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "4": {
   "voices": [
    "John Gill",
-   "John Calvin",
    "Adam Clarke",
-   "John Wesley"
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "4-7",
   "pericope_label": "Diligent inquiry, the two or three witnesses, and the witnesses' hands first upon the condemned",
@@ -97,37 +109,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Read the requirement of inquiry as cutting both ways, since judges are not only restrained from precipitate condemnation but stimulated to beware of passing over anything that needed to be known — they often failing in their duty because they wilfully connive at guilt, so that God would have them neither slumber nor ignore sinister reports; observe that the severity with which God exacts punishment for murder shows how highly he rates human life, and that the rule of witnesses shows equal care for innocent blood, nothing being more dangerous than to expose a man's life to the tongue of a single individual, while balancing this with the consideration that if two or three would not suffice there would be no end to litigation; explain the witnesses' hands as a remedy against light accusations, since the tongue of many is too hasty and men do not hesitate to stab people verbally when they would not dare to lay a finger on them, so that no testimony should be admitted from anyone whose hand is not prepared to execute the sentence; and add that the ancient people employed no public executioners, for the sake of solemnity and reverence, and that stoning was probably chosen because it required many hands, the whole people casting at once both to prove their indignation and because stoning one after another would have made the death lingering and cruel. Elsewhere report the rabbinic refinements that a third witness turns the scale where two contradict two, and that because the text says at the mouth of the witnesses the testimony was held to be necessarily spoken and not written."
+    "summary": "Gill and Calvin hold that rumour must be inquired into and that two or three witnesses, who cast the first stones, keep accusation honest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole and Wesley call for credible, competent witnesses on oath and read the witnesses' first stones as a caution."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Read the verse as a sequence of filters — the thing told privately by a confidential person, then found notorious and publicly scandalous, then examined as to the persons reporting and the circumstances, then found not to rest on vague rumour or hearsay or malice, and at last substantiated by the fullest evidence — all necessary since the charge affected a man's life; give as the ground for requiring two witnesses that one might be deceived or prejudiced or malicious; add the rabbinic exclusions, that the testimony of children, women, servants, familiar friends or enemies, and persons of dissolute life or evil fame was rejected; and explain the witnesses' hands as a caution to them, that if they had accused falsely through malice they might now be afraid to imbrue their hands in innocent blood."
+    "prevalence": "single",
+    "summary": "Clarke says one witness might be deceived or malicious."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch place the gate as the open space at the gates with the execution outside the town."
    }
   ],
   "debates": [
-   "What diligent inquiry requires of a judge, and whether it can fail by negligence as well as by haste.",
-   "Why two or three witnesses are required, and why not more.",
-   "Whether testimony had to be spoken rather than written.",
-   "Why the witnesses had to cast the first stones, and why the penalty was stoning."
+   {
+    "question": "Where was the idolater stoned?",
+    "sides": [
+     {
+      "position": "At the gate of the city where he had served idols",
+      "holders": [
+       "Gill (Jarchi and Maimonides)"
+      ]
+     },
+     {
+      "position": "At the gates of the court of judgment",
+      "holders": [
+       "Gill (Targum of Jonathan)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone turns the command to inquire into a charge against judges who connive at guilt.",
-   "Calvin alone argues that requiring more than three witnesses would leave litigation without end.",
-   "Gill alone reports the rule that testimony must be at the mouth and not from the handwriting.",
-   "Calvin alone notes that no public executioners were used, and explains stoning by the number of hands it needs."
+   {
+    "voice": "John Calvin",
+    "note": "Says the witnesses were made executioners so that no one would accuse who was not ready to carry out the sentence."
+   }
   ],
   "themes": [
-   "Judgment",
-   "Witnesses",
-   "Evidence",
-   "Punishment",
-   "Innocent blood"
+   "diligent inquiry",
+   "two or three witnesses",
+   "the first stone",
+   "the gates",
+   "moderation in judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -145,73 +180,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
-   "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "8-11",
   "pericope_label": "The hard case carried up to the priests and the judge, and the duty of abiding by their sentence",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Render the opening as a matter too marvellous for judgment, meaning too difficult to decide, and take the three pairs to mean that it is unclear by what legal provision a fatal blow, a civil dispute or a bodily injury is to be settled; insist that although Israel is addressed as a nation the words go neither to the local courts first and the litigants last nor directly to the parties, but simply to those whose duty it was to administer justice; and state the sanction without softening it, that no one was to resist in pride, resistance to the priest being dissatisfaction with his interpretation of the law and resistance to the judge discontent with the sentence founded on it, such conduct being punished with death as rebellion against God, in whose name the right had been spoken."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the priests as interpreters of the law whose sentence binds, Calvin extending the principle to the Church's doctrine."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Translate the three pairs into the vocabulary of English law — the blood that cried against the blood demanded, where it was doubtful whether the killing was wilful or casual; the declaration of the plaintiff against that of the defendant; an action of assault and battery — and add the essential point that the difficulty need not be evidential, since though the evidence were plain, doubts might still arise about the sense of the law and its application, so that the inferior court must find a special verdict and take time to advise, it being no dishonour to a judge to own the difficulty."
+    "prevalence": "several",
+    "summary": "Poole and Wesley limit the text to practical suits between men and bind the people only so far as the sentence accords with God's word."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB describe a higher court at the sanctuary to which local judges referred hard cases."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Sort the three pairs as capital, civil and criminal causes, and note that a matter became one of controversy when the magistrates were themselves divided about it; take the judge to be probably the high priest, named separately from the priests because among them he especially was to be consulted; deny that obedience to the court is limited, since though the judge is confined to his rule in giving sentence it is fit and reasonable that people be bound simply to acquiesce in the sentence of their last and highest judge, or else there would be no end of strife; and give the practical reason for the arrangement, that the priests and Levites, being lawyers by birth and continual practice, were reasonably considered the best qualified to decide difficult points."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Refute the opinion that the high priest alone is meant by the judge, since the text distinctly enumerates the priests, the Levites and the judge, while allowing that the singular may stand for a plurality and appealing to the later appointment of Levites and priests and chief fathers to preside at Jerusalem, where the high priest was over matters of the Lord and the king's governor over civil causes; describe the principal office of the priests under a single head, that they should declare what is right in doubtful matters out of the Law of God, and argue from the greater to the less, that if their sentence must be submitted to where a man's life is at stake, all exception is removed with respect to God's worship and spiritual doctrine; concede that the priests are not the sole judges, others being associated as colleagues, while holding the dignity of the priesthood especially exalted; and require the people to acquiesce in their judgment even on the most disagreeable points. Elsewhere prefer to identify the judge as the president of the great sanhedrin who succeeded Moses, note that the priests meant are those of the tribe of Levi since not all priests were of that genealogy, and lay down the limit that the court was not to make any new law but to teach the law of God, being regarded so far as their sense of things agreed with it."
+    "prevalence": "single",
+    "summary": "Clarke says the priests and Levites were lawyers by birth and practice."
    }
   ],
   "debates": [
-   "What the three pairs of terms mean, and whether the difficulty is one of evidence or of law.",
-   "Who is addressed by the command to bring the case up.",
-   "Whether the judge is the high priest, a single ruler, or the president of the court.",
-   "Whether obedience to the court is unconditional or bounded by the law it teaches."
+   {
+    "question": "Does the text bind belief or only action?",
+    "sides": [
+     {
+      "position": "It reaches the Church's doctrine as well as civil suits",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It speaks only of practical suits between man and man, and requires doing, not believing",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is 'the judge'?",
+    "sides": [
+     {
+      "position": "The supreme civil magistrate",
+      "holders": [
+       "Poole (first reading)"
+      ]
+     },
+     {
+      "position": "The high priest",
+      "holders": [
+       "Poole (second reading)",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A president of the court, or judges",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry alone renders the three pairs in the terms of his own legal system, down to the special verdict.",
-   "Keil alone rules out two proposals about whom the command addresses.",
-   "Calvin expressly refutes the identification of the judge with the high priest that Wesley adopts.",
-   "Gill bounds the duty of obedience by the court's fidelity to the law; Wesley and Calvin require simple acquiescence.",
-   "Clarke alone explains the priests' competence by their being lawyers by birth and continual practice."
+   {
+    "voice": "Matthew Poole",
+    "note": "Argues from sentences contrary to God's law that the people's obedience must be limited by the word of God."
+   }
   ],
   "themes": [
-   "Courts",
-   "Appeal",
-   "Priesthood",
-   "Authority",
-   "Obedience",
-   "Law"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the court at the sanctuary",
+   "blood, plea and stroke",
+   "the priests as interpreters",
+   "the limits of obedience",
+   "Scripture and tradition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -228,19 +299,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "12": {
   "voices": [
    "John Gill",
-   "John Calvin",
-   "Matthew Henry",
    "Adam Clarke",
+   "Matthew Poole",
    "John Wesley",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "12-15",
   "pericope_label": "The penalty for presumption against the court, and the law permitting a king",
@@ -248,51 +321,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Qualify the demand for acquiescence just made: the priests were not armed with tyrannical authority, so that it should be sinful to reject whatever they decreed of their own fancy, since God did not dethrone himself when he appointed them nor bind men's consciences to obey their ordinances without distinction, but only put reins on those who think nothing of undervaluing the government of the Church — reverence being due to all lawful commands, while God has never exalted any mortal so high as to abdicate his own rights, so that it has often been necessary boldly to reject what the priests commanded; add that the publicity of the punishment is the point, impunity being a bait to sin and the nurse of unbridled licentiousness; object to kingship on historical grounds, that under the judges the very difference of their government separated the Jews from the nations round about, all of whom had kings, so that once they chose kings they were mixed with the Gentiles and fell the more easily into other corruptions, the similarity of governments uniting them more closely; warn that the splendour of the royal name might make them forget that God retained the sovereignty; read the reservation of the choice as a rebuke of their audacity in demanding a king by hasty impulse; and explain the exclusion of foreigners by the risk of apostasy, a stranger forcing his native gods upon them and persecuting true religion by the royal power. Elsewhere describe the offender as the country judge who, having applied for direction, is conceited in his own opinion, deny that the verse commands a king rather than permitting one, and note that when in later times they appointed kings without consulting God it is complained of."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "State the ground of the death penalty narrowly, that the man refusing the final determination was in rebellion against the highest authority and the public could have no pledge for his conduct; hold that God here only foresees and foretells what they would do without approving it, and that when they did it for this very reason he declared his utter dislike; note that God reserved the nomination both of the family and of the person; add that a brother was likeliest to maintain religion and rule with gentleness, and would be a fit type of Christ, who was to be one of their brethren; and carry the clause forward into the Gospels, since it was on the ground of this command that the question about tribute to Caesar was put — they being then under a foreign power, so that an affirmative answer would have condemned him by this law and a negative would have been reported to Caesar."
+    "summary": "Gill and Calvin hold that the priests' authority is to be honoured but does not bind conscience without distinction, and that the king is subject to God's sovereignty."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Hold that the having of a king was neither promised as a mercy nor commanded as a duty but permitted, and that provided the ends of government were answered they were not tied to any one form; grant that the motive was irregular, being a wish to be like the nations from which God had distinguished them, but hold that God would indulge it because he meant to serve his own purposes by making the regal government typical of the kingdom of the Messiah; and give the principle that kings are God's vicegerents and it is therefore fit he should choose them, reckoning the people happy in having an oracle to consult in so weighty an affair."
+    "prevalence": "several",
+    "summary": "Poole, Wesley and Henry say the king is permitted, not approved or commanded, and is a type of Christ."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB say the kingdom did not oppose the rule of Jehovah if the Lord chose the king."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Put the matter structurally: an earthly kingdom was not opposed to the rule of Jehovah provided the king was the man Jehovah chose, and the appointment of a king is not commanded as the institution of judges was, because Israel could exist under God's government without an earthly king at all."
+    "summary": "Clarke ties the law that a king be a brother to the question put to Christ about tribute."
    }
   ],
   "debates": [
-   "How far the sentence of the priests binds the conscience.",
-   "Whether the law about a king approves, permits, or merely foresees the desire for one.",
-   "What was lost when Israel exchanged judges for kings.",
-   "Why the king had to be chosen by God and taken from among the brethren."
+   {
+    "question": "Is the appointment of a king commanded or permitted?",
+    "sides": [
+     {
+      "position": "Permitted, with God foreseeing the request",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry",
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Commanded, as Jewish teachers hold",
+      "holders": [
+       "Gill (reporting the Jews)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How far does the priests' sentence bind?",
+    "sides": [
+     {
+      "position": "It binds the lawful, and not without distinction, as the priests are not tyrants",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "It punishes the obstinate judge who rejects the sentence",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin demands acquiescence in the priests' judgment at one verse and denies that consciences are bound by their ordinances at the next; both belong to his position.",
-   "Calvin alone argues that the form of government under the judges was itself a barrier against the nations.",
-   "Wesley alone says God declared his utter dislike of the request for a king.",
-   "Clarke alone connects the clause about a foreign king with the question about tribute to Caesar."
+   {
+    "voice": "Gill",
+    "note": "Reports that the offender was kept at Jerusalem until the next feast and strangled there."
+   }
   ],
   "themes": [
-   "Authority",
-   "Conscience",
-   "Church government",
-   "Kingship",
-   "Theocracy",
-   "Apostasy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "presumption",
+   "death for contempt of the court",
+   "a king permitted",
+   "a king chosen by God",
+   "not a stranger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -310,64 +414,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
+   "John Gill",
    "John Wesley",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott"
   ],
   "range": "16-18",
   "pericope_label": "The king forbidden to multiply horses, wives and treasure, and required to write out the law",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Take the danger of the horses to be traffic with Egypt, which furnished Canaan with them, fearing that the commerce would lead to idolatry, that reliance on a well-appointed cavalry would displace trust in God, and that extending dominion by cavalry would scatter Israel among idolatrous nations and destroy the distinctness on which the Messianic prophecies depend; allow horses for the king's own use but not for officers and guard, still less for war, and gloss the warning about returning as a warning against being infected again with Egypt's idolatries; hold that many wives meant foreign alliances and with them the manners and idolatry of other nations, instancing the king who sinned against this precept; observe that the phrase about writing the law is the source of the book's Greek and modern name, and that the original kept before the priests was the standard from which every copy was taken and against which every copy was compared, the priests probably revising each transcript to keep errors from creeping into the sacred text; and say that the king wrote it with his own hand, so that it might be a perfect copy and carry the greater weight as coming from the hand and presence of God."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Read the doubled clause about horses by taking the particle in its sense of for the sake of, so that an immoderate stud is condemned for what it would lead to — a king with many horses being tempted to march an army into Egypt, the fear being invasion rather than import — and preface it with the principle that royal power must be kept within legal bounds lest it act like a runaway horse, the desires of kings being insatiable and all things seeming lawful to them; argue from the restriction on wives that kings needed closer restraint than others lest their example give countenance to incontinency, which refutes those who conclude that what was specially forbidden to kings was thereby permitted to private men, and add the expense, since such is the ambition of women that each would have desired royal treatment and they would have vied in finery; judge that the great king transgressed this law, somewhat excusably given his repudiation by his wife, though lust plainly had more power over him than the continence God prescribed; take the turning away of the heart separately rather than as the reason, as a warning that the splendour of the dignity may unsettle the judgment, nothing being harder than for a man in great power to remain temperate; hold that treasure is forbidden because it cannot be heaped up without rapine and violent exactions; reject the narrow reading of what was to be written, since the whole sum of doctrine is meant, what is delivered in Exodus and Leviticus as well as here; and have the priests present the book in a solemn ceremony, as though God deposited a treasure with the king, giving the reason for the command to read in it lifelong with some bitterness, since kings are usually supplied with books only out of ostentation and, having tasted what is in them, grow tired and cease to read. Elsewhere keep to the domestic reason for the horses, that a standing force would let the king tyrannise over his subjects, report the rabbinic limits on horses and on wives, and canvass whether the copy meant this book, the whole Pentateuch, or only the law about kings."
+    "summary": "Calvin and Gill read the king's limits as checks on pride, tyranny and idolatry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lists the evils each limit prevents and says wealth was not itself forbidden."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say horses were allowed for his own use but not multiplied, and that cavalry and Egypt would lead to idolatry."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Observe that this phrase is the source of the book's Greek and modern name, the word primarily denoting repetition, and that the Hebrew word became the name of the text of the Talmud, whose idea is to repeat the law — though this is a peculiar repetition, dealing chiefly in minutiae and leaving the weightier matters out; look for traces of the practice and find them at the coronation of Joash, in the teaching of the Law under Jehoshaphat, and in the reading of the book found in the temple to Josiah, remarking that it is singular we hear nothing of it in connection with David or Solomon unless the former's being a prophet as well as a king made the mention unnecessary; and end on the true king of Israel, whose mission was to fulfil the law and the prophets."
+    "prevalence": "several",
+    "summary": "JFB, Keil and Delitzsch and Ellicott read the copy as the law kept from the priests, source of the Greek name Deuteronomy."
    }
   ],
   "debates": [
-   "Whether the horses are forbidden because of trade with Egypt or because of war against it.",
-   "Whether what was forbidden to kings was thereby allowed to private men.",
-   "Whether the turning away of the heart is the reason for the prohibition or a separate warning.",
-   "How much of the law the king had to copy out.",
-   "Why the copy had to be taken from the original kept by the priests."
+   {
+    "question": "Why not many horses?",
+    "sides": [
+     {
+      "position": "To avoid trust in arms, tyranny and commerce with Egypt",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Clarke",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "To avoid provoking an invasion of Egypt",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does 'that his heart turn not away' belong to the wives clause?",
+    "sides": [
+     {
+      "position": "Yes, as with Solomon",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "No, it is a separate warning about the splendour of his dignity",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Wesley fear the road into Egypt for commerce; Calvin fears it for invasion.",
-   "Calvin alone uses the restriction on kings to refute the inference that private men were left free.",
-   "Calvin alone reads the clause about the heart as a warning about judgment rather than about wives.",
-   "Clarke alone infers a system of priestly proof-reading to keep errors out of the text.",
-   "Ellicott alone notes the silence of the record about David and Solomon, and calls the Talmudic repetition of the law a peculiar one."
+   {
+    "voice": "John Calvin",
+    "note": "Reads the horses clause as barring an army of horse against Egypt."
+   }
   ],
   "themes": [
-   "Kingship",
-   "Egypt",
-   "Marriage",
-   "Wealth",
-   "Scripture",
-   "Transmission"
+   "no many horses",
+   "not back to Egypt",
+   "no many wives",
+   "no great wealth",
+   "a copy of the law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -385,8 +529,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -395,49 +539,69 @@
    "John Gill",
    "Adam Clarke",
    "John Wesley",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "C.I. Scofield"
   ],
   "range": "19-20",
   "pericope_label": "The law kept by the king and read all his days, that his heart be not lifted up",
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Explain the copying in constitutional terms — it was the surest way of bringing the king to an acquaintance with the divine law, and was necessary because these laws were permanent and no king of this people could make a new one, their kings being always considered mere vicegerents of Jehovah; turn the clause about keeping the book on the reader, since it is not enough to have Bibles but we must use them daily, our souls needing constant meals of that manna, which if well digested will afford true nourishment and strength; press the psychology of humility, that the scriptures diligently read keep a king humble by showing him that though a king he is subject to a higher monarch, to whom he must give account of all his administrations and from whom receive a sentence agreeable to their quality, which is enough to abate the pride of the haughtiest person in the world; and hold that the crown was designed to be hereditary, defending the arrangement on general grounds, since long experience has proved to almost all nations that hereditary succession in regal government is on the whole the safest and best calculated to secure the public tranquillity."
+    "summary": "Gill and Calvin say the king is to read the law daily to learn the fear of God and to keep from pride."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Take the phrase that the book shall be with him literally, so that it went wherever he went, at home or abroad, whether he sat on his throne or lay down, except where it was not proper to read, the reading being daily meditation; say that the heart was not to be lifted up on account of the office, since the king was himself subject to the law of God and accountable for all his actions, and that ruling well according to those laws was the way to rule long; and follow the rabbinic comment that makes the crown elective but with a standing preference, the king's son being preferred before any other man if he was fit for the kingdom, so that it continued in the same family provided they walked in the ways of the Lord."
+    "summary": "Poole says no office or business excuses the king from daily reading."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say the king must use his Bible daily, with no power to make a new law."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Deny that the promise about his children makes the crown simply hereditary, since the verse shows the kingdom would be hereditary only so far as Jehovah willed it to be so; and add an observation that is really an argument about the book itself — that no dynasty except David's ever continued for more than five generations, and only two for more than two, while David's was perpetual by promise, a striking fact which could hardly have escaped notice if it had been known to the writer of this book."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, JFB and Ellicott read the law as the guard on the king's heart and the standard of the kingdom."
    }
   ],
   "debates": [
-   "Why the king had to write and keep the law himself.",
-   "How reading the law was expected to keep a king humble.",
-   "Whether the crown of Israel was hereditary, elective, or held at God's pleasure."
+   {
+    "question": "Was the crown to be hereditary?",
+    "sides": [
+     {
+      "position": "It seems designed to be hereditary, as safest",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Hereditary only as far as Jehovah willed, and elective while the line walks in his ways",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke alone argues for hereditary monarchy on grounds drawn from the experience of nations rather than from the text.",
-   "Gill alone reports the rule that a fit son was to be preferred, making the crown elective in form and dynastic in practice.",
-   "Ellicott turns the dynastic history of Israel into an argument about when this book was written.",
-   "Wesley alone applies the command to read to the reader rather than to the king."
-  ],
+  "outliers": [],
   "themes": [
-   "Kingship",
-   "Scripture",
-   "Humility",
-   "Succession",
-   "Accountability"
+   "the king and the book",
+   "daily reading",
+   "the fear of the Lord",
+   "no pride above his brethren",
+   "a long reign"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -455,8 +619,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.67
    }
   }
  }

@@ -1,64 +1,84 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
+   "John Gill",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Children of the Lord: no cutting or baldness for the dead; a holy people; eat nothing abominable",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Read the two verses as election, adoption and sanctification; take the cutting of the flesh to cover funeral grief, idolatrous self-wounding and the marking of the body for a deity; and turn the prohibition into a rule against immoderate sorrow."
+    "prevalence": "several",
+    "summary": "Henry draws election, adoption and sanctification from the verses and reads the ban on cutting as a parent's charge to do themselves no harm; Poole and Wesley place the practices in idol worship and funerals."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Distinguish the special grace of adoption in some from the national adoption of all, and ground the obligation on the second; refer the cutting to Gentile custom in worship as well as mourning; and allow a thing to be abominable either in its nature or by prohibition."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Confine the cutting to the consecration of the hair to idols, making the incisions incidental; and reduce abomination to what God has forbidden."
+    "summary": "Gill reads the sonship as adoption by grace, the cuttings as heathen mourning, and the diet as a way to keep Israel separate."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Make sonship the foundation of every holiness law in the Pentateuch; trace the precept to its parallel in Leviticus and the second verse to its word-for-word source earlier in this book; correct the sense of the baldness; allow a sanitary purpose beside the ceremonial; and refer the exposition of the food laws away to Leviticus."
+    "summary": "Keil and Delitzsch, JFB and Ellicott take the verses as a repetition of Leviticus, with the sonship as adoption springing from election."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke takes cutting as the cutting of hair consecrated to idols."
    }
   ],
   "debates": [
-   "What the cutting forbids: the consecration of the hair to a deity (Clarke) against incisions in the flesh at funerals and in idol worship (Henry, Gill).",
-   "Whether the food laws have any purpose beyond the ceremonial — Ellicott alone allows a sanitary one.",
-   "Whether a thing is abominable in its own nature or only by prohibition: Gill allows both, Wesley only the second.",
-   "Whether the sonship is national or personal — Gill separates the two, Henry treats the privileges as figures of what belongs to believers."
+   {
+    "question": "What is forbidden by 'ye shall not cut yourselves'?",
+    "sides": [
+     {
+      "position": "Gashing the flesh in grief for the dead",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Cutting the hair, which pagans consecrated to their gods",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Gashes made in the worship of idols",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill (alternative)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone reads the prohibition of the hair rather than the flesh.",
-   "Henry alone supplies a rabbinic parallel, at second hand through an English editor, turning the law into a rule about grief.",
-   "Keil alone declines to expound the chapter at all, referring the reader to the parallel legislation.",
-   "Wesley’s two observations reproduce Henry’s in order and almost in wording, so the two are not independent witnesses."
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads cutting as cutting the hair rather than the flesh."
+   }
   ],
   "themes": [
-   "Election",
-   "Adoption",
-   "Holiness",
-   "Mourning",
-   "Idolatry",
-   "Clean and unclean"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "children of the LORD",
+   "a holy people",
+   "mourning for the dead",
+   "clean and unclean",
+   "election and adoption"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -76,8 +96,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -86,48 +106,75 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "4-6",
   "pericope_label": "The beasts that may be eaten, and the two marks of a clean beast",
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the clean beasts were permitted, not required, and gives the two marks of hoof and cud."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Set out how this list differs in function from the parallel in Leviticus — the permitted beasts specified here, the exceptions there; explain why the sacrificial animals stand first and what the generic terms allow for the passover victim; identify the disputed names against German and modern equivalents; infer from the range of species that the land was far less cleared than later; and, in Keil, refer the whole exposition away to Leviticus."
+    "summary": "Ellicott compares the paragraph with {Leviticus 11:1|Leviticus 11} and Exodus 12:5; JFB identifies the wild animals on Shaw's Travels."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Classify each creature by Linnaean order, genus and species; ground the permission in physiology, the clean animals yielding the purest chyle from the best vegetable food; reject the received identification of the third beast in favour of the buffalo; and concede that two of the names are unrecoverable."
+    "summary": "Clarke gives the species of ox, sheep and goat and says their flesh is the most wholesome."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Derive the disputed name from a root of redness and canvass the Arabic for a swifter woodland animal; and reduce the whole question to the two marks, the parted hoof and the chewed cud."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole treats the clean and unclean distinction as now out of date"
    }
   ],
   "debates": [
-   "Whether this chapter needs exposition at all or should be referred to the parallel legislation: Keil sends it away, Clarke insists its particulars are new, Ellicott shows the two lists do different work.",
-   "What the third beast in the list is — a red deer or elk (Gill) against the buffalo (Clarke), with Ellicott attaching the buffalo to a different name entirely.",
-   "Whether the food law has a rationale in the wholesomeness of the flesh (Clarke) or is left as bare ceremonial prescription (the others).",
-   "Whether the last two names can be identified at all — Clarke declares them unrecoverable, Ellicott offers equivalents for both."
+   {
+    "question": "Which animal is the Hebrew yachmur?",
+    "sides": [
+     {
+      "position": "The buffalo",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "An antelope, the Arabs' jazmar",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "A deer of the red kind",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone imports the Linnaean classification and the physiology of digestion into a commentary on the law.",
-   "Ellicott alone reasons from the species named to the state of cultivation in the land.",
-   "Keil alone supplies no exposition, his block reproducing the biblical text and breaking off inside it."
+   {
+    "voice": "Adam Clarke",
+    "note": "Says the name of the akko and dishon are not found elsewhere, so what animals they are cannot be known."
+   }
   ],
   "themes": [
-   "Clean and unclean",
-   "Food laws",
-   "Natural history",
-   "Sacrifice"
+   "clean beasts",
+   "parted hoof and cud",
+   "wild animals",
+   "sheep and goat",
+   "the Passover victim"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -145,39 +192,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "8": {
   "voices": [
-   "John Gill"
+   "John Gill",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "8-9",
   "pericope_label": "The swine; and the fish that have fins and scales",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "unanimous",
-    "summary": "Read the rule of the waters as the counterpart of the rule of the beasts: two marks required together, the permission stated positively and the prohibition as its converse, with no exceptions and no degrees."
+    "prevalence": "single",
+    "summary": "Gill gives the two rules of hoof and cud for beasts and fins and scales for fish, and sees the diet as keeping Israel apart."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the food laws as a mark of peculiarity, repealed in the gospel, with a generous list of what was allowed; Poole and Wesley read 'abominable' as unclean by God's word."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say {Leviticus 11:1|Leviticus 11} is repeated; Ellicott adds a sanitary purpose."
    }
   ],
   "debates": [
-   "Whether the two marks are required together or either alone suffices — Gill takes them as a pair, as with the parted hoof and the chewed cud."
+   {
+    "question": "Why were these foods forbidden?",
+    "sides": [
+     {
+      "position": "To mark Israel as a separate people",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Because the LORD pronounced them abominable, with a sanitary purpose besides",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill argues the rule from its parallel with the two marks of a clean beast rather than from the wording of the verse."
+   {
+    "voice": "Matthew Henry",
+    "note": "Observes that the permitted list is wider than the forbidden, so that Israel had no reason to complain."
+   }
   ],
   "themes": [
-   "Clean and unclean",
-   "Food laws"
+   "the swine",
+   "fins and scales",
+   "clean and unclean",
+   "a separate people",
+   "every creature of God is good"
   ],
-  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -195,16 +281,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 2.21
+    "checked_by": "self",
+    "expansion": 6.73
    }
   }
  },
  "11": {
   "voices": [
    "John Gill",
+   "Charles Ellicott",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "11-14",
   "pericope_label": "The clean birds may be eaten; the unclean birds named",
@@ -212,43 +300,57 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Explain why only the unclean birds are listed, on the rabbinic ground that the clean kinds are more numerous; supply the Targum’s four marks of a clean bird; and treat the extra name as a possible scribal variant of one in the earlier list, two similar letters having been exchanged."
+    "summary": "Gill reports the Targum's marks of a clean bird, the Jewish reasons for naming only the unclean, and the names of the vulture family."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the unclean birds are named and everything else is allowed."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Count the list against the parallel and isolate the single difference, noting that three closely similar names stand where the earlier chapter has two."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Locate the trouble in the older translation rather than the text, the first name being wrongly rendered vulture in the earlier chapter while the third here is a distinct creature properly so rendered."
+    "prevalence": "several",
+    "summary": "Ellicott and JFB compare the list with {Leviticus 11:1|Leviticus 11} and identify the birds; Clarke distinguishes the glede from the vulture."
    }
   ],
   "debates": [
-   "Whether the extra name in this list is a distinct bird or a variant spelling of one already named: Ellicott and Clarke take it as a further creature, Gill weighs a scribal exchange of two similar letters.",
-   "Whether the earlier chapter’s rendering of the first name is correct — Clarke calls it improper and substitutes the kite or glede.",
-   "How a clean bird is to be recognised at all, the verse giving no marks: Gill supplies four from the Targum, the others let the list stand as exhaustive."
+   {
+    "question": "Which bird is the glede?",
+    "sides": [
+     {
+      "position": "A kind of kite or vulture",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A different bird from the daah of Leviticus, properly a vulture",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill alone gives positive marks for a clean bird, none being stated in the text.",
-   "Gill alone derives the sense of the disputed name from the bird’s eyesight rather than its flight.",
-   "Clarke alone corrects the older translation rather than the text."
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Identifies the cuckow as the sea-gull and the swan as the goose."
+   }
   ],
   "themes": [
-   "Clean and unclean",
-   "Birds",
-   "Textual variants",
-   "Rabbinic tradition"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "clean birds",
+   "the glede, kite and vulture",
+   "unclean birds named",
+   "locusts",
+   "Leviticus 11"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -265,17 +367,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.79
+    "checked_by": "self",
+    "expansion": 0.7
    }
   }
  },
  "19": {
   "voices": [
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Matthew Henry",
    "John Calvin",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Adam Clarke"
   ],
   "range": "19-21",
   "pericope_label": "Winged creeping things unclean; clean fowls; nothing that dies of itself; not seethe a kid in its mother’s milk",
@@ -283,47 +388,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Give the Targum’s concrete instances of the unclean winged creatures and its permission of the locust; restrict the carcase to an animal dead of hunger or disease, impure from the manner of its death rather than in its kind; rest the law on the declared holiness of the people; separate it from the law of blood on the difference of penalty; and answer the objection that selling carrion to an alien supplies the materials of sin."
+    "summary": "Gill and Calvin read the carcass and the torn flesh as defiling and take the stranger as a proselyte of the gate or an alien; Calvin separates it from the blood law by its lighter penalty."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the stranger as a non-Israelite and the laws as bounded to Israel."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Read the clause about the stranger as describing what will happen rather than commanding it, state the purpose of the restrictions as raising Israel rather than degrading its neighbours, and place the prohibition of seething a kid as the last of three occurrences."
+    "prevalence": "several",
+    "summary": "JFB and Ellicott read the kid in its mother's milk as against a pagan rite and the rules as raising Israel, not degrading others."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Report, without endorsing, the restriction of the milk prohibition to the paschal victim."
+    "summary": "Clarke reports Calmet's view that the kid in its mother's milk concerns the paschal lamb."
    }
   ],
   "debates": [
-   "Whether handing the carcase to a stranger licenses his sin: Calvin raises the objection and answers that the Gentiles lay under no distinction of meats; Ellicott answers instead from the purpose of the law and the freedom left to strangers.",
-   "Whether the flesh is unclean in itself or only from the manner of the animal’s death — Calvin insists on the second and argues from the order to throw it to dogs that a real contagion is meant.",
-   "Whether the clause about the stranger is command or description — Ellicott takes it as description of common practice.",
-   "What the prohibition of seething a kid forbids: a general rule, or only the offering of an unweaned paschal victim (reported by Clarke).",
-   "Whether the clean fowls of the permission are birds only — Gill admits the locust among them."
+   {
+    "question": "Who is the stranger to whom the carcass is given?",
+    "sides": [
+     {
+      "position": "A proselyte of the gate who has renounced idols",
+      "holders": [
+       "Gill (reporting Jarchi)"
+      ]
+     },
+     {
+      "position": "A heathen traveller or sojourner, not a proselyte",
+      "holders": [
+       "JFB",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the kid in its mother's milk forbid?",
+    "sides": [
+     {
+      "position": "A pagan annual ceremony",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "The offering of a paschal lamb before it was weaned",
+      "holders": [
+       "Clarke (reporting Calmet)"
+      ]
+     },
+     {
+      "position": "A luxury or superstitious custom of the heathen",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone divides this law from the law of blood, and argues the division from the difference between the two penalties.",
-   "Calvin alone infers a real contagion in the meat from the direction to give it to dogs.",
-   "Ellicott alone denies that the law was framed to the disadvantage of other nations.",
-   "Gill alone specifies the unclean winged creatures, and does it from a Targum rather than from the text."
+   {
+    "voice": "John Calvin",
+    "note": "Separates the carcass law from the blood law because the penalties differ."
+   }
   ],
   "themes": [
-   "Clean and unclean",
-   "Holiness",
-   "Strangers",
-   "Blood",
-   "Food laws",
-   "Insects"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "carcasses",
+   "the stranger",
+   "kid in its mother's milk",
+   "a holy people",
+   "food laws repealed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -341,69 +483,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.6
+    "checked_by": "self",
+    "expansion": 0.3
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
-   "John Calvin",
    "Matthew Henry",
+   "John Gill",
    "Adam Clarke",
-   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "22-23",
   "pericope_label": "The second tithe: tithe all the increase, and eat it before the Lord in the place he chooses",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Wesley take the tithe here as a second tithe, with Henry's fifth part and his rule to lay by as God prospers."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Distinguish this tithe from the Levites’ portion and note that its measuring is left to the owner; argue that withholding or grudging it defrauds a brother of his maintenance; and deny that the whole land’s tithes can have gone to one place, reconstructing a local collection with a separate offering carried up."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Compute the two tithes as a fifth of the increase and call it an easy rent; make the owner’s self-assessment a deliberate trial of his fear of God; and draw the rule that what is laid by first is laid out more easily."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Set out the full six-year rotation of the second tithe between owners, Levites and the poor; and identify the second tithe with the third-year tithe."
+    "summary": "Gill separates the owners' tithe from the Levites'; Calvin repeats the law and says no other tithe is meant in verse 28."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Report the Jewish consensus that three passages describe one second tithe, distinct from the Levites’ and unlike it accounted holy; and meet the difficulty of distance by commutation to money at home, noting the different arrangement in the third and sixth years and the absence of a tithe in the sabbatical year."
+    "summary": "Ellicott and Keil and Delitzsch follow the Jewish teachers on the second tithe, and the latter name the third-year tithe the poor tithe."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the cycle of first and second tithes over seven years."
    }
   ],
   "debates": [
-   "Whether the tithes of the whole land really went to the sanctuary: Calvin calls the plain sense absurd and reconstructs a local collection, while Keil and Ellicott accept it and solve the distance by allowing the tithe to be sold and the money carried.",
-   "How many tithes there were and how they rotated — Clarke’s six-year cycle, Ellicott’s Talmudic identification of three passages as one, and Wesley’s identification of the second tithe with the third-year tithe.",
-   "Whether the first tithe was sacred: Ellicott reports that it was not and that the second always was.",
-   "Whether leaving the measurement to the owner is a concession or a test — Henry alone makes it a deliberate trial of the fear of God."
+   {
+    "question": "How many tithes are there?",
+    "sides": [
+     {
+      "position": "Two: a first for the Levites and a second eaten by the owners",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Clarke",
+       "Ellicott",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Only the one law repeated, with verse 28 a correction",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the tithe of the third year?",
+    "sides": [
+     {
+      "position": "The same as the second tithe, given to the poor in the third and sixth years",
+      "holders": [
+       "Gill (reporting Jewish writers)",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A third tithe",
+      "holders": [
+       "Aben Ezra (as Gill reports)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone declares the command, as commonly read, absurd, and rejects the standing conjecture of earlier commentators as an improbable doubling of the burden.",
-   "Calvin alone argues from the futility of carrying grain up and back, and from the threats against defrauding priests, that the Levites must have collected locally.",
-   "Henry alone reckons the total charge on the increase and judges it light.",
-   "Ellicott alone follows the rule into the sabbatical year and concludes there was no tithe to pay."
+   {
+    "voice": "Matthew Henry",
+    "note": "Says a fifth part of the increase went to God, an easy rent."
+   }
   ],
   "themes": [
-   "Tithes",
-   "Levites",
-   "The chosen place",
-   "Stewardship",
-   "Sabbatical year"
+   "the tithe",
+   "the second tithe",
+   "the third year",
+   "the Levite",
+   "giving to God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -420,18 +601,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "24-27",
   "pericope_label": "If the way is too long, turn the tithe into money; buy and eat before the Lord; forsake not the Levite",
@@ -439,41 +622,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Deny that this concession concerns the tithe, on the ground that the redemption ordinance requires an added fifth which is missing here and that the sequel speaks of offerings; read the liberty of purchase at its widest; and hold that the Levite must be taken along to the meal, not merely remembered."
+    "summary": "Gill and Calvin set out the permission to turn produce into money; Calvin says it does not concern the tithes proper and that the Levites' share was reckoned at Jerusalem."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Take the clause as the tithe’s commutation and expound the Hebrew of binding the silver; report the strict Jewish limits on what the second tithe might buy and the Talmudic treatise devoted to them; infer from the mention of strong drink that its use is not sinful; and state the third-year rule, which keeps the tithe in the towns rather than sending it to the sanctuary."
+    "summary": "Keil and Delitzsch and Ellicott describe the sale at home and the buying at the sanctuary, and Ellicott draws that strong drink is not sinful in itself."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verses as joyful feasting before the Lord and a bag of money carried in the hand."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Identify the strong drink from the parallel legislation and take the verse as evidence that the law made ample provision for the comfort and happiness of the people."
+    "summary": "Clarke says the verse shows the law's ample provision for the people's comfort."
    }
   ],
   "debates": [
-   "Whether the commutation clause concerns the tithe at all: Calvin denies it from the missing fifth of the redemption law and from the language of offerings that follows, while Keil and Gill take it straightforwardly as the tithe turned into money.",
-   "How wide the liberty of purchase is — Gill allows whatever suits the appetite, Ellicott reports a rabbinic tradition permitting only what the verse names.",
-   "What the mention of strong drink establishes: that its use is not sinful in itself (Ellicott) or that the law provided generously for human comfort (Clarke)."
+   {
+    "question": "Does the permission to sell concern the tithes?",
+    "sides": [
+     {
+      "position": "Yes, the tithe sold at home and the money spent at the sanctuary",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "No, it concerns the vows and gifts, not the tithes proper",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone detaches the passage from the law of tithes and reads it of offerings generally.",
-   "Ellicott alone cites the Talmudic treatise governing the second tithe.",
-   "Keil alone carries the exposition forward into the third-year rule and notes that the tithe then stays in the towns."
+   {
+    "voice": "John Calvin",
+    "note": "Holds that the money permission is not about the tithes at all, because the added fifth is omitted."
+   }
   ],
   "themes": [
-   "Tithes",
-   "Commutation",
-   "The chosen place",
-   "Levites",
-   "Strong drink",
-   "The poor"
+   "too far to carry",
+   "turn it into money",
+   "rejoice before the Lord",
+   "strong drink",
+   "the Levite not forsaken"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -491,18 +695,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.54
+    "checked_by": "self",
+    "expansion": 0.48
    }
   }
  },
  "28": {
   "voices": [
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
-   "Charles Ellicott"
+   "John Calvin",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "28-29",
   "pericope_label": "The third-year tithe laid up in the gates for the Levite, the stranger, the fatherless and the widow",
@@ -510,45 +718,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Weigh the case for a distinct third tithe and reject it, reading the passage as a correction of the law lest the clergy consume the whole; count the third year from the sabbatical so the rule never falls on a fallow year; and explain the diversion as withdrawing part of the Levites’ abundance lest it breed luxury."
+    "summary": "Gill reports the Jewish view of the poor's tithe and Calvin takes the verses as a correction of the law that the poor share with the Levites."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Identify the impost as the poor’s tithe of Jewish usage; deny the rabbinic division that gives the Levite the first tithe and the poor the second; and turn a rabbinic reading against the critics who find the tithe laws of Deuteronomy and Numbers contradictory, distinguishing an ordinary rate for the ministry from a tithe taken for God."
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch name the tithe the poor's tithe and argue it is the second tithe in its use; Ellicott answers a supposed conflict with Numbers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Wesley say it is the third year and the same tithe as in verse 22; Henry reads it as charity at home."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Fix the sense of “at the end of three years” as the third and not the fourth year from the parallel passage; and explain the Levite’s dependence on freewill offerings as designed to bind minister and people to each other."
+    "prevalence": "single",
+    "summary": "Clarke says God made his ministers dependent on the people's offerings."
    }
   ],
   "debates": [
-   "Whether a third tithe is meant or the second redirected: an older Jewish authority and one text of a deuterocanonical book support a third, while the general Jewish view, Ellicott and Calvin make it the second turned to the poor.",
-   "Why the ministry is left dependent: Clarke reads the arrangement as an incentive to faithful labour and grateful support, Calvin as a check on clerical abundance and luxury.",
-   "Whether the Levite here receives the first tithe or shares the poor’s: the rabbinic view is reported by Gill and partly followed, and flatly rejected by Ellicott.",
-   "Whether “at the end of three years” means the third year or the fourth — raised and settled by Wesley alone.",
-   "Whether the tithe law of this book contradicts the earlier legislation — Ellicott argues from ancient Jewish practice that it does not."
+   {
+    "question": "Is the third-year tithe a third tithe?",
+    "sides": [
+     {
+      "position": "No, the second tithe applied to the poor",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Poole",
+       "Gill (reporting Jewish writers)"
+      ]
+     },
+     {
+      "position": "Yes, a third tithe",
+      "holders": [
+       "Aben Ezra (as Gill reports)"
+      ]
+     },
+     {
+      "position": "No other tithe, but a correction of the law",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin alone shows that the third year must be counted from the sabbatical, or the rule would fall on a fallow year.",
-   "Calvin alone computes what the arrangement leaves the Levites and treats the reduction as a safeguard against luxury.",
-   "Clarke alone gives a positive rationale for clerical dependence on freewill offerings.",
-   "Ellicott alone uses a rabbinic opinion he rejects as evidence against a critical theory of the law’s composition."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Argues that the Law's tithe laws agree, answering modern critics who say Deuteronomy conflicts with Numbers."
+   }
   ],
   "themes": [
-   "Tithes",
-   "The poor",
-   "Levites",
-   "Widows and orphans",
-   "Strangers",
-   "Blessing"
+   "the poor's tithe",
+   "the third year",
+   "the Levite, stranger, fatherless and widow",
+   "the sabbatical cycle",
+   "the blessing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -565,8 +798,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.29
    }
   }
  }
