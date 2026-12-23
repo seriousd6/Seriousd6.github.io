@@ -30,6 +30,9 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## Watch
 
+- [x] Dependabot: 6 domutils alerts (#66-71, 2 high, 4 moderate) dismissed 2026-12-22 on David's word as "code not used".
+  domutils 3.2.2 comes only via astro > svgo > css-select; Astro loads svgo only if `svgoOptimizer` is set in astro.config.mjs,
+  which the site doesn't do. Build-time only. If SVG optimizing is ever turned on, re-check (fix is domutils 4.1+, needs css-select 7).
 - Search benchmark 96 (was 97), noted 2026-12-22 by N - Bible Study: the drop comes from the Step 8 Genesis refresh's data
   (79bac2108, 333fb804c), not search code; old and new code score the same on the same data. They re-tune when Step 8 ends.
 
