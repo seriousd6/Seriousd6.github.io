@@ -2576,6 +2576,19 @@ function _wikifyLinks(root, currentSlug) {
       (e.aliases || []).forEach(function (a) { _addWiki(a, e.id); });
     });
     _wikiTitles.sort(function (a, b) { return b.length - a.length; });
+    // INTENT (speed): each title filed under its first word, so a text node tries only the titles whose
+    //   first word it contains, not all of them (the Genesis article froze for 3.8 s on a phone-speed
+    //   processor). A title can only match at a word boundary, where the node has the same first word, so
+    //   the candidates hold every title that can match and the links are unchanged. Titles not starting
+    //   with a word character are tried on every node.
+    _wikiFirst = new Map();
+    _wikiOdd   = [];
+    _wikiTitles.forEach(function (title, i) {
+      var w = /^\w+/.exec(title.toLowerCase());
+      if (!w) { _wikiOdd.push(i); return; }
+      var list = _wikiFirst.get(w[0]);
+      if (list) list.push(i); else _wikiFirst.set(w[0], [i]);
+    });
   }
 
   var skipTags = new Set(['script','style','svg','canvas','select','option','textarea','input','button','a']);
@@ -2603,6 +2616,8 @@ function _wikifyLinks(root, currentSlug) {
 
 var _wikiTitleMap = null;
 var _wikiTitles   = null;
+var _wikiFirst    = null;   // first word (lower case) → indexes into _wikiTitles, longest title first
+var _wikiOdd      = null;   // indexes of titles that do not start with a word character
 
 function _wikifyTextNode(textNode, usedTitles) {
   var text = textNode.textContent;
@@ -2610,14 +2625,25 @@ function _wikifyTextNode(textNode, usedTitles) {
 
   var result   = text;
   var modified = false;
+  var lower    = text.toLowerCase();   // once: the loop stops at the first link it makes
 
-  for (var i = 0; i < _wikiTitles.length; i++) {
-    var title = _wikiTitles[i];
+  // Only titles whose first word is a word of this text, tried in the same longest-first order.
+  var cand = _wikiOdd.slice(), seen = new Set(), words = lower.match(/\w+/g) || [];
+  for (var w = 0; w < words.length; w++) {
+    if (seen.has(words[w])) continue;
+    seen.add(words[w]);
+    var hits = _wikiFirst.get(words[w]);
+    if (hits) for (var h = 0; h < hits.length; h++) cand.push(hits[h]);
+  }
+  cand.sort(function (a, b) { return a - b; });
+
+  for (var c = 0; c < cand.length; c++) {
+    var title = _wikiTitles[cand[c]];
     var key   = title.toLowerCase();
     var slug  = _wikiTitleMap[key];
     if (!slug || usedTitles.has(slug)) continue;
 
-    var idx = result.toLowerCase().indexOf(key);
+    var idx = lower.indexOf(key);
     if (idx < 0) continue;
 
     var before = idx > 0 ? result[idx - 1] : ' ';
