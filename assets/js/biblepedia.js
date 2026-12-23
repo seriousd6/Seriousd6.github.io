@@ -330,6 +330,21 @@ export function initBiblepediaPage() {
   _bpRoute(container);
 }
 
+// The same search bar on a page that is not the Biblepedia view (the Question pages, which load
+// entries/generic.js and import this on the bar's first focus or keystroke): the dropdown works
+// as on Biblepedia, and choosing a result or pressing Enter opens its address.
+export function wireBpBar() {
+  var bar = document.getElementById('bp-bar-q');
+  if (!bar) return;
+  if (!document.querySelector('link[href="/assets/css/biblepedia.css"]')) {
+    var l = document.createElement('link');
+    l.rel = 'stylesheet'; l.href = '/assets/css/biblepedia.css';
+    document.head.appendChild(l);
+  }
+  _wireSearchBar(null);
+  if (bar.value.trim().length >= 2) bar.dispatchEvent(new Event('input'));
+}
+
 // The search bar at the top of every Biblepedia page (src/components/BpSearchBar.astro): typing shows
 // the dropdown, Enter opens the results in place, Escape closes the dropdown. Its value is the query
 // on the results page and empty elsewhere (_bpRoute).
@@ -374,6 +389,8 @@ function _bpArticleUrl(slug) {
 
 // Navigate inside Biblepedia: set the address (push, or replace while typing), then render it.
 function _bpGo(container, url, replace) {
+  // A page outside the Biblepedia view (a Question page, wireBpBar) has no container: open the address.
+  if (!container) { window.location.href = url; return; }
   try {
     if (url !== window.location.href) history[replace ? 'replaceState' : 'pushState'](null, '', url);
   } catch (err) { window.location.href = url; return; }

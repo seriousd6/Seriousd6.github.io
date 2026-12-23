@@ -32,3 +32,16 @@ var qMain = document.querySelector('main[data-question]');
 if (qMain && document.getElementById('bp-peek-data')) {
   import('../question-peek.js').then(function (m) { m.wirePeeks(qMain); }).catch(function () { /* links still work */ });
 }
+
+// The Biblepedia search bar on a Question page (src/components/BpSearchBar.astro): its dropdown code
+// loads on the bar's first focus or keystroke. Until then Enter still submits to /biblepedia/?q=.
+var bpBar = document.getElementById('bp-bar-q');
+if (bpBar && !document.getElementById('bp-container')) {
+  var bpBarLoad = function () {
+    bpBar.removeEventListener('focus', bpBarLoad);
+    bpBar.removeEventListener('input', bpBarLoad);
+    import('../biblepedia.js').then(function (m) { m.wireBpBar(); }).catch(function () { /* the form still submits */ });
+  };
+  bpBar.addEventListener('focus', bpBarLoad);
+  bpBar.addEventListener('input', bpBarLoad);
+}

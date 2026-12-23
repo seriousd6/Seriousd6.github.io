@@ -224,6 +224,17 @@ const CHECKS = [
   { name: 'Biblepedia search bar on a Question', url: '/biblepedia/q/trinity/', ready: `document.readyState === 'complete'`,
     test: `(() => { const f = document.querySelector('form.bp-bar'), i = document.getElementById('bp-bar-q');
       return f && i && i.name === 'q' && /\\/biblepedia\\/$/.test(f.action) && i.getBoundingClientRect().height > 30 ? [] : ['no search bar to /biblepedia/ on the Question page']; })()` },
+  // The dropdown on a Question page and a hub (entries/generic.js): its code loads on the bar's first keystroke, not before.
+  ...['/biblepedia/q/trinity/', '/biblepedia/q/teachings/'].map(url => ({ name: 'Biblepedia search dropdown on ' + url, url, ready: `document.readyState === 'complete'`,
+    test: `(async () => { const bad = [], bp = () => performance.getEntriesByType('resource').some(r => /\\/assets\\/js\\/biblepedia[^/]*\\.js/.test(r.name) && !/diagrams/.test(r.name));
+      if (bp()) bad.push('the Biblepedia code loaded before the bar was used');
+      const i = document.getElementById('bp-bar-q'); i.focus(); i.value = 'moses'; i.dispatchEvent(new Event('input', { bubbles: true }));
+      for (let n = 0; n < 100 && !(document.querySelector('.bp-bar .bp-search-dropdown') && !document.querySelector('.bp-drop-pending')); n++) await new Promise(r => setTimeout(r, 100));
+      const dd = document.querySelector('.bp-bar .bp-search-dropdown');
+      if (!dd) bad.push('no dropdown');
+      else { if (!/Moses/.test(dd.textContent)) bad.push('the dropdown has no Moses');
+        if (getComputedStyle(dd).position !== 'absolute') bad.push('the dropdown is not styled (position ' + getComputedStyle(dd).position + ')'); }
+      return bad; })()` })),
   // The rest of Biblepedia by title (assets/js/bp-find.js): encyclopedias, Nave's and Torrey's topics, diagrams, from one
   // small file per query; the five encyclopedia indexes (about 560 KB compressed) are not read.
   { name: 'Biblepedia search covers the encyclopedias, topics and diagrams', url: '/biblepedia/?q=athanasius', ready: `!!document.querySelector('.bp-results-header')`,
