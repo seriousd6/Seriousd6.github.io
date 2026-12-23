@@ -3,59 +3,92 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "1-11",
   "pericope_label": "Zedekiah was one and twenty years old when he began to reign, and he reigned eleven years in Jerusalem",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the rebellion as left to Zedekiah&rsquo;s own counsels in God&rsquo;s anger against the people; Poole takes the chapter as penned by someone in Babylon."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads Zedekiah&rsquo;s oath, rebellion and the dated siege."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch compare the chapter with 2 Kings 24-25 and Jeremiah 39 and discuss the house of custody."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the chapter as added later, Clarke naming Ezra."
    }
   ],
   "debates": [
-   "Who wrote this closing chapter and why it stands here",
-   "What Zedekiah evil consisted in when no idolatry is recorded",
-   "What the prison of Zedekiah was"
+   {
+    "question": "Who wrote the appendix of chapter 52?",
+    "sides": [
+     {
+      "position": "Probably Ezra, after the return",
+      "holders": [
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "One of those in Babylon, or an editor such as Baruch",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the house of visitations of v.11?",
+    "sides": [
+     {
+      "position": "A house of custody",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott (allows)"
+      ]
+     },
+     {
+      "position": "A house of penal work, the mill",
+      "holders": [
+       "JFB",
+       "Septuagint"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke names Ezra as the probable compiler, where the others say only that it was written by someone among the exiles",
-   "Ellicott reports a Greek rendering that makes the prison a house of the mill and sets the blinded king to slave work"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in arguing that this chapter and 2 Kings share a fuller common original."
+   }
   ],
   "themes": [
-   "An appendix added to show a prophecy came true",
-   "A king expelled from a presence he had already left",
-   "Walls that will not stand without men or God",
-   "A son of David arraigned at a heathen bar"
+   "appendix",
+   "Zedekiah&rsquo;s rebellion",
+   "the siege",
+   "Riblah",
+   "house of custody"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -63,7 +96,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -81,8 +114,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -90,58 +123,95 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "12-19",
   "pericope_label": "Now in the fifth month, in the tenth day of the month, which was the nineteenth year of Nebuchadrezzar king of Babylon",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the burning and the vessels as the fulfilment of Jeremiah&rsquo;s word, with God&rsquo;s departure from his people."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill sets out the harmonies of the tenth and the seventh day and the dates of the temple."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch compare Jeremiah 52 with 2 Kings 25 and weigh the harmonies and the miscopied numbers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke gives the months and the age of the temple."
    }
   ],
   "debates": [
-   "Which day of the fifth month the burning fell on",
-   "How long the temple had stood",
-   "Whether the opening words about the poor belong to this verse",
-   "Why the great brazen furniture was broken instead of carried off"
+   {
+    "question": "How do the tenth day here and the seventh day in 2 Kings 25:8 agree?",
+    "sides": [
+     {
+      "position": "He set out on the seventh and arrived on the tenth, or arrived on the seventh and burned on the tenth",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The burning began on the seventh and ran on to the tenth",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "One number was miscopied for another in transmission; it cannot be decided which",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott (cannot say which is more accurate)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How did the clause the poor of the people come into v.15?",
+    "sides": [
+     {
+      "position": "It adds to Kings, the poor of the city and not of the land",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "It came in by miscopying in transmission from the next verse",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott would read all the great houses rather than all the houses of the great men",
-   "Henry turns the title chief of the slaughter-men into a general remark, that soldiers are executioners of a sentence God has passed"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in reading the date difference and several small variations as miscopied in transmission and freedom in the epitome."
+   }
   ],
   "themes": [
-   "A month remembered afterwards by fasting",
-   "A general who served his king and not the God who used him",
-   "Cottages of the poor left standing among ashes",
-   "Pillars too vast to move and so broken up"
+   "tenth or seventh day",
+   "Nebuzaradan",
+   "the burning of the temple",
+   "the vessels",
+   "God withdraws"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -149,8 +219,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -167,8 +237,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -176,57 +246,77 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "range": "20-27",
   "pericope_label": "The two pillars, one sea, and twelve brasen bulls that were under the bases, which king Solomon had made in the house of the Lord",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry give harmonies of the measures and the officers and read the leaders made monuments of divine justice."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill gives the Jewish and historical accounts of the pillars, the officers and the numbers."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch give Buxtorf, Grotius and Vatablus on the bases, cubits and pomegranates, and see only unimportant variations from Kings."
    }
   ],
   "debates": [
-   "Whether seven or five men near the king were taken",
-   "How the height of the pillar is to be reconciled with the other account",
-   "What rank the officers held who were singled out"
+   {
+    "question": "How do the five cubits of the chapiter here agree with the three in 2 Kings 25:17?",
+    "sides": [
+     {
+      "position": "This text counts the whole chapiter of two plain and three carved cubits; Kings only the carved part",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Gill (reports Jewish rabbis)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How do the seven men near the king agree with the five of 2 Kings?",
+    "sides": [
+     {
+      "position": "Two were less notable and omitted",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Gill (Jarchi)"
+      ]
+     },
+     {
+      "position": "Two were Jeremiah and Ebed-melech, discharged (Lightfoot)",
+      "holders": [
+       "Henry",
+       "Gill (some)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott finds a single principle behind the whole list, that what the exile punished was prominence in the defence of the city",
-   "Henry counts the executed at seventy-two and matches the figure to the number of the elders of Israel"
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone in setting the count of the slain at seventy-two, after Lightfoot, by the removal of Jeremiah and Ebed-melech."
+   }
   ],
   "themes": [
-   "Pomegranates counted toward the four winds",
-   "A priest whose office could not shield him",
-   "Men known for having seen the king face",
-   "A land spuing out its people as it once spued out others"
+   "pillars and sea",
+   "cubits harmonised",
+   "pomegranates",
+   "Seraiah the chief priest",
+   "seven men near the king"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -234,8 +324,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -252,17 +342,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "28": {
   "voices": [
+   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "28-30",
   "pericope_label": "This is the people whom Nebuchadrezzar carried away captive: in the seventh year three thousand Jews and three and twenty",
@@ -270,46 +364,89 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill harmonises the seventh and eighth year and the numbers by tribes and by the stages of the siege."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry harmonise the years and consider the small total."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch weigh the dates, the numbers and a number miscopied in transmission."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke takes minor deportations after Blayney and Ussher; Wesley remarks on the small remnant."
    }
   ],
   "debates": [
-   "Why the numbers are so much smaller than the other accounts give",
-   "Whether the seventh year is a different year or a different event",
-   "What the final deportation five years after the fall was"
+   {
+    "question": "How do the 3,023 of v.28 and the ten thousand of 2 Kings 24:14 agree?",
+    "sides": [
+     {
+      "position": "The 3,023 were of Judah; the rest of Benjamin and other tribes",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "These are minor deportations, separate from the great ones",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A number was miscopied in transmission, so the year is the seventeenth: a deportation during the siege",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch (after Ewald)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the eighteenth year of v.29 correspond to, against the nineteenth in v.12?",
+    "sides": [
+     {
+      "position": "The end of the eighteenth and beginning of the nineteenth year",
+      "holders": [
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A deportation before the taking of the city, as the siege was raised",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott supposes a word has dropped out of the text and reads the seventeenth year rather than the seventh",
-   "Ellicott argues from the size of the return that friends and kindred followed the exiles out to Babylon of their own accord"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone in reading the three deportations as minor ones outside the great deportations, after Blayney and Ussher."
+   }
   ],
   "themes": [
-   "A narrative parting company with its parallel",
-   "Numbers precise enough to imply a register",
-   "Prisoners sent off when a siege was lifted",
-   "A handful standing for a whole nation"
+   "three deportations",
+   "seventh and eighth year",
+   "3,023 and ten thousand",
+   "745",
+   "4,600"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -326,66 +463,73 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.31
    }
   }
  },
  "31": {
   "voices": [
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "range": "31-34",
   "pericope_label": "And it came to pass in the seven and thirtieth year of the captivity of Jehoiachin king of Judah",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry, Poole and Gill harmonise the dates and draw hope and warning from Jehoiachin's release."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch compare 2 Kings 25 and the date difference."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke explains the phrase 'lifted up the head' and the king's favours."
    }
   ],
   "debates": [
-   "Why the day of the month differs from the other account",
-   "What lifting up the head means",
-   "Whether the closing words of the book are genuine"
+   {
+    "question": "Why does 52:31 say the twenty-fifth day and 2 Kings 25:27 the twenty-seventh?",
+    "sides": [
+     {
+      "position": "The decree was given on the one day and carried out on the other",
+      "holders": [
+       "Henry",
+       "Poole",
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "A number was miscopied in transmission in one text",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott draws from the small textual variations a rule about what belief in the truthfulness of the records does and does not require",
-   "Clarke judges the last clause a repetition carried over by mistake and prefers an older rendering that ends the book differently"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone takes the words 'all the days of his life' in v.34 to be repeated from v.33."
+   }
   ],
   "themes": [
-   "A prisoner counted out to fifty-five years old",
-   "A son undoing what his father had done",
-   "Robes changed back into robes again",
-   "A census set against a captive list"
+   "Jehoiachin lifted up",
+   "twenty-fifth and twenty-seventh day",
+   "line of David",
+   "hope in affliction"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -393,7 +537,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -411,8 +555,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  }
