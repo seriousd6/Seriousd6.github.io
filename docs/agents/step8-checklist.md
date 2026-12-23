@@ -144,10 +144,10 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 120 | exodus 12 (12); exodus 13 (10); exodus 14 (7); exodus 15 (6) | 35 | live | 90818a405 |
 | 121 | exodus 16 (16); exodus 17 (3); exodus 18 (8); exodus 19 (9) | 36 | live | e98b85286 |
 | 122 | exodus 20 (15); exodus 21 (5); exodus 22 (7); exodus 23 (6); exodus 24 (6) | 39 | live | e98b85286 |
-| 123 | exodus 25 (22); exodus 26 (8); exodus 27 (5) | 35 | live | this push |
-| 124 | exodus 28 (11); exodus 29 (11); exodus 30 (14); exodus 31 (3) | 39 | live | this push |
-| 125 | exodus 32 (5); exodus 33 (9); exodus 34 (10); exodus 35 (4); exodus 36 (8); exodus 37 (4) | 40 | live | this push |
-| 126 | exodus 38 (4); exodus 39 (8); exodus 40 (10) | 22 | live | this push |
+| 123 | exodus 25 (22); exodus 26 (8); exodus 27 (5) | 35 | live | 08c7fb71a |
+| 124 | exodus 28 (11); exodus 29 (11); exodus 30 (14); exodus 31 (3) | 39 | live | 08c7fb71a |
+| 125 | exodus 32 (5); exodus 33 (9); exodus 34 (10); exodus 35 (4); exodus 36 (8); exodus 37 (4) | 40 | live | 08c7fb71a |
+| 126 | exodus 38 (4); exodus 39 (8); exodus 40 (10) | 22 | live | 08c7fb71a |
 | 127 | proverbs 1 (6); proverbs 2 (4); proverbs 3 (7); proverbs 4 (4); proverbs 5 (4); proverbs 6 (5); proverbs 7 (4) | 34 | assigned | B - Reader helper, 2026-12-23 |
 | 128 | proverbs 8 (7); proverbs 9 (4); proverbs 10 (6); proverbs 11 (6); proverbs 12 (5); proverbs 13 (3); proverbs 14 (6) | 37 | assigned | B - Reader helper, 2026-12-23 |
 | 129 | proverbs 15 (5); proverbs 16 (5); proverbs 17 (6); proverbs 18 (6); proverbs 19 (8); proverbs 20 (9) | 39 | assigned | B - Reader helper, 2026-12-23 |
