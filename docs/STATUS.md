@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-23 (Step 8 second synthesis refresh: Deuteronomy 30–34 and Joshua 1–5 live (batches 153–154, 75 passages); Deuteronomy complete. N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Deuteronomy 28–29 live (batch 152, 39 passages). N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Deuteronomy 18–27 live (batches 150–151, 65 passages); citations added to the divorce seat at Mark 10:6. N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Deuteronomy 6–11 live (batch 148, 40 passages), with the conquest-and-ban seat at Deuteronomy 7:2. N - theology's changes are in.)

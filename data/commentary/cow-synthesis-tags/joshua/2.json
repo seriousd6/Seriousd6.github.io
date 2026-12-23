@@ -1,53 +1,72 @@
 {
  "1": {
+  "range": "1-3",
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Calvin",
-   "John Wesley",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Gill reads the verb as a pluperfect, places Shittim in the plains of Moab and rejects the tradition that the spies were Caleb and Phinehas; Calvin distinguishes this errand from the twelve's survey and asks whether Joshua's prudence is to be approved or condemned as anxiety that did not consult God."
+    "summary": "Henry: Joshua&rsquo;s prudence with faith in the promise; Rahab was formerly a harlot, reformed; Poole: not distrust, as the people had shown."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry recalls that Joshua had been one of the twelve and that it ended ill, and makes the case a rule: faith in the promise should encourage diligence, not supersede it."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: Joshua was prudent and probably consulted God; harlot is the usual sense and her admission to the people shows grace; Gill: spies sent to learn where to attack first."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB: faith uses means; zonah means harlot and the Lord guided the spies to her."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley reads the secrecy as directed at Israel rather than the enemy, lest a discouraging report get abroad; Clarke finds the king's summons revealing, since a guest under a householder's roof was sacred and had to be demanded rather than seized."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch carry the report to its consequence, the king suspecting their errand and sending to Rahab to give them up."
+    "summary": "Clarke: Rahab an innkeeper, argued from custom and from her marriage to Salmon; Wesley: a harlot then or before, and God directed the spies to her."
    }
   ],
   "debates": [
    {
-    "question": "Was Joshua's sending of spies prudence or distrust?",
-    "positions": "Henry and Wesley take it for prudence that does not slacken faith; Calvin raises the possibility that Joshua trusted his own foresight without consulting God, and leaves the question open."
+    "question": "Was Rahab a harlot or an innkeeper?",
+    "sides": [
+     {
+      "position": "A harlot, as the Septuagint and the apostles call her",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "John Calvin",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "An innkeeper or hostess",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [],
   "themes": [
-   "had sent, not sent",
-   "a survey of Jericho only",
-   "faith that does not slacken diligence",
-   "a guest under the roof"
+   "two spies to Jericho",
+   "faith and the use of means",
+   "Rahab the harlot or innkeeper",
+   "providence in the lodging",
+   "secrecy"
   ],
-  "range": "1-3",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -66,61 +85,83 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.07
    }
   }
  },
  "4": {
+  "range": "4-7",
   "voices": [
    "John Gill",
-   "Adam Clarke",
-   "John Calvin",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin dates the season from the drying flax and frames two questions he refuses to hurry, whether treachery to her country was excusable and whether the lie could be free from fault; Gill reads the verb as a pluperfect."
+    "summary": "Calvin: the lie was not free of fault and a lie is never lawful, yet the deed was not wholly without the praise of virtue; Gill: a downright lie, not to be justified, but forgiven."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke allows the darkness helped the plot but will excuse no prevarication, since God could have saved the messengers without her falsity and never says, Do evil that good may come; Wesley counts the hiding a generous act of faith while calling the answer unquestionably sinful."
+    "summary": "Wesley and Clarke: her answer was false and sinful though the intention was good, and God needed no lie to save his messengers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the case was extraordinary, yet divines hold it a sin extenuated by her ignorance; Poole: an infirmity pardoned."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes that flax and barley are early crops, and distinguishes the unvarying divine standard from the varying standard of a believer's conscience."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: a lie is always a sin, here a sin of weakness forgiven for her faith; JFB: a palpable deception pardoned with faith; Ellicott: all falsehood is sin though it left no stain on her conscience."
    }
   ],
   "debates": [
    {
-    "question": "Was Rahab&rsquo;s falsehood sinful, and if so how is she praised for the act it served?",
-    "positions": "Clarke and Wesley call the lie sinful outright, Wesley allowing that a heathen might think an officious lie no crime; Ellicott says it left no stain on her conscience though all falsehood is sin; Calvin raises the question of treachery to her country alongside it and settles neither quickly."
+    "question": "Was Rahab&rsquo;s lie a sin?",
+    "sides": [
+     {
+      "position": "A sin, though her faith was commended and her act praised",
+      "holders": [
+       "John Calvin",
+       "John Gill",
+       "Adam Clarke",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "John Wesley",
+       "Matthew Poole",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "An extraordinary case that may be justified, though divines generally count it a sin",
+      "holders": [
+       "Matthew Henry"
+      ]
+     }
+    ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "That the divine standard of sin never varies while the standard of a believer's conscience may vary considerably, so that the falsehood was sin and yet left her conscience unstained."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "stalks of flax on the roof",
-   "the season fixed by the crop",
-   "an officious lie",
-   "the gate shut behind the pursuers"
-  ],
-  "range": "4-7",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Rahab hides the spies",
+   "her answer to the king's men",
+   "whether a lie is ever lawful",
+   "faith commended in Hebrews 11:31",
+   "treachery to her country"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -139,63 +180,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.16
    }
   }
  },
  "8": {
+  "range": "8-11",
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
    "Adam Clarke",
-   "John Calvin"
+   "John Calvin",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch mark the pronouns, the terror having fallen on the Canaanites at large rather than Jericho only, and hear in her words the song sung at the sea now reported as accomplished fact; they judge her confession short of what Moses was demanding of Israel."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the speech the whole justification of the mission, the deliverance from Egypt being remembered afresh in Jericho forty years after."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin weighs the two reports as proofs of unequal force, the opened sea irrefragable and the victories inferential, and reads her confession as faith seen in a mirror though still only a germ of piety; Gill fastens on the forty-year interval."
+    "summary": "Calvin: the passage of the sea was irrefragable proof, Rahab ascribed all power to Israel&rsquo;s God alone, and her faith was only a germ, a sign of election; Gill: her confession proves a knowledge of the true God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: the dread echoes Exodus 15, her confession fell short of what Moses demanded, and the miracles hardened the other Canaanites; JFB: universal panic against her strong convictions."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls the confession amazingly full and offers three accounts of how she came by such knowledge without choosing between them; Wesley glosses the melting heart as courage dissolved."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How did a Canaanite woman come by so full a confession of God?",
-    "positions": "Clarke offers three possibilities and decides among none of them, that some knowledge of the true God was general though tangled with local deities, that she had it from the spies in conversation, or that it came by supernatural influence on her soul."
+    "prevalence": "single",
+    "summary": "Clarke: her confession is amazingly full, learned from a general knowledge, the spies, or a supernatural influence."
    },
    {
-    "question": "How developed was her faith at this point?",
-    "positions": "Calvin calls it a germ of piety, as yet insufficient of itself, while still proof of her election; Keil and Delitzsch judge it to fall short of what Moses then demanded of Israel."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: such great faith in a woman of Canaan, by grace; Poole: Hebrew and Canaanite were near dialects."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "terror fallen on the land",
-   "a song now reported as fact",
-   "God in heaven above and earth beneath",
-   "a germ of piety"
+   "I know that the LORD hath given you the land",
+   "the fear that fell on the Canaanites",
+   "Rahab's confession of faith",
+   "how Rahab knew",
+   "the Red Sea and Sihon and Og"
   ],
-  "range": "8-11",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -214,57 +249,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.13
    }
   }
  },
  "12": {
+  "range": "12-14",
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Calvin",
    "John Wesley",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Calvin",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin finds the deepest evidence of faith in what she assumes before asking, that the land is already given, and hears in it the apostle's sight of things that do not appear; Gill notes the Targum's form of the oath and reports Abarbinel on the absent husband and children."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch define the true token as a sign of truth that proved to consist in nothing but the oath itself; Ellicott observes that she was in no way separated from her kindred."
+    "summary": "Calvin: the request shows faith, the sight of things not appearing, and the oath is holy because God is witness; Gill: she asks the oath by the LORD and mentions her father&rsquo;s house."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the oath by the divine name as proof of instruction and glosses the pledge as the old practice of staking one life for another; Wesley notes that she asks nothing for herself and that the sequel far outran the request."
+    "summary": "Wesley and Clarke: her oath by the LORD shows conversion and instruction in the faith, and she became an ancestor of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: the oath was the sign, with the family&rsquo;s children included; JFB: a virtual oath with a condition for her own safety; Ellicott: she was morally the equal or better of her countrymen as Moses describes them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the law against covenants with the Canaanites did not forbid protecting one who came over, and the law of gratitude holds; Poole: piety and prudence in the oath."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "That Rahab was morally not inferior to her countrymen but rather their superior, publicans and harlots not being the worst members of the generation to whom the Word came."
-   }
-  ],
+  "outliers": [],
   "themes": [
    "swear unto me by the LORD",
-   "a sign of truth",
-   "our soul shall die for you",
-   "more than she could ask or think"
-  ],
-  "range": "12-14",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a true token",
+   "kindness for kindness",
+   "my father's house",
+   "our life for yours",
+   "the oath of the spies"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -283,198 +320,77 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.23
    }
   }
  },
  "15": {
+  "range": "15-18",
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
    "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke explains the house on the wall and notes that the verse stands out of its place, since the descent cannot have preceded the terms agreed after it; Wesley reads the conversation as having passed indoors and reckons the three days as one whole day and parts of two."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott thinks the spies may have chosen the house because it let them leave without the gate, and denies that the scarlet line is the lowering cord, the words being different in the original; Keil and Delitzsch count three conditions and take the cord to be the rope of the previous verse."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill pictures the descent, recalls Paul let down the wall of Damascus, and identifies the mountain as the one now called Quarantania."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the scarlet line in the window the same cord by which the spies were let down?",
-    "positions": "Keil and Delitzsch take it for the rope of the previous verse, no other object having been named for the demonstrative, and Luther concluded the same; Wesley thinks it probably the same; Ellicott denies it flatly, the two being different words in the original, and it being preposterous to hang out the means of escape; Clarke calls it simply a piece of scarlet cloth used as a flag."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "That the scarlet line belonged with the flax already on the roof, so that what hung at the window looked unremarkable while identifying the house to those in the secret."
-   }
-  ],
-  "themes": [
-   "her house upon the town wall",
-   "the window and the cord",
-   "the scarlet line",
-   "three days in the mountain"
-  ],
-  "range": "15-18",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.32
-   }
-  }
- },
- "19": {
-  "voices": [
-   "Keil and Delitzsch",
-   "John Wesley",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch give the second condition in its standing legal form, the blood upon a man's own head, and are careful that the binding of the cord is mentioned out of its time to close the subject; Ellicott sets the arrangement beside the charge given in Egypt."
+    "summary": "Gill: the scarlet thread an emblem of Christ&rsquo;s blood, Rahab an instance of free grace, the spies like ministers of the gospel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley paraphrases the two heads of blame and thinks she bound the line forthwith; Clarke judges the condition of secrecy prudently framed, her own life being staked upon it."
+    "summary": "Wesley and Clarke: her house on the wall gave the way out when the gates were shut, and the line a signal for the soldiers."
    },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sees the mischief guarded against, that others might hang out scarlet threads of their own or crowd into her house for shelter."
-   }
-  ],
-  "debates": [
-   {
-    "question": "When did Rahab bind the scarlet line in the window?",
-    "positions": "Keil and Delitzsch hold she cannot have tied it at once but only when it was needed, the writer mentioning it early to close the subject; Wesley thinks she did it forthwith, so the spies might see it before departing and lest an accident occasion a neglect."
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "his blood upon his head",
-   "the door of thy house",
-   "the blood on the lintel",
-   "so be it"
-  ],
-  "range": "19-21",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.59
-   }
-  }
- },
- "22": {
-  "voices": [
-   "Keil and Delitzsch",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "John Calvin"
-  ],
-  "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch describe the Quarantana range, a wall of rock twelve to fifteen hundred feet high full of caves and the nearest high ground to the city; Ellicott reads the three days by the usual inclusive reckoning."
+    "summary": "Keil and Delitzsch: three conditions limiting the oath, the crimson cord a sign of life; Ellicott: line and cord are different, and the line of scarlet thread belonged to the work at the window; JFB: a house on the wall and caves in the mountain."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes the safe return itself a token for good, since these spies had material enough to discourage and were of another spirit."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke counts out the three days, contrasts the report with the earlier one, and returns at the close to the lie, allowing that she lied and holding that she was rewarded for hospitality and faith rather than falsehood; Wesley notes the provisions Rahab furnished and where the search went."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin reads the report as a testimonial to the men's integrity and to God's indulgence in confirming the promise by experience; Gill reports Kimchi's reckoning of the day of descent."
+    "summary": "Poole: the spies&rsquo; talk came before the descent, and the line was bound in the window to be seen by the soldiers."
    }
   ],
-  "debates": [],
-  "outliers": [
+  "debates": [
    {
-    "voice": "Adam Clarke",
-    "view": "That the inspired writer records Rahab's lie as a fact without making the Spirit of God responsible for it, and that she was rewarded for her hospitality and faith and not for the falsehood."
+    "question": "Was the scarlet line the same as the cord let down from the window?",
+    "sides": [
+     {
+      "position": "The same cord, or probably the same",
+      "holders": [
+       "Keil and Delitzsch",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "A different piece of scarlet cloth or thread",
+      "holders": [
+       "Adam Clarke",
+       "Charles Ellicott"
+      ]
+     }
+    ]
    }
   ],
+  "outliers": [],
   "themes": [
-   "three days in the caves",
-   "a report the reverse of the first",
-   "the inhabitants faint",
-   "rewarded for faith, not for falsehood"
+   "the window on the wall",
+   "the mountain of hiding",
+   "the scarlet line",
+   "conditions of the oath",
+   "the scarlet thread as the blood of Christ"
   ],
-  "range": "22-24",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -493,7 +409,146 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.25
+   }
+  }
+ },
+ "19": {
+  "range": "19-21",
+  "voices": [
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: his blood be upon his head is the legal formula, the third condition repeating the first; Ellicott: the Passover and the scarlet line alike prefigured the precious blood of Christ; JFB: the red cord a sign and pledge of safety."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the three provisos as the way of the church and of Noah and Lot; Poole: the line a comfort to her; Scofield: the scarlet line speaks by its colour of safety through sacrifice."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: forthwith, so the spies might see it; Clarke: her life made to depend on secrecy."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the oath binds them only if the conditions are kept, and the line was bound as Abarbinel says."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "his blood be upon his head",
+   "kept in the house",
+   "the scarlet line like the Passover blood",
+   "the safety of those within",
+   "keeping the secret"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.58
+   }
+  }
+ },
+ "22": {
+  "range": "22-24",
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the spies were rightly chosen, men of integrity who urged the people on, and God confirms his promise by the nations&rsquo; consternation; Gill: the report that Joshua most wanted."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: three days in the cave-filled range of Quarantana, then the report to Joshua; Ellicott: the three days by inclusive reckoning, an entirely satisfactory mission."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the spies came back in another spirit, and their safe return was a token for good; Poole: reported to Joshua alone."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: a report unlike the former spies&rsquo;, with the lie remaining a lie though her faith was rewarded; Wesley: the days a day and parts of two."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "three days in the mountain",
+   "the report to Joshua",
+   "the nations faint because of Israel",
+   "a better report than Moses' spies",
+   "the spies' return as a token"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  }

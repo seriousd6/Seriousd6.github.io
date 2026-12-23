@@ -2,48 +2,71 @@
  "1": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
-   "Matthew Henry",
-   "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Calvin",
-   "John Wesley"
+   "Matthew Henry",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "C.I. Scofield"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch find an eyewitness narrator and a book written soon after Joshua&rsquo;s death; Ellicott finds Joshua the first leader bound to a written book; Clarke and Poole note passages that point beyond Joshua&rsquo;s lifetime."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill ties the book to Deuteronomy as its strict continuation; Calvin reads the renewed commission as God's steadfast care, given to embolden the people more than Joshua."
+    "summary": "Gill holds Joshua himself the likeliest writer and sets out Joshua as a type of Christ; Calvin sees God&rsquo;s steadfastness in renewing the commission."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: honour and power put on Joshua by God, who spoke to him directly; Poole: the authorship is not material since the book is Scripture; Scofield: redemption out of Egypt and into Canaan."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defends Joshua's authorship and expounds his name as 'the salvation of Jehovah,' rendered Jesus; Wesley notes 'servant of the LORD' honours Moses yet marks him as servant, not Lord."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: God honoured Moses' memory by the month's pause; Joshua, long bred to business as Moses' minister, shows that those are fittest to rule who have learnt to obey."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch place the verse as the introductory notice of the whole book; Ellicott observes Joshua was the first man commanded to rule his conduct by a written book."
+    "summary": "Wesley reads the title servant against the Son who is Lord of the house; Clarke traces the name Oshea to Yehoshua and Jesus."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who wrote the book of Joshua?",
+    "sides": [
+     {
+      "position": "Joshua himself, with a few notes added after his death",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "An inspired writer soon after Joshua&rsquo;s death, using eyewitness records",
+      "holders": [
+       "Keil and Delitzsch",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "succession of leadership",
-   "Moses the servant of the LORD",
-   "the written law as rule",
-   "Joshua as type of Christ",
-   "training through service"
+   "after the death of Moses",
+   "the call of Joshua",
+   "Joshua the type of Christ",
+   "the written law as the leader's rule",
+   "authorship of the book"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -62,47 +85,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.03
    }
   }
  },
  "2": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the notice of Moses' death confers the office on Joshua by right of succession and strengthens his authority; the promise revives confidence, for distrust makes us sluggish."
+    "summary": "Calvin takes the verse as succession, Joshua stepping into Moses&rsquo; office, and notes how God supports the new leader&rsquo;s authority; Gill reads the Jordan crossing as the passage through death, in Christ the antitypical Joshua."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: 'servant' means God's prime minister, a title borne in like sense only by the Redeemer; Wesley: Moses the servant is dead, but God the Master lives for ever."
+    "summary": "Wesley: God finds or makes instruments when one dies, for the Master lives; Clarke: servant means God&rsquo;s prime minister, a title Moses and Joshua bore as types of the Redeemer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the death of useful men should quicken the survivors, and Christ our Joshua does what the law of Moses could not; Poole: this Jordan is the one obstacle in the way."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch: Moses died without bringing Israel in, so Joshua must cross 'this Jordan' — the river then before him — into the land the Lord gives."
+    "prevalence": "several",
+    "summary": "JFB: Joshua&rsquo;s mission is that of a military leader, repeating the promise to Moses; Keil and Delitzsch: Joshua to arise and cross the river then before him."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the work outlives the workman",
-   "divine gift and actual possession",
-   "Jordan as the last obstacle",
-   "Moses and Joshua as types"
+   "Moses my servant is dead",
+   "the work goes on",
+   "the Jordan as the obstacle",
+   "land as a gift",
+   "the antitypical Joshua"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -121,7 +153,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.43
+    "expansion": 0.51
    }
   }
  },
@@ -129,39 +161,42 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "C.I. Scofield",
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch: the perfect 'I have given' rests on God's counsel formed long before; Ellicott: Joshua's conquest was limited — what Israel would conquer, the sole of his foot must tread."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: the perfect tense points to a counsel long formed, now carried out, resting on the promise of Exodus 23; JFB, Wesley and Poole: the grant is bounded by the limits that follow; Ellicott: Joshua&rsquo;s conquest was limited, with the rest of the land assigned and left to the tribes."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: the words express the ease of the intended conquest — only unfaithfulness made it difficult; Wesley confines 'every place' to the bounds that follow."
+    "prevalence": "single",
+    "summary": "Clarke: the words express the ease of conquest, and only unfaithfulness made it difficult."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill restricts the treading of the foot to the land of Canaan itself."
+    "summary": "Scofield: the law of appropriation, God gives but we must take."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "promise preceding possession",
-   "gift appropriated step by step",
-   "the limits of Joshua's conquest",
-   "faith and ease of victory"
+   "the sole of your foot",
+   "a limited conquest",
+   "the land assigned beyond what was conquered",
+   "the law of appropriation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -180,7 +215,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.76
+    "expansion": 0.79
    }
   }
  },
@@ -192,45 +227,48 @@
    "Charles Ellicott",
    "John Calvin",
    "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: the boundaries as in Deuteronomy 11:24, the Hittites standing for Canaanites in general; Ellicott: the Hittites perhaps the northern districts; JFB: the Hittites&rsquo; power attested on Assyrian and Egyptian inscriptions."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch trace the boundaries to Deuteronomy 11:24; Ellicott reads 'the land of the Hittites' of the northern districts about Hamath and Carchemish."
+    "summary": "Calvin: the promise was not broken by delay, the people declined the full bounds, and God&rsquo;s indulgence gave enough; Gill: the grant fulfilled more fully in Christ&rsquo;s kingdom."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley and Clarke answer the objection that Israel never held the full grant: their own sloth and disobedience curtailed it, though their dominion reached the Euphrates under David and Solomon."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: the promise was not voided by delay; the people had the full bounds within their power and declined, deserving expulsion, yet divine indulgence gave them commodious habitation."
+    "summary": "Wesley and Clarke: the full extent was not held because of the people&rsquo;s sloth and disobedience, though the dominion reached the Euphrates under David and Solomon."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: had they been obedient God would have given this and much more; the unfulfilled letter points to fulfilment in the kingdom of the Messiah."
+    "summary": "Poole: three answers to the objection that Israel never held all the land."
    }
   ],
   "debates": [
    {
-    "question": "What is 'all the land of the Hittites'?",
+    "question": "Why did Israel never hold all the land from Lebanon to the Euphrates?",
     "sides": [
      {
-      "position": "the Hittites, as the most formidable tribe, stand for all the Canaanite nations",
+      "position": "Through the people&rsquo;s disobedience and breach of the conditions",
       "holders": [
-       "Clarke",
-       "Wesley"
+       "John Calvin",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "the northern districts about Hamath and Carchemish, between Palestine and the Euphrates",
+      "position": "The land was to be taken by degrees, and the dominion reached the Euphrates under David and Solomon",
       "holders": [
-       "Ellicott"
+       "Matthew Poole",
+       "Adam Clarke"
       ]
      }
     ]
@@ -238,15 +276,148 @@
   ],
   "outliers": [],
   "themes": [
-   "the boundaries of the promise",
-   "conditional possession",
-   "Israel's forfeiture by unbelief",
-   "the promise enlarged in Messiah's kingdom"
+   "the boundaries of the land",
+   "the land of the Hittites",
+   "a promise taken by degrees",
+   "delay and disobedience"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.25
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "John Calvin",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the promise was given to Joshua personally because the enemies were many and strong, and Hebrews 13:5 applies it to calm our anxieties; Gill: fulfilled in Joshua, and more in Christ his antitype."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: Genesis 28:15 and the promise to Moses combine in Hebrews 13:5; JFB: Canaan was theirs by grant, yet courage depended on adherence to the whole law."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: God&rsquo;s presence makes him irresistible and supports him inwardly and outwardly."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the law is Joshua&rsquo;s rule, and the promise and presence of God his encouragement, as Christ was borne up by the Father&rsquo;s commandment."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "I will be with thee",
+   "the presence of God",
+   "fulfilled in Christ",
+   "Hebrews 13:5",
+   "courage and the law"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.53
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Calvin",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the exhortation is repeated and made emphatic because promises need the spur of exhortation and Joshua faced many contests; Gill: Christ&rsquo;s work too needed strength and courage."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: the promise is followed by the condition, firmness in the Lord and his law; Ellicott: the command may reflect Joshua&rsquo;s natural character and the courage needed to conquer in the way the law ordered."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: the work was great, long and new, and Joshua thought meanly of himself beside Moses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: dividing the land supposes the full conquest, and the honour denied to Moses is given to Joshua."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "be strong and of a good courage",
+   "exhortation beside promise",
+   "Joshua's self-doubt",
+   "faith and effort"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -269,180 +440,50 @@
    }
   }
  },
- "5": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: the promise, fulfilled in Joshua, is fulfilled still more in Christ his antitype; Calvin: God points Joshua to Moses' victories, the series of favours continuing unbroken to the successor."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the same grace sufficient for those who went before shall not be wanting to those who follow; 'the Lord is with us while we are with him.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: Hebrews 13:5 combines this verse with Genesis 28:15 — the war-promise to Joshua becomes the church's charter against covetousness."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: the promise was most punctually and literally fulfilled; Wesley: God would withhold neither inward support nor outward assistance."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the presence of God",
-   "as I was with Moses",
-   "I will not fail thee nor forsake thee",
-   "Christ the greater Joshua",
-   "victory over every enemy"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.52
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: bare promises are not sufficiently energetic without exhortation — if Joshua, remarkable for alacrity, needed spurring, how much more the sluggish; Gill sees the courage of Joshua eminent also in Christ's work of redemption."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: Joshua needed the charge because the work was great, difficult, and new, and because he had a very mean opinion of himself compared with Moses."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch hear in 'thou shalt divide for an inheritance' the commissions of Deuteronomy 1:38 and 3:28 — firmness grounded in reliance on the promise."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: it encouraged Joshua that he was sure to see the work finished; some make the frowardness of the people itself the reason to be of good courage."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "be strong and of a good courage",
-   "exhortation added to promise",
-   "humility of the leader",
-   "the sworn inheritance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.49
-   }
-  }
- },
  "7": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "John Wesley",
-   "Matthew Henry",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Calvin",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch: firmness is attained and preserved by careful observance of the law; Ellicott: the repeated charge reflects Joshua's retiring character and the peculiar courage the commanded conquest required."
+    "summary": "Gill: the law observed by Joshua&rsquo;s antitype, the end of the law for righteousness, and by Joshua as magistrate and general; Calvin: the prohibition against adding or taking away is pressed on Joshua, and rulers are as bound as the meanest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: the promise was conditional on Joshua's use of every means — God will not have them who refuse to help themselves; Wesley: God's assistance was conditional and might justly be withdrawn."
+    "summary": "Clarke: the promise needed Joshua&rsquo;s full use of every means; Wesley: Joshua is commander yet subject, and God&rsquo;s help was conditional."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: no man's dignity or dominion sets him above the law of God; Joshua must govern by the law and keep it himself."
+    "summary": "Poole: obedience is the true art of government, against the reasons of state of other princes."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Gill: the repeated charge answers the strength of the enemy — a people more and mightier, fortified and forewarned."
+    "summary": "Keil and Delitzsch: the charge echoes Moses&rsquo; to all the people, with the book of the law in view."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "courage for obedience",
+   "observe to do all the law",
+   "neither right hand nor left",
+   "use every means",
    "the ruler under the law",
-   "conditional assistance",
-   "prosperity as acting wisely"
+   "prosper and act wisely"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -461,45 +502,47 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.76
+    "expansion": 0.78
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the law must not depart from the mouth because Joshua studies for the whole people, teaching others while conforming himself; intermitted meditation rusts the memory. Gill notes Jarchi restricting the book to Deuteronomy."
+    "summary": "Calvin: meditation must not be intermitted or errors creep in; Joshua studies for himself and for the people, teaching others while conforming himself; Gill: the law to be read, repeated and meditated on."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: the verse is taken up in Psalms 1 — from its first appearance the written word is supreme, set above Joshua, never superseded, its authority independent of its quantity."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: constant in the mouth by reading, preaching or conversation, with practical meditation of heart, mouth and hand; Ellicott: the written word supreme from its first appearance as a book."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: Joshua must have his own copy and consult it incessantly — the obedient lack no good thing; Wesley: the law is the rule of all his private actions and public administrations."
+    "summary": "Clarke: Joshua must have his own copy and consult it incessantly; Wesley: the law is the rule of all private actions and public administrations."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: if any man's business might have excused meditation, Joshua's might; yet he must find time, for the one thing needful may not be neglected."
+    "summary": "Poole: Joshua must see with his own eyes and understand God&rsquo;s mind and law himself."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "meditation day and night",
+   "meditate day and night",
+   "the law in the mouth",
    "the supremacy of the written word",
    "teaching and doing",
    "prosperity tied to obedience"
@@ -507,7 +550,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -526,46 +569,52 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.48
+    "expansion": 0.53
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "John Gill",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: the commander is the great Jehovah, the everlasting I AM, faithful and able; Calvin: the emphatic question brings God's authority forward — nothing so produces confidence as assurance of his call in our own conscience."
+    "summary": "Calvin: the emphatic question rests on God&rsquo;s own authority, and confidence comes from trusting his call in conscience; Gill: the great Jehovah gave the orders, faithful and able to perform."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley unfolds the divine 'I': whom thou art obliged to obey, who can carry thee through, of whose faithfulness thou hast had large experience."
+    "summary": "Wesley: I who must be obeyed, who can carry thee through, whose faithfulness thou hast proved."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: keep the eye on the divine warrant — 'Have not I commanded thee?' — as Christ was borne up under his sufferings by his Father's commandment."
+    "summary": "Poole: the same questions, the command and the proof of God&rsquo;s power from experience."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch: the question is a rhetorical form of assurance, repeating the exhortation and promise of verses 5-6."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the divine warrant",
-   "courage from command",
-   "the presence of God whithersoever",
-   "fear dissolved by calling"
+   "have not I commanded thee",
+   "the emphatic question",
+   "the call of God",
+   "be not afraid"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -584,7 +633,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.52
+    "expansion": 0.44
    }
   }
  },
@@ -592,47 +641,49 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Joshua immediately applies himself to business — he that desires office desires work; inferior magistrates are as serviceable in their places as the supreme in his."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch: the shoterim were keepers of the family registers who levied men and circulated commands; Ellicott parallels the crossing with Sinai — three days' notice establishing the chosen leader."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: the officers were keepers of registers who circulated the general&rsquo;s orders, and the three days fit chapters 2 and 3; Ellicott: three days&rsquo; notice as at Sinai; Clarke: the shoterim differ from the judges."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the proclamation followed the spies' return, chapter two being an interposed parenthesis; the confident 'three days' was ventured only by the suggestion of the Spirit."
+    "summary": "Calvin: the proclamation came after the spies&rsquo; report, chapter 2 being a parenthesis, and the people&rsquo;s ready obedience was God&rsquo;s work; Gill: officers of the army, or heralds."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Joshua at once goes to business, and inferior magistrates serve the public good in their places."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke distinguishes shoterim from shophetim and reports Calmet's conjecture of army heralds like Homer's, sacred persons bearing sceptres."
+    "summary": "Wesley: the officers commanded in their tribes and families and passed on Joshua&rsquo;s orders."
    }
   ],
   "debates": [
    {
-    "question": "Who were the shoterim, the 'officers of the people'?",
+    "question": "When was the order of verse 10 given, before or after the spies went?",
     "sides": [
      {
-      "position": "military officers or heralds proclaiming orders through the camp",
+      "position": "After the spies&rsquo; report, chapter 2 being a parenthesis",
       "holders": [
-       "Gill",
-       "Clarke"
+       "John Calvin",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "keepers of the family registers, charged with levies and the circulation of commands",
+      "position": "The same day the spies were sent, the people crossing eight days later",
       "holders": [
        "Keil and Delitzsch"
       ]
@@ -642,15 +693,16 @@
   ],
   "outliers": [],
   "themes": [
-   "prompt obedience of the leader",
-   "order and subordinate office",
-   "faith fixing a date for a miracle",
-   "chronology and the spies"
+   "the officers of the people",
+   "three days",
+   "order of events with chapter 2",
+   "obedience by God's inspiring",
+   "like Sinai"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -676,45 +728,55 @@
  "11": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch take the victuals as ordinary produce, the manna having ceased; Ellicott holds the manna continued until after the crossing, the order preparing the transition — God would not support them in idleness."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the victuals were food besides manna, got from the conquered lands and from the spoils, and the spies may have been sent before the order."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley: Israel had long been allowed to buy common food and must now furnish themselves; the words were spoken after the spies returned, transpositions being frequent in scripture. Clarke: tsedah is properly prey from the conquered countries."
+    "summary": "Wesley and Clarke: provisions taken from the country, and the three days placed after the spies&rsquo; return or reckoned from the encampment."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: victuals, not transport vessels — he who bore them out of Egypt on eagles' wings would bear them into Canaan; Joshua's assurance honours the truth of God."
+    "summary": "Poole: allowed to buy other food in the wilderness, with the rule that Scripture&rsquo;s order is not always the order of events."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB: corn and sheep from the conquered lands, not manna; Ellicott: the order prepared Israel for the change from manna to common food and warfare."
    }
   ],
   "debates": [
    {
-    "question": "Had the manna ceased when the victuals were ordered?",
+    "question": "How can the order about three days stand with the three days of the spies?",
     "sides": [
      {
-      "position": "yes — the provision is the natural produce of the inhabited country, the manna having already ceased",
+      "position": "The spies were sent before the order was given",
       "holders": [
-       "Keil and Delitzsch"
+       "John Gill"
       ]
      },
      {
-      "position": "no — the manna fell until after the crossing; the order supplements it and prepares the transition to common food",
+      "position": "The order was spoken after the spies returned, the narrative being out of order",
       "holders": [
-       "Ellicott",
-       "Wesley",
-       "Henry"
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The three days run from the encampment at the Jordan",
+      "holders": [
+       "Adam Clarke"
       ]
      }
     ]
@@ -722,15 +784,15 @@
   ],
   "outliers": [],
   "themes": [
-   "preparation and providence",
-   "manna and ordinary means",
-   "the three days",
-   "staggering not at the promise"
+   "prepare victuals",
+   "manna and common food",
+   "three days",
+   "the order of the narrative"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -749,7 +811,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.69
+    "expansion": 0.33
    }
   }
  },
@@ -757,32 +819,33 @@
   "voices": [
    "John Gill",
    "Charles Ellicott",
-   "John Calvin"
+   "John Calvin",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Joshua pleads by authority — Moses uttered only what God dictated — and by equity, since brethren must not toil while covenant partners sit at ease; Gill notes the tribes were already settled on that side."
+    "summary": "Calvin: Joshua urges the two and a half tribes by authority and by equity, and to pass before means to go with alacrity, not necessarily to the front; Gill: the tribes settled on that side of the Jordan."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: the order rests on the covenant of Numbers 32, and the tribes were free to leave fighting men enough to protect their homes."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: Joshua follows Deuteronomy 3:18-20, and the word all must not be pressed, about 40,000 crossing while 70,000 stayed; Ellicott: enough men were left to guard homes."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "covenant obligation",
+   "Reuben, Gad and half Manasseh",
+   "the condition of the grant",
    "authority and equity",
-   "mutual burden-bearing",
-   "the eastern tribes' pledge"
+   "brothers' burden shared"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -801,53 +864,426 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.81
+    "expansion": 0.49
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch: Joshua quotes Moses' own recapitulation in Deuteronomy 3 rather than Numbers 32; Ellicott traces 'rest' through David and Solomon to Hebrews 4 — the last rest is Sabbatical, the others halting-places."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the word is the agreement of Numbers 32, and the settlement east of the Jordan was by God&rsquo;s will."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: when God has given us rest we must ask what service we owe the unsettled, as David was restless until the ark had a habitation; beware settling upon our lees."
+    "prevalence": "several",
+    "summary": "Henry: Joshua holds the tribes to the agreement despite Moses&rsquo; death, and rest received should serve brothers less settled; Poole: the charge and the promise both bound them."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke points to the engagements of Numbers 32:20; Wesley reads 'rest' as a place of rest and sums the appeal: his charge to you, and your promise to him."
+    "prevalence": "single",
+    "summary": "Wesley and Clarke: Moses&rsquo; charge and their promise, rest meaning a place of rest."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Gill: the agreement solemnly made with Moses now falls due, and Joshua simply reminds them of it."
+    "summary": "Ellicott: the rest on both sides of the Jordan was the first of several, the last remaining to the people of God (Hebrews 4)."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "remembering the covenant word",
-   "the rest of God",
-   "rest given for service",
-   "stages toward the Sabbath rest"
+   "remember the word of Moses",
+   "rest from the LORD",
+   "an agreement kept",
+   "rests along the way to the final rest"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.27
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: pass before means to move with alacrity and in order, not to the front of battle; Gill: armed in rank, with a select company of 40,000 going."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: they went in front for good reason, and numbers show only part of the mighty men crossed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: reasons why they went before; Henry: the tribes are members one of another, and the condition was their own covenant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB: armed means marshalled in the caravan order, all means the choice of the fighting men; Keil and Delitzsch: do not press the word all, 40,000 crossed and 70,000 stayed."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does it mean that the two and a half tribes pass over before their brethren?",
+    "sides": [
+     {
+      "position": "In the front of all the tribes",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "In their presence and company, not at the front",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "To observe ranks and show zeal, not to lead the battle",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "families remain",
+   "pass over armed",
+   "the mighty men",
+   "help your brethren",
+   "numbers who crossed"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.61
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin: the equity of sharing the burden when the inheritance was shared; Gill: the tribes were to return to the land Moses gave them on the east."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the tribes are one body, and rest given to us should serve brothers less settled."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: the verse repeats Deuteronomy 3:18 and the east side of the Jordan of Numbers 32; JFB: their readiness showed patriotic and pious feeling; Clarke: toward the sunrising is the east."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "until the LORD give your brethren rest",
+   "return to the land of your possession",
+   "the condition of the grant",
+   "rest shared"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.99
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the people obey cheerfully and speak in a form between faith and prayer, so that Joshua is confirmed by their zeal; Gill: the heads of the two and a half tribes promise to go wherever he sends them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: obedience as to a general, prayers for rulers and honour to those who succeed the eminent; Poole: the tribes mentioned, the rest surely agreeing."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the officers of all the people answer, owning Joshua&rsquo;s divine appointment."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: a reply of the whole people, who repeat the words of Jehovah, be strong and of a good courage."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "all that thou commandest we will do",
+   "obedience to the new leader",
+   "prayer for rulers",
+   "cheerful obedience"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: they obey in all things according to God&rsquo;s will, and the closing words are a reason for obedience, not a condition; Calvin: the words stand between faith&rsquo;s confidence and prayer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the closing words are an added prayer, though Clarke also gives the reading that they obey provided God is with him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry: not a limit on obedience but a prayer, and honour is owed those who have God&rsquo;s favour."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch: the answer shows the wish that all the tribes enter the inheritance speedily."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Are the closing words of verse 17 a condition of obedience or a prayer?",
+    "sides": [
+     {
+      "position": "A prayer or reason, not a limit on obedience",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Obedience provided God is with him, or a prayer",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "as we hearkened unto Moses",
+   "the LORD thy God be with thee",
+   "a prayer, not a condition",
+   "obedience to the successor"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.02
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the penalty is military discipline they agreed to, and the closing words are a prayer for Joshua&rsquo;s strength, not a condition."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: obedience only in what is not against God&rsquo;s commands; Henry: war calls for stern discipline, and Joshua is a type of the prophet like Moses."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: martial law needed after the fathers&rsquo; mutiny, and God&rsquo;s gift of the power to will and do, with the duty to use it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: rebellion against the Lord&rsquo;s representative was punishable with death under Deuteronomy 17:12; Ellicott: the people repeat the words of Jehovah to Joshua."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "rebellion punished by death",
+   "military discipline",
+   "obedience within God's commands",
+   "only be strong",
+   "God provides instruments"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -867,337 +1303,6 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.73
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke computes from Numbers 32:17 and Joshua 4:13 that about forty thousand crossed while seventy thousand guarded the families; Wesley: marching in front was reasonable, for their portion was secured and the van prevented desertion."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: the terms were what the tribes themselves had proposed and confirmed; Calvin's rule of equity governs — some must not toil while others of the same household rest."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: for these tribes the crossing was an act of self-denial and against the grain, which is why the agreement with Moses had to be produced."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "armed before your brethren",
-   "self-denial of the settled",
-   "order of march",
-   "covenant kept in detail"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.39
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: 'rest, as he hath given you' means rest from their travels, such as the eastern tribes already enjoyed — the measure of their service is the mercy received."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: 'toward the sun-rising' is the east, as 'the going down of the sun' is the west — fixing the transjordanic inheritance by the sacred writer's compass."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "rest for all before rest for each",
-   "service measured by mercy",
-   "the secured inheritance",
-   "return and enjoyment"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 10.0
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the officers of all the people answer heartily, as soldiers to their general — thus must we swear allegiance to our Lord Jesus, the captain of our salvation."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: obligations are duly discharged only when performed cheerfully; the speakers were a generation subdued by punishment, and their words extol Joshua's authority rather than their own virtue. Gill hears the deputed heads of the eastern tribes."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: the reply belongs to the whole people, who remarkably repeat to Joshua the very words of Jehovah — 'be strong and of a good courage.'"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: they acknowledge Joshua's divine mission as they had acknowledged Moses'; Wesley: the officers of all the people concur with the divine appointment."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who gives this answer to Joshua?",
-    "sides": [
-     {
-      "position": "the two tribes and a half, through their deputed heads",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "the officers of all the people, as representatives of the whole nation",
-      "holders": [
-       "Henry",
-       "Ellicott",
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "cheerful obedience",
-   "allegiance to the captain of salvation",
-   "honouring successors as predecessors",
-   "the people echo God's charge"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.18
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: the promised obedience is 'not right or wrong,' but in all things according to God's revealed will; Calvin: the form of expression is intermediate between the confidence of faith and prayer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley: 'only the LORD thy God be with thee' is not a limitation of obedience but an additional prayer; Clarke allows the conditional sense yet inclines to an earnest prayer for Joshua's prosperity."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: no proviso was needed, for none suspected Joshua of deviating; the best thing we can ask for magistrates is the presence of God with them."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is 'only the LORD thy God be with thee' a condition of obedience or a prayer?",
-    "sides": [
-     {
-      "position": "a proviso — 'provided God be with thee, as with Moses, we will implicitly obey thee'",
-      "holders": [
-       "Clarke (as one sense)"
-      ]
-     },
-     {
-      "position": "an earnest prayer for Joshua, not a limitation of their obedience",
-      "holders": [
-       "Wesley",
-       "Henry",
-       "Clarke (preferred)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "obedience within God's will",
-   "prayer for those in authority",
-   "the God of Moses with Joshua",
-   "faith mingled with intercession"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.36
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: this was martial law, made necessary by the fathers' mutinies; and though God promised help so absolutely, he strongly insists on our co-operation — it is enough that God gives the power, our duty to use it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: most men fear the sword of the magistrate more than the justice of God; some hear an echo of the prophet like Moses, chiefly Christ, whose word refused brings a reckoning."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the rebel in view is whoever refuses to cross Jordan with his brethren at Joshua's command."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "military discipline",
-   "the peril of rebellion",
-   "the people encourage their leader",
-   "divine power and human co-operation"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.79
    }
   }
  }
