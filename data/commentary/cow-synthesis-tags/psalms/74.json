@@ -3,13 +3,16 @@
   "voices": [
    "Augustine of Hippo",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "O God, why hast thou cast us off for ever?",
@@ -17,86 +20,49 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads Asaph as congregation, and hears the voice of the remnant of true Israelites, with Abraham's seed by faith."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin weighs Nebuchadnezzar and Antiochus and says the people bring their sins and God's covenant; Gill names Nebuchadnezzar, Antiochus and Titus as profaners."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Keil and Delitzsch, Poole on the date (Chaldean or Maccabean) and the terms of God's relation to his people."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry and Spurgeon on instruction in affliction and faith pleading with the ruins."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley on the inheritance as Judah, chosen for the Messiah's birth."
    }
   ],
   "debates": [
    {
-    "q": "When was the sanctuary laid waste?",
+    "question": "What calamity does the psalm lament?",
     "sides": [
      {
-      "view": "Either under Nebuchadnezzar or under the Romans &mdash; Calmet prefers the former",
-      "who": [
-       "Adam Clarke"
+      "position": "The Babylonian destruction of the temple and Jerusalem",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Gill",
+       "JFB",
+       "Calvin (possible)"
       ]
      },
      {
-      "view": "After David&rsquo;s day certainly, since his time knew no such calamity",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "In the desolation a later historian describes, Jerusalem lying void as a wilderness",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Is the opening question a proper one?",
-    "sides": [
-     {
-      "view": "No &mdash; it is faulty, since both its questions admit only a negative reply",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "A liberty, but not too great a one, since Christ cried the same from the cross",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Unbelief misreading the hiding of God&rsquo;s face as a casting off",
-      "who": [
-       "John Gill"
+      "position": "The profanation of the temple under Antiochus, in the Maccabean age",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott (as explanation of v.3)",
+       "Calvin (possible)"
       ]
      }
     ]
@@ -104,25 +70,22 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Calls the psalm&rsquo;s opening question faulty, holding that grief in its distraction asks strange questions and surmises impossible terrors"
+    "voice": "Keil and Delitzsch",
+    "note": "Place the psalm in the Maccabean period, reserving also the Asaphite of the Exile."
    }
   ],
   "themes": [
-   "desolation",
-   "abandonment",
-   "congregation",
-   "inheritance",
-   "dating",
-   "expostulation"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Maschil of Asaph",
+   "cast us off for ever",
+   "the sheep of thy pasture",
+   "thy congregation purchased of old",
+   "lift up thy feet",
+   "the enemy hath done wickedly in the sanctuary"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -140,82 +103,73 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "4-6",
   "pericope_label": "Thine enemies roar in the midst of thy congregations; they set up their ensigns for signs",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin on the temple's plural sanctuaries and the Chaldeans' reckless axes; Gill on congregations as particular churches and a ruin by Chaldeans, Syrians or Romans."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Keil and Delitzsch, Poole on the roar of war, the ensigns as trophies, the carved work and the Chaldee words."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on persecution and heresy as the spiritual counterpart of the invaders."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on the roar in triumph and the Chaldee words dating the destruction."
    }
   ],
   "debates": [
    {
-    "q": "What does the verse about the axes say?",
+    "question": "What are the \"congregations\" (appointed places) where the enemy roared?",
     "sides": [
      {
-      "view": "The received English has entirely mistaken it &mdash; read the verb as plural and the contrast of signs appears",
-      "who": [
-       "Charles Ellicott"
+      "position": "The temple at Jerusalem, with its courts",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Poole",
+       "Wesley",
+       "Ellicott"
       ]
      },
      {
-      "view": "That it was once an honour to fell a tree for the temple, and now its carving is smashed",
-      "who": [
-       "John Wesley",
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who wrought the destruction?",
-    "sides": [
-     {
-      "view": "The Babylonians, as the histories record in detail",
-      "who": [
-       "Adam Clarke"
+      "position": "Synagogues or houses of assembly, pointing to the Maccabean age",
+      "holders": [
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "The Chaldeans, on the evidence of the Chaldee words for axes and hammers",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Satan, persecutors and antichrist, roaring against the gospel churches",
-      "who": [
-       "John Gill"
+      "position": "Particular churches in the Gospel order",
+      "holders": [
+       "Gill (spiritual sense)",
+       "Spurgeon (applied)"
       ]
      }
     ]
@@ -223,22 +177,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Suspects the poet meant to write idols but avoided naming the abominable things, and so wrote that they set their signs as signs"
+    "voice": "Keil and Delitzsch",
+    "note": "Take the \"meeting places\" as synagogues, a mark of the Maccabean origin."
    }
   ],
   "themes": [
-   "sacrilege",
-   "ensigns",
-   "axes",
-   "temple",
-   "destruction",
-   "translation"
+   "thine enemies roar",
+   "ensigns for signs",
+   "axes and hammers",
+   "the carved work",
+   "in the midst of thy congregations"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -256,81 +209,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "7-8",
   "pericope_label": "They have cast fire into thy sanctuary: they have burned up all the synagogues of God in the land",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine hears the enemies resolve to suppress the solemnities of the Lord, with nowhere victim or temple left."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin on the temple burned and the worship attacked; Gill on Chaldean, Roman and Antiochus' ruins."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Poole on the fire and on whether synagogues existed in Judea before the exile."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on malice using fire and the blessing of free worship."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on the intent to destroy all at once and the public places of sabbath worship."
    }
   ],
   "debates": [
    {
-    "q": "Were there synagogues in the land to burn?",
+    "question": "What are the \"synagogues of God in the land\", and when?",
     "sides": [
      {
-      "view": "Not before the captivity &mdash; the word must mean any place of religious meeting",
-      "who": [
-       "Adam Clarke"
+      "position": "Places of religious assembly that existed even before the exile",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Barnes",
+       "Calvin"
       ]
      },
      {
-      "view": "Yes, buildings scattered over the land, which dates the psalm much later",
-      "who": [
-       "Charles Ellicott"
+      "position": "True synagogues, indicating a date much later, after Ezra",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "view": "The public places where the Jews met to worship every sabbath",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is it to cast fire into the sanctuary?",
-    "sides": [
-     {
-      "view": "Probably hyperbole for the vastness of the conflagration",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The utter destruction of the temple by fire",
-      "who": [
-       "John Gill"
+      "position": "Doubtful: schools of the prophets or synagogues",
+      "holders": [
+       "JFB"
       ]
      }
     ]
@@ -338,22 +286,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Measures the Chaldean policy by imagining Christianity destroyed in England if every church and chapel were burnt and only the poor left"
+    "voice": "Charles Ellicott",
+    "note": "Takes \"synagogues\" as proof of a date much later than the rise of the synagogue in Ezra's time."
    }
   ],
   "themes": [
-   "burning",
-   "synagogues",
-   "dating",
-   "sanctuary",
-   "policy",
-   "assembly"
+   "cast fire into thy sanctuary",
+   "the dwelling place of thy name",
+   "let us destroy them together",
+   "the synagogues of God",
+   "the solemn assemblies suppressed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -371,82 +318,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.67
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "9-11",
   "pericope_label": "We see not our signs: there is no more any prophet",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads God not knowing us yet as awaiting the Judge who has already come once."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin on the aggravation of having no consolation and God's nod alone being enough; Gill on signs as ordinances pointing to Christ."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Keil and Delitzsch, Poole on signs as national emblems or ordinances, the lament of the Maccabean time, and the hand in the bosom."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on lost evidences and the pleading of strong reasons."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on the temple, ark and feasts as signs and prophets dead."
    }
   ],
   "debates": [
    {
-    "q": "Was there truly no prophet?",
+    "question": "What are \"our signs\"?",
     "sides": [
      {
-      "view": "There were &mdash; Daniel and Ezekiel; what was lacking was prophets going through the land",
-      "who": [
-       "Adam Clarke"
+      "position": "Miracles of the past",
+      "holders": [
+       "Poole (first)",
+       "Gill (first)"
       ]
      },
      {
-      "view": "The complaint suits no time when Jeremiah and Ezekiel were prophesying, so the psalm is later",
-      "who": [
-       "Charles Ellicott"
+      "position": "The ordinances of worship: temple, ark, sacrifices, feasts, circumcision",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Spurgeon",
+       "JFB"
       ]
      },
      {
-      "view": "Probably both were dead by the time it was composed",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the withdrawn hand?",
-    "sides": [
-     {
-      "view": "A hand drawn back into the folds of an Eastern robe, which must be pulled out to act",
-      "who": [
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "God&rsquo;s power, withheld when the ministry lacks success and the enemies of religion gain ground",
-      "who": [
-       "John Gill"
+      "position": "National emblems, banners of independence",
+      "holders": [
+       "Barnes"
       ]
      }
     ]
@@ -454,25 +399,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Prefers the old metrical psalter of Sternhold and Hopkins to the prose translation here, granting it is quaint almost to ridicule but holds the true sense"
+    "voice": "Charles Ellicott",
+    "note": "Says the cry \"no more any prophet\" was the constant lament of the Maccabean period."
    }
   ],
   "themes": [
-   "signs",
-   "prophecy",
-   "dating",
-   "delay",
-   "the hand of God",
-   "translation"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "we see not our signs",
+   "no more any prophet",
+   "how long",
+   "why withdrawest thou thy hand",
+   "pluck it out of thy bosom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -490,93 +431,71 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "12": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "12-15",
   "pericope_label": "For God is my King of old, working salvation in the midst of the earth",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine answers \"no prophet\" with God our King before the worlds, the Word by whom all were made."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin on prayer mixed with meditation, Gill on the King of old as Christ set up from everlasting."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Keil and Delitzsch, Poole on the Exodus and the crossing of the Jordan behind these verses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Spurgeon on past deliverances as pledge, and day and summer after night and winter."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley on Leviathan as Pharaoh, the rock and the rivers."
    }
   ],
   "debates": [
    {
-    "q": "What is the leviathan?",
+    "question": "What does \"give to be meat to the people inhabiting the wilderness\" mean?",
     "sides": [
      {
-      "view": "A great saurian, perhaps the alligator, and an emblem of Egypt",
-      "who": [
-       "Charles Ellicott"
+      "position": "Ravenous birds and beasts of the desert",
+      "holders": [
+       "Wesley",
+       "JFB (first)"
       ]
      },
      {
-      "view": "A large fish, generally the whale &mdash; and a figure of antichrist besides",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Pharaoh, personifying the Egyptian government, his captains being the heads",
-      "who": [
-       "Matthew Henry",
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Was the salvation wrought in the earth or in the land?",
-    "sides": [
-     {
-      "view": "In the earth &mdash; land will not do, since the wonders of Egypt are the theme",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "In the midst of our land, from the centre to the circumference",
-      "who": [
-       "Adam Clarke"
+      "position": "Sea monsters cast on the shore as food for desert wanderers",
+      "holders": [
+       "JFB (others)",
+       "Clarke (versions)"
       ]
      }
     ]
@@ -584,22 +503,22 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Explains the crocodile becoming an emblem of Egypt partly by the adoration paid to it there"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the King before the worlds as the Word by whom all things were made."
    }
   ],
   "themes": [
-   "kingship",
-   "the Red Sea",
-   "leviathan",
-   "Egypt",
-   "wilderness",
-   "natural history"
+   "God is my King of old",
+   "salvation in the midst of the earth",
+   "dividing the sea",
+   "the heads of leviathan",
+   "the fountain and the flood",
+   "rivers dried up"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -617,95 +536,69 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "16": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "16-18",
   "pericope_label": "The day is thine, the night also is thine: thou hast prepared the light and the sun",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
+    "summary": "Augustine hears the night and the day as the Word's, by whom all things were made."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin on God's common goodness to all men in day, sun and seasons; Gill on the light of the Gospel and the sun of righteousness."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Keil and Delitzsch, Poole on Genesis 1 and the established order of nature as the ground of prayer."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley on bounds and seasons as proof of God's power over places and times."
    }
   ],
   "debates": [
    {
-    "q": "What is the this that God is asked to remember?",
+    "question": "What is \"the light\" God prepared?",
     "sides": [
      {
-      "view": "The reproach that follows, not the creation that precedes &mdash; the Greek connects it wrongly",
-      "who": [
-       "John Gill"
+      "position": "The primitive light of the first day, then gathered into the sun",
+      "holders": [
+       "Poole",
+       "Ellicott (Genesis 1)"
       ]
      },
      {
-      "view": "The Being who did all these works, at whom the reproach is aimed",
-      "who": [
-       "Charles Ellicott"
+      "position": "The moon and stars",
+      "holders": [
+       "Gill (reporting Aben Ezra and Kimchi)"
       ]
      },
      {
-      "view": "Not our case, which deserves forgetting, but God&rsquo;s own name",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What do day and night, summer and winter, prove?",
-    "sides": [
-     {
-      "view": "God&rsquo;s authorship of the earth&rsquo;s divisions and of the poise and rotation that make the seasons",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "His power over all places and his dominion over all times",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "That the church&rsquo;s night of adversity is at his disposal and will end",
-      "who": [
-       "John Gill"
+      "position": "The light of the Gospel, with Christ the sun of righteousness",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -713,22 +606,21 @@
   ],
   "outliers": [
    {
-    "who": "Matthew Henry",
-    "view": "Takes the enemies&rsquo; blasphemy as ground for hope, since it fills the measure of their sins and hastens their ruin"
+    "voice": "John Gill",
+    "note": "Prefers the light of the Gospel and Christ as sun of righteousness over the moon, stars or law."
    }
   ],
   "themes": [
-   "creation",
-   "providence",
-   "seasons",
-   "blasphemy",
-   "remembrance",
-   "God&rsquo;s cause"
+   "the day is thine, the night also",
+   "light and sun",
+   "the borders of the earth",
+   "summer and winter",
+   "remember this"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -746,81 +638,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "19-23",
   "pericope_label": "O deliver not the soul of thy turtledove unto the multitude of the wicked",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine hears the new covenant in \"have respect unto thy testament\", and the beasts as the Devil and his angels."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin on the beast or multitude; Gill on the covenant of grace made with Christ and the dark places lightened."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB, Keil and Delitzsch, Poole on the turtledove, the covenant as Abraham's or circumcision, and the violent habitations."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on the oppressed not returning ashamed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on the turtledove as the church and the Abrahamic covenant."
    }
   ],
   "debates": [
    {
-    "q": "What are the dark places full of?",
+    "question": "Which covenant is God asked to respect?",
     "sides": [
      {
-      "view": "Real robbers in caves and woods &mdash; Judea was then little else than a den of them",
-      "who": [
-       "Adam Clarke"
+      "position": "The Abrahamic covenant, with its sign circumcision",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Not habitations of cruelty at all &mdash; emend to darkness filling the land and violence the quiet dwelling",
-      "who": [
-       "Charles Ellicott"
+      "position": "The covenant of grace made with Christ",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "Simply the dark and dismal land in which we live",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What covenant is to be respected?",
-    "sides": [
-     {
-      "view": "The covenant sacrifice Abraham offered, a type of Christ",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The covenant with Abraham that gave the land of Canaan",
-      "who": [
-       "John Wesley"
+      "position": "The new covenant promising the kingdom of heaven",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -828,22 +715,22 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Reads the covenant as the covenant sacrifice, with the parties passing between the divided victim, and calls it an indisputable type of Christ"
+    "voice": "Augustine of Hippo",
+    "note": "Reads \"have regard unto thy Testament\" of the New Testament and its promise of the kingdom of heaven, not of Canaan."
    }
   ],
   "themes": [
    "the turtledove",
-   "covenant",
-   "cruelty",
-   "oppression",
-   "vindication",
-   "emendation"
+   "the covenant",
+   "dark places full of cruelty",
+   "let not the oppressed return ashamed",
+   "arise and plead thine own cause",
+   "the noise of those that rise up"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -861,8 +748,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.64
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }

@@ -3,13 +3,13 @@
   "voices": [
    "Augustine of Hippo",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "I cried unto God with my voice, even unto God with my voice; and he gave ear unto me",
@@ -17,92 +17,64 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine on the title, on crying for God himself and not for his gifts, and on this life as tribulation."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Calvin and Gill on a common prayer for the afflicted people, the hand stretched out, and sorrow that does not shut the mouth."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry and Spurgeon on prayer as the cure, importunity prevailing, and refusing comfort."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley on the thoughts of God that trouble the sufferer."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Poole on the unknown occasion, the changing moods and the shared affliction."
    }
   ],
   "debates": [
    {
-    "q": "Is the grief personal or national?",
+    "question": "Whose affliction is it, and what was the occasion?",
     "sides": [
      {
-      "view": "National &mdash; a common form of prayer dictated for the Church in affliction",
-      "who": [
-       "John Calvin"
+      "position": "The whole people suffering, in the captivity or some other calamity",
+      "holders": [
+       "Calvin",
+       "Keil and Delitzsch",
+       "Poole"
       ]
      },
      {
-      "view": "National, since the consolation sought is in the nation&rsquo;s own history",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "The captive Israelites speak, though the psalm suits any soul in distress",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "One man under prevailing melancholy, in whom drooping saints see themselves",
-      "who": [
-       "Matthew Henry"
+      "position": "The psalmist's own case, common to other saints; the occasion cannot be known",
+      "holders": [
+       "Gill"
       ]
      }
     ]
    },
    {
-    "q": "What does the clause rendered my sore ran in the night mean?",
+    "question": "What is \"my sore ran in the night\"?",
     "sides": [
      {
-      "view": "My hand was stretched out &mdash; a night spent with voice and hands lifted up",
-      "who": [
-       "Adam Clarke"
+      "position": "The hand stretched out in unceasing prayer",
+      "holders": [
+       "Calvin",
+       "Spurgeon"
       ]
      },
      {
-      "view": "The text is faulty and probably beyond recovery; eye may stand where we read hand",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The night, which to others was a time of rest, is the point",
-      "who": [
-       "John Wesley"
+      "position": "A wound, in the soul or inwardly bleeding, or the hand wet with tears",
+      "holders": [
+       "Henry",
+       "Gill"
       ]
      }
     ]
@@ -110,23 +82,23 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Turns the opening cry into a rebuke, observing that men cry to the Lord for riches, safety and dignity, but scarce one for the sake of the Lord himself"
+    "voice": "Augustine of Hippo",
+    "note": "Takes Idithun as \"leaping over\" and Asaph as \"a congregation\", the whole congregation reaching to Christ."
    }
   ],
   "themes": [
-   "prayer",
-   "melancholy",
-   "the captivity",
-   "textual corruption",
-   "sleeplessness",
-   "remembrance"
+   "Jeduthun",
+   "importunate prayer",
+   "sore ran in the night",
+   "refused to be comforted",
+   "I remembered God and was troubled",
+   "the hand stretched out"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -143,91 +115,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "4-9",
   "pericope_label": "Thou holdest mine eyes waking: I am so troubled that I cannot speak",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine on the enemies who anticipate the watches as the devil and his angels, and on the eternal years."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill on the watches, the days of old and the questions of doubt."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Spurgeon on sleeplessness, searching for comfort, and questions that cure fear."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley on the dumb grief and the song of mercies."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Poole on the eyelids, the song with the harp and the questions about God's mercy."
    }
   ],
   "debates": [
    {
-    "q": "Are his eyes held open or held shut?",
+    "question": "What are the \"watches\" of the eyes?",
     "sides": [
      {
-      "view": "Shut &mdash; God has closed the guards of his eyes, and the received version reverses the voice",
-      "who": [
-       "Charles Ellicott"
+      "position": "The eyelids or eyebrows that guard the eyes, held open by God",
+      "holders": [
+       "Ellicott",
+       "Barnes",
+       "Gill",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Open &mdash; God keeps the watches of his eyes and grief forbids sleep",
-      "who": [
-       "Adam Clarke",
-       "John Gill",
-       "C.H. Spurgeon"
+      "position": "The night watches, which God keeps going through his strokes",
+      "holders": [
+       "Calvin",
+       "Spurgeon"
       ]
      }
     ]
    },
    {
-    "q": "Do the questions of these verses speak unbelief or faith?",
+    "question": "Are the questions of verses 7-9 doubt or faith?",
     "sides": [
      {
-      "view": "The versions differ: the Syriac makes them affirmations of unbelief, the Arabic mere inquiry, the Targum an appeal of faith",
-      "who": [
-       "John Gill"
+      "position": "Doubt, suggested by fear, yet answerable at once",
+      "holders": [
+       "Spurgeon",
+       "Keil and Delitzsch",
+       "Gill"
       ]
      },
      {
-      "view": "They are pleading and reasoning with God about the length of the captivity",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The casting off feared is of the peculiar people, not the poet alone",
-      "who": [
-       "John Wesley"
+      "position": "Their sense is that it cannot be so, as the Targum takes them",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -235,26 +206,22 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Answers the rhetorical question about shut-up mercies in the affirmative, holding that the spring was diverted from the Jews to the Gentiles"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Doubts the psalmist had a harp at all in the captivity, while supposing the following three verses to be the ode he sang on it"
+    "voice": "Augustine of Hippo",
+    "note": "Reads \"all mine enemies have anticipated watches\" of the devil and his angels, and the \"ancient days\" as the eternal years."
    }
   ],
   "themes": [
-   "sleeplessness",
-   "silence",
-   "memory",
-   "the versions",
-   "unbelief",
-   "mercy"
+   "holdest mine eyes waking",
+   "so troubled that I cannot speak",
+   "days of old",
+   "my song in the night",
+   "will the Lord cast off for ever",
+   "is his mercy clean gone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -272,104 +239,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "10": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "10-15",
   "pericope_label": "And I said, This is my infirmity: but I will remember the years of the right hand of the most High",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine follows the Septuagint \"change of the right hand\" and reads Joseph and Israel as the Gentiles and the Hebrew nation joined by the corner stone."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill on the hard Hebrew, the self-rebuke, and Joseph honoured as the preserver of the race."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Spurgeon on persevering in the means of faith and on the Exodus as pledge of final rest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley on the infirmity, the holiness of God's ways and the Exodus argument for the captives."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, Keil and Delitzsch and Poole on the obscure word, the singular deliverance from Egypt and Jacob and Joseph."
    }
   ],
   "debates": [
    {
-    "q": "What does the tenth verse say?",
+    "question": "What does \"this is my infirmity\" mean?",
     "sides": [
      {
-      "view": "To grieve is my portion; to change my condition belongs to the Most High",
-      "who": [
-       "Adam Clarke"
+      "position": "A rebuke of his own unbelief, a weakness of faith",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Spurgeon",
+       "Gill"
       ]
      },
      {
-      "view": "Such despair is on my part profanation &mdash; a kind of blasphemy against past grace",
-      "who": [
-       "Charles Ellicott"
+      "position": "A \"change of the right hand\" which God has begun, as in the Septuagint and Vulgate",
+      "holders": [
+       "Augustine of Hippo",
+       "Barnes"
       ]
      },
      {
-      "view": "Either self-correction for questioning God&rsquo;s love, or comfort that the sickness is not to death",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The long affliction was allotted by the Sovereign Lord; the rest is supplied by translators",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Where is God&rsquo;s way?",
-    "sides": [
-     {
-      "view": "In the sanctuary, where doubts are solved and fears dissipated",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "With the holy &mdash; that is, with Israel",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "In holiness: God is just and true in all his works",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "A wound or sickness, perhaps madness, or \"my affliction\" ordered by God",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Calvin"
       ]
      }
     ]
@@ -377,27 +321,23 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Makes despair itself a profanation, so that doubting continued help from a God gracious in the past counts as blasphemy"
-   },
-   {
-    "who": "Matthew Henry",
-    "view": "Notes that the same remedy failed the psalmist earlier in the psalm and worked on the second attempt, and draws from it a rule about persevering in means"
+    "voice": "Augustine of Hippo",
+    "note": "Takes Joseph for the Gentile peoples and Israel for the Hebrew nation, joined in Christ the corner stone."
    }
   ],
   "themes": [
-   "obscurity",
-   "despair",
-   "memory",
-   "the exodus",
-   "the sanctuary",
-   "deliverance"
+   "this is my infirmity",
+   "the years of the right hand of the Most High",
+   "I will remember the works of the Lord",
+   "thy way is in the sanctuary",
+   "thou hast redeemed thy people",
+   "sons of Jacob and Joseph"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -414,97 +354,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "16": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Augustine of Hippo",
+   "John Calvin",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "John Wesley"
   ],
   "range": "16-20",
   "pericope_label": "The waters saw thee, O God, the waters saw thee; they were afraid",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the waters as peoples, the clouds as preachers and the arrows as the word that pierces the heart."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill on the waters obeying God, the storm at the Exodus, and Moses and Aaron as earthen vessels."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Spurgeon on creation waiting on God and the psalm that ends in song."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley on the hidden footsteps and the shepherd leading his flock."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Poole on the Red Sea storm, the wheel and the abrupt ending."
    }
   ],
   "debates": [
    {
-    "q": "What is the vault of the eighteenth verse?",
+    "question": "Which waters saw God?",
     "sides": [
      {
-      "view": "The vault of heaven, from a root meaning to roll; the modern preference for whirlwind is strange",
-      "who": [
-       "Charles Ellicott"
+      "position": "The Red Sea, with the Jordan",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Gill"
       ]
      },
      {
-      "view": "The orb, that is the air, so called because spherical",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The whirlwind, the storm driven on like a chariot",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "The peoples, and the deeps human conscience",
+      "holders": [
+       "Augustine of Hippo"
       ]
      }
     ]
    },
    {
-    "q": "Why are the footsteps not known?",
+    "question": "Is the abrupt ending a flaw?",
     "sides": [
      {
-      "view": "Because God is without parts or limits and no object of sense",
-      "who": [
-       "Adam Clarke"
+      "position": "No: it ends in the faith left by Moses and Aaron, or in the retrospect that Habakkuk 3 continues",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Because the water returned and covered them",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Because the obscuring was itself part of the lesson",
-      "who": [
-       "Charles Ellicott"
+      "position": "It may be unfinished",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -512,26 +442,22 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Admits the storm at the Red Sea is absent from the narrative of Moses, and corroborates it from Josephus rather than from Scripture"
-   },
-   {
-    "who": "Charles Ellicott",
-    "view": "Defends the abrupt ending of the psalm as the best close available, against those who take it for unfinished"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the waters as peoples, the clouds as preachers and the arrows as the word of God."
    }
   ],
   "themes": [
-   "the Red Sea",
-   "the storm",
-   "personification",
-   "the vault of heaven",
-   "mystery",
-   "the shepherd"
+   "the waters saw thee",
+   "arrows went abroad",
+   "voice of thy thunder in the heaven",
+   "thy way is in the sea",
+   "footsteps not known",
+   "led thy people like a flock by Moses and Aaron"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -549,8 +475,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }
