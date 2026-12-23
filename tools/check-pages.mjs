@@ -112,6 +112,17 @@ const CHECKS = [
       for (let n = 0; n < 60 && kinds().every(bp); n++) await new Promise(r => setTimeout(r, 100));
       if (kinds().every(bp)) bad.push('"Whole site" still shows Biblepedia only: ' + kinds().join(', '));
       return bad; })()` },
+  { name: 'Search window in Biblepedia reads only Biblepedia\'s part of the index', url: '/biblepedia/paul/', ready: `!!document.querySelector('.bp-article__title') && !!window.BibleUI`,
+    open: `performance.clearResourceTimings(); document.querySelector('.sb-search__input').focus()`,
+    test: `(async () => { const bad = [];
+      ${QS_TYPE}
+      if (!await type('covenant')) return ['no results for "covenant"'];
+      for (let n = 0; n < 40 && !document.querySelector('.qs__row .qs__desc:not(:empty)'); n++) await new Promise(r => setTimeout(r, 100));
+      const got = performance.getEntriesByType('resource').map(e => e.name).filter(u => /search-index\\/site\\//.test(u)).map(u => u.split('/site/')[1].replace(/[?].*$/, ''));
+      if (!got.includes('head.json') || !got.includes('d/b.json')) bad.push('the window did not read head.json and d/b.json: ' + got.join(' '));
+      const other = got.filter(f => /^d\\//.test(f) && !/^d\\/[ab][.]json$/.test(f)); if (other.length) bad.push('a Biblepedia search read other kinds: ' + other.join(' '));
+      if (got.some(f => /^(docs|desc\\/)/.test(f))) bad.push('the old whole-site files were read: ' + got.join(' '));
+      return bad; })()` },
   { name: 'Search window on a phone', phone: true, url: '/today/', ready: `!!window.BibleUI && !!document.querySelector('.mobile-topbar__search')`,
     open: `document.querySelector('.mobile-topbar__search').click()`,
     test: `(async () => { const bad = [], box = document.querySelector('.qs__box');

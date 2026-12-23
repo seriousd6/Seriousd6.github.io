@@ -108,8 +108,18 @@ Library each have their own, which search only themselves, in their own way.
    results for all 107 questions (two topics share the slug "sin": the written one is marked); all 5,206 article
    names resolve as before.
 
-   **Still heavy:** the site's page list (242 KB; could be split by kind, so a scoped search reads less), Torrey's
-   topics (126 KB), and the page lines in blocks of 1,000 (44 KB each).
+   **The site's page list by kind** (live 2026-12-23): `site/docs.json` (226 KB, read whole by every site search, even
+   one kept to Biblepedia) became `head.json` (5 KB: kinds, works, each kind's range of ids, the cut word pieces) and
+   `d/<kind>.json` (documents sorted by kind, so a kind is one range: Biblepedia 34 KB, the Library's sections 137 KB).
+   A search reads head.json, then its kinds' files beside its word pieces (they were three round trips in a row); the
+   page lines come 100 a file (`ds/`, about 6 KB) instead of 1,000 (40-60 KB: a window of results read about 300 KB of
+   them). The search window starts reading on opening (`warm()`). Search window, cold, processor slowed 4x, typing at
+   once: whole site 4G 0.42 → 0.31 s, 3G 2.1 → 1.4 s; in Biblepedia 4G 1.4 → 0.25 s, 3G 2.4 → 0.94 s; with a second's
+   pause to type, 3G 0.4-0.6 s. Fetched 422-533 KB → 47-281 KB. A page check holds it: a search in Biblepedia reads
+   only head.json and d/a, d/b.
+
+   **Still heavy:** Torrey's topics (126 KB) and the Library's section titles (137 KB, read by every whole-site
+   search).
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.
@@ -120,7 +130,9 @@ Library each have their own, which search only themselves, in their own way.
    result groups can be narrowed to one kind.
 6. **Held by checks**: the 100 questions keep their floor; new questions for the parts not searched before (an
    answer's text, an article's text, a Library passage, an event, a place, a tool) join the file; and the page checks
-   time a search and count what it fetches, so it cannot quietly slow down again.
+   time a search and count what it fetches, so it cannot quietly slow down again. *Begun 2026-12-23:* a check counts
+   what a Biblepedia search window reads; the timing itself is measured by hand (a throttled timing in the page
+   checks would fail at random).
 
 Each step is pushed when it passes its checks; B - Mgr refreshes the box after each.
 

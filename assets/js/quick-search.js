@@ -160,6 +160,7 @@ export function openQuickSearch(q) {
   if (!el.hidden) { input.focus(); return; }
   back = document.activeElement;
   here = scopeOf(location.pathname); wide = false;
+  site.warm(here ? SCOPES[here].kinds : null);   // the index arrives while the reader types
   paintScope();
   el.hidden = false;
   document.documentElement.classList.add('qs-open');

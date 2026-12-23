@@ -5,13 +5,16 @@
  * The Bible's verses, the commentary and the Greek and Hebrew words keep their own index (build-search-index.mjs).
  *
  * Output: dist/assets/search-index/site/
- *   docs.json        { kinds: {code: [label, plural]}, works: [title…], d: [[kind, title, address, work?], …] }
- *                    The address is short for some kinds (see ADDR in assets/js/site-search.js, which rebuilds it).
- *   desc/<n>.json    the descriptions of documents n*1000 … n*1000+999: { d: [text…] }
- *   split.json       { split: [every prefix whose piece was cut again] }
+ *   head.json        { kinds: {code: [label, plural]}, works: [title…], ranges: {code: [first id, count]},
+ *                      split: [every prefix whose word piece was cut again] }: small, read first by every search
+ *   d/<code>.json    one kind's documents, ids first … first+count-1: { d: [[title, address, work?], …] }.
+ *                    The documents are sorted by kind, so a search kept to some kinds reads only theirs
+ *                    (Biblepedia's a + b: about 45 KB compressed of the whole site's 220).
+ *   ds/<n>.json      the descriptions of documents n*100 … n*100+99: { d: [text…] }; a window of results reads
+ *                    a few of these small files, not the 40-60 KB blocks of 1,000 they were.
  *   Every file has _v, the build's stamp.
  *   w/<pp>.json      word → [how many documents have it, id, weight, Δid, weight, …] for the words beginning pp;
- *                    a large piece is cut again by the next letter (w/<ppp>.json, w/<pppp>.json …), as split.json lists.
+ *                    a large piece is cut again by the next letter (w/<ppp>.json, w/<pppp>.json …), as head.json's split lists.
  * Words are stemmed with stemWord (search-index.js), so a query's forms meet the text's. A word keeps only its
  * best TOP documents: enough to find any document by its own words, and no piece grows large.
  *
@@ -142,6 +145,9 @@ for (const lang of ['greek', 'hebrew', 'aramaic']) {
 }
 
 /* ── The word index ── */
+// Ids by kind, in KINDS order (a stable sort keeps each kind's own order), so each kind is one range of ids.
+const KIND_ORDER = Object.keys(KINDS);
+docs.sort((a, b) => KIND_ORDER.indexOf(a.k) - KIND_ORDER.indexOf(b.k));
 const terms = new Map();   // stem → Map(doc id → weight)
 let totalLen = 0;
 const lens = docs.map((d) => { const n = wordsOf(d.body).length; totalLen += n; return n; });
@@ -170,10 +176,10 @@ for (const [s, m] of terms) {
 }
 
 fs.rmSync(OUT, { recursive: true, force: true });
-fs.mkdirSync(path.join(OUT, 'w'), { recursive: true }); fs.mkdirSync(path.join(OUT, 'desc'), { recursive: true });
+for (const dir of ['w', 'd', 'ds']) fs.mkdirSync(path.join(OUT, dir), { recursive: true });
 const split = [];
 let bytes = 0, files = 0;
-// A piece over SPLIT_AT is cut again by the next letter, as often as needed; split.json lists every prefix that was cut.
+// A piece over SPLIT_AT is cut again by the next letter, as often as needed; head.json's split lists every prefix that was cut.
 function put(prefix, obj) {
   const json = JSON.stringify(Object.assign({ _v: V }, obj));
   if (json.length <= SPLIT_AT || prefix.length >= 6) { fs.writeFileSync(path.join(OUT, 'w', prefix + '.json'), json); bytes += json.length; files++; return; }
@@ -183,9 +189,14 @@ function put(prefix, obj) {
   for (const k in parts) put(k, parts[k]);
 }
 for (const [key, obj] of shards) put(key, obj);
-fs.writeFileSync(path.join(OUT, 'split.json'), JSON.stringify({ _v: V, split: split.sort() }));
-const docsJson = JSON.stringify({ _v: V, kinds: KINDS, works, d: docs.map((d) => d.work == null ? [d.k, d.t, d.u] : [d.k, d.t, d.u, d.work]) });
-fs.writeFileSync(path.join(OUT, 'docs.json'), docsJson);
-for (let i = 0; i * 1000 < docs.length; i++) fs.writeFileSync(path.join(OUT, 'desc', i + '.json'), JSON.stringify({ _v: V, d: docs.slice(i * 1000, i * 1000 + 1000).map((d) => d.d) }));
-const byKind = {}; docs.forEach((d) => { byKind[d.k] = (byKind[d.k] || 0) + 1; });
-console.log(`[site-index] ${docs.length} documents (${Object.entries(byKind).map(([k, n]) => KINDS[k][1] + ' ' + n).join(', ')}); ${terms.size} words in ${files} pieces, ${Math.round(bytes / 1024)} KB; docs.json ${Math.round(docsJson.length / 1024)} KB`);
+const ranges = {}, byKind = {};
+docs.forEach((d, id) => { if (!ranges[d.k]) ranges[d.k] = [id, 0]; ranges[d.k][1]++; byKind[d.k] = (byKind[d.k] || 0) + 1; });
+fs.writeFileSync(path.join(OUT, 'head.json'), JSON.stringify({ _v: V, kinds: KINDS, works, ranges, split: split.sort() }));
+let docBytes = 0;
+for (const k in ranges) {
+  const [first, n] = ranges[k];
+  const json = JSON.stringify({ _v: V, d: docs.slice(first, first + n).map((d) => d.work == null ? [d.t, d.u] : [d.t, d.u, d.work]) });
+  fs.writeFileSync(path.join(OUT, 'd', k + '.json'), json); docBytes += json.length;
+}
+for (let i = 0; i * 100 < docs.length; i++) fs.writeFileSync(path.join(OUT, 'ds', i + '.json'), JSON.stringify({ _v: V, d: docs.slice(i * 100, i * 100 + 100).map((d) => d.d) }));
+console.log(`[site-index] ${docs.length} documents (${Object.entries(byKind).map(([k, n]) => KINDS[k][1] + ' ' + n).join(', ')}); ${terms.size} words in ${files} pieces, ${Math.round(bytes / 1024)} KB; documents ${Math.round(docBytes / 1024)} KB in ${Object.keys(ranges).length} files by kind`);

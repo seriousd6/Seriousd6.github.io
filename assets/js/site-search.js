@@ -3,7 +3,8 @@
  *
  * Nothing here touches the page, so it also runs under Node (tools/ use it). The caller passes `getJson(path)`, where
  * path is relative to the site's assets folder. The files are written by tools/build-site-index.mjs:
- *   search-index/site/docs.json, split.json, desc/<n>.json, w/<pp>.json (longer prefixes for the pieces split.json names).
+ *   search-index/site/head.json (kinds, works, each kind's ids, the cut word pieces), d/<kind>.json (one kind's
+ *   documents), ds/<n>.json (descriptions, 100 a file), w/<pp>.json (longer prefixes for the pieces head.json names).
  *
  * search(query, { kinds }) → [{ id, k, kind, title, url, work, score }], best first.
  *   kinds: a list of kind codes to keep ('b' Biblepedia …), or null for the whole site.
@@ -11,6 +12,7 @@
  *   most, and a title that holds the query, or begins with it, comes before the rest. The last word may be part
  *   typed ("augus" finds Augustine), so results can show while the reader types.
  * describe(ids) → { id: description } for the documents shown.
+ * warm(kinds) starts reading what a search of those kinds (null: all) will need; the search window calls it on opening.
  */
 'use strict';
 
@@ -34,11 +36,11 @@ export function scopeOf(pathname) {
 }
 
 export function createSiteSearch(getJson) {
-  var cache = Object.create(null), docs = null, split = null, total = 0, stamp = 0, newer = 0;
+  var cache = Object.create(null), head = null, headP = null, split = null, total = 0, stamp = 0, newer = 0, forceV = 0, kd = Object.create(null);
   function fetchV(p, v) { return Promise.resolve(getJson('search-index/site/' + p + (v ? '?v=' + v : ''))).catch(function () { return null; }); }
-  // Every file carries its build's stamp (_v). One that differs from the document list's was cached from another build
-  // (the service worker answers from its cache first): it is fetched again under the stamp, which the cache has not
-  // seen. A file newer than the list means the list itself is old; search() then reads the list again.
+  // Every file carries its build's stamp (_v). One that differs from head.json's was cached from another build (the
+  // service worker answers from its cache first): it is fetched again under the stamp, which the cache has not seen. A
+  // file newer than head.json means head.json itself is old; search() then starts again from a fresh head.json.
   function get(p) {
     if (!cache[p]) cache[p] = fetchV(p).then(function (d) {
       if (!d || !stamp || d._v === stamp) return d;
@@ -49,17 +51,33 @@ export function createSiteSearch(getJson) {
     }).then(function (d) { if (!d) delete cache[p]; return d; });
     return cache[p];
   }
-  function take(d) {
-    docs = d; stamp = d._v || 0; total = d.d.length;
-    docs.low = d.d.map(function (x) { return fold(x[1]); });
-  }
+  // head.json: the kinds, the works, each kind's range of ids and the word pieces that were cut again. Small, and read
+  // first; the documents of each kind (d/<code>.json) and the word pieces are then read side by side.
   function base() {
-    if (docs) return Promise.resolve(docs);
-    return get('docs.json').then(function (d) {
-      if (!d) return null;
-      if (!docs) take(d);
-      return get('split.json').then(function (sp) { split = new Set((sp && sp.split) || []); return docs; });
+    if (head) return Promise.resolve(head);
+    if (!headP) headP = fetchV('head.json', forceV).then(function (h) {
+      headP = null;
+      if (!h || !h.ranges) return null;
+      head = h; stamp = h._v || 0; split = new Set(h.split || []); total = 0;
+      for (var k in h.ranges) total += h.ranges[k][1];
+      return head;
     });
+    return headP;
+  }
+  // The documents of the kinds asked for (all, for the whole site), each with its titles folded for matching.
+  function kinds(list) {
+    return Promise.all(list.map(function (k) {
+      if (kd[k]) return kd[k];
+      return get('d/' + k + '.json').then(function (f) {
+        if (!f || !f.d) return null;
+        if (!kd[k]) kd[k] = { k: k, first: head.ranges[k][0], d: f.d, low: f.d.map(function (x) { return fold(x[0]); }) };
+        return kd[k];
+      });
+    }));
+  }
+  function kindOf(id) {
+    for (var k in head.ranges) { var r = head.ranges[k]; if (id >= r[0] && id < r[0] + r[1]) return k; }
+    return null;
   }
   function piece(stem) {
     var n = 2; while (split.has(stem.slice(0, n).padEnd(n, '_')) && n < 6) n++;
@@ -81,6 +99,11 @@ export function createSiteSearch(getJson) {
       return { df: df, map: map };
     });
   }
+  // Starts reading what a search will need (head.json and the kinds' documents), e.g. when the search window opens,
+  // so the files arrive while the reader types.
+  function warm(list) {
+    return base().then(function (h) { return h && kinds(list ? list.filter(function (k) { return h.ranges[k]; }) : Object.keys(h.ranges)); });
+  }
 
   function search(query, opt) {
     opt = opt || {};
@@ -90,13 +113,15 @@ export function createSiteSearch(getJson) {
     if (!content.length) content = words.filter(function (w, i) { return words.indexOf(w) === i; });
     if (!content.length) return Promise.resolve([]);
     var keep = opt.kinds ? new Set(opt.kinds) : null;
-    return base().then(function (d) {
-      if (!d) return null;
-      var last = content[content.length - 1];
-      return Promise.all(content.map(function (w) {
+    return base().then(function (h) {
+      if (!h) return null;
+      var last = content[content.length - 1], ks = Object.keys(h.ranges).filter(function (k) { return !keep || keep.has(k); });
+      return Promise.all([kinds(ks), Promise.all(content.map(function (w) {
         var part = partial && w === last && words[words.length - 1] === w;
         return postings(stemWord(w), part).then(function (p) { return p || (part ? null : postings(w, false)); });
-      })).then(function (ps) {
+      }))]).then(function (got) {
+        var have = got[0].filter(Boolean), ps = got[1], byK = Object.create(null);
+        have.forEach(function (x) { byK[x.k] = x; });
         var score = Object.create(null), hits = Object.create(null), n = content.length;
         ps.forEach(function (p) {
           if (!p) return;
@@ -115,47 +140,49 @@ export function createSiteSearch(getJson) {
           if (t.indexOf(q) !== -1 || wordRes.every(function (re) { return re.test(t); })) return 1.5;
           return 1;
         }
-        function row(i, s, all) {
-          var doc = d.d[i];
-          return { id: +i, k: doc[0], kind: d.kinds[doc[0]][0], title: doc[1], url: doc[2], work: doc[3] != null ? d.works[doc[3]] : '', score: s, all: all };
+        function row(x, j, s, all) {
+          var doc = x.d[j];
+          return { id: x.first + j, k: x.k, kind: h.kinds[x.k][0], title: doc[0], url: doc[1], work: doc[2] != null ? h.works[doc[2]] : '', score: s, all: all };
         }
         var out = [];
         for (var id in score) {
-          var doc = d.d[id]; if (!doc || (keep && !keep.has(doc[0]))) continue;
-          var tw = titleWeight(d.low[id]), s = score[id] * (0.35 + 0.65 * Math.pow(hits[id] / n, 2)) * tw;
-          out.push(row(id, tw > 1 ? 2 * tw + s : s, hits[id] === n || tw > 1));   // a title match first, then by its words
+          var x = byK[kindOf(+id)]; if (!x) continue;   // a kind not kept, or not read
+          var j = id - x.first, tw = titleWeight(x.low[j]), s = score[id] * (0.35 + 0.65 * Math.pow(hits[id] / n, 2)) * tw;
+          out.push(row(x, j, tw > 1 ? 2 * tw + s : s, hits[id] === n || tw > 1));   // a title match first, then by its words
         }
         // Titles that hold what is typed but whose words the index cut differently, found by their letters.
         if (qAll.length >= 2) {
-          for (var i = 0; i < d.low.length; i++) {
-            if (score[i] != null || (keep && !keep.has(d.d[i][0]))) continue;
-            var w2 = titleWeight(d.low[i]);
-            if (w2 > 1) out.push(row(i, 2 * w2, true));
-          }
+          have.forEach(function (x) {
+            for (var j = 0; j < x.low.length; j++) {
+              if (score[x.first + j] != null) continue;
+              var w2 = titleWeight(x.low[j]);
+              if (w2 > 1) out.push(row(x, j, 2 * w2, true));
+            }
+          });
         }
         out.sort(function (a, b) { return (b.all - a.all) || b.score - a.score || a.title.length - b.title.length; });
         if (newer > stamp && !opt.again) {
-          // The document list was older than the words: read the current list and search again, once.
-          return fetchV('docs.json', newer).then(function (d) {
-            if (!d || d._v !== newer) return out;
-            cache = Object.create(null); take(d); cache['docs.json'] = Promise.resolve(d); split = null; newer = 0;
-            return get('split.json').then(function (sp) { split = new Set((sp && sp.split) || []); return search(query, Object.assign({}, opt, { again: true })); });
-          });
+          // head.json was older than the files it led to: start again from the current one, once.
+          forceV = newer; newer = 0; cache = Object.create(null); head = null; kd = Object.create(null);
+          return search(query, Object.assign({}, opt, { again: true }));
         }
         return out;
       });
     });
   }
 
+  // Descriptions come in blocks of 100 (ds/<n>.json), so a window of results reads a few small files.
   function describe(ids) {
     var need = {};
-    ids.forEach(function (id) { need[Math.floor(id / 1000)] = 1; });
-    return Promise.all(Object.keys(need).map(function (n) { return get('desc/' + n + '.json').then(function (l) { need[n] = l; }); })).then(function () {
+    ids.forEach(function (id) { need[Math.floor(id / 100)] = 1; });
+    return base().then(function () {
+      return Promise.all(Object.keys(need).map(function (n) { return get('ds/' + n + '.json').then(function (l) { need[n] = l; }); }));
+    }).then(function () {
       var out = {};
-      ids.forEach(function (id) { var l = need[Math.floor(id / 1000)]; out[id] = (l && l.d && l.d[id % 1000]) || ''; });
+      ids.forEach(function (id) { var l = need[Math.floor(id / 100)]; out[id] = (l && l.d && l.d[id % 100]) || ''; });
       return out;
     });
   }
 
-  return { search: search, describe: describe, kinds: function () { return base().then(function (d) { return d && d.kinds; }); } };
+  return { search: search, describe: describe, warm: warm, kinds: function () { return base().then(function (d) { return d && d.kinds; }); } };
 }
