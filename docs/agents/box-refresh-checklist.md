@@ -4,8 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: a033b0722 (2026-12-22 21:15; B - Mgr updates this line after each refresh). Everything sent so far is on
-  it: Step 8 through Jude, all of Genesis and Psalms 1-108 (B - Reader), all 66 book zooms and book-shapes (B - Visuals), site-wide and faster search (N - Bible Study).
+- Box at: a753c33f0 (2026-12-22 22:10; B - Mgr updates this line after each refresh). Everything sent so far is on
+  it: Step 8 through Jude, all of Genesis and Psalms 1-118 (B - Reader), all 66 book zooms, book-shapes and 69 teaching pictures (B - Visuals), Step 14 piece 1 (N - Bible Study), site-wide and faster search (N - Bible Study).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -30,7 +30,11 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## Watch
 
-- Step 14 (Answers become Biblepedia Questions, N - Bible Study): when piece 1 is on the box, run their checks and tell the apologist.
+- Step 14 piece 1 (Answers become Biblepedia Questions, 4d7d228a1) on the box 2026-12-22, all of N - Bible Study's checks passed.
+  **For the apologist (not running when it landed; tell them on return):** answers now live at /biblepedia/q/<slug>/, hubs at
+  /biblepedia/q/reasons-for-faith/ and /teachings/, old /answers/<slug>/ forward. written.json, docs/plans/answers/*.txt and
+  scripts/add-answers.py are untouched; pages come from src/pages/biblepedia/q/[slug]/index.astro, addresses from src/lib/questions.mjs;
+  /answers/<slug>/ links in text are rewritten at build. Update docs/agents/apologetics.md to the new addresses.
 - [x] Dependabot: 6 domutils alerts (#66-71, 2 high, 4 moderate) dismissed 2026-12-22 on David's word as "code not used".
   domutils 3.2.2 comes only via astro > svgo > css-select; Astro loads svgo only if `svgoOptimizer` is set in astro.config.mjs,
   which the site doesn't do. Build-time only. If SVG optimizing is ever turned on, re-check (fix is domutils 4.1+, needs css-select 7).
