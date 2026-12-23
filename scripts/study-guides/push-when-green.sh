@@ -11,7 +11,8 @@
 #   Run it in the background; it prints one line per step and ends with "PUSHED <commit>" or a FAILED line.
 #   LOGDIR (default: $TMPDIR or /tmp) gets build.log and check-pages.log.
 # RESUME: if it stops on a failure, fix, commit, and run it again; it starts from the rebase.
-# CONFLICTS: data/offline-manifest.json conflicts on most rebases; it is generated, so this takes master's copy
+# CONFLICTS: data/offline-manifest.json conflicts on most rebases, once per commit that touched it; it is
+#   generated, so each round takes master's copy
 #   and regenerates it. Any other conflict stops the script with the rebase in progress: resolve it by hand.
 cd "$(git rev-parse --show-toplevel)" || exit 1
 export PYTHONUTF8=1
@@ -20,11 +21,17 @@ mkdir -p "$LOG"
 
 rebase() {
   git fetch -q origin
-  if ! git rebase origin/master >/dev/null 2>&1; then
-    git checkout --theirs data/offline-manifest.json && python scripts/build-offline-manifest.py >/dev/null \
-      && git add data/offline-manifest.json && GIT_EDITOR=true git rebase --continue >/dev/null 2>&1 \
+  # each of our commits that touched the manifest can conflict on it, so resolve as many rounds as it takes
+  git rebase origin/master >/dev/null 2>&1
+  n=0
+  while [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; do
+    n=$((n + 1))
+    [ "$(git diff --name-only --diff-filter=U)" = "data/offline-manifest.json" ] && [ $n -le 30 ] \
       || { echo "REBASE FAILED"; git status --short | head; exit 1; }
-  fi
+    git checkout --theirs data/offline-manifest.json && python scripts/build-offline-manifest.py >/dev/null \
+      && git add data/offline-manifest.json || { echo "REBASE FAILED"; git status --short | head; exit 1; }
+    GIT_EDITOR=true git rebase --continue >/dev/null 2>&1
+  done
   python scripts/build-offline-manifest.py >/dev/null
   if git status --short | grep -q offline-manifest; then git add data/offline-manifest.json; git commit -q --amend --no-edit; fi
   git status --short | grep -q . && { echo "DIRTY after rebase"; git status --short; exit 1; }
