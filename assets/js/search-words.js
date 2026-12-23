@@ -156,5 +156,7 @@ export var ASKED_TOGETHER = [
   ['end', 'times|days|world', 'second-coming'],
   ['rapture', 'second-coming'],
   ['jesus|christ', 'god', 'is|was|claim|claimed|deity|divine|really', 'deity-of-christ'],
-  ['deity|divinity', 'christ|jesus', 'deity-of-christ']
+  ['deity|divinity', 'christ|jesus', 'deity-of-christ'],
+  // "why did jesus die", "jesus died for our sins", "what was the purpose of christ's death": the atonement, not death.
+  ['jesus|christ|christs|jesus\'', 'die|died|dies|death|crucified|crucifixion', 'why|for|purpose|reason|meaning|mean', 'atonement']
 ];
