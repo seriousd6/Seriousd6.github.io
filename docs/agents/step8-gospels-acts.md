@@ -392,7 +392,7 @@ seat" are readings among the voices rather than church positions: give the readi
   later readers a life of virginity; never present human sacrifice as approved. The medium of Endor (1 Samuel 28): the
   real Samuel (Sirach 46:20; Justin; Origen) or a demon in his form (Tertullian; Luther; Calvin). Ezekiel 28 and the
   king of Tyre: many Fathers read Satan's fall, others the king alone. Ezekiel 44:2, the shut gate: Ambrose, Jerome
-  and Augustine read it of Mary's lasting virginity, Protestants of the Lord's glory; point to Galatians 1:19 if the
+  and Augustine read it of Mary's lasting virginity, Protestants of the Lord's glory; point to Galatians 1:18 if the
   voices argue it. The hardening of Pharaoh's heart: point to Genesis 45:5. Ezekiel 18 and inherited guilt: point to
   Romans 5:12. Esther's Greek additions: point to Hebrews 11:35. Job 19:25: firm, the resurrection of the body;
   Jewish interpreters read vindication in this life.
