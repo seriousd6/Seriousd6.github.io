@@ -4,8 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: 7d5e37192 (2026-12-22 19:45; B - Mgr updates this line after each refresh). Everything sent so far is on
-  it: Step 8 through Jude, all of Genesis and Psalms 1-44 (B - Reader), all 66 book zooms and book-shapes (B - Visuals), site-wide and faster search (N - Bible Study).
+- Box at: 7d0f9ba98 (2026-12-22 20:25; B - Mgr updates this line after each refresh). Everything sent so far is on
+  it: Step 8 through Jude, all of Genesis and Psalms 1-70 (B - Reader), all 66 book zooms and book-shapes (B - Visuals), site-wide and faster search (N - Bible Study).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
