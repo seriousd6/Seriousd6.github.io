@@ -1,101 +1,63 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
    "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.H. Spurgeon",
+   "Augustine of Hippo"
   ],
   "range": "1-2",
   "pericope_label": "Deliver me from mine enemies, O my God",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Ellicott read the psalm in David&rsquo;s night, with the title; Ellicott glosses defend me as set me on high."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Henry, Spurgeon and Poole read David&rsquo;s fear, communion with God and the use of affliction in song."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Calvin and Gill keep to the title and read the loud, heaped-up petitions as fervent prayer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Clarke thinks the title does not fit and dates the psalm to Nehemiah."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the psalm in the person of Christ and his Body."
    }
   ],
   "debates": [
    {
-    "q": "Does the psalm belong to the occasion its title names?",
+    "question": "When was the psalm composed?",
     "sides": [
      {
-      "view": "Yes &mdash; the night Saul&rsquo;s guards beset David&rsquo;s house",
-      "who": [
-       "John Calvin",
-       "Matthew Henry"
+      "position": "When Saul sent men to watch David&rsquo;s house (the title)",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Henry",
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "view": "Broadly yes, but the heading gives the general historical groundwork, not the very night",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "No; almost nothing in it fits Saul, and the enemies are Nehemiah&rsquo;s",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the heading signify?",
-    "sides": [
-     {
-      "view": "A mystery inscribed over the door of the psalm, pointing to the title on the cross",
-      "who": [
-       "Augustine of Hippo"
-      ]
-     },
-     {
-      "view": "Probably only the tune, borrowed from an earlier psalm",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A melody, and a date placing this first among the psalms of Saul&rsquo;s persecution",
-      "who": [
-       "Keil and Delitzsch"
+      "position": "In the time of Nehemiah against Sanballat and his allies",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -103,22 +65,20 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Reads corrupt not the inscription of the title as forbidding the corruption of Pilate&rsquo;s trilingual placard over the cross"
+    "voice": "Adam Clarke",
+    "note": "Says the title does not suit the psalm and places it in Nehemiah&rsquo;s day."
    }
   ],
   "themes": [
-   "persecution",
-   "prayer",
-   "psalm titles",
-   "providence",
-   "typology",
-   "deliverance"
+   "David besieged in his house",
+   "set me on high",
+   "affliction tunes the harp",
+   "Christ’s voice in the psalm"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -136,91 +96,68 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
    "C.H. Spurgeon",
+   "Matthew Poole",
+   "Augustine of Hippo",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "John Calvin"
   ],
   "range": "3-5",
   "pericope_label": "They lie in wait for my soul: awake to visit all the heathen",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, and Keil and Delitzsch read the ambush, the innocence and the call to awake in David&rsquo;s siege."
+   },
+   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the haste of the hunters and David&rsquo;s claim of freedom from provocation."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin finds faith and weakness together in the call to awake; Gill reads Christ and the precious soul."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley repeats Poole on the running to and fro."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the strong men as those relying on their own righteousness against Christ."
    }
   ],
   "debates": [
    {
-    "q": "Who are the heathen and the wicked transgressors?",
+    "question": "What does the claim of innocence mean?",
     "sides": [
      {
-      "view": "Two contrasted groups &mdash; foreign enemies and treacherous Israelites within",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley",
-       "C.H. Spurgeon"
+      "position": "Free of provocation toward Saul, not free of all sin",
+      "holders": [
+       "Poole",
+       "Barnes"
       ]
      },
      {
-      "view": "Foreign oppressors of a handful of returned captives",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "How can a man pray that God show no mercy?",
-    "sides": [
-     {
-      "view": "By dividing the request: mercy to them as men, none to them as transgressors",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Because God&rsquo;s own word forbids mercy to the incorrigible",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Because a prophet prayed the same prayer in the same circumstances",
-      "who": [
-       "Adam Clarke"
+      "position": "Spoken in Christ&rsquo;s voice, who had no sin",
+      "holders": [
+       "Augustine",
+       "Gill"
       ]
      }
     ]
@@ -228,22 +165,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Points out that the verb rendered help me never means to help but always to meet in hostility, and prefers an emendation to the received reading"
+    "voice": "Charles Ellicott",
+    "note": "Says the enemies include domestic foes who feigned loyalty while plotting with foreigners."
    }
   ],
   "themes": [
-   "persecution",
-   "innocence",
-   "imprecation",
-   "prayer",
-   "divine titles",
-   "treachery"
+   "the ambush",
+   "without fault",
+   "run and prepare",
+   "awake",
+   "God of hosts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -261,104 +197,72 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.46
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
+   "John Calvin",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Poole",
    "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "range": "6-10",
   "pericope_label": "They return at evening and make a noise like a dog; but thou shalt laugh at them",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Calvin and Gill read the dogs as tireless and the laughter of God as easy dissolving of their schemes."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon, Poole and Henry draw the lesson that difficulty is a reason to wait on God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch explain the dogs, the speech and the textual question of verse 9."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke and Wesley read the abuse and the reading my strength."
    }
   ],
   "debates": [
    {
-    "q": "Is the reading his strength or my strength?",
+    "question": "Whose strength does verse 9 mean?",
     "sides": [
      {
-      "view": "My strength; the received text yields no sense and the versions correct it",
-      "who": [
-       "Adam Clarke",
-       "Charles Ellicott"
+      "position": "The enemy&rsquo;s strength: because of it I wait on God",
+      "holders": [
+       "Barnes",
+       "Gill"
       ]
      },
      {
-      "view": "His strength, meaning the persecutor&rsquo;s, which is itself the reason for turning to God",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "My strength, as in verse 17",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "Either will serve &mdash; fear of the enemy drove him to God, hope in God drew him",
-      "who": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does they return at evening describe?",
-    "sides": [
-     {
-      "view": "The watchers literally resuming their post through the night",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The hour when predators leave their dens to prowl the town",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Their howling disappointment on finding the bed empty",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "All three at once &mdash; statement, imprecation, and prophecy of the resurrection of the wicked",
-      "who": [
-       "John Gill"
+      "position": "God&rsquo;s strength",
+      "holders": [
+       "Henry (as one option)"
       ]
      }
     ]
@@ -366,25 +270,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Illustrates the psalm&rsquo;s dogs with a Victorian traveller&rsquo;s account of sixty thousand of them howling through a night in Constantinople"
+    "voice": "Charles Ellicott",
+    "note": "Would emend Behold to spears, so the enemies pour out spears and swords from their lips."
    }
   ],
   "themes": [
-   "persecution",
-   "imprecation",
-   "divine derision",
-   "slander",
-   "textual variants",
-   "trust"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the dogs at evening",
+   "slander as swords",
+   "God laughs",
+   "wait on God",
+   "mercy goes before"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -402,101 +302,65 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "11": {
   "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill"
   ],
   "range": "11-13",
   "pericope_label": "Slay them not, lest my people forget: scatter them by thy power",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads slay them not as patience, and Gill as intercession like Christ&rsquo;s on the cross."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole say the petition is made in faith and from zeal for God&rsquo;s honour, not private malice."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB and Ellicott read lingering punishment as a lesson for Israel and the final proof of God&rsquo;s rule."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke follows the Chaldee for slow punishment and puts the psalm in Nehemiah&rsquo;s day; Wesley repeats Poole."
    }
   ],
   "debates": [
    {
-    "q": "Why ask that the enemies not be slain?",
+    "question": "Why pray that the wicked not be slain at once?",
     "sides": [
      {
-      "view": "Not suddenly, so that a long chastisement may instruct Israel",
-      "who": [
-       "Adam Clarke"
+      "position": "So Israel will not forget; a lingering punishment teaches",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Clarke",
+       "JFB",
+       "Poole"
       ]
      },
      {
-      "view": "As intercession, giving space for repentance, or sparing a remnant",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Because their prolonged defeat keeps the righteous awake and God&rsquo;s justice in view",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "So that their wandering carries the tokens of divine justice everywhere",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "How should the sin of their mouth be construed?",
-    "sides": [
-     {
-      "view": "As one proposition &mdash; their words simply are the sin of their mouth",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "As instruments &mdash; by that sin let them be taken in their pride",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "As a sin-offering misappropriated, the temple stores eaten by an intruder",
-      "who": [
-       "Adam Clarke"
+      "position": "The petition is an intercession like Christ on the cross",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -504,25 +368,20 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Hunts for a parallel to a prayer for slow retribution and finds only the Spartans, who spared a hostile city as the whetstone of their young men"
+    "voice": "Charles Ellicott",
+    "note": "Finds no parallel to a wish for protracted retribution for the moral benefit of Israel."
    }
   ],
   "themes": [
-   "imprecation",
-   "retribution",
-   "memory",
-   "slander",
-   "wandering",
-   "divine sovereignty"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "slay them not",
+   "lest my people forget",
+   "sin of the lips",
+   "consume them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -540,88 +399,67 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "14": {
   "voices": [
+   "John Calvin",
+   "Albert Barnes",
    "C.H. Spurgeon",
-   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Charles Ellicott",
+   "Augustine of Hippo"
   ],
   "range": "14-17",
   "pericope_label": "Let them wander for meat; but I will sing of thy power",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill give the thanks to God&rsquo;s power and mere grace, and the wicked&rsquo;s strength held in God&rsquo;s hands."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the dogs&rsquo; disappointment and David&rsquo;s transport of praise."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB and Ellicott read the repeated dog verses as triumph and give the textual options for verse 15."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Clarke gives the glory to God, in Nehemiah&rsquo;s mouth."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the morning as the end of this world&rsquo;s night and God as the Almighty Physician."
    }
   ],
   "debates": [
    {
-    "q": "What has changed when the refrain returns?",
+    "question": "How is verse 15 to be read?",
     "sides": [
      {
-      "view": "The mood: what was reported as fact is now asked for as punishment",
-      "who": [
-       "John Gill"
+      "position": "If not satisfied, they will stay all night (margin)",
+      "holders": [
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "view": "The situation: the walls are secure, so the howling is now impotent",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The tone: the psalmist is laughing at a hunt that has already failed",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the closing clause of verse fifteen say?",
-    "sides": [
-     {
-      "view": "They will growl if unsatisfied, on a slight change of the vowel-points",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "They prowl on, unable to believe the prey is gone",
-      "who": [
-       "C.H. Spurgeon",
-       "John Gill"
+      "position": "If not satisfied, they will growl (Septuagint, Vulgate, Luther)",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -629,22 +467,21 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Offers to read the imprecation as prophecy instead, of the Jews returning in the evening of the world to mourn for the pierced Christ"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the morning as the day when the night of this world has passed and God the Physician heals."
    }
   ],
   "themes": [
-   "imprecation",
-   "deliverance",
-   "praise",
-   "morning",
-   "providence",
-   "defeat of enemies"
+   "the dogs return",
+   "wander for meat",
+   "I will sing in the morning",
+   "my strength",
+   "God my defence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -662,8 +499,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

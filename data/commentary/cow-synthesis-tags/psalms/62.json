@@ -1,100 +1,63 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "C.H. Spurgeon",
-   "Adam Clarke",
    "John Calvin",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Matthew Henry",
-   "John Gill"
+   "Augustine of Hippo",
+   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Adam Clarke"
   ],
   "range": "1-4",
   "pericope_label": "Truly my soul waiteth upon God: from him cometh my salvation... they bless with their mouth, but they curse inwardly",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Take the opening as a noun, not a verb: Ellicott gives 'unto God (is) silence my soul', insists 'defence' is properly a high tower set against the tottering wall of the next verse, and lays out the renderings of the verb that occurs only here. Delitzsch dates the psalm to Absalom's rebellion and pairs it with the thirty-ninth."
-   },
-   {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Read the silence as achieved rather than native. Calvin makes it 'patient silence' won against a curbed impatience, and doubts the psalm was given to Jeduthun at all; Gill distinguishes silence as to murmuring from silence as to prayer, and keeps both Saul's persecution and Absalom's in view."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke rejects the English rendering outright for 'Surely to God only is my soul dumb', reaches the assault-sense of the rare verb independently, and finds in it the riotous manner of the rebellion; Wesley hears the third verse as an appeal from a man to men of his own kind."
+    "prevalence": "single",
+    "summary": "Calvin reads the repeated nevertheless as faith meeting one temptation after another."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Spurgeon takes the first word for 'only' and makes the silence a work of grace — wax to the Lord, adamant to every other force; Henry glosses the waiting soul as one that 'says nothing against what he does, but quietly expects what he will do'."
+    "prevalence": "majority",
+    "summary": "Poole, Henry and Spurgeon read the silence as quiet waiting on God and the rock as a refuge David had known."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch read silence as submission and the enemies as the Absalom rebellion."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the rebellion and Absalom&rsquo;s flattery; I may be shaken but cannot be cast down."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine reads the title's name as a leaping over and the psalm as spoken from a height, where the danger is not the enemy below but pride."
+    "summary": "Augustine reads the voice as Idithun, one who leaps over, looking on from a height."
    }
   ],
   "debates": [
    {
-    "question": "How should the first clause be rendered?",
-    "positions": [
+    "question": "What does waiteth mean?",
+    "sides": [
      {
-      "held_by": [
-       "Adam Clarke",
-       "C.H. Spurgeon",
-       "Charles Ellicott",
-       "John Calvin",
-       "John Gill",
-       "Matthew Henry"
-      ],
-      "view": "As silence: 'only to God is my soul silence', or dumb, or patiently still — Clarke holding that 'the original will not warrant' the received 'waiteth upon God'."
+      "position": "Is silent in submission to God",
+      "holders": [
+       "JFB",
+       "Henry",
+       "Keil and Delitzsch"
+      ]
      },
      {
-      "held_by": [
-       "Augustine of Hippo"
-      ],
-      "view": "As subjection, with the ancient versions: 'Shall not my soul be subject to God?'"
-     }
-    ]
-   },
-   {
-    "question": "What does the name in the title signify?",
-    "positions": [
-     {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "The chief of the family band of singers, to whom the psalm was sent."
-     },
-     {
-      "held_by": [
-       "John Calvin"
-      ],
-      "view": "Not a dedication at all; the words may have opened 'some song commonly known at that time'."
-     },
-     {
-      "held_by": [
-       "Augustine of Hippo"
-      ],
-      "view": "A meaning rather than a man — a leaping over, which sets the psalmist on a height above those he has passed."
-     }
-    ]
-   },
-   {
-    "question": "What does the verb of the third verse mean?",
-    "positions": [
-     {
-      "held_by": [
-       "Charles Ellicott",
-       "Adam Clarke"
-      ],
-      "view": "To storm or assault, from the Arabic root — preferable to the Rabbinical 'imagine mischief' and to 'plot against' or 'labour in vain'."
+      "position": "Shall be in subjection to (Septuagint, Vulgate)",
+      "holders": [
+       "Ellicott (reporting)"
+      ]
      }
     ]
    }
@@ -102,19 +65,20 @@
   "outliers": [
    {
     "voice": "Augustine of Hippo",
-    "view": "The only voice to make the psalm's danger internal — the height gained by leaping over others being itself the occasion of pride."
+    "note": "Reads the psalm in the person of Idithun, one who has leapt over his enemies to a high place."
    }
   ],
   "themes": [
-   "Truly my soul waiteth upon God: from him cometh my salvation.",
-   "He only is my rock and my salvation; he is my defence; I shall not be greatly moved.",
-   "How long will ye imagine mischief against a man? ye shall be slain all of you: as a bowing wall shall ye be, and as a tottering fence.",
-   "They only consult to cast him down from his excellency: they delight in lies: they bless with their mouth, but they curse inwardly. Selah."
+   "truly my soul waits",
+   "silence before God",
+   "my rock",
+   "tottering wall",
+   "cast down from his height"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -133,95 +97,91 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.04
    }
   }
  },
  "5": {
   "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
+   "John Calvin",
+   "John Gill",
    "C.H. Spurgeon",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Matthew Henry",
-   "John Gill"
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "5-8",
   "pericope_label": "My soul, wait thou only upon God; for my expectation is from him... Trust in him at all times; ye people, pour out your heart before him",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Ellicott reads the seventh verse's preposition literally, 'upon God', and names prayer as the only thing that preserves the state of resignation; Delitzsch alone treats the section structurally, finding in the earthly form of the new kingship the germ of its own ruin."
+    "summary": "Calvin and Gill say the soul must be told again to be silent; Gill lists what not to trust, including works and own righteousness."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill supplies an occasion for the self-address — a fresh temptation, since 'frames are very changeable things' — and defines the commanded trust by everything it excludes, riches, wisdom, strength, birth, the law and one's own righteousness alike."
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Spurgeon, Poole and Henry read the invitation to pour out the heart and trust at all times."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch read the repeated words as growing confidence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke turns waiting into surrender, 'resign thyself into his hands', and reads the eighth verse politically, as a loyalist's rallying cry with the usurper's fall attached."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Spurgeon guards against relapse and against divided reliance — faith with a single eye sees herself secure, but two confidences blind her; Henry opens the exhortation to all people and distinguishes habitual trust from actual, and the drink-offering sense of pouring out from the praying sense."
+    "summary": "Clarke reads the invitation to David&rsquo;s loyal people in the time of the rebellion."
    }
   ],
   "debates": [
    {
-    "question": "Who are the 'people' told to trust?",
-    "positions": [
+    "question": "Who are the people of verse 8?",
+    "sides": [
      {
-      "held_by": [
-       "Matthew Henry"
-      ],
-      "view": "All people. 'All shall be welcome to trust in God' — though the Chaldee restricts the address to the house of Israel."
+      "position": "All people",
+      "holders": [
+       "Henry",
+       "Barnes"
+      ]
      },
      {
-      "held_by": [
-       "John Gill"
-      ],
-      "view": "The covenant people: those 'that are Israelites indeed'."
+      "position": "The house of Israel, God&rsquo;s covenant people",
+      "holders": [
+       "Gill",
+       "Henry (especially)"
+      ]
      },
      {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "The king's loyal subjects, addressed as a political party: 'all ye who are faithful to your king'."
-     }
-    ]
-   },
-   {
-    "question": "What is it to pour out the heart?",
-    "positions": [
-     {
-      "held_by": [
-       "Matthew Henry"
-      ],
-      "view": "The phrase alludes to the drink-offerings and covers penitent confession, but is meant here of prayer — laying grievances before God and then referring oneself to his disposal."
+      "position": "The people loyal to David against the usurper",
+      "holders": [
+       "Clarke"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Keil and Delitzsch",
-    "view": "The only voice to read the passage as argument rather than devotion, making it the hinge at which God decides as Judge 'between the dethroned and the usurpers'."
+    "voice": "Adam Clarke",
+    "note": "Reads the call to trust as addressed to those loyal to David in the rebellion."
    }
   ],
   "themes": [
-   "My soul, wait thou only upon God; for my expectation is from him.",
-   "He only is my rock and my salvation: he is my defence; I shall not be moved.",
-   "In God is my salvation and my glory: the rock of my strength, and my refuge, is in God.",
-   "Trust in him at all times; ye people, pour out your heart before him: God is a refuge for us. Selah."
+   "bid the soul be silent again",
+   "not moved at all",
+   "my glory",
+   "trust at all times",
+   "pour out your heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -240,101 +200,84 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.08
    }
   }
  },
  "9": {
   "voices": [
-   "Charles Ellicott",
+   "Albert Barnes",
    "C.H. Spurgeon",
-   "Adam Clarke",
-   "John Wesley",
-   "John Gill"
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Adam Clarke"
   ],
   "range": "9-12",
   "pericope_label": "Surely men of low degree are vanity, and men of high degree are a lie... thou renderest to every man according to his work",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders vanity as 'mere breath', agrees that the balance is idiom, and prefers a one-letter emendation giving 'when weighed in the scales'; he takes 'once; twice' as the usual Hebrew way of emphasising a number in a verse that 'loves a climax', and extends the tenth verse's warning even to honest wealth."
-   },
-   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill distrusts the poor as much as the rich, since the wicked poor are 'of all persons, the most wicked'; he reads 'once' as finality rather than frequency — what God has once spoken 'is irreversible and immutable' — and takes mercy as the second thing heard."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke carries the philology of the two words for man, declares that almost every version and commentary has missed the eleventh verse, and reads the tenth against his own son's partisans; Wesley keeps to the plain sense, that power is God's prerogative and mercy the answer to a good man's failings."
+    "prevalence": "majority",
+    "summary": "Calvin reads the vanity of man as the corruption of nature; Gill says rewards are of grace, not merit."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole read the vanity of men and wealth and say God graciously rewards imperfect works."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes and JFB read men of low and high degree as unreliable and power joined to mercy."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Spurgeon presses the psalm's 'only' again, finds the crowd that cries Hosanna and then crucify, and judges the high worse than the low precisely because more was expected of them."
+    "summary": "Clarke says power and mercy are the two truths and God judges according to works."
    }
   ],
   "debates": [
    {
-    "question": "What does 'once; twice' mean?",
-    "positions": [
+    "question": "How does God render to every man according to his works?",
+    "sides": [
      {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "God spoke once and two truths were heard — that he is the Origin of power and the Fountain of mercy. 'Almost every version, translation, and commentary has missed the sense.'"
+      "position": "Graciously: mercy rewards imperfect works of the saints",
+      "holders": [
+       "Spurgeon",
+       "Gill",
+       "Poole"
+      ]
      },
      {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "A rhetorical form, not a count: the usual Hebrew way of emphasising a numerical statement in a verse that builds to a climax."
-     },
-     {
-      "held_by": [
-       "John Gill",
-       "John Wesley"
-      ],
-      "view": "Not a limit on God's speaking, which has been frequent, but a statement of its finality — or simply of its repetition, at Sinai and by the prophets."
-     }
-    ]
-   },
-   {
-    "question": "Does the balance clause need emending?",
-    "positions": [
-     {
-      "held_by": [
-       "Adam Clarke"
-      ],
-      "view": "No. The Hebrew as it stands is idiom — 'in the balances they ascend', exactly our 'they kick the beam'."
-     },
-     {
-      "held_by": [
-       "Charles Ellicott"
-      ],
-      "view": "Probably. 'A slight change in one letter gives the more probable, when weighed in the scales.'"
+      "position": "Justly: power and mercy together will judge the world",
+      "holders": [
+       "Clarke",
+       "Barnes",
+       "JFB"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "C.H. Spurgeon",
-    "view": "The only voice to rank the classes against each other, making men of high degree worse than the multitude because expectation of them is higher and the disappointment total."
+    "voice": "John Calvin",
+    "note": "Reads the vanity of the sons of Adam as a sweeping condemnation of human nature."
    }
   ],
   "themes": [
-   "Surely men of low degree are vanity, and men of high degree are a lie: to be laid in the balance, they are altogether lighter than vanity.",
-   "Trust not in oppression, and become not vain in robbery: if riches increase, set not your heart upon them.",
-   "God hath spoken once; twice have I heard this; that power belongeth unto God.",
-   "Also unto thee, O Lord, belongeth mercy: for thou renderest to every man according to his work."
+   "men of low and high degree",
+   "oppression and robbery",
+   "riches",
+   "power and mercy",
+   "according to his work"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -353,7 +296,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.05
    }
   }
  }

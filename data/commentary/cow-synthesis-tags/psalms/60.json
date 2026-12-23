@@ -1,110 +1,62 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
    "John Calvin",
    "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "Keil and Delitzsch",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.H. Spurgeon",
+   "Augustine of Hippo"
   ],
   "range": "1-3",
   "pericope_label": "O God, thou hast cast us off: thou hast made us to drink the wine of astonishment",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
-   },
-   {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Calvin reads the psalm as a call to unite behind David as God&rsquo;s appointed king."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Henry, Spurgeon and Poole read the lament as God&rsquo;s purposeful discipline of his own people."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Keil and Delitzsch, JFB and Ellicott date the psalm to David&rsquo;s Syrian and Edomite wars and read the breach as a defeat or political split."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the title does not fit the contents and that the first verses may belong to Psalm 85."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the earth troubled in sinners&rsquo; consciences."
    }
   ],
   "debates": [
    {
-    "q": "Does the title match the psalm it heads?",
+    "question": "Does the title fit the psalm?",
     "sides": [
      {
-      "view": "No; a triumph-heading over a lament, with the wrong general and the wrong number",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "It comes from a lost historical source, which explains the divergent figure",
-      "who": [
+      "position": "Yes: David mixes prayer over Syria with triumph over Edom",
+      "holders": [
+       "Henry",
+       "Barnes",
+       "JFB",
        "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Yes; the psalm holds war and victory together, as our cares and joys are held",
-      "who": [
-       "Matthew Henry",
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Its departures from history are deliberate, since titles prefigure rather than record",
-      "who": [
-       "Augustine of Hippo"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Is the disaster a military defeat or a political convulsion?",
-    "sides": [
-     {
-      "view": "Political; the earthquake is a figure, and a breach between kingdoms may be meant",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Both, and both from God&rsquo;s hand &mdash; the rout, the broken power and the faction alike",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "A real shaking of the land of Israel, ascribed to God whatever its causes",
-      "who": [
-       "John Gill"
+      "position": "No: the complaint does not suit a victory song",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -112,22 +64,21 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Makes the title&rsquo;s conflict with the history a mark of prophecy, holding that such headings exist to prefigure the future rather than to record the past"
+    "voice": "Adam Clarke",
+    "note": "Says the title does not fit and reports Hare&rsquo;s swap of the first verses with Psalm 85."
    }
   ],
   "themes": [
-   "divine desertion",
-   "repentance",
-   "psalm titles",
-   "national calamity",
-   "prophecy",
-   "providence"
+   "title and defeat",
+   "broken us",
+   "earthquake of the land",
+   "wine of staggering",
+   "still thy people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -145,102 +96,69 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "4": {
   "voices": [
    "C.H. Spurgeon",
-   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Augustine of Hippo"
   ],
   "range": "4-5",
   "pericope_label": "Thou hast given a banner to them that fear thee",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "majority",
+    "summary": "Spurgeon, Poole and Henry read the banner as union, battle and triumph, and Christ as the true banner."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Calvin turns the verse to thanks for God&rsquo;s favour."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB explain the banner and read bow for truth."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley repeats Poole; Clarke reads the banner as a sign of the promises."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the sign as warning to flee the wrath of fire everlasting, and asks not for temporal safety."
    }
   ],
   "debates": [
    {
-    "q": "What does the clause about truth mean?",
+    "question": "What is given in verse 4?",
     "sides": [
      {
-      "view": "Nothing; the word should be read as bow, and the rally is from before the archers",
-      "who": [
-       "Charles Ellicott"
+      "position": "A banner for rallying against the bow (read bow, not truth)",
+      "holders": [
+       "Ellicott"
       ]
      },
      {
-      "view": "The promises of victory they believed would always attend them",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "God&rsquo;s faithfulness, since the blessing came by no merit of theirs",
-      "who": [
-       "John Wesley",
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is the banner itself?",
-    "sides": [
-     {
-      "view": "A signal of divine favour sought at the oracle",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "An instrument of union and of war for a lately divided people",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "A commission to fight and a pledge of victory, answered now by the gospel standard",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "The Messiah, set up as an ensign for the gathering of the people",
-      "who": [
-       "John Gill"
+      "position": "A banner for union, battle and triumph, because of God&rsquo;s truth",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke"
       ]
      }
     ]
@@ -248,23 +166,22 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Reports a Jewish reading that turns the banner into a trial, making the verse another item in the catalogue of Israel&rsquo;s distresses rather than the turn toward mercy"
+    "voice": "Matthew Henry",
+    "note": "Names Christ, the Son of David, as the banner those who fear God gather to."
    }
   ],
   "themes": [
-   "deliverance",
-   "divine faithfulness",
-   "the gospel standard",
-   "election",
-   "textual emendation",
-   "trial"
+   "banner given",
+   "rally from the bow",
+   "Christ the banner",
+   "the beloved",
+   "save and hear"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -281,93 +198,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "6": {
   "voices": [
-   "Matthew Henry",
+   "John Calvin",
    "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Augustine of Hippo"
   ],
   "range": "6-8",
   "pericope_label": "God hath spoken in his holiness: Moab is my washpot",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Calvin grounds the triumph in the revealed promise and limits David&rsquo;s severity by God&rsquo;s warrant."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Spurgeon, Henry and Poole read the oracle as a sworn promise that faith holds against discouragement."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch explain the oracle, the regions and the washpot and shoe."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke reads the return from Babylon; Wesley repeats Poole on the districts."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads Gilead as martyrs&rsquo; testimony and Idumea as earthly and the shoe as the Gospel."
    }
   ],
   "debates": [
    {
-    "q": "Who speaks these verses?",
+    "question": "How is in his holiness to be read?",
     "sides": [
      {
-      "view": "God himself, in an older oracle taken up into the psalm",
-      "who": [
-       "Charles Ellicott"
+      "position": "By his holiness, as an oath",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "David, rejoicing in a promise not yet made good",
-      "who": [
-       "Matthew Henry",
-       "C.H. Spurgeon"
+      "position": "In his sanctuary, where oracles were given",
+      "holders": [
+       "Poole",
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "q": "What is the force of the washpot and the shoe?",
+    "question": "When is the oracle fulfilled?",
     "sides": [
      {
-      "view": "A footbath and a slave&rsquo;s errand &mdash; figures of studied contempt",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
+      "position": "In David&rsquo;s own conquests",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Barnes",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "A literal servitude, Moabites already drawing water in Israel",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "A prediction of conquest, fulfilled long after in Idumea",
-      "who": [
-       "Adam Clarke"
+      "position": "In the return from Babylon",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -375,25 +290,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Illustrates the washpot from an Egyptian king who melted his golden footbath into an idol, as a parable of his own rise from private man to monarch"
+    "voice": "Adam Clarke",
+    "note": "Reads verses 6 to 8 of the return from Babylon under Zerubbabel."
    }
   ],
   "themes": [
-   "promise",
-   "faith",
-   "conquest",
-   "contempt",
-   "oracle",
-   "restoration"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "God has spoken",
+   "oath by holiness",
+   "Shechem and Succoth",
+   "Moab my washpot",
+   "Edom my shoe"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -411,91 +322,72 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "9": {
   "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "C.H. Spurgeon",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo"
   ],
   "range": "9-10",
   "pericope_label": "Who will bring me into the strong city? wilt not thou, O God?",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and JFB identify the strong city as Petra and read verse 10 as a prayer from defeat."
+   },
+   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon read God as the only one who can take the fortress, the chastising God as the one hope."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says God&rsquo;s pledge answers the objection of remaining difficulties; Gill lists other candidates for the city."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the passage of the return from Babylon and lists candidate cities."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads God&rsquo;s anger and mercy together in the casting down."
    }
   ],
   "debates": [
    {
-    "q": "Which is the strong city?",
+    "question": "Which is the strong city?",
     "sides": [
      {
-      "view": "Petra, fixed by the parallel line naming Edom",
-      "who": [
-       "Charles Ellicott",
-       "C.H. Spurgeon"
+      "position": "Petra, the capital of Edom",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Poole",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Edom&rsquo;s metropolis, against Rabbah and the Targum&rsquo;s Tyre",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Any of several &mdash; or not a city at all, but dominion over them",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is asked of the God who cast his people off?",
-    "sides": [
-     {
-      "view": "Enlargement, on the ground of a promise already given",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Mercy from the same hand that smote &mdash; the chastiser is the only hope",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "Rabbah of the Ammonites or Tyre (also named)",
+      "holders": [
+       "Gill (as an option)",
+       "Clarke (as an option)"
       ]
      }
     ]
@@ -503,22 +395,20 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Reads the unanswered question as a pledge of the fall of the Romish antichrist, with the kings of the earth as the instruments"
+    "voice": "Adam Clarke",
+    "note": "Reads verses 6 to 12 of the return from Babylon."
    }
   ],
   "themes": [
-   "conquest",
-   "strongholds",
-   "self-reliance",
-   "promise",
-   "chastening",
-   "deliverance"
+   "the strong city",
+   "Petra",
+   "God cast us off",
+   "chastising God our hope"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -536,79 +426,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "11": {
   "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke",
    "C.H. Spurgeon",
    "John Gill",
-   "Adam Clarke"
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "range": "11-12",
   "pericope_label": "Give us help from trouble: through God we shall do valiantly",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads God&rsquo;s help as sufficient alone; Gill reads the Word of the Lord as Christ leading his people."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Poole, Spurgeon and Henry say help from man is vain, and divine working is the best spur to courage."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, JFB and Ellicott read verse 11 as a prayer for success and verse 12 as the confidence to make strength."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Clarke says we trusted too much in ourselves; now God must undertake."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says valour is done within, in God, not with sword and horse."
    }
   ],
   "debates": [
    {
-    "q": "What trouble is the help asked for?",
+    "question": "What does valiant mean in verse 12?",
     "sides": [
      {
-      "view": "The psalm&rsquo;s own &mdash; invasion from without and division within",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "Courage under God, who treads down the enemies",
+      "holders": [
+       "Barnes",
+       "Spurgeon",
+       "Clarke",
+       "Henry"
       ]
      },
      {
-      "view": "The last tribulation before antichrist falls, when the witnesses are slain",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The exhaustion of a people who trusted too much in themselves",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "If God treads the enemy down, what is left for men to do?",
-    "sides": [
-     {
-      "view": "Fight, and fight valiantly &mdash; divine working is the spur to effort, not an excuse against it",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Follow the Word of the Lord, who leads his armies and wins in his own strength",
-      "who": [
-       "John Gill"
+      "position": "Inward strength, not the sword",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -616,25 +497,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Leaves the verse to quote a Latin eyewitness of the Crusader massacre at the Temple of Solomon, breaking off because he can translate no farther"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the valour as inward, done within where we are not seen, not with horses or shields."
    }
   ],
   "themes": [
-   "help",
-   "human weakness",
-   "valour",
-   "victory",
-   "tribulation",
-   "warfare"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "vain help of man",
+   "help from trouble",
+   "valiantly through God",
+   "tread down"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -652,8 +528,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.41
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }

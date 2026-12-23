@@ -1,120 +1,90 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "John Gill",
+   "John Calvin",
+   "Augustine of Hippo"
   ],
   "range": "1-3",
   "pericope_label": "Be merciful unto me, O God, be merciful unto me: for my soul trusteth in thee",
   "schools": [
    {
-    "school": "latin-fathers",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "John Gill",
-     "John Calvin"
-    ]
+    "summary": "Clarke reads En-gedi and the warning &ldquo;Destroy not&rdquo;, and the secret of praying to God under the right attributes."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Henry, Poole and Spurgeon read the double mercy prayer, the wings of protection and help from heaven."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott, Barnes, and Keil and Delitzsch weigh the title, the tenses of refuge and the reading of verse 3."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill and Calvin read angels or a signal deliverance, and God&rsquo;s providence over David."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine sings the psalm of the Passion and the Resurrection."
    }
   ],
   "debates": [
    {
-    "q": "What does the title word, destroy not, refer to?",
+    "question": "What does &ldquo;Destroy not&rdquo; refer to?",
     "sides": [
      {
-      "view": "A divine warning spoken to David in the cave, afterwards adopted as the title",
-      "who": [
-       "Adam Clarke"
+      "position": "David&rsquo;s sparing Saul in the cave",
+      "holders": [
+       "Clarke",
+       "Henry (first reading)"
       ]
      },
      {
-      "view": "Rather God&rsquo;s limit on Saul &mdash; persecute, but do not destroy him",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Pure conjecture; three explanations are current and none can be settled",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "Nothing historical &mdash; it names the melody the psalm is to be sung to",
-      "who": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "The title points to the end, which is Christ, and the psalm sings the Passion",
-      "who": [
-       "Augustine of Hippo"
+      "position": "God&rsquo;s sparing David from Saul",
+      "holders": [
+       "Henry",
+       "Poole"
       ]
      }
     ]
    },
    {
-    "q": "What does God send from heaven?",
+    "question": "What does God send in verse 3?",
     "sides": [
      {
-      "view": "Angels, with the Targum and Kimchi &mdash; though the point is that help comes from above, not from men",
-      "who": [
-       "John Gill"
+      "position": "Angels or a command from heaven",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Angels if need be, or simply the command; and mercy and truth as personified messengers",
-      "who": [
-       "Adam Clarke"
+      "position": "His mercy and truth",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Clarke"
       ]
      },
      {
-      "view": "His gracious help in pursuance of his promises",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The verb stands absolutely; the second clause should read rebuke, not reproach",
-      "who": [
-       "Charles Ellicott"
+      "position": "A signal deliverance, not only angels",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
@@ -122,22 +92,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Treats the psalm title as the transcript of an interruption &mdash; the words that stopped David killing Saul, kept and used as a heading"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the psalm as the Passion of Christ, saved and raised by the Father and by himself."
    }
   ],
   "themes": [
-   "the psalm title",
-   "the cave",
-   "mercy",
-   "angels",
-   "textual emendation",
-   "the Passion"
+   "Destroy not",
+   "Be merciful unto me",
+   "shadow of thy wings",
+   "God who performs all things",
+   "sent from heaven"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -155,88 +124,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "Keil and Delitzsch"
   ],
   "range": "4-6",
   "pericope_label": "My soul is among lions: and I lie even among them that are set on fire",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the lions as Saul&rsquo;s party and the tongue as calumny; the glory of God as the comfort of the persecuted."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole and Spurgeon read lions and coals as fierce men, and the chorus as praise from the den."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch work on the Hebrew of lions, lickers and the bowed soul."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke tells the net, the pit, and Saul&rsquo;s fall at En-gedi, with the fathers&rsquo; Passion and Resurrection reading."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says God above the heavens we believe, and his glory on earth we see."
    }
   ],
   "debates": [
    {
-    "q": "Is the soul among lions, or in parched places?",
+    "question": "Who are the lions?",
     "sides": [
      {
-      "view": "In parched places &mdash; an emendation from a root meaning to thirst, which the Chaldee seems to support",
-      "who": [
-       "Adam Clarke"
+      "position": "Saul and his followers",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "view": "Among lions, meaning Saul and his three thousand chosen men",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Among lions, and the second phrase means greedy ones, literally lickers",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Can the sixth verse be repaired?",
-    "sides": [
-     {
-      "view": "No &mdash; the parallelism is hopelessly lost, and Ewald&rsquo;s conjecture defies the grammar without restoring it",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Nothing needs repairing; the verse is a hunter&rsquo;s picture fulfilled in Saul walking into the cave",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The snares are the insidious ways used to get David into their hands",
-      "who": [
-       "John Gill"
+      "position": "Greedy ones, or parched places (by emendation)",
+      "holders": [
+       "Ellicott",
+       "Clarke"
       ]
      }
     ]
@@ -244,25 +195,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Repeats the rabbinic tale of the spider that webbed the cave mouth and so saved David, then backs it with English, Greek and Latin proverbs on the trapper trapped"
+    "voice": "Adam Clarke",
+    "note": "Would translate &ldquo;My soul dwells in parched places&rdquo; with Kennicott."
    }
   ],
   "themes": [
-   "lions",
-   "danger",
-   "the refrain",
-   "snares",
-   "the spider",
-   "retribution"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "lions and set on fire",
+   "tongue as sword",
+   "above the heavens",
+   "net and pit",
+   "Saul fallen into his own pit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -280,19 +227,24 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.51
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "7": {
   "voices": [
    "Matthew Henry",
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Charles Ellicott",
    "C.H. Spurgeon",
+   "Augustine of Hippo",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
   "range": "7-11",
   "pericope_label": "My heart is fixed, O God, my heart is fixed: I will sing and give praise",
@@ -300,78 +252,75 @@
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry, Poole and Spurgeon read the heart fixed by faith, the tongue wakened to praise and the nations as the missionary note."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill see David as Christ and Paul&rsquo;s use at Romans 15:9."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB work on fixed or prepared, the glory and awaking the dawn."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley read the Syriac harp, the Aeolian harp, and the Gentiles as the nations."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the prepared heart as Christ&rsquo;s, ready to suffer."
    }
   ],
   "debates": [
    {
-    "q": "What is the glory that must awake?",
+    "question": "What is &ldquo;my glory&rdquo;?",
     "sides": [
      {
-      "view": "The soul, which can sleep when grace is dormant or sorrow presses it down",
-      "who": [
-       "John Gill"
+      "position": "The tongue",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Henry",
+       "JFB"
       ]
      },
      {
-      "view": "Not the soul but the harp &mdash; a manuscript and the Syriac read the instrument",
-      "who": [
-       "Adam Clarke"
+      "position": "The soul, or all his powers",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Spurgeon"
       ]
      },
      {
-      "view": "The tongue, the instrument of singing",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The noblest powers together: intellect, tongue and imagination",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "A harp (Syriac, one manuscript)",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "q": "Does the singer wake early, or wake the dawn?",
+    "question": "Fixed or prepared?",
     "sides": [
      {
-      "view": "He rouses the dawn, as the cock calls forth the morning in the poets",
-      "who": [
-       "Charles Ellicott"
+      "position": "Fixed, assured of God&rsquo;s help",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Henry"
       ]
      },
      {
-      "view": "He wakes himself, rousing every power for the hour of praise",
-      "who": [
-       "C.H. Spurgeon",
-       "Adam Clarke"
+      "position": "Prepared, ready to praise",
+      "holders": [
+       "Calvin",
+       "Barnes (Septuagint, Vulgate)"
       ]
      }
     ]
@@ -379,26 +328,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Declines to dismiss the rabbinic tale of the harp that played by itself in the north wind, and asks whether it describes an instrument answering to the wind-played harp lately rediscovered"
-   },
-   {
-    "who": "Adam Clarke",
-    "view": "Explains the overlap with another psalm as a copying accident &mdash; notes from the psalmist&rsquo;s diary transcribed twice"
+    "voice": "Adam Clarke",
+    "note": "Prefers the Syriac &ldquo;my harp&rdquo; and suggests David&rsquo;s bedside harp was like an Aeolian harp."
    }
   ],
   "themes": [
-   "a fixed heart",
-   "praise",
-   "the harp",
-   "waking",
-   "the nations",
-   "mercy"
+   "heart fixed",
+   "awake my glory",
+   "praise among the nations",
+   "mercy to the heavens",
+   "prayer swallowed up in praise"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -416,8 +360,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  }

@@ -1,104 +1,79 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "C.H. Spurgeon"
   ],
   "range": "1-2",
   "pericope_label": "Hear my cry, O God: from the end of the earth will I cry unto thee",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin and Gill read the psalm as David&rsquo;s, from distance and distress, with thanks for deliverance."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "majority",
+    "summary": "Poole, Henry and Spurgeon say heaven is as near from every place, and read the rock as Christ."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch explain the far land as exile from the sanctuary, perhaps in Absalom&rsquo;s rebellion."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke dates the psalm to the end of the captivity."
    }
   ],
   "debates": [
    {
-    "q": "Where is the end of the earth?",
+    "question": "When was the psalm written?",
     "sides": [
      {
-      "view": "Beyond the Euphrates, at the close of the captivity",
-      "who": [
-       "Adam Clarke"
+      "position": "David, in exile east of the Jordan or in Absalom&rsquo;s revolt",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "JFB",
+       "Keil and Delitzsch",
+       "Gill"
       ]
      },
      {
-      "view": "David&rsquo;s exile during Absalom&rsquo;s revolt",
-      "who": [
-       "John Calvin",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "A hyperbole for distance, proving nothing about the date",
-      "who": [
-       "Charles Ellicott",
-       "Matthew Henry"
+      "position": "At the close of the captivity",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "q": "What is the rock higher than I?",
+    "question": "Who is the rock higher than I?",
     "sides": [
      {
-      "view": "A height he cannot climb unaided &mdash; security given, not achieved",
-      "who": [
-       "Charles Ellicott"
+      "position": "A fortress or refuge God must lead him to",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "A fortress, plainly meant",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Deliverance under Cyrus, or, with the fathers, Christ himself",
-      "who": [
-       "Adam Clarke"
+      "position": "Christ",
+      "holders": [
+       "Henry",
+       "Clarke (the fathers)"
       ]
      }
     ]
@@ -106,23 +81,21 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Denies that one man speaks: no single man cries from the ends of the earth, so the voice is Christ&rsquo;s whole body calling from East to West"
+    "voice": "Adam Clarke",
+    "note": "Places the psalm at the close of the Babylonian captivity."
    }
   ],
   "themes": [
-   "prayer",
-   "exile",
-   "distress",
-   "refuge",
-   "the church",
-   "access"
+   "the end of the earth",
+   "heaven equally near",
+   "heart overwhelmed",
+   "the rock higher than I"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -139,82 +112,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "3-4",
   "pericope_label": "For thou hast been a shelter for me: I will abide in thy tabernacle for ever",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "majority",
+    "summary": "Spurgeon and Poole say experience nurses faith and the vow is to abide with God in worship."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the past goodness of God as the ground of hope, with Gill giving the shelter in full."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB read the tower, the tabernacle and the wings as protection and worship restored."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke reads God&rsquo;s care during the captivity; Wesley repeats Poole."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the sojourner as the Church, a stranger here and at home in heaven."
    }
   ],
   "debates": [
    {
-    "q": "Which tabernacle is meant?",
+    "question": "Which tabernacle is meant?",
     "sides": [
      {
-      "view": "Undecidable &mdash; either the Mosaic tent, dating the psalm, or a figure for God&rsquo;s protection",
-      "who": [
-       "Charles Ellicott"
+      "position": "The Mosaic tabernacle and its worship",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Gill (one option)"
       ]
      },
      {
-      "view": "All three at once: a shepherd&rsquo;s tent, the house of worship, and heaven",
-      "who": [
-       "John Gill"
+      "position": "God&rsquo;s protection, a general figure",
+      "holders": [
+       "Ellicott (one option)",
+       "Gill (one option)"
       ]
      },
      {
-      "view": "The temple, longed for by the priestly authors of the captivity psalms",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Are the verbs promise or petition?",
-    "sides": [
-     {
-      "view": "Petition &mdash; let me be a guest, let me find refuge",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Expectation &mdash; I shall, I doubt not, be restored",
-      "who": [
-       "John Wesley"
+      "position": "The heavenly dwelling",
+      "holders": [
+       "Gill (one option)",
+       "Augustine"
       ]
      }
     ]
@@ -222,22 +190,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Defends the plainness of the imagery, holding homely comparisons from rural life more consoling in such circumstances than allegories drawn from sublime subjects"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the sojourner as the Church, a stranger on earth, at home in heaven."
    }
   ],
   "themes": [
-   "shelter",
-   "worship",
-   "refuge",
-   "exile",
-   "tabernacle",
-   "trust"
+   "thou hast, I will",
+   "shelter and tower",
+   "abide in thy tabernacle",
+   "under thy wings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -255,94 +221,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.81
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  },
  "5": {
   "voices": [
+   "Albert Barnes",
+   "John Calvin",
    "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo"
   ],
   "range": "5-6",
   "pericope_label": "For thou, O God, hast heard my vows: thou wilt prolong the king&rsquo;s life",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and JFB read the vows, the heritage and the king in David&rsquo;s restoration, with JFB ending in Christ."
+   },
+   {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Henry and Poole read the heritage as a share among the God-fearing and as the sanctuary&rsquo;s worship."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the king as David and Christ; Calvin sees the years extend to Christ&rsquo;s coming."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke says no earthly king can be meant: it is Christ the Mediator."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the King as Christ, with his members, with days beyond end."
    }
   ],
   "debates": [
    {
-    "q": "What is the heritage of those that fear his name?",
+    "question": "Who is the king whose days are added?",
     "sides": [
      {
-      "view": "Length of days, or, with the Greek and Latin, the land of Canaan",
-      "who": [
-       "Charles Ellicott"
+      "position": "David, preserved from Absalom&rsquo;s rebellion",
+      "holders": [
+       "Barnes"
       ]
      },
      {
-      "view": "Access to God in his ordinances, prized above every other good",
-      "who": [
-       "John Wesley",
-       "Adam Clarke"
+      "position": "David and then Christ, to whom the years extend",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB"
       ]
      },
      {
-      "view": "The saints&rsquo; common portion, sufferings and all, shared with the First-born",
-      "who": [
-       "C.H. Spurgeon",
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Whose life is prolonged?",
-    "sides": [
-     {
-      "view": "No earthly king at all &mdash; the words fit Christ the Mediator only",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "David, and through him his posterity and the Messiah",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "Christ alone, the Mediator",
+      "holders": [
+       "Clarke",
+       "Augustine"
       ]
      }
     ]
@@ -350,25 +298,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Rules out David and every earthly sovereign from the sixth verse, holding that its days upon days can be said of Christ as Mediator alone"
+    "voice": "Adam Clarke",
+    "note": "Says no earthly king, not even David, can be meant: only Christ the Mediator."
    }
   ],
   "themes": [
-   "vows",
-   "answered prayer",
-   "inheritance",
-   "kingship",
-   "messiah",
-   "perpetuity"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "vows heard",
+   "a heritage for those who fear",
+   "days upon days",
+   "the king and Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -386,76 +329,68 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "7": {
   "voices": [
+   "Albert Barnes",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Augustine of Hippo"
   ],
   "range": "7-8",
   "pericope_label": "He shall abide before God for ever: so will I sing praise unto thy name for ever",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB and Ellicott read the king&rsquo;s sitting before God and mercy and truth as protection, with Barnes seeing heaven in the emblem of home."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin reads God&rsquo;s face as his fatherly care; Gill reads Christ at God&rsquo;s right hand, a Priest upon his throne."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads Christ as Mediator, with mercy and truth as attendants."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Henry says we need no better security than God&rsquo;s mercy and truth in Christ."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says to render vows day by day until the last day, in perseverance to the end."
    }
   ],
   "debates": [
    {
-    "q": "Who abides before God for ever?",
+    "question": "Who sits enthroned before God?",
     "sides": [
      {
-      "view": "Christ, seated at the right hand, a priest upon his throne",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
+      "position": "David, restored and protected",
+      "holders": [
+       "Barnes",
+       "Calvin"
       ]
      },
      {
-      "view": "David, abiding in the throne and worshipping in the tabernacle",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "How should the clause about mercy and truth be read?",
-    "sides": [
-     {
-      "view": "As an entreaty &mdash; O let thy mercy and faithfulness preserve him",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "As a command to appoint them, or else emended from a parallel psalm",
-      "who": [
-       "Charles Ellicott"
+      "position": "Christ, who sits at God&rsquo;s right hand",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Henry"
       ]
      }
     ]
@@ -463,23 +398,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Parades five renderings of one untranslatable particle &mdash; Houbigant and Lowth, the Anglo-Saxon, the Old Psalter, Kennicott and Coverdale &mdash; before choosing the last"
+    "voice": "Augustine of Hippo",
+    "note": "Reads render vows from day unto day as continuing to the end, citing Matthew 24:13."
    }
   ],
   "themes": [
-   "intercession",
-   "kingship",
-   "mercy",
-   "truth",
-   "praise",
-   "vows"
+   "abide before God",
+   "mercy and truth prepared",
+   "praise for ever",
+   "daily vows"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -496,8 +429,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  }

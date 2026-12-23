@@ -2,13 +2,16 @@
  "1": {
   "voices": [
    "Augustine of Hippo",
+   "Albert Barnes",
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "C.H. Spurgeon"
   ],
   "range": "1-3",
   "pericope_label": "Let God arise, let his enemies be scattered: but let the righteous be glad",
@@ -16,81 +19,1042 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine reads the title's 'end' as Christ and the righteous as those who will hear 'Come, ye blessed.'"
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin and Gill on God's rising for the deliverance of the Church and the joy at Christ's coming."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch on the occasion, the ark song and the difficulty of the psalm."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Henry, Poole, Spurgeon and Scofield on Moses's prayer, the ark and the later kingdom."
    }
   ],
   "debates": [
    {
-    "q": "What occasioned the psalm?",
+    "question": "What occasion does the psalm mark?",
     "sides": [
      {
-      "view": "The ark carried up to Zion, or a victory that brought it back in triumph",
-      "who": [
-       "John Calvin"
+      "position": "David's bringing the ark to Zion",
+      "holders": [
+       "Poole",
+       "Spurgeon"
       ]
      },
      {
-      "view": "A Mosaic original for the journeying, which David then built upon",
-      "who": [
-       "Adam Clarke",
+      "position": "David's victories over his enemies",
+      "holders": [
+       "Calvin",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The exodus and Sinai, or Sennacherib's defeat",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Places the regathering of Israel and the destruction of the Beast at vv.21-23, and universal kingdom blessing at vv.24-35."
+   }
+  ],
+  "themes": [
+   "Let God arise",
+   "the ark and Numbers 10:35",
+   "smoke and wax",
+   "the joy of the righteous",
+   "a hard psalm"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.H. Spurgeon"
+  ],
+  "range": "4-6",
+  "pericope_label": "Sing unto God: extol him that rideth upon the heavens by his name JAH",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the Vulgate's 'above the setting' of Christ and the house of one mind as the Lord's holy place."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill on God's rule over the world and his care for the poorest."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke, JFB and Poole on 'cast up a highway' and the Hebrew for 'heavens,' 'solitary' and 'families.'"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Spurgeon on singing to God alone and the orphan nation in the wilderness."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'extol him that rideth upon the heavens' mean?",
+    "sides": [
+     {
+      "position": "Prepare a road for him who rides through the desert",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "JFB",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Praise him who rides above the heavens or the setting sun",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are 'the solitary' set in families?",
+    "sides": [
+     {
+      "position": "The unmarried, given spouses and children",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Exiles and wanderers brought home",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Men of one mind, God's house",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the house of one mind as the dwelling of God among his people, so that he is not sought apart from them."
+   }
+  ],
+  "themes": [
+   "cast up a highway",
+   "JAH",
+   "father of the fatherless",
+   "the solitary in families",
+   "the people of one mind"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "range": "7-8",
+  "pericope_label": "O God, when thou wentest forth before thy people: the earth shook, the heavens also dropped",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the desert as the nations who had not the law, and the quaking earth as men stirred to faith."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill on the exodus as the pledge of adoption and Christ as the God who goes before."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB, Poole and Keil and Delitzsch on Sinai, the earthquake and the pillar."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on the showers that accompanied the thunders."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Spurgeon and MHCC on God as the guide and former mercies recalled."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Of whom do the verses speak?",
+    "sides": [
+     {
+      "position": "The exodus and Sinai, in their own history",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Calvin",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Son of God, going before his people then and now",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The preaching of the gospel in the nations",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the desert, the moved earth and the voluntary rain as the nations coming to faith."
+   }
+  ],
+  "themes": [
+   "the march through the wilderness",
+   "the pillar of cloud and fire",
+   "Sinai moved",
+   "God goes before",
+   "former mercies"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.H. Spurgeon"
+  ],
+  "range": "9-10",
+  "pericope_label": "Thou, O God, didst send a plentiful rain: thy congregation hath dwelt therein",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the voluntary rain as manna, with the animals as the needy to whom God gives not by merit."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin takes the inheritance as Canaan; Gill as the Spirit poured out at Pentecost."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Poole on manna, Canaan's rain and the Hebrew word for 'congregation'."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Spurgeon on the shower of free grace around the wilderness camp."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the 'plentiful rain'?",
+    "sides": [
+     {
+      "position": "The manna, rained freely on the camp",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "JFB",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "The rain of the promised land",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The pouring out of the Holy Spirit",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the 'congregation'?",
+    "sides": [
+     {
+      "position": "Israel dwelling in the land",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The living creatures or quails of the camp",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Gentiles taken from among the beasts",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reads the rain as the Spirit poured out at Pentecost after Christ's ascension."
+   }
+  ],
+  "themes": [
+   "a plentiful rain",
+   "manna",
+   "the inheritance confirmed",
+   "thy congregation dwells therein",
+   "prepared for the needy"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "range": "11-12",
+  "pericope_label": "The Lord gave the word: great was the company of those that published it",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the word given for preachers of the gospel in much virtue, from the King of virtues."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin on God deciding every battle; Gill on the gospel word given to the apostles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Poole on the women's songs and the fleeing kings."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on God putting the song of triumph into their mouths."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Spurgeon on the trumpet, the women who roused the camp and the zeal the church needs."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the 'word' that the Lord gave?",
+    "sides": [
+     {
+      "position": "A word of victory, a song of triumph",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Ellicott",
+       "JFB",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The gospel given to the apostles",
+      "holders": [
+       "Gill",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "The trumpet call to battle",
+      "holders": [
+       "Spurgeon"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are 'those that published it'?",
+    "sides": [
+     {
+      "position": "Women who announced victory",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Apostles and ministers as an army",
+      "holders": [
+       "Gill",
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears the Father as King of the virtues of the Son, and the preachers' power as the Son's."
+   }
+  ],
+  "themes": [
+   "the Lord gave the word",
+   "the women who published it",
+   "kings of armies flee",
+   "the word of the gospel",
+   "the spoil divided"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "range": "13-14",
+  "pericope_label": "Though ye have lien among the pots, yet shall ye be as the wings of a dove",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the dove as the Church, silvered and whitened by grace, and the kings as ministers."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill on affliction and recovery, the army's wings, and the kings as pastors."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB and Poole offer ark, tribes, caves, borders and Egypt as the setting."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Spurgeon sets out three readings and declines to choose."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'among the pots' mean?",
+    "sides": [
+     {
+      "position": "The ark tarnished among common vessels",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Israel in Egypt or the household women in plain dress",
+      "holders": [
+       "Poole",
+       "Spurgeon",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The tribes who stayed at home",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The camp, with its two wings, shining with armour",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Believers lying under darkness but preserved",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the verse of the Church with her different gifts, whitened as snow in the forgiveness of sins."
+   }
+  ],
+  "themes": [
+   "a very hard verse",
+   "among the pots",
+   "wings of a dove",
+   "whiter than snow in Salmon",
+   "kings scattered"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "range": "15-16",
+  "pericope_label": "The hill of God is as the hill of Bashan: why leap ye, ye high hills?",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the fruitful mountain as Christ, rich with grace as milk for babes."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin on Zion chosen with David's throne; Gill on the church as the hill and the kingdoms that leap against it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch on Bashan, Zion and the Hebrew of 'leap'."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on Zion's spiritual height and despised yet precious hill."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon on a little hill of God contrasted with the heights."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is Zion compared to Bashan or contrasted?",
+    "sides": [
+     {
+      "position": "Compared, for spiritual height",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Contrasted, as small against great",
+      "holders": [
+       "Spurgeon",
+       "Clarke",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'hill of God'?",
+    "sides": [
+     {
+      "position": "Mount Zion, the seat of the ark",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The church",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Christ",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears 'mountain full of curds' as Christ, whose grace feeds babes like milk."
+   }
+  ],
+  "themes": [
+   "the hill of God",
+   "Bashan",
+   "why leap ye",
+   "Zion despised yet chosen",
+   "God's dwelling"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "John Wesley",
+   "C.H. Spurgeon"
+  ],
+  "range": "17-18",
+  "pericope_label": "Thou hast ascended on high, thou hast led captivity captive",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the chariot as the saints and the captivity as those caught by Christ, who receives in his members what they receive."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads David's throne as a shadow of Christ's kingdom; Gill says the gifts are the Spirit received and given."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB and Poole on the chariots, the Hebrew, and Paul's use of the words."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on the ascension of Christ as the literal fulfilment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon, MHCC and Scofield on the ark's antitype and the ascension ministry."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who ascended on high?",
+    "sides": [
+     {
+      "position": "Christ, in whom alone it is literally fulfilled",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "David or the ark, with Christ as the fuller sense",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Spurgeon",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "'Received gifts' or 'gave gifts'?",
+    "sides": [
+     {
+      "position": "Both, receiving as the conqueror's success and giving as his act",
+      "holders": [
+       "JFB",
+       "Gill",
+       "MHCC"
+      ]
+     },
+     {
+      "position": "Received in men, in his members",
+      "holders": [
+       "Augustine",
+       "Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears the chariot as the saints and Christ as receiving in his members what they receive."
+   }
+  ],
+  "themes": [
+   "chariots of God",
+   "thou hast ascended on high",
+   "led captivity captive",
+   "received gifts",
+   "Ephesians 4:8"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-22",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon"
+  ],
+  "range": "19-20",
+  "pericope_label": "Blessed be the Lord, who daily loadeth us with benefits",
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears grace commended and comforts the mortal by the example of Christ's outgoing of death."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin on constant benefits; Gill on benefits, carrying or burden."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch on the Hebrew verb for bearing a burden."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon on loads of mercy and the God of salvation."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does God load us with benefits, or bear our burdens?",
+    "sides": [
+     {
+      "position": "He heaps benefits upon us daily",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "He bears our burden, or helps us bear it",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Ellicott",
        "Keil and Delitzsch"
       ]
      }
     ]
    },
    {
-    "q": "Is Let God arise prayer or prophecy?",
+    "question": "What are the 'issues from death'?",
     "sides": [
      {
-      "view": "Either, and the sense is the same &mdash; faith asks what is certain",
-      "who": [
-       "John Gill"
+      "position": "Escapes from death in God's hand alone",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Ellicott"
       ]
      },
      {
-      "view": "Neither: it is already done, in the rising of Christ",
-      "who": [
-       "Augustine of Hippo"
+      "position": "The exodus from Egypt, or life and death in his hand",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "Prayer, and a model for how to pray Scripture back to God",
-      "who": [
-       "Matthew Henry",
-       "C.H. Spurgeon"
+      "position": "Christ's own outgoing by death",
+      "holders": [
+       "Augustine",
+       "Gill"
       ]
      }
     ]
@@ -98,22 +1062,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Confesses he does not know how to undertake a comment on the psalm, calling it the torture of critics and the reproach of commentators"
+    "voice": "Augustine of Hippo",
+    "note": "Takes 'outgoing of death' as comfort: the Lord himself went out by death."
    }
   ],
   "themes": [
-   "victory",
-   "the ark",
-   "resurrection",
-   "judgment",
-   "joy",
-   "difficulty"
+   "daily loadeth us",
+   "bears our burden",
+   "the God of salvation",
+   "issues from death",
+   "grace and safety"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -131,1026 +1094,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "4-6",
-  "pericope_label": "Sing unto God: extol him that rideth upon the heavens by his name JAH",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "Does God ride on the heavens or on the steppes?",
-    "sides": [
-     {
-      "view": "On the steppes &mdash; and the poet is a herald ordering the road built",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Through the gloomy desert, or in the darkness where he dwells",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who are the solitary that are set in families?",
-    "sides": [
-     {
-      "view": "The unmarried, God being the author of marriage and its children",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "The scattered exiles, brought home by the divine arm",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "Charles Ellicott",
-    "view": "Turns the verse from a picture of God riding the sky into a march across the steppe, with the psalmist as the herald who orders the cairns raised"
-   }
-  ],
-  "themes": [
-   "praise",
-   "the divine name",
-   "providence",
-   "the fatherless",
-   "exile",
-   "marriage"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke"
-  ],
-  "range": "7-8",
-  "pericope_label": "O God, when thou wentest forth before thy people: the earth shook, the heavens also dropped",
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "Was the wilderness passage a wandering or a march?",
-    "sides": [
-     {
-      "view": "A march &mdash; they went as soldiers, an army with banners",
-      "who": [
-       "Matthew Henry",
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Simply the passage through the wilderness, without further comment",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "How far did the shaking reach?",
-    "sides": [
-     {
-      "view": "To Sinai and the mountain itself, and the country round about",
-      "who": [
-       "Matthew Henry",
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Further &mdash; to the dread of every nation that heard the report",
-      "who": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "C.H. Spurgeon",
-    "view": "Defends the Selah&rsquo;s awkward placing on the ground that it is better to break a sentence than to spoil praise"
-   }
-  ],
-  "themes": [
-   "exodus",
-   "guidance",
-   "sinai",
-   "theophany",
-   "march",
-   "awe"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
-   }
-  }
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "9-10",
-  "pericope_label": "Thou, O God, didst send a plentiful rain: thy congregation hath dwelt therein",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "What was the plentiful rain?",
-    "sides": [
-     {
-      "view": "The Spirit poured out, and Pentecost above all &mdash; not any literal rain",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The manna, by which the weary and hungry were kept alive",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Rain, on ground parched and ready to faint for want of it",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is thy congregation, which the word calls living creatures?",
-    "sides": [
-     {
-      "view": "The living &mdash; Gentiles, believers, and the ministers of the gospel",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Thy life dwelling in Israel, the vigour that came of heavenly food",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The people of Israel, settled in the land God cleared for them",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "Adam Clarke",
-    "view": "Takes thy living creature for the quails that came and dwelt round about the camp, part of the goodness provided for the needy"
-   }
-  ],
-  "themes": [
-   "rain",
-   "the Spirit",
-   "provision",
-   "inheritance",
-   "manna",
-   "settlement"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.66
-   }
-  }
- },
- "11": {
-  "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "11-12",
-  "pericope_label": "The Lord gave the word: great was the company of those that published it",
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "Who are those that published the word?",
-    "sides": [
-     {
-      "view": "The apostles, entrusted with the word of reconciliation",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Women bringing news of victory, as the custom of triumph required",
-      "who": [
-       "Charles Ellicott",
-       "Adam Clarke",
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who is she that tarried at home?",
-    "sides": [
-     {
-      "view": "The wife left behind while her husband fights &mdash; not the house&rsquo;s ornament",
-      "who": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Deborah, who stayed at home and yet divided the spoil",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "Charles Ellicott",
-    "view": "Traces the reading of this verse as a prophecy of the Christian ministry to the Greek and Latin versions and calls it erroneous"
-   }
-  ],
-  "themes": [
-   "proclamation",
-   "victory",
-   "women",
-   "spoil",
-   "flight",
-   "triumph-song"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
-   }
-  }
- },
- "13": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke"
-  ],
-  "range": "13-14",
-  "pericope_label": "Though ye have lien among the pots, yet shall ye be as the wings of a dove",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "majority",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "Who is told they have lain among the pots?",
-    "sides": [
-     {
-      "view": "Israel&rsquo;s army in the open field, or the ranks drawn up for battle",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Reuben and Gad, who stayed home while the other tribes fought",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Israel in its former reproach, whose condition God has changed",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Who are the kings scattered in it?",
-    "sides": [
-     {
-      "view": "Gospel ministers, or the kings brought into the church, or wicked kings destroyed",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "The kings of Canaan at Israel&rsquo;s coming",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "Adam Clarke",
-    "view": "Suspects the Targum paraphrase of this verse is where the Romanists got their idea of purgatory"
-   }
-  ],
-  "themes": [
-   "dove",
-   "spoil",
-   "gold",
-   "reproach",
-   "conquest",
-   "Targum"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.67
-   }
-  }
- },
- "15": {
-  "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "15-16",
-  "pericope_label": "The hill of God is as the hill of Bashan: why leap ye, ye high hills?",
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "Is Zion compared with Bashan or contrasted with it?",
-    "sides": [
-     {
-      "view": "Compared, for fertility and fruitfulness",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Contrasted &mdash; Bashan the greater in bulk, Zion the greater in glory",
-      "who": [
-       "C.H. Spurgeon",
-       "Matthew Henry",
-       "John Wesley",
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What does the verb rendered leap mean?",
-    "sides": [
-     {
-      "view": "To crouch for a spring, or lie in wait, on the evidence of an Arabic root",
-      "who": [
-       "Charles Ellicott",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Simply to triumph and look on with envy and contempt",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "C.H. Spurgeon",
-    "view": "Sets the Hebrew idiom that names great things after God against the English habit of naming them after the Devil"
-   }
-  ],
-  "themes": [
-   "Zion",
-   "election",
-   "envy",
-   "height",
-   "presence",
-   "idiom"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "17-18",
-  "pericope_label": "Thou hast ascended on high, thou hast led captivity captive",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "Who ascended on high?",
-    "sides": [
-     {
-      "view": "Christ, in an ascension real and local, of which this is the literal accomplishment",
-      "who": [
-       "John Gill",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The conqueror going up to the height with the ark, in a military triumph",
-      "who": [
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What are the gifts?",
-    "sides": [
-     {
-      "view": "The treasures of wisdom and the graces of the Spirit, received in Christ&rsquo;s manhood",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "The captives or hostages themselves &mdash; for men is an inadmissible rendering",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "Adam Clarke",
-    "view": "Sets down the Targum on the chariots and then declares the sense beyond reach in this life &mdash; we must die to know"
-   }
-  ],
-  "themes": [
-   "ascension",
-   "triumph",
-   "angels",
-   "gifts",
-   "captivity",
-   "Sinai"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
-   }
-  }
- },
- "19": {
-  "voices": [
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "19-20",
-  "pericope_label": "Blessed be the Lord, who daily loadeth us with benefits",
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   {
-    "q": "Does God load us with benefits or carry our burdens?",
-    "sides": [
-     {
-      "view": "Loads us with benefits, the word blessings being supplied",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Bears us and our burdens &mdash; the received rendering will not stand",
-      "who": [
-       "Keil and Delitzsch",
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Are the issues from death escapes or sources?",
-    "sides": [
-     {
-      "view": "Escapes and deliverances, a door opened out of the grave",
-      "who": [
-       "John Wesley",
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Either, by the connection &mdash; an escape for Israel, a source of death for her enemies",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "The going out from Egypt, or life and death being alike in God&rsquo;s hand",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "who": "Adam Clarke",
-    "view": "Rejects the Authorised Version&rsquo;s best-loved phrase in the psalm as neither a translation nor a meaning"
-   }
-  ],
-  "themes": [
-   "burden-bearing",
-   "providence",
-   "deliverance",
-   "death",
-   "covenant",
-   "translation"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.44
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "21": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "21-23",
   "pericope_label": "But God shall wound the head of his enemies",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Matthew Henry"
-    ]
+    "summary": "Augustine reads the heads as the proud, and the bloody foot and the dogs of v.23 as martyr-preachers."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill on God as armed for the Church, Satan as the chief enemy and the Messiah as the victor."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott, JFB and Poole on the Hebrew head and scalp, Bashan and the depths."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on the Preserver who is also the Destroyer and the spiritual sense of the verse."
    }
   ],
   "debates": [
    {
-    "q": "What is the hairy scalp?",
+    "question": "What is the 'hairy scalp'?",
     "sides": [
      {
-      "view": "A crest on a helmet rather than a head of hair",
-      "who": [
-       "Adam Clarke"
+      "position": "The proud enemy, shaggy-haired and fierce",
+      "holders": [
+       "Poole"
       ]
      },
      {
-      "view": "A real head of hair &mdash; a portrait of some historical enemy, or a type of pride",
-      "who": [
-       "Charles Ellicott"
+      "position": "The chief enemy, Satan",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "The long shaggy hair worn to make the warrior&rsquo;s looks more terrible",
-      "who": [
-       "John Wesley"
+      "position": "A type of pride or an historical figure",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "q": "What deliverance is promised from Bashan and the sea?",
+    "question": "How are vv.22-23 to be read?",
     "sides": [
      {
-      "view": "The old ones repeated &mdash; Egypt, the Red Sea, and the conquest of Og",
-      "who": [
-       "Matthew Henry",
-       "Adam Clarke",
-       "John Wesley"
+      "position": "As history repeated: Og, the Red Sea and slaughter",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Calvin",
+       "Clarke"
       ]
      },
      {
-      "view": "An obscure fragment of an older song, quoted for the return from captivity",
-      "who": [
-       "Charles Ellicott"
+      "position": "Spiritually, of the martyrs or an inner sense",
+      "holders": [
+       "Augustine",
+       "Spurgeon",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Of the Messiah's victory",
+      "holders": [
+       "Gill",
+       "MHCC"
       ]
      }
     ]
@@ -1158,23 +1191,22 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Asks whether the hairy scalp means anything like the Indian scalping before settling on a helmet crest"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the dipped foot as the martyr-preachers and the dogs as faithful barking for their Master."
    }
   ],
   "themes": [
-   "judgment",
-   "deliverance",
-   "exodus",
-   "victory",
-   "blood",
-   "syntax"
+   "wound the head",
+   "go on in trespasses",
+   "from Bashan",
+   "the depths of the sea",
+   "the foot dipped in blood"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1191,84 +1223,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "24": {
   "voices": [
-   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "24-27",
   "pericope_label": "They have seen thy goings, O God, even the goings of my God, my King, in the sanctuary",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "summary": "Augustine reads the steps, the princes and the damsels as the apostles and the Churches, and Benjamin as Paul."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin sees God as King leading his armies; Gill hears Christ's goings and the apostles as singers."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB and Poole on the triumphal procession of the ark, its order and the tribes."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on the procession, due decorum in praise and Benjamin's honour."
    }
   ],
   "debates": [
    {
-    "q": "Who is little Benjamin?",
+    "question": "Whose goings are seen?",
     "sides": [
      {
-      "view": "The tribe, small since the judges, walking where it once held the sceptre",
-      "who": [
-       "John Wesley",
-       "Charles Ellicott"
+      "position": "The ark's procession to Zion, with God as King",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Poole",
+       "JFB",
+       "Spurgeon"
       ]
      },
      {
-      "view": "The Apostle Paul, of that tribe, little in stature and in his own eyes",
-      "who": [
-       "John Gill"
+      "position": "Christ's earthly life, ascension and the progress of the gospel",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "What is the fountain of Israel?",
+    "question": "Who is 'little Benjamin'?",
     "sides": [
      {
-      "view": "Simply all the people of Israel",
-      "who": [
-       "John Wesley"
+      "position": "The smallest tribe, near Zion",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Spurgeon"
       ]
      },
      {
-      "view": "The congregations sprung from the patriarchal head waters &mdash; though a literal sense would be preferable",
-      "who": [
-       "Charles Ellicott"
+      "position": "Paul, last of the apostles",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "Not the tribe, but Christ's progress in the world",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -1276,23 +1313,22 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Identifies little Benjamin as the Apostle Paul, arguing from his tribe, his youth at conversion, and his reported shortness"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the damsels and timbrels as the Churches and the chastened flesh, and Benjamin as Paul."
    }
   ],
   "themes": [
-   "procession",
-   "ark",
-   "music",
-   "congregation",
-   "tribes",
-   "Zion"
+   "the goings of my God",
+   "the singers before",
+   "bless God in the congregations",
+   "little Benjamin",
+   "the procession of the ark"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1309,94 +1345,70 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.47
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "28": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "28-29",
   "pericope_label": "Thy God hath commanded thy strength: strengthen, O God, that which thou hast wrought for us",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears God commending his Christ, the Virtue of God, by teaching and aiding, and the Temple as Jerusalem our free mother."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin warns against pride in victory; Gill hears the Messiah's strength sent out in the gospel."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB, Keil and Delitzsch and Poole on the strength of the united nation and the Hebrew for 'temple'."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on God's decree of strength and the wonder of his palace."
    }
   ],
   "debates": [
    {
-    "q": "Has God commanded the strength, or is he being asked to?",
+    "question": "To whom is 'commanded thy strength' addressed?",
     "sides": [
      {
-      "view": "A statement &mdash; the decree has already ordained the nation strong",
-      "who": [
-       "John Wesley",
-       "C.H. Spurgeon",
-       "John Gill"
+      "position": "The people of Israel",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Keil and Delitzsch",
+       "Calvin"
       ]
      },
      {
-      "view": "A petition, with the Greek and the ancient versions: ordain, O God, thy strength",
-      "who": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Which temple draws the kings with their presents?",
-    "sides": [
-     {
-      "view": "The temple Solomon would build",
-      "who": [
-       "John Wesley",
-       "C.H. Spurgeon"
+      "position": "The Messiah, or the churches and their leaders",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "The second temple &mdash; which dates the psalm to its rebuilding or re-dedication",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "No building at all, but the spiritual temple built of believers",
-      "who": [
-       "John Gill"
+      "position": "Christ the Virtue of God",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -1404,22 +1416,21 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Holds that the material temple, once demolished after the Messiah entered it, will never be rebuilt"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the command of strength as God commending his Christ, and the temple as the heavenly Jerusalem."
    }
   ],
   "themes": [
-   "strength",
-   "temple",
-   "tribute",
-   "nations",
-   "prayer",
-   "dating"
+   "thy God hath commanded thy strength",
+   "strengthen what thou hast wrought",
+   "the temple at Jerusalem",
+   "kings bring presents",
+   "strength comes from above"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1437,83 +1448,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.49
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "30": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "30-31",
   "pericope_label": "Rebuke the company of spearmen: princes shall come out of Egypt",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine takes Egypt and Ethiopia for the faith of all nations, ambassadors as preachers, and the beasts of the cane as those who wrest Scripture."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill on the prayer for God to destroy, and Egypt and Ethiopia brought to Christ."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, JFB and Poole on 'beasts of the reed,' spearmen and the princes who come."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Spurgeon on the old enemy kept in check and a people gathered to Christ."
    }
   ],
   "debates": [
    {
-    "q": "Who is rebuked in this verse?",
+    "question": "What are 'the company of spearmen'?",
     "sides": [
      {
-      "view": "Egypt, under the emblem of the river beast the translators turned into spearmen",
-      "who": [
-       "Adam Clarke",
-       "Charles Ellicott",
-       "John Gill"
+      "position": "Armed enemies who use spears of reed, or the strongest nations as beasts",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "JFB",
+       "Poole"
       ]
      },
      {
-      "view": "Whoever will not bring presents &mdash; the fierce adversaries and their dependants",
-      "who": [
-       "John Wesley"
+      "position": "The crocodile or hippopotamus, emblem of Pharaoh",
+      "holders": [
+       "Clarke",
+       "Spurgeon"
+      ]
+     },
+     {
+      "position": "Those who twist the Scriptures",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "When are Egypt and Ethiopia brought in?",
+    "question": "When are princes to come out of Egypt?",
     "sides": [
      {
-      "view": "Under Solomon first, then at Pentecost and in the Ethiopian eunuch",
-      "who": [
-       "Adam Clarke"
+      "position": "In Solomon's time, and then under the gospel",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "In the latter day, when the kings of the earth turn Christian",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "It is only an idiom of hasty submission",
-      "who": [
-       "Charles Ellicott"
+      "position": "Under Christ, and in the conversion of the Gentiles",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Barnes",
+       "Augustine"
       ]
      }
     ]
@@ -1521,23 +1539,22 @@
   ],
   "outliers": [
    {
-    "who": "John Gill",
-    "view": "Offers the church of Rome, spiritually and mystically Egypt, as the Egypt whose princes come out"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the beasts as those who wrest Scripture and Egypt and Ethiopia as the faith of every nation."
    }
   ],
   "themes": [
-   "Egypt",
-   "rebuke",
-   "submission",
-   "Gentiles",
-   "conversion",
-   "emblem"
+   "beasts of the reed",
+   "pieces of silver",
+   "princes out of Egypt",
+   "Ethiopia stretches out her hands",
+   "ambassadors of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1554,93 +1571,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.57
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "32": {
   "voices": [
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.H. Spurgeon"
   ],
   "range": "32-35",
   "pericope_label": "Sing unto God, ye kingdoms of the earth: O God, thou art terrible out of thy holy places",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears faith before works, Christ ascended to the East, the Israel of God and Israel as 'seeing God.'"
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill on the calling of the Gentiles and the strength ascribed to the Messiah."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes and Poole on the kingdoms called to sing, the heavens of heavens and the holy places."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Spurgeon and MHCC on the Gentiles joined to the church, singing and the glory that is God's."
    }
   ],
   "debates": [
    {
-    "q": "What is the mighty voice God sends out?",
+    "question": "Who is called to sing in v.32?",
     "sides": [
      {
-      "view": "Thunder &mdash; either in general or the thunder of Sinai",
-      "who": [
-       "Matthew Henry",
-       "Adam Clarke",
-       "C.H. Spurgeon"
+      "position": "All the nations as converted to the true God",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Henry",
+       "Poole"
       ]
      },
      {
-      "view": "The gospel, published by Christ and his apostles",
-      "who": [
-       "John Wesley"
+      "position": "The kingdoms of the world converted to Christ",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Those who have faith that goes before works",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "In what sense is God terrible out of his holy places?",
+    "question": "Who is the Israel over whom his excellency is?",
     "sides": [
      {
-      "view": "Out of the sanctuary and out of heaven, in consuming splendour and in storm",
-      "who": [
-       "Adam Clarke"
+      "position": "The people of God Israel, protected by him",
+      "holders": [
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "view": "Out of Zion, the plural meaning no more than that",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "In vengeance on antichrist &mdash; or else the word means reverend",
-      "who": [
-       "John Gill"
+      "position": "The Israel of God, sons of promise",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -1648,23 +1659,22 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Holds that because song is so sweet a thing it ought to be wholly the Lord&rsquo;s, a secular concert being almost a sacrilege"
+    "voice": "Augustine of Hippo",
+    "note": "Takes the verse to teach that faith goes before works and Israel as the people who see God."
    }
   ],
   "themes": [
-   "doxology",
-   "kingdoms",
-   "thunder",
-   "majesty",
-   "ascension",
-   "praise"
+   "kingdoms of the earth sing",
+   "the heaven of heavens",
+   "ascribe strength to God",
+   "terrible out of thy holy places",
+   "strength given to his people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1681,8 +1691,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  }

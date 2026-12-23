@@ -1,97 +1,90 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
    "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "C.H. Spurgeon",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Augustine of Hippo"
   ],
   "range": "1-2",
   "pericope_label": "Do ye indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons of men?",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott, and Keil and Delitzsch weigh the title, the word rendered congregation and the weighing of violence."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Poole, Henry and Spurgeon read corrupt judges under Saul, sinning from the heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley follows Poole; Clarke follows Bishop Patrick&rsquo;s council of Saul and the irony of the question."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Gill and Calvin read the heart as the shop of wickedness and the challenge to the enemies."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the golden rule written in the heart."
    }
   ],
   "debates": [
    {
-    "q": "What does the word rendered congregation mean?",
+    "question": "Who is addressed in verse 1?",
     "sides": [
      {
-      "view": "Read it as gods, the standing title of judges &mdash; and take sons of men as object",
-      "who": [
-       "Charles Ellicott"
+      "position": "A congregation or band of judges and counsellors",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke"
       ]
      },
      {
-      "view": "A sheaf, hence a bench &mdash; or else silence, making the charge one of complicity",
-      "who": [
-       "John Gill"
+      "position": "Gods, the judges and rulers of the earth",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Undecidable on its own; the parallelism must settle the line",
-      "who": [
-       "John Calvin"
+      "position": "The dumb: are ye dumb?",
+      "holders": [
+       "JFB"
       ]
      }
     ]
    },
    {
-    "q": "Which persecution is behind the psalm?",
+    "question": "On what occasion?",
     "sides": [
      {
-      "view": "Saul&rsquo;s, and the council that condemned David for treason",
-      "who": [
-       "Adam Clarke",
-       "Matthew Henry",
-       "John Wesley"
+      "position": "Saul&rsquo;s persecution",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Clarke",
+       "Henry"
       ]
      },
      {
-      "view": "Absalom&rsquo;s revolt, later than the psalms it is bound up with",
-      "who": [
+      "position": "Absalom&rsquo;s administration of justice",
+      "holders": [
        "Keil and Delitzsch"
       ]
      }
@@ -100,22 +93,21 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Turns the question into an argument from natural law: no one was ever ignorant of justice, and the tables were written only because men had deserted their own hearts"
+    "voice": "Keil and Delitzsch",
+    "note": "Place the psalm in Absalom&rsquo;s time and read the first word as &ldquo;ye gods.&rdquo;"
    }
   ],
   "themes": [
-   "justice",
-   "corruption",
-   "judges",
-   "conscience",
-   "natural law",
-   "complicity"
+   "unjust judges",
+   "speak righteousness",
+   "wickedness in the heart",
+   "scales of violence",
+   "the golden rule"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -133,77 +125,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "John Calvin",
+   "John Gill",
+   "Keil and Delitzsch",
+   "C.H. Spurgeon"
   ],
   "range": "3-5",
   "pericope_label": "The wicked are estranged from the womb: they are like the deaf adder that stoppeth her ear",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read original corruption from the womb and poison of the tongue."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read native corruption, the serpent&rsquo;s venom and the deafness only God removes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes, JFB, and Keil and Delitzsch explain the generality of the wicked, the adder and the charmers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley follows Poole; Clarke follows Kennicott, taking verses 3-5 as God&rsquo;s answer."
    }
   ],
   "debates": [
    {
-    "q": "How early does the estrangement begin?",
+    "question": "Is &ldquo;estranged from the womb&rdquo; literal?",
     "sides": [
      {
-      "view": "From conception &mdash; the original corruption of nature",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "Strictly: native corruption from birth",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Calvin",
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "view": "Inferred backwards: vice this mature must have been cradled in the crib",
-      "who": [
-       "Charles Ellicott"
+      "position": "Hyperbole for early and hardened wickedness",
+      "holders": [
+       "Ellicott",
+       "JFB",
+       "Barnes"
       ]
      }
     ]
    },
    {
-    "q": "Is serpent charming a real art?",
+    "question": "Is verses 3-5 God&rsquo;s answer?",
     "sides": [
      {
-      "view": "A fact beyond reasonable dispute, attested by scripture and the poets",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Doubtful &mdash; the psalmist borrows the appearance without endorsing the practice",
-      "who": [
-       "John Gill"
+      "position": "Yes, the answer of Jehovah to the question of verses 1-2",
+      "holders": [
+       "Clarke (Kennicott)"
       ]
      }
     ]
@@ -211,22 +206,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Passes on Kennicott&rsquo;s division of the psalm into speeches, making these three verses God&rsquo;s own reply to the opening challenge"
+    "voice": "Adam Clarke",
+    "note": "Cites Kennicott that verses 3-5 are the answer of Jehovah to the opening question."
    }
   ],
   "themes": [
-   "depravity",
-   "slander",
-   "obstinacy",
-   "poison",
-   "serpents",
-   "judgment"
+   "estranged from the womb",
+   "original sin",
+   "serpent’s poison",
+   "deaf adder",
+   "charmers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -244,88 +238,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "6": {
   "voices": [
+   "John Calvin",
    "Matthew Henry",
    "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "6-7",
   "pericope_label": "Break their teeth, O God, in their mouth: let them melt away as waters which run continually",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Calvin and Gill read the prayer as the Lord&rsquo;s vengeance for injured innocence and the breaking of teeth as breaking slander."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole and Spurgeon read a public-spirited prayer that disables and spares for repentance."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch explain the teeth, the torrent and the arrows."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley follow Saul&rsquo;s courtiers as lions and the melting waters."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine says their own mouths pass sentence on them, and heresies run dry like torrents."
    }
   ],
   "debates": [
    {
-    "q": "What are the teeth that are to be broken?",
+    "question": "How may the imprecation be prayed?",
     "sides": [
      {
-      "view": "Their speech &mdash; calumny and detraction, the tongue&rsquo;s instruments",
-      "who": [
-       "John Gill"
+      "position": "Not from private revenge but a public spirit, after asserting integrity, leaving room for repentance",
+      "holders": [
+       "Calvin",
+       "Henry"
       ]
      },
      {
-      "view": "A lion&rsquo;s teeth, or a serpent&rsquo;s fangs &mdash; the means of violence",
-      "who": [
-       "Adam Clarke",
-       "C.H. Spurgeon",
-       "Charles Ellicott"
+      "position": "Only to disable the enemy&rsquo;s power for harm",
+      "holders": [
+       "Spurgeon",
+       "Poole"
       ]
      }
     ]
    },
    {
-    "q": "Whose bow is bent in the second verse?",
+    "question": "Who bends the bow?",
     "sides": [
      {
-      "view": "The enemy&rsquo;s, and the prayer is that his arrows fall short",
-      "who": [
-       "Matthew Henry",
-       "Adam Clarke"
+      "position": "The enemy, whose arrows fall powerless",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Clarke"
       ]
      },
      {
-      "view": "God&rsquo;s, going forth to war against the persecutors",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "God, against them",
+      "holders": [
+       "Clarke (some apply)"
       ]
      }
     ]
@@ -333,22 +329,21 @@
   ],
   "outliers": [
    {
-    "who": "Matthew Henry",
-    "view": "Notes what the imprecation stops short of asking: not break their necks, but their teeth &mdash; let them live to repent, and let the people not forget"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the broken teeth as God making their own mouths bear witness against them."
    }
   ],
   "themes": [
    "imprecation",
-   "violence",
-   "slander",
-   "judgment",
-   "disarming",
-   "providence"
+   "break their teeth",
+   "melting waters",
+   "arrows cut in pieces",
+   "prayer for disabling of enemies"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -366,87 +361,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "8": {
   "voices": [
-   "C.H. Spurgeon",
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "C.H. Spurgeon",
+   "Matthew Henry",
+   "John Calvin",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "8-9",
   "pericope_label": "As a snail which melteth: before your pots can feel the thorns, he shall take them away as with a whirlwind",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch explain snail, buckthorn and the corrupt text of verse 9."
+   },
+   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Spurgeon and Henry read the snail as self-consuming and the sudden ruin of the wicked."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill read God&rsquo;s power to crush the mightiest and the snail&rsquo;s trail."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley read the sudden whirlwind of wrath and taking away alive as Korah."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the bramble as pleasant sin and the wax as lust&rsquo;s own fire."
    }
   ],
   "debates": [
    {
-    "q": "What does the image of the pots and thorns convey?",
+    "question": "How is verse 9 to be read?",
     "sides": [
      {
-      "view": "A meal that never cooks &mdash; the fire out before the pot is warm",
-      "who": [
-       "C.H. Spurgeon",
-       "Charles Ellicott"
+      "position": "Pots feel the fire of thorns before the wicked are swept away",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Barnes",
+       "Gill"
       ]
      },
      {
-      "view": "The speed of the wrath &mdash; consumed within a moment of the kindling",
-      "who": [
-       "Adam Clarke",
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Is the verse translatable as it stands?",
-    "sides": [
-     {
-      "view": "No &mdash; the text resists translation and must be emended",
-      "who": [
-       "Charles Ellicott"
+      "position": "Thorns never reach full growth (the other sense of the Hebrew)",
+      "holders": [
+       "Calvin",
+       "Ellicott (as ancient versions)"
       ]
      },
      {
-      "view": "Yes, and the sense is plain enough from the picture",
-      "who": [
-       "John Gill",
-       "Adam Clarke",
-       "John Wesley"
+      "position": "Text changed: before thorns make your pots ready",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -454,22 +441,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Concludes the text is corrupt beyond translation, objecting that a kettle might feel the fire but could hardly be said to feel the fuel"
+    "voice": "Charles Ellicott",
+    "note": "Says the text as it stands resists translation and proposes a small emendation."
    }
   ],
   "themes": [
-   "dissolution",
-   "suddenness",
-   "judgment",
-   "frustration",
-   "wrath",
-   "prophecy"
+   "the snail that melts",
+   "untimely birth",
+   "pots and thorns",
+   "whirlwind",
+   "sin as bramble"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -487,82 +473,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.6
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "10": {
   "voices": [
+   "John Calvin",
+   "C.H. Spurgeon",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Augustine of Hippo"
   ],
   "range": "10-11",
   "pericope_label": "The righteous shall rejoice when he seeth the vengeance: verily there is a reward for the righteous",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill say the joy is holy, from zeal for God&rsquo;s justice and not private hatred."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Spurgeon and Poole say the righteous take no hand in revenge but rejoice to see justice done and God vindicated."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott, and Keil and Delitzsch read the joy as approval of justice, in David&rsquo;s own history."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke says vindictive notes are alien to the Gospel and not to be imitated; Wesley repeats Poole."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads the washing in blood spiritually, as the just man growing by seeing the sinner&rsquo;s punishment."
    }
   ],
   "debates": [
    {
-    "q": "What is the righteous man rejoicing at?",
+    "question": "How can the righteous rejoice at vengeance?",
     "sides": [
      {
-      "view": "The glory of divine justice, not the suffering itself",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "Holy zeal for God&rsquo;s justice, not private revenge",
+      "holders": [
+       "Calvin",
+       "Spurgeon",
+       "Gill",
+       "Poole",
+       "Barnes"
       ]
      },
      {
-      "view": "The evidence it gives of providence and of God&rsquo;s care for his own",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "How is the washing of the feet to be taken?",
-    "sides": [
-     {
-      "view": "Literally &mdash; blood so near the door that he cannot walk out dry-shod",
-      "who": [
-       "Adam Clarke"
+      "position": "The vindictive note belongs to an earlier dispensation and is not to be imitated",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "Hypothetically &mdash; he might do it, if he pleased, so great is the slaughter",
-      "who": [
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "As a picture only: wading deep in blood",
-      "who": [
-       "Charles Ellicott"
+      "position": "The washing is spiritual: the just grow by seeing sin punished",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -570,22 +552,20 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Disowns the verse&rsquo;s spirit outright, holding everything vindictive in the psalms alien to the gospel and not to be imitated under our dispensation"
+    "voice": "Adam Clarke",
+    "note": "Says the vindictive passages are alien to the spirit of the Gospel and not to be imitated."
    }
   ],
   "themes": [
-   "vengeance",
-   "joy",
-   "justice",
-   "reward",
-   "providence",
-   "imprecation"
+   "joy at justice",
+   "washing in blood",
+   "a reward for the righteous",
+   "God judges in the earth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -603,8 +583,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

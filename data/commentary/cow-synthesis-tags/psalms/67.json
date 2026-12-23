@@ -1,15 +1,16 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
+   "C.H. Spurgeon",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Matthew Poole",
+   "Augustine of Hippo"
   ],
   "range": "1-2",
   "pericope_label": "God be merciful unto us, and bless us; and cause his face to shine upon us",
@@ -17,82 +18,71 @@
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "summary": "Augustine hears the blessing as the rain and our blessing as the fruit, and the way as Christ."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin and Gill read the prayer as the enlargement of the Church to the Gentiles and the way as covenant and grace."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Clarke and Keil and Delitzsch on the occasion, the priestly benediction and the mission of Israel to the nations."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Henry, Poole and Spurgeon on praying 'us', the nations' knowledge of the way, and blessing flowing out from the church."
    }
   ],
   "debates": [
    {
-    "q": "What occasion produced the psalm?",
+    "question": "What is 'thy way' that the nations are to know?",
     "sides": [
      {
-      "view": "Unsettled &mdash; but plainly a prayer of the old church for the Messiah",
-      "who": [
-       "John Calvin"
+      "position": "Christ himself",
+      "holders": [
+       "Augustine"
       ]
      },
      {
-      "view": "The return from Babylon, foretelling the conversion of the Gentiles",
-      "who": [
-       "Adam Clarke"
+      "position": "God's covenant of grace and the Gospel",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Clarke"
       ]
      },
      {
-      "view": "A harvest already gathered in, read as a pledge of the mission to the world",
-      "who": [
+      "position": "The true religion, the way of salvation",
+      "holders": [
+       "Poole",
+       "Wesley",
        "Keil and Delitzsch"
       ]
      }
     ]
    },
    {
-    "q": "Who is included in the us that is blessed?",
+    "question": "What is the setting of the psalm?",
     "sides": [
      {
-      "view": "All saints &mdash; the plural is the point, as in Our Father",
-      "who": [
-       "Matthew Henry",
-       "C.H. Spurgeon"
+      "position": "A harvest thanksgiving with a world mission",
+      "holders": [
+       "Keil and Delitzsch"
       ]
      },
      {
-      "view": "Israel first, so that the Gentiles may be allured by what they see",
-      "who": [
-       "John Wesley",
-       "John Gill"
+      "position": "After Hezekiah's deliverance",
+      "holders": [
+       "Barnes (citing Venema)"
+      ]
+     },
+     {
+      "position": "The return from Babylon",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -100,23 +90,22 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Makes blessing reciprocal husbandry &mdash; God&rsquo;s blessing is the rain and ours the fruit, and we are at once his vineyard and his building"
+    "voice": "Augustine of Hippo",
+    "note": "Takes the blessing as God's rain and our blessing as the fruit given back to the husbandman."
    }
   ],
   "themes": [
-   "blessing",
-   "mercy",
-   "mission",
-   "the nations",
-   "salvation",
-   "prayer"
+   "be merciful unto us",
+   "the priestly blessing",
+   "thy way upon earth",
+   "salvation among all nations",
+   "the mission of the church"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
-   "grade": "A",
+   "generated": "2026-12-22",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -133,78 +122,69 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "John Calvin",
+   "Albert Barnes",
    "Adam Clarke",
+   "C.H. Spurgeon",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Augustine of Hippo",
+   "John Wesley"
   ],
   "range": "3-5",
   "pericope_label": "Let the people praise thee, O God: O let the nations be glad and sing for joy",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine hears the nations' confession as joy and the new song as belonging to all nations."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill: the nations' praise as a new event, confession of sins and Christ, righteous government."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Clarke, Ellicott and Keil and Delitzsch on the repetition, 'confess' and the mild government."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole, MHCC and Spurgeon on the nations forsaking idols, led as sheep by the Shepherd."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: God leads the nations gently as a shepherd."
    }
   ],
   "debates": [
    {
-    "q": "Whose praise does the refrain call for?",
+    "question": "What kind of judging is it that makes the nations glad?",
     "sides": [
      {
-      "view": "The Jews first, and the nations in the verse that follows",
-      "who": [
-       "John Gill"
+      "position": "Righteous and mild government",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes",
+       "Poole"
       ]
      },
      {
-      "view": "The Gentiles, once God&rsquo;s way is known on earth",
-      "who": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What kind of rule is promised the nations?",
-    "sides": [
-     {
-      "view": "Shepherding &mdash; the verb is lead, and gently, not with rigour",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley"
-      ]
-     },
-     {
-      "view": "Government &mdash; laws founded on his word, judgment, justice and equity",
-      "who": [
-       "Adam Clarke"
+      "position": "Judgment on Christ's enemies and the defence of his people",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -212,22 +192,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Reads the Selah as a factual claim and asserts that every nation receiving the gospel has been bettered politically as well as spiritually"
+    "voice": "Augustine of Hippo",
+    "note": "Sets the tortured criminal's confession against the faithful's confession to God, and the new song as belonging to all nations."
    }
   ],
   "themes": [
-   "praise",
-   "the nations",
-   "conversion",
-   "justice",
-   "harvest",
-   "blessing"
+   "let the people praise thee",
+   "confession and thanksgiving",
+   "the nations glad",
+   "righteous judging",
+   "the Shepherd who leads"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -245,77 +224,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.71
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "6": {
   "voices": [
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "C.H. Spurgeon",
+   "Augustine of Hippo"
   ],
   "range": "6-7",
   "pericope_label": "Then shall the earth yield her increase; and God, even our own God, shall bless us",
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "John Gill"
-    ]
+    "summary": "Augustine reads the earth's fruit as the nations' confession, rained on by Christ's preaching."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Calvin and Gill: temporal blessing as a light to the nations; Gill reads the increase as the church's harvest and the Spirit as blessing."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch, Clarke and JFB on the tense of the verb and the harvest as a type."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Spurgeon on the curse removed and the blessing ever renewed."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Wesley: when the earth turns to God, God lifts his curse from it."
    }
   ],
   "debates": [
    {
-    "q": "Is the increase of the earth literal or spiritual?",
+    "question": "Is the earth's increase a harvest past, a harvest to come, or the church's fruit?",
     "sides": [
      {
-      "view": "Spiritual &mdash; the church is the ground, the preached word the seed",
-      "who": [
-       "John Gill"
+      "position": "A harvest already given as a pledge",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      },
      {
-      "view": "Literal soil, made fertile as the gospel enlightens and improves those who work it",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "A future prosperity with true religion",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The church's fruit of converts",
+      "holders": [
+       "Gill",
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "q": "Is the increase promised or already given?",
+    "question": "Is the triple 'God' a reference to the Trinity?",
     "sides": [
      {
-      "view": "Already &mdash; read with the Greek and Latin, the land hath yielded her increase",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Still to come, when the nations are converted",
-      "who": [
-       "John Gill",
-       "John Wesley"
+      "position": "Yes",
+      "holders": [
+       "Clarke (reporting many fathers)",
+       "Gill"
       ]
      }
     ]
@@ -323,22 +316,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Finds the Trinity in the threefold repetition of the divine name, quoting the Old Psalter&rsquo;s distribution of the three blessings to Father, Son and Holy Ghost"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the earth's fruit as the nations' confession and the rain as Christ's preaching, both mercy and thunder."
    }
   ],
   "themes": [
-   "harvest",
-   "blessing",
-   "the nations",
-   "providence",
-   "fruitfulness",
-   "doxology"
+   "the earth yields her increase",
+   "the curse lifted",
+   "God, our own God",
+   "the Trinity in the blessing",
+   "all the ends of the earth fear him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -356,8 +348,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

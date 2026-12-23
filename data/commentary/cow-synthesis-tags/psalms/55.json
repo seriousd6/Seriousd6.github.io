@@ -1,106 +1,84 @@
 {
  "1": {
   "voices": [
-   "Augustine of Hippo",
-   "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
+   "Matthew Poole",
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "C.H. Spurgeon",
+   "Matthew Henry",
+   "Augustine of Hippo",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Adam Clarke"
   ],
   "range": "1-3",
   "pericope_label": "Give ear to my prayer, O God; and hide not thyself from my supplication",
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": [
-     "Augustine of Hippo"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Spurgeon and Henry set the occasion at Absalom and Ahithophel, and Spurgeon and Henry hear the Son of David in the psalmist."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, and Keil and Delitzsch work from the Hebrew words and the occasion in the history of David."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Gill and Calvin read the enemy of verse 3 as Absalom or Ahithophel (Gill) or Saul (Calvin)."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the charges as the pretext of rebellion."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the evil men as the sufferer&rsquo;s exercise, not to be hated."
    }
   ],
   "debates": [
    {
-    "q": "Which crisis stands behind the complaint?",
+    "question": "What is the occasion of the psalm?",
     "sides": [
      {
-      "view": "Absalom&rsquo;s revolt, and the men who stirred the people up",
-      "who": [
-       "Matthew Henry",
-       "John Gill"
+      "position": "Absalom&rsquo;s rebellion and Ahithophel",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Gill",
+       "Keil and Delitzsch",
+       "Spurgeon"
       ]
      },
      {
-      "view": "Saul&rsquo;s threatenings against an innocent man",
-      "who": [
-       "John Calvin"
-      ]
-     },
-     {
-      "view": "The standing method of insurrection &mdash; slander the sovereign first",
-      "who": [
-       "Adam Clarke",
-       "John Wesley"
+      "position": "Saul&rsquo;s persecution",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
    },
    {
-    "q": "What is the mourning that makes a noise?",
+    "question": "What does &ldquo;they cast iniquity upon me&rdquo; mean?",
     "sides": [
      {
-      "view": "Restlessness &mdash; a verb used only of roving, and a compulsion to roar",
-      "who": [
-       "Charles Ellicott",
+      "position": "False charges laid to his account",
+      "holders": [
+       "Clarke",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Mischief rolled down on him like stones",
+      "holders": [
+       "Ellicott",
        "Keil and Delitzsch"
-      ]
-     },
-     {
-      "view": "Grief given vent, and the better for it",
-      "who": [
-       "Matthew Henry",
-       "C.H. Spurgeon"
-      ]
-     },
-     {
-      "view": "Sheer agitation, heard in the guttural sound of the word",
-      "who": [
-       "Adam Clarke"
       ]
      }
     ]
@@ -108,22 +86,21 @@
   ],
   "outliers": [
    {
-    "who": "Augustine of Hippo",
-    "view": "Reads the superscription rather than the trouble: the end is Christ, and the end that perfects, not the end that consumes"
+    "voice": "John Calvin",
+    "note": "Takes the enemy&rsquo;s voice as Saul&rsquo;s threatenings and judges the false-accusation reading strained."
    }
   ],
   "themes": [
-   "prayer",
-   "distress",
-   "betrayal",
-   "slander",
-   "restlessness",
-   "lament"
+   "prayer in distress",
+   "the occasion of the psalm",
+   "Ahithophel and Judas",
+   "complaint to God",
+   "slander"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -141,17 +118,24 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "4": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo",
+   "John Gill",
+   "C.H. Spurgeon",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "4-8",
   "pericope_label": "My heart is sore pained within me: oh that I had wings like a dove",
@@ -159,70 +143,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin reads the terror as the weakness of the strongest; Gill hears Christ in the garden."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the dove&rsquo;s flight as longing for rest and send the troubled to God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch explain the words for pain, pinion and shelter."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Clarke notes the escape beyond the Jordan."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine takes fear of death as the fear of hatred, and the dove as love."
    }
   ],
   "debates": [
    {
-    "q": "Why a dove, of all birds?",
+    "question": "What does the dove&rsquo;s rest mean?",
     "sides": [
      {
-      "view": "The rock pigeon, which nests in cliffs and ravines far from men",
-      "who": [
-       "Charles Ellicott"
+      "position": "Relief from enemies, a place to dwell",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Henry",
+       "Ellicott",
+       "JFB"
       ]
      },
      {
-      "view": "Its defencelessness and its speed, which outstrips the hawk",
-      "who": [
-       "John Calvin",
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Doves that may have flown past him as he spoke",
-      "who": [
-       "Adam Clarke"
+      "position": "Rest with Christ, or in the conscience with God",
+      "holders": [
+       "Augustine",
+       "Spurgeon"
       ]
      }
     ]
    },
    {
-    "q": "What does the collapse of nerve show?",
+    "question": "Is the wish to flee right?",
     "sides": [
      {
-      "view": "That the fortitude of the greatest servants of God fails under close combat",
-      "who": [
-       "John Calvin"
+      "position": "A vain wish; better to face the danger and rest on God",
+      "holders": [
+       "Spurgeon"
       ]
      },
      {
-      "view": "An exact anatomy of a wounded heart, unmatched elsewhere",
-      "who": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "A foreshadowing of Christ in the garden, sorrowful unto death",
-      "who": [
-       "John Gill"
+      "position": "The words of a man driven to desperation, sympathetically read",
+      "holders": [
+       "Calvin",
+       "Henry"
       ]
      }
     ]
@@ -230,25 +210,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Sets beside the verse a passage from Seneca&rsquo;s Octavia, in Latin with his son&rsquo;s verse translation, wishing for Philomel&rsquo;s wings"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the fear of death as the fear of hating a brother, a death of the soul."
    }
   ],
   "themes": [
-   "fear",
-   "flight",
-   "refuge",
+   "terror and weakness of the strong",
+   "wings of a dove",
+   "longing for rest",
    "wilderness",
-   "weakness",
-   "deliverance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Christ in the garden"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -266,20 +242,25 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "9": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "C.H. Spurgeon",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "9-11",
   "pericope_label": "Destroy, O Lord, and divide their tongues: for I have seen violence and strife in the city",
@@ -287,71 +268,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin reads the city as the open state of the country; Gill hears the enemies of Christ swallowed up."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Poole, Spurgeon and Henry read the answered prayer in the division of Absalom&rsquo;s counsels and the hanging of Ahithophel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB, and Keil and Delitzsch explain swallow up, the Babel allusion and the personified or human watchers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke and Wesley see the prayer answered in Hushai&rsquo;s counsel."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine sets Babel against Pentecost and says the wish is not of anger."
    }
   ],
   "debates": [
    {
-    "q": "What does the opening imperative ask for?",
+    "question": "Who or what goes about the walls?",
     "sides": [
      {
-      "view": "Swallow up &mdash; with the object left to be supplied",
-      "who": [
-       "Charles Ellicott",
-       "John Gill"
+      "position": "Violence and strife personified",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Wesley",
+       "Gill",
+       "Barnes"
       ]
      },
      {
-      "view": "Divide, on a conjecture that the two verbs were once one repeated word",
-      "who": [
-       "John Calvin"
+      "position": "The Absalomite spies and watchers",
+      "holders": [
+       "Keil and Delitzsch"
       ]
      }
     ]
    },
    {
-    "q": "Who goes about the city walls day and night?",
+    "question": "Which city is meant?",
     "sides": [
      {
-      "view": "Violence and strife themselves, personified and prowling",
-      "who": [
-       "Charles Ellicott",
-       "John Wesley",
-       "John Gill"
+      "position": "Jerusalem, in Absalom&rsquo;s rebellion",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Henry",
+       "Gill"
       ]
      },
      {
-      "view": "The conspirators, plotting and sowing dissension",
-      "who": [
-       "Adam Clarke",
-       "C.H. Spurgeon",
-       "Matthew Henry"
+      "position": "Any city; a mark of open wickedness",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
@@ -359,22 +336,21 @@
   ],
   "outliers": [
    {
-    "who": "John Calvin",
-    "view": "Warns that had the complaint run on it would have sanctioned a barren species of comfort, and that not every exclamation at prayer can be justified"
+    "voice": "Keil and Delitzsch",
+    "note": "Call the picture of violence and strife walking the walls a comical idea and read watchers."
    }
   ],
   "themes": [
-   "imprecation",
-   "division",
-   "sedition",
-   "corruption",
-   "judgment",
-   "lament"
+   "divide their tongues",
+   "Babel and Pentecost",
+   "Ahithophel’s counsel turned",
+   "violence in the city",
+   "prayer for the failure of conspiracy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -392,87 +368,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Calvin",
+   "John Gill",
+   "Keil and Delitzsch",
+   "C.H. Spurgeon",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo"
   ],
   "range": "12-14",
   "pericope_label": "For it was not an enemy that reproached me: but it was thou, a man mine equal",
   "schools": [
    {
-    "school": "reformed",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Clarke and Wesley say Ahithophel is meant and set the equality in reputation for wisdom."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read Ahithophel, with Judas as his antitype, and hear hypocrisy in the visible church."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Gill reads Ahithophel and typically Judas; Calvin will not name the traitor."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott, JFB and Keil and Delitzsch explain the three titles and hear Judas in the second David."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine hears the friend who has set up another house against the house of God."
    }
   ],
   "debates": [
    {
-    "q": "Who is the friend who turned?",
+    "question": "Who is the friend who turned?",
     "sides": [
      {
-      "view": "Ahithophel, the mover of the whole conspiracy",
-      "who": [
-       "Adam Clarke",
-       "John Wesley",
-       "John Gill"
+      "position": "Ahithophel, with Judas as antitype",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Wesley",
+       "Barnes",
+       "Gill",
+       "Keil and Delitzsch",
+       "Spurgeon",
+       "Henry"
       ]
      },
      {
-      "view": "Not Ahithophel &mdash; some unnamed courtier, or several",
-      "who": [
-       "John Calvin"
+      "position": "Unnamed: a courtier or several, not Ahithophel",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
    },
    {
-    "q": "What does a man mine equal mean?",
+    "question": "What is meant by a man mine equal?",
     "sides": [
      {
-      "view": "A man of my assessment &mdash; of the same weight in society",
-      "who": [
-       "Charles Ellicott"
+      "position": "Equal in reputation for wisdom and influence",
+      "holders": [
+       "Poole",
+       "Wesley"
       ]
      },
      {
-      "view": "Equal not in power but in reputation for wisdom and influence",
-      "who": [
-       "John Wesley"
+      "position": "Of my own standing or assessment",
+      "holders": [
+       "Ellicott",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Equal-souled",
+      "holders": [
+       "Barnes (Septuagint)"
       ]
      }
     ]
@@ -480,25 +470,25 @@
   ],
   "outliers": [
    {
-    "who": "John Calvin",
-    "view": "Denies the psalm belongs to Absalom&rsquo;s revolt at all, and refuses to name the traitor where every other voice names Ahithophel"
+    "voice": "John Calvin",
+    "note": "Does not think Ahithophel is meant, and leaves the traitor unnamed."
+   },
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Hears the friend as one who has set up another house against the house of God."
    }
   ],
   "themes": [
-   "betrayal",
-   "friendship",
-   "treachery",
-   "intimacy",
-   "counsel",
-   "reproach"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "betrayal by a friend",
+   "Ahithophel",
+   "Judas",
+   "sweet counsel",
+   "hypocrisy in worship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -516,87 +506,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "C.H. Spurgeon",
+   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "C.I. Scofield",
+   "Augustine of Hippo",
+   "John Gill"
   ],
   "range": "15",
   "pericope_label": "Let death seize upon them, and let them go down quick into hell",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, JFB, Ellicott and Scofield render &ldquo;desolations are upon them&rdquo; or &ldquo;the grave.&rdquo;"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin defends the prayer as the Spirit&rsquo;s, free of revenge; Barnes finds in the reason clause no evidence that David cherished malice. Gill names Ahithophel, Judas and the beast."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon limit the prayer to inspired cases and read it as prophecy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Clarke reads a prediction fulfilled in Absalom&rsquo;s defeat; Wesley follows Poole."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine reads going down living as perishing while knowing it."
    }
   ],
   "debates": [
    {
-    "q": "May such a prayer be prayed?",
+    "question": "Is verse 15 a prayer or a statement?",
     "sides": [
      {
-      "view": "Yes, but only as David prayed it &mdash; in God&rsquo;s cause, by the Spirit, not in resentment",
-      "who": [
-       "John Calvin"
+      "position": "A statement of fact or prediction: desolations are upon them",
+      "holders": [
+       "Barnes",
+       "JFB",
+       "Ellicott",
+       "Clarke",
+       "Spurgeon (one reading)"
       ]
      },
      {
-      "view": "Yes, as a soldier&rsquo;s just prayer in a defensive war &mdash; though Jesus would not pray so",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "A prayer, given by the Spirit and free of revenge",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Henry"
       ]
      }
     ]
    },
    {
-    "q": "What does the opening verb ask?",
+    "question": "May the believer copy it?",
     "sides": [
      {
-      "view": "Desolations upon them, by the written text",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "That death exact payment, as a creditor from a debtor",
-      "who": [
-       "John Gill",
-       "Adam Clarke",
-       "John Calvin"
+      "position": "Not as a pattern against personal enemies",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Calvin"
       ]
      }
     ]
@@ -604,22 +595,21 @@
   ],
   "outliers": [
    {
-    "who": "C.H. Spurgeon",
-    "view": "Suggests the verse need not be an imprecation at all, but a confident expectation of what God would do"
+    "voice": "Albert Barnes",
+    "note": "Argues that translators have wrongly inserted a wish where the Hebrew states a fact."
    }
   ],
   "themes": [
    "imprecation",
-   "justice",
-   "judgment",
-   "apostasy",
-   "death",
-   "retribution"
+   "alive into the grave",
+   "Korah, Dathan and Abiram",
+   "Ahithophel and Absalom",
+   "prophecy of judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -637,84 +627,69 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.59
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "C.H. Spurgeon",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Adam Clarke",
    "John Gill",
-   "Adam Clarke"
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "Albert Barnes"
   ],
   "range": "16-17",
   "pericope_label": "As for me, I will call upon God: evening, and morning, and at noon, will I pray",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
-   },
-   {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Matthew Henry",
-     "C.H. Spurgeon"
-    ]
+    "summary": "Spurgeon, Poole and Henry press frequent prayer at set hours as the habit of faith."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hold stated hours helpful to our infirmity but not binding."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Barnes read the three times as the whole day and not proof of a rule."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Adam Clarke"
-    ]
+    "summary": "Clarke notes the Hebrew order and the early Church&rsquo;s hours."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine hears the Body of Christ crying as one from the ends of the earth."
    }
   ],
   "debates": [
    {
-    "q": "Why fixed hours of prayer?",
+    "question": "Do the three times set a rule of prayer?",
     "sides": [
      {
-      "view": "Because we are indisposed to the duty and will drop it without a rule",
-      "who": [
-       "John Calvin"
+      "position": "Stated hours are a help to our weakness, not a binding rule",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "view": "Because they were the appointed Jewish hours, matched to the sacrifices",
-      "who": [
-       "John Gill",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "view": "Because where time sets a boundary we should set an altar-stone",
-      "who": [
-       "C.H. Spurgeon"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "What is it to cry aloud?",
-    "sides": [
-     {
-      "view": "Meditation first, then a voice whose earnestness further excites the heart",
-      "who": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "view": "Not volume at all &mdash; some cry aloud who never say a word",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "They mean the whole day, or prayer in distress, and prove no fixed habit",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes"
       ]
      }
     ]
@@ -722,22 +697,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Passes on the Old Psalter&rsquo;s reading, which makes the three hours commemorate the cross, the resurrection and the ascension"
+    "voice": "Clarke",
+    "note": "Cites the old English Psalter&rsquo;s Christ-centred turn of the three times."
    }
   ],
   "themes": [
-   "prayer",
-   "perseverance",
-   "confidence",
-   "devotion",
-   "worship",
-   "deliverance"
+   "call upon God",
+   "three times of prayer",
+   "confidence of answer",
+   "prayer against plots",
+   "stated hours"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -755,88 +729,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "18": {
   "voices": [
+   "Matthew Poole",
+   "John Wesley",
+   "Albert Barnes",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "C.H. Spurgeon",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Augustine of Hippo"
   ],
   "range": "18-19",
   "pericope_label": "He hath delivered my soul in peace: because they have no changes, therefore they fear not God",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Poole, Henry and Spurgeon read deliverance as certain, the angels as the many with him, and unbroken prosperity as hardening."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley follows Poole; Clarke says those without trials have little religion."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read a deliverance already experienced and the eternity of God as comfort."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Charles Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB discuss the tense, the corrupt text and the sense of changes."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the one before the ages as Christ."
    }
   ],
   "debates": [
    {
-    "q": "Who were the many that were with him?",
+    "question": "What does &ldquo;no changes&rdquo; mean?",
     "sides": [
      {
-      "view": "The angels encamped about those who fear the Lord",
-      "who": [
-       "John Wesley",
-       "John Calvin"
+      "position": "The wicked meet no reversals, and so do not fear God",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry",
+       "Clarke",
+       "JFB"
       ]
      },
      {
-      "view": "The enemies &mdash; many fighting against him",
-      "who": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "view": "Neither: with the Targum, many afflictions in which his Word gave support",
-      "who": [
-       "Adam Clarke"
+      "position": "God&rsquo;s own unchangeableness, which the wicked disregard",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "q": "Who has no changes?",
+    "question": "Who are the many with me?",
     "sides": [
      {
-      "view": "The wicked, who meet no reverses and so fear nothing",
-      "who": [
-       "Adam Clarke",
-       "John Wesley",
-       "Keil and Delitzsch"
+      "position": "The holy angels, or more with him than against him",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry"
       ]
      },
      {
-      "view": "God, in whom is no variableness &mdash; and they fear him even so",
-      "who": [
-       "Charles Ellicott"
+      "position": "The many fighting against him",
+      "holders": [
+       "Ellicott",
+       "JFB"
       ]
      }
     ]
@@ -844,22 +822,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Reassigns the changelessness from the wicked to God, and strikes the Selah as plainly out of place"
+    "voice": "Charles Ellicott",
+    "note": "Reads &ldquo;no changes&rdquo; as God&rsquo;s unchangeableness and calls the text of verse 18 corrupt."
    }
   ],
   "themes": [
-   "deliverance",
-   "providence",
-   "angels",
-   "prosperity",
-   "impenitence",
-   "eternity"
+   "delivered in peace",
+   "many with me",
+   "God abides of old",
+   "prosperity hardens",
+   "faith speaks as if done"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -877,90 +854,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
-   "C.H. Spurgeon",
-   "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Albert Barnes",
+   "C.H. Spurgeon",
+   "Matthew Henry",
+   "John Gill",
+   "Augustine of Hippo"
   ],
   "range": "20-21",
   "pericope_label": "The words of his mouth were smoother than butter, but war was in his heart",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Poole, Spurgeon and Henry read hypocrisy and flattery, Henry adding Satan&rsquo;s fair speech."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Ellicott and JFB explain the changes of number and the corrupt text."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the leader&rsquo;s treachery as Saul-like; Gill reads Ahithophel and Judas&rsquo; kiss."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Clarke reads Ahithophel and Absalom&rsquo;s arts at the gate."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the polluted Testament as the promise to the nations."
    }
   ],
   "debates": [
    {
-    "q": "Is one traitor meant, or a party?",
+    "question": "Who is the traitor of verses 20-21?",
     "sides": [
      {
-      "view": "One &mdash; the head of the conspiracy, singled out from the crew",
-      "who": [
-       "John Calvin",
-       "Charles Ellicott",
-       "Adam Clarke",
-       "John Gill"
+      "position": "Ahithophel, with Judas as antitype",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Gill",
+       "Ellicott"
       ]
      },
      {
-      "view": "The persons last mentioned, taken together",
-      "who": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "q": "Does the received text stand at the second verse?",
-    "sides": [
-     {
-      "view": "No &mdash; read smoother than butter is his face, with the Greek",
-      "who": [
-       "Charles Ellicott"
+      "position": "Absalom, whose arts Clarke also sees",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "Yes, and the mouth is the point: butter on the lips, war in the heart",
-      "who": [
-       "John Calvin",
-       "C.H. Spurgeon",
-       "Adam Clarke"
+      "position": "Saul&rsquo;s flatteries and courtiers",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
@@ -968,25 +931,21 @@
   ],
   "outliers": [
    {
-    "who": "Charles Ellicott",
-    "view": "Renders the broken covenant literally as perforated, citing Bishop Pearson that a bond was cancelled by driving a nail through it"
+    "voice": "Augustine of Hippo",
+    "note": "Reads the polluted Testament against those who confine the Church to one region."
    }
   ],
   "themes": [
    "treachery",
-   "flattery",
-   "covenant",
-   "hypocrisy",
-   "deceit",
-   "friendship"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "smooth words and drawn swords",
+   "Ahithophel",
+   "the kiss of Judas",
+   "false friends"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1004,19 +963,24 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.54
+    "checked_by": "self",
+    "expansion": 0.26
    }
   }
  },
  "22": {
   "voices": [
    "John Calvin",
-   "C.H. Spurgeon",
+   "Albert Barnes",
+   "Keil and Delitzsch",
    "John Gill",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
+   "C.H. Spurgeon",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Augustine of Hippo"
   ],
   "range": "22-23",
   "pericope_label": "Cast thy burden upon the LORD, and he shall sustain thee",
@@ -1024,80 +988,74 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "John Calvin",
-     "John Gill"
-    ]
+    "summary": "Calvin reads gift as what God gives; Gill reads final perseverance and the burden of sin borne by Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "C.H. Spurgeon"
-    ]
+    "prevalence": "several",
+    "summary": "Poole, Henry and Spurgeon read the burden as cares laid on God and the righteous never overwhelmed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Adam Clarke",
-     "John Wesley"
-    ]
+    "summary": "Wesley follows Poole; Clarke makes the promise conditional on trust and righteousness."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, and Keil and Delitzsch explain gift, lot and burden and the Talmudic story."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": [
-     "Charles Ellicott"
-    ]
+    "summary": "Augustine says God is judge, not author, of the wicked&rsquo;s guilt."
    }
   ],
   "debates": [
    {
-    "q": "What is it that is to be cast on the Lord?",
+    "question": "What is the &ldquo;burden&rdquo; of verse 22?",
     "sides": [
      {
-      "view": "Thy lot &mdash; what is given thee; the word cannot properly mean burden",
-      "who": [
-       "John Calvin",
-       "Charles Ellicott"
+      "position": "Gift or lot: what God has given or assigned",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      },
      {
-      "view": "Thy gift, which includes the cross God gives to try his people",
-      "who": [
-       "John Gill"
-      ]
-     },
-     {
-      "view": "Thy burden plainly &mdash; every care, cross and fear",
-      "who": [
-       "Adam Clarke",
-       "John Wesley",
-       "C.H. Spurgeon"
+      "position": "Care or burden: all cares and troubles",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry",
+       "Gill"
       ]
      }
     ]
    },
    {
-    "q": "How can it be said the bloody do not live out half their days?",
+    "question": "How secure are the righteous?",
     "sides": [
      {
-      "view": "It is said of tyrants, not of common murderers",
-      "who": [
-       "John Calvin"
+      "position": "Never finally or totally moved",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "view": "A man may provoke God to cut short an appointed term he might have had",
-      "who": [
-       "Adam Clarke"
+      "position": "Safe while trusting and righteous",
+      "holders": [
+       "Clarke"
       ]
      },
      {
-      "view": "They destroy themselves &mdash; vice shortens life as virtue lengthens it",
-      "who": [
-       "C.H. Spurgeon"
+      "position": "Shaken for a season, never overwhelmed",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Spurgeon"
       ]
      }
     ]
@@ -1105,22 +1063,21 @@
   ],
   "outliers": [
    {
-    "who": "Adam Clarke",
-    "view": "Rejects the patristic reading of the psalm as prophecy of Christ and Judas, holding it plainly refers to Absalom&rsquo;s rebellion"
+    "voice": "Adam Clarke",
+    "note": "Doubts that the psalm is to be read of Christ and Judas, though the fathers read it so, and makes the promise of safety conditional."
    }
   ],
   "themes": [
-   "trust",
-   "providence",
-   "burden",
-   "judgment",
-   "retribution",
-   "confidence"
+   "cast thy burden",
+   "1 Peter 5:7",
+   "sustained by God",
+   "perseverance of the righteous",
+   "not half their days"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-27",
+   "generated": "2026-12-22",
    "grade": "A",
    "checks": [
     "length",
@@ -1138,8 +1095,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }
