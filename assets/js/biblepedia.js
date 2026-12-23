@@ -172,6 +172,12 @@ var SPECIAL_TILES = [
   { id: 'diagrams', label: 'Diagrams', icon: '<svg class="bp-cat-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"3\" y=\"17\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"15\" y=\"17\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M12 7v5M6 17v-5h12v5\"/></svg>', desc: 'Family trees, plans & timelines', special: true }
 ];
 
+// Questions (the written answers, plan Step 14) are pages of their own under /biblepedia/q/, not a category of
+// index.json: the home shows their tile first, and ?cat=questions goes to the list.
+var QUESTIONS_URL = _resolve('../../biblepedia/q/');
+var QUESTIONS_TILE = { id: 'questions', label: 'Questions', href: QUESTIONS_URL, special: true, desc: 'Answers to what people ask, from Scripture',
+  icon: '<svg class="bp-cat-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9.2a2.6 2.6 0 0 1 5 .9c0 1.8-2.5 2.3-2.5 3.9M12 17.3h.01\"/></svg>' };
+
 var FEATURED_SLUGS = ['jerusalem', 'covenant', 'atonement', 'faith', 'prayer', 'grace', 'messiah'];
 
 var RECENT_KEY = 'bsw_bp_recent';
@@ -353,9 +359,9 @@ function _showHome(container) {
       '</div>' +
       (recent.length ? _recentHtml(recent) : '') +
       '<div class="bp-category-tiles" id="bp-cat-tiles">' +
-        CATEGORY_TILES.concat(SPECIAL_TILES).map(function (c) {
+        [QUESTIONS_TILE].concat(CATEGORY_TILES, SPECIAL_TILES).map(function (c) {
           return '<a class="bp-category-tile' + (c.special ? ' bp-category-tile--special' : '') +
-              '" href="' + escHtml(BIBLEPEDIA_URL + '?cat=' + c.id) + '">' +
+              '" href="' + escHtml(c.href || BIBLEPEDIA_URL + '?cat=' + c.id) + '">' +
             '<span class="bp-category-tile__icon">' + c.icon + '</span>' +
             '<span class="bp-category-tile__label">' + escHtml(c.label) + '</span>' +
             '<span class="bp-category-tile__count">' + escHtml(c.desc) + '</span>' +
@@ -478,6 +484,7 @@ function _showCategory(container, cat) {
   if (cat === 'anchors') { _showAnchors(container); return; }
   if (cat === 'motifs')  { _showMotifs(container);  return; }
   if (cat === 'diagrams') { _showDiagrams(container); return; }
+  if (cat === 'questions') { window.location.replace(QUESTIONS_URL); return; }
   // 'regions' IS a real category (articles carry category=regions), but it gets a custom
   // registry-driven browse (grouped by kind, with member counts) instead of the generic A–Z list.
   if (cat === 'regions') { _showRegions(container); return; }
@@ -1872,15 +1879,41 @@ function _renderLibraryPanel(container, bpArticle) {
   panel.style.display = '';
 }
 
-// "Questions people ask": the written answers (/answers/) that send the reader to this article.
+// "Questions people ask": the Questions (written answers, /biblepedia/q/<slug>/) that send the reader to this article,
+// and the question card above the article text: one question whose subject this is gets its short answer
+// (search-index/asked/<slug>.json), several get a list (the same rule as src/pages/biblepedia/[slug]). Links in the
+// article text to a moved /answers/<slug>/ address are pointed at the Question.
+function _qUrl(s) { return _resolve('../../biblepedia/q/' + s + '/'); }
 function _renderAskedPanel(container, slug) {
   fetch(BP_ANSWERS_URL).then(function (r) { return r.ok ? r.json() : {}; }).then(function (all) {
+    var moved = all._moved || [];
+    container.querySelectorAll('#bp-article-body a[href*="/answers/"]').forEach(function (a) {
+      var m = /\/answers\/([a-z0-9-]+)\/(#.*)?$/.exec(a.getAttribute('href') || '');
+      if (m && moved.indexOf(m[1]) !== -1) a.setAttribute('href', _qUrl(m[1]) + (m[2] || ''));
+    });
     var list = all[slug], panel = container.querySelector('#bp-asked-panel'), body = container.querySelector('#bp-asked-body');
     if (!list || !panel || !body) return;
     body.innerHTML = '<div class="bp-lib-refs">' + list.map(function (a) {
-      return '<a class="bp-lib-ref bp-asked" href="' + escHtml(_resolve('../../answers/' + a[0] + '/')) + '"><span class="bp-lib-ref__title">' + escHtml(a[1]) + '</span></a>';
+      return '<a class="bp-lib-ref bp-asked" href="' + escHtml(_qUrl(a[0])) + '"><span class="bp-lib-ref__title">' + escHtml(a[1]) + '</span></a>';
     }).join('') + '</div>';
     panel.style.display = '';
+    var about = list.filter(function (a) { return a[2]; });
+    var lead = about.filter(function (a) { return a[0] === slug; })[0] || (about.length === 1 ? about[0] : null);
+    var bodyEl = container.querySelector('#bp-article-body');
+    if (!bodyEl || !about.length || bodyEl.querySelector('.bp-qcard')) return;
+    if (!lead) {
+      bodyEl.insertAdjacentHTML('afterbegin', '<div class="bp-qcard"><span class="bp-qcard__head">' +
+        '<span class="bp-cat-badge bp-cat-badge--question">Questions</span><span class="bp-qcard__q">Asked about this</span></span>' +
+        '<ul class="bp-q-list">' + about.map(function (a) { return '<li><a href="' + escHtml(_qUrl(a[0])) + '">' + escHtml(a[1]) + '</a></li>'; }).join('') +
+        '</ul></div>');
+      return;
+    }
+    fetch(_resolve('../search-index/asked/' + lead[0] + '.json')).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || bodyEl.querySelector('.bp-qcard') || !bodyEl.isConnected) return;
+      bodyEl.insertAdjacentHTML('afterbegin', '<a class="bp-qcard" href="' + escHtml(_qUrl(lead[0])) + '"><span class="bp-qcard__head">' +
+        '<span class="bp-cat-badge bp-cat-badge--question">Question</span><span class="bp-qcard__q">' + escHtml(d.q || lead[1]) + '</span></span>' +
+        '<span class="bp-qcard__a">' + escHtml(d.a || '') + '</span><span class="bp-qcard__go">The full answer →</span></a>');
+    }).catch(function () {});
   }).catch(function () {});
 }
 

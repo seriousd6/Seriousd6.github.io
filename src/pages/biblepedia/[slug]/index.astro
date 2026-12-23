@@ -18,6 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../../../layouts/Base.astro';
+import { questionUrl, questionsAbout, rewriteLinks } from '../../../lib/questions.mjs';
 
 export async function getStaticPaths() {
   const root = path.resolve('./data/biblepedia');
@@ -35,11 +36,16 @@ export async function getStaticPaths() {
       // Same rule as biblepedia.js _populateArticleBody.
       const naveSlugs = article.nave_slugs || (e.nave_topics || []).map(t => t.slug);
       const pageData = { entry: e, links: links[e.id] || null, nave: naveSlugs.map(s => naveBySlug.get(s)).filter(Boolean) };
-      return { params: { slug: e.id }, props: { meta: e, article, pageData, asked: written.filter(a => (a.read || []).some(r => r[1] === `/biblepedia/${e.id}/`)) } };
+      // The Questions whose subject this article is (plan Step 14): one gets a card with its short answer, several a list.
+      const about = questionsAbout(e.id);
+      const lead = about.find(a => a.slug === e.id) || (about.length === 1 ? about[0] : null);
+      const qcard = lead ? { one: { slug: lead.slug, question: lead.question, short: lead.short } }
+        : about.length ? { many: about.map(a => ({ slug: a.slug, question: a.question })) } : null;
+      return { params: { slug: e.id }, props: { meta: e, article, pageData, qcard, asked: written.filter(a => (a.read || []).some(r => r[1] === `/biblepedia/${e.id}/`)) } };
     });
 }
 
-const { meta, article, asked, pageData } = Astro.props;
+const { meta, article, asked, pageData, qcard } = Astro.props;
 // Inline JSON: "<" escaped so no text in it can close the script element.
 const pageJson = JSON.stringify(pageData).replace(/</g, '\\u003c');
 const term = article.term || meta.term;
@@ -80,7 +86,7 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
 
 <Base entry="biblepedia" title={`${term} — Biblepedia — Kingdom Bible Study`} description={description} footer={false}>
 <Fragment slot="head-end">
-<link rel="stylesheet" href="/assets/css/dictionary.css"><link rel="stylesheet" href="/assets/css/biblepedia.css">
+<link rel="stylesheet" href="/assets/css/dictionary.css"><link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/questions.css">
 </Fragment>
 <main data-bp-slug={slug} data-bp-words={hasWords ? '1' : '0'}>
     <div id="bp-container" class="container bp-page">
@@ -103,7 +109,20 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
       </header>
       <div class="bp-article__layout">
         <div class="bp-article__main">
-          <div class="bp-synthesis" set:html={article.intro} />
+          {qcard && qcard.one && (
+            <a class="bp-qcard" href={questionUrl(qcard.one.slug)}>
+              <span class="bp-qcard__head"><span class="bp-cat-badge bp-cat-badge--question">Question</span><span class="bp-qcard__q">{qcard.one.question}</span></span>
+              <span class="bp-qcard__a">{qcard.one.short}</span>
+              <span class="bp-qcard__go">The full answer →</span>
+            </a>
+          )}
+          {qcard && qcard.many && (
+            <div class="bp-qcard">
+              <span class="bp-qcard__head"><span class="bp-cat-badge bp-cat-badge--question">Questions</span><span class="bp-qcard__q">Asked about this</span></span>
+              <ul class="bp-q-list">{qcard.many.map(a => <li><a href={questionUrl(a.slug)}>{a.question}</a></li>)}</ul>
+            </div>
+          )}
+          <div class="bp-synthesis" set:html={rewriteLinks(article.intro)} />
         </div>
         <aside class="bp-article__sidebar">
           <div class="bp-sidebar-panel">
@@ -118,7 +137,7 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
             <div class="bp-sidebar-panel">
               <div class="bp-sidebar-panel__head">Questions people ask</div>
               <div class="bp-sidebar-panel__body">
-                <ul class="bp-keyrefs">{asked.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
+                <ul class="bp-keyrefs">{asked.map(a => <li><a href={questionUrl(a.slug)}>{a.question}</a></li>)}</ul>
               </div>
             </div>
           )}

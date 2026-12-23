@@ -4,9 +4,11 @@ import sitemap from '@astrojs/sitemap';
 import fs from 'node:fs';
 import rootStatics from './tools/root-statics.mjs';
 import { handedToBiblepedia } from './src/lib/answers-handover.mjs';
+import { movedSlugs } from './src/lib/questions.mjs';
 
-// One-verse name pages under /answers/ point to Biblepedia (answers-handover.mjs) and stay out of the sitemap.
-const _handed = handedToBiblepedia();
+// One-verse name pages under /answers/ point to Biblepedia (answers-handover.mjs) and stay out of the sitemap, as do the
+// old addresses of the written answers, which are Questions in Biblepedia now (src/lib/questions.mjs).
+const _handed = new Set([...handedToBiblepedia(), ...movedSlugs]);
 
 // The runtime data tree (data/, fonts, icons) stays at the repo root so the
 // hourly data auto-sync keeps working untouched; rootStatics() serves those

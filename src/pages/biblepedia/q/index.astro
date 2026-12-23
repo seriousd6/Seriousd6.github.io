@@ -1,0 +1,43 @@
+---
+// /biblepedia/q/ — every Question (written answer), by group: Biblepedia's Questions category (plan Step 14).
+// The Biblepedia home's Questions tile comes here. Group anchors are #g-<group> (questions.mjs groupUrl).
+import Base from '../../../layouts/Base.astro';
+import { questions, questionGroups, questionUrl } from '../../../lib/questions.mjs';
+
+const groups = Object.entries(questionGroups)
+  .map(([id, name]) => ({ id, name, list: questions.filter(a => a.group === id) }))
+  .filter(g => g.list.length);
+---
+
+<Base entry="generic" title="Questions — Biblepedia — Kingdom Bible Study" description={`${questions.length} questions people ask, each with a plain answer from Scripture and the historic teaching of the church, then the passages it rests on.`}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/questions.css">
+</Fragment>
+<main>
+  <div class="container bp-page bp-qx">
+    <nav class="bp-breadcrumb">
+      <a href="/biblepedia/">Biblepedia</a>
+      <span class="bp-breadcrumb__sep">›</span>
+      <span>Questions</span>
+    </nav>
+    <div class="bp-article__title-row">
+      <h1 class="bp-article__title">Questions people ask</h1>
+      <div class="bp-article__badges"><span class="bp-cat-badge bp-cat-badge--question">{questions.length} questions</span></div>
+    </div>
+    <p class="bp-qx-lead">A plain answer from Scripture and the historic teaching of the church, then the passages it rests on. Each question links to the Biblepedia articles on its subject.</p>
+    <div class="bp-qx-hubs">
+      <a href="/biblepedia/q/reasons-for-faith/"><strong>Reasons for faith</strong><span>Is there a God? Did Jesus rise? Can the Bible be trusted?</span></a>
+      <a href="/biblepedia/q/teachings/"><strong>Teachings and movements</strong><span>What other groups and faiths teach, and the answer from Scripture</span></a>
+    </div>
+    <nav class="bp-qx-jump" aria-label="Groups">
+      {groups.map(g => <a href={`#g-${g.id}`}>{g.name}</a>)}
+    </nav>
+    {groups.map(g => (
+      <section>
+        <h2 id={`g-${g.id}`}>{g.name}</h2>
+        <ul>{g.list.map(a => <li><a href={questionUrl(a.slug)}>{a.question}</a></li>)}</ul>
+      </section>
+    ))}
+  </div>
+</main>
+</Base>

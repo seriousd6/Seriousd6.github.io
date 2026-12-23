@@ -44,6 +44,12 @@ measurements: [../plans/search-site-wide.md](../plans/search-site-wide.md).
   question and short answer come from `search-index/asked/<slug>.json` beside its key verses. The article names are
   cut by their first two letters (41 KB → a few 1–2 KB pieces). Verses on a slow phone: 3.9–4.5 s → 3.4–4.0 s; 4G
   0.9–1.2 s. Same results for all questions; every article name resolves as before.
+- **Questions in Biblepedia (plan Step 14, live):** the written answers are Questions at `/biblepedia/q/<slug>/`
+  (src/lib/questions.mjs holds the addresses). The verse search's lead says "Question" and links there; in the site
+  index they are kind `a` ("Question"), and the Biblepedia scope (`?in=biblepedia`, the box on a Biblepedia page) keeps
+  kinds `a` and `b`. The `answers` scope is now "Topics" (kind `t`, `/answers/`). Their key verses are still read from
+  `/answers/<slug>/key.json`, which every topic keeps. The score counts a Question link as it counted the old answer
+  page: right only with a right verse in the first six.
 - **Still to do:** the site's page list (242 KB, could be split by kind), Torrey's topics (126 KB), smaller blocks of
   page lines; new questions for the newly searched parts and a timing check (step 6).
 - **Score watch:** the Step 8 refresh of the Genesis commentary (79bac2108, 333fb804c) moved the score from 97 to 96

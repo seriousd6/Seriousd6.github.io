@@ -1,0 +1,17 @@
+---
+// A page that has moved: sends the reader to its new address at once (old links and bookmarks keep working),
+// tells search engines where the page is now, and stays out of the sitemap and the site search.
+interface Props { to: string; title: string }
+const { to, title } = Astro.props;
+---
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{title} — Kingdom Bible Study</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href={`https://kingdombiblestudy.com${to}`} />
+  <meta http-equiv="refresh" content={`0; url=${to}`} />
+  <script is:inline define:vars={{ to }}>window.location.replace(to + window.location.hash);</script>
+</head>
+<body><p>“{title}” is now in Biblepedia: <a href={to}>{to}</a>.</p></body>
+</html>

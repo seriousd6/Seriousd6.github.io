@@ -113,7 +113,8 @@ Library each have their own, which search only themselves, in their own way.
 4. **A search box on every page** — *done 2026-12-22*: in the site menu and on the phone's top bar, opened with the "/" key too.
    Results come as you type (titles first, then text), each marked with what it is (Answer, Biblepedia, Library …);
    Enter opens the full Search page.
-5. **Scoped to where you are** — *done 2026-12-22*: on a Biblepedia page the box searches Biblepedia first, in the Library the Library,
+5. **Scoped to where you are** — *done 2026-12-22*; since Step 14 of the site plan the Biblepedia scope also holds the
+   Questions (the written answers, `/biblepedia/q/`), and the old Answers scope is Topics: on a Biblepedia page the box searches Biblepedia first, in the Library the Library,
    and so on, with one tap for "Whole site". The Search page takes `?in=biblepedia` (etc.) the same way, and its
    result groups can be narrowed to one kind.
 6. **Held by checks**: the 100 questions keep their floor; new questions for the parts not searched before (an

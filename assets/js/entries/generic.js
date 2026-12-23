@@ -16,3 +16,9 @@ if (dgMount) {
   import('../biblepedia-diagrams.js').then(function (m) { return m.renderAnswerDiagrams(dgMount, dgMount.getAttribute('data-answer')); })
     .catch(function () { dgMount.remove(); });
 }
+
+// A Question page (/biblepedia/q/<slug>/) shows what a linked Biblepedia page is while the pointer rests on it.
+var qMain = document.querySelector('main[data-question]');
+if (qMain && document.getElementById('bp-peek-data')) {
+  import('../question-peek.js').then(function (m) { m.wirePeeks(qMain); }).catch(function () { /* links still work */ });
+}

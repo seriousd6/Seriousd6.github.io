@@ -34,7 +34,7 @@ const V = Date.now();
 
 // kind code → [label, plural]. The code is stored with each document; site-search.js holds the same list.
 const KINDS = {
-  a: ['Answer', 'Answers'], t: ['Topic', 'Topics'], b: ['Biblepedia', 'Biblepedia'], w: ['Library work', 'Library'],
+  a: ['Question', 'Questions'], t: ['Topic', 'Topics'], b: ['Biblepedia', 'Biblepedia'], w: ['Library work', 'Library'],
   l: ['Library', 'Library'], s: ['Study', 'Studies'], e: ['History', 'History'], p: ['Place', 'Places'],
   g: ['Lesson', 'Lessons'], x: ['Page', 'Site pages'],
 };
@@ -77,7 +77,7 @@ function walk(dir, out = []) {
 const SKIP_PAGE = /^\/(biblepedia|library|ol|translation|dictionary|offline|404|design|study\/passage|wordcloud\/|read\/|bookmarks)/;
 for (const file of walk(DIST)) {
   const u = '/' + path.relative(DIST, path.dirname(file)).split(path.sep).join('/') + (path.dirname(file) === DIST ? '' : '/');
-  if (SKIP_PAGE.test(u) && u !== '/library/' && u !== '/biblepedia/') continue;
+  if (SKIP_PAGE.test(u) && u !== '/library/' && u !== '/biblepedia/' && !/^\/biblepedia\/q\//.test(u)) continue;
   const html = fs.readFileSync(file, 'utf8');
   if (/<meta http-equiv="refresh"/i.test(html) || /name="robots" content="noindex"/i.test(html)) continue;
   const p = pageParts(html), name = p.h1 || p.title;
@@ -88,10 +88,11 @@ for (const file of walk(DIST)) {
     add('t', name, u, p.desc, { title: name });
     continue;
   }
-  const kind = m || /^\/answers\//.test(u) ? 'a' : /^\/(study-guides|studies|topics)\//.test(u) ? 's' : 'x';
+  // A Question (a written answer, /biblepedia/q/<slug>/, plan Step 14) and the two Question hubs.
+  const kind = /^\/biblepedia\/q\/./.test(u) ? 'a' : /^\/(study-guides|studies|topics)\//.test(u) ? 's' : 'x';
   // "A Kingdom That Cannot Be Shaken (Hebrews 12:18–29) — Hebrews 8–13: Run with Endurance": the page's own name, then
   // the guide it belongs to, which is shown beneath it.
-  const parts = p.title.split(' — '), own = parts[0], parent = parts.slice(1).filter((x) => !/^(Study Guide|A Comprehensive Study Guide)$/.test(x)).join(' — ');
+  const parts = p.title.split(' — '), own = parts[0], parent = parts.slice(1).filter((x) => !/^(Study Guide|A Comprehensive Study Guide|Biblepedia)$/.test(x)).join(' — ');
   const shown = own && (!p.h1 || own.indexOf(p.h1) === 0 || /^Leader/.test(own)) ? own : name;
   add(kind, shown, u, p.desc || text(p.main), { title: shown + ' ' + name + ' ' + parent, head: p.heads, body: text(p.main) }, parent ? parentOf(parent) : undefined);
 }

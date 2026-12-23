@@ -1,0 +1,73 @@
+/* Questions: the written answers as a Biblepedia article type (/biblepedia/q/<slug>/, plan Step 14).
+   Used with biblepedia.css on the Question pages, the Questions list, and the articles (the question card). */
+
+.bp-cat-badge--question { background: #7d3c5a; }
+[data-theme="dark"] .bp-cat-badge--question { background: #e3a6c0; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bp-cat-badge--question { background: #e3a6c0; } }
+
+/* ── The Question page ── */
+.bp-q .bp-article__title { font-size: clamp(1.6rem, 4vw, 2.2rem); }
+.bp-q-short { background: color-mix(in srgb, var(--color-accent) 10%, var(--color-surface)); border-radius: var(--radius-card, 12px); padding: 1rem 1.2rem 1.1rem; margin: 0 0 1.5rem; }
+.bp-q-short .bp-q-label { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--color-accent); margin: 0 0 .35rem; }
+.bp-q-short p:not(.bp-q-label) { margin: 0; font-family: var(--font-body); font-size: 1.16rem; line-height: 1.7; }
+.bp-q-text { font-family: var(--font-body); font-size: 1.06rem; line-height: 1.75; }
+.bp-q-text p { margin: 0 0 1rem; }
+.bp-q-text ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+.bp-q-text li { margin-bottom: .4rem; }
+.bp-q h2.bp-q-h, .bp-q-text h2 { font-family: var(--font-ui); font-size: 1.15rem; font-weight: 750; letter-spacing: -.01em; margin: 1.6rem 0 .6rem; }
+.bp-q-note { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card, 12px); padding: .95rem 1.15rem; margin: 1.4rem 0; font-family: var(--font-body); font-size: 1.02rem; line-height: 1.7; }
+.bp-q-note h2 { font-family: var(--font-ui); font-size: 1rem; font-weight: 750; margin: 0 0 .35rem; }
+.bp-q-note p { margin: 0 0 .6rem; } .bp-q-note p:last-child { margin: 0; }
+.bp-q-help { border: 2px solid var(--color-accent); margin-top: 0; }
+.bp-q-diagrams { margin: 1.4rem 0; }
+.bp-q-src { font-family: var(--font-ui); font-size: .85rem; color: var(--color-muted); margin: 0 0 1rem; }
+.bp-q-verse { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card, 12px); padding: .9rem 1.1rem; margin-bottom: .75rem; }
+.bp-q-verse blockquote { margin: 0 0 .4rem; font-family: var(--font-body); font-size: 1.04rem; line-height: 1.7; }
+.bp-q-verse cite { font-style: normal; font-family: var(--font-ui); font-size: .82rem; font-weight: 650; }
+.bp-q-all { margin-top: 1.2rem; }
+.bp-q-all summary { font-family: var(--font-ui); font-weight: 650; font-size: .92rem; cursor: pointer; color: var(--color-primary); }
+.bp-q-reflist { display: flex; flex-wrap: wrap; gap: .4rem; padding: .9rem 0 0; }
+.bp-q-reflist a { font-family: var(--font-ui); font-size: .8rem; border: 1px solid var(--color-border); border-radius: 999px; padding: .2rem .6rem; }
+.bp-q-more { margin-top: 1.8rem; padding-top: 1.1rem; border-top: 1px solid var(--color-border); font-family: var(--font-ui); font-size: .9rem; display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; }
+.bp-q-checked { font-family: var(--font-ui); font-size: .85rem; color: var(--color-muted); margin: 1.2rem 0 0; }
+
+/* Sidebar */
+.bp-q-subject { display: flex; flex-wrap: wrap; gap: .4rem .5rem; align-items: center; margin-bottom: .3rem; }
+.bp-q-subject a { font-family: var(--font-ui); font-weight: 800; font-size: 1.02rem; }
+.bp-q-brief { font-family: var(--font-body); font-size: .9rem; line-height: 1.55; margin: 0 0 .5rem; }
+.bp-q-go { font-family: var(--font-ui); font-size: .85rem; font-weight: 700; }
+.bp-q-refs { font-family: var(--font-ui); font-size: .88rem; line-height: 1.9; margin: 0; }
+.bp-q-chips { display: flex; flex-wrap: wrap; gap: .35rem; }
+.bp-q-chip { display: inline-flex; align-items: baseline; gap: .45rem; min-height: 32px; border: 1px solid var(--color-border); border-radius: 10px; padding: .35rem .65rem; line-height: 1.35; font-family: var(--font-ui); font-size: .82rem; color: var(--color-text); text-decoration: none; }
+.bp-q-chip:hover { border-color: var(--color-primary); }
+.bp-q-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; background: #46557e; transform: translateY(-1px); }
+.bp-q-dot--question { background: #7d3c5a; } .bp-q-dot--people { background: #4d5f2a; } .bp-q-dot--places, .bp-q-dot--regions { background: #33655a; }
+.bp-q-dot--events { background: #a2571d; } .bp-q-dot--father { background: #7a6222; } .bp-q-dot--names, .bp-q-dot--commentator { background: #6d5c43; }
+.bp-q-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .45rem; font-family: var(--font-ui); font-size: .9rem; line-height: 1.4; }
+.bp-q-sources { font-family: var(--font-ui); font-size: .84rem; line-height: 1.6; margin: 0; }
+
+/* ── The Questions list (/biblepedia/q/) ── */
+.bp-qx { max-width: 900px; margin: 0 auto; }
+.bp-qx-lead { font-family: var(--font-body); font-size: 1.08rem; line-height: 1.65; margin: .2rem 0 1rem; }
+.bp-qx-jump { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.4rem; }
+.bp-qx-jump a { font-family: var(--font-ui); font-size: .82rem; border: 1px solid var(--color-border); border-radius: 999px; padding: .3rem .7rem; min-height: 32px; display: inline-flex; align-items: center; }
+.bp-qx h2 { font-family: var(--font-ui); font-weight: 750; font-size: 1.15rem; margin: 1.8rem 0 .4rem; scroll-margin-top: calc(var(--vs-header-h, 0px) + 1rem); }
+.bp-qx ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: .1rem 1.6rem; }
+.bp-qx li a { display: block; padding: .4rem 0; font-family: var(--font-body); font-size: 1.04rem; line-height: 1.45; }
+.bp-qx-hubs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: .8rem; margin: .4rem 0 .6rem; }
+.bp-qx-hubs a { display: block; border: 1px solid var(--color-border); border-radius: var(--radius-card, 12px); background: var(--color-surface); padding: .8rem 1rem; text-decoration: none; color: var(--color-text); }
+.bp-qx-hubs strong { display: block; font-family: var(--font-ui); font-size: 1rem; }
+.bp-qx-hubs span { font-family: var(--font-body); font-size: .92rem; color: var(--color-muted); }
+
+/* ── The question card on an article ── */
+.bp-qcard { display: block; background: color-mix(in srgb, var(--color-accent) 10%, var(--color-surface)); border-radius: var(--radius-card, 12px); padding: .9rem 1.1rem 1rem; margin: 0 0 1.4rem; color: var(--color-text); text-decoration: none; }
+.bp-qcard:hover { outline: 2px solid color-mix(in srgb, var(--color-accent) 40%, transparent); }
+.bp-qcard__head { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; margin-bottom: .35rem; }
+.bp-qcard__q { font-family: var(--font-ui); font-weight: 750; font-size: 1.02rem; }
+.bp-qcard__a { display: block; font-family: var(--font-body); font-size: 1rem; line-height: 1.6; }
+.bp-qcard__go { display: block; margin-top: .45rem; font-family: var(--font-ui); font-size: .85rem; font-weight: 700; color: var(--color-primary); }
+
+/* ── Link preview on a Question page (assets/js/question-peek.js) ── */
+.bp-peek { position: absolute; z-index: 50; width: min(320px, calc(100vw - 24px)); background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); border-radius: var(--radius-card, 12px); box-shadow: 0 10px 28px rgba(0, 0, 0, .16); padding: .8rem .95rem .85rem; }
+.bp-peek__head { display: flex; flex-wrap: wrap; gap: .35rem .5rem; align-items: center; margin-bottom: .35rem; font-family: var(--font-ui); font-weight: 800; font-size: 1rem; }
+.bp-peek__brief { margin: 0; font-family: var(--font-body); font-size: .9rem; line-height: 1.55; }

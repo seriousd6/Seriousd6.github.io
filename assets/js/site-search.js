@@ -21,9 +21,9 @@ export var KIND_ORDER = ['a', 'b', 's', 'w', 'l', 't', 'e', 'p', 'g', 'x'];
 
 // The site's sections a search can keep to: the Search page's ?in=<key>, and the quick search on a page of the section.
 export var SCOPES = {
-  biblepedia: { name: 'Biblepedia', kinds: ['b'], paths: ['/biblepedia/'] },
+  biblepedia: { name: 'Biblepedia', kinds: ['a', 'b'], paths: ['/biblepedia/'] },
   library: { name: 'the Library', kinds: ['w', 'l'], paths: ['/library/'] },
-  answers: { name: 'Answers', kinds: ['a', 't'], paths: ['/answers/'] },
+  answers: { name: 'Topics', kinds: ['t'], paths: ['/answers/'] },
   studies: { name: 'Studies', kinds: ['s'], paths: ['/studies/', '/study-guides/', '/topics/'] },
   history: { name: 'Maps & Timeline', kinds: ['e', 'p'], paths: ['/history/', '/timeline/', '/church-history/', '/maps/'] },
   learn: { name: 'the lessons', kinds: ['g'], paths: ['/learn/'] }

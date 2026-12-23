@@ -1,0 +1,144 @@
+---
+// /biblepedia/q/<slug>/ — a Question: one written answer as a Biblepedia article (plan Step 14).
+//
+// The text is data/answers/written.json (scripts/add-answers.py, the apologist's lane); this page only lays it out.
+// It is a plain static page (the generic entry): the verse links open the verse window, the diagrams draw into
+// .bp-diagrams, and assets/js/question-peek.js shows what a linked article is when the pointer rests on it.
+// The old address /answers/<slug>/ sends the reader here (src/pages/answers/[slug]/index.astro).
+import Base from '../../../../layouts/Base.astro';
+import { buildAnswerTopics } from '../../../../lib/answers-topics.mjs';
+import { answerDiagrams } from '../../../../lib/answer-diagrams.mjs';
+import { versePreview } from '../../../../lib/bsb-text.mjs';
+import { questions, questionGroups, questionUrl, groupUrl, rewriteLinks, subjectOf, describeLink, linksOf } from '../../../../lib/questions.mjs';
+
+export async function getStaticPaths() {
+  const topics = new Map(buildAnswerTopics().map(t => [t.slug, t]));
+  return questions.map(a => {
+    const t = topics.get(a.slug);
+    const subject = subjectOf(a);
+    const links = linksOf(a);
+    return {
+      params: { slug: a.slug },
+      props: {
+        a,
+        own: !!(t && t.own),
+        verses: t ? t.verses : a.keys,
+        preview: versePreview(t ? t.key : a.keys, a.keys.length),
+        subject: subject ? describeLink(`/biblepedia/${subject}/`, subject) : null,
+        links: links.filter(l => l.kind !== 'library'),
+        more: questions.filter(o => o.group === a.group && o.slug !== a.slug),
+      },
+    };
+  });
+}
+
+const { a, own, verses, preview, subject, links, more } = Astro.props;
+const slug = Astro.params.slug;
+const groupName = questionGroups[a.group];
+const dgIds = answerDiagrams(slug);
+const MAX_LIST = 400;
+const listed = verses.slice(0, MAX_LIST);
+const desc = a.short.length > 158 ? a.short.slice(0, 155).replace(/\s+\S*$/, '') + '…' : a.short;
+const searchHref = `/search/?q=${encodeURIComponent(a.title.toLowerCase())}`;
+const readHref = (r) => `/read/?ref=${encodeURIComponent(r)}`;
+// The hover preview's data: each Biblepedia page this answer links to, by address.
+const peek = {};
+for (const l of links) peek[l.href] = { t: l.title, k: l.kind, l: l.label, b: (l.brief || '').slice(0, 260) };
+const peekJson = JSON.stringify(peek).replace(/</g, '\\u003c');
+const lower = groupName.charAt(0).toLowerCase() + groupName.slice(1);
+---
+
+<Base entry="generic" title={`${a.question} — Biblepedia — Kingdom Bible Study`} description={desc}>
+<Fragment slot="head-end">
+<link rel="stylesheet" href="/assets/css/biblepedia.css"><link rel="stylesheet" href="/assets/css/questions.css">
+</Fragment>
+<main class="bp-q" data-question={slug}>
+  <div class="container bp-page">
+    <nav class="bp-breadcrumb">
+      <a href="/biblepedia/">Biblepedia</a>
+      <span class="bp-breadcrumb__sep">›</span>
+      <a href="/biblepedia/q/">Questions</a>
+      <span class="bp-breadcrumb__sep">›</span>
+      <a href={groupUrl(a.group)}>{groupName}</a>
+    </nav>
+    <header class="bp-article__header">
+      <div class="bp-article__title-row">
+        <h1 class="bp-article__title">{a.question}</h1>
+        <div class="bp-article__badges"><span class="bp-cat-badge bp-cat-badge--question">Question</span></div>
+      </div>
+    </header>
+    <div class="bp-article__layout">
+      <div class="bp-article__main">
+        {a.help && <section class="bp-q-note bp-q-help"><h2>If you need help now</h2><Fragment set:html={rewriteLinks(a.help)} /></section>}
+        <section class="bp-q-short"><p class="bp-q-label">The short answer</p><Fragment set:html={rewriteLinks(a.shortHtml)} /></section>
+        <div class="bp-q-text"><Fragment set:html={rewriteLinks(a.html)} /></div>
+        {dgIds.length > 0 && <div class="bp-diagrams bp-q-diagrams" data-answer={slug}></div>}
+        {a.differ && <section class="bp-q-note"><h2>Where Christians who hold to Scripture differ</h2><Fragment set:html={rewriteLinks(a.differ)} /></section>}
+
+        <h2 class="bp-q-h">The passages</h2>
+        <p class="bp-q-src">{own ? 'Berean Standard Bible' : `The main passages, then all ${verses.length}`} · tap any verse for study tools</p>
+        {preview.map(v => (
+          <div class="bp-q-verse">
+            <blockquote>“{v.text}”</blockquote>
+            <cite>— <a class="ref" data-ref={v.ref} href={readHref(v.ref)}>{v.ref}</a> <span style="color:var(--color-muted); font-weight:400">BSB</span></cite>
+          </div>
+        ))}
+        {!own && <details class="bp-q-all">
+          <summary>All {listed.length}{verses.length > MAX_LIST ? ` of ${verses.length}` : ''} references</summary>
+          <div class="bp-q-reflist">{listed.map(r => <a class="ref" data-ref={r} href={readHref(r)}>{r}</a>)}</div>
+        </details>}
+
+        <div class="bp-q-more">
+          <a href={searchHref}>Search the whole site for “{a.title}” →</a>
+          <a href="/biblepedia/q/">All the questions →</a>
+        </div>
+        {a.checked && <p class="bp-q-checked">Facts on this page last checked {a.checked}.</p>}
+      </div>
+
+      <aside class="bp-article__sidebar">
+        {subject && (
+          <div class="bp-sidebar-panel">
+            <div class="bp-sidebar-panel__head">The subject</div>
+            <div class="bp-sidebar-panel__body">
+              <div class="bp-q-subject"><a href={subject.href}>{subject.title}</a><span class={`bp-cat-badge bp-cat-badge--${({ people: 'people', places: 'place', regions: 'place', events: 'event', names: 'name', father: 'father', commentator: 'commentator' })[subject.kind] || 'concept'}`}>{subject.label}</span></div>
+              {subject.brief && <p class="bp-q-brief">{subject.brief}</p>}
+              <a class="bp-q-go" href={subject.href}>Read the article →</a>
+            </div>
+          </div>
+        )}
+        <div class="bp-sidebar-panel">
+          <div class="bp-sidebar-panel__head">Key verses</div>
+          <div class="bp-sidebar-panel__body">
+            <p class="bp-q-refs">{a.keys.map((r, i) => <>{i > 0 && ' · '}<a class="ref" data-ref={r} href={readHref(r)}>{r}</a></>)}</p>
+          </div>
+        </div>
+        {links.length > 0 && (
+          <div class="bp-sidebar-panel">
+            <div class="bp-sidebar-panel__head">Linked from this answer</div>
+            <div class="bp-sidebar-panel__body">
+              <div class="bp-q-chips">{links.map(l => <a class="bp-q-chip" href={l.href} title={l.label}><span class={`bp-q-dot bp-q-dot--${l.kind}`} aria-hidden="true"></span>{l.title}</a>)}</div>
+            </div>
+          </div>
+        )}
+        {more.length > 0 && (
+          <div class="bp-sidebar-panel">
+            <div class="bp-sidebar-panel__head">More on {lower}</div>
+            <div class="bp-sidebar-panel__body">
+              <ul class="bp-q-list">{more.map(o => <li><a href={questionUrl(o.slug)}>{o.question}</a></li>)}</ul>
+            </div>
+          </div>
+        )}
+        {a.sources.length > 0 && (
+          <div class="bp-sidebar-panel">
+            <div class="bp-sidebar-panel__head">Other works quoted</div>
+            <div class="bp-sidebar-panel__body">
+              <p class="bp-q-sources">{a.sources.map(([t, h, d], i) => <>{i > 0 && '; '}<a href={h}>{t}</a>{d && ` (read ${d})`}</>)}. Bible text: Berean Standard Bible.</p>
+            </div>
+          </div>
+        )}
+      </aside>
+    </div>
+  </div>
+  <script is:inline type="application/json" id="bp-peek-data" set:html={peekJson}></script>
+</main>
+</Base>

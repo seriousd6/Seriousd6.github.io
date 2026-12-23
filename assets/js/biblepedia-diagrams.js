@@ -592,12 +592,12 @@ function _daysHtml(d, slug) {
 // d.cards [{k, name, a, with, promise, pref, sign, sref, christ, cref, note, implied}] as cards in
 // order, joined by arrows; d.fulfilment under them all.
 function _chainHtml(d, slug) {
-  if (d.variant === 'steps') {                     // numbered questions, each opening an answers page (d.cards: name, line, ref, slug)
+  if (d.variant === 'steps') {                     // numbered questions, each opening its Question (d.cards: name, line, ref, slug; /biblepedia/q/<slug>/)
     return '<ol class="bp-chain bp-chain--steps">' + d.cards.map(function (l) {
       return '<li class="bp-chain__card is-step">' +
         '<h4 class="bp-chain__name">' + _e(l.name) + '</h4>' +
         '<p class="bp-chain__line">' + _e(l.line) + (l.ref ? ' ' + _refSpan(l.ref) : '') + '</p>' +
-        (l.slug ? '<p class="bp-chain__open"><a href="' + _e(SITE + 'answers/' + l.slug + '/') + '">Open the answer →</a></p>' : '') + '</li>';
+        (l.slug ? '<p class="bp-chain__open"><a href="' + _e(SITE + 'biblepedia/q/' + l.slug + '/') + '">Open the answer →</a></p>' : '') + '</li>';
     }).join('') + '</ol>';
   }
   return '<ol class="bp-chain">' + d.cards.map(function (l) {

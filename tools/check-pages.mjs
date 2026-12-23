@@ -73,7 +73,7 @@ const CHECKS = [
   { name: 'Search, a Greek word', url: '/search/?q=agape', ready: `!!document.querySelector('.bsw-search-result')`,
     test: `[...(document.querySelector('.search-lead a[href="/ol/word/?s=G26"]') ? [] : ['agape does not lead with the Greek word']), ...(/Exodus/.test(document.getElementById('bsw-search-output').textContent) ? ['agape was corrected to agate'] : [])]` },
   { name: 'Search, a modern question', url: '/search/?q=can+women+be+pastors', ready: `!!document.querySelector('.search-lead')`,
-    test: `document.querySelector('.search-lead a[href="/answers/women-pastors/"]') ? [] : ['the written answer does not lead']` },
+    test: `document.querySelector('.search-lead a[href="/biblepedia/q/women-pastors/"]') ? [] : ['the written answer does not lead']` },
   { name: 'Search, a question after another tab was used', url: '/search/?q=what+happens+when+we+die',
     ready: `(() => { if (localStorage.getItem('bsw_explore_tab') !== 'topics') { localStorage.setItem('bsw_explore_tab', 'topics'); location.reload(); return false; }
       return !!document.querySelector('.bsw-search-result, .search-lead'); })()`,
@@ -105,11 +105,12 @@ const CHECKS = [
       const on = document.querySelector('.qs__chip--on'); if (!on || on.textContent !== 'In Biblepedia') bad.push('the window does not start in Biblepedia: ' + (on && on.textContent));
       ${QS_TYPE}
       if (!await type('baptism')) return [...bad, 'no results for "baptism"'];
-      const k1 = kinds(); if (!k1.length || k1.some(k => k !== 'Biblepedia')) bad.push('in Biblepedia the window shows ' + k1.join(', '));
+      const bp = (k) => k === 'Biblepedia' || k === 'Question';   // Questions are Biblepedia pages (plan Step 14)
+      const k1 = kinds(); if (!k1.length || !k1.every(bp)) bad.push('in Biblepedia the window shows ' + k1.join(', '));
       if (!/[?&]in=biblepedia/.test([...document.querySelectorAll('.qs__row--go a')].map(a => a.getAttribute('href')).join(' '))) bad.push('no row for all results in Biblepedia');
       document.querySelector('.qs__chip[data-wide="1"]').click();
-      for (let n = 0; n < 60 && kinds().every(k => k === 'Biblepedia'); n++) await new Promise(r => setTimeout(r, 100));
-      if (kinds().every(k => k === 'Biblepedia')) bad.push('"Whole site" still shows Biblepedia only: ' + kinds().join(', '));
+      for (let n = 0; n < 60 && kinds().every(bp); n++) await new Promise(r => setTimeout(r, 100));
+      if (kinds().every(bp)) bad.push('"Whole site" still shows Biblepedia only: ' + kinds().join(', '));
       return bad; })()` },
   { name: 'Search window on a phone', phone: true, url: '/today/', ready: `!!window.BibleUI && !!document.querySelector('.mobile-topbar__search')`,
     open: `document.querySelector('.mobile-topbar__search').click()`,
@@ -129,19 +130,20 @@ const CHECKS = [
       return bad; })()` },
   { name: 'Search, one section only (?in=)', url: '/search/?q=grace&in=biblepedia', ready: `!!document.querySelector('.search-scope') && !!document.querySelector('.omni-site')`,
     test: `(async () => { const bad = [], ks = [...document.querySelectorAll('.omni-site__kind')].map(k => k.textContent);
-      if (ks.some(k => k !== 'Biblepedia')) bad.push('?in=biblepedia shows ' + [...new Set(ks)].join(', '));
+      if (ks.some(k => k !== 'Biblepedia' && k !== 'Question')) bad.push('?in=biblepedia shows ' + [...new Set(ks)].join(', '));
       if (document.querySelector('.bsw-search-result')) bad.push('verses show in a Biblepedia search');
       document.querySelector('.search-scope__wide').click();
       for (let n = 0; n < 80 && !document.querySelector('.bsw-search-result'); n++) await new Promise(r => setTimeout(r, 100));
       if (!document.querySelector('.bsw-search-result')) bad.push('the whole-site button does not search the verses');
       if (/[?&]in=/.test(location.search)) bad.push('the address still keeps to Biblepedia');
       return bad; })()` },
-  { name: 'A written answer', url: '/answers/suicide/', ready: `document.readyState === 'complete'`,
+  { name: 'A Question: the crisis line and the subject', url: '/biblepedia/q/suicide/', ready: `document.readyState === 'complete'`,
     test: `[...(/988/.test(document.querySelector('main').textContent) ? [] : ['the crisis line is missing']), ...(document.querySelector('main a[href^="/biblepedia/"]') ? [] : ['no link to Biblepedia'])]` },
   { name: 'Answers: topics by need; names once in the Bible left to Biblepedia', url: '/answers/', ready: `!!document.getElementById('by-need')`,
     test: `(() => { const bad = [], g = document.querySelectorAll('.ansx-need section');
       if (g.length !== 8 || [...g].some((x) => x.querySelectorAll('a').length < 4)) bad.push('the eight groups by need are not all there');
-      if (!document.querySelector('.ansx-need a[href="/answers/prayer/"]')) bad.push('Prayer is not under a need');
+      if (!document.querySelector('.ansx-need a[href="/biblepedia/q/prayer/"]')) bad.push('Prayer is not under a need, as a Question');
+      if (!document.querySelector('.ansx-list a[href="/biblepedia/q/trinity/"]')) bad.push('the A to Z does not send Trinity to its Question');
       if (document.querySelector('.ansx-list a[href="/answers/abdi/"]')) bad.push('Abdi, named once, is still in the A to Z');
       if (!document.querySelector('.ansx-list a[href="/answers/zabdi/"]')) bad.push('the A to Z lost a name with more verses');
       return bad; })()` },
@@ -150,7 +152,32 @@ const CHECKS = [
   { name: 'A long Biblepedia article', url: '/biblepedia/atonement/', ready: `document.querySelectorAll('.bp-synthesis h3').length > 3`,
     test: `[...([...document.querySelectorAll('.bp-synthesis h3')].some((h) => h.textContent.length > 70) ? ['a heading has swallowed its paragraph'] : []), ...(document.querySelectorAll('.bp-synthesis li').length > 3 ? [] : ['the list is missing'])]` },
   { name: 'Biblepedia points to the answer', url: '/biblepedia/marriage/', ready: `!!document.querySelector('#bp-asked-body a')`,
-    test: `document.querySelector('#bp-asked-body a[href$="/answers/divorce/"]') ? [] : ['Marriage does not point to the answer']` },
+    test: `document.querySelector('#bp-asked-body a[href$="/biblepedia/q/divorce/"]') ? [] : ['Marriage does not point to the answer']` },
+  // Plan Step 14: the written answers are Questions, a Biblepedia article type.
+  { name: 'A Question page', url: '/biblepedia/q/trinity/', ready: `document.readyState === 'complete' && !!document.querySelector('h1') && !!window.BibleUI`,
+    test: `(() => { const bad = [];
+      if (document.querySelector('h1')?.textContent.trim() !== 'What is the Trinity?') bad.push('the question is not the heading');
+      if (!document.querySelector('.bp-article__badges .bp-cat-badge--question')) bad.push('no Question label');
+      if (!/\\/biblepedia\\/q\\/#g-god$/.test(document.querySelectorAll('.bp-breadcrumb a')[2]?.getAttribute('href') || '')) bad.push('the breadcrumb does not name the group');
+      if (!document.querySelector('.bp-q-subject a[href="/biblepedia/trinity/"]')) bad.push('the subject is not the Trinity article');
+      if (document.querySelector('main a[href^="/answers/"]')) bad.push('a link still goes to an old /answers/ address');
+      const a = document.querySelector('.bp-q-text a[href="/biblepedia/q/jesus-is-god/"]');
+      if (!a) bad.push('the link to "Is Jesus God?" is not a Question link'); else { a.focus(); if (!/Question/.test(document.getElementById('bp-peek')?.textContent || '')) bad.push('no preview when a link has the focus'); a.blur(); }
+      return bad; })()` },
+  { name: 'A Question draws its diagram', url: '/biblepedia/q/jesus-resurrection/', ready: `!!document.querySelector('.bp-q-diagrams .bp-diagram')`, test: '[]' },
+  { name: 'An old answer address arrives at its Question', url: '/answers/trinity/', ready: `location.pathname === '/biblepedia/q/trinity/'`, test: '[]' },
+  { name: 'An old hub address arrives at its new page', url: '/answers/reasons-for-faith/', ready: `location.pathname === '/biblepedia/q/reasons-for-faith/' && !!document.querySelector('h1')`,
+    test: `document.querySelector('main a[href^="/answers/"]') ? ['the hub still links to /answers/'] : []` },
+  { name: 'Questions: every group', url: '/biblepedia/q/', ready: `!!document.querySelector('h1')`,
+    test: `(() => { const bad = [], n = document.querySelectorAll('.bp-qx h2[id^="g-"]').length, q = document.querySelectorAll('.bp-qx li a[href^="/biblepedia/q/"]').length;
+      if (n < 18) bad.push('only ' + n + ' groups'); if (q < 179) bad.push('only ' + q + ' questions');
+      return bad; })()` },
+  { name: 'Biblepedia home: the Questions tile', url: '/biblepedia/', ready: `!!document.querySelector('.bp-category-tile')`,
+    test: `/\\/biblepedia\\/q\\/$/.test(document.querySelector('.bp-category-tile')?.href || '') ? [] : ['Questions is not the first tile']` },
+  { name: 'An article carries its question', url: '/biblepedia/trinity/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,
+    test: `document.querySelector('#bp-article-body a.bp-qcard[href$="/biblepedia/q/trinity/"] .bp-qcard__a')?.textContent.length > 40 ? [] : ['the Trinity card has no short answer']` },
+  { name: 'An article with several questions lists them', url: '/biblepedia/creation/', ready: `!!document.querySelector('#bp-article-body .bp-qcard')`,
+    test: `document.querySelectorAll('#bp-article-body .bp-qcard li a[href*="/biblepedia/q/"]').length >= 2 ? [] : ['Creation does not list its questions']` },
   { name: 'Start here', url: '/start/', ready: `document.readyState === 'complete'`, test: `document.querySelectorAll('.start-form').length === 3 && document.getElementById('start-book').value === 'John 1' ? [] : ['the three doors are not all there']` },
   { name: 'Maps page', url: '/maps/', ready: MAP_READY, test: MAP_TEST },
   { name: 'Jerusalem map', url: '/maps/#jerusalem', ready: MAP_READY, test: MAP_TEST },
@@ -810,7 +837,7 @@ CHECKS.push({ name: 'Library: an old address opens the full list', url: '/librar
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
-  '/studies/', '/answers/sabbath/', '/answers/', '/answers/suicide/', '/answers/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john-13-21/7/', '/study-guides/mark-1-8/', '/study-guides/mark-1-8/5/', '/study-guides/mark-8-16/9/', '/study-guides/mark-8-16/leader/', '/study-guides/genesis-1-11/1/', '/study-guides/genesis-12-50/', '/study-guides/genesis-12-50/9/', '/study-guides/james/leader/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/11/', '/study-guides/john-1-12/leader/', '/study-guides/john-1-12/all/', '/study-guides/john-13-21/', '/study-guides/john-13-21/6/', '/study-guides/john-13-21/leader/'])
+  '/studies/', '/answers/sabbath/', '/answers/', '/biblepedia/q/', '/biblepedia/q/trinity/', '/biblepedia/q/suicide/', '/biblepedia/q/women-pastors/', '/timeline/', '/about/', '/tour/', '/topics/romans/', '/topics/christology/', '/biblepedia/?a=capernaum', '/learn/greek/', '/learn/greek/#dog-and-bread', '/learn/hebrew/', '/learn/hebrew/#dog-and-bread', '/learn/aramaic/', '/learn/aramaic/#answered-and-said', '/start/', '/maps/timelapse/', '/study-guides/', '/study-guides/ephesians/', '/study-guides/john-13-21/7/', '/study-guides/mark-1-8/', '/study-guides/mark-1-8/5/', '/study-guides/mark-8-16/9/', '/study-guides/mark-8-16/leader/', '/study-guides/genesis-1-11/1/', '/study-guides/genesis-12-50/', '/study-guides/genesis-12-50/9/', '/study-guides/james/leader/', '/study-guides/john-1-12/', '/study-guides/john-1-12/5/', '/study-guides/john-1-12/11/', '/study-guides/john-1-12/leader/', '/study-guides/john-1-12/all/', '/study-guides/john-13-21/', '/study-guides/john-13-21/6/', '/study-guides/john-13-21/leader/'])
   CHECKS.push({ name: 'Dark, phone: ' + url, url, phone: true, dark: true, ready: `document.readyState === 'complete' && !!document.querySelector('main') && performance.now() > 2500`, test: '[]' });
 
 /* ── Browser ───────────────────────────────────────────────── */
@@ -916,7 +943,7 @@ const SEARCH_READ = `(() => { const out = document.getElementById('bsw-search-ou
   for (const e of out.querySelectorAll('a[data-ref], a[href]')) { if (e.closest('[hidden]') || !e.getClientRects().length || e.closest('.bsw-search-result__text, blockquote, .search-answers-more')) continue;
     if (e.dataset.ref) h.push({ ref: e.dataset.ref }); else { const u = new URL(e.href), q = u.searchParams;
       const id = q.get('entry') || q.get('strongs') || q.get('s') || q.get('doc') || u.pathname.split('/').filter(Boolean).pop();
-      h.push({ page: id, topic: u.pathname.startsWith('/answers/') }); }
+      h.push({ page: id, topic: /^\\/(answers|biblepedia\\/q)\\//.test(u.pathname) }); }
     if (h.length >= 12) break; }
   return { busy: !!out.querySelector('.omni-loading'), hits: h, text: out.innerText.length }; })()`;
 async function measureSearch() {
@@ -1261,7 +1288,7 @@ async function checkOffline() {
   const shell = fs.readFileSync(path.join(DIST, 'sw.js'), 'utf8').match(/var SHELL_URLS = \[([\s\S]*?)\];/)[1].match(/'\.\/[^']*'/g).map((u) => u.slice(3, -1)).filter(Boolean);
   const gone = shell.filter((u) => !fs.existsSync(path.join(DIST, u)) && !fs.existsSync(path.join(ROOT, u)));   // the deploy copies data/ and a few forwarding pages in from the repository
   const bad = gone.length ? ['the offline list names files that do not exist: ' + gone.slice(0, 6).join(', ')] : [], wait = async (until, n = 100) => { for (let i = 0; i < n; i++) { await sleep(250); if (await run(`(() => { try { return ${until}; } catch (e) { return false; } })()`) === true) return true; } return false; };
-  const open = async (url, until, what) => { errors = []; await send('Page.navigate', { url: SITE + url }); if (!(await wait(`${until} && (${/answers\/prayer/.test(url)} || !/^Offline/.test(document.title))`, 60))) bad.push(what + ' (' + url + '): ' + String(await run("document.title + ' · ' + document.body.innerText.slice(0, 120).replace(/\\s+/g, ' ')")) + (errors.length ? ' · errors: ' + [...new Set(errors)].slice(0, 3).join(' | ') : '')); };
+  const open = async (url, until, what) => { errors = []; await send('Page.navigate', { url: SITE + url }); if (!(await wait(`${until} && (${/q\/prayer/.test(url)} || !/^Offline/.test(document.title))`, 60))) bad.push(what + ' (' + url + '): ' + String(await run("document.title + ' · ' + document.body.innerText.slice(0, 120).replace(/\\s+/g, ' ')")) + (errors.length ? ' · errors: ' + [...new Set(errors)].slice(0, 3).join(' | ') : '')); };
   await send('Emulation.clearDeviceMetricsOverride', {});
   await send('Network.setBypassServiceWorker', { bypass: false });   // the other checks skip the offline helper; this one is about it
   await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1200);
@@ -1291,7 +1318,7 @@ async function checkOffline() {
     await open('/read/?ref=John+4', `document.querySelectorAll('.reader-verse').length > 10`, 'a chapter not yet read did not open offline');
     await open('/biblepedia/paul/', `document.querySelector('h1')?.textContent.trim() === 'Paul'`, 'an article already read did not open offline');
     await open('/discipline/?tab=journal', `!!document.querySelector('main h1')`, 'a page kept for offline did not open offline');
-    await open('/answers/prayer/', `/offline/i.test(document.body.innerText)`, 'a page never seen did not show the offline page');
+    await open('/biblepedia/q/prayer/', `/offline/i.test(document.body.innerText)`, 'a page never seen did not show the offline page');
   } finally { offline = false; }
   await send('Page.navigate', { url: SITE + '/about/' }); await sleep(1200);
   await run(`Promise.all([navigator.serviceWorker.getRegistrations().then(r => Promise.all(r.map(x => x.unregister()))), caches.keys().then(k => Promise.all(k.map(x => caches.delete(x))))])`);

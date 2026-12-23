@@ -308,12 +308,18 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
       lite.push({ s: slug, t: slug.replace(/-/g, ' ').toUpperCase() });
     }
   }
-  // bp-answers.json: for each Biblepedia article, the written answers that send the reader to it.
+  // bp-answers.json: for each Biblepedia article, the Questions (written answers, /biblepedia/q/<slug>/) that send the
+  // reader to it: [slug, question], with a third item 1 when the article is the question's subject (src/lib/questions.mjs
+  // subjectOf: the first article its "read" list names). "_moved": every slug whose /answers/ address is now a Question,
+  // so the article view can point links in article text at the new address.
   const written = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/answers/written.json'), 'utf8')).answers, asked = {};
-  for (const a of written) for (const [, href] of a.read || []) {
-    const id = /^\/biblepedia\/([^/]+)\//.exec(href)?.[1];
-    if (id) (asked[id] ||= []).push([a.slug, a.question]);
+  const bpLive = new Set(fs.readdirSync(path.join(ROOT, 'data/biblepedia/articles')).map(f => f.replace(/\.json$/, '')));
+  for (const a of written) {
+    const ids = (a.read || []).map(([, href]) => /^\/biblepedia\/([a-z0-9.-]+)\/$/.exec(href)?.[1]).filter(Boolean);
+    const subject = ids.find(id => bpLive.has(id));
+    for (const id of ids) (asked[id] ||= []).push(id === subject ? [a.slug, a.question, 1] : [a.slug, a.question]);
   }
+  asked._moved = [...written.map(a => a.slug), 'reasons-for-faith', 'teachings'];
   fs.writeFileSync(path.join(DIST, 'assets', 'bp-answers.json'), JSON.stringify(asked));
   // A written answer: its question, the short answer and the words that lead to it (assets/js/search-index.js).
   const bySlug = new Map(lite.map(e => [e.s, e]));

@@ -1,0 +1,44 @@
+---
+// /biblepedia/q/reasons-for-faith/ (was /answers/reasons-for-faith/ until Step 14) — the front door to the apologetics answers (Step 13, Phase 1).
+import Base from '../../../../layouts/Base.astro';
+import { hub } from '../../../../lib/apologetics-hub.mjs';
+import { questionUrl } from '../../../../lib/questions.mjs';
+import { answerDiagrams } from '../../../../lib/answer-diagrams.mjs';
+const dgIds = answerDiagrams('reasons-for-faith');
+const groups = hub();
+---
+
+<Base entry="generic" title="Reasons for faith — Kingdom Bible Study" description="Is there a God? Did Jesus rise? Can the Bible be trusted? Plain answers, the evidence, and the strongest objections, from Scripture and the historic church.">
+<Fragment slot="head-end">
+{dgIds.length > 0 && <link rel="stylesheet" href="/assets/css/biblepedia.css" />}
+<style is:inline>
+  .rff { max-width: 820px; margin: 0 auto; padding: 1.8rem 1.2rem 4rem; }
+  .rff-eyebrow { font-family: var(--font-ui); font-size: var(--type-min); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); margin: 0 0 0.3rem; }
+  .rff h1 { font-family: var(--font-ui); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 0.5rem; }
+  .rff-lead { font-family: var(--font-body); font-size: 1.12rem; line-height: 1.7; margin: 0 0 1.6rem; }
+  .rff h2 { font-family: var(--font-ui); font-weight: 750; font-size: 1.15rem; margin: 1.8rem 0 0.4rem; }
+  .rff ul { list-style: none; margin: 0; padding: 0; }
+  .rff li a { display: block; padding: 0.4rem 0; font-family: var(--font-body); font-size: 1.04rem; line-height: 1.45; }
+  .rff-more { margin-top: 2.2rem; padding-top: 1.2rem; border-top: 1px solid var(--color-border); font-family: var(--font-ui); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; }
+</style>
+</Fragment>
+<main>
+  <div class="rff">
+    <p class="rff-eyebrow"><a href="/biblepedia/">Biblepedia</a> · <a href="/biblepedia/q/">Questions</a> · Reasons for faith</p>
+    <h1>Reasons for faith</h1>
+    <p class="rff-lead">“Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect” (<a class="ref" data-ref="1 Peter 3:15" href="/read/?ref=1%20Peter%203%3A15">1 Peter 3:15</a>). Start with the question you are asking. Each answer gives the plain answer first, then the evidence, and the strongest objection with the church’s reply.</p>
+    {groups.map(g => (
+      <section>
+        <h2>{g.q}</h2>
+        <ul>{g.list.map(a => <li><a href={questionUrl(a.slug)}>{a.question}</a></li>)}</ul>
+      </section>
+    ))}
+    {dgIds.length > 0 && <div class="bp-diagrams ans-diagrams" data-answer="reasons-for-faith" style="margin-top:2rem"></div>}
+    <div class="rff-more">
+      <a href="/biblepedia/q/teachings/">Teachings and movements →</a>
+      <a href="/library/subjects/doubts/">Reasons to believe in the Library →</a>
+      <a href="/biblepedia/q/">All the questions →</a>
+    </div>
+  </div>
+</main>
+</Base>

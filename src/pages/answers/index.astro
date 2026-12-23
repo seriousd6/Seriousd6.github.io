@@ -1,21 +1,20 @@
 ---
-// /answers/ — index of the topical answer pages, grouped by letter.
+// /answers/ — the topics: by need, then A to Z. The written answers are Questions in Biblepedia now (/biblepedia/q/,
+// plan Step 14); a topic that has one links to it.
 import Base from '../../layouts/Base.astro';
-import { buildAnswerTopics, writtenGroups, writtenOrder, topicsByNeed } from '../../lib/answers-topics.mjs';
+import { buildAnswerTopics, topicsByNeed } from '../../lib/answers-topics.mjs';
+import { questionUrl, questions } from '../../lib/questions.mjs';
 
 const TC_SMALL = new Set(['of', 'the', 'and', 'in', 'on', 'at', 'to', 'for', 'with', 'by', 'a', 'an', 'or']);
 const titleCase = (t) => t.toLowerCase().replace(/(^|[\s(-])([a-z][a-z']*)/g,
   (m, pre, w, off) => pre + ((off > 0 && TC_SMALL.has(w)) ? w : w.charAt(0).toUpperCase() + w.slice(1)));
 const topics = buildAnswerTopics();
-const groups = Object.entries(writtenGroups)
-  .map(([id, name]) => ({ id, name, list: topics.filter(e => e.written && e.written.group === id).map(e => e.written)
-    .sort((a, b) => writtenOrder.indexOf(a.slug) - writtenOrder.indexOf(b.slug)) }))
-  .filter(g => g.list.length);
+const hrefOf = (e) => e.written ? questionUrl(e.slug) : `/answers/${e.slug}/`;
 // One-verse names belong to Biblepedia (answers-handover.mjs): their pages stay, but not in this list.
 const handed = topics.filter(e => e.bp).length;
-const needs = topicsByNeed().map(g => ({ name: g.name, list: g.list.map(e => ({ slug: e.slug, title: e.written ? e.written.question : titleCase(e.title) })) }));
+const needs = topicsByNeed().map(g => ({ name: g.name, list: g.list.map(e => ({ href: hrefOf(e), title: e.written ? e.written.question : titleCase(e.title) })) }));
 const entries = topics.filter(e => !e.bp)
-  .map(e => ({ slug: e.slug, title: e.written ? e.written.title : titleCase(e.title), n: e.verses.length }));
+  .map(e => ({ href: hrefOf(e), title: e.written ? e.written.title : titleCase(e.title), n: e.verses.length }));
 const byLetter = {};
 for (const e of entries) {
   const L = /^[A-Z]/.test(e.title[0]) ? e.title[0] : '#';
@@ -36,8 +35,6 @@ const letters = Object.keys(byLetter).sort();
   .ansx-list a { font-family: var(--font-ui); font-size: 0.82rem; border: 1px solid var(--color-border); border-radius: 999px; padding: 0.2rem 0.65rem; }
   .ansx-list a b { font-weight: 400; color: var(--color-muted); }
   .ansx h2 { font-family: var(--font-ui); font-weight: 750; font-size: 1.15rem; margin: 1.8rem 0 0.5rem; }
-  .ansx-q { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 0.1rem 1.6rem; }
-  .ansx-q a { display: block; padding: 0.4rem 0; font-family: var(--font-body); font-size: 1.04rem; line-height: 1.45; }
   .ansx-need { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.1rem 1.6rem; margin: 0.2rem 0 0.6rem; }
   .ansx-need h3 { font-family: var(--font-ui); font-weight: 700; font-size: 0.95rem; margin: 0 0 0.35rem; }
   .ansx-need ul { list-style: none; margin: 0; padding: 0; }
@@ -46,22 +43,16 @@ const letters = Object.keys(byLetter).sort();
 </Fragment>
 <main>
   <div class="ansx">
-    <h1>Questions people ask</h1>
-    <p class="ansx-sub">A plain answer from Scripture and the historic teaching of the church, then the passages it rests on.</p>
-    <p class="ansx-sub">Asking whether Christianity is true? Start at <a href="/answers/reasons-for-faith/">Reasons for faith</a>, or see <a href="/answers/teachings/">Teachings and movements</a>.</p>
-    {groups.map(g => (
-      <section>
-        <h2>{g.name}</h2>
-        <ul class="ansx-q">{g.list.map(a => <li><a href={`/answers/${a.slug}/`}>{a.question}</a></li>)}</ul>
-      </section>
-    ))}
+    <h1>Topics: what the Bible says</h1>
+    <p class="ansx-sub">Looking for an answer to a question? The {questions.length} <a href="/biblepedia/q/">Questions people ask</a> are in Biblepedia,
+    with <a href="/biblepedia/q/reasons-for-faith/">Reasons for faith</a> and <a href="/biblepedia/q/teachings/">Teachings and movements</a>.</p>
     <h2 id="by-need">Topics by need</h2>
     <p class="ansx-sub">Where to begin: what the whole Bible says on each, the main passages first.</p>
     <div class="ansx-need">
       {needs.map(g => (
         <section>
           <h3>{g.name}</h3>
-          <ul>{g.list.map(e => <li><a href={`/answers/${e.slug}/`}>{e.title}</a></li>)}</ul>
+          <ul>{g.list.map(e => <li><a href={e.href}>{e.title}</a></li>)}</ul>
         </section>
       ))}
     </div>
@@ -75,7 +66,7 @@ const letters = Object.keys(byLetter).sort();
       <details>
         <summary>{L} <span style="color:var(--color-muted); font-weight:400">· {byLetter[L].length}</span></summary>
         <div class="ansx-list">
-          {byLetter[L].map(e => <a href={`/answers/${e.slug}/`}>{e.title} <b>({e.n})</b></a>)}
+          {byLetter[L].map(e => <a href={e.href}>{e.title} <b>({e.n})</b></a>)}
         </div>
       </details>
     ))}
