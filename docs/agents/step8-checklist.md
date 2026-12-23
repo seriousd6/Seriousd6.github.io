@@ -152,7 +152,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 128 | proverbs 8 (7); proverbs 9 (4); proverbs 10 (6); proverbs 11 (6); proverbs 12 (5); proverbs 13 (3); proverbs 14 (6) | 37 | live | 50197fd53 |
 | 129 | proverbs 15 (5); proverbs 16 (5); proverbs 17 (6); proverbs 18 (6); proverbs 19 (8); proverbs 20 (9) | 39 | live | 838c569c6 |
 | 130 | proverbs 21 (5); proverbs 22 (7); proverbs 23 (6); proverbs 24 (8); proverbs 25 (6); proverbs 26 (5) | 37 | live | 50197fd53 |
-| 131 | proverbs 27 (6); proverbs 28 (5); proverbs 29 (4); proverbs 30 (10); proverbs 31 (6) | 31 | live | this push |
+| 131 | proverbs 27 (6); proverbs 28 (5); proverbs 29 (4); proverbs 30 (10); proverbs 31 (6) | 31 | live | 30ddc484b |
 | 132 | daniel 1 (4); daniel 2 (10); daniel 3 (5); daniel 4 (9); daniel 5 (11) | 39 | assigned | B - Reader helper, 2026-12-23 |
 | 133 | daniel 6 (13); daniel 7 (10); daniel 8 (12) | 35 | assigned | B - Reader helper, 2026-12-23 |
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | assigned | B - Reader helper, 2026-12-23 |
