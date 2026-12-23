@@ -4,8 +4,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 ## The box
 
-- Box at: 822ee0d6a (2026-12-23 10:50; B - Mgr updates this line after each refresh). Everything sent so far is on
-  it: Step 8 through Jude, all of Genesis and all 150 Psalms, all of Isaiah: the synthesis refresh is complete (B - Reader), all 66 book zooms, book-shapes and teaching pictures, word barcodes, chiasms and the church family tree, cross-reference arcs, people network, a poster and an infographic page for every book, the cross-reference explorer, the faster article auto-linker, the people-web name split (B - Visuals), answer page-pointer links (the apologist, 188af2792), Step 14 complete, pieces 1-3, with N - theology's creed fixes (N - Bible Study), site-wide and faster search, the page list by kind and Torrey topic chips (N - Bible Study), the faster map background (B - Opt), the site menu without Questions and with one Learn the languages fold-out (B - Mgr, df19be1bf).
+- Box at: 8d4af17b9 (2026-12-23 11:55; B - Mgr updates this line after each refresh). Everything sent so far is on
+  it: Step 8 through Jude, all of Genesis and all 150 Psalms, all of Isaiah: the synthesis refresh is complete (B - Reader), all 66 book zooms, book-shapes and teaching pictures, word barcodes, chiasms and the church family tree, cross-reference arcs, people network, a poster and an infographic page for every book, the cross-reference explorer (both ways, with kinds), the faster article auto-linker, the people-web name split, the Diagrams page in three doors (B - Visuals); the second synthesis refresh through Revelation, Exodus, Proverbs, Daniel and Jeremiah 1-47 (B - Reader), answer page-pointer links (the apologist, 188af2792), Step 14 complete, pieces 1-3, with N - theology's creed fixes (N - Bible Study), site-wide and faster search, the page list by kind and Torrey topic chips (N - Bible Study), the faster map background, articles loaded in tiers, Strong's in pieces, load by chapter and by word (B - Opt), the site menu without Questions and with one Learn the languages fold-out (B - Mgr, df19be1bf).
 - Waiting: none recorded here; sessions send commits by message.
 
 ## Done 2026-12-21
@@ -47,6 +47,8 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
   which the site doesn't do. Build-time only. If SVG optimizing is ever turned on, re-check (fix is domutils 4.1+, needs css-select 7).
 - Search benchmark 96 (was 97), noted 2026-12-22 by N - Bible Study: the drop comes from the Step 8 Genesis refresh's data
   (79bac2108, 333fb804c), not search code; old and new code score the same on the same data. They re-tune when Step 8 ends.
+
+- Maps base.json (122 KB) still loads whole on 3 map pages; B - Opt suggests splitting it like the Strong's pieces. It is B - Biblepedia's file (not running): give it to whoever next takes the maps.
 
 ## Waiting for David
 
