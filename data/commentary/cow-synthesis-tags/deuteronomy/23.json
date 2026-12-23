@@ -3,6 +3,8 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
@@ -15,45 +17,54 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reads the wound as deliberate, not accidental — crushed by the hands of men with design to unfit a man for generation or make a eunuch of him. Calvin refuses both the common readings of what entering the congregation means, calling them tame: the point is not admission to office nor to citizenship but exclusion from the sacrifices and the solemn assemblies, so that the bar is a religious one and the punishment falls where it will be felt."
+    "summary": "Gill takes the congregation of the elders and judges and follows Maimonides on eunuchs made by men; Calvin calls the office and marriage readings tame and takes the bar as exclusion from the sacrifices, a mark of disgrace."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry lays out three readings of the phrase, the third from Bishop Patrick, and does not force a choice among them. He balances the severity with the promise of Isaiah, where the eunuch who keeps the sabbath is given a name better than of sons and daughters, so that what the law shut out the gospel takes in."
+    "prevalence": "several",
+    "summary": "Poole argues for exclusion from marriage or from office, not from worship; Henry lists three readings without choosing and sets Isaiah 56 beside the bar."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley both take the exclusion to be from civil office and honour rather than from worship, Wesley arguing the point from the word Kahal, which he takes to denote the assembly of the rulers rather than the body of the people. Clarke adds that the mutilations in view were pagan and self-inflicted."
+    "summary": "Wesley and Clarke take the bar as from office and honour, Wesley from the word kahal, Clarke because a defect would bring contempt on the office."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil sets the law in the chapter's structure, reading the whole as a series on who may and may not be received. Ellicott brings the Isaiah counterweight forward and notes the contrast with Galatians, where Paul turns the language of mutilation against those who would compel circumcision."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read it of covenant fellowship and call the law a rule of the time of infancy; Ellicott sets the bar against heathen mutilation and sets the promise of Isaiah 56 beside it; JFB reads office or marriage."
    }
   ],
   "debates": [
    {
-    "question": "From what exactly were the maimed excluded?",
-    "positions": [
+    "question": "From what were the mutilated excluded?",
+    "sides": [
      {
-      "position": "from civil office and public honour, not from worship",
+      "position": "from office and honour, not worship (Gill, Wesley, Clarke, JFB)",
       "holders": [
+       "John Gill",
+       "John Wesley",
        "Adam Clarke",
-       "John Wesley"
+       "JFB"
       ]
      },
      {
-      "position": "from the sacrifices and solemn assemblies — a religious exclusion",
+      "position": "from the sacrifices and assemblies, a religious bar (Calvin)",
       "holders": [
        "John Calvin"
       ]
      },
      {
-      "position": "the phrase admits more than one sense and need not be settled",
+      "position": "from marriage into Israel (Poole, as one reading; Patrick in Henry)",
       "holders": [
+       "Matthew Poole",
        "Matthew Henry"
+      ]
+     },
+     {
+      "position": "from covenant fellowship itself, a rule for the age of infancy (Keil and Delitzsch)",
+      "holders": [
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -61,19 +72,24 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "note": "calls both the usual explanations tame and insists the exclusion is from the sacrifices themselves"
+    "voice": "John Calvin",
+    "note": "Calls both common readings tame and holds that the bar kept the mutilated from the sacrifices."
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone read the bar as exclusion from covenant fellowship and the law as one that lost its force as the kingdom spread to all nations."
    }
   ],
   "themes": [
-   "what entering the congregation of the Lord means",
-   "mutilation and the bar to the assembly",
-   "the Isaiah 56 counterweight"
+   "entering the congregation of the LORD",
+   "mutilation and the heathen",
+   "Isaiah 56 and the eunuch received",
+   "Ebedmelech"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -92,7 +108,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.13
    }
   }
  },
@@ -100,13 +116,13 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
    "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
   ],
   "range": "2-8",
   "pericope_label": "The bastard, Ammon and Moab, Edom and Egypt",
@@ -114,47 +130,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports the common Jewish reading of the word for bastard, gathered from its place immediately after the incests of the preceding chapter, and passes on the rabbinic view that the law was framed to deter, adulterers seeing they fix an irreparable stain on their family. He also records the limitation of the Ammonite rule to men, the children following the father. Calvin distinguishes two senses and approves the narrower, but flatly refuses to let the shame fall on the child as guilt: God did not shut these unhappy persons out of the hope of salvation, but humbled them by a temporal punishment. On Ammon and Moab he denies the incestuous origin has anything to do with it, presses the aggravation that as Lot's descendants they should have owned Abraham's children as brethren, and reads the hiring of Balaam as an attempt to overwhelm God by magical incantation. The leniency to Edom and Egypt he cannot fully explain, and rests in God's free right to chastise the same sins more lightly in some than in others."
+    "summary": "Gill reads the Ammonite and Moabite as male proselytes barred from office and marriage and says Jewish teachers allowed Ruth; Calvin makes God free to spare Edom more lightly than Moab."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole answers the objection about the innocent and takes the law of females too, with Ruth and Rahab as exceptions; Henry says the Edomite is a brother and bondage is not to be remembered for ill will."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke glosses the word briefly as one born in incest or adultery, and observes that the bar on Moab did not disqualify from proselytism, since Ruth married Boaz and became a progenitor of our Lord. Wesley draws the lesson from Egypt: thou wast a stranger and didst receive habitation, protection and provision a long time, and that kindness is not to be forgotten for the persecution that followed, since with men one injury blots out the memory of twenty courtesies, but God does not deal so with us."
+    "summary": "Wesley makes the fault unmercifulness to strangers and stresses forgetting injuries; Clarke says the bar kept them from office, not from becoming proselytes like Ruth."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil denies the word covers illegitimate children generally, as the Greek and Latin versions took it, holding with the Talmud that it means those begotten in incest or adultery, and finds in the tenth generation the number of complete exclusion rather than an absolute bar. Against Knobel he insists Ammon and Moab were shut out for their hostility to God's kingdom, not for their forefathers' incest. Ellicott records the same rabbinic limitation to men and adds Rashi's contrast, that he who makes a man sin treats him worse than he who kills him."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch rest the bar on hostility to the kingdom and not on incest; Ellicott cites Rashi that the verse forbids marrying an Israelitish woman, so Ruth is untouched; JFB says many writers take it of males only."
    }
   ],
   "debates": [
    {
-    "question": "Why were Ammon and Moab shut out?",
-    "positions": [
+    "question": "Does the bar on Ammon and Moab reach Ruth?",
+    "sides": [
      {
-      "position": "for their hostility to Israel — the bread and water withheld, and Balaam hired — not for their incestuous descent",
+      "position": "no: it is of males, or of marriage and office, so a convert like Ruth is untouched (Gill, Ellicott, JFB, Clarke)",
       "holders": [
-       "John Calvin",
-       "Keil and Delitzsch"
+       "John Gill",
+       "Charles Ellicott",
+       "JFB",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "it covers females too, and Ruth and Rahab are exceptions God could grant (Poole)",
+      "holders": [
+       "Matthew Poole"
       ]
      }
     ]
    },
    {
-    "question": "How wide is the term rendered bastard?",
-    "positions": [
+    "question": "Why were Ammon and Moab barred?",
+    "sides": [
      {
-      "position": "narrow — those begotten in incest or adultery, as the Talmud holds",
+      "position": "their hostility and unkindness on the way, not their origin (Keil and Delitzsch, Gill, Calvin)",
       "holders": [
        "Keil and Delitzsch",
-       "Adam Clarke",
-       "John Gill"
+       "John Gill",
+       "John Calvin"
       ]
      },
      {
-      "position": "two senses are current; the narrower, of children born of gross prostitution, is to be preferred",
+      "position": "their unmercifulness to strangers, worse for kinship through Lot (Wesley, Poole)",
       "holders": [
-       "John Calvin"
+       "John Wesley",
+       "Matthew Poole"
       ]
      }
     ]
@@ -162,19 +192,25 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "note": "refuses to treat the child's shame as guilt, and confesses he can find no reason for Edom's lighter sentence but God's free will"
+    "voice": "John Calvin",
+    "note": "Makes the lighter treatment of Edom a case of God keeping the free right to spare whom he will."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Quotes Rashi that to make a man sin is worse than to kill him, as the reason Moab is shunned."
    }
   ],
   "themes": [
-   "the meaning of mamzer",
-   "why Ammon and Moab were excluded",
-   "the gentler treatment of Edom and Egypt"
+   "the mamzer",
+   "Ammon and Moab",
+   "Ruth the Moabitess",
+   "Edom the brother",
+   "third generation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -193,21 +229,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.09
    }
   }
  },
  "9": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "John Calvin",
-   "John Wesley",
    "Keil and Delitzsch",
-   "Adam Clarke"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "9-14",
   "pericope_label": "Keep thee from every wicked thing: the purity of the camp",
@@ -215,44 +250,48 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill glosses the marching host briefly. Calvin makes the verse an argument against excuses: what was taught of purity at home and in peace is extended to the clang of arms, because laws are disregarded in war, when violence rules instead of reason, and soldiers are granted a licence not tolerated otherwise. God removes the plea by requiring the same purity in both. From this Calvin draws the general rule that empty excuses for breaking God's commands are worthless — however hard the duty, God never resigns his rights — and turns it round: if war, which seems to suspend all law, excuses no crime, far heavier is the guilt of those who pollute themselves in peace with quiet minds. On the covering of excrement he answers the scoffers who think the smell was said to offend God's nostrils, holding that such rudiments kept the people to their duty, since licence in trifles leads on to audacity, and denying it was merely sanitary."
+    "summary": "Gill reads the passage with Maimonides and the Targum and says sin weakens courage; Calvin says God asks the same purity in war as in peace and that the rule is meant to make the people abhor uncleanness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reduces the passage to one word — be clean — and divides the pollutions into moral, ceremonial and natural. On the first, sin takes off the edge of valour and guilt makes men cowards; those who carry their lives in their hands need a conscience void of offence, and must not gratify malice, covetousness or uncleanness under cover of a commission, nor keep the accursed things of the camps they plunder. Those who stayed at home were bound too, lest their sin drive God from the army; times of war should be times of reformation. On the second he notes that the soldier is bound more strictly than the man at home, who need only wash, while the soldier must withdraw from the camp ashamed of his own impurity."
+    "prevalence": "several",
+    "summary": "Henry sorts the purity of the camp into moral, ceremonial and natural kinds and draws five lessons from it; Poole gives reasons for care in war and for the stricter rule in camp."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley gives three compact reasons for the charge: war is a season of confusion and licence, when the laws of God and man cannot be heard for the noise of arms; success depends on a blessing wicked men have no reason to expect; and a man with his life in his hand had need be ready for death and judgment. Clarke declines to think the sanitary directions trifling — decency and cleanliness promote health and prevent disease."
+    "summary": "Wesley repeats the three reasons for care in war and the training in reverence; Clarke says decency and cleanliness promote health."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil marks a tightening of the earlier rule: on the desert march only lasting uncleannesses put a man outside the camp, but in an encampment even a night's defilement does, until he has washed at evening and the sun is down. On the covering of excrement he is exact — there was nothing shameful in the thing itself, but the irreverence of leaving it would offend the Lord who walked in the midst, and drive him from the camp."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the rule on the march was lighter and that irreverence, not the thing itself, would drive the LORD out; JFB reads it as keeping from the excesses of camp life."
    }
   ],
   "debates": [
    {
-    "question": "Why is so small a matter as covering excrement given a place among God's laws?",
-    "positions": [
+    "question": "Why was the rule given about the place outside the camp?",
+    "sides": [
      {
-      "position": "to hold the people to duty in trifles, lest licence there lead on to audacity — not for health, and not because the smell offends God",
+      "position": "modesty, cleanliness and health (Gill, Clarke, Henry)",
       "holders": [
-       "John Calvin"
+       "John Gill",
+       "Adam Clarke",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "because the irreverence of leaving it, not the thing itself, would drive the Lord from the camp",
+      "position": "to train the people to abhor uncleanness and revere God, not a sanitary rule (Calvin, Poole, Wesley)",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "irreverence toward the LORD in the camp, the thing itself not shameful (Keil and Delitzsch)",
       "holders": [
        "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "decency and cleanliness promote health and prevent disease",
-      "holders": [
-       "Adam Clarke"
       ]
      }
     ]
@@ -260,19 +299,20 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "note": "argues a fortiori that guilt is heavier in peace than in war, since war at least offers the pretext of necessity"
+    "voice": "John Calvin",
+    "note": "Says the rule is not a sanitary precaution and answers those who mock it."
    }
   ],
   "themes": [
-   "why war does not suspend the law of purity",
-   "the three pollutions of the camp",
-   "the reason given: God walks in the midst"
+   "purity of the camp in war",
+   "the unclean man outside the camp",
+   "the paddle and the place outside",
+   "the LORD walking in the camp"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -291,7 +331,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.14
    }
   }
  },
@@ -299,6 +339,8 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "John Calvin",
@@ -310,46 +352,43 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill supplies the clause the words omit: the servant meant is one used ill by a tyrannical master, in danger of his life or of being maimed. He is not to be bound and sent back but kept until the master's anger subsides or the quarrel is inquired into, and it cannot be thought the law protects every idle and disobedient servant. Gill reports the Jewish reading, with Onkelos, of servants of idolaters fleeing for religion. Calvin states the difficulty at length before answering it: the refuge as worded defrauds masters of their right, violates the law of nations, and would fill the land with criminals — a thief or murderer sheltered there would overthrow justice. He therefore holds more is meant than the words express, infers from the choice of city that judicial proceedings were held, and files the law under the sixth commandment, as forbidding the people to become accessory to another's cruelty."
+    "summary": "Gill says it is of a servant used cruelly and that Jewish interpreters take it of a proselyte; Calvin reads more than the words: the slave who fled from cruelty is not to be driven away, and his case is heard."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the land a sanctuary for wronged servants, with the same caution — Israel did not need, as Rome at first did, to be peopled by unprincipled men. The trembling servant is not handed over until trial shows he wronged his master; the angel sent Hagar back and Paul sent Onesimus, neither being in danger, but this man runs for his life, and to give him up is to throw a lamb into the mouth of a lion. Once the abuse is proved, protection is not enough: he must be encouraged to settle where it likes him best, neither imposed upon nor trading one hard master for many, since converts deserve particular tenderness lest they be tempted back."
+    "prevalence": "several",
+    "summary": "Poole limits the law to servants of strangers, the oppressed and those seeking the true religion; Henry calls Israel a refuge for wronged servants and contrasts Onesimus."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke restricts the case flatly to a servant leaving an idolatrous master to join God's people, since otherwise it would be injustice to harbour a runaway. Wesley argues from distance that the master must be a near neighbour, a man being unlikely to flee so far or a master to pursue so far, and grounds the ruling in God's own sovereign right over both parties, adding that it is not strange the God who hates tyranny and calls himself the refuge of the oppressed should interpose."
+    "summary": "Wesley and Clarke take it of the servant of a foreign or idolatrous master, God as the refuge of the oppressed."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil reads it of a slave fled from abroad because of harsh treatment by a heathen owner, and pairs it with the next law as toleration set against non-toleration in the congregation."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and JFB take it of a slave from a foreign heathen master who fled harsh treatment."
    }
   ],
   "debates": [
    {
-    "question": "Does the law shelter any runaway at all?",
-    "positions": [
+    "question": "Whose servant is meant, and in what case?",
+    "sides": [
      {
-      "position": "no — only one fleeing an idolatrous master for religion",
+      "position": "a foreign or idolatrous master's servant, fled from cruelty or to join the true religion (Gill, Keil and Delitzsch, JFB, Clarke, Poole)",
       "holders": [
+       "John Gill",
+       "Keil and Delitzsch",
+       "JFB",
        "Adam Clarke",
-       "John Gill"
+       "Matthew Poole"
       ]
      },
      {
-      "position": "no — only one whose flight is proved to be from cruelty, which implies judicial proceedings",
+      "position": "a slave fled from the excessive cruelty of masters, whose case is to be heard (Calvin, Henry)",
       "holders": [
        "John Calvin",
        "Matthew Henry"
-      ]
-     },
-     {
-      "position": "one fled from harsh treatment by a heathen master abroad",
-      "holders": [
-       "Keil and Delitzsch"
       ]
      }
     ]
@@ -357,19 +396,24 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "note": "presses the objection that the law as worded defrauds masters and violates the law of nations before resolving it by supplying an implied hearing"
+    "voice": "Matthew Henry",
+    "note": "Sets the law beside Hagar and Onesimus, who were sent back because they had no cause to flee."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Finds the written law needs limiting and reads a judicial hearing into it."
    }
   ],
   "themes": [
-   "which runaway the law protects",
-   "whether a hearing was required",
-   "the settlement of the fugitive"
+   "the escaped servant not returned",
+   "refuge for the oppressed",
+   "proselytes treated tenderly",
+   "Hagar and Onesimus"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -388,7 +432,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.13
    }
   }
  },
@@ -396,13 +440,12 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
-   "John Wesley",
-   "Adam Clarke"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "John Wesley"
   ],
   "range": "16-20",
   "pericope_label": "No prostitute in Israel, no hire in the house, no usury of a brother",
@@ -410,35 +453,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the provision for the fugitive's dwelling as confirming that a proselyte servant is meant, and dwells on the strangeness of the Hebrew word for prostitute, which properly means a holy one and here by contrary usage an impure one; Jarchi glosses it of a woman who separates herself for the trade and then makes herself common, and Gill cites Strabo on the thousand sacred harlots kept at the temple of Venus in Corinth, with a like multitude at Comana. On usury he explains that Israel farmed rather than traded, so borrowed only for subsistence and could not bear interest, while the merchant stranger gained by what he borrowed. Calvin is less confident of the etymology and leaves the masculine term open between catamite and mere fornicator, citing Job; he notes that a pig's price might be offered though a dog's might not, so the dog is rejected as vile and contemptible rather than merely unclean; and he turns the usury law into a positive duty, since liberality is a part of righteousness and he is unrighteous who will not relieve his brethren when he can."
+    "summary": "Gill takes kedeshah and kadesh as sacred prostitutes and reads interest from a trading stranger as a permission; Calvin finds in the verse a precept of chastity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives both senses of the dog and leaves open whether all interest is unlawful to Christians."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke observes that public prostitutes commonly dedicated part of their earnings to their gods, some being kept in the temple of Venus Melytta with their gains applied to that worship. Wesley reads the prohibition as aimed at the Gentile practice of using prostitution in worship, forbidden to Israelites in a peculiar manner as far more odious in them; he takes the price of a dog for a whoremonger's takings, dogs being so called in the Revelation; and on usury he explains that the lender lost little, estates being settled and merchandise rare, while it is just that the trading stranger should share his gain with the lender."
+    "summary": "Wesley reads the dog as the male prostitute and says interest from a trading stranger is just; Clarke notes the heathen gave temple prostitutes a share of their earnings."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil insists the point is cultic: what was forbidden was that an Israelite should give himself up to prostitution as an act of worship, foreign prostitutes being already excluded by the command to root out the Canaanites, and the two words naming those who prostituted themselves in the service of Astarte. He reads the refusal of the wages as extending to the persons themselves, both being an abomination. Ellicott agrees that both terms belong to the temples of Baal and Ashtaroth, and presses the second clause: a lamb or kid might not be sacrificed if it came as the wages of sin, and while an ass could be redeemed with a lamb, the dog admits no such exchange."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott read both as those given to impurity in Canaanite worship, the dog as the male prostitute; JFB says the interest rule suited a simple society."
    }
   ],
   "debates": [
    {
-    "question": "Is the prohibition aimed at prostitution generally or at its cultic form?",
-    "positions": [
+    "question": "What is the price of a dog?",
+    "sides": [
      {
-      "position": "at the cultic form — prostitution as an act of worship",
+      "position": "the gain of the male prostitute (Keil and Delitzsch, Wesley, Poole, Gill with Abarbinel)",
       "holders": [
        "Keil and Delitzsch",
-       "Charles Ellicott",
-       "John Wesley"
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill"
       ]
      },
      {
-      "position": "a general precept of chastity, whatever the etymology of the word",
+      "position": "a literal dog, vile and unclean, redeemable by the lamb of Numbers 18:15 (Poole, as one sense; Jewish teachers in Gill)",
       "holders": [
-       "John Calvin"
+       "Matthew Poole",
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is interest from a stranger permitted?",
+    "sides": [
+     {
+      "position": "yes, from a trader who gains, as a permission (Gill, Wesley, Henry, JFB)",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Henry",
+       "JFB"
+      ]
+     },
+     {
+      "position": "too great a question to settle here whether all interest is lawful to Christians (Poole)",
+      "holders": [
+       "Matthew Poole"
       ]
      }
     ]
@@ -446,19 +516,20 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "note": "notices that a pig's price might be offered though a dog's might not, and concludes the dog is refused as contemptible rather than merely unclean"
+    "voice": "John Calvin",
+    "note": "Reads the first clause as a precept of chastity for unmarried girls, and the second as possibly any impurity by synecdoche."
    }
   ],
   "themes": [
-   "the sacred prostitutes of Canaan",
+   "no cult prostitute, male or female",
    "the hire of a whore and the price of a dog",
-   "usury forbidden to a brother, allowed of a stranger"
+   "no interest from a poor brother",
+   "interest from a stranger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -477,21 +548,21 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.13
    }
   }
  },
  "21": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
    "John Wesley"
-  ],
-  "excluded_voices": [
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Jamieson, Fausset and Brown"
   ],
   "range": "21-23",
   "pericope_label": "Vows: bound if made, no sin if withheld",
@@ -499,28 +570,42 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill limits what may be vowed to what is in a man's power, lawful and agreeable to God's revealed will — a sacrifice beyond the required, a gift toward the sanctuary or the poor — and marks the release in the following verse, that a man of means might forbear to vow without guilt, though freewill offerings proportioned to his ability were expected. Calvin files vowing under the third commandment, since a vow is a covenant contracted with God himself, and holds that the vows which pleased God were testimonies of gratitude used as a spur to slow thankfulness. Against those who would keep every vow whatever, he insists a definition must come first: if all rash promises bound, it would once have been right to kill sons and daughters and raise altars to idols. Nothing may be vowed but what pleases God, and since nothing is to be done without faith, even indifferent things may be vowed superstitiously. Breach is doubly guilty because silence was open, as Peter told Ananias the field was his own; and the phrase gone out of thy lips is no ceremony but a curb, a vow being complete only when heart and tongue agree."
+    "summary": "Gill says a vow must be lawful and in one's power and that not vowing is no sin; Calvin ties vows to the third commandment, limits what can be vowed, and charges monastic and rash vows."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says God would have men easy in his service and the offering free and cheerful, and that the gospel goes further; Poole says delay makes a man unable and unwilling."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley reads not slack as not delay, since delay makes a man both unable and unwilling to pay, and states the residue of the third verse exactly: the offering was free while unmade, but once made a man is no longer free."
+    "prevalence": "several",
+    "summary": "Wesley and Clarke repeat that a vow must be paid without delay and that a freewill offering once vowed binds."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes that Rashi and the rabbis make the three yearly feasts the occasions for payment, and that Ecclesiastes takes the precept up with enough verbal difference that it cannot be called a quotation."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say vows are to be paid without delay but not vowing is no sin; Ellicott gives the three feasts and compares Ecclesiastes 5:4."
    }
   ],
   "debates": [
    {
-    "question": "Must every vow be kept, because whatever passes the lips must be paid?",
-    "positions": [
+    "question": "What vows bind?",
+    "sides": [
      {
-      "position": "no — only vows of things lawful and pleasing to God; the unqualified rule would have justified killing children and raising altars to idols",
+      "position": "only vows lawful and in one's power, the matter pleasing to God (Gill, Poole, Calvin)",
       "holders": [
-       "John Calvin",
-       "John Gill"
+       "John Gill",
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "a vow once made binds, though the offering was free (Wesley, Poole, Henry)",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "Matthew Henry"
       ]
      }
     ]
@@ -528,19 +613,20 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "note": "reads the release from vowing as an indirect lesson in restraint, since those who plunge in either repent at once or pay in a servile temper that destroys the grace of the act"
+    "voice": "John Calvin",
+    "note": "Alone sets limits on what may be vowed and charges monastic vows of celibacy as promising what is not given."
    }
   ],
   "themes": [
-   "a vow as a covenant contracted with God",
-   "which vows bind and which do not",
-   "the release: forbearing to vow is no sin"
+   "paying vows without delay",
+   "forbearing to vow is no sin",
+   "the gospel goes further",
+   "vows and the third commandment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -559,18 +645,21 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.14
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
    "Charles Ellicott",
    "John Calvin",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Adam Clarke"
+   "John Wesley"
   ],
   "range": "24-25",
   "pericope_label": "Grapes at pleasure, ears by hand: no vessel and no sickle",
@@ -578,29 +667,44 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill pictures the vineyard visit and the road running through standing corn, as when Christ and his disciples went through the grain; the ears are plucked, rubbed to loose the grain from husk and beard, and eaten to satisfy hunger, while bringing a sickle to cut and carry off would be simple injustice. He reports that Jarchi and the Targum of Jonathan read the second case of a hired workman taking wages in kind, but prefers the plainer sense. Calvin knows the same restriction to harvest labourers from the Chaldee and rejects it: the concession is to all persons and grants no more licence than humanity demands. His argument is from the Lawgiver's intention — if a man plucked with bare hands all the ears he could carry on his shoulders or load on a horse, would the absence of a sickle excuse him? Since common sense repudiates that, the law's object must be that no one touch even an ear except for present use, as the disciples did when hunger drove them. A man who breaks into a vineyard and gorges himself is a thief whatever he pleads, and vineyards were hedged and guarded; what is permitted is that hungry travellers without other food refresh themselves until they reach a lodging where bread and wine can be bought."
+    "summary": "Gill reads it of passers-by on the road with Josephus; Calvin says it refers to all persons, no more than humanity demands, and takes the disciples as a case of hunger."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take it as a mark of Canaan's plenty and of care for the traveller; Henry draws five lessons and notes the disciples were censured only for the sabbath."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley explains the liberty of eating at pleasure by the great plenty and fruitfulness of vines in those parts. Clarke draws the moral of both verses: it was on the permission granted by this law that the disciples plucked the ears, and the statute is a considerate and humane one, no dishonour to the Jewish code."
+    "summary": "Wesley says it was allowed for the plenty of vines; Clarke calls it a humane law and the ground of the disciples' plucking."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil states the principle behind both clauses — a passer-by might eat at pleasure to still his hunger but carry off no store of grapes or ears — and observes that the right of hungry travellers to pluck, rub out and eat as they cross a field is still recognised among the Arabs. Ellicott meets Rashi's attempt to confine both precepts to the labourer gathering vintage or harvest, when vessels and sickles are in use, and holds the plain meaning stands, since our Lord accepts it: the objection raised against the disciples was not that they plucked their neighbour's corn but that they did it on the Sabbath, plucking counting with the scribes as a kind of harvesting."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say it is a hungry man's right, still recognised among the Arabs; Ellicott holds the plain meaning against Rashi; JFB says vineyards were often unenclosed."
    }
   ],
   "debates": [
    {
-    "question": "Rashi, the Chaldee and the Hebrews generally confine these permissions to hired labourers gathering the vintage or harvest. Does that restriction hold?",
-    "positions": [
+    "question": "Does the licence reach only the labourer or every passer-by?",
+    "sides": [
      {
-      "position": "no — the plain sense stands, the concession is to any passer-by, and our Lord accepts it so",
+      "position": "the plain sense: every hungry traveller (Calvin, Ellicott, Gill, Clarke, Henry)",
       "holders": [
        "John Calvin",
        "Charles Ellicott",
-       "John Gill"
+       "John Gill",
+       "Adam Clarke",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "the labourer at harvest or vintage, as Jewish interpreters hold (Rashi in Ellicott; Jewish teachers in Gill and Henry)",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Matthew Henry"
       ]
      }
     ]
@@ -608,19 +712,20 @@
   ],
   "outliers": [
    {
-    "voice": "Calvin",
-    "note": "tests the letter of the law by reductio — a man loading a horse with hand-plucked ears keeps the words and breaks the intention"
+    "voice": "John Calvin",
+    "note": "Reasons that taking a load by hand is no better than using a sickle, so the law means present use only."
    }
   ],
   "themes": [
-   "the two liberties and their limits",
-   "whether the law concerns labourers or all passers-by",
-   "the disciples in the cornfield"
+   "eating grapes and ears in a neighbour's field",
+   "no vessel and no sickle",
+   "the disciples plucking ears",
+   "Canaan's plenty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -639,7 +744,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.29
    }
   }
  }

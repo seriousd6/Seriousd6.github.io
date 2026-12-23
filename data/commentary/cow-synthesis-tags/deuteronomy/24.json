@@ -2,11 +2,13 @@
  "1": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "1-4",
   "pericope_label": "The writing of divorcement; she may not return to her former husband",
@@ -14,58 +16,111 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill reads some uncleanness as less than adultery and sets Shammai against Hillel; Calvin says Christ pronounces divorce never in accord with the Law, repugnant to the first institution."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry call it a permission, not a command, to prevent cruelty, with Christ calling it a concession to hardness of heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley repeats the permission until the Messiah; Clarke says nothing is a lawful cause of separation but adultery."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say divorce is not set up as a right and call the second marriage a moral defilement near Christ teaching; JFB names the two conditions."
    }
   ],
   "debates": [
-   "What the uncleanness is that grounds the permission: Henry holds it must be something less than adultery, since for that the woman was to die, and less than the suspicion of it, since for that there were the waters of jealousy, but that it must be something, a cause shown and not a mere dislike; Clarke takes the opposite view and rests it on practice rather than the word, that any cause of dislike will do since it is certain a Jew might put away his wife for any cause that seemed good to him; Wesley stands between, allowing a distemper of body or quality of mind not observed before marriage, or some light carriage, but nothing amounting to adultery",
-   "Whether the woman is absolutely or relatively defiled: Clarke reads it absolutely, that God counted all such after-marriages pollution, which is the ground on which our Lord argues that whoever marries the woman put away commits adultery, and that nothing but adultery can be a legal cause of separation on either side; Wesley denies the absolute sense, that she is not defiled as though her second marriage were itself a sin, but only with respect to her first husband, to whom she is now among forbidden things",
-   "What standing the permission has: Henry calls it the permission the Pharisees erroneously cited as a precept and Wesley distinguishes it from both a command and an approbation; Calvin goes furthest, that divorce was never in accordance with the Law at all, being directly repugnant to the first institution of God, and that the Jews concluded improperly from their impunity that what God did not punish was lawful"
+   {
+    "question": "Is the law an approval of divorce?",
+    "sides": [
+     {
+      "position": "a permission or toleration for hardness of heart, not a command or approval (Poole, Wesley, Henry, Gill, JFB, Keil and Delitzsch)",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley",
+       "Matthew Henry",
+       "John Gill",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "never in accordance with the Law, repugnant to the first institution (Calvin)",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is some uncleanness?",
+    "sides": [
+     {
+      "position": "something short of adultery: shame, a hateful thing, an unchaste carriage (Gill, Poole, Wesley, Henry, Shammai)",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "any cause, as Hillel said, which Christ reproved (Keil and Delitzsch, Clarke)",
+      "holders": [
+       "Keil and Delitzsch",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "May the divorced woman marry again?",
+    "sides": [
+     {
+      "position": "yes, without sin, freed from the first husband (Poole, Wesley, Henry)",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "the second marriage is a defilement or cause of adultery (Calvin, Keil and Delitzsch, Clarke)",
+      "holders": [
+       "John Calvin",
+       "Keil and Delitzsch",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin's argument from the closeness of the bond, that God declared the tie between husband and wife closer than that between parent and child, so that if a son cannot shake off the paternal yoke no cause can dissolve a marriage",
-   "Henry's observation that divorce was probably in use before this, being taken for granted in Leviticus, so that Moses gave rules for a thing already practised",
-   "Keil's derivation of the Hebrew term as a hewing or cutting off from the man with whom the wife was to be one flesh, and his suggestion that the custom of such letters was adopted in Egypt, where writing had found its way into all the relations of life",
-   "Keil's account of what the fourth verse accomplishes, that since the custom could not be abolished outright, the impossibility of reunion would put a check upon frivolous divorces that a prohibition could not",
-   "Clarke's printing of a full specimen bill of divorcement from Maimonides and Bartolocci, with its dating from the creation of the world and its clauses for any other name the parties or their cities might bear",
-   "Clarke's inference from the Gospels that the wife had as much right to put away her husband as the husband had to put away his wife"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the bill as casting reproach on the husband and the liberty as giving cause to adultery."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that only adultery is a lawful cause of separation and that the wife has the same right."
+   }
   ],
   "themes": [
-   "some uncleanness in her",
    "the bill of divorcement",
-   "she may not return",
-   "defilement absolute or relative",
-   "a check upon frivolous divorce"
+   "some uncleanness",
+   "Hillel and Shammai",
+   "hardness of heart",
+   "no return to the former husband"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -83,20 +138,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "5": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "5-9",
   "pericope_label": "The new husband free for one year; the millstone; manstealing; the plague of leprosy",
@@ -104,59 +161,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill reads the Hebrew of both millstones and of man-stealing as needing proof by witnesses; Calvin extends the pledge law to a craftsman tools and says man-stealing is punished as murder because liberty is more than half of life."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry draws from the newly married man, the millstone and man-stealing lessons of love, mercy and the value of liberty; Poole says no one need obey a priest who pronounces a leper clean against God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley takes the millstone as the sign of all a poor man livelihood and the year at home as a safeguard against divorce; Clarke notes that Alexander allowed the same to his newly married soldiers."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read take heed in leprosy as a warning against rebelling like Miriam; Ellicott says the law applied alike to the great; JFB calls the exemption good policy for marriage."
    }
   ],
   "debates": [
-   "What the command about leprosy requires: Keil rejects the received reading, that when signs appeared they were to do whatever the priests directed, on two grounds, that the appeal to Miriam does not fit since she brought leprosy on herself by rebelling against Moses rather than by opposing the priests, and that the reading cannot be reconciled with the Hebrew construction; Ellicott takes the point to be social rather than procedural, that a leader of Israel was shut out of the camp seven days so that no relaxation could be allowed for great or wealthy persons; Calvin dismisses two other readings, the allegorists and those who make it a merely sanitary commandment, the latter of which he calls poor and almost unmeaning",
-   "Why Miriam is remembered: Keil makes the reference an argument against the priestly-obedience reading, since her leprosy followed rebellion against Moses; Ellicott makes it an argument against exemption for the great, since she was treated by the strict letter; Gill makes it a warning against entertaining evil suspicions of those in authority and speaking evil of them",
-   "Who the new wife is: Gill records that Jarchi takes her for a widow and the Targum of Jonathan for a virgin, and observes that the term excepts a divorced wife taken back, who cannot be called new"
+   {
+    "question": "What does take heed in the plague of leprosy mean?",
+    "sides": [
+     {
+      "position": "observe the priests directions, in the rules God gave (Gill, Calvin, Poole)",
+      "holders": [
+       "John Gill",
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "beware of rebelling as Miriam did, lest leprosy come (Keil and Delitzsch, Henry)",
+      "holders": [
+       "Keil and Delitzsch",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin's remark that God's permitting a bride to enjoy herself with her husband is no trifling proof of his indulgence, since the connection cannot but be affected with some amount of sin, which God not only pardons but covers with the veil of holy matrimony",
-   "Clarke's parallel from outside Israel, that Alexander ordered the soldiers who had married that year to spend the winter with their wives while the army lay in quarters",
-   "Ellicott's philological note that he shall not go forth in warfare nor shall warfare pass upon him in any form, the service of the tabernacle being itself called a warfare",
-   "Ellicott's structural observation that the word rendered a man's life is literally a soul, and that this word joins the law of the millstone to the law of manstealing that follows",
-   "Calvin's extension of the millstone rule to every instrument a workman cannot do without, the husbandman's plough or spade or harrow, or a shoemaker's or potter's shop emptied",
-   "Calvin's ground for equating manstealing with murder, that the condition of slaves was so wretched that liberty was more than half of life, so that to take it away was almost to destroy the man"
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the reading that the people were warned lest they bring on themselves Miriam leprosy, and takes the verse as making her exclusion a perpetual law."
+   }
   ],
   "themes": [
-   "free at home one year",
-   "the millstone taken to pledge",
-   "a man’s life",
-   "the manstealer",
-   "the plague of leprosy"
+   "the newly married man free for a year",
+   "the millstone not taken in pledge",
+   "man-stealing",
+   "leprosy and Miriam"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -174,18 +234,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "10-13",
   "pericope_label": "Thou shalt stand abroad; deliver him the pledge again when the sun goeth down",
@@ -193,52 +256,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill says the creditor could not choose the pledge and that Jewish teachers made it a middling one; Calvin says the creditor would otherwise seize the best and shame the poor, and that the kindness itself cries to God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say the cloak must be returned before night and that the poor man blessing is accepted by God as mercy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley says the return implies that no such thing should be taken in pledge; Clarke asks whether the law forbids pledging the abjectly poor."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the borrower brings the pledge out and that the upper garment was returned in the evening; JFB says it spared the borrower feelings."
    }
   ],
   "debates": [
-   "What use a pledge can be that must be returned every night: Clarke puts the objection sharply, that the law would seem to preclude pledging altogether in the case of the abjectly poor, since no one would take in the morning what he must restore at night, and answers it himself by daily renewal, the creditor resuming his claim each morning and so keeping up his property until the debt was discharged; Gill reports the quite different answer the Jews gave, that the profit of the pledge was to exempt the debt from release in the seventh year and to prevent the borrower disposing of the goods to his children, payment being made from the pledge after his death",
-   "Why the creditor must wait outside: Calvin makes it a restraint on rapacity, since the avaricious rich given the run of a house would be satisfied with no moderation but would seize whatever was best, or would fill the wretched with rebuke and shame by contemptuously refusing this and that; Wesley names two motives rather than one, sparing the poor man the reproach of having his wants exposed and sparing the creditor the greediness the sight of the goods would stir in him",
-   "What the lender gains by obedience: Wesley takes the blessing literally as the poor man’s prayer and adds the distinction that although such a man’s prayers, if he be not himself good, will not avail for his own behalf, they will nevertheless avail for the benefit of the one who returned his cloak; Keil treats the closing clause as a formula used elsewhere in the book and lets it stand without expansion"
+   {
+    "question": "Was the poor man cloak to be taken at all?",
+    "sides": [
+     {
+      "position": "taken by day and returned at night, the lender keeping his claim (Clarke, Gill)",
+      "holders": [
+       "Adam Clarke",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "in effect not to be taken in pledge at all (Wesley, Poole, Henry)",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin's picture of what the other rule would license, the creditor ransacking his brother's house as though making an assault upon the very entrails of the poor",
-   "Wesley's note that the choice of pledge belongs to the borrower, provided what he brings is sufficient for the purpose",
-   "Keil's supply of the fact that makes the law necessary, that the poor man very often had nothing to pledge but the upper garment in which he slept",
-   "Gill's observation that the hour of return followed the kind of pledge, a night covering being restored at sunset and day clothes in the morning",
-   "Clarke's historical note that the Jews in several cases acted contrary to this rule and are cuttingly reproved for it by the prophet Amos",
-   "Calvin's list of what may never be taken back at all, the bed a man sleeps on, his coverlet, or his cloak, lest he be so stripped as to suffer from cold"
+   {
+    "voice": "Adam Clarke",
+    "note": "Asks whether the law did not in effect forbid pledging the abjectly poor, and notes that Amos reproves its breach."
+   }
   ],
   "themes": [
-   "thou shalt stand abroad",
-   "the borrower brings out the pledge",
-   "the poor man’s raiment",
-   "restored at sundown",
-   "it shall be righteousness unto thee"
+   "the creditor stands outside",
+   "the pledge restored by sunset",
+   "the poor man blessing",
+   "righteousness before the LORD"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -255,20 +329,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "14-16",
   "pericope_label": "Thou shalt not oppress an hired servant; every man shall die for his own sin",
@@ -276,62 +352,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill reads the law of each for his own sin as for magistrates and says Exodus 20:5 is what God does; Calvin says the law of wages binds the conscience before God and that God as a law to himself may depart from the rule."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry says masters must not be tyrants and that the injured servant cries to God; Henry and Poole make Saul sons an extraordinary case."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley and Poole say the law is given to men and not to God; Clarke sends the reader to Ezekiel 18."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say the law checked misuse of divine justice, as heathen kings put families to death; Ellicott notes Amaziah and Achan."
    }
   ],
   "debates": [
-   "How the rule squares with God visiting iniquity to the third and fourth generation: Calvin raises the objection himself and answers that God is a law unto himself, that he does not rush by blind impulse to vengeance so as to confound the innocent with the reprobate, but visits the fathers’ iniquity upon the children in such a way as to temper extreme severity with the greatest equity; Wesley answers it differently, granting that God does so visit but denying that he suffers men to do so, and then admitting a class of exceptions Calvin does not name, cases where the sovereign Lord of life and death has himself commanded it",
-   "Whether Achan is a counter-instance to the rule: Wesley cites the destruction of Achan’s household as precisely one of the commanded exceptions; Ellicott treats Achan, who perished not alone in his iniquity, as falling under a different head altogether rather than as an exception to this precept",
-   "What the clause about setting the heart on the wages means: Keil takes it as a longing, that the man lifts up his soul to his hire, and gathers the idiom from the Psalms, Hosea and Jeremiah; Calvin’s own version has the man sustaining his life by the wage, with the alternatives set beside it that he lifteth his soul unto it, that he pants for it, and that he hopes for and desires it for the maintenance of his life; Clarke fills the phrase with observation rather than philology"
+   {
+    "question": "How does each for his own sin sit beside Exodus 20:5?",
+    "sides": [
+     {
+      "position": "the law is given to men and magistrates, Exodus 20:5 is what God does (Gill, Poole, Wesley)",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "God is a law to himself and may depart from the rule, as with Saul sons (Calvin, Henry)",
+      "holders": [
+       "John Calvin",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry's widening of the oppression beyond wages, to overloading with work, undue and unreasonable rebukes, and withholding proper maintenance, and his summary that masters should not be tyrants to their servants, for their Master is in heaven",
-   "Gill's citation of the Jerusalem Targum that the hire is not to be detained by force, with his own addition that neither may it be detained by fraud",
-   "Clarke's observation that the poor servant who seldom sees money yet finds from his master's affluence that money procures every comfort, and so longs for the day of payment",
-   "Keil's note that the command was needed to prevent an abusive transfer into human courts of what belongs to the movements of divine justice, the practice being common among the Persians and Macedonians",
-   "Calvin's appeal to natural common sense, that it is an act of barbarous madness to put children to death out of hatred to their father",
-   "Ellicott's history of the precept's observance and neglect, that Amaziah the son of Joash is specially noted in both Kings and Chronicles for keeping it, and that the Persians did not keep it with Daniel's accusers"
+   {
+    "voice": "John Calvin",
+    "note": "Says the law of wages is not political but spiritual, binding the conscience before the judgment seat of God."
+   }
   ],
   "themes": [
-   "oppress not the hired servant",
-   "at his day give him his hire",
-   "setteth his heart upon it",
-   "every man for his own sin",
-   "the third and fourth generation"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wages paid the same day",
+   "the cry of the poor to God",
+   "each put to death for his own sin",
+   "Amaziah and Saul sons"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -349,18 +425,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "17": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "17-22",
   "pericope_label": "Judgment of the stranger and fatherless; the forgotten sheaf and the gleanings",
@@ -368,54 +447,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Gill",
-     "Calvin"
-    ]
+    "summary": "Gill gives the Jewish rules for the forgotten sheaf and says the poor widow is meant; Calvin says God urges liberality by imitation of his bounty without requiring the rich to despoil themselves."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry draws three lessons on small property, trusting providence and the delights of the poor, with Boaz and Ruth; Poole says God charges himself with the helpless."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Clarke",
-     "Wesley"
-    ]
+    "summary": "Wesley takes the widow raiment as what she needs daily; Clarke warns the newly affluent to remember poverty and calls the gleaning law an addition to Leviticus 19."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the reason is the memory of Egypt as in verse 18; JFB describes how grain, olives and grapes were gathered and left."
    }
   ],
   "debates": [
-   "Whose the leavings of the harvest are: Clarke states the case in terms of ownership, that the corners of the field, the gleanings and the forgotten sheaf were all the property of the poor, a principle the Hebrews extended to any produce forgotten at the general ingathering; Calvin will not go so far and hedges the duty on both sides, denying that God requires the wealthy to give so profusely as to despoil themselves, citing Paul’s measure that relief of the poor should not bring the distributing rich into distress, and denying equally that God absolutely assigns to the poor whatever remains as though they might seize it as their own",
-   "What the prohibition on taking a widow’s raiment covers: Wesley alone qualifies it, holding that what may not be pledged is the clothing she has daily and necessary use of, as being poor, and that the rule does not concern rich persons or superfluous raiment; Keil states the prohibition without that limitation",
-   "Why the memory of Egypt is invoked: Gill takes it as a producer of fellow-feeling, that the remembrance may cause sympathy with persons in distress; Clarke turns it into a warning about wealth, that those who have risen from penury ought to remember what their fears and anxieties were; Keil treats it as the formal ground of the section, repeated from an earlier chapter"
+   {
+    "question": "Who are the stranger, the fatherless and the widow?",
+    "sides": [
+     {
+      "position": "the poor among them, named as examples of all the poor (Gill, Calvin, Wesley, Poole)",
+      "holders": [
+       "John Gill",
+       "John Calvin",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "named for the sake of Israel remembered bondage in Egypt (Keil and Delitzsch, Poole)",
+      "holders": [
+       "Keil and Delitzsch",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill's reason for the special charge to judges, that the stranger and the fatherless are unable to defend themselves and have few if any to take their part",
-   "Clarke's observation that most people of affluence rose from comparative penury, since those born to estates frequently squander them",
-   "Clarke's proverb, that want of attention to this precept is why pride and arrogance mark those who have risen from poverty, and that their conduct gave rise to the saying that a beggar set on horseback will ride to the devil",
-   "Calvin's ground for the duty, that when God's bounty is exercised before our eyes it invites us to imitate him, and that it is ingratitude to withhold unkindly what we derive from his blessing",
-   "Calvin's citation of Paul's measure, that the relief of the poor should not bring the distributing rich themselves into distress",
-   "Gill's agricultural note that the olive was beaten with sticks and staves and that the grapes were gathered at much the same season, both after the wheat harvest about the end of June, those countries being more forward"
+   {
+    "voice": "Adam Clarke",
+    "note": "Warns that those who rise from poverty to wealth are often proud."
+   }
   ],
   "themes": [
-   "the judgment of the stranger",
-   "the widow’s raiment",
-   "thou wast a bondman in Egypt",
-   "the forgotten sheaf",
-   "the gleanings of the vineyard"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "justice for the stranger, fatherless and widow",
+   "the widow raiment",
+   "remember you were a bondman",
+   "the forgotten sheaf, the olive tree, the grapes"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -433,8 +521,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  }

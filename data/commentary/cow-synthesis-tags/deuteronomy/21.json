@@ -2,8 +2,10 @@
  "1": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Calvin",
    "John Wesley"
   ],
@@ -13,40 +15,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill places the law after the laws of war as a case of private violence and reports without deciding the dispute over whether the elders and judges are local or come from the great council at Jerusalem; Calvin grounds the whole rite in the preciousness of human life and argues that leaving murder unpunished implicates a community in the guilt."
+    "summary": "Calvin reads the law as showing how precious human life is to God and the neighbours as implicated if murder goes unpunished; Gill treats it as a case of private quarrel and reports the dispute over who measured."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts this case with the wilful murderer already provided for and warns that the land is not safe from pollution merely because the failure to punish was nobody&rsquo;s fault, granting that providence often brings such deeds to light but not always, so that secrecy is made good only for a while."
+    "prevalence": "several",
+    "summary": "Henry sets the rite beside the law of the wilful murderer and looks to the day of judgment; Poole says the field is named as the commonest place."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil identifies the elders as representatives of the communities and the judges as administrators of right, explains that what is measured is the distance from the body to each surrounding town, and gives two reasons why the nearest bears the expiation, the direction of suspicion and the burden of the guilt itself."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown give the elders and judges as representatives and tell the tradition of the Sanhedrin deputation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley explains that the field is named only because such murders most commonly happen there, reads the phrase as a single class of elders who are judges, and notes that measuring was superfluous where the nearest city was already evident."
+    "summary": "Wesley says measuring was needless where the nearest city was evident."
    }
   ],
   "debates": [
-   "Who goes out to measure: Aben Ezra and Wesley keep it local, the elder-judges of the neighbouring cities, while the Targum and the rabbinic rulings Gill cites send a delegation from the great council at Jerusalem and argue over its size."
-  ],
-  "outliers": [
-   "Calvin turns the law forward into an argument against impunity, reasoning that if an undiscoverable murder still defiles a community, a discoverable one left unpunished defiles it far worse."
+   {
+    "question": "Who went out to measure?",
+    "sides": [
+     {
+      "position": "The elders and judges of the neighbouring cities",
+      "holders": [
+       "Keil and Delitzsch",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Men sent from the great Sanhedrin at Jerusalem",
+      "holders": [
+       "Gill (the Targum of Jonathan and the Misnah)",
+       "Jamieson, Fausset and Brown (Jewish writers)",
+       "Henry (where the nearest city was in doubt)"
+      ]
+     }
+    ]
+   }
   ],
   "themes": [
-   "unpunished bloodshed",
-   "the land polluted by blood",
-   "elders and judges",
-   "secret crime brought to light"
+   "the value of life",
+   "blood-guilt on the land",
+   "measuring to the nearest city"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -64,61 +82,549 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
    "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
+   "Matthew Henry",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "3-4",
   "pericope_label": "The elders take an unyoked heifer down to a rough valley and break its neck",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin explains the unyoked animal as making satisfaction by innocent blood the more vivid and the desert place as carrying the pollution away from cultivated ground; Gill reads the valley as an emblem of the low estate into which Christ came."
+    "prevalence": "single",
+    "summary": "Gill says it was not properly a sacrifice though in some sense expiatory, and reads the heifer and valley as types of Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry denies outright that the heifer was a sacrifice, since it was never brought to the altar, calling it a solemn protestation of what they would have done to the murderer had they held him, and passes on the tradition that the valley was never afterwards tilled or sown unless the murderer was found."
+    "prevalence": "several",
+    "summary": "Henry calls it a solemn protestation, not a sacrifice; Poole reads the unyoked heifer as the murderer and a type of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch call it a symbolical infliction of the murderer's penalty; Jamieson, Fausset and Brown take the valley as a wady."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the Hebrew for the place as possibly a rapid stream through uncultivated ground, treats the rite as a sacrifice of atonement which would therefore pollute tilled land, and notes that the law was framed to keep murder in abhorrence and magistrates alert so that offenders might be found and public expense saved; Wesley reads the desert place as begetting horror of murder and the unyoked heifer both as the murderer who would not bear God&rsquo;s yoke and as a type of Christ, who bore one voluntarily."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil specifies an animal never worked and never yoked, whose vital force had not been diminished by labour, brought down to a valley of constantly flowing water and killed by breaking the neck."
+    "summary": "Clarke calls it a sacrifice of atonement in uncultivated ground; Wesley reads the horror of the place and the type of Christ."
    }
   ],
   "debates": [
-   "Whether the heifer was a sacrifice: Clarke calls it a sacrifice made to atone for the murder and explains the untilled ground by that, Henry denies it was a sacrifice at all since it never came to the altar, and Calvin allows that it represented satisfaction by innocent blood while stopping short of calling it a price paid to God."
-  ],
-  "outliers": [
-   "Wesley makes the same animal stand for two opposite figures at once, the murderer who refused the yoke of the law and the Christ who took a yoke upon himself."
+   {
+    "question": "Was the slaying of the heifer a sacrifice?",
+    "sides": [
+     {
+      "position": "Not an expiatory sacrifice but a symbolical infliction of the penalty",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry",
+       "Gill (not properly a sacrifice)"
+      ]
+     },
+     {
+      "position": "A sacrifice to atone for the murder",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "themes": [
    "the unyoked heifer",
-   "protestation or sacrifice",
-   "the untilled valley",
-   "a type of Christ"
+   "the rough valley",
+   "type of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.28
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "John Calvin",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "5-6",
+  "pericope_label": "The priests come near, and the elders wash their hands over the heifer",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill says the priests directed the rite and judged difficulties by the law; Calvin reads the washing as a stirring up of the elders and denies the heifer was a price of propitiation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry has the priests as the people's mouth in prayer and says Pilate misapplied the rite; Poole limits the priests' judgment to cases of a stroke."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch have the priests as representatives of divine right and the washing as a clearing from suspicion."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke thinks Pilate learned the rite from Jewish practice; Wesley limits the priests' judgment to cases of a stroke."
+   }
+  ],
+  "themes": [
+   "the priests present",
+   "washing the hands",
+   "Pilate's rite"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "range": "7-9",
+  "pericope_label": "Our hands have not shed this blood: the prayer, and the blood forgiven",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the Targum and the Misnah on the elders' plea and argues that \"forgiven\" means God will not impute it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the prayer as the priests'; Poole says forgiveness means not imputed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the plea as no part in and no knowledge of the crime, and say the murderer found later would still die."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the elders answer the priests and that there was ceremonial uncleanness though no mortal guilt."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whose words are the prayer of verse 8?",
+    "sides": [
+     {
+      "position": "The elders' words continued",
+      "holders": [
+       "Gill (his own view)"
+      ]
+     },
+     {
+      "position": "The priests' words",
+      "holders": [
+       "Gill (reporting the Targums, Jarchi and the Misnah)",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "themes": [
+   "\"our hands have not shed this blood\"",
+   "the prayer for mercy",
+   "forgiven, not imputed"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.61
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "range": "10-11",
+  "pericope_label": "A beautiful woman among the captives, desired for a wife",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the law as God tempering the conqueror and the woman as renouncing her former life; Gill says it was a permission for hardness of heart."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls the law a concession by no means agreeable to the law of Christ; Poole reads the law as covering two cases."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown say the law is of wars with foreign nations and improved on ancient war custom."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley takes \"hast a desire\" as perhaps a modest expression."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"hast a desire unto her\" mean?",
+    "sides": [
+     {
+      "position": "A desire to have her lawfully as a wife",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Perhaps a modest expression for lying with her",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "themes": [
+   "the captive woman",
+   "a month before marriage",
+   "a concession, not an approval"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "12-14",
+  "pericope_label": "Her head shaven, a month of mourning, and her release if he has no delight in her",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads verse 14 as an injury satisfied by freedom; Gill gives two readings of the raiment and says no sale and no use of her service."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says he must not make a prey of her; Poole reads the raiment as a mending of her condition."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the signs as purification and entry into the covenant people, with the rights of a daughter of Israel."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says no forcible possession was allowed; Wesley reads the raiment as put on her at her capture."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was the raiment of her captivity?",
+    "sides": [
+     {
+      "position": "The fine clothes she was taken in",
+      "holders": [
+       "Gill (one reading)"
+      ]
+     },
+     {
+      "position": "The sordid clothes put on her at capture",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A sign of mourning",
+      "holders": [
+       "Gill (another reading)"
+      ]
+     }
+    ]
+   }
+  ],
+  "themes": [
+   "shaving and nails",
+   "a month of mourning",
+   "freedom, not sale"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley"
+  ],
+  "range": "15",
+  "pericope_label": "If a man have two wives, one beloved and another hated",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin counts the law a supplement of the Eighth Commandment and says polygamy led a husband to favour the second wife; Gill says polygamy was permitted but not approved."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the law did not restrain polygamy and shows its mischief; Poole says it was tolerated, not made lawful."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the law is against abuse of paternal authority; Jamieson, Fausset and Brown read two wives in succession."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says Moses suffered polygamy for the hardness of hearts; Wesley says it was tolerated, not made lawful."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the verse speak of two wives at once?",
+    "sides": [
+     {
+      "position": "Yes, tolerated but not made lawful",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Henry"
+      ]
+     },
+     {
+      "position": "No, two wives in succession",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "themes": [
+   "one loved, one hated",
+   "polygamy tolerated, not approved",
+   "the right of the first-born"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Calvin"
+  ],
+  "range": "16-17",
+  "pericope_label": "He shall acknowledge the son of the hated for the firstborn, giving him a double portion",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the verses of a father dividing his goods and says Jacob's act was owing to Reuben's sin; Calvin calls setting the first-born aside ungodly arrogance."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Reuben forfeited by his incest and that parents must be impartial; Poole says \"he may not\" and gives the senses of \"before the son\"."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch say the double share was an old right secured by Moses against arbitrary invasion."
+   }
+  ],
+  "themes": [
+   "the double portion",
+   "the first-born's right",
+   "Reuben and Joseph"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -140,412 +646,14 @@
    }
   }
  },
- "5": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "5-6",
-  "pericope_label": "The priests come near, and the elders wash their hands over the heifer",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes that the sons of Levi marks men whose descent was beyond question, and places these at the court in Jerusalem to direct the rite and settle difficulties; Calvin explains the washing as a check against protesting inconsiderately, since it was as though they had set the corpse before God and stood opposite it to purge away the crime."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry infers from the priests trying every controversy that God being Israel&rsquo;s King his ministers must be their magistrates, presses that the elders swore to more than a bare denial, and judges that Pilate wretchedly misapplied the rite if he had it in view, since protestations are worth nothing against the fact."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke identifies the hand-washing as an ancient sign of innocence and conjectures that Pilate learned it from the Jews; Wesley extends every controversy beyond a mortal stroke to any wound one man gives another."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil limits the priests to attending witnesses who receive the declaration and authorise the act rather than conducting it, and reads the hand-washing as a symbolic clearing of the town from any suspicion of part in the murder."
-   }
-  ],
-  "debates": [
-   "What Pilate was doing: Clarke reads his hand-washing as the same rite borrowed from Jewish practice, while Henry allows the allusion only to condemn it, since a protestation is worth nothing against the sentence he had just passed."
-  ],
-  "outliers": [
-   "Henry alone spells out how far the oath reached, covering not only the shedding of blood but any concealment of the murderer or help in his escape."
-  ],
-  "themes": [
-   "priests as magistrates",
-   "washing the hands in innocency",
-   "the scope of the oath",
-   "clearing a town of suspicion"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.72
-   }
-  }
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "7-9",
-  "pericope_label": "Our hands have not shed this blood: the prayer, and the blood forgiven",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill records that the prayer is assigned by some to the elders continuing their declaration and by the Targums and rabbinic sources to the priests; Calvin gives two motives for it, their own possible carelessness and the fear that vengeance might spread as it once did through the sacrilege of one man, and denies that the heifer was a price of satisfaction, grounding forgiveness in humble reconciliation and the shutting of the door against future murders."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry assumes the priests speak, explains that the murderer might well be of that city or harboured in it so that they must ask not to fare the worse for him, and turns the petition outward into a duty of interceding for a guilty land, emptying by prayer the measure that others fill by their sins."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil follows the case past its close, noting that the death inflicted vicariously on the animal was a substitute only for an absent criminal, so that a murderer discovered afterwards would still suffer it himself."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley distinguishes the two kinds of guilt at issue, no mortal guilt in the people but a ceremonial uncleanness in the land, and it is that which had to be expiated and forgiven."
-   }
-  ],
-  "debates": [
-   "Who speaks the prayer: the words read as the elders continuing, but Gill reports the Targums and the rabbinic tradition assigning them to the priests, and Henry writes as though the priests were the speakers throughout."
-  ],
-  "outliers": [
-   "Keil alone follows the case past its close, noting that the heifer&rsquo;s death would not shield a murderer later found."
-  ],
-  "themes": [
-   "intercession for a guilty land",
-   "ceremonial uncleanness",
-   "vicarious substitution",
-   "guilt that spreads"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.77
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "10-11",
-  "pericope_label": "A beautiful woman among the captives, desired for a wife",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill restricts the law to a war of Israel&rsquo;s own choosing, since the wars God commanded left no captives, and reports the rabbinic view that the woman might be virgin, wife or widow; Calvin reads the law as parallel to the rules on food, judges that abstaining altogether would have been better, observes how much licence conquerors allow themselves, and says God tempers his indulgence so that men in the fervour of lust retain some religious affection."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry calls the permission an indulgence granted for hardness of heart, given lest men denied it defile themselves and trouble the camp, and measures it against the gospel on three counts before concluding that here the law of Christ far exceeds in glory the law of Moses."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke insists that no forcible possession was allowed even here, where ancient usage counted the woman part of the spoil, and that the man might not use her in any inferior character; Wesley suggests the phrase about desire may cover more than intention and reads the passage as treating two cases, the captor who marries her and the one who does not."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil argues from the opening formula that the law concerns wars with surrounding nations after the conquest and not the Canaanites who were to be cut off."
-   }
-  ],
-  "debates": [
-   "What kind of concession this is: Henry calls it an indulgence to hardness of heart and openly ranks the gospel above it, while Calvin, reaching much the same verdict on the conduct, presents the law as God restraining a licence conquerors would otherwise take entirely unchecked."
-  ],
-  "outliers": [
-   "Clarke alone reads the law chiefly as a protection, stressing what the captor was forbidden rather than what he was permitted."
-  ],
-  "themes": [
-   "captives and lawful war",
-   "concession to hardness of heart",
-   "protection of the powerless",
-   "lust restrained by rite"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
-   }
-  }
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "12-14",
-  "pericope_label": "Her head shaven, a month of mourning, and her release if he has no delight in her",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill preserves a rabbinic rationale opposite to the others, that her finery was taken away to abate her captor&rsquo;s ardour, and takes the raiment of captivity for the fine garments she was captured in; Calvin detaches the release from the marriage law, assigning it to the commandment against defrauding rather than that against adultery, and weighs liberty against chastity in reckoning what the woman is left with."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the shaving a renunciation of her old religion and her reception as a proselyte, notes the custom surviving in the East, and doubts the usual rendering of the nails, suspecting the staining of them with henna rather than paring or growing; Wesley agrees on the shaving, reads the raiment of captivity as the sordid clothes put on her when taken, and spells out that making merchandise of her covers both servile work and prostitution."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil takes the shaving and the cutting of the nails as customary signs of purification, symbols of her passing out of slavery into the fellowship of the covenant nation, and explains the month as time to console herself for the loss of her parents so that she might give herself henceforth to her husband."
-   }
-  ],
-  "debates": [
-   "Why her head is shaved: Keil makes it purification and adoption into the covenant people, Clarke and Wesley make it renunciation of heathen religion, and Gill preserves a rabbinic explanation that it was meant to cool the desire of the man who wanted her.",
-   "What the raiment of her captivity is: Gill takes it for the finery she was captured in and had to exchange for worn clothes, while Wesley and Keil take it for the prisoner&rsquo;s clothing she had been put into."
-  ],
-  "outliers": [
-   "Calvin alone reclassifies the release under a different commandment, treating it as a question of property and restitution rather than of chastity, so that the penalty of lust is the loss of the booty."
-  ],
-  "themes": [
-   "purification or renunciation",
-   "the raiment of captivity",
-   "a month of mourning",
-   "restitution and liberty"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.54
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "range": "15",
-  "pericope_label": "If a man have two wives, one beloved and another hated",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill treats two wives as supposed but not approved, permitted for hardness of heart against the order of creation, the law being made only to prevent confusion once the custom had taken hold."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the verse as an exhibit against having more than one wife, listing the strife, jealousy and vexation it must produce, and suggests the law left it unrestrained in hope that experience of its inconvenience would end it; he also finds in the framing of the case a rule of providence, that God sides with the weakest and gives more abundant honour to the part that lacked."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke establishes that hated means loved less throughout Scripture, illustrating from Jacob and Leah and from Jacob loved and Esau hated, and holds that Moses suffered polygamy under regulation without ever enjoining it; Wesley states that the practice is tolerated rather than made lawful and that the law provides only for the children."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   "Henry alone turns the case into a providential rule rather than a legal one, reading the mother of the firstborn as compensated for being the less loved wife."
-  ],
-  "themes": [
-   "polygamy tolerated, not approved",
-   "hated as loved less",
-   "providence favouring the slighted",
-   "strife in a divided house"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "John Calvin"
-  ],
-  "range": "16-17",
-  "pericope_label": "He shall acknowledge the son of the hated for the firstborn, giving him a double portion",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "majority",
-    "summary": "Calvin classifies the law as a part and supplement of the commandment against stealing, since substituting one son for another is a kind of theft, explains why polygamy in particular made the safeguard necessary, calls the reassignment of a birthright a near claim to the power of creating, and yet allows a substitution where there is just cause; Gill describes the mechanics, the division by will, word of mouth or deed of gift, and the acknowledgment that separates the firstborn and makes him known to all."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil states the substance of the right, a double portion of everything the father has, on the ground that this son is the beginning of his strength."
-   }
-  ],
-  "debates": [
-   "Whether a firstborn may ever be passed over: the prohibition reads flatly, but Calvin allows that where there is just cause for disinheriting him another may be substituted, and cites Jacob for it."
-  ],
-  "outliers": [
-   "Calvin grounds the law in a psychological claim the text does not make, that a man who takes a second wife thereby shows he never truly loved the first."
-  ],
-  "themes": [
-   "the right of the firstborn",
-   "a double portion",
-   "theft within a family",
-   "the beginning of his strength"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 1.12
-   }
-  }
- },
  "18": {
   "voices": [
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "John Gill",
    "Matthew Henry",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
+   "Adam Clarke"
   ],
   "range": "18-19",
   "pericope_label": "A stubborn and rebellious son, brought by both his parents to the elders",
@@ -553,38 +661,33 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports a rabbinic reason for the sequence, that captive marriages often produced refractory children, describes the offender as stubborn in nature and rebellious in action, and records the rule that neither parent acting alone makes a son liable; Calvin generalises the law to all who insult father or mother, derives from it what honouring them means, and praises the procedure as a moderation of the severity, setting it against a Roman father&rsquo;s private power of life and death."
+    "summary": "Calvin stresses the protection of the son and the hearing of his defence; Gill tells the tradition of Absalom and the Jewish teaching on admonition."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry takes the order of the two laws as deliberate, since impartiality requires that children owe their parents what parents owe their children, and excludes weakness of capacity from the charge, confining it to wilfulness before listing the conduct meant."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls the law a powerful preventive of crime and wishes it in force and duly executed today; Wesley explains the requirement of both parents as a guard against cruelty, judges the law righteous once such consent is given, and treats the bringing of the son to the elders as a second caution against hard-hearted parents."
+    "summary": "Henry says no child was to suffer for weakness of capacity but only for wilfulness."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the law limits as well as defends parental authority; Jamieson, Fausset and Brown say the consent of both parents prevented abuse."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Keil states the double aim of these laws, that they defend parental authority and at the same time limit it."
+    "summary": "Clarke says the law must have acted as a powerful preventive of crime."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Clarke alone treats the law as a live proposal rather than an antiquity, regretting that no such statute is enforced now."
-  ],
   "themes": [
-   "honour owed to parents",
-   "wilfulness, not weakness",
-   "parental authority limited",
-   "both parents must agree"
+   "limit on parental authority",
+   "both parents together",
+   "the elders at the gate"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -602,17 +705,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
+   "John Wesley",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "20-21",
   "pericope_label": "This our son is stubborn and rebellious: the men of his city shall stone him",
@@ -620,35 +725,55 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill records the Targum that has the parents confess their own sin before accusing, describes a graduated procedure of admonition and beating before three judges prior to any stoning, preserves a tradition allowing the son to be spared on repentance, and reports that the Jews held the law never to have been executed; Calvin argues that a trial must be inferred, since judges who pronounced nothing would be sitting like ciphers, lists the abuses a hearing was meant to catch, and reads the closing clause as purging the land and making an example."
+    "summary": "Calvin says dissolute profligacy was enough; Gill gives the Misnah's measure of a glutton and says Jewish teachers hold the law was never executed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads drunkenness as the cause of the son's insolence and gives three reasons for the stoning; Poole says parents stand in God's stead."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil takes gluttony and drunkenness as the explanation of the son&rsquo;s refractoriness, and holds that no evidence or judicial inquiry is contemplated at all, the elders not being judges in the strict sense, since the willingness of parents to give up their own child was itself the proof; what the law does is transfer the power of execution from the parents to the town while leaving their authority intact."
+    "summary": "Keil and Delitzsch say stoning took the right from the parents and the charge was proof in itself."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley reads the two named vices as standing for others of like or worse nature, and states that the elders were first to examine the cause with all exactness and only then pronounce sentence."
+    "summary": "Wesley says the two offences stand for others like them or worse."
    }
   ],
   "debates": [
-   "Whether the son was tried: Keil holds that no inquiry is contemplated and the parents&rsquo; charge was proof in itself, while Calvin infers a full hearing from the presence of judges and insists the son must have been allowed to plead, listing the parental malice, stepmother&rsquo;s instigation and fits of passion such a hearing would expose; Wesley and Gill both describe examination and a graduated procedure."
-  ],
-  "outliers": [
-   "Gill alone reports that the law was held never to have been carried out, which puts the whole dispute over its procedure at one remove from practice."
+   {
+    "question": "Was the law ever carried out?",
+    "sides": [
+     {
+      "position": "Jewish teachers say never; it was for terror and prevention",
+      "holders": [
+       "Gill (reporting)",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Stoning on the parents' charge, as law",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "themes": [
-   "accusation and proof",
-   "trial before execution",
-   "profligacy as a capital threshold",
-   "a law never executed"
+   "glutton and drunkard",
+   "the parents' charge",
+   "all Israel shall hear"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -666,17 +791,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 1.57
+    "checked_by": "self",
+    "expansion": 0.41
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
    "John Calvin",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "22",
   "pericope_label": "If a man have committed a sin worthy of death, and thou hang him on a tree",
@@ -684,33 +812,33 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the opening clause as covering any capital offence and reports the rabbinic restriction of it to the recognised modes of execution; Calvin explains the precept as aimed at the living, to banish barbarism and impress a horror of even a just execution, grounds the rights of burial in the resurrection and in sparing the eyes of the living, insists that God sanctions the mode of punishment while abhorring atrocity, and denies that accursed passes any verdict on the man&rsquo;s salvation."
+    "summary": "Calvin says the precept banished inhumanity and applies the curse to Christ in our place; Gill describes how the Misnah has the man hanged."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry preserves the honour of human bodies and applies the curse to Christ; Poole says the hanging was after death."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil holds that the hanging is not the means of execution but a further exposure of a man already put to death with the sword, an intensification of the penalty, and glosses the phrase for a capital offence as literally a right of death."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the hanging was an intensification of the death penalty; Jamieson, Fausset and Brown say gibbeting is meant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley agrees that the hanging followed a death inflicted some other way, the public shame being added to the punishment already suffered."
+    "summary": "Wesley says the hanging followed death by some other way."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Calvin alone distinguishes between God sanctioning a mode of execution and God abominating what is done with the body afterwards, so that the same law both permits the gallows and forbids leaving a man on it."
-  ],
   "themes": [
-   "hanging as added shame",
-   "the rights of burial",
-   "the land defiled",
-   "a mark of the curse"
+   "hanging after death",
+   "burial the same day",
+   "accursed of God applied to Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -728,60 +856,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.61
+    "checked_by": "self",
+    "expansion": 0.31
    }
   }
  },
  "23": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Adam Clarke",
+   "John Gill",
    "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "23",
   "pericope_label": "His body shall not remain all night upon the tree, for he that is hanged is accursed of God",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill applies the rule to everyone hanged, fixes the removal at sunset from the Targum and the rabbis, and extends the principle to any unburied body kept overnight unless it is kept for its own honour; Calvin allows the phrase real force as a mark of God&rsquo;s curse while denying that it despairs of the man&rsquo;s salvation, and names Paul as the one who applies the passage to Christ."
-   },
-   {
-    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry takes accursed of God to signify no more than the highest disgrace and reproach, a man hanging between heaven and earth being reckoned abandoned by both, and holds that the Spirit chose the phrase in this weaker sense precisely so that it might afterwards be applied to the death of Christ."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the single day of exposure as measured to serve public justice without a permanent exhibition of a decaying body, turns the verse against the spiking of heads and the gibbeting of criminals in his own day as barbarism that never prevented the crimes it punished, explains the curse as a forfeiture to the law alighting on the body, and finds mercy walking hand in hand with judgment in the Mosaic penalties; Wesley reads the curse at its strongest, as a singular punishment by God&rsquo;s appointment which is therefore sufficient without the added shame of lying unburied."
+    "summary": "Gill says the words give the reason why the body should not hang and applies the curse to Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil gives the clause and its reason without expounding either, letting the prohibition and the defilement of the land stand as written."
+    "summary": "Keil and Delitzsch deny bodily defilement and say the land was defiled by the exposure of one smitten with the curse."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says exposure for a day sufficed and condemns gibbeting; Wesley says the curse foresignifies Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the curse principally foresignifies Christ and the defilement is moral."
    }
   ],
   "debates": [
-   "What accursed of God means: Henry reduces it to extreme disgrace and reproach, Wesley raises it to a singular punishment inflicted by God&rsquo;s own appointment, Clarke makes it a legal forfeiture whose curse alights on the body, and Calvin grants it as a mark of the curse while refusing to read it as a verdict on the man&rsquo;s soul."
-  ],
-  "outliers": [
-   "Clarke alone turns the verse into an argument against contemporary penal practice, condemning gibbeting on the ground that it never deterred the crimes it displayed."
+   {
+    "question": "How was the land defiled?",
+    "sides": [
+     {
+      "position": "Naturally and ceremonially, by the dead body",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "By the public exposure of one smitten with the curse of God, not bodily",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Morally, by inhumanity or by leaving the monument too long",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "themes": [
-   "burial before nightfall",
-   "accursed of God",
-   "made a curse for us",
-   "mercy within judgment"
+   "burial before sunset",
+   "the land defiled",
+   "made a curse for us"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -799,8 +945,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.94
+    "checked_by": "self",
+    "expansion": 0.34
    }
   }
  }
