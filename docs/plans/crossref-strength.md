@@ -78,3 +78,20 @@ every source is a signal to be weighed, not a verdict.
   Samuel-Kings / Chronicles and Gospel book pairs, then compare the two models on that sample.
 - [x] Explorer: the clearer links (Strong + Good) by default, Show menu (?links=strong|all), tier chip + AI badge in the card; method and numbers at /biblepedia/crossrefs/#strength
 - [ ] Offer the tiers to B - Reader and B - Mgr
+
+## The reading loop (David 2026-12-23: "apply Ruth and run the full loop")
+
+Every link in scope (Strong or Clear by the score, or left out with 5+ votes: about 171,500 links) is read once by a
+Sonnet reader against the rubric, book by book in Bible order. A reading replaces the score's tier (3 Strong, 2 Clear,
+0-1 left out; N - theology's floor still holds). A link is read from whichever book reaches it first, so later books
+need fewer readings.
+
+- `build-strength.py queue <book>`: writes ../kbs-xr-work/queue/<book>-<k>.json (300 links each) and
+  <book>-audit-for-<k>.json (one in ten of batch k-1, read again blind by batch k's reader).
+- A reader takes two batches and writes data/crossrefs-curated/review/<book>-<k>.json and <book>-audit-<k>.json.
+  At most two readers run at a time.
+- `build-strength.py report <book>`: what moved, and the audit agreement. `tiers` applies every reading so far.
+- After each book: report, tiers, commit the readings and tiers, push, and send B - Mgr the commit.
+- Ruth (pilot): 424 read, 201 moved; audit 77% same score, kappa 0.74. Applied in 4c31b8287.
+- Progress: ../kbs-xr-work/loop-state.json (the book under way and its next batch).
+
