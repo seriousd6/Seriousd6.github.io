@@ -57,8 +57,8 @@ warnings = []
 # A whole-people sentence (N - theology, 2026-12-23): read each hit; John's own narrative use of 'the Jews' is fine.
 PEOPLE = re.compile(r'\bthe Jews (had|were|held|counted|rejected|killed)\b')
 # Inside a voice's sentence (a <strong> tradition label, or a witness point), 'the Jews' followed by a comma or any verb
-# (N - theology, 2026-12-23): read each hit; a warning only.
-VOICE_PEOPLE = re.compile(r'\bthe Jews(?:,|\s+(?!(?:of|and|in|at|to|from|as|or|on|by|for|with|but|nor|than|themselves|alone|also|only|then|there|here|which|whom|whose|who|that|this|is|had|were|held|counted|rejected|killed)\b)[a-z]+)')
+# or by the possessive ('the Jews’ unbelief') (N - theology, 2026-12-23): read each hit; a warning only.
+VOICE_PEOPLE = re.compile(r'\bthe Jews(?:,|[\u2019\'] [a-z]|\s+(?!(?:of|and|in|at|to|from|as|or|on|by|for|with|but|nor|than|themselves|alone|also|only|then|there|here|which|whom|whose|who|that|this|is|had|were|held|counted|rejected|killed)\b)[a-z]+)')
 
 
 def strings(x, path=''):

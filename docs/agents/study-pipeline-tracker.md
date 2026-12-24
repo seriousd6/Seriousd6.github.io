@@ -70,7 +70,7 @@
 | 39 | Malachi | OT | 4 | ⬜ |
 | 40 | Matthew | NT | 28 | ⬜ |
 | 41 | Mark | NT | 16 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 16 chapters |
-| 42 | Luke | NT | 24 | 🟡 chapters 1–4 live 2026-12-23 (N - Bible Study, Sonnet helpers; N - theology read them); 5–24 being written |
+| 42 | Luke | NT | 24 | 🟡 chapters 1–16 live 2026-12-23 (N - Bible Study, Sonnet helpers; N - theology read them); 17–24 being written |
 | 43 | John | NT | 21 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 21 chapters |
 | 44 | Acts | NT | 28 | ⬜ |
 | 45 | Romans | NT | 16 | ✅ |
