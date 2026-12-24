@@ -189,8 +189,13 @@ console.log(`[build-assets] ${emitted.length} JS/CSS assets emitted; APP_CACHE_V
     forwards++;
   }
   console.log(`[build-assets] ${forwards} merged Biblepedia addresses forward to their article`);
+  // w: 1 marks an article with word data (data/biblepedia/strongs/<id>.json), so a view opened in place asks
+  // for that file only when it is there (biblepedia.js; the built page says it with data-bp-words).
+  const withWords = new Set(fs.existsSync(path.join(ROOT, 'data/biblepedia/strongs'))
+    ? fs.readdirSync(path.join(ROOT, 'data/biblepedia/strongs')).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)) : []);
   const lite = full.map(e => {
     const o = { id: e.id, term: e.term, category: e.category };
+    if (withWords.has(e.id)) o.w = 1;
     if (e.brief) o.brief = e.brief;
     if (e.hitchcock_meaning) o.hitchcock_meaning = e.hitchcock_meaning;
     if (e.has_article !== undefined) o.has_article = e.has_article;

@@ -232,6 +232,13 @@ function _bpPageFetch(slug) {
 // descriptions; 52 KB compressed, and most pages have it already). Home, lists and title search need no
 // more. A description comes from _bpBriefs, an article's own entry from its page data.
 var _bpTagIdxLoading = null;
+// Whether the index in memory carries the w (word data) marks: the light files do; the full index does not.
+var _bpWordsSrc = null, _bpWordsFlag = false;
+function _bpIdxFlagsWords() {
+  if (_bpWordsSrc !== _bpIdxData) { _bpWordsSrc = _bpIdxData; _bpWordsFlag = !!(_bpIdxData && _bpIdxData.some(function (e) { return e.w; })); }
+  return _bpWordsFlag;
+}
+
 function _bpTagIdx() {
   if (_bpIdxLoading) return _bpIdxLoading;
   if (_bpTagIdxLoading) return _bpTagIdxLoading;
@@ -261,6 +268,7 @@ function _bpIdxLoadFor(slug) {
       if (_bpIdxLoading) return _bpIdxLoading;
       if (!page) return _bpIdxLoad();
       var i = _bpIdxData.indexOf(_bpIdxMap[s]);
+      if (_bpIdxMap[s].w) page.entry.w = 1;   // the light entry's word-data mark carries over
       if (i >= 0) _bpIdxData[i] = page.entry;
       _bpIdxMap[s] = page.entry;
     });
@@ -369,12 +377,24 @@ function _wireSearchBar(container) {
     _bpTagIdx();
     try { _bpSiteSearch().warm(['a', 'b']); } catch (err) { /* the search reads them itself */ }
   }, { once: true });
+  // Enter opens the article whose title is exactly what was typed ("trinity" → Trinity), as the
+  // dropdown shows it first; any other query opens the results (UX review mockup F).
   bar.form.addEventListener('submit', function (e) {
     var q = bar.value.trim();
     e.preventDefault();
     _closeDrop();
-    if (q.length >= 2) _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(q));
+    if (q.length < 2) return;
+    _bpTagIdx().then(function () {
+      var m = _bpExact(q);
+      _bpGo(container, m ? _bpArticleUrl(m.redirect || m.id) : BIBLEPEDIA_URL + '?q=' + encodeURIComponent(q));
+    }, function () { _bpGo(container, BIBLEPEDIA_URL + '?q=' + encodeURIComponent(q)); });
   });
+}
+
+// The title match that is exactly the query (folded: case and accents ignored), else null.
+function _bpExact(q) {
+  var m = _searchTitleMatches(q)[0];
+  return m && _bpFold(m.term) === _bpFold(q) ? m : null;
 }
 
 var _bpPopBound = false, _bpRouted = '';
@@ -1317,7 +1337,10 @@ function _showSearchDropdown(searchEl, container, q) {
 
   var titleMatches = _searchTitleMatches(q);
   var titleIds     = new Set(titleMatches.map(function (e) { return e.id; }));
-  var topTitle     = titleMatches.slice(0, 20);
+  // An exact title match leads, above the Questions, with its description and the Enter hint (mockup F).
+  var best         = titleMatches[0] && _bpFold(titleMatches[0].term) === _bpFold(q) ? titleMatches[0] : null;
+  var bestId       = best ? (best.redirect || best.id) : null;
+  var topTitle     = titleMatches.slice(best ? 1 : 0, 20);
 
   _closeDrop();
   var token = _dropToken;
@@ -1326,8 +1349,9 @@ function _showSearchDropdown(searchEl, container, q) {
     if (token !== _dropToken) return;
     var c = r[0];
     c.more = r[1]; c.reg = r[2];
-    var top = c.arts.slice(0, 20);
-    return _bpBriefs(top.map(function (e) { return e.id; })).then(function (b) {
+    var top = c.arts.slice(0, 20).map(function (e) { return e.id; });
+    if (bestId) top.push(bestId);
+    return _bpBriefs(top).then(function (b) {
       if (token === _dropToken) draw(c, b);
     });
   });
@@ -1335,6 +1359,18 @@ function _showSearchDropdown(searchEl, container, q) {
   function draw(c, briefs) {
     var topBody = c ? c.arts.slice(0, 20) : [], topQs = c ? c.qs.slice(0, 5) : [];
     var html = '';
+    if (best) {
+      var bb = (briefs[bestId] || ((_bpIdxMap && _bpIdxMap[bestId]) || {}).brief || '');
+      html += '<div class="bp-drop-section bp-drop-best">' +
+        '<button type="button" class="bp-drop-item bp-drop-item--best" data-slug="' + escHtml(bestId) + '">' +
+          _catBadgeHtml(best.category || 'concepts') +
+          '<div class="bp-drop-item__body">' +
+            '<span class="bp-drop-item__term">' + escHtml(best.term) + '</span>' + _akaHtml(best) +
+            (bb ? '<span class="bp-drop-item__brief">' + escHtml(bb.length > 110 ? bb.slice(0, 107).replace(/\s+\S*$/, '') + '…' : bb) + '</span>' : '') +
+          '</div>' +
+          '<span class="bp-drop-item__enter" aria-hidden="true">Enter ↵</span>' +
+        '</button></div>';
+    }
     if (topQs.length) {
       html += '<div class="bp-drop-section">';
       html += '<div class="bp-drop-section__head">Questions</div>';
@@ -1888,7 +1924,10 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
     // Fetch and append Original Language Connections section. The built article page says whether this
     // article has word data (data-bp-words); then the request is skipped when it has none.
     var _bpMain = document.querySelector('main[data-bp-slug]');
-    var _noWords = _bpMain && _bpMain.getAttribute('data-bp-slug') === slug && _bpMain.getAttribute('data-bp-words') === '0';
+    // Opened in place (no page of its own here): the light index marks the articles with word data (w: 1).
+    var _ie = _bpIdxMap && _bpIdxMap[slug];
+    var _noWords = _bpMain && _bpMain.getAttribute('data-bp-slug') === slug ? _bpMain.getAttribute('data-bp-words') === '0'
+      : !!(_ie && !_ie.w && _bpIdxFlagsWords());
     (_noWords ? Promise.resolve({ ok: false }) : fetch(BP_STRONGS_URL + slug + '.json'))
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {

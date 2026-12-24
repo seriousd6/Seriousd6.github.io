@@ -1244,6 +1244,19 @@ details.bp-src-section[open] summary {
   align-items: flex-start;
 }
 
+/* The exact title match, first and marked as what Enter opens (UX review mockup F). */
+.bp-drop-item--best {
+  align-items: flex-start;
+  padding: .7rem .9rem;
+  background: color-mix(in srgb, var(--color-primary) 7%, var(--color-bg, #fff));
+}
+.bp-drop-item--best .bp-drop-item__term { white-space: normal; font-size: 1rem; }
+.bp-drop-item__enter {
+  flex-shrink: 0; align-self: center;
+  font-size: .72rem; font-weight: 600; color: var(--color-muted, #777);
+  border: 1px solid var(--color-border); border-radius: 6px; padding: .1rem .4rem;
+}
+
 .bp-drop-item__body {
   display: flex;
   flex-direction: column;
