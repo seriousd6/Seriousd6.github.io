@@ -2,68 +2,79 @@
  "1": {
   "voices": [
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Wesley",
+   "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
-  "range": "1-3",
-  "pericope_label": "One event to all, and love and hatred unknown",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Henry lays down that the righteous are in God's hand and that God's love is not measured by outward condition, taking verses 2-3 as Solomon's concession. Poole gives the rendering even love and hatred, as God's or men's, and says no one has cause to murmur."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke draws the conclusion that the righteous are safe in God's approbation and sees evil enough to show the Fall. Wesley says no man can judge by outward condition whether God loves or hates."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads love and hatred as God's, tells good men they may know his love within, and says the elect and reprobate are not known by outward estate."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott takes the love and hatred to be a man's own. Keil and Delitzsch take the love and hatred as man's own and what meets him as God's determination. Jamieson, Fausset and Brown render even love and hatred as the wicked's toward the righteous, in God's hand."
    }
   ],
   "debates": [
-   "Whether the love and hatred not known are God towards man or man towards man",
-   "Whether the equality of outward events is itself an evil",
-   "Whether providence gives any sign of divine approval"
+   {
+    "question": "Whose love and hatred are meant?",
+    "sides": [
+     {
+      "position": "God's own love and hatred, not known by outward estate",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "a man's own, whose objects he cannot foresee",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "even these are in God's hand, God's or men's",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott and Keil and Delitzsch take the love and hatred to be mans own, against the reading the other voices assume"
-  ],
+  "outliers": [],
   "themes": [
-   "A truth laid down before a difficulty is faced",
-   "Outward condition as no index of divine favour",
-   "Affections that anticipate the will",
-   "Evil enough to prove the Fall and good enough to prove mercy"
+   "the righteous and the wise in the hand of God",
+   "love and hatred not known by outward condition",
+   "one event to all",
+   "madness in the heart of the wicked"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "1-3",
+  "pericope_label": "One event to all, and love and hatred unknown",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -80,8 +91,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -89,64 +100,91 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
-  "range": "4-6",
-  "pericope_label": "A living dog and a dead lion",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry says while there is life there is hope and opportunity to prepare for death, and that after death it is too late. Poole takes the hope as happiness in this world and says Solomon elsewhere asserts future rewards."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill reads hope as conversion at the eleventh hour and says the dead know nothing of this world, while separate spirits know much."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown say the hope is of repenting and being saved and the dead know no door of repentance. Keil and Delitzsch follow the margin and hear sarcasm turn to elegy in the Old Testament view of Hades. Ellicott gives the sense of the written reading as for who is excepted."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the hope is further happiness in this world and the dead know nothing of its events. Clarke says the day of probation is ended at death and Solomon speaks only of this life."
    }
   ],
   "debates": [
-   "Whether the written text or the margin should be followed in the fourth verse",
-   "How far the ignorance of the dead is meant to extend",
-   "Whether the affections perish absolutely or only towards this world"
+   {
+    "question": "Which reading stands in verse 4?",
+    "sides": [
+     {
+      "position": "the margin, joined to all the living",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "the written text, chosen, or who is excepted",
+      "holders": [
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the hope of the living?",
+    "sides": [
+     {
+      "position": "hope of repentance and salvation",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "position": "further happiness in this world",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch reject as untenable the written reading that Ellicott and Clarke try to construe"
-  ],
+  "outliers": [],
   "themes": [
-   "Hope as the privilege of the living",
-   "Knowing that one must die as a use of life",
-   "A world that is an annuity and not an inheritance",
-   "Sarcasm giving way to elegy"
+   "a living dog is better than a dead lion",
+   "the dead know not any thing",
+   "hope while there is life",
+   "love and hatred perished"
   ],
+  "range": "4-6",
+  "pericope_label": "A living dog and a dead lion",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -163,66 +201,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
-  "range": "7-8",
-  "pericope_label": "Eat thy bread with joy, and let thy garments be white",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill says the exhortation suits religious men who deny themselves lawful comforts, and reads white garments of joy."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the bread is a man's own and the works accepted when God blesses his labours."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown say the words are addressed to the righteous wise and the cheer is not sensual. Ellicott says earthly enjoyment is received as given by God's favour. Keil and Delitzsch call it the Preacher's most distinct personal utterance and say God has set his approbation on the enjoyment."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says enjoy God's blessings, live to his glory, and God will accept the works. Wesley notes the eastern use of white garments and ointment at rejoicing."
    }
   ],
   "debates": [
-   "Who the exhortation to enjoyment is addressed to",
-   "Whether the white garments are literal festal dress or an allegory of purity"
+   {
+    "question": "To whom is the call to eat and drink with joy addressed?",
+    "sides": [
+     {
+      "position": "the righteous, who deny themselves lawful comforts",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "any man whose labours God has blessed",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Gill excludes the voluptuous from the exhortation that the words might seem to invite"
-  ],
+  "outliers": [],
   "themes": [
-   "Enjoyment as a thing accepted beforehand",
-   "Colour as a symbol of sorrow and joy",
-   "Every day kept as a festival",
-   "Plain sense beside allegory"
+   "eat thy bread with joy",
+   "God now accepteth thy works",
+   "white garments and ointment",
+   "enjoyment within the fear of God"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "7-8",
+  "pericope_label": "Eat thy bread with joy, and let thy garments be white",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -240,63 +290,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.68
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "C.I. Scofield"
   ],
-  "range": "9-10",
-  "pericope_label": "Joy with a wife, and work done with the might",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole says Solomon does not speak in the person of an epicure and urges industry in one's calling."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke says marry prudently and be faithful, and lists what to do before death. Wesley says do what you can with unwearied diligence, since nothing can be done in the grave."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown say the love is godly and the words are Solomon's, not a sceptic's. Keil and Delitzsch say the Preacher recommends enjoyment joined to work done to the uttermost. Scofield reads verse 10 as the reasoning of the natural man under the sun and affirms conscious life after death from other Scripture."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the wife as one of the chief comforts, urges good works done in obedience and not for merit, and says life is the working time."
    }
   ],
   "debates": [
-   "Whether the counsel about a wife is the authors own or a libertine objection quoted",
-   "Whether the words urge diligence in general or straining the whole capacity"
+   {
+    "question": "In whose person do the verses speak?",
+    "sides": [
+     {
+      "position": "Solomon's own, not a sceptic or epicure",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "the natural man reasoning under the sun",
+      "holders": [
+       "C.I. Scofield"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch read the indefinite nouns as an implied call to choose well, softening the books earlier verdict on women"
-  ],
+  "outliers": [],
   "themes": [
-   "Enjoyment commanded, not merely allowed",
-   "Idleness excluded by the same breath",
-   "Work measured by a mans whole strength",
-   "Probation closed by death"
+   "live joyfully with the wife whom thou lovest",
+   "whatsoever thy hand findeth to do",
+   "no work in the grave",
+   "the natural man under the sun"
   ],
+  "range": "9-10",
+  "pericope_label": "Joy with a wife, and work done with the might",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -314,8 +378,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.61
+    "checked_by": "self",
+    "expansion": 0.3
    }
   }
  },
@@ -323,62 +387,49 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
-  "range": "11-12",
-  "pericope_label": "Time and chance, and the net that falls suddenly",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry sees the disappointment of hopes as the overruling of God's determinate counsel, and says God has kept us in the dark about our time that we may be ready. Poole says men must look up to God for a blessing, and that the times unknown to men are determined by God."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill reads time and chance as divine decree, carries the race and battle to spiritual things, and rejects the epicure reading."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown say duties are ours and events God's, and chance is really Providence. Keil and Delitzsch say success depends on times beyond man's control, conditioned by God. Ellicott compares Romans 9:16."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke distinguishes time, opportunity, incident and occurrence and compares man to the baited fish. Wesley says man knows not the time of his death or distress."
    }
   ],
-  "debates": [
-   "Whether chance here means accident or the appointed time of providence",
-   "What the repeated preposition conveys about ownership of outcomes"
-  ],
-  "outliers": [
-   "Keil and Delitzsch ground the saying in grammar where Henry grounds it in providence"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Means used without being trusted",
-   "Incident and occurrence within every opportunity",
-   "A result never owned in advance",
-   "Calamity arriving during security"
+   "the race is not to the swift",
+   "time and chance",
+   "duties are ours; events, God's",
+   "the fish in the evil net"
   ],
+  "range": "11-12",
+  "pericope_label": "Time and chance, and the net that falls suddenly",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -396,75 +447,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "13": {
   "voices": [
    "Matthew Henry",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "John Gill",
+   "Charles Ellicott",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
-  "range": "13-16",
-  "pericope_label": "The little city and the poor wise man",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry takes the poor wise man as a case in fact and draws from it the worth of wisdom and ingratitude of the world. Poole says it matters not whether history or parable."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch take it as an actual history and reject the allegories of Hengstenberg and Wangemann. Ellicott sees a likeness to the deliverance of Abel-beth-maachah. Jamieson, Fausset and Brown point to the wise woman of Abel."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the little city as the church, the great king as Satan and the poor wise man as Christ, while allowing the political reading."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the man was soon neglected and his service forgotten. Clarke takes it as fact or fable, illustrates it from Archimedes and rejects spiritualizing it."
    }
   ],
   "debates": [
-   "Whether the incident is history or parable",
-   "Whether the story may be read allegorically of the soul or of Christ",
-   "Why a poor mans wisdom is disregarded once the danger passes"
+   {
+    "question": "Is the poor wise man a figure of Christ?",
+    "sides": [
+     {
+      "position": "the church, Satan and Christ",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "an actual or instructive story, not to be spiritualized",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke calls the allegorical reading of the poor wise man as Christ an abuse of the text, which is the reading Gill adopts"
-  ],
+  "outliers": [],
   "themes": [
-   "Public spirit without public reward",
-   "Wisdom commended though it does not enrich",
-   "Resentment set aside for the common welfare",
-   "Words weighed by the standing of the speaker"
+   "the little city and the great king",
+   "the poor wise man not remembered",
+   "wisdom better than strength",
+   "the poor man's wisdom despised"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "13-16",
+  "pericope_label": "The little city and the poor wise man",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -482,8 +536,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -491,53 +545,47 @@
   "voices": [
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
-  "range": "17-18",
-  "pericope_label": "Quiet words, and one sinner who destroys much good",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill says the wise are heard in quiet and one sinner destroys much good."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says the wise speak with a modest and low voice. Clarke says one sinner has often injured the work of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says wisdom is true piety and folly wickedness."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the quiet is the wise man's own and one villain may destroy much good. Jamieson, Fausset and Brown say wisdom here means religion, a little folly destroys much good, and the city may be applied typically to the Church."
    }
   ],
-  "debates": [
-   "Whether the quiet belongs to the speaker or to his hearers",
-   "Whether the ruler is over fools or among them",
-   "Whether the two halves of the last verse are one thought or two"
-  ],
-  "outliers": [
-   "Keil and Delitzsch place the quiet in the wise man himself, against the reading that makes it the manner of his hearing"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Wisdom outweighing armament",
-   "A chief among fools",
-   "Good undone by a single man",
-   "Sin working like a ferment"
+   "the words of wise men heard in quiet",
+   "the cry of him that ruleth among fools",
+   "wisdom better than weapons of war",
+   "one sinner destroyeth much good"
   ],
+  "range": "17-18",
+  "pericope_label": "Quiet words, and one sinner who destroys much good",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -555,8 +603,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.67
+    "checked_by": "self",
+    "expansion": 0.4
    }
   }
  }

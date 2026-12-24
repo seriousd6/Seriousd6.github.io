@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Ecclesiastes 9–12 live (batch 218, 18 passages). N - theology's review is in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Job 37–38 and 41–42 live (batches 214, 216, 78 passages); Job complete. N - theology's changes are in, with CCC 882 added to the Antichrist sentence at 2 Thessalonians 2 and Galatians 4.)
 > 2026-12-24 (Step 8 second synthesis refresh: Job 39–40 live (batch 215, 34 passages). N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Job 36 live (batch 213, 33 passages). N - theology's changes are in.)

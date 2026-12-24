@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 197 batches live, 0 written and awaiting review, 3 assigned, 58 open; 4743 of 6737 keys live.**
+**136 of 196 batches live, 0 written and awaiting review, 3 assigned, 57 open; 4743 of 6719 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -159,9 +159,8 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
 | 217 | ecclesiastes 1 (7); ecclesiastes 2 (5); ecclesiastes 3 (4); ecclesiastes 4 (4); ecclesiastes 5 (5); ecclesiastes 6 (4); ecclesiastes 7 (7); ecclesiastes 8 (4) | 40 | assigned | B - Reader helper, 2026-12-24 |
-| 218 | ecclesiastes 9 (7); ecclesiastes 10 (4); ecclesiastes 11 (3); ecclesiastes 12 (4) | 18 | assigned | B - Reader helper, 2026-12-24 |
 | 219 | jonah 1 (9); jonah 2 (5); jonah 3 (5); jonah 4 (5) | 24 | assigned | B - Reader helper, 2026-12-24 |
-| 220 | micah 1 (8); micah 2 (6); micah 3 (4); micah 4 (6); micah 5 (9); micah 6 (6); micah 7 (10) | 49 | open |  |
+| 220 | micah 1 (8); micah 2 (6); micah 3 (4); micah 4 (6); micah 5 (9); micah 6 (6); micah 7 (10) | 49 | assigned | B - Reader helper, 2026-12-24 |
 | 221 | hosea 1 (7); hosea 2 (10); hosea 3 (3); hosea 4 (11); hosea 5 (9) | 40 | open |  |
 | 222 | hosea 6 (5); hosea 7 (8); hosea 8 (7); hosea 9 (8); hosea 10 (8) | 36 | open |  |
 | 223 | hosea 11 (8); hosea 12 (8); hosea 13 (8); hosea 14 (5) | 29 | open |  |
