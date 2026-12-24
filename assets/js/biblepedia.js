@@ -1537,6 +1537,7 @@ function _showArticle(container, slug) {
           .then(function (b) {
             if (prerendered) {
               var builtSide = container.querySelector('.bp-article__sidebar'), builtCard = container.querySelector('.bp-qcard');
+              var builtSynth = container.querySelector('#bp-article-body > .bp-synthesis'), builtVerses = container.querySelector('#bp-article-body > #verses');
               _renderArticleShell(container, s, term, hitch, null, null, null, bpIdx);
               _bpHoldSidebar(container, builtSide);
               // The built page's Question card stays where it is (drawn again later, it pushed the text down).
@@ -1544,6 +1545,16 @@ function _showArticle(container, slug) {
               if (builtCard && newBody) newBody.insertBefore(builtCard, newBody.firstChild);
             }
             var tiers = _populateArticleBody(container, s, term, b[0], b[1], b[2], hitch, file, bpIdx);
+            // The built intro and verses stay too (tier 1 has just drawn copies; the swap is in the same task,
+            // so nothing paints between). A fresh copy of the intro painted again a second or so later and
+            // became the page's largest paint (LCP) in place of the first (UX review F6).
+            if (prerendered) {
+              var fresh = container.querySelector('#bp-article-body');
+              [[builtSynth, ':scope > .bp-synthesis'], [builtVerses, ':scope > #verses']].forEach(function (p) {
+                var copy = p[0] && fresh && fresh.querySelector(p[1]);
+                if (copy) copy.replaceWith(p[0]);
+              });
+            }
             if (anchor) _openFacet(container, anchor);
             tiers.then(function (still) { if (still) _loadConnections(container, s, [b[0], b[1], b[2], file]); });
           });

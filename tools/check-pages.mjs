@@ -1527,6 +1527,14 @@ CHECKS.push({ name: 'Cross-references to one Testament: only its books at the bo
 // UX review 2026-12-24 (via B - Mgr): the shield's lists sit under the article's h2, and a drawing holding links is a group.
 // UX review F5: an article's diagrams are drawn when the reader nears them, not while the page loads;
 // a link to one drawing still opens at it.
+// UX review F6: the built article has the script's #bp-article-body wrapper, so its text is the same size
+// before and after the script; a regrown intro was a second, later largest paint (LCP).
+CHECKS.push({ name: 'Biblepedia: the built article text keeps its size when the script takes over', url: '/biblepedia/trinity/',
+  ready: `!!document.querySelector('#bp-article-body .bp-synthesis p') && !document.querySelector('.bp-loading-init')`,
+  test: `fetch(location.pathname).then(r => r.text()).then(h => { const d = new DOMParser().parseFromString(h, 'text/html'), bad = [];
+    if (!d.querySelector('.bp-article__main > #bp-article-body > .bp-synthesis')) bad.push('the built page has no #bp-article-body around the intro');
+    if (document.querySelectorAll('.bp-synthesis').length !== 1) bad.push(document.querySelectorAll('.bp-synthesis').length + ' intros on the page');
+    return bad; })` });
 CHECKS.push({ name: 'Biblepedia: diagrams wait until the reader scrolls to them (phone)', phone: true, url: '/biblepedia/trinity/',
   ready: `!!document.querySelector('.bp-link-table') && document.readyState === 'complete'`,
   test: `new Promise((ok) => setTimeout(() => ok(document.querySelector('svg.bp-dg') ? ['a diagram was drawn before the reader scrolled to it'] : []), 2500))` });

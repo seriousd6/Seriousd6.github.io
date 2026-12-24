@@ -105,6 +105,9 @@ function introHeadings(html) {
       </header>
       <div class="bp-article__layout">
         <div class="bp-article__main">
+          {/* The same wrapper the script draws (#bp-article-body): its font size applies from the first paint,
+              so the text does not grow when the script takes over (UX review F6). */}
+          <div id="bp-article-body">
           {qcard && qcard.one && (
             <a class="bp-qcard" href={questionUrl(qcard.one.slug)}>
               <span class="bp-qcard__head"><span class="bp-cat-badge bp-cat-badge--question">Question</span><span class="bp-qcard__q">{qcard.one.question}</span></span>
@@ -120,6 +123,7 @@ function introHeadings(html) {
           )}
           <div class="bp-synthesis" set:html={introHeadings(rewriteLinks(article.intro))} />
           {pageData.verses && <section id="verses" class="bp-verses" set:html={versesHtml(pageData.verses, term, '/read/')} />}
+          </div>
         </div>
         <aside class="bp-article__sidebar">
           <div class="bp-sidebar-panel">
