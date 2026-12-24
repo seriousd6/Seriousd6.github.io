@@ -50,7 +50,7 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 
 - For B - Biblepedia when they return: B - Opt changed places.js in 7c10d2ea2 (2026-12-23). The text walker now skips whole elements, and place tags no longer go inside interlinear tiles. Behaviour is otherwise unchanged; 441 checks pass.
 - Maps base.json (122 KB) still loads whole on 3 map pages; B - Opt suggests splitting it like the Strong's pieces. It is B - Biblepedia's file (not running): give it to whoever next takes the maps.
-- For B - Biblepedia, not urgent (B - Opt, 2026-12-24): on a built article page, biblepedia.js re-renders the whole article shell and keeps only the sidebar and Question card, so the intro and verses are laid out twice while the page loads. Keeping the built intro and verses would save a layout pass. Also: since 665913998, article diagrams draw when the reader comes near them (_bpWhenNear); a check of a diagram must scroll to it first.
+- For B - Biblepedia, not urgent (B - Opt, 2026-12-24): on a built article page, biblepedia.js re-renders the whole article shell and keeps only the sidebar and Question card, so the intro and verses are laid out twice while the page loads. B - Opt fixed the main part in adf67f3df (built pages keep their intro and verses, inside #bp-article-body); the shell around them is still re-rendered. Also: since 665913998, article diagrams draw when the reader comes near them (_bpWhenNear); a check of a diagram must scroll to it first.
 
 ## Waiting for David
 
