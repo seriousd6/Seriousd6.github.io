@@ -59,6 +59,8 @@ PEOPLE = re.compile(r'\bthe Jews (had|were|held|counted|rejected|killed)\b')
 # Inside a voice's sentence (a <strong> tradition label, or a witness point), 'the Jews' followed by a comma or any verb
 # or by the possessive ('the Jews’ unbelief') (N - theology, 2026-12-23): read each hit; a warning only.
 VOICE_PEOPLE = re.compile(r'\bthe Jews(?:,|[\u2019\'] [a-z]|\s+(?!(?:of|and|in|at|to|from|as|or|on|by|for|with|but|nor|than|themselves|alone|also|only|then|there|here|which|whom|whose|who|that|this|is|had|were|held|counted|rejected|killed)\b)[a-z]+)')
+PLACEHOLDER = re.compile(r"\{[A-Za-z_]\w*\(|\{[A-Za-z_]\w*\}")
+STRANDED = re.compile(r'[A-Za-z],\.|[A-Za-z]:\.|\);[A-Z]')
 
 
 def strings(x, path=''):
@@ -89,6 +91,13 @@ def check_text(name, data):
                 st = re.sub(r'<[^>]+>', ' ', sent)
                 for m in VOICE_PEOPLE.finditer(st):
                     warnings.append(f'{name}: {where}: "{st[max(0, m.start() - 40):m.end() + 40].strip()}": a whole people in a voice? name the persons or group')
+        # A builder's code left in the prose (the Acts overview once read "{R('1:1')}"), or punctuation stranded by a cut.
+        m = PLACEHOLDER.search(t)
+        if m:
+            problems.append(f'{name}: {where}: "{m.group(0)}": a builder placeholder left in the text')
+        m = STRANDED.search(re.sub(r'<[^>]+>', '', t))
+        if m:
+            problems.append(f'{name}: {where}: "{m.group(0)}": stranded punctuation, probably from a cut')
         m = SLUR.search(text)
         if m:
             problems.append(f'{name}: {where}: "{m.group(0)}": name the tradition plainly ("the Catholic theologians of his day")')
