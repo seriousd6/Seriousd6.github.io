@@ -2,49 +2,149 @@
  "1": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Wesley"
   ],
+  "range": "1-4",
+  "pericope_label": "Amaziah reigned in Jerusalem; howbeit the high places were not taken away",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill repairs the synchronism by a co-regency in Judah, supplies a second one for the length of the reign, and keeps the praise external and early."
+    "summary": "Gill reckons the years and says Amaziah did right outwardly and at the beginning."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the reservation as a failure of perseverance and makes the comparison with David a demand for the same principle, not merely the same practice."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke puts the co-regency on Israel's side of the pair and credits the solution to Calmet; Wesley keeps only Henry's clause about long usage gaining prescription."
+    "summary": "Henry and Poole read Amaziah as one who kept the usage without the sincerity of David."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch take the reservation from Chronicles and explain it by the late idolatry; Ellicott prefers only, or save that, for the connecting word."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the regnal notice by parts of years and the verdict by Chronicles."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley notes how hard it is to be rid of corruptions that long usage has made respectable."
    }
   ],
   "debates": [
    {
-    "question": "What does the second year of Joash date from?",
+    "question": "How is Amaziah's second year to be counted?",
     "sides": [
      {
-      "position": "The second year of Amaziah's sole rule, since he had reigned two or three years in his father's lifetime",
-      "holders": [
-       "John Gill"
-      ]
+      "position": "From the time he reigned alone, after two or three years in his father's lifetime",
+      "holders": "Gill, Poole"
      },
      {
-      "position": "The first year of Israel's king reigning alone, counted from the time his father associated him with himself",
-      "holders": [
-       "Adam Clarke"
-      ]
+      "position": "By current years counted as complete, with no regency",
+      "holders": "Keil and Delitzsch"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone in joining \"howbeit\" to \"he did right\" and closing the rest in a parenthesis."
+   }
+  ],
+  "themes": [
+   "second year of Joash of Israel",
+   "Jehoaddan of Jerusalem",
+   "right but not like David",
+   "the high places not taken away"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley"
+  ],
+  "range": "5-7",
+  "pericope_label": "He slew his servants which had slain the king his father; he slew of Edom ten thousand",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the delay, the sparing of the children and the Edom campaign with Chronicles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the delayed justice as prudent and the sparing of the children as faith in the law of God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke praise the king's conscience and faith in keeping the law."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown set the Edom campaign and the names beside Chronicles."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does Joktheel mean?",
+    "sides": [
+     {
+      "position": "The obedience of God, a reward for obedience to the prophet",
+      "holders": "Gill, Wesley, Poole"
+     },
+     {
+      "position": "Given or conquered by God",
+      "holders": "Jamieson, Fausset and Brown"
+     },
+     {
+      "position": "God's ward",
+      "holders": "Ellicott"
+     }
+    ]
+   },
+   {
+    "question": "Why did Amaziah wait to punish the murderers?",
+    "sides": [
+     {
+      "position": "They had influence and friends; he waited till he was secure",
+      "holders": "Clarke, Jamieson, Fausset and Brown, Poole, Henry"
      }
     ]
    }
@@ -52,19 +152,20 @@
   "outliers": [
    {
     "voice": "Matthew Henry",
-    "note": "Alone in arranging the whole reign under three views, in the temple, on the bench and in the field, so that the high places stand as the measure of his religion."
+    "note": "Alone in explaining why God may visit the fathers' guilt on children and earthly princes may not."
    }
   ],
   "themes": [
-   "he did that which was right in the sight of the LORD",
-   "yet not like David his father",
-   "the high places were not taken away",
-   "the people did sacrifice on the high places"
+   "the murderers slain",
+   "the children spared",
+   "the law of Moses",
+   "the Valley of Salt",
+   "Selah called Joktheel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -83,78 +184,444 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 0.26
    }
-  },
-  "range": "1-4",
-  "pericope_label": "Amaziah reigned in Jerusalem; howbeit the high places were not taken away"
+  }
  },
- "5": {
+ "8": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Adam Clarke"
   ],
+  "range": "8-10",
+  "pericope_label": "Come, let us look one another in the face; the thistle and the cedar of Lebanon",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill grounds the delay in public feeling and reads the sparing of the children as clemency with an eye to the law."
+    "summary": "Gill gives the occasion in Chronicles and reads the parable as scorn that Joash's soldiers would tread Judah down."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole see pride and presumption in the challenge and the root of pride in the heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke puts the danger in the conspirators' own power and the need to secure the other officers; Wesley names the virtue required, faith and courage to obey at a known hazard."
+    "summary": "Wesley and Clarke read the answer as a warning against ambition; Clarke sets the outcome as God's judgment on Edom's gods."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott keeps to the king's own position and the literal smote and smitten; Keil and Delitzsch set the law against the eastern custom and supply the sequel from Chronicles."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the fable as a picture of pride, not an allegory point by point."
    }
   ],
   "debates": [
    {
-    "question": "Why was the execution of the assassins delayed?",
+    "question": "Is the parable to be pressed point by point?",
     "sides": [
      {
-      "position": "Until the people's affection was won and the memory of the father's crimes had worn off",
-      "holders": [
-       "John Gill"
-      ]
+      "position": "Yes: the thistle is Amaziah, the cedar Joash, the daughter a part of the kingdom",
+      "holders": "Gill, Wesley, Poole, Clarke"
      },
      {
-      "position": "Until the loyalty of the other officers was assured, the murderers themselves being powerful",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "No longer than it took to be firmly established and to feel his power secure",
-      "holders": [
-       "Charles Ellicott"
-      ]
+      "position": "No: it is a figure of pride overrating itself and falling suddenly",
+      "holders": "Keil and Delitzsch, Jamieson, Fausset and Brown"
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "note": "Alone in reading the new name as the obedience of God, given as the reward of obeying the prophet's message, where Ellicott prefers God's ward."
+    "voice": "Matthew Henry",
+    "note": "Alone in drawing the lesson that the heart, not Providence or the occasion, makes men proud."
    }
   ],
   "themes": [
-   "as soon as the kingdom was confirmed in his hand",
-   "the children of the murderers he slew not",
-   "every man shall be put to death for his own sin",
-   "took Selah by war, and called it Joktheel"
+   "come, let us look one another in the face",
+   "the thistle and the cedar",
+   "a wild beast trod down the thistle",
+   "glory of this, and tarry at home"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Henry"
+  ],
+  "range": "11-14",
+  "pericope_label": "Judah was put to the worse before Israel; he brake down the wall of Jerusalem",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the refusal as judicial hardening by God's overruling providence for idolatry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the defeat as God's dealing with pride and with disrespect to a prophet."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke report Josephus on the panic and see the pedigree and the hostages as the consequence of sin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown set out the battle, the wall and the hostages from the text and Chronicles."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why would Amaziah not hear?",
+    "sides": [
+     {
+      "position": "God blinded or hardened him in judgment for his idolatry",
+      "holders": "Gill, Poole, Jamieson, Fausset and Brown"
+     }
+    ]
+   },
+   {
+    "question": "Where was the breach in the wall?",
+    "sides": [
+     {
+      "position": "On the north, from the Ephraim gate to the corner gate, to leave the city defenceless",
+      "holders": "Gill, Keil and Delitzsch, Ellicott"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone in saying God inclined Joash's heart to spare Jerusalem for David's sake."
+   }
+  ],
+  "themes": [
+   "Amaziah would not hear",
+   "Beth-shemesh",
+   "the wall broken down",
+   "hostages",
+   "Judah put to the worse"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.36
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Henry"
+  ],
+  "range": "15-16",
+  "pericope_label": "Jehoash slept with his fathers, and was buried in Samaria",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill glosses the formulas of the end of the reign."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch explain the doubled notice from the annals and the spelling of the name."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the only battle between the two kings is the one already told."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sees three kings brought to their graves and draws a lesson on shame and survival."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why is Jehoash's burial noted twice?",
+    "sides": [
+     {
+      "position": "The annals set it after the war with Amaziah, and the author repeated it",
+      "holders": "Keil and Delitzsch"
+     },
+     {
+      "position": "The historian had occasion to give a further account of his life",
+      "holders": "Henry"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in reading the repeated notice as a mark of grace to Amaziah."
+   }
+  ],
+  "themes": [
+   "the rest of the acts of Jehoash",
+   "buried in Samaria",
+   "Jeroboam his son reigned",
+   "the annals of the kings of Israel"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.5
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "range": "17-20",
+  "pericope_label": "They made a conspiracy against him; he fled to Lachish and was slain there",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reckons the years and says the plotters were Jerusalem's leading men, perhaps those whose sons were hostages."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the plot by Chronicles and the circumstances of the burial."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke traces the plot to the unpopularity the defeat brought."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the plot as a rising of a people who hated him."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What lay behind the conspiracy?",
+    "sides": [
+     {
+      "position": "His apostasy and maladministration, not the war alone",
+      "holders": "Keil and Delitzsch, Jamieson, Fausset and Brown"
+     },
+     {
+      "position": "The defeat, the ruined city and the lost hostages",
+      "holders": "Clarke, Gill, Poole"
+     },
+     {
+      "position": "General disaffection or a military rising",
+      "holders": "Ellicott"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone in arguing from the royal burial that it was not private blood-revenge."
+   }
+  ],
+  "themes": [
+   "fifteen years after Jehoash",
+   "a conspiracy in Jerusalem",
+   "Lachish",
+   "carried on horses",
+   "buried with his fathers"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.48
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "21-22",
+  "pericope_label": "All the people took Azariah and made him king; he built Elath",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the meaning of the names, the date of the enthroning and the history of Elath."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke give the names and the twelve years of protectors, and place Elath on the Red Sea."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the long reign as briefly told and Elath as work left for the son."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read Azariah's election and Elath as completing Edom's subjugation."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are \"all the people of Judah\"?",
+    "sides": [
+     {
+      "position": "The whole nation",
+      "holders": "Keil and Delitzsch"
+     },
+     {
+      "position": "The men of war, or a popular and military favourite",
+      "holders": "Ellicott (reporting Thenius)"
+     }
+    ]
+   },
+   {
+    "question": "Who is \"the king\" who slept with his fathers?",
+    "sides": [
+     {
+      "position": "Amaziah, who left the Edom work to his son",
+      "holders": "Poole, Gill"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone in reading Azariah as a younger son chosen by popular or military favour."
+   }
+  ],
+  "themes": [
+   "Azariah called Uzziah",
+   "sixteen years old",
+   "twelve years of protectors",
+   "he built Elath",
+   "restored it to Judah"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -175,601 +642,54 @@
     "checked_by": "self",
     "expansion": 0.44
    }
-  },
-  "range": "5-7",
-  "pericope_label": "He slew his servants which had slain the king his father; he slew of Edom ten thousand",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill grounds the challenge in the mercenaries' raid, adds an old grudge against the house of Jehu, and ends where Henry does, that pride goes before a fall."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry allows no cause at all and calls the man proud, presumptuous and prodigal of blood, since a personal quarrel was settled with other men's lives."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke decodes every term of the fable and then defends Amaziah's quarrel as just, condemning the raid on Judah as cowardly; Wesley supplies the tone of the thistle and the cedar."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch separate the pretext from the cause and refuse a point-by-point reading of the fable; Ellicott works the words and makes the aim the recovery of the Ten Tribes."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What was the challenge for?",
-    "sides": [
-     {
-      "position": "Redress for the raid the dismissed mercenaries made on the cities of Judah",
-      "holders": [
-       "John Gill",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Nothing less than the recovery of the Ten Tribes for the house of David",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Pride following the Edomite victory, the raid serving only as the outward reason",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone in holding that Amaziah's quarrel was certainly just, and in charging the Israelite raid with butchering women, old men and children while the fighting men were in Edom."
-   }
-  ],
-  "themes": [
-   "come, let us look one another in the face",
-   "the thistle that was in Lebanon",
-   "thine heart hath lifted thee up",
-   "why shouldest thou meddle to thy hurt"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  },
-  "range": "8-10",
-  "pericope_label": "Come, let us look one another in the face; the thistle and the cedar of Lebanon"
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the refusal to listen judicial, a hardness given over so that the idolatry might be punished, and his note on the meeting is the driest in the chapter."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke keeps the captivity open, that the king plainly recovered his liberty but on terms nobody knows; Wesley takes the pedigree for a reproach."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott writes the chapter's longest note here, on the word order, the breach, the two gates and the four hundred cubits; Keil and Delitzsch read the hearse and the fifteen later years."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How did Judah come to be beaten?",
-    "sides": [
-     {
-      "position": "A sudden terror, so that no stroke was struck and every man made the best of his way",
-      "holders": [
-       "John Gill",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "A real defeat, after which the beaten army disbanded as armies usually did",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone in treating the king's release as an unsolved problem, with the hostages a ransom for engagements of which nothing is known."
-   }
-  ],
-  "themes": [
-   "they looked one another in the face at Bethshemesh",
-   "Judah was put to the worse",
-   "brake down the wall from the gate of Ephraim",
-   "hostages, and returned to Samaria"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.42
-   }
-  },
-  "range": "11-14",
-  "pericope_label": "Judah was put to the worse before Israel; he brake down the wall of Jerusalem",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fills out the formula on both sides, the might as the valiant acts of the Syrian wars and the sleeping with his fathers as no more than dying."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry uses the repeated funeral to survey all three deaths the section records, and judges the man void of true courage from what the annals do not contain."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke deflates the formula about the fighting, since the one battle already told is the whole of it."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch keep to the burial in Samaria and the succession."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why is this death notice given twice?",
-    "sides": [
-     {
-      "position": "Because the historian had more of the man's life and actions to set down before closing the account",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "Because the notice stood after the war with Amaziah in the annals the writer was copying",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "Alone in drawing from the fifteen surviving years that a man may live a great while after he has been shamed, and be thoroughly mortified without being dead."
-   }
-  ],
-  "themes": [
-   "the rest of the acts of Jehoash",
-   "how he fought with Amaziah",
-   "he slept with his fathers",
-   "buried in Samaria with the kings of Israel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.56
-   }
-  },
-  "range": "15-16",
-  "pericope_label": "Jehoash slept with his fathers, and was buried in Samaria"
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill checks the fifteen years against the twenty-nine, notes the Latin reading of twenty-five, and distinguishes the annals from the canonical Chronicles."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke makes the defeat and its consequences the whole cause, with the last fifteen years a series of troubles and distresses."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott argues from the unnamed conspirators to a general disaffection and reads the flight to Lachish as a sign of popular or military revolt; Keil and Delitzsch supply the hearse and the royal tomb."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What raised the conspiracy?",
-    "sides": [
-     {
-      "position": "The defeat, the pillaged temple, the emptied treasury and the dismantled city, which left him unpopular for fifteen years",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "A general disaffection, since no individual conspirators are named, with the army possibly incensed by some particular act",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone in arguing from the orderly proceeding, the royal burial and the raising of the son that the murder was no act of private blood-revenge."
-   }
-  ],
-  "themes": [
-   "they made a conspiracy against him in Jerusalem",
-   "he fled to Lachish",
-   "they brought him on horses",
-   "buried at Jerusalem with his fathers"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.55
-   }
-  },
-  "range": "17-20",
-  "pericope_label": "They made a conspiracy against him; he fled to Lachish and was slain there",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "21": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill is content that Azariah and Uzziah come to much the same thing, and traces the port through its Edomite, Davidic and recovered phases."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gives the two names the same sense and places the town on the arm of the Red Sea that takes its name from it; Wesley puts the real accession twelve years later."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch refuse to treat the two forms as a copyist's slip and read the fortifying of Elath as evidence of power; Ellicott presses the emphatic pronoun and the hint that this son was not the eldest."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who made the boy king, and when?",
-    "sides": [
-     {
-      "position": "The whole nation, immediately, the new king fortifying Elath at once",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "A popular or perhaps military favourite chosen over elder brothers, Thenius reading the men of war",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Not for twelve years, the government resting until then in the hands of protectors",
-      "holders": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone in bringing an Assyrian parallel for a change of name at accession, Sennacherib renaming Esarhaddon on investing him with the sovereignty."
-   }
-  ],
-  "themes": [
-   "all the people of Judah took Azariah",
-   "sixteen years old",
-   "he built Elath, and restored it to Judah",
-   "after that the king slept with his fathers"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.59
-   }
-  },
-  "range": "21-22",
-  "pericope_label": "All the people took Azariah and made him king; he built Elath"
+  }
  },
  "23": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole"
   ],
+  "range": "23-27",
+  "pericope_label": "Jeroboam restored the coast of Israel, according to the word by Jonah",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has the sentence of rejection pronounced later by Hosea and executed under Hoshea, and keeps the charge against the reign to the one word idolatry."
+    "summary": "Gill reckons the years and says Jonah is the author of the small prophet's book."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the forty-one years at face value, answers the plea of ancient usage, and reads the prophet's commission as evidence of his own pardon."
+    "prevalence": "several",
+    "summary": "Henry and Poole read Jeroboam's prosperity as God's mercy through a prophet."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke measures the recovered territory against the kingdom's old extent and holds the prophecy of this occasion simply lost; Wesley glosses the southern border."
+    "summary": "Wesley and Clarke trace the boundary and say the prophecy to Jeroboam is not extant."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch find the numbers irreconcilable and the words of the distress taken verbatim from the song of Moses; Ellicott reaches fifty-one years from a confusion of two Hebrew letters."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the boundary and the reasons for mercy from the text and the covenant."
    }
   ],
   "debates": [
    {
-    "question": "How long did this king reign?",
+    "question": "Why did the Lord prosper Jeroboam II despite his idolatry?",
     "sides": [
      {
-      "position": "Forty-one years, as the text says",
-      "holders": [
-       "Matthew Henry"
-      ]
+      "position": "Compassion on the bitter affliction, and the decree had not yet gone out",
+      "holders": "Gill, Keil and Delitzsch, Henry, Wesley, Poole"
      },
      {
-      "position": "Fifty-one, the lower figure arising from a confusion of two Hebrew letters",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Fifty-one by Thenius or fifty-three by Ewald, since the son's accession will not fit forty-one",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone in stating that the prophecy delivered on this occasion is not extant, since the book bearing the prophet's name deals wholly with Nineveh."
-   }
-  ],
-  "themes": [
-   "he restored the coast of Israel",
-   "by the hand of his servant Jonah",
-   "the LORD saw the affliction of Israel",
-   "he said not that he would blot out the name of Israel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  },
-  "range": "23-27",
-  "pericope_label": "Jeroboam restored the coast of Israel, according to the word by Jonah",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "28": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the closing formula as it stands, that the acts were valiant and the exploits warlike."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke explains the recovery from David's old conquests and preserves the slander against Amos; Wesley makes the reign the landmark where written prophecy begins."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds the clause textually out of joint and supplies the Assyrian synchronism behind the success; Keil and Delitzsch show from the numbers that the son cannot have succeeded at once."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does it mean that Damascus and Hamath belonged to Judah?",
-    "sides": [
-     {
-      "position": "That the districts were Judah's by David's conquests and were now annexed to Israel",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "That the text is corrupt, Judah having been written for Israel and a marginal note having crept in",
-      "holders": [
-       "Charles Ellicott"
-      ]
+      "position": "The purposes of the covenant forbade as yet the overthrow",
+      "holders": "Jamieson, Fausset and Brown"
      }
     ]
    }
@@ -777,19 +697,20 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "note": "Alone in grounding the reign's lasting success on Assyria, whose king broke Damascus while this king remained his vassal."
+    "note": "Alone in reporting that tradition connects Jonah with Nineveh and so a large field of activity."
    }
   ],
   "themes": [
-   "how he recovered Damascus, and Hamath",
-   "which belonged to Judah, for Israel",
-   "Jeroboam slept with his fathers",
-   "Zachariah his son reigned in his stead"
+   "Jeroboam the son of Joash",
+   "forty-one years",
+   "Jonah the son of Amittai",
+   "the entering of Hamath",
+   "he saved them by Jeroboam"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -808,10 +729,96 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.19
    }
-  },
+  }
+ },
+ "28": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "C.I. Scofield",
+   "John Wesley",
+   "Matthew Henry"
+  ],
   "range": "28-29",
-  "pericope_label": "How he recovered Damascus and Hamath for Israel; Zachariah his son reigned"
+  "pericope_label": "How he recovered Damascus and Hamath for Israel; Zachariah his son reigned",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the recovery of Damascus and Hamath and cites Kimchi on their restoration to Judah's king."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the recovered cities as David's old conquests and draw a lesson that the mightiest yield to death."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke name the prophets and kings of the age, Clarke setting out the line of Zachariah, Shallum and Menahem."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Scofield read \"of Judah\" and the interval before Zachariah."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"which belonged to Judah\" mean?",
+    "sides": [
+     {
+      "position": "Territory that had been David's and Solomon's, recovered for Israel",
+      "holders": "Gill, Poole, Clarke, Keil and Delitzsch"
+     },
+     {
+      "position": "A restriction: Judaean Damascus and Hamath, portions of those states",
+      "holders": "Ellicott"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone in setting the recovery beside the Assyrian king's siege of Damascus."
+   }
+  ],
+  "themes": [
+   "Damascus and Hamath recovered",
+   "Zachariah his son",
+   "prophets of Jeroboam's day",
+   "an interregnum before Zachariah"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.5
+   }
+  }
  }
 }

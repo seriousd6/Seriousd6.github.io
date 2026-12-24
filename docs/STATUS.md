@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: 2 Kings 12–15 live (batches 188 and 189, 53 passages). 2 Kings 13:21 is now the seat for relics; two jabs cut from the images seat at Hebrews 11:20. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: 2 Kings 10–11 live (batch 187, 38 passages). Read by N - theology, no changes needed.)
 > 2026-12-24 (Step 8 second synthesis refresh: 2 Kings 1–9 live (batches 185 and 186, 71 passages). N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: 1 Kings 19–22 live (batch 184, 27 passages); 1 Kings complete. N - theology's changes are in.)
