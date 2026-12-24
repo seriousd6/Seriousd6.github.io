@@ -77,8 +77,8 @@
 | 46 | 1 Corinthians | NT | 16 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 16 chapters |
 | 47 | 2 Corinthians | NT | 13 | ⬜ |
 | 48 | Galatians | NT | 6 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 6 chapters |
-| 49 | Ephesians | NT | 6 | ⬜ |
-| 50 | Philippians | NT | 4 | ⬜ |
+| 49 | Ephesians | NT | 6 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 6 chapters |
+| 50 | Philippians | NT | 4 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 4 chapters |
 | 51 | Colossians | NT | 4 | ⬜ |
 | 52 | 1 Thessalonians | NT | 5 | ⬜ |
 | 53 | 2 Thessalonians | NT | 3 | ⬜ |
@@ -87,8 +87,8 @@
 | 56 | Titus | NT | 3 | ⬜ |
 | 57 | Philemon | NT | 1 | ✅ |
 | 58 | Hebrews | NT | 13 | ✅ |
-| 59 | James | NT | 5 | ⬜ |
-| 60 | 1 Peter | NT | 5 | ⬜ |
+| 59 | James | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
+| 60 | 1 Peter | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
 | 61 | 2 Peter | NT | 3 | ⬜ |
 | 62 | 1 John | NT | 5 | ⬜ |
 | 63 | 2 John | NT | 1 | ⬜ |
