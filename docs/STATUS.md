@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Job 21 live (batch 205, 34 passages). N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Job 18–20 live (batch 204, 38 passages). N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Job 12–17 live (batches 202 and 203, 56 passages); Galatians 1 merit seat recast without the answered jab. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Job 8–11 live (batch 201, 40 passages). N - theology's changes are in.)
