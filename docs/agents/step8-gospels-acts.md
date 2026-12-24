@@ -262,6 +262,24 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
 - *Providence and sin* (seat: Genesis 45:5; N - theology, 2026-12-22). Firm: God governs all things and is never
   the author of sin (Catechism 311-312; Westminster Confession 5.4; Confession of Dositheus 4; Augsburg Confession 19).
   Elsewhere, point to Genesis 45:5.
+- *Sin in believers and Christian perfection* (seat: 1 John 1:8; N - theology, 2026-12-23). Catholic teaching: no one
+  avoids all venial sins through a whole life without a special privilege from God (Council of Trent, session 6,
+  canon 23); Reformed and Anglican: corruption remains in the regenerate (Westminster Confession 13.2; Thirty-Nine
+  Articles 15); Methodists, after Wesley, hold that believers may be made perfect in love in this life, free from
+  wilful sin though not from mistakes (Wesley, A Plain Account of Christian Perfection). Pointer: "The churches'
+  teaching on sin in believers and Christian perfection is set out at 1 John 1:8." That all sin is agreed: no pointer.
+- *Marriage as sacrament or ordinance* (seat: Ephesians 5:32; N - theology, 2026-12-23). Catholic and Orthodox
+  teaching holds marriage a sacrament (Catechism 1601, 1616-1617; Council of Trent, session 24; Confession of
+  Dositheus 15); Lutherans, the Reformed and Anglicans a holy ordinance but not a sacrament of the gospel (Apology of
+  the Augsburg Confession 13; Westminster Confession 27.4; Thirty-Nine Articles 25). Pointer: "The historic
+  churches' teaching on marriage as a sacrament is set out at Ephesians 5:32." Marriage itself (one man, one woman;
+  polygamy) still points to Genesis 1:26.
+- *Relics* (seat: 2 Kings 13:21; N - theology, 2026-12-24). Catholic and Orthodox teaching venerates the relics of
+  the saints with an honour distinct from the worship due to God alone (Council of Trent, session 25; Second Council
+  of Nicaea, canon 7; Catechism 1674; Cyril of Jerusalem, Catechetical Lectures 18.16, on this verse); Lutherans, the
+  Reformed and Anglicans reject it (Smalcald Articles II.2; Calvin, Treatise on Relics; Thirty-Nine Articles 22).
+  Pointer: "The historic churches' teaching on relics is set out at 2 Kings 13:21." Images stay at Hebrews 11:20.
+  Where a voice jabs at relics (as Clarke at 2 Kings 13:21), cut the jab; never answer it.
 
 **Standard sentences for the second synthesis refresh: Revelation and the Old Testament** (N - theology,
 2026-12-23). Same rules as above: one full seat per topic, a bare pointer elsewhere ("The historic churches’
