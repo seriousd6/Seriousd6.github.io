@@ -97,10 +97,12 @@ def check_text(name, data):
         if 'Thirty-nine Articles' in text:
             problems.append(f'{name}: {where}: "Thirty-nine Articles": write "Thirty-Nine Articles"')
         # The verse given again in single quotes right after the BSB quotation (155 notes in Matthew 21-23; 2026-12-24).
-        m = re.match(r'<p>\u201c(.*?)\u201d \u2018((?:[^\u2018\u2019]|\u2019(?=[A-Za-z]))*?[.?!,;:])\u2019(?=[ <])', t)
+        m = re.match(r'<p>\u201c(.*?)\u201d \u2018((?:[^\u2018\u2019]|\u2019(?=[A-Za-z]))*?[.?!,;:]?)\u2019(?=[ <:;,.])', t)
         if m:
             said = set(re.findall(r'[a-z]+', m.group(2).lower()))
-            if len(said) >= 4 and len(said & set(re.findall(r'[a-z]+', m.group(1).lower()))) / len(said) >= 0.6:
+            verse = set(re.findall(r'[a-z]+', m.group(1).lower()))
+            # A short lemma (‘Make my joy complete’: …) is allowed; most of the verse again is not.
+            if len(said) >= 4 and len(said & verse) / len(said) >= 0.6 and (m.group(2)[-1] in '.?!,;:' or len(said & verse) / max(len(verse), 1) >= 0.6):
                 problems.append(f'{name}: {where}: "\u2018{m.group(2)[:60]}\u2019": the verse repeated in single quotes after the BSB quotation')
         m = LEAK.search(text)
         if m:
