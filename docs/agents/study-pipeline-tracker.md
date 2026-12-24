@@ -29,7 +29,7 @@
 
 | # | Book | T | Ch | Full Treatment |
 |---:|------|:--:|--:|:--------------:|
-| 1 | Genesis | OT | 50 | ⬜ |
+| 1 | Genesis | OT | 50 | 🟨 1-11 of 50, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-11 |
 | 2 | Exodus | OT | 40 | ⬜ |
 | 3 | Leviticus | OT | 27 | ⬜ |
 | 4 | Numbers | OT | 36 | ⬜ |
@@ -51,7 +51,7 @@
 | 20 | Proverbs | OT | 31 | ⬜ |
 | 21 | Ecclesiastes | OT | 12 | ⬜ |
 | 22 | Song of Solomon | OT | 8 | ⬜ |
-| 23 | Isaiah | OT | 66 | ⬜ |
+| 23 | Isaiah | OT | 66 | 🟨 1-12 of 66, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-12 |
 | 24 | Jeremiah | OT | 52 | ⬜ |
 | 25 | Lamentations | OT | 5 | ⬜ |
 | 26 | Ezekiel | OT | 48 | ⬜ |
@@ -91,7 +91,7 @@
 | 60 | 1 Peter | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
 | 61 | 2 Peter | NT | 3 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 3 chapters |
 | 62 | 1 John | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
-| 63 | 2 John | NT | 1 | ⬜ |
-| 64 | 3 John | NT | 1 | ⬜ |
-| 65 | Jude | NT | 1 | ⬜ |
+| 63 | 2 John | NT | 1 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read the chapter |
+| 64 | 3 John | NT | 1 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read the chapter |
+| 65 | Jude | NT | 1 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read the chapter |
 | 66 | Revelation | NT | 22 | ✅ |
