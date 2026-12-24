@@ -18,6 +18,11 @@
 //   data/crossrefs-ways/<book>.json (scripts/crossrefs/build-ways.py) adds the links other books hold into this one, and
 //   the kind of a link from the site's own AI-assisted study notes (OT quotations, echoes, parallels). ?kind=f shows one
 //   kind; a kinded pair OpenBible lacks is a link of its own with no votes.
+// Both ends named (David 2026-12-23: "when i use the cross reference diagram, i still dont see both verses being
+//   connected"): a chosen verse's bright lines carry a label where they land (nameEnds); the line under the pointer or
+//   tapped gets a dot and a name at both ends (markLine); a chapter chosen on the bottom book draws its verses, as the
+//   top does, and a verse tapped there (?bv=) lights its links back to the top. VERIFY: ?ch=53&v=5 names 1 Pet 2:24
+//   at the bottom; ?ch=53&v=5&with=1peter&bch=2 joins top verse 5 to bottom verse 24.
 import { loadCrossRefs, loadBook, loadEchoes, loadParallels, CROSSREFS_ROOT } from './core.js';
 import { wireRefLinks } from './wire.js';
 
@@ -58,12 +63,17 @@ export function mountExplorer(root) {
     v: +q.get('v') || 0,
     b: q.get('with') && byId[q.get('with')] !== undefined ? byId[q.get('with')] : -1,
     bch: +q.get('bch') || 0,
+    bv: +q.get('bv') || 0,      // a verse of the bottom book's chapter: its links bright
     kind: /^[qwftahp*]$/.test(q.get('kind') || '') ? q.get('kind') : '',   // '' every link, '*' any marked kind
     step: -1                    // -1: automatic
   };
   if (q.get('min') && STEPS.indexOf(+q.get('min')) >= 0) S.step = STEPS.indexOf(+q.get('min'));
   if (!S.ch) S.v = 0;
   if (S.b < 0) S.bch = 0;
+  if (S.b >= 0 && !S.bch && AX[S.b].ch.length === 1) S.bch = 1;
+  if (!S.bch) S.bv = 0;
+  // A bottom book of one chapter is drawn by its verses at once
+  function bookB(bi) { S.b = bi; S.bch = bi >= 0 && AX[bi].ch.length === 1 ? 1 : 0; S.bv = 0; }
 
   // ── Markup ──
   var bookOpts = AX.map(function (b, i) { return '<option value="' + i + '">' + esc(b.n) + '</option>'; }).join('');
@@ -83,7 +93,7 @@ export function mountExplorer(root) {
     '<p class="xr-status" aria-live="polite"></p>' +
     '<div class="xr-stage"><canvas class="xr-base" role="img"></canvas><canvas class="xr-over" aria-hidden="true"></canvas>' +
       '<div class="xr-card" hidden></div><div class="xr-tip" hidden></div></div>' +
-    '<p class="xr-help">Tap a chapter along the top to zoom in, then a verse to see its links. Tap a book along the bottom to see only the links to it. Tap a line to read both verses. Kind picks quotations, prophecies and their fulfilment, types and more, as the site\u2019s study notes mark them <span class="src-badge src-badge--ai">AI-assisted</span>.</p>' +
+    '<p class="xr-help">Tap a chapter along the top to zoom in, then a verse to see its links, each named where it lands. Tap a book along the bottom to draw it alone, then a chapter of it to draw its verses, so verse joins verse. Tap a line to mark both ends and read both verses. Kind picks quotations, prophecies and their fulfilment, types and more, as the site\u2019s study notes mark them <span class="src-badge src-badge--ai">AI-assisted</span>.</p>' +
     '<div class="xr-list"></div>';
   var $ = function (s) { return root.querySelector(s); };
   var selA = $('.xr-a'), selCh = $('.xr-ch'), selV = $('.xr-v'), selB = $('.xr-b'), selBch = $('.xr-bch'), swap = $('.xr-swap'),
@@ -198,6 +208,7 @@ export function mountExplorer(root) {
     colors.band = cs.getPropertyValue('--xr-band').trim() || '#ddd';
     colors.band2 = cs.getPropertyValue('--xr-band2').trim() || '#ccc';
     colors.hi = cs.getPropertyValue('--xr-hi').trim() || '#b7791f';
+    colors.surface = getComputedStyle(stage).backgroundColor || '#fff';
     colors.font = getComputedStyle(document.body).fontFamily || 'sans-serif';
   }
 
@@ -218,7 +229,9 @@ export function mountExplorer(root) {
     var step = S.step < 0 ? auto : S.step, min = STEPS[step];
     range.value = String(step);
     drawn = view.filter(function (l) { return l.votes >= min; }).sort(function (a, b) { return a.votes - b.votes; });
-    hi = S.v ? view.filter(function (l) { return l.av === S.v; }).sort(function (a, b) { return a.votes - b.votes; }) : [];
+    hi = S.v || S.bv ? view.filter(function (l) {
+      return (!S.v || l.av === S.v) && (!S.bv || (l.bv <= S.bv && S.bv <= (l.bv2 || l.bv)));
+    }).sort(function (a, b) { return a.votes - b.votes; }) : [];
     maxVotes = 1;
     drawn.forEach(function (l) { if (l.votes > maxVotes) maxVotes = l.votes; });
     hi.forEach(function (l) { if (l.votes > maxVotes) maxVotes = l.votes; });
@@ -233,7 +246,14 @@ export function mountExplorer(root) {
   function xBot(l) {
     var b = AX[l.bi];
     if (S.b < 0) return PAD + (b.at + b.cs[l.bc - 1] + l.bv - 0.5) / TOTAL * (W - 2 * PAD);
+    if (S.bch) return PAD + (l.bv - 0.5) / b.ch[S.bch - 1] * (W - 2 * PAD);
     return PAD + (b.cs[l.bc - 1] + l.bv - 0.5) / b.v * (W - 2 * PAD);
+  }
+  // Where a line lands, in words short enough to sit on the drawing
+  function endTop(l) { return S.ch ? (AX[A].ch.length === 1 ? 'v' + l.av : l.ac + ':' + l.av) : AX[A].s + ' ' + l.ac + ':' + l.av; }
+  function endBot(l) {
+    var v = l.bv + (l.bv2 && l.bv2 !== l.bv ? '-' + l.bv2 : '');
+    return S.b < 0 ? AX[l.bi].s + ' ' + l.bc + ':' + v : AX[l.bi].ch.length === 1 ? 'v' + v : l.bc + ':' + v;
   }
   function units(top) {      // [{x0, x1, label, n}] along the top or bottom band
     var span = W - 2 * PAD, out = [];
@@ -243,6 +263,9 @@ export function mountExplorer(root) {
       else b.ch.forEach(function (c, i) { out.push({ x0: PAD + b.cs[i] / b.v * span, x1: PAD + b.cs[i + 1] / b.v * span, label: String(i + 1), n: i + 1 }); });
     } else if (S.b < 0) {
       AX.forEach(function (b, i) { out.push({ x0: PAD + b.at / TOTAL * span, x1: PAD + (b.at + b.v) / TOTAL * span, label: b.s, n: i, k: b.k }); });
+    } else if (S.bch) {
+      var m = AX[S.b].ch[S.bch - 1];
+      for (var w = 1; w <= m; w++) out.push({ x0: PAD + (w - 1) / m * span, x1: PAD + w / m * span, label: String(w), n: w });
     } else {
       var bb = AX[S.b];
       bb.ch.forEach(function (c, i) { out.push({ x0: PAD + bb.cs[i] / bb.v * span, x1: PAD + bb.cs[i + 1] / bb.v * span, label: String(i + 1), n: i + 1 }); });
@@ -298,6 +321,7 @@ export function mountExplorer(root) {
     }
     ctx.globalAlpha = 1;
     drawBand(ctx, true); drawBand(ctx, false);
+    nameEnds(ctx);
     cBase.setAttribute('aria-label', status.textContent + ' The lists below give the links in words.');
     clearOver();
   }
@@ -307,7 +331,7 @@ export function mountExplorer(root) {
     var avg = (W - 2 * PAD) / us.length, every = avg < 7 ? 10 : avg < 16 ? 5 : avg < 22 ? 2 : 1;   // numbered units: label every n-th
     us.forEach(function (u, i) {
       ctx.fillStyle = u.k ? colors[u.k] : (i % 2 ? colors.band2 : colors.band);
-      if ((top && S.ch && u.n === S.v) || (!top && S.b >= 0 && u.n === S.bch)) ctx.fillStyle = colors.hi;
+      if ((top && S.ch && u.n === S.v) || (!top && S.bch && u.n === S.bv)) ctx.fillStyle = colors.hi;
       ctx.fillRect(u.x0, y0, Math.max(0.6, u.x1 - u.x0 - (u.x1 - u.x0 > 3 ? 0.5 : 0)), y1 - y0);
       var w = u.x1 - u.x0;
       ctx.fillStyle = colors.muted;
@@ -320,7 +344,51 @@ export function mountExplorer(root) {
       ctx.fillText('Old Testament', (PAD + nt) / 2, y1 + 17); ctx.fillText('New Testament', (nt + W - PAD) / 2, y1 + 17);
     }
   }
-  function clearOver() { var c = cOver.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); }
+  // ── Both ends named (David 2026-12-23: "I still don't see both verses being connected") ──
+  // A label in a small box, centred on x and kept inside the drawing; down: it hangs below y, else it sits above y.
+  function pill(ctx, x, y, text, down) {
+    ctx.font = '600 11px ' + colors.font;
+    var w = ctx.measureText(text).width + 8, h = 14, x0 = Math.max(2, Math.min(W - w - 2, x - w / 2)), y0 = down ? y : y - h;
+    ctx.globalAlpha = 0.94; ctx.fillStyle = colors.surface; ctx.fillRect(x0, y0, w, h);
+    ctx.globalAlpha = 1; ctx.strokeStyle = colors.hi; ctx.lineWidth = 1; ctx.strokeRect(x0 + 0.5, y0 + 0.5, w - 1, h - 1);
+    ctx.fillStyle = colors.text; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(text, x0 + w / 2, y0 + h / 2 + 0.5);
+    return [x0, x0 + w];
+  }
+  function dot(ctx, x, y) { ctx.fillStyle = colors.hi; ctx.beginPath(); ctx.arc(x, y, 3.2, 0, 2 * Math.PI); ctx.fill(); }
+  // With a verse chosen, each of its bright lines is named where it lands: strongest first, in up to four rows,
+  // a name left out where there is no room (the list below names every one).
+  function nameEnds(ctx) {
+    if (!hi.length || (S.v && S.bv)) return;
+    var bottom = !!S.v, rows = [[], [], [], []];
+    for (var i = hi.length - 1; i >= 0; i--) {
+      var l = hi[i], x = bottom ? HX2[i] : HX1[i], text = bottom ? endBot(l) : endTop(l);
+      ctx.font = '600 11px ' + colors.font;
+      var w = ctx.measureText(text).width + 8, a = Math.max(2, Math.min(W - w - 2, x - w / 2)), b = a + w;
+      for (var r = 0; r < rows.length; r++) {
+        if (rows[r].every(function (s) { return b + 2 < s[0] || a - 2 > s[1]; })) break;
+      }
+      if (r === rows.length) continue;
+      rows[r].push([a, b]);
+      var y = bottom ? YB - 4 - r * 16 : YT + 4 + r * 16;
+      if (r) { ctx.strokeStyle = colors.hi; ctx.globalAlpha = 0.6; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, bottom ? YB : YT); ctx.stroke(); ctx.globalAlpha = 1; }
+      pill(ctx, x, y, text, !bottom);
+      dot(ctx, x, bottom ? YB : YT);
+    }
+  }
+  // A line under the pointer, or the tapped one while its card is open: drawn bold, a dot and a name at both ends.
+  var picked = null;
+  function markLine(c, l) {
+    var x1 = xTop(l), x2 = xBot(l);
+    c.strokeStyle = colors.hi; c.lineWidth = 3; c.globalAlpha = 1; c.beginPath(); curve(c, x1, x2); c.stroke();
+    dot(c, x1, YT); dot(c, x2, YB);
+    pill(c, x1, YT + 4, endTop(l), true);
+    pill(c, x2, YB - 4, endBot(l), false);
+  }
+  function clearOver() {
+    var c = cOver.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+    if (picked && !card.hidden) markLine(c, picked);
+  }
 
   // ── Finding what is under the pointer ──
   function lineAt(px, py) {
@@ -357,11 +425,11 @@ export function mountExplorer(root) {
     if (u) { pickUnit(u); return; }
     var hit = lineAt(p[0], p[1]);
     if (hit) showCard(hit.l, p[0], p[1]);
-    else card.hidden = true;
+    else { card.hidden = true; clearOver(); }
   });
   function hover(px, py) {
     var c = cOver.getContext('2d');
-    c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+    clearOver();
     var u = unitAt(px, py);
     if (u) {
       cOver.style.cursor = 'pointer';
@@ -374,15 +442,16 @@ export function mountExplorer(root) {
     var hit = lineAt(px, py);
     if (!hit) { cOver.style.cursor = ''; tip.hidden = true; return; }
     cOver.style.cursor = 'pointer';
-    c.strokeStyle = colors.hi; c.lineWidth = 3; c.beginPath(); curve(c, hit.x1, hit.x2); c.stroke();
     var l = hit.l;
+    markLine(c, l);
     tipAt(px, py, refOf(A, l.ac, l.av) + ' and ' + refOf(l.bi, l.bc, l.bv, l.bv2) + (l.k ? ' · ' + kindWords(l).join(', ') : '') +
       (l.votes ? ' · ' + num(l.votes) + ' votes' : '') + '. Tap to read both.');
   }
   function unitLabel(u) {
     if (u.top) return S.ch ? refOf(A, S.ch, u.u.n) + ': tap to see its links' : AX[A].n + ' ' + u.u.n + ': tap to zoom in';
     if (S.b < 0) return AX[u.u.n].n + ': tap to see only the links to it';
-    return AX[S.b].n + ' ' + u.u.n + ': tap to see only the links to it';
+    if (S.bch) return refOf(S.b, S.bch, u.u.n) + ': tap to see its links';
+    return AX[S.b].n + ' ' + u.u.n + ': tap to see its verses';
   }
   function tipAt(px, py, text) {
     tip.textContent = text; tip.hidden = false;
@@ -393,8 +462,9 @@ export function mountExplorer(root) {
   function pickUnit(u) {
     card.hidden = true;
     if (u.top) { if (!S.ch) { S.ch = u.u.n; S.v = 0; } else S.v = S.v === u.u.n ? 0 : u.u.n; }
-    else if (S.b < 0) { S.b = u.u.n; S.bch = 0; }
-    else S.bch = S.bch === u.u.n ? 0 : u.u.n;
+    else if (S.b < 0) bookB(u.u.n);
+    else if (!S.bch) { S.bch = u.u.n; S.bv = 0; }
+    else S.bv = S.bv === u.u.n ? 0 : u.u.n;
     S.step = -1;
     update();
   }
@@ -413,10 +483,11 @@ export function mountExplorer(root) {
         '<p class="xr-card-foot">' + esc(votesWords(l)) + ' · <a href="/read/?ref=' + encodeURIComponent(ra + '; ' + rb) + '">Read both in the reader</a>' +
         (l.bi !== A ? ' · <a href="/biblepedia/crossrefs/' + AX[l.bi].id + '/?ch=' + l.bc + '&amp;v=' + l.bv + '">Its links</a>' : '') + '</p>';
       wireRefLinks(card);
-      card.querySelector('.xr-card-x').addEventListener('click', function () { card.hidden = true; });
+      card.querySelector('.xr-card-x').addEventListener('click', function () { card.hidden = true; clearOver(); });
     };
     fill();
     card.hidden = false;
+    picked = l; clearOver();
     var w = card.offsetWidth;
     card.style.left = Math.max(4, Math.min(W - w - 4, px - w / 2)) + 'px';
     card.style.top = Math.max(4, Math.min(H - card.offsetHeight - 4, py > H / 2 ? py - card.offsetHeight - 14 : py + 14)) + 'px';
@@ -432,19 +503,25 @@ export function mountExplorer(root) {
       head = '<h3>' + esc(refOf(A, S.ch, S.v)) + '</h3><p class="xr-verse">' + (vt ? esc(vt) : '<span class="xr-t" data-t="' + A + '|' + S.ch + '|' + S.v + '|' + S.v + '"></span>') + '</p>' +
         '<h3>Its ' + num(hi.length) + ' link' + (hi.length === 1 ? '' : 's') + (S.b >= 0 ? ' with ' + esc(AX[S.b].n) : '') + ', strongest first</h3>';
       rows = hi.slice().reverse();
+    } else if (S.bv) {
+      var bt = textOf(S.b, S.bch, S.bv);
+      head = '<h3>' + esc(refOf(S.b, S.bch, S.bv)) + '</h3><p class="xr-verse">' + (bt ? esc(bt) : '<span class="xr-t" data-t="' + S.b + '|' + S.bch + '|' + S.bv + '|' + S.bv + '"></span>') + '</p>' +
+        '<h3>Its ' + num(hi.length) + ' link' + (hi.length === 1 ? '' : 's') + ' with ' + esc(S.ch && AX[A].ch.length > 1 ? AX[A].n + ' ' + S.ch : AX[A].n) + ', strongest first</h3>';
+      rows = hi.slice().reverse();
     } else {
       rows = drawn.slice(-LIST_MAX).reverse();
       head = '<h3>The strongest links in this view</h3>';
     }
     if (!rows.length) { listEl.innerHTML = head + '<p class="xr-none">No links here at this strength. Move the strength slider to the left.</p>'; return; }
-    var more = S.v && rows.length > 60;
+    var one = S.v && S.bv ? '' : S.v ? 'b' : S.bv ? 'a' : '';   // a chosen verse is written once, above its list
+    var more = (S.v || S.bv) && rows.length > 60;
     if (more) rows = rows.slice(0, 60);
-    listEl.innerHTML = head + '<ol class="xr-rows' + (S.v ? ' is-one' : '') + '">' + rows.map(function (l) {
+    listEl.innerHTML = head + '<ol class="xr-rows' + (one ? ' is-one' : '') + '">' + rows.map(function (l) {
       var ra = refOf(A, l.ac, l.av), rb = refOf(l.bi, l.bc, l.bv, l.bv2);
       var side = function (bi, ch, v, v2, r) {
         return '<div class="xr-side"><a class="ref" data-ref="' + esc(r) + '">' + esc(r) + '</a> <span class="xr-t" data-t="' + bi + '|' + ch + '|' + v + '|' + v2 + '"></span></div>';
       };
-      return '<li>' + (S.v ? '' : side(A, l.ac, l.av, l.av, ra)) + side(l.bi, l.bc, l.bv, l.bv2, rb) +
+      return '<li>' + (one === 'b' ? '' : side(A, l.ac, l.av, l.av, ra)) + (one === 'a' ? '' : side(l.bi, l.bc, l.bv, l.bv2, rb)) +
         '<span class="xr-votes">' + (l.k ? chips(l) + ' ' : '') + (l.votes ? num(l.votes) + ' votes' : (l.k ? '' : 'no votes')) + '</span></li>';
     }).join('') + '</ol>' + (more ? '<p class="xr-none">The 60 strongest are listed; the drawing shows them all.</p>' : '');
     wireRefLinks(listEl);
@@ -509,22 +586,32 @@ export function mountExplorer(root) {
     else c.push(S.ch ? '<button type="button" data-go="book">' + esc(AX[A].n) + '</button>' : '<b>' + esc(AX[A].n) + '</b>');
     if (S.ch && !one) c.push(S.v ? '<button type="button" data-go="ch">' + esc(AX[A].n + ' ' + S.ch) + '</button>' : '<b>' + esc(AX[A].n + ' ' + S.ch) + '</b>');
     if (S.v) c.push('<b>' + esc(refOf(A, S.ch, S.v)) + '</b>');
-    if (S.b >= 0) c.push('<span>with</span> ' + (S.bch ? '<button type="button" data-go="bbook">' + esc(AX[S.b].n) + '</button> <b>' + esc(AX[S.b].n + ' ' + S.bch) + '</b>' : '<b>' + esc(AX[S.b].n) + '</b>') +
-      ' <button type="button" data-go="bible" class="xr-x" aria-label="Back to the whole Bible">×</button>');
+    if (S.b >= 0) {
+      var oneB = AX[S.b].ch.length === 1, bc = [];
+      if (oneB) bc.push(S.bv ? '<button type="button" data-go="bch">' + esc(AX[S.b].n) + '</button>' : '<b>' + esc(AX[S.b].n) + '</b>');
+      else {
+        bc.push(S.bch ? '<button type="button" data-go="bbook">' + esc(AX[S.b].n) + '</button>' : '<b>' + esc(AX[S.b].n) + '</b>');
+        if (S.bch) bc.push(S.bv ? '<button type="button" data-go="bch">' + esc(AX[S.b].n + ' ' + S.bch) + '</button>' : '<b>' + esc(AX[S.b].n + ' ' + S.bch) + '</b>');
+      }
+      if (S.bv) bc.push('<b>' + esc(refOf(S.b, S.bch, S.bv)) + '</b>');
+      c.push('<span>with</span> ' + bc.join(' ') + ' <button type="button" data-go="bible" class="xr-x" aria-label="Back to the whole Bible">×</button>');
+    }
     crumbs.innerHTML = c.join(' <span class="xr-sep">›</span> ');
     var where = S.ch && !one ? AX[A].n + ' ' + S.ch : AX[A].n;
-    var to = S.b < 0 ? 'the whole Bible' : (S.bch ? AX[S.b].n + ' ' + S.bch : AX[S.b].n);
+    var to = S.b < 0 ? 'the whole Bible' : (S.bch && AX[S.b].ch.length > 1 ? AX[S.b].n + ' ' + S.bch : AX[S.b].n);
+    var lit = S.v && S.bv ? refOf(A, S.ch, S.v) + ' and ' + refOf(S.b, S.bch, S.bv) + ' share' : S.v ? refOf(A, S.ch, S.v) + '\u2019s' : S.bv ? refOf(S.b, S.bch, S.bv) + '\u2019s' : '';
     selKind.value = S.kind;
     var kw = S.kind === '*' ? ' links marked with a kind' : S.kind ? ' links marked \u201c' + LKN[S.kind].toLowerCase() + '\u201d' : ' links';
     status.textContent = 'Showing ' + num(drawn.length) + ' of the ' + num(view.length) + kw + ' between ' + where + ' and ' + to +
       (min > 0 ? ', those with at least ' + num(min) + ' readers\u2019 vote' + (min === 1 ? '' : 's') : '') + '.' +
-      (S.v ? ' ' + refOf(A, S.ch, S.v) + '\u2019s ' + num(hi.length) + ' are bright.' : '');
+      (lit ? ' ' + (S.v && S.bv ? lit + ' ' + num(hi.length) + ' link' + (hi.length === 1 ? '' : 's') + ', bright.' : lit + ' ' + num(hi.length) + (hi.length === 1 ? ' is bright, named where it lands.' : ' are bright, each named where it lands.')) : '');
     var p = new URLSearchParams();
     if (S.ch && AX[A].ch.length > 1) p.set('ch', S.ch);
     if (S.ch && AX[A].ch.length === 1 && S.v) p.set('ch', 1);
     if (S.v) p.set('v', S.v);
     if (S.b >= 0) p.set('with', AX[S.b].id);
-    if (S.bch) p.set('bch', S.bch);
+    if (S.bch && AX[S.b].ch.length > 1) p.set('bch', S.bch);
+    if (S.bv) { p.set('bch', S.bch); p.set('bv', S.bv); }
     if (S.step >= 0) p.set('min', STEPS[S.step]);
     if (S.kind) p.set('kind', S.kind);
     var qs = p.toString();
@@ -536,8 +623,9 @@ export function mountExplorer(root) {
     var g = b.getAttribute('data-go');
     if (g === 'book') { S.ch = AX[A].ch.length === 1 ? 1 : 0; S.v = 0; }
     if (g === 'ch') S.v = 0;
-    if (g === 'bbook') S.bch = 0;
-    if (g === 'bible') { S.b = -1; S.bch = 0; }
+    if (g === 'bbook') { S.bch = 0; S.bv = 0; }
+    if (g === 'bch') S.bv = 0;
+    if (g === 'bible') bookB(-1);
     S.step = -1; card.hidden = true; update();
   });
   selA.addEventListener('change', function () {
@@ -548,13 +636,16 @@ export function mountExplorer(root) {
   });
   selCh.addEventListener('change', function () { S.ch = +selCh.value; S.v = 0; S.step = -1; card.hidden = true; update(); });
   selV.addEventListener('change', function () { S.v = +selV.value; card.hidden = true; update(); });
-  selB.addEventListener('change', function () { S.b = +selB.value; S.bch = 0; S.step = -1; card.hidden = true; update(); });
-  selBch.addEventListener('change', function () { S.bch = +selBch.value; S.step = -1; card.hidden = true; update(); });
+  selB.addEventListener('change', function () { bookB(+selB.value); S.step = -1; card.hidden = true; update(); });
+  selBch.addEventListener('change', function () { S.bch = +selBch.value; S.bv = 0; S.step = -1; card.hidden = true; update(); });
   selKind.addEventListener('change', function () { S.kind = selKind.value; S.step = -1; card.hidden = true; update(); });
   swap.addEventListener('click', function () {
     var p = new URLSearchParams();
     p.set('with', AX[A].id);
     if (S.bch) p.set('ch', S.bch);
+    if (S.bv) p.set('v', S.bv);
+    if (S.ch && AX[A].ch.length > 1) p.set('bch', S.ch);
+    if (S.v) { p.set('bch', S.ch); p.set('bv', S.v); }
     if (S.kind) p.set('kind', S.kind);
     location.href = '/biblepedia/crossrefs/' + AX[S.b].id + '/?' + p;
   });

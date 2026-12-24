@@ -1480,6 +1480,15 @@ CHECKS.push({ name: 'Diagrams: an old ?cat=diagrams&d= link opens its drawing', 
 CHECKS.push({ name: 'A book page lists its other drawings', url: '/biblepedia/books/ruth/', ready: `document.readyState === 'complete'`,
   test: `(() => { const a = [...document.querySelectorAll('#drawings .bk-ig-drawings a')];
     return a.length >= 2 && a.every(x => /cat=diagrams&db=Ruth&d=/.test(x.getAttribute('href'))) && !a.some(x => /d=(zoom|poster)-/.test(x.getAttribute('href'))) ? [] : ['Ruth lists ' + a.length + ' drawings: ' + a.slice(0, 2).map(x => x.getAttribute('href')).join(' ')]; })()` });
+CHECKS.push({ name: 'Cross-references verse to verse: a verse of the second book lights its links back', url: '/biblepedia/crossrefs/isaiah/?ch=53&with=1peter&bch=2&bv=24',
+  ready: `document.querySelectorAll('.xr-rows li').length > 0`,
+  test: `(() => { const bad = [], st = document.querySelector('.xr-status').textContent;
+    if (!st.includes('1 Peter 2:24')) bad.push('the status does not name 1 Peter 2:24: ' + st);
+    if (!(document.querySelector('.xr-list h3')?.textContent || '').includes('1 Peter 2:24')) bad.push('the list does not open with 1 Peter 2:24');
+    const refs = [...document.querySelectorAll('.xr-rows .ref')].map(a => a.textContent);
+    if (!refs.includes('Isaiah 53:5')) bad.push('Isaiah 53:5 is not among its links: ' + refs.join(', '));
+    if (!/[?&]bv=24/.test(location.search)) bad.push('the verse is not in the address');
+    return bad; })()` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
