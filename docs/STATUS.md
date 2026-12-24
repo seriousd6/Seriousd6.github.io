@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Hosea 1–5 live (batch 221, 40 passages). N - theology's review is in; readings of Israel's future conversion are kept, attributed, and remarks on the Jews' present state are cut as digression.)
 > 2026-12-24 (Step 8 second synthesis refresh: Micah live (batch 220, 49 passages); Micah complete. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Ecclesiastes 1–8 live (batch 217, 40 passages); Ecclesiastes complete. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Jonah live (batch 219, 24 passages); Jonah complete. N - theology's changes are in.)

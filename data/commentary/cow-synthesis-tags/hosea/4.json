@@ -3,64 +3,47 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "1",
-  "pericope_label": "Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the warning shows God is unwilling to contend; Gill says the plain discourse follows parables that had no effect."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole set out no truth, no mercy and no knowledge of God as national omissions."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the verse as a judicial suit against the ten tribes in plain terms."
    }
   ],
   "debates": [
-   "Why a new discourse begins at this point",
-   "What kind of controversy is meant",
-   "Which of the three missing things is the root"
+   "What truth, mercy and knowledge of God each means"
   ],
   "outliers": [
-   "Calvin voices the objection that a God who threatens after promising must be changeable, and answers it from the way men are taught",
-   "Ellicott would replace mercy with love, on the ground that one Hebrew word covers both the covenant love of God and its answer in man"
+   "Ellicott renders mercy as love, the covenant love shown to God and to man"
   ],
   "themes": [
-   "A promise yesterday and a summons today",
-   "A court where the plaintiff is also the judge",
-   "Charges that lie only against a covenant people",
-   "Honesty gone before knowledge of God is missed"
+   "the LORD's controversy",
+   "no truth, no mercy, no knowledge of God",
+   "a warning that shows his unwillingness",
+   "the ten tribes addressed"
   ],
+  "range": "1",
+  "pericope_label": "Hear the word of the Lord, ye children of Israel: for the Lord hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of God in the land",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -78,67 +61,64 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "2": {
   "voices": [
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley"
   ],
-  "range": "2-3",
-  "pericope_label": "By swearing, and lying, and killing, and stealing, and committing adultery, they break out, and blood toucheth blood. Therefore shall the land mourn, and every one that dwelleth therein shall languish, with the beasts of the field, and with the fowls of heaven; yea, the fishes of the sea also shall be taken away",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole and Henry spell out the sins and the kings who killed each other; Poole reads the mourning land as war."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the sins as the Decalogue broken and bloodshed following bloodshed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the guilty were men of honour and that God's anger reaches the beasts; Gill sets out several renderings of blood touching blood."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says each sin breaks out as a flood; Wesley says God cuts off what was made for man's benefit."
    }
   ],
   "debates": [
-   "What the first word in the list means",
-   "Who the thieves and murderers are",
-   "Why the animals share the judgment"
+   "What blood touching blood means",
+   "Whether the mourning land is drought or war"
   ],
   "outliers": [
-   "Calvin insists the thieves and murderers named are the honoured and wealthy, the only illustrious men in the nation",
-   "Clarke accounts for the loss of the fish by shoals turned away from the coast, a thing he says has often happened"
+   "Gill records the rendering that they beget sons of their neighbours' wives"
   ],
   "themes": [
-   "A charge read straight off the commandments",
-   "Blood reaching blood without a break",
-   "A land mourning for what its people did",
-   "Shoals that do not come to the coast that year"
+   "swearing, lying, killing, stealing and adultery",
+   "they break out",
+   "blood touches blood",
+   "the land mourns"
   ],
+  "range": "2-3",
+  "pericope_label": "By swearing, and lying, and killing, and stealing, and committing adultery, they break out, and blood toucheth blood. Therefore shall the land mourn, and every one that dwelleth therein shall languish, with the beasts of the field, and with the fowls of heaven; yea, the fishes of the sea also shall be taken away",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -156,70 +136,63 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "4": {
   "voices": [
    "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
-  "range": "4-5",
-  "pericope_label": "Yet let no man strive, nor reprove another: for thy people are as they that strive with the priest. Therefore shalt thou fall in the day, and the prophet also shall fall with thee in the night, and I will destroy thy mother",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin says the people bore no reproof and attacked their teachers; Gill gives three ways to read \"let no man strive\"."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the people as rebels against the priest under Deuteronomy 17."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says all are guilty and none can reprove; Wesley says the people were too hardened to be warned."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says no one is left who may reprove and warning is no use."
    }
   ],
   "debates": [
-   "Who is forbidding the reproof",
-   "What striving with the priest means",
-   "What the day and the night mark"
+   "Whose words \"let no man strive nor reprove\" are",
+   "Whether the last clause is \"as those who strive with the priest\" or another rendering"
   ],
   "outliers": [
-   "Ellicott repoints the clause so that the priest is the person addressed and the people are called the adversaries of God",
-   "Clarke reports an old manuscript that omits the word priest altogether, leaving only that the people are rebels"
+   "Calvin rejects the conjecture that the priest was a single base individual"
   ],
   "themes": [
-   "A nation that will not be told anything",
-   "A beam in the eye of every would-be reprover",
-   "Pupils who claim to know more than their teachers",
-   "A fall timed for the day of plenty"
+   "let no man strive or reprove",
+   "strivers with the priest",
+   "fall in the day and the prophet in the night",
+   "thy mother destroyed"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "4-5",
+  "pericope_label": "Yet let no man strive, nor reprove another: for thy people are as they that strive with the priest. Therefore shalt thou fall in the day, and the prophet also shall fall with thee in the night, and I will destroy thy mother",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -237,77 +210,137 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "6": {
   "voices": [
+   "John Gill",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
-  "range": "6",
-  "pericope_label": "My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads \"my people\" of the nominal people, not those saved by grace; Calvin says the people wished no pure instruction."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry says ignorance is the mother of destruction; Poole counts the ruin the prophet had seen."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the knowledge as that of God and his law, which priest and people rejected."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley say the people walk blindly in ignorance of God and his law."
    }
   ],
   "debates": [
-   "Which people are destroyed",
-   "Whether the priests or the people are the more to blame",
-   "Who is addressed in the singular",
-   "What the reciprocal threat covers, and whose children are forgotten"
+   "Whether \"thou\" is the priests or the whole people",
+   "Whether \"my people\" are those saved by grace"
   ],
   "outliers": [
-   "Ellicott offers a reading in which the people themselves lose a priesthood every member of the nation should have held",
-   "Gill excludes the elect from the threat before letting it fall on the nation"
+   "Gill says \"my people\" cannot be those who are the Lord's by special grace"
   ],
   "themes": [
-   "A nation perishing of what it refused to learn",
-   "Teachers who taught as if they had not taught",
-   "Darkness drawn round a man for an excuse",
-   "The honour of an office without the office",
-   "A royal priesthood forfeited by the rejection of knowledge"
+   "destroyed for lack of knowledge",
+   "thou hast rejected knowledge",
+   "no priest to me",
+   "forgotten the law of thy God"
   ],
+  "range": "6",
+  "pericope_label": "My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says prosperity made Israel more ungrateful and that the priests wished the people to sin; Gill reads the increase of the priests' children or of riches."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown read the increase as numbers and wealth and the sin-offering as the priests' gain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says sin grew with wealth under Jeroboam II and the priests lived off the people's sins."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say glory is turned to shame and the sin-offering eaten."
+   }
+  ],
+  "debates": [
+   "Whether \"they\" in verse 7 are the priests alone or the whole people",
+   "What \"eat up the sin of my people\" means"
+  ],
+  "outliers": [
+   "Gill takes the increase of the priests' children first"
+  ],
+  "themes": [
+   "as they increased so they sinned",
+   "glory turned to shame",
+   "they eat up the sin of my people",
+   "the priests' greed"
+  ],
+  "range": "7-8",
+  "pericope_label": "As they were increased, so they sinned against me: therefore will I change their glory into shame. They eat up the sin of my people, and they set their heart on their iniquity",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -330,136 +363,56 @@
    }
   }
  },
- "7": {
-  "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "range": "7-8",
-  "pericope_label": "As they were increased, so they sinned against me: therefore will I change their glory into shame. They eat up the sin of my people, and they set their heart on their iniquity",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   "What it was that increased",
-   "Whose glory is turned into shame",
-   "Whether the sin eaten is the offering or the offence"
-  ],
-  "outliers": [
-   "Calvin rejects the sin-offering rendering outright, holding that it destroys the point, which is that the priests lived off the superstition of the people",
-   "Keil and Delitzsch have the priests wishing the sins of the people to multiply so that more sacrificial meat would come to them"
-  ],
-  "themes": [
-   "A nation that credited its idols for its harvests",
-   "A well-fed horse kicking at its master",
-   "Glory already traded for the likeness of an ox",
-   "Men who profit by the sins they should remove"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
-   }
-  }
- },
  "9": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
-  "range": "9-10",
-  "pericope_label": "And there shall be, like people, like priest: and I will punish them for their ways, and reward them their doings. For they shall eat, and not have enough: they shall commit whoredom, and shall not increase: because they have left off to take heed to the Lord",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says priest and people are punished alike because the people wished for mute teachers; Gill says the priests ought to have given good example."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says equal sin brings equal punishment, with both led into captivity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown say priests eating for gain perish with the nation and their blessing is withdrawn."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley say the eating and whoredom bring no satisfaction or increase."
    }
   ],
   "debates": [
-   "Whether the threat falls on the priest or on the people",
-   "Why eating fails to satisfy",
-   "What the barrenness threatened is"
+   "Whether verse 10 gives the reason for verse 9 or is a part of the curse"
   ],
   "outliers": [
-   "Calvin denies that the levelling of priest and people exhausts the threat, since God vindicates his law against other sinners too",
-   "Keil and Delitzsch divide the verse clause by clause between the priests and the whole nation"
+   "Calvin allows the priests lose their honour but not only that"
   ],
   "themes": [
-   "A congregation that wanted its teachers mute",
-   "Booty gathered from every quarter and worth nothing",
-   "Bread that does not feed the man who eats it",
-   "Licence that produces no children"
+   "like people, like priest",
+   "repayment for their ways",
+   "eat and not have enough",
+   "whoredom without increase"
   ],
+  "range": "9-10",
+  "pericope_label": "And there shall be, like people, like priest: and I will punish them for their ways, and reward them their doings. For they shall eat, and not have enough: they shall commit whoredom, and shall not increase: because they have left off to take heed to the Lord",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -477,78 +430,64 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
-  "range": "11-12",
-  "pericope_label": "Whoredom and wine and new wine take away the heart. My people ask counsel at their stocks, and their staff declareth unto them: for the spirit of whoredoms hath caused them to err, and they have gone a whoring from under their God",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says Israel's abundance and excess blinded them; Gill says uncleanness and drink take away the heart from the Lord."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry says error flows from corrupt affection; Poole says priests and people disabled themselves from discerning."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read stocks and staff as idols and divination by rods."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say the spirit of whoredoms deceived them and describe divination by rods."
    }
   ],
   "debates": [
-   "What it is that takes away the heart",
-   "Why the people are still called the people of God",
-   "What the staff that answers them was"
+   "Whether verse 11 is a general proverb or said of Israel",
+   "Whether the staff is divination by rods or the idol itself"
   ],
   "outliers": [
-   "Calvin denies that the opening sentence is the general proverb most take it for, and confines it to one prosperous nation",
-   "Ellicott allows that the staff may be the idol itself rather than a divining rod, on the strength of a goddess worshipped in that form"
+   "Ellicott suggests the staff may be the idol itself, the Asherah"
   ],
   "themes": [
-   "Plenty that leaves no particle of understanding",
-   "A chosen name kept only to sharpen the charge",
-   "Counsel asked of a trunk that was once a tree",
-   "A blind man questioning his own stick"
+   "whoredom and wine take away the heart",
+   "ask counsel at their stocks",
+   "the staff declares",
+   "the spirit of whoredoms"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "11-12",
+  "pericope_label": "Whoredom and wine and new wine take away the heart. My people ask counsel at their stocks, and their staff declareth unto them: for the spirit of whoredoms hath caused them to err, and they have gone a whoring from under their God",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -566,67 +505,63 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Calvin",
+   "John Gill",
+   "John Wesley"
   ],
-  "range": "13-14",
-  "pericope_label": "They sacrifice upon the tops of the mountains, and burn incense upon the hills, under oaks and poplars and elms, because the shadow thereof is good: therefore your daughters shall commit whoredom, and your spouses shall commit adultery. I will not punish your daughters when they commit whoredom, nor your spouses when they commit adultery",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read high places and shady groves with the sacred prostitutes, and the fathers and husbands as the more guilty."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say the people chose their own places in place of the one God appointed."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the people claimed to worship God and God punishes the ungodly by the sin of their households; Gill gives two senses of not punishing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke and Wesley say the groves favoured the whoredoms and the husbands set the example."
    }
   ],
   "debates": [
-   "What the fornication charged earlier actually was",
-   "Why the women are left unpunished",
-   "What the separation in the last clause means"
+   "Whether \"I will not punish\" is a judgment by leaving them to their sin or a question to be answered by punishing them too"
   ],
   "outliers": [
-   "Calvin takes the separation as separation from God rather than of husbands from wives, and says the literal reading misses the reason given",
-   "Keil and Delitzsch hear God turn away from the nation at mid-verse and begin speaking of it in the third person"
+   "Gill records the rendering \"shall I not punish your daughters?\""
   ],
   "themes": [
-   "Worship offered on the highest ground available",
-   "Sincere zeal that is still called adultery",
-   "Judgment withheld as the worst judgment of all",
-   "A shade chosen for what it hides"
+   "mountain tops and groves",
+   "daughters commit whoredom",
+   "I will not punish",
+   "sacrificing with harlots"
   ],
+  "range": "13-14",
+  "pericope_label": "They sacrifice upon the tops of the mountains, and burn incense upon the hills, under oaks and poplars and elms, because the shadow thereof is good: therefore your daughters shall commit whoredom, and your spouses shall commit adultery. I will not punish your daughters when they commit whoredom, nor your spouses when they commit adultery",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -644,67 +579,62 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "15": {
   "voices": [
    "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Charles Ellicott"
   ],
-  "range": "15",
-  "pericope_label": "Though thou, Israel, play the harlot, yet let not Judah offend; and come not ye unto Gilgal, neither go ye up to Beth-aven, nor swear, The Lord liveth",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill say Judah, kept from such pollutions so far, must not fall into the abominations of Israel."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the warning as against pilgrimage to Gilgal and Bethaven, the shrines of the northern kingdom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the verse as a transition, exhortation or wish, possibly preached in the beginning of Ahaz's reign."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say Judah must not commit like sins, and both name Bethel as turned to Bethaven."
    }
   ],
   "debates": [
-   "Which kingdom the warning is addressed to",
-   "Which of the places called Gilgal is meant",
-   "Why swearing by the name is forbidden here"
+   "Whether the verse is exhortation, admonition or wish"
   ],
   "outliers": [
-   "Ellicott reports a Greek manuscript that reads the name of the Egyptian city of sun-worship in place of the altered name of Bethel",
-   "Gill offers a second reading in which the whole verse is addressed to Israel, warning them not to draw Judah into their own sins"
+   "Ellicott suggests a hint at the apostasy of some kings of Judah"
   ],
   "themes": [
-   "A neighbour whose disease is catching",
-   "A house of God renamed a house of vanity",
-   "A camp of the conquest turned into a shrine",
-   "An oath that must not be mixed with the wrong worship"
+   "let not Judah offend",
+   "Gilgal and Bethaven",
+   "swear not by the life of the Lord",
+   "Judah warned"
   ],
+  "range": "15",
+  "pericope_label": "Though thou, Israel, play the harlot, yet let not Judah offend; and come not ye unto Gilgal, neither go ye up to Beth-aven, nor swear, The Lord liveth",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -722,70 +652,63 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "16": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Charles Ellicott"
   ],
-  "range": "16-17",
-  "pericope_label": "For Israel slideth back as a backsliding heifer: now the Lord will feed them as a lamb in a large place. Ephraim is joined to idols: let him alone",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the lamb in a large place as banishment and dispersion, irony or loneliness."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill say Israel is a wanton heifer, with the calves of Dan and Bethel recalled."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Israel, like a lusty heifer, breaks over all bounds and the Lord will soon feed them in a large place."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the large place as a wilderness and captivity to Assyria, and Ephraim as irreclaimable."
    }
   ],
   "debates": [
-   "What the figure of the heifer means",
-   "Whether the lamb in a large place is mercy or judgment",
-   "Who is told to leave Ephraim alone"
+   "Whether the lamb in a large place is tender commiseration or irony and exile"
   ],
   "outliers": [
-   "Ellicott reports a reading in which the lamb in a wide field is an expression of tender commiseration rather than a threat",
-   "Calvin takes the last words as God dismissing his own prophet from a commission that has failed"
+   "Ellicott records Ewald taking the lamb in a large place as tender commiseration",
+   "Ellicott records Rashi and Kimchi taking verse 17 as the Lord addressing the prophet"
   ],
   "themes": [
-   "A beast that slides back in the furrow",
-   "A wish granted as a punishment",
-   "A lamb bleating in a field too wide for it",
-   "A worker told to stop working"
+   "stubborn heifer",
+   "feed them as a lamb in a large place",
+   "Ephraim is joined to idols",
+   "let him alone"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "16-17",
+  "pericope_label": "For Israel slideth back as a backsliding heifer: now the Lord will feed them as a lamb in a large place. Ephraim is joined to idols: let him alone",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -803,65 +726,62 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "18": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
-  "range": "18-19",
-  "pericope_label": "Their drink is sour: they have committed whoredom continually: her rulers with shame do love, Give ye. The wind hath bound her up in her wings, and they shall be ashamed because of their sacrifices",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the sour drink as drunkenness and bodily excess or general corruption."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown say intoxication leads to licentiousness and the rulers sold justice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says their idol-feast drink is sour or hurtful and Judah must have nothing to do with it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke say the rulers were corrupt and the wind of wrath carried them away."
    }
   ],
   "debates": [
-   "What the sour drink means",
-   "What the rulers are said to have loved",
-   "Whether the wind binds the people or the people the wind"
+   "Whether the drink is literal drunkenness or a figure of general corruption",
+   "Whether the sentence is conditional on drinking being over"
   ],
   "outliers": [
-   "Keil and Delitzsch reject the conditional reading on the ground that intoxication leads to licentiousness and temperance does not",
-   "Calvin prefers the rendering in which the people bind the wind in their own wings, taking it for the vain confidence that makes men bold against God"
+   "Maurer reads it as whoredom when drinking is over, in honour of Astarte, as reported by Jamieson, Fausset and Brown"
   ],
   "themes": [
-   "Drink gone flat and turned to vinegar",
-   "Shields that loved a bribe",
-   "Wind gathered into the skirt of a garment",
-   "Confidence that turns out to be the shame"
+   "their drink is sour",
+   "rulers love shame",
+   "shields",
+   "the wind has bound her"
   ],
+  "range": "18-19",
+  "pericope_label": "Their drink is sour: they have committed whoredom continually: her rulers with shame do love, Give ye. The wind hath bound her up in her wings, and they shall be ashamed because of their sacrifices",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -879,8 +799,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  }
