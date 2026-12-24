@@ -56,9 +56,9 @@ Per book, in `data/commentary/exposition/<book>/`:
   filioque at 15:26); later places point back. A link written ‘v.N’ points only into the same chapter; a link
   elsewhere shows ‘C:N’ (check.py enforces it). Chalcedon is for the two natures; the two wills are the Third
   Council of Constantinople (681).
-- **External scholarship** (modern commentators not in the catena): optional, at most two per section, only for a
-  position the scholar is widely known to hold, stated generally and paraphrased, never quoted. Leave `external`
-  empty rather than guess.
+- **External scholarship** (modern commentators not in the catena): none from memory (N - theology, 2026-12-24).
+  An `external` entry needs the scholar's own text in hand; otherwise leave `external` empty. A book's reading list
+  keeps only lines checked against a publisher or library catalogue record.
 - **Doctrine:** the standard in docs/agents/step8-gospels-acts.md section 2 binds every sentence (Catholic, Orthodox
   and Protestant readings set out fairly where they differ; firm where Scripture and the historic faith are firm;
   never one tradition given as "the church's answer"; nothing set against the New Testament's own reading of an Old
