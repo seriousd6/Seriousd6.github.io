@@ -203,11 +203,15 @@ def band(v):
 
 EVAL = os.path.join(DATA, "crossrefs-curated", "eval")
 
+SHOW = 8  # verses of a range a reader sees; signals still use the first 3 (verses())
+
 def passage(ref):
-    p = parse(ref)
-    ks = verses(p)
+    """Reader text: up to SHOW verses of the range. Readers saw only 3 until Isaiah, so a long passage whose
+    point lies past verse 3 (Isaiah 34:1-17 is about Edom, named in 34:5) looked unrelated."""
+    b, ch, v, v2 = parse(ref)
+    ks = [(b, ch, i) for i in range(v, min(v2, v + SHOW - 1) + 1) if (b, ch, i) in TEXT]
     t = " ".join(f"[{k[2]}] {TEXT[k]}" for k in ks)
-    return t + (" …" if p[3] > p[2] + 2 else "")
+    return t + (" …" if v2 > v + SHOW - 1 else "")
 
 def shared_words(ra, rb, n=5, floor=2.2):
     """The rarest Hebrew or Greek words both passages use (one Testament only), each with how each side renders it:
