@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 235 batches live, 0 written and awaiting review, 3 assigned, 96 open; 4743 of 8011 keys live.**
+**136 of 234 batches live, 0 written and awaiting review, 3 assigned, 95 open; 4743 of 7990 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -159,9 +159,8 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
 | 179 | 1kings 1 (6); 1kings 2 (5); 1kings 3 (3); 1kings 4 (4); 1kings 5 (18) | 36 | assigned | B - Reader helper, 2026-12-23 |
-| 180 | 1kings 6 (6); 1kings 7 (15) | 21 | assigned | B - Reader helper, 2026-12-23 |
 | 181 | 1kings 8 (25); 1kings 9 (5); 1kings 10 (4) | 34 | assigned | B - Reader helper, 2026-12-23 |
-| 182 | 1kings 11 (17); 1kings 12 (5); 1kings 13 (3); 1kings 14 (9); 1kings 15 (4); 1kings 16 (6); 1kings 17 (3) | 47 | open |  |
+| 182 | 1kings 11 (17); 1kings 12 (5); 1kings 13 (3); 1kings 14 (9); 1kings 15 (4); 1kings 16 (6); 1kings 17 (3) | 47 | assigned | B - Reader helper, 2026-12-23 |
 | 183 | 1kings 18 (46) | 46 | open |  |
 | 184 | 1kings 19 (4); 1kings 20 (9); 1kings 21 (6); 1kings 22 (8) | 27 | open |  |
 | 185 | 2kings 1 (3); 2kings 2 (8); 2kings 3 (5); 2kings 4 (4); 2kings 5 (6); 2kings 6 (4); 2kings 7 (4) | 34 | open |  |

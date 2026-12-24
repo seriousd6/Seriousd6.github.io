@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-23 (Step 8 second synthesis refresh: 1 Kings 6–7 live (batch 180, 21 passages). N - theology's changes are in.)
 > 2026-12-23 (Step 8: 1 John 1:8 is now the seat for sin in believers and Christian perfection (N - theology).)
 > 2026-12-23 (Step 8 second synthesis refresh: 2 Samuel 23–24 live (batches 177 and 178, 44 passages); 2 Samuel complete. N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: 2 Samuel 19–22 live (batch 176, 26 passages). N - theology's changes are in.)
