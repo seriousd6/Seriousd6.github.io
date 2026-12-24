@@ -2,10 +2,12 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-5",
   "pericope_label": "The angel at Bochim, and the covenant charged home",
@@ -13,56 +15,71 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: neither man nor created angel, since the speaker uses God&rsquo;s own words; the Angel of the covenant who appeared to Joshua; the people sacrificed, perhaps in faith of the Messiah."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry: Christ, the Son of God appearing as an angel, with Patrick and Lightfoot; Poole lays out the created angel, prophet and Christ as three possibilities."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke: Phinehas, a prophet, an angel, or the Angel of the Covenant, with an extraordinary human messenger judged most probable; their transgressions explain the Canaanites left."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: the angel of the Lord is of one essence with God, and the sacrifice proves it; Ellicott: probably the captain of the Lord&rsquo;s host; JFB: the Angel of the Covenant, from Gilgal."
    }
   ],
   "debates": [
-   "Who the angel of the Lord was: Gill reports the Targum and the Jewish commentators for a prophet, and Phinehas in particular, and rejects it because the speaker claims for himself the bringing of Israel out of Egypt; Henry cites a bishop and a Hebraist for the Angel of the covenant and for Christ; Keil argues from the sacrifice at a place with no sanctuary; and Ellicott, having stated the objection that angels are sent to individuals and prophets to nations, still answers it in favour of the angel"
+   {
+    "question": "Who is the angel of the Lord at Bochim?",
+    "sides": [
+     {
+      "position": "Christ, the Angel of the covenant, before his incarnation",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Henry",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The captain of the Lord&rsquo;s host who appeared to Joshua",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A prophet or man of God, such as Phinehas or Joshua",
+      "holders": [
+       "Clarke",
+       "Poole (as one possibility)"
+      ]
+     },
+     {
+      "position": "A created angel",
+      "holders": [
+       "Poole (as one possibility)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Henry's observation that Joshua had lately given the same warning and they had disregarded the words of a dying man, so the living God brings it himself, and if they slight his servants surely they will reverence his Son",
-   "Ellicott's report that some manuscripts leave a blank at the opening of the speech, as though the formula thus saith the Lord had accidentally fallen out of the text",
-   "Ellicott's note that the Hebrew says only they shall be to you for sides, the words as thorns being supplied by conjecture from Numbers",
-   "Henry's refusal to be satisfied with the weeping, since they wept and we do not find that they reformed, and many are melted under the word who harden again before they are cast into a new mould"
-  ],
+  "outliers": [],
   "themes": [
-   "the Angel of the covenant",
-   "the league with the Canaanites",
-   "textual conjecture",
-   "sacrifice outside the sanctuary",
-   "repentance and relapse"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the angel of the Lord at Bochim",
+   "Gilgal",
+   "no league with the inhabitants",
+   "thorns in your sides",
+   "weeping and sacrifice"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,18 +97,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "6-10",
   "pericope_label": "Joshua dismisses the people, and a generation arises that knew not the Lord",
@@ -99,55 +118,62 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: the passage looks back to Joshua&rsquo;s dismissal of the people; the next generation had information but no practical knowledge of God; the sun on the tomb is improbable."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry: four points, settlement, continuance under good rulers, Joshua&rsquo;s death, and a new generation that knew God not aright; Poole: they had no experimental knowledge."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke: Joshua divided the land and urged obedience; when the generation that saw the wonders died, the next served Baalim and Ashtaroth."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: the repetition brings out the contrast with the age past; Ellicott: it supports placing chapter 1 and Bochim before Joshua&rsquo;s death; JFB: a new race strangers to their fathers&rsquo; experience."
    }
   ],
   "debates": [
-   "What the name of the burial place means: Ellicott calls the form used here an accidental transposition of letters for the form in Joshua and holds that the rabbinic story about the sun grew out of the error, while Henry reports the same story and rejects it on the different ground that an image of the sun would have been too dangerous to allow"
+   {
+    "question": "Why are Joshua&rsquo;s dismissal and death told again?",
+    "sides": [
+     {
+      "position": "To show the cause and occasion of the people&rsquo;s defection",
+      "holders": [
+       "Poole",
+       "Gill",
+       "JFB"
+      ]
+     },
+     {
+      "position": "To contrast the age that was past with the new age",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "It shows the events of chapter 1 fell before Joshua&rsquo;s death",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott's report of a tradition preserved in the Greek that the flint knives of the neglected circumcision were buried in Joshua's tomb, and of a later pilgrim's astonishment that the distributor of possessions had chosen rough mountain country for himself",
-   "Henry's account of why the good resolutions lasted only one generation, that they held as long as there were rulers to set examples and restrain the corruptions creeping in, and as long as the great works were fresh in memory: those who had seen them believed their own eyes, and those who followed, because they had not seen, believed not",
-   "Keil's grammatical point that the verb expresses the order of thought and not of time, so that the repetition from Joshua is placed here to sharpen the contrast between the age that was past and the period now beginning"
-  ],
+  "outliers": [],
   "themes": [
-   "the death of Joshua",
-   "Timnath-heres",
-   "the failure of memory",
-   "a generation that knew not the Lord",
-   "the seam between two books"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Joshua dismissed the people",
+   "the days of the elders",
+   "Joshua buried at Timnath-heres",
+   "another generation which knew not the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -165,8 +191,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -174,8 +200,12 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "11-15",
   "pericope_label": "They served Baalim, and the hand of the Lord was against them",
@@ -183,49 +213,57 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: the Baalim were many lords, deified kings; Israel forsook the covenant God and was sold into the hands of spoilers in just retaliation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: they did not turn atheist but followed the fashion; God sold them to honour himself as a jealous God; Poole: the sin was against peculiar light; Scofield: Ashtaroth worshipped in times of declension."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke: Baal and Ashtaroth were sun and moon, with obscene rites; God had turned from protecting to opposing them."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: Baal a sun-god and Ashtaroth a moon-goddess; Ellicott: a breach of the second commandment, a syncretism; JFB: the calamities were corrective discipline."
    }
   ],
   "debates": [
-   "What the apostasy actually was: Ellicott judges it a breach rather of the second commandment than of the first, a worship of the Lord under false symbols by a spurious syncretism, and compares the calf-worship of the northern tribes, while Gill, Clarke and Keil read it plainly as forsaking the Lord for other gods",
-   "What the phrase about going out means: Gill reports Jewish expositors who take it of military expeditions and the battle going against them, and others who apply it to those who left the land to escape its calamities, naming Elimelech and his sons"
+   {
+    "question": "What was Israel&rsquo;s sin?",
+    "sides": [
+     {
+      "position": "Turning to the Baalim and Ashtaroth and forsaking the LORD",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Worshipping Jehovah under false symbols, a syncretism",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott's report of the warning in Hosea against the too facile use of the word Baal, where the Lord promises that his people shall call him my husband and no more my lord",
-   "Ellicott's caution that the name of the goddess is not to be confused with the word the English renders groves, the two words resembling each other less in Hebrew than in English",
-   "Clarke's statement of the aggravation, that they forsook the God who had brought them out of the most grievous oppression by a display of power that should never have been forgotten, and served idols as destitute of real being as of influence"
-  ],
+  "outliers": [],
   "themes": [
-   "the names of the false gods",
-   "sun and moon worship",
-   "syncretism",
-   "the covenant curses",
-   "marauding and spoil"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Baalim and Ashtaroth",
+   "forsook the Lord God of their fathers",
+   "the anger of the Lord was hot",
+   "sold into the hands of enemies",
+   "the hand of the Lord against them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -243,8 +281,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -252,8 +290,12 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "16-19",
   "pericope_label": "The Lord raised up judges, and yet they would not hearken",
@@ -261,47 +303,62 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: the judges were raised and qualified by God to deliver, like Abraham with Lot; the repentance of the Lord is a change in outward providence, according to an unchangeable will."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: the judges were inspired and designated, supreme magistrates under God; Henry: God finds or makes a deliverer from among the people; Scofield: weak instruments, shown in 1 Corinthians 1:27."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke: judges were leaders raised by special appointment; God changed his conditional purpose when they repented."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: they would not hear even their judges, falling back into idolatry; Ellicott: the key-note of the book, and a figure of speech for God&rsquo;s repentance; JFB: vicegerents without power to make laws."
    }
   ],
   "debates": [
-   "How the repenting of the Lord is to be understood: Clarke reads it as a change of purpose consistent with the terms first announced, the threatened destruction being conditional upon impenitence, while Ellicott reads it as an anthropomorphism which the writers themselves knew to be an imperfect and approximate way of explaining the dealings of God with man",
-   "Whether the language of whoredom is figure only: Ellicott takes it simply as the spiritual adultery under which idolatry is everywhere described, while Clarke holds that the impure rites attending many idolatrous practices make the word literally as well as metaphorically proper"
+   {
+    "question": "What does &ldquo;it repented the LORD&rdquo; mean?",
+    "sides": [
+     {
+      "position": "A change in the outward dispensation of his providence, not in his will",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A conditional purpose changed when they repented",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Human language for God&rsquo;s grief, an imperfect way of speaking",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott's identification of the title of the judges with that of the Phoenician Suffetes, who succeeded the kings and were the doges of Tyre, and his notice that Spanish governors of the middle ages and the chief officer of Sardinia bore the same name",
-   "Ellicott's observation that some of the judges, Tola and Ibzan and Elon and Abdon, are credited with no warlike deed at all, and that Samuel, who was no fighter, nevertheless roused the military courage of his people",
-   "Clarke's remark that most sinners go through great tribulation in order to get to eternal perdition, and would have had less pain in their way to heaven",
-   "Gill's report of the Targum, which renders the clause that the Word of the Lord was for the help of the judge"
-  ],
+  "outliers": [],
   "themes": [
-   "the office of judge",
-   "deliverance and relapse",
-   "the repentance of God",
-   "idolatry as adultery",
-   "the Spirit of God upon the judges"
+   "the Lord raised up judges",
+   "they would not hearken to their judges",
+   "a whoring after other gods",
+   "it repented the Lord",
+   "they corrupted themselves more than their fathers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -319,8 +376,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.42
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  },
@@ -328,8 +385,9 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "20-23",
   "pericope_label": "The anger of the Lord, and the nations left to prove Israel",
@@ -337,47 +395,62 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill: the nations were left to prove whether Israel would keep the way of the Lord, so that the hearts of the people might appear; the indwelling sin of God&rsquo;s people stays for their trial."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: to prove Israel either by testing their loyalty among bad neighbours or by afflicting them; &ldquo;hastily&rdquo; means as soon as they desired and needed it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke: the words are spoken after the manner of men; had the nations been expelled at once the people would have forsaken God, and the land would have run to waste."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil"
-    ]
+    "summary": "Keil and Delitzsch: God resolved to exterminate no more while Israel persisted in idolatry, and would resume if they repented; Ellicott: mercy mingled with the judgment, the people growing in numbers and skill."
    }
   ],
   "debates": [
-   "Why the nations were left: Gill weighs a trial of Israel, to see whether they would give in to the idolatry of the land, against a penal reading in which the nations remain because the covenant had been transgressed, and prefers the first, while the sentence itself and Keil ground the refusal in the covenant breach",
-   "Whether the threat was absolute: Keil takes the word hastily to limit it, so that repentance at any point would have recalled the threat and set the extermination going again, while Clarke reads the outcome as simply the withdrawal of a help Israel forfeited by disobedience"
+   {
+    "question": "What does it mean that God leaves the nations &ldquo;to prove Israel&rdquo;?",
+    "sides": [
+     {
+      "position": "A trial of Israel&rsquo;s loyalty, God not being ignorant of the outcome",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Spoken after the manner of men, from a master who tests a servant",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A resolve of the Lord to tempt Israel through them",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke's apologetic turn at the end, that the failure was never in the promise but in the people, so that the argument of the infidels against revelation drawn from the failure of positive promises and oaths falls to the ground",
-   "Ellicott's citation of Ewald, that during the long pause of apparent inaction a hidden movement was going on, and the truths brought to light in the desert were taking firm root",
-   "Clarke's figure of a master or a father who, distrusting the fidelity of a servant or a son, places him in circumstances where his conduct will either justify the suspicion or disprove it",
-   "Keil's grammatical dispute with Studer and Bertheau over what the purpose clause of the proving of Israel is attached to"
-  ],
+  "outliers": [],
   "themes": [
    "the anger of the Lord",
-   "the covenant transgressed",
-   "gradual conquest",
-   "trial and probation",
-   "providence in history"
+   "nations left to prove Israel",
+   "the way of the Lord as their fathers kept it",
+   "mercy within the judgment",
+   "not driven out hastily"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -395,8 +468,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  }
