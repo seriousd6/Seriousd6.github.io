@@ -1236,10 +1236,10 @@ function _shieldList(d) {
     return '<li class="' + cls + '"><b>' + _e(x.who || '') + '</b>' + (x.who ? ' ' : '') + '<q>' + _e(x.q) + '</q> ' + _refSpan(x.ref) + '</li>';
   };
   return '<div class="bp-shield-lists">' +
-    '<div><h4>Each is God</h4><ul>' + d.is.map(function (x) { return li(x, 'is-is'); }).join('') + '</ul></div>' +
-    '<div><h4>Each is distinct</h4><ul>' + d.isnot.map(function (x) { return li(x, 'is-not'); }).join('') + '</ul></div>' +
-    '<div><h4>Yet God is one</h4><ul>' + d.one.map(function (x) { return li(x, 'is-one'); }).join('') + '</ul></div>' +
-    '</div><h4 class="bp-shield-why">Why the usual pictures fall short</h4>';
+    '<div><h3>Each is God</h3><ul>' + d.is.map(function (x) { return li(x, 'is-is'); }).join('') + '</ul></div>' +
+    '<div><h3>Each is distinct</h3><ul>' + d.isnot.map(function (x) { return li(x, 'is-not'); }).join('') + '</ul></div>' +
+    '<div><h3>Yet God is one</h3><ul>' + d.one.map(function (x) { return li(x, 'is-one'); }).join('') + '</ul></div>' +
+    '</div><h3 class="bp-shield-why">Why the usual pictures fall short</h3>';
 }
 
 // Explanations under a diagram: [{title, text, refs}], e.g. views of a disputed point.
@@ -1880,7 +1880,7 @@ function _wireNet(fig, d) {
   if (!fig) return;
   var sel = fig.querySelector('.bp-dg-net-select'), box = fig.querySelector('.bp-dg-net-box'), list = fig.querySelector('.bp-dg-net-listbox');
   var set = function (i) {
-    sel.value = String(i); box.innerHTML = _netSvg(d, i); list.innerHTML = _netList(d, i); wireRefLinks(list);
+    sel.value = String(i); box.innerHTML = _netSvg(d, i); _svgRoles(box); list.innerHTML = _netList(d, i); wireRefLinks(list);
     box.querySelectorAll('.bp-dg-net-node').forEach(function (g) {
       var go = function () { set(+g.getAttribute('data-i')); };
       g.addEventListener('click', go);
@@ -2076,6 +2076,14 @@ export function renderDiagram(mount, id) {
     });
 }
 
+// A drawing with links or buttons inside is a group, not one picture: role="img" hides its children from screen
+// readers, so they could not reach the links (axe nested-interactive, UX review 2026-12-24 on /biblepedia/trinity/).
+function _svgRoles(root) {
+  root.querySelectorAll('svg.bp-dg[role="img"]').forEach(function (s) {
+    if (s.querySelector('a, [tabindex], [role="button"], [data-ref]')) s.setAttribute('role', 'group');
+  });
+}
+
 function _mount(mount, ds, slug) {
       mount.innerHTML = ds.map(function (x) { return _figureHtml(x[0], x[1], slug); }).join('');
       ds.forEach(function (x) {
@@ -2084,6 +2092,7 @@ function _mount(mount, ds, slug) {
         if (x[0].kind === 'network') _wireNet(mount.querySelector('#diagram-' + x[0].id), x[0]);
       });
       wireRefLinks(mount);
+      _svgRoles(mount);
       // a folded diagram opened later: bring the marked member into view inside its scroller
       mount.querySelectorAll('details.bp-diagram').forEach(function (det) {
         var show = function () {

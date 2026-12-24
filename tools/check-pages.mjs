@@ -1500,6 +1500,38 @@ CHECKS.push({ name: 'Cross-references: the explorer starts with the clearer link
     if (rows() <= clear) bad.push('every link shows no more than the clearer ones: ' + clear + ' and ' + rows());
     if (!/[?&]links=all/.test(location.search)) bad.push('the choice is not in the address');
     return bad; })()` });
+// David 2026-12-24: with no verse chosen, each verse once, its links as chips that preview on hover (like the commentaries).
+CHECKS.push({ name: 'Cross-references verse by verse: each verse once, its links as chips', url: '/biblepedia/crossrefs/genesis/?ch=3',
+  ready: `document.querySelectorAll('.xr-g').length > 0`,
+  test: `(() => { const bad = [], heads = [...document.querySelectorAll('.xr-g-head .ref')].map(a => a.textContent);
+    if (new Set(heads).size !== heads.length) bad.push('a verse is written twice: ' + heads.join(', '));
+    const g = [...document.querySelectorAll('.xr-g')].find(li => li.querySelector('.xr-g-head .ref')?.textContent === 'Genesis 3:15');
+    if (!g) bad.push('Genesis 3:15 is not listed: ' + heads.join(', '));
+    else if (![...g.querySelectorAll('.xr-chip')].some(c => c.dataset.ref === 'Romans 16:20')) bad.push('Romans 16:20 is not among the chips of Genesis 3:15');
+    if (!document.querySelector('.xr-chips .xr-chip.is-2')) bad.push('no chip is a strong link');
+    const c = document.querySelector('.xr-chips .xr-chip');
+    if (c && !c._refWired) bad.push('the chips do not preview their verse');
+    if (document.querySelector('.xr-rows')) bad.push('the one-row-per-link list is still shown');
+    return bad; })()` });
+// David 2026-12-24: the bottom can be just the Old or the New Testament.
+CHECKS.push({ name: 'Cross-references to one Testament: only its books at the bottom', url: '/biblepedia/crossrefs/isaiah/?ch=53&with=nt',
+  ready: `document.querySelectorAll('.xr-g').length > 0`,
+  test: `(() => { const bad = [], st = document.querySelector('.xr-status').textContent;
+    if (document.querySelector('.xr-b').value !== 'nt') bad.push('the menu does not show the New Testament');
+    if (!st.includes('the New Testament')) bad.push('the status does not name the New Testament: ' + st);
+    const refs = [...document.querySelectorAll('.xr-chips .xr-chip')].map(c => c.dataset.ref);
+    const ot = refs.filter(r => /^(Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Psalms?|Isaiah|Jeremiah|Ezekiel|Daniel|Zechariah) /.test(r));
+    if (ot.length) bad.push('Old Testament links shown: ' + ot.slice(0, 3).join(', '));
+    if (!refs.includes('1 Peter 2:24')) bad.push('1 Peter 2:24 is not among the links');
+    return bad; })()` });
+// UX review 2026-12-24 (via B - Mgr): the shield's lists sit under the article's h2, and a drawing holding links is a group.
+CHECKS.push({ name: 'Trinity shield: h3 lists, and its links reachable inside the drawing', url: '/biblepedia/trinity/',
+  ready: `!!document.querySelector('svg.bp-dg--shield')`,
+  test: `(() => { const bad = [];
+    if (document.querySelector('.bp-shield-lists h4, h4.bp-shield-why')) bad.push('the shield lists still use h4');
+    const s = [...document.querySelectorAll('svg.bp-dg')].filter(x => x.querySelector('a, [tabindex], [role="button"]') && x.getAttribute('role') === 'img');
+    if (s.length) bad.push(s.length + ' drawings with links inside are still role=img');
+    return bad; })()` });
 // UX review 2026-12-23 (F1): Tab onto the sidebar search box must not open the search window, or keyboard users
 // loop back to the page top and never reach the menu. A click or a typed key opens it.
 CHECKS.push({ name: 'Keyboard: focus on the search box does not open the search window', url: '/biblepedia/paul/', ready: `document.readyState === 'complete' && !!window.BibleUI && performance.now() > 1500`,

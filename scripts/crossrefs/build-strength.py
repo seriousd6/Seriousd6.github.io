@@ -367,13 +367,23 @@ OUT_TIERS = os.path.join(DATA, "crossrefs-strength")
 # David 2026-12-23: "i do like the direction, fortunately, it is a candle burned at both ends, so by the end most of the
 # work would have been done in the earlier passes". A link is read once, from whichever book reaches it first.
 REVIEW = os.path.join(DATA, "crossrefs-curated", "review")
+# N - theology 2026-12-24: the readers' rule stays; a short named list is raised to at least clear when the tiers are
+# fitted, each entry with its kind (t/f: a type or fulfilment a third passage of Scripture states, named in "third";
+# w: a distinctive word or naming the readers missed; s: the same specific sin as a link already scored 2) and reason.
+FLOORS = os.path.join(DATA, "crossrefs-curated", "floors.json")
+
+def floors():
+    if not os.path.exists(FLOORS): return set()
+    return {(it["a"], it["b"]) for it in json.load(open(FLOORS, encoding="utf-8-sig"))["items"]}
 SCOPE_VOTES = 5                               # read: every Strong or Clear link, and a left-out one with this many votes
 
-def reviewed():
-    """(a, b) -> {score, why} from every reading so far; a second reader's audit is kept apart."""
+def reviewed(skip=None):
+    """(a, b) -> {score, why} from every reading so far; a second reader's audit is kept apart. skip: a book still
+    being read, whose readings so far are left out (tiers <book>)."""
     out = {}
     if not os.path.isdir(REVIEW): return out
     for f in sorted(os.listdir(REVIEW)):
+        if skip and f.startswith(fid(skip) + "-"): continue
         if f.endswith(".json") and "-audit" not in f:
             for it in json.load(open(os.path.join(REVIEW, f), encoding="utf-8-sig"))["items"]:
                 out[(it["a"], it["b"])] = it
@@ -452,7 +462,7 @@ def report(work, book):
         print(f"  audit: {len(pairs)} read twice; same score {same / len(pairs):.0%}, within one {near / len(pairs):.0%}, "
               f"same side of shown/left out {side / len(pairs):.0%}; weighted kappa {kappa([x for x, _ in pairs], [y for _, y in pairs]):.2f}")
 
-def tiers(work):
+def tiers(work, skip=None):
     import numpy as np
     m = json.load(open(os.path.join(EVAL, "model.json"), encoding="utf8"))
     b2, b3 = np.array(m["good"]), np.array(m["strong"])
@@ -461,12 +471,14 @@ def tiers(work):
     p2, p3 = 1 / (1 + np.exp(-X @ b2)), 1 / (1 + np.exp(-X @ b3))
     per = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
     count = collections.Counter()
-    done = reviewed()
+    done = reviewed(skip)
+    named = floors()
     for r, x2, x3 in zip(rows, p2, p3):
         t = 2 if x3 >= STRONG_AT else 1 if x2 >= GOOD_AT else 0
         rv = done.get((r["a"], r["b"]))
         if rv: t = 2 if rv["score"] >= 3 else 1 if rv["score"] >= 2 else 0; count["read"] += 1
         if t == 0 and FLOOR & set(r["kinds"]): t = 1
+        if t == 0 and (r["a"], r["b"]) in named: t = 1; count["named"] += 1
         count[t] += 1
         if not t: continue
         a, b = parse(r["a"]), parse(r["b"])
@@ -482,8 +494,8 @@ def tiers(work):
         json.dump(out, open(p, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
         size += os.path.getsize(p)
     n = sum(count.values())
-    read = count.pop("read", 0); n = sum(count.values())
-    print(f"tiers: Strong {count[2]} ({count[2] / n:.0%}), Good {count[1]} ({count[1] / n:.0%}), the rest {count[0]}; read {read}; "
+    read = count.pop("read", 0); raised = count.pop("named", 0); n = sum(count.values())
+    print(f"tiers: Strong {count[2]} ({count[2] / n:.0%}), Good {count[1]} ({count[1] / n:.0%}), the rest {count[0]}; read {read}; raised by the named list {raised}; "
           f"{len(per)} books, {size / 1e6:.1f} MB -> {os.path.relpath(OUT_TIERS, ROOT)}")
 
 if __name__ == "__main__":
@@ -495,6 +507,6 @@ if __name__ == "__main__":
     if a.step == "signals": signals(os.path.abspath(a.work))
     if a.step == "sample": sample(os.path.abspath(a.work))
     if a.step == "evaluate": evaluate(os.path.abspath(a.work))
-    if a.step == "tiers": tiers(os.path.abspath(a.work))
+    if a.step == "tiers": tiers(os.path.abspath(a.work), a.book)   # tiers <book>: leave out a book still being read
     if a.step == "queue": queue(os.path.abspath(a.work), a.book)
     if a.step == "report": report(os.path.abspath(a.work), a.book)

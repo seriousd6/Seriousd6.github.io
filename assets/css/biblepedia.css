@@ -2579,7 +2579,7 @@ a.bp-dg-tl-item:hover .bp-dg-tl-label, a.bp-dg-tl-item:focus .bp-dg-tl-label { t
 a.bp-dg-sh-person:hover .bp-dg-sh-node, a.bp-dg-sh-person:focus .bp-dg-sh-node { stroke: var(--dg-cur); stroke-width: 3; }
 .bp-dg-sh-person.is-current .bp-dg-sh-node { fill: color-mix(in srgb, var(--dg-cur) 14%, var(--color-surface, #fff)); stroke: var(--dg-cur); }
 .bp-shield-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .4rem 1.2rem; margin: .4rem 1rem; }
-.bp-shield-lists h4, .bp-shield-why { margin: .4rem 0 .2rem; font-size: .9rem; }
+.bp-shield-lists h3, .bp-shield-why { margin: .4rem 0 .2rem; font-size: .9rem; }
 .bp-shield-why { margin: .8rem 1rem .2rem; }
 .bp-shield-lists ul { margin: 0; padding-left: 1rem; font-size: .88rem; line-height: 1.45; }
 .bp-shield-lists li { margin-bottom: .35rem; }
