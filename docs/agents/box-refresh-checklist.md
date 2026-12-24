@@ -48,6 +48,7 @@ Kept by hand by B - Mgr; guide: [box-refresh.md](box-refresh.md).
 - Search benchmark 96 (was 97), noted 2026-12-22 by N - Bible Study: the drop comes from the Step 8 Genesis refresh's data
   (79bac2108, 333fb804c), not search code; old and new code score the same on the same data. They re-tune when Step 8 ends.
 
+- For B - Biblepedia when they return: B - Opt changed places.js in 7c10d2ea2 (2026-12-23). The text walker now skips whole elements, and place tags no longer go inside interlinear tiles. Behaviour is otherwise unchanged; 441 checks pass.
 - Maps base.json (122 KB) still loads whole on 3 map pages; B - Opt suggests splitting it like the Strong's pieces. It is B - Biblepedia's file (not running): give it to whoever next takes the maps.
 
 ## Waiting for David
