@@ -420,14 +420,15 @@ def queue(work, book, size=300, audit=0.1, seed=11):
         json.dump({"book": name, "batch": k, "items": [item(r) for r in b]},
                   open(os.path.join(qdir, f"{fid(name)}-{k}.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
     # The audit: one link in ten of batch k is read again, blind, by the reader of batch k+2 (wrapping). A reader takes
-    # two batches (1-2, 3-4, ...), so k+2 is always someone else; a book of one or two batches has none.
+    # two batches (1-2, 3-4, ...), so k+2 is always someone else. A book of two batches gives each batch its own reader,
+    # who reads the other's picks; a book of one batch has none.
     for f in os.listdir(qdir):
         if f.startswith(fid(name) + "-audit"): os.remove(os.path.join(qdir, f))
     n_audit = 0
-    if len(batches) > 2:
+    if len(batches) >= 2:
         for k, b in enumerate(batches, 1):
             picks = [r for r in b if rnd.random() < audit]
-            to = (k + 1) % len(batches) + 1
+            to = 3 - k if len(batches) == 2 else (k + 1) % len(batches) + 1
             json.dump({"book": name, "note": "audit: read blind, a second time", "items": [item(r) for r in picks]},
                       open(os.path.join(qdir, f"{fid(name)}-audit-for-{to}.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
             n_audit += len(picks)
