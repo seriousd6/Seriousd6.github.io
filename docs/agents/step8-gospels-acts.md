@@ -102,7 +102,14 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
 - When a voice attacks another church ("popish", "Romish", "the Papists"), cut the jab; never answer it
   (N - theology, 2026-12-23). If a reply was added only to answer a jab, cut both. A seat sets out the
   churches' views; it does not stage "X answers Y". A voice's argued reading stays, in its own words,
-  without naming a church.
+  without naming a church. Where a seat's only church sentence answered a jab, recast it as the seat with
+  every side set out (as at Galatians 1:6, 2026-12-24). Synthesis written before this rule still has about
+  235 jab words in 145 chapters; David approved a jab sweep by this method after the OT refresh, one
+  helper per book from the largest count down (Psalms, Acts, Matthew, Isaiah ...), N - theology reviewing
+  each book.
+- Not every hard word is a jab or a whole-people line. Scripture's own words ("weaker vessel",
+  1 Peter 3:7) are never cut as one; a friend of Job's maxim called untrue is not Scripture erring
+  (Job 42:7); a group the Gospels name ("scribes and priests") is not a whole people.
 - Never cut a voice's own reading to avoid a pointer or because it "could be misread". A cut needs an
   editorial reason: a digression, a duplicate, length, or a paraphrase of someone else (N - theology,
   2026-12-24).
