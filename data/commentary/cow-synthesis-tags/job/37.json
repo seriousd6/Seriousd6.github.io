@@ -1,50 +1,75 @@
 {
  "1": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads thunder and lightning as sensible indications of God's glory and terror — one to the ear, one to the eye — designed to awaken the slumbering world, and the proper preface, as on Sinai, to the voice about to break out at ch. 38."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says Elihu sees a tempest rising and that the storm description runs on from the previous chapter; Jamieson, Fausset and Brown suggest the storm out of which God answers Job may already have begun; Keil and Delitzsch say the word \"this\" points to what the senses now perceive."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill hears a trembling of reverence at God's majesty, recalling Sinai where Moses feared and quaked, and thinks Elihu is watching a real storm gather as he speaks."
+    "summary": "Gill says Elihu trembles at God's terrible majesty, as all creatures do, and probably saw a storm gathering."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads thunder and lightning as signs of God's glory and terror given to ear and eye; Poole says the thunder makes the wicked tremble with horror and the good with reverence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: a proper view of God's majesty in the thunder appalls the stoutest heart; he protests only that the chapter division here is absurd."
+    "summary": "Clarke says a right thought of God's majesty in the storm appals the stoutest heart and fills all with humility and devotion."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott keeps it vivid — not the cattle only, but Elihu's own heart trembles and is moved out of its place: 'Hark! listen to the sound of His voice.'"
+    "summary": "Gregory reads the heart moved from its place as the mind carried out of itself by the love of the eternal country."
    }
   ],
-  "debates": [],
-  "outliers": [
+  "debates": [
    {
-    "voice": "Adam Clarke",
-    "note": "Protests that the chapter division is absurd — this storm-piece, to the middle of v.5, belongs with the close of the preceding chapter."
+    "question": "What moves the heart from its place?",
+    "sides": [
+     {
+      "position": "Fear of the thunderstorm, the heart beating as if it would leap out of the body",
+      "holders": [
+       "Albert Barnes",
+       "Matthew Poole",
+       "Matthew Henry",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The mind carried out of itself by a sight of the eternal country",
+      "holders": [
+       "Gregory the Great"
+      ]
+     }
+    ]
    }
   ],
+  "outliers": [],
   "themes": [
-   "my heart trembleth",
-   "thunder as the voice of God",
-   "the preface to the theophany",
-   "ear and eye the learning senses"
+   "a heart that trembles",
+   "the storm gathering",
+   "thunder and lightning as God's witness",
+   "fear carrying the mind out of itself"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -63,8 +88,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Two carriers here were invisible to the exact-string lint because they use NEAR-SYNONYMS of 'witnesses': 'The voices do not divide' and 'the interpreters agree'. Both removed. This is the concrete confirmation of the lint gap predicted after job 41 — the banned list needs the voices/interpreters/expositors/commentators family, not just 'witnesses'.",
-    "expansion": 0.25
+    "expansion": 0.18
    }
   }
  },
@@ -73,38 +97,51 @@
    "John Gill",
    "Adam Clarke",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Elihu, himself affected, bids the company hearken to the thunder as God's voice, and hears in it a type of the law's thunder and the Gospel's still sound."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders the doubled Hebrew 'hear with hearing' and takes it of a real tempest breaking over the house, the peals rolling and lightning flashing until Elihu finished and God spoke from the storm; Wesley: the thunder is God's voice, produced by his word and command."
+    "summary": "Clarke says a violent storm was breaking over the house as Elihu spoke, and from it the Almighty answered; Wesley says the thunder is God's voice by which he warns men to fear him."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch read the doubled verb as attentive hearing, note the fivefold 'voice' recalling the sevenfold voice of Psalm 29, and grant a copyist may have added that the lightning flashes and thunder rolls."
+    "prevalence": "several",
+    "summary": "Barnes weighs the Hebrew words for the noise and the muttering of thunder and calls thunder as God's voice a beautiful poetic conception; Jamieson, Fausset and Brown say the thunder gives good reason to tremble."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill takes the thunder as God's voice in the clouds and hears Elihu, affected himself, exhorting the company to hearken and learn."
+    "summary": "Poole says Elihu's storm was probably the tempest with which God ushered in his speech, and that \"mouth\" signifies God's word or command."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the voice of God is heard first in terror and then in sweetness, and reads the mouth as the Son and the sound as the Holy Spirit."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "hear attentively the noise of his voice",
-   "the present storm",
-   "the sevenfold voice of Psalm 29",
-   "the sound out of his mouth"
+   "hearing attentively",
+   "thunder as God's voice",
+   "the muttering of thunder",
+   "terror then consolation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -122,47 +159,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.12
+    "expansion": 0.36
    }
   }
  },
  "3": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Clarke fixes on the speed — the lightning directed east to west in the twinkling of an eye, its light reaching earth's ends so a hemisphere sees it at once; Wesley: God guides his voice like an arrow to the mark to do the work he sends it for."
+    "summary": "Barnes says God directs the thunder where he pleases and spreads the lightning over the whole earth; Ellicott reads the verse of the rumbling that fills all heaven; Jamieson, Fausset and Brown take the earth's ends as its skirts."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has the thunder roll from one end of heaven to the other, God charging the clouds where to strike and where the rain shall fall — against Pliny's 'chance' — and turns it to the ministers of the word directed where to fall with power."
+    "summary": "Gill says God charges the clouds and directs where the thunder falls, and reads the lightning as the Gospel running from east to west."
    },
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the lightning crosses from east to west in a moment so that a hemisphere seems to see it at once; Wesley says God guides his voice like an arrow to the mark."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott prefers 'sendeth it forth,' referring the 'it' to the noise and rumbling that fills all heaven rather than to the bolt alone."
+    "summary": "Poole says God shoots his voice like an arrow so that it does the work for which he sends it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the verse of God's rule over the smallest as well as the greatest things, and of his light over the ends of sinners."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "he directeth it under the whole heaven",
-   "lightning to the ends of the earth",
-   "against chance in nature",
-   "the storm aimed and dispatched"
+   "God directs the thunder",
+   "the ends of the earth",
+   "wings or skirts of the earth",
+   "the Gospel as lightning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -180,7 +231,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.68
+    "expansion": 0.36
    }
   }
  },
@@ -188,52 +239,66 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Matthew Henry",
-   "John Wesley"
+   "John Wesley",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains flash-before-clap by the quicker sense of sight and quicker motion of light, and makes the roaring thunder an emblem of the law's thunder and the awakening sound of the gospel preached by the sons of thunder."
+    "summary": "Gill explains why the flash is seen before the thunder is heard, hears the law's thunder and the Gospel's voice in it, and reads the stay as the rain and hail that follow."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders 'the voice of his excellency' as 'of his majesty' — no sound so becomes God as thunder — and reads 'he will not stay them' as the lightnings unlimited and unbounded, like God, irresistible; Wesley marks the lightning as seen before the thunder is heard."
+    "summary": "Clarke gives the rule for counting the seconds between flash and clap to judge the cloud's distance and praises thunder as the sound that suits God's majesty; Wesley says the lightning is seen before the thunder is heard."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads 'he stayeth them not' as none being able to track the thunder and lightning, which travel in paths none can explore."
+    "prevalence": "several",
+    "summary": "Barnes cites Lucretius on the flash seen before the sound and takes \"them\" of the rain, hail and wind that accompany the storm; Jamieson, Fausset and Brown give Maurer's lightnings or Umbreit's rain and hail; Ellicott reads that none can track their course."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry takes it that God need not check or restrain them but lets them run their course, or else that he will not stay the rains that follow the thunder."
+    "summary": "Poole says the lightning is seen before the thunder is heard and takes \"them\" of the rains and storms."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the roar as the sorrow of repentance that follows God's entering the mind, and the unsearchable course of the Spirit's voice."
    }
   ],
   "debates": [
    {
-    "question": "How is 'he will not stay them when his voice is heard' to be understood?",
+    "question": "What are the \"them\" that God will not stay?",
     "sides": [
      {
-      "position": "God does not limit or circumscribe the lightnings, which light the whole world unbounded and irresistible",
+      "position": "The lightnings, which he does not hold back once he thunders",
       "holders": [
-       "Clarke"
+       "Jamieson",
+       "Fausset and Brown",
+       "John Wesley",
+       "Albert Barnes"
       ]
      },
      {
-      "position": "none can track the thunder and lightning, which travel in paths none can explore",
+      "position": "The rain, hail and wind that accompany the storm",
       "holders": [
-       "Ellicott"
+       "John Gill",
+       "Matthew Poole",
+       "Albert Barnes"
       ]
      },
      {
-      "position": "God need not restrain them but lets them run their course, or will not stay the rains that follow",
+      "position": "Their course, which none can trace when his voice is heard",
       "holders": [
-       "Henry"
+       "Charles Ellicott",
+       "Gregory the Great"
       ]
      }
     ]
@@ -241,16 +306,16 @@
   ],
   "outliers": [],
   "themes": [
-   "after it a voice roareth",
+   "flash before thunder",
    "the voice of his excellency",
-   "the lightnings unstayed",
-   "flash before clap"
+   "the unsearchable course of lightning",
+   "thunder as the law and the Gospel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -268,40 +333,58 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "John Wesley has a real block for this verse ('After the lightning, which is seen before the thunder is heard') that the prose carried under Gill's name alone. Wesley is now credited in prose and added to voices.",
-    "expansion": 0.49
+    "expansion": 0.24
    }
   }
  },
  "5": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "Adam Clarke"
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the storm description ends here and that its chief sublimity is that God is everywhere in the tempest; Jamieson, Fausset and Brown say the same and point to Psalm 29."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes 'marvellously' of the marvellous effects of the bolt — rending rocks, felling towers and oaks, the strange reports of egg, cask, coin, and womb spared or struck — and hears the gospel voice thundering out its wonders of Trinity and redemption."
+    "summary": "Gill lists the wonderful effects of lightning and sets beside them the wonders the Gospel declares and does."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke makes the verse the true close of the storm-piece, sets beside it the thunderstorm of Psalm 77:16-19, and marks 'great things doeth he' as a fresh paragraph opening onto snow, frost, and cloud."
+    "summary": "Clarke says Elihu's description ends here and compares Psalm 77."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says that even natural things lie beyond the philosophers, so Job should not censure God's deeper counsels."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the thunder as God's secret might entering the heart, and its great things as inscrutable because their working is hidden within."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "God thundereth marvellously",
-   "great things past comprehension",
-   "the marvellous effects of lightning",
-   "the psalmist's thunderstorm"
+   "God thunders marvellously",
+   "great things we cannot comprehend",
+   "the end of the storm description",
+   "the voice that enters the heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -320,244 +403,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.12
+    "expansion": 0.27
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the verse a rebuke of irreligious weather-talk: God commissions the snow where to light and how long to lie, and saying and doing are not two things with him; it is sin to contend with his providence in the weather."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke turns naturalist on the crystalline six-pointed flakes and the snow's use in covering the tender plants, reshaping the verse with Mr. Good; Wesley glosses the 'great rain of his strength' as storms of irresistible violence."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill dwells on the literal 'be thou earth,' sets aside the rabbinic fancy of earth made from snow, and counts the snow among God's incomprehensible works — cold yet warming, falling even in hot lands."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: every operation of nature — snow, gentle shower, drenching downpour — obeys God's behest, who by them seals up men's hands that all may learn they are not the free agents they suppose."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "he saith to the snow, Be thou on the earth",
-   "saying and doing one with God",
-   "the wonder of snow",
-   "not free agents"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.19
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "7": {
-  "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the sealing of the hand as the work of the frost, binding men's labour till the thaw; Wesley: by snow and rain God drives men from the fields and binds their hands, that they may contemplate his works."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the sealing as a shutting up of labour — traveller, craftsman, and husbandman all stopped — and notes Sephorno's turn that the increase gathered into men's hands leads them to love and fear God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch set the verse at the head of the winter panel and weigh the difficult word the versions split between 'chosen,' 'grain,' and 'brightness,' keeping it near its root with Schultens."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Digresses to denounce the folly of chiromancy built on this verse's 'seal upon the hand,' citing the great folio a Cologne scholar filled with palm-reading."
-   }
-  ],
-  "themes": [
-   "he sealeth up the hand of every man",
-   "that all may know his work",
-   "winter's enforced rest",
-   "labour bound by frost"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.7
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes it of the wild beasts, which when snow and rain lie thick betake themselves to their dens to lurk and lie in wait for prey."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott draws the parallel that gives the verse its point: not man only but the beasts likewise must take refuge in their dens and coverts."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the winter drives men and beasts alike to retire — the wild by instinct, the tame by man's care as in Exod. 9:20 — and asks whether man alone shall be without an ark."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the beasts go into dens",
-   "the whole creation obeys",
-   "shelter from the storm",
-   "man alone without a refuge"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "5.17x against an 81-word key, the highest in the chapter. Gill's wild beasts lurking in their dens are grounded in key 8 itself and in keys 6-7; the farmer and the sealed hand are the prose's own connective images tying this verse to v7, not attributed claims. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 5.17
-   }
-  }
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry",
-   "John Wesley"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs 'chamber' (the inside of the cloud, or God's treasury) against 'south,' and settles on 'south,' the quarter these lands knew the whirlwind to come from."
+    "summary": "Gill says the origin of snow is one of God's incomprehensible works, that the earth is warmed and fruitful under it, and that the word of God is compared to it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the verb as \"fall\"; Barnes sets the command beside \"Let there be light\" and says science only deepens wonder at the Creator; Jamieson, Fausset and Brown say \"Be\" is more forcible than \"fall\"."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says we should think of God as the director of ordinary weather and not quarrel with providence; Poole says the snow and rain come by God's powerful word."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke refers to his note on Job 9:9 where the word is 'chambers,' cites the Chaldee 'from the supreme chamber the commotion,' and guesses the whirlwind a scorching blast like the simoom; Wesley glosses the cold of the north simply as freezing winds."
+    "summary": "Clarke describes how snow is formed and why it protects the crops; Wesley takes the great rain of his strength as storms of irresistible force."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott renders 'out of its chamber cometh the whirlwind,' the typhoon, and 'cold from the northern constellations.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads 'out of the hidden place,' refusing 'south' precisely because v.17 makes the south wind a warming and quieting one, not a whirlwind."
+    "summary": "Gregory reads snow as the hearts of the saints made white by righteousness, which melt in humble preaching, and gives Paul as an example."
    }
   ],
   "debates": [
    {
-    "question": "Does the whirlwind come 'out of the south' or 'out of the (hidden) chamber'?",
+    "question": "Does snow itself fertilize the earth?",
     "sides": [
      {
-      "position": "out of the south, the quarter these lands knew the whirlwind from",
+      "position": "Snow has a wonderful virtue to fatten the earth",
       "holders": [
-       "Gill"
+       "John Gill"
       ]
      },
      {
-      "position": "out of the hidden chamber or storehouse of the winds",
+      "position": "Snow only covers the crops from cold and has no fertilizing quality in itself",
       "holders": [
-       "Clarke",
-       "Ellicott",
-       "Henry"
+       "Adam Clarke"
       ]
      }
     ]
@@ -565,16 +467,16 @@
   ],
   "outliers": [],
   "themes": [
-   "out of the south cometh the whirlwind",
-   "cold out of the north",
-   "the storehouses of the wind",
-   "south or hidden chamber"
+   "be thou on the earth",
+   "the small rain and the great rain",
+   "God's word and the weather",
+   "the saints as snow"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -592,47 +494,124 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "John Wesley's gloss for this verse ('Cold - Freezing winds') was uncredited and he was absent from voices; both fixed.",
-    "expansion": 1.78
+    "expansion": 0.11
    }
   }
  },
- "10": {
+ "7": {
   "voices": [
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke owns the freezing of water still a mystery fit for the 'great things we cannot comprehend,' marvels at its expansive power splitting metal, and reads the second clause with Mr. Good of the frozen surface as a mirror; Wesley: the waters are bound up in crystal fetters."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads 'the breath of God' as his word and command, or a mighty freezing north wind, the divine name enlarging the thing (so Sephorno)."
+    "summary": "Gill reads the sealed hand of snow and rain halting travellers and workmen, and gives Sephorno's reading of the harvest gathered into men's hands."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke takes the sealing of the hand as the act of freezing and thinks little of palmistry built on the verse; Wesley says the snows and rains drive men from the fields to contemplate God's works."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown set God's work against man's own work; Barnes says winter interrupts labour so that men may recognize their Creator and not think the universe ruled by fate."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott glosses the straitened waters as 'firm, like a molten mass' — the flowing water arrested and made solid at a breath."
+    "summary": "Poole reads it that men hindered from their work may fall to contemplate God's works."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the seal as each person's knowledge of his own deeds, which conscience and reason witness against him."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "by the breath of God frost is given",
-   "the breadth of the waters straitened",
-   "the mystery of freezing",
-   "power in a whisper"
+   "sealing up the hand",
+   "winter's pause",
+   "that all men may know his work",
+   "conscience as witness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.31
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the wild beasts keep their dens while snow and rain lie, and sees in them great persons who will flee to dens and caves in the day of God's wrath."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown note that beasts withdraw from the cold and many become torpid, needing little food; Ellicott says beasts as well as men must take refuge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the beasts go into dens for shelter in great rains and deep snows."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the beast as the ancient enemy, who enters hearts as his den but cannot abide in the hearts of the righteous."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "beasts in their dens",
+   "torpor in winter",
+   "the beast's covert",
+   "entering a heart and abiding in it"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -651,56 +630,744 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.98
+    "expansion": 0.38
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the Hebrew word is a chamber and the whirlwinds were thought pent up in hollow caves, while the north wind scatters the clouds; Ellicott reads the chamber and the northern constellations; Jamieson, Fausset and Brown say the north wind scatters clouds and the southern whirlwinds drive burning sands."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the chamber as the cloud, God's treasury or the south, and the scatterers as stars or the north winds that bring fair weather."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke offers Good's \"utmost zone\" and the Chaldee, and thinks the whirlwind may be a scorching wind like the simoom; Wesley says the cold is freezing winds."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the southern part of the world was called the inner chamber because it was hidden from those in the north."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory sets the inner parts of the south against Arcturus in the north, as in Job 9:9, and the sun's warmth against cold."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "whirlwind from the chamber",
+   "cold from the north",
+   "the scatterers",
+   "winds under God's control"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.4
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Charles Ellicott",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says God breathes gently and the frost descends silently as breathing, and that the waters are compressed into solid ice; Jamieson, Fausset and Brown call \"straitened\" physically accurate; Ellicott reads the waters firm like a molten mass."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the breath of God as his word or will or a strong freezing wind, and reports a reading of the waters as thawed and poured out."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the freezing of water remains mysterious and that its expansion splits gun-barrels and shells; Wesley says the waters are bound in crystal fetters."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole equates the breath of God with his word and will and says the frost contracts the waters."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the ice as hearts hardened by envy that the Spirit's breath melts into preachers, and gives Paul as an example."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the second clause describe freezing or thawing?",
+    "sides": [
+     {
+      "position": "The waters are compressed into ice",
+      "holders": [
+       "Albert Barnes",
+       "John Gill",
+       "Matthew Poole",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The waters pour out again when thawed or by rain",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the breath of God",
+   "frost and ice",
+   "the breadth of the waters",
+   "ice melted into water"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.34
    }
   }
  },
  "11": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley: the clouds spend themselves wearied watering the earth, and the bright clouds God scatters by wind or sun; Clarke prefers 'the brightness dissipates the cloud,' the bright sunshine wearing out the thick cloud, but allows the received sense."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott gives 'He ladeth the thick cloud with moisture' and 'scattereth the cloud of his lightning,' but sets beside it 'the bright sun weareth out the thick cloud'; Keil and Delitzsch render 'He loadeth the clouds with water, he spreadeth far the cloud of his light.'"
+    "summary": "Barnes sets out the many renderings of the unusual Hebrew word and weighs serenity against watering; Keil and Delitzsch read abundant irrigation and the cloud charged with lightning; Jamieson, Fausset and Brown and Ellicott read the cloud loaded with water and lightning."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes it plainly — God loads and wearies the cloud by filling it with waters, then drains it, an emblem of ministers who spend and are spent — noting Broughton's 'fair weather.'"
+    "summary": "Gill reads the cloud wearied by its load and sees in it ministers who spend and are spent, and in the scattered bright cloud the forgiveness of sins."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke offers \"the brightness dissipates the cloud\" or a cloud emptied of its contents; Wesley says the clouds are wearied by long journeys to water remote parts."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the cloud as burdened and spent, and the bright clouds scattered by wind or sun."
    }
   ],
   "debates": [
    {
-    "question": "What does 'by watering he wearieth the thick cloud' describe?",
+    "question": "What does \"by watering he wearieth the thick cloud\" mean?",
     "sides": [
      {
-      "position": "God wearies and empties the cloud by watering the earth from it",
+      "position": "God burdens the cloud with water or lightning until it pours itself out",
       "holders": [
-       "Gill",
-       "Wesley"
+       "John Gill",
+       "Keil and Delitzsch",
+       "Jamieson",
+       "Fausset and Brown",
+       "Charles Ellicott",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "the brightness or the bright sun wears out and disperses the thick cloud",
+      "position": "Serenity or brightness drives the thick cloud away",
       "holders": [
-       "Clarke"
+       "Albert Barnes",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the wearied cloud",
+   "the bright cloud",
+   "an uncertain Hebrew word",
+   "clouds charged with lightning"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.33
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the clouds move under God's steering, as a vessel under its pilot; Jamieson, Fausset and Brown say the word is literally \"steering\" and the clouds obey God's guidance like a ship its helmsman."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the wind turns the cloud according to God's counsel, who sits at the helm, and sees in the clouds ministers directed by the Lord."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke gives a paraphrase of the sun's attractions that hold the heavenly bodies at their distances, with the seasons as the likelier sense; Wesley says the clouds move by God's order and not chance."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the clouds' motions seem casual but are by God's order, to be dissolved in showers or pass away."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the clouds as preachers led by God where they would not go, and Paul as the example."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "turned round by his counsels",
+   "the helmsman's steering",
+   "clouds do his bidding",
+   "preachers led by God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.41
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the rain, like the lightning, is under God's hand for justice or mercy, and cites the flood; Jamieson, Fausset and Brown read \"his land\" as the part inhabited by man, as against the uninhabited parts."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the rain as sent for correction, for one tribe or spot, for God's own land or for mercy, and compares the word of God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke gives the Vulgate's \"one tribe\" and reads correction, Palestine and mercy; Wesley takes his land as the whole earth, with the deluge as a general judgment by rain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out three readings of \"his land\": the land God favours, the uninhabited wilderness, or the whole earth."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the one tribe as Judah and the place of mercy as the Gentile world, which received reconciliation of God's mercy alone."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is \"his land\"?",
+    "sides": [
+     {
+      "position": "The land God favours, as Canaan, or Palestine, the place of his people",
+      "holders": [
+       "Matthew Poole",
+       "Adam Clarke",
+       "John Gill"
       ]
      },
      {
-      "position": "God loads the thick cloud with moisture and spreads his lightning-cloud abroad",
+      "position": "The wilderness and uninhabited parts under God's own care",
       "holders": [
-       "Ellicott",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The whole earth, which is the Lord's",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill",
+       "Albert Barnes"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "correction or mercy",
+   "one tribe",
+   "his land",
+   "rain as judgment and as blessing"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.32
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes \"this\" as what Elihu last said of rain for correction or mercy, to be applied to Job's own affliction, and the works as common things such as winds, clouds and snow."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say Job is to stand still instead of dictating to God; Barnes says to stand in reverence and calm contemplation; Jamieson, Fausset and Brown cite Psalm 111:2."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says what we hear will not profit unless we consider it, standing still; Poole says that if the common works are so wonderful, God's secret counsels deserve humble admiration, not quarrel."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke bids Job weigh God's works, endless and incomprehensible; Wesley says the secret counsels must be more wonderful still."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory calls Elihu's tone an insult to Job, but says that standing means acting uprightly, and sets Balaam, who fell with open eyes, against it."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "hearken and stand still",
+   "the wondrous works of God",
+   "common things not prodigies",
+   "consider and act"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.22
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the light of his cloud as the rainbow, the daughter of wonder, a token of God's covenant of peace, and asks whether Job was present when God stored the clouds."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says almost every critic of note understands the light of his cloud of the rainbow; Wesley says the rainbow is God's cloud because there God puts his bow."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the lightning or the sun dispersing the clouds; Jamieson, Fausset and Brown read \"how\" and the lightning; Barnes says the question is how and not when God arranges them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole asks whether God asked Job's counsel, and gives the sun, the lightning or the rainbow as the light of his cloud."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the clouds as preachers and their rains as words that disclose the light hidden in them, and Paul as an example."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is \"the light of his cloud\"?",
+    "sides": [
+     {
+      "position": "The rainbow set in a cloud",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The lightning",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson",
+       "Fausset and Brown",
+       "Albert Barnes",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The sun shining through or dispersing the cloud",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "when God disposed them",
+   "the light of his cloud",
+   "the rainbow",
+   "how and not when"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.44
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes quotes the account of how a cloud oscillates in the air and infers that he who suspends the clouds must be perfect in knowledge; Jamieson, Fausset and Brown give the same account of moisture and vapour; Ellicott reads how they are poised in the sky."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says we see that the clouds are balanced but not how, which only he whose knowledge is perfect can know."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke asks about evaporation and the air's gravity and prefers Good's \"Wonders, perfections of wisdom\"; Wesley says God weighs the clouds in balances though they are full of water."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says that were God's power and providence not over them the clouds would fall in spouts and floods."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the clouds' paths as the narrow ways of holy preaching, and their perfect knowledge as knowing one's own ignorance."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the balancings of the clouds",
+   "perfect in knowledge",
+   "the clouds poised in air",
+   "the narrow paths of preachers"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.41
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the question was serious, about the cause of the heat as well as the garment; Keil and Delitzsch read \"thou whose garments became hot\" and join it to the next verse; Jamieson, Fausset and Brown read how the body warms the garments; Ellicott says \"when the earth is still\"."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the garment's warmth needs God's blessing as well as natural causes, and reads the still earth also as winter without the southern whirlwinds."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke asks what warmth and cold are and why garments keep us warm; Wesley says the sun's coming into the southern parts makes the air quiet and warm."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says natural causes are not sufficient to warm a garment without God's blessing."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the garments as the faithful joined to the Church and the south wind as the Holy Spirit, who warms hearers while teachers cannot impress the voice within."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the verse joined to the question before it?",
+    "sides": [
+     {
+      "position": "It continues \"Dost thou know how...\"",
+      "holders": [
+       "Matthew Poole",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "It begins a new address, \"thou whose garments became hot\"",
+      "holders": [
        "Keil and Delitzsch"
       ]
      }
@@ -709,16 +1376,16 @@
   ],
   "outliers": [],
   "themes": [
-   "by watering he wearieth the thick cloud",
-   "he scattereth his bright cloud",
-   "emptied, dispersed, or filled",
-   "God charges and discharges the cloud"
+   "warm garments",
+   "the south wind",
+   "what warmth is",
+   "the Spirit's breath"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -736,113 +1403,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Cut a three-term restatement that re-listed the readings just given ('emptied, dispersed, or filled' after each had already been set out), which took ttr 0.5704 -> 0.5975 and the verse from B to A. Also removed a leftover carrier, 'The grammatical-historical witnesses hold both possibilities open' — 'witnesses hold' is another form the lint misses.",
-    "expansion": 1.04
+    "expansion": 0.24
    }
   }
  },
- "12": {
+ "18": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Matthew Poole",
    "Keil and Delitzsch",
-   "Adam Clarke"
+   "Gregory the Great"
   ],
   "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the cloud driven by the wind, turned to every point of the compass by the will of God, who sits at the helm and orders all by the counsel of his own will."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: the clouds are carried about not by chance, though nothing seems more casual, but by God's order and governance."
-   },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch take the verse as the turn toward Job's instruction — the man who would dictate to God is bidden stand still, that the clouds execute all he commands over the wide earth."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Reads the verse of the sun rather than the cloud — the sun revolving on its axis and holding the planets by attraction as by a cable — but half-retracts it as perhaps too far-fetched."
-   }
-  ],
-  "themes": [
-   "turned round about by his counsels",
-   "the cloud on an errand",
-   "government not mechanism",
-   "whatsoever he commandeth"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.78
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "13": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke unfolds the three ends — 'correction' (a rod, inundating floods), 'his land' (Palestine, his favoured people), and 'mercy' (fertilizing showers to a wasted district) — with the Vulgate and a glance at the flood; Wesley divides them the same way, reaching even to the universal deluge."
+    "summary": "Barnes says the sky is spoken of as it appears, as a curtain, firmament or scroll, and mirrors were polished metal; Ellicott thinks the sun may be the subject; Jamieson, Fausset and Brown give \"firmament\" and the metal mirror; Keil and Delitzsch say the firmament is called firm for its effect."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes simply that it is the cloud and its rain that God causes to come."
+    "summary": "Gill says God spread out the sky without help, and that it is firm, transparent and a glass in which his glory is seen."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke asks whether Job was with God when he fitted the winds and the air's gravity, and says the heaven is like polished metal in a clear sky; Wesley says it is thin yet firm and smooth, and shows God's glory."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry presses the moral: the same rain, by its measure, is either a great judgment or a great mercy, made to fall on one city and not another (Amos 4:7)."
+    "summary": "Poole asks whether Job was God's co-worker or can spread out such another sky."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the heavens as the angels or the minds of the elect, solid as cast brass because rust does not consume them."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "for correction, or his land, or mercy",
-   "rain as a moral errand",
-   "judgment and mercy by the same means",
-   "Job's affliction weighed"
+   "spreading out the sky",
+   "the molten looking glass",
+   "the firmament",
+   "angels as solid heavens"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -861,47 +1476,337 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.05
+    "expansion": 0.42
    }
   }
  },
- "14": {
+ "19": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the verse the doorway to all that follows: what we hear profits us only if we stand still and consider, and Elihu's whole design is the humbling of Job, ignorant of the divine mechanics and so no judge of the divine politics."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Clarke sharpens each verb — hear, stand still, consider — and dwells on the 'wondrous works' endless in variety and incomprehensible in their making; Wesley argues from the lesser to the greater: if the obvious works so wonder us, how wonderful his secret counsels."
+    "summary": "Barnes says Elihu is overawed and indirectly censures Job's confidence in arguing his cause before God; Ellicott reads \"him\" as the sun hidden by clouds; Jamieson, Fausset and Brown say men cannot explain God's wonders and should be dumb, not contend."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill points the summons at the clouds of correction or mercy: Job is to apply it and consider whether his afflictions are for reproof or in love, since both might be."
+    "summary": "Gill finds darkness in men, in the clouds about the Lord, and in his providential dealings."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads strong, biting irony toward Job; Wesley asks Job to teach if he can, since God's counsels are a great depth and our minds dark."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says it is a reproof of Job's presumption, since we know not what to say in debate with God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says Elihu, in derision, asks Job, who enjoys the light of wisdom, to teach those in the dark."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the verse sincere awe or irony?",
+    "sides": [
+     {
+      "position": "Elihu speaks in awe and censures indirectly Job's wish to plead before God",
+      "holders": [
+       "Albert Barnes",
+       "John Gill",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "It is a biting irony or derision aimed at Job",
+      "holders": [
+       "Adam Clarke",
+       "Matthew Poole",
+       "Gregory the Great"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "teach us what to say",
+   "darkness",
+   "the limits of speech before God",
+   "irony toward Job"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.62
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the language is of profound awe and notes that other interpretations exist; Ellicott reads it of God or of the sun swallowed up; Jamieson, Fausset and Brown give Umbreit's question whether a man dare say that he is being destroyed"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says there is no need to tell God what Elihu says, and that the man who speaks of God's being, works or love is swallowed up in his depth."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke asks how Elihu could stand before God and turns the question on Job, who has arraigned God's government; Wesley says it is a challenge no one should send to God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Elihu will not send a challenge to God as Job in effect has done."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says a man who speaks of God is swallowed up as by a deep, since flesh cannot speak of the Spirit, and eternity became known when it assumed man's nature."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "hearken unto this, O Job",
-   "stand still and consider",
-   "the humbling of Job",
-   "the wondrous works of God"
+   "shall it be told him",
+   "swallowed up",
+   "awe before God's majesty",
+   "speaking of the ineffable"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.46
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says Elihu describes God approaching in the gathering tempest, and the wind opening the cloud to reveal a dazzling light; Keil and Delitzsch read the hidden sun as a sign that God, hidden for a time, can suddenly unveil himself; Jamieson, Fausset and Brown add a sense for sufferers who wait."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the bright light as the sun in its strength, which men cannot look at, and how much less him who is light itself."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the cloud hung so black that the light was eclipsed, and Elihu hoped the wind would clear it; Poole says it is not strange we cannot see God, who dwells in darkness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says no one can look at the sun in its strength, much less gaze on God's majesty."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the air gathered into clouds as unstable minds, like Peter and the apostles, made firm as preachers, and the wind as the passing present life."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the bright light in the clouds",
+   "the wind that cleanses them",
+   "God's hidden majesty",
+   "God approaching in the storm"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes reads a bright golden light in the northern sky as the symbol of God approaching; Jamieson, Fausset and Brown read \"golden splendor\", from the north that clears the air, and the majesty as a garment upon God."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads \"gold\" literally or as golden fair weather brought by the north winds, and God's majesty as terrible to saints and sinners alike."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke notes that every ancient version reads \"gold\" and that gold came from northern lands, and gives Good's \"Splendor itself is with God\"; Wesley says the north winds scatter the clouds, and that Elihu speaks in haste as God draws near."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads gold as the metal or as fair weather, and makes the terrible majesty a reason for reverence."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the north as the Gentile world and gold as faithful souls drawn from idolatry."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"fair weather cometh out of the north\" mean?",
+    "sides": [
+     {
+      "position": "Gold, literally, found in the north",
+      "holders": [
+       "Adam Clarke",
+       "John Gill",
+       "Matthew Poole",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "Fair or golden weather brought by the north winds",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A golden splendor in the northern sky where God approaches",
+      "holders": [
+       "Albert Barnes",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Gold as faithful souls from the Gentile world",
+      "holders": [
+       "Gregory the Great"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "gold from the north",
+   "fair weather",
+   "terrible majesty",
+   "God approaching in the storm"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -923,568 +1828,61 @@
    }
   }
  },
- "15": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports that almost every critic understands 'the light of his cloud' of the rainbow, the bow of Genesis 9:13; Wesley agrees it is probably the rainbow, in a cloud that may be called God's because in it he set his bow."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes 'the light of his cloud' of the lightning — the secrets of God's thunderbolts — though he records the guess that it means the sun dispersing the cloud; Keil and Delitzsch keep the clause temporal, 'dost thou know when God disposed them.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the clouds as the works in view — decreed, stored, disposed, ordered where to fall — and asks how a man ignorant of these can claim to know the springs of providence."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is 'the light of his cloud'?",
-    "sides": [
-     {
-      "position": "the rainbow, the sign of Genesis 9 that the earth shall not again be drowned",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "the lightning hidden in the cloud (or, alternatively, the sun that disperses it)",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "dost thou know when God disposed them",
-   "the light of his cloud",
-   "rainbow, lightning, or sun",
-   "measuring Job's ignorance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.81
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sets the wonder in his own science — evaporation and the gravity of the air bearing up such weights of vapour — and prefers Mr. Good's 'Wonders, perfections of wisdom!'; Wesley: God weighs the clouds in his balances, held up by the thin air."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill puts the wonder as weight — how those ponderous water-laden bodies are so poised that they hang without tilting or falling."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott glosses the balancings as the clouds poised and suspended in the sky, quoting Coleridge's 'Ye clouds, that far above me float and pause.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the balancings of the clouds",
-   "perfect in knowledge",
-   "water hung on nothing",
-   "flawless wisdom in the sky"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.0
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke turns the plain question into a confession of ignorance — what are warmth and cold? — explaining that garments only hinder the escape of natural heat, yet why north brings cold and south heat he cannot demonstrate; Wesley: the air made calm and warm by the sun in the southern quarter."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott offers 'when the earth is still,' of the sultry calm; Keil and Delitzsch read the particle as 'that' not 'how,' carrying the sentence into v.18, addressing Job as the man 'whose garments became hot when the land is sultry from the south.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill grants the plain sense — clothes warm in summer under the south wind — yet insists a concourse of Providence and blessing is needed, without which the garment would not warm the man."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "how thy garments are warm",
-   "the south wind quiets the earth",
-   "mystery in the commonest sensation",
-   "narrowing Job's ground"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.06
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke turns the verse into a hymn to the world's fitness — the expanse, the weight fitted to the winds, the air's gravity and elasticity, the heaven a polished metal reflecting images; Wesley: the sky thin yet firm, a molten glass of brass and steel, smooth and without flaw."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders 'hast thou spread out with him the magnificent dome of heaven,' noting the words imply the cloud-covered sky, so the sun may be the hidden subject; Keil and Delitzsch open the final strophe here — he who censures God injures himself."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes it as a challenge to Job's presumption: was he an assistant in the first spreading of the sky? God spread it as a canopy without another's help."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "hast thou with him spread out the sky",
-   "the molten looking glass",
-   "no hand in the making of the world",
-   "no standing to arraign it"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.65
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke hears a biting irony at Job's pretensions — make us as wise as thyself, that we too may approach God's boldness; for our part we are wrapped in darkness — and notes Mr. Good's 'when arrayed in robes of darkness'; Wesley makes the darkness double, of the matter and of our minds."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads a confession of how ill men are fitted to reason with the wonder-working God about providence, when they know so little of his common works; let Job teach them how."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Takes the 'him' to be the sun, hidden behind the clouds and not gone but still there — the distinctive thread he carries through vv.18-21, where the others read God."
-   }
-  ],
-  "themes": [
-   "teach us what we shall say unto him",
-   "we cannot order our speech",
-   "darkness of the matter and the mind",
-   "the advocate baffled"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.99
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sets Elihu's fear against Job's rashness — shall I dare whisper before God, and how could I stand? — then turns on Job, who arraigned God's government and all but charged him with cruelty; Wesley reads the swallowing up as the effect of God's infinite majesty on any who challenge him."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill hears a man asking whether his imperfect words are worth relating to the omniscient God, and God forbid it should be reported that Elihu spoke as Job did; notes Broughton's 'shall it be recorded.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott lets the sense vary with the subject — of God, awe at his majesty; of the sun, whether any ever said the sun is swallowed up and extinguished."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "shall it be told him that I speak",
-   "surely he shall be swallowed up",
-   "Elihu's fear versus Job's rashness",
-   "the nearer to God, the less one dares"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "Removed a Rule 5 requote: Ellicott's rendering was quoted in full although it differs from the lemma by one word, so the lemma was effectively quoted twice. Now only the inserted 'would' is quoted, which is the whole point of his reading.",
-    "expansion": 1.02
-   }
-  }
- },
- "21": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads it of the insufferable brightness of the sun in a wind-swept sky — who can gaze at it, much less at God? — through Mr. Good; Wesley takes the light for the sun, unseeable when the sky is very clear, so no wonder we cannot see God."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sifts lightning, rainbow, and Milky Way and settles on the sun, hidden by clouds till the wind sweeps them, or shining in full strength too bright to look upon."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears Elihu watching a real sky — God advancing in an awful chariot of cloud (2 Chron. 6:1), the light hidden as the disciples feared in the cloud (Luke 9:34), yet the north clearing as the wind dried Noah's flood (Gen. 8:1)."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott makes the verse the threshold of the theophany: the sun bright behind the clouds comes forth like gold when the north wind clears them, but upon God is terrible majesty — the hidden sun we shall see again, but who shall find out God?"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "men see not the bright light",
-   "the wind passeth and cleanseth",
-   "the sun as a parable of the hidden God",
-   "threshold of the theophany"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.28
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke defends the literal 'gold' with Calmet (gold from Colchis, Armenia, Ophir, all north countries) and ties it to the terrible majesty — as gold from the north, so praise with fear and trembling; Wesley keeps to the weather, the northern winds clearing the sky, Elihu speaking in haste as God draws near."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the word is literally 'gold' — some take it strictly of the metal from the north — but leans to the figurative serenity of the air, bright as gold, Broughton's 'golden weather.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render it flatly of the metal, 'gold is brought from the north,' set against 'above Eloah is terrible majesty.'"
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the verse speak of 'fair weather' or 'gold' out of the north?",
-    "sides": [
-     {
-      "position": "gold, the metal brought from the northern lands",
-      "holders": [
-       "Keil and Delitzsch",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "fair weather, the golden serenity of the cleared sky",
-      "holders": [
-       "Gill",
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "fair weather cometh out of the north",
-   "with God is terrible majesty",
-   "gold or golden weather",
-   "turning the eye upward"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.89
-   }
-  }
- },
  "23": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "Matthew Henry",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads a chain of glories — past finding out, excellent in power, no less in wisdom and justice, so that he who can do everything will do everything for the best, and will not afflict willingly or beyond what is needful."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Wesley keeps 'he will not afflict without just cause,' being excellent in power he can do no unrighteous act; but Clarke breaks with the rendering, taking the Hebrew as 'he will not answer' — God gives account of none of his matters to us."
+    "summary": "Barnes says the verse expresses awe at God seen approaching in the storm and reads \"he will not afflict\" as no harshness or oppression; Jamieson, Fausset and Brown take it as not perverting judgment, and call \"he answereth not\" a transcriber's correction."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill dwells on the name Almighty — nothing impossible, all-sufficient, needing nothing his creatures can give."
+    "summary": "Gill says God is found in his works and in his Son but not to perfection, and will not afflict without cause."
    },
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke calls the verse an abrupt exclamation of astonishment and reads \"he will not answer\"; Wesley says he cannot do wrong, since injustice would be weakness."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott reads the verse of a God mighty in power and justice, leaving the crux where he finds it."
+    "summary": "Poole says God's power is never used unjustly, as Job seemed to insinuate, and that he will not afflict without just cause."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says we cannot worthily find him out, since what we perceive is of faith and not of sight."
    }
   ],
   "debates": [
    {
-    "question": "Does the last clause mean 'he will not afflict' or 'he will not answer'?",
+    "question": "What does \"he will not afflict\" mean?",
     "sides": [
      {
-      "position": "he will not afflict beyond just cause, considering our frame",
+      "position": "God does not afflict without cause, harshly or beyond measure",
       "holders": [
-       "Gill",
-       "Henry",
-       "Wesley"
+       "Albert Barnes",
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "he will not answer, giving account of none of his matters to us",
+      "position": "God gives no account, \"he will not answer\"",
       "holders": [
-       "Clarke"
+       "Adam Clarke"
       ]
      }
     ]
@@ -1492,15 +1890,15 @@
   ],
   "outliers": [],
   "themes": [
-   "we cannot find him out",
+   "the Almighty we cannot find out",
    "excellent in power and justice",
-   "he will not afflict or he will not answer",
-   "the unsearchable God trusted"
+   "he will not afflict",
+   "the incomprehensible God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1519,50 +1917,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.47
+    "expansion": 0.42
    }
   }
  },
  "24": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Clarke sharpens the last clause into the humbling of pride — no man valuable for his wisdom, whatever good in him God's own, let him that glorieth glory in the Lord — and marks the theophany breaking in, God answering from the whirlwind; Wesley: reverence and submission, the 'wise of heart' being the wise in their own eyes."
+    "summary": "Barnes says God is original and independent and takes no counsel of men, and that this is the sum of Elihu's speech; Ellicott reads \"men fear, but none of the wise shall see him\"; Jamieson, Fausset and Brown say \"ought\" and \"wise in their own conceits\"."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill gathers the grounds of fear from God's power, judgment, justice, and goodness, and concludes men should reverence, submit, and serve him with godly fear."
+    "summary": "Gill says men should fear God for his greatness and goodness, and gives several readings of the wise of heart."
    },
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke praises Elihu's speech as original and prepared the way for God's appearing; Wesley says the wise of heart are wise in their own eyes."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott hears a wordplay between fearing and seeing, rendering 'men may fear him, but none even of the wise in heart shall see him,' though granting the Authorized reading the more literal."
+    "summary": "Poole says God scorns those wise in their own eyes who dare contend with their Maker, as Job's complaint did."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says Elihu touches himself in closing, since learned and arrogant men condemn themselves, and sets David's humility against pride."
    }
   ],
   "debates": [
    {
-    "question": "How is 'he respecteth not any that are wise of heart' to be read?",
+    "question": "How is \"he respecteth not any that are wise of heart\" read?",
     "sides": [
      {
-      "position": "God pays no regard to those who are wise in their own conceit",
+      "position": "God takes no account of those wise in their own conceit",
       "holders": [
-       "Gill",
-       "Clarke",
-       "Wesley"
+       "Matthew Poole",
+       "John Wesley",
+       "Jamieson",
+       "Fausset and Brown",
+       "John Gill"
       ]
      },
      {
-      "position": "not even the wise in heart shall see him (a wordplay on fear and see)",
+      "position": "Men fear him, but none of the wise shall see him",
       "holders": [
-       "Ellicott"
+       "Charles Ellicott",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "God is independent of man's counsel",
+      "holders": [
+       "Albert Barnes"
       ]
      }
     ]
@@ -1570,15 +1991,15 @@
   ],
   "outliers": [],
   "themes": [
-   "men do therefore fear him",
-   "he respecteth not the wise of heart",
-   "the fear of God as wisdom's end",
-   "the stage cleared for God to speak"
+   "therefore men fear him",
+   "the wise of heart",
+   "Elihu's conclusion",
+   "pride and humility"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1597,7 +2018,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.22
    }
   }
  }
