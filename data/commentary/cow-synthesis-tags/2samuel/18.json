@@ -2,6 +2,9 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott"
@@ -9,23 +12,23 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: the verb means 'mustered'; David long at Mahanaim organising the gathering forces; Clarke gives the campaign overview."
+    "prevalence": "majority",
+    "summary": "Ellicott: the verb means mustered; K&D: three companies under Joab, Abishai and Ittai; JFB: Gilead mountaineers flocked to him, and the king was not allowed to take the field."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: David prayed before he counted; good order and conduct serve as well as numbers; Providence kept him off the field."
+    "prevalence": "several",
+    "summary": "Henry: David prayed, then took account of his forces; good order serves as well as numbers. Poole: a small army flocked to him."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the host was about four thousand per Josephus, though the sequel suggests more."
+    "summary": "Gill: Josephus gives four thousand, though the sequel suggests more; captains of thousands and hundreds."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: David's small company had been greatly recruited, though its exact number cannot be told."
+    "summary": "Clarke: the company was greatly recruited; four thousand or ten thousand, the number cannot be told."
    }
   ],
   "debates": [
@@ -33,13 +36,14 @@
     "question": "How large was David's army?",
     "sides": [
      {
-      "position": "about four thousand, per Josephus",
+      "position": "about four thousand, per Josephus, though Gill thinks the sequel suggests more",
       "holders": [
-       "John Gill"
+       "John Gill",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "perhaps ten thousand, reading v.3 as 'we are ten thousand strong'",
+      "position": "perhaps ten thousand, reading a clause in verse 3 as \"we are now ten thousand strong\"",
       "holders": [
        "Adam Clarke"
       ]
@@ -57,7 +61,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -76,26 +80,31 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.24
    }
   }
  },
  "2": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and K&D: the threefold division was common Israelite practice; David proposed to take the chief command himself."
+    "prevalence": "single",
+    "summary": "Ellicott: the threefold division was common among Israel and her enemies; David proposed to take the chief command in person."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Joab's third was likely the centre, since he was general-in-chief."
+    "summary": "Gill: Joab's third was likely the centre; David wished to go chiefly for Absalom's sake."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Joab kept command of all; David would give courage by his presence and share the hazard."
    }
   ],
   "debates": [],
@@ -108,7 +117,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -127,7 +136,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.39
+    "expansion": 1.31
    }
   }
  },
@@ -135,40 +144,53 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: emend 'now' to 'thou' with LXX/Vulg./Chaldee; David is the centre of the cause and better kept as a reserve."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the particle 'now' (attah) is a mistake for the pronoun 'thou' (attah), as the versions read."
+    "summary": "Ellicott: the people rightly urge that David is the centre of the cause; the Hebrew \"now\" is read \"thou\" in the Septuagint and Vulgate."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the people were as resolute as David, overruling their king for his own good."
+    "summary": "Gill: the enemy would value David above ten thousand; he might succour them by supplies, a reserve, or prayer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: worth ten thousand for his person and the cause; contrasts Absalom going out in person."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the versions and two manuscripts read \"thou\" for \"now\"."
    }
   ],
   "debates": [
    {
-    "question": "How should the clause about 'ten thousand' be read?",
+    "question": "What does \"succour us out of the city\" mean?",
     "sides": [
      {
-      "position": "'thou art worth ten thousand of us' (emended text, following the versions)",
+      "position": "send supplies and recruits, hold a reserve, or secure a retreat",
       "holders": [
-       "Adam Clarke",
+       "John Gill",
+       "Matthew Poole",
        "Charles Ellicott"
       ]
      },
      {
-      "position": "'now there are ten thousand like us' (received text, basis for a larger army)",
+      "position": "help them by his prayers (the Targum)",
       "holders": [
        "John Gill"
+      ]
+     },
+     {
+      "position": "go out with them and then retire for safety",
+      "holders": [
+       "Matthew Poole"
       ]
      }
     ]
@@ -176,15 +198,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the king's worth",
-   "textual emendation",
-   "loyal subjects overrule the king"
+   "worth ten thousand",
+   "the king held back",
+   "succour from the city"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -202,7 +224,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.06
+    "expansion": 0.85
    }
   }
  },
@@ -210,37 +232,37 @@
   "voices": [
    "John Gill",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: David's yielding was great condescension and prudence, since the people's counsel sprang from loyalty."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott: David was nothing loth to avoid meeting his son and gave a public charge; K&D: the Hebrew word is an adverb, \"gently\"."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott: David was nothing loth to avoid the encounter, yet reviewed the troops and charged them tenderly for 'the young man.'"
+    "summary": "Gill: the king yielded with condescension; blessed the passing troops; Abarbinel thinks he made Psalm 20."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: it is wisdom to be overruled for our good; Providence kept David off the field lest his tenderness spare Absalom."
+    "summary": "Poole: by the gate side means between the two gates."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the king overruled",
-   "'the young man'",
-   "divine providence",
-   "humility to hear counsel"
+   "the king yields",
+   "the army passes the gate",
+   "the charge in public"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -259,70 +281,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.52
+    "expansion": 1.29
    }
   }
  },
  "5": {
   "voices": [
-   "Keil and Delitzsch",
+   "John Gill",
    "Adam Clarke",
    "John Wesley",
-   "Matthew Henry",
-   "John Gill"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley: David feels as a father; the charge springs from indulgence, from his sense of being the cause, from Absalom's youth, and from piety."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: he calls him \"the young man\", wishing him taken alive; natural affection and concern for his soul."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry, with Bishop Hall: an 'ill-placed mercy,' yet a type of the true King who prayed 'Father, forgive them.'"
+    "school": "wesleyan-arminian",
+    "prevalence": "majority",
+    "summary": "Clarke: a father could not feel otherwise; Wesley with Bishop Hall: injurious tenderness, yet a type of God's mercy."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "K&D render it bluntly: 'Mildly for me with the boy Absalom,' heard by all the captains."
+    "summary": "JFB: affection, his own guilt behind the rebellion, and piety lest Absalom die unrepentant."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: four reasons, indulgence, his own sins, Absalom's youth, and piety."
    }
   ],
   "debates": [
    {
-    "question": "Is David's charge blamable weakness or a shadow of divine mercy?",
+    "question": "Was the king's charge to spare Absalom right?",
     "sides": [
      {
-      "position": "an injurious, excessive tenderness in a father and king",
-      "holders": [
-       "Joseph Hall",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "a type of God's immeasurable mercy toward rebels",
-      "holders": [
-       "Matthew Henry",
-       "Joseph Hall"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was David's charge to deal gently with Absalom a fault, or a figure of divine mercy?",
-    "sides": [
-     {
-      "position": "A father's weakness to be excused or explained",
+      "position": "natural for a father, flowing from love and piety",
       "holders": [
        "Adam Clarke",
-       "John Wesley"
+       "Matthew Poole",
+       "John Wesley",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "A real fault, yet a shadow of the Cross",
+      "position": "an injurious tenderness in nature, yet a type of mercy to rebels (Bishop Hall)",
       "holders": [
-       "Matthew Henry",
-       "Joseph Hall (as reported by Henry)"
+       "John Wesley"
       ]
      }
     ]
@@ -330,16 +339,16 @@
   ],
   "outliers": [],
   "themes": [
-   "'deal gently'",
-   "paternal love",
-   "type of Christ's mercy",
-   "David the cause of the rebellion"
+   "deal gently",
+   "a father's love",
+   "mercy to a rebel",
+   "a type of divine mercy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -357,41 +366,50 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Joseph Hall was listed in voices although he has no block of his own — he is quoted inside Matthew Henry's block (“Bishop Joseph Hall's famous descant”). The prose credits him correctly as reported; the tags did not. Moved out of voices and into a debate holder as “Joseph Hall (as reported by Henry)”, per the loop doc convention. John Gill also had a real block here that voices did not claim; added.",
-    "expansion": 0.98
+    "expansion": 0.6
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
+   "Charles Ellicott",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "A genuine geographical debate over where the 'wood of Ephraim' lay; Ellicott places it east of Jordan, K&D west, in Ephraim's forested inheritance."
+    "prevalence": "majority",
+    "summary": "Ellicott and JFB: the wood was east of the Jordan, the name unexplained or from Jephthah; K&D: it lay in Ephraim west of the river, as Ahimaaz's route shows."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Josephus called it a great field with a wood behind it, the terrain that shaped the coming rout."
+    "summary": "Gill: the battle was near the wood in Gilead; the name from Jephthah's slaughter or Ephraimites' pasture."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the name from some memorable action of Ephraimites east of the Jordan."
    }
   ],
   "debates": [
    {
-    "question": "Where was the 'wood of Ephraim'?",
+    "question": "Where was the wood of Ephraim?",
     "sides": [
      {
-      "position": "east of the Jordan, despite the name (from the movements of both armies)",
+      "position": "east of the Jordan in Gilead, near Mahanaim",
       "holders": [
-       "Charles Ellicott"
+       "John Gill",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "west of the Jordan, in Ephraim's forested inheritance (Joshua 17:15-16)",
+      "position": "in Ephraim's territory west of the Jordan",
       "holders": [
        "Keil and Delitzsch"
       ]
@@ -401,15 +419,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the wood of Ephraim",
-   "battlefield geography",
-   "the terrain as ally"
+   "wood of Ephraim",
+   "site of the battle",
+   "name of the wood"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -427,47 +445,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.51
+    "expansion": 0.45
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott, Clarke, K&D weigh the figure of 20,000, cautioning that 'that day' may cover the whole campaign; the prestige of law and order aided David."
+    "prevalence": "majority",
+    "summary": "Ellicott: the size of the forces is unknown and \"that day\" may include the campaign; the cause was law and authority. JFB: the numbers show how widely the people had joined the revolt."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Absalom's people were beaten before the servants of David — a slaughter of David's own subjects."
+    "summary": "Gill: twenty thousand of Absalom's party, in battle and pursuit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: whether the twenty thousand fell in the field or in the wood is not known."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: the rebels smarted justly for treason against the Lord's anointed, yet the victory wounded the kingdom's own body."
+    "summary": "Poole: \"Israel\" means Absalom's soldiers, nearly all Israel being engaged; David's men were mostly Judah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "twenty thousand slain",
-   "divine justice on rebellion",
-   "the tragedy of civil war"
+   "the extent of the revolt",
+   "law and authority prevail"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -485,58 +509,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.3
+    "expansion": 1.66
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley: the wood killed by pits, swamps, weariness, the pursuing sword — and, per the Chaldee/Syriac/Arabic, by wild beasts."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "K&D: the region was full of ravines, precipices, and marshes into which the flying foe perished."
+    "prevalence": "majority",
+    "summary": "Ellicott, K&D and JFB: the pursuit through ravines, marshes and thick forest killed more than the battle."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the broken ranks fled in confusion all over the field and into the neighbouring wood."
+    "summary": "Gill: pits, stumps and bushes, perhaps wild beasts; Josephus says more died fleeing than fighting."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "majority",
+    "summary": "Clarke and Wesley: pits, swamps, hunger, wild beasts or David's pursuing men."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: they destroyed themselves by their flight; what refuge can rebels find from divine vengeance?"
+    "summary": "Poole: the beasts might have been sent by God's providence and just judgment."
    }
   ],
   "debates": [
    {
-    "question": "How did 'the wood devour more than the sword'?",
+    "question": "How did the wood devour more than the sword?",
     "sides": [
      {
-      "position": "wild beasts of the forest (the Chaldee, Syriac, Arabic versions)",
+      "position": "pits, swamps and entanglement, so men were overtaken by David's soldiers",
       "holders": [
+       "John Gill",
        "Adam Clarke",
-       "John Wesley"
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "pits, swamps, ravines, and the pursuing sword",
+      "position": "wild beasts (the Targum, Syriac and Arabic)",
       "holders": [
+       "John Gill",
        "Adam Clarke",
        "John Wesley",
-       "Keil and Delitzsch"
+       "Matthew Poole"
       ]
      }
     ]
@@ -544,14 +575,14 @@
   ],
   "outliers": [],
   "themes": [
-   "the wood devoured more than the sword",
-   "self-destroying flight",
-   "divine vengeance"
+   "the wood devours",
+   "pits and swamps",
+   "the rout"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -570,8 +601,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Charles Ellicott had a substantive block for this verse (“more were slain in the pursuit through the wood, both by accident and by the sword, than in the actual battle itself”) that voices did not claim; added.",
-    "expansion": 1.44
+    "expansion": 0.51
    }
   }
  },
@@ -579,50 +609,56 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, Ellicott and JFB: the text says his head was caught; hair may have helped; K&D, Ellicott and Clarke doubt that he hung by hair alone."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott and K&D are skeptical of the hair: the text says only that his head was caught fast between the boughs; the hair-legend stems from Josephus."
+    "summary": "Poole and Henry: his own pride and hair the instrument of his ruin; Henry: a surprising, unusual end, a warning to disobedient children."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley: entangled by his long hair, the matter of his pride made the instrument of his ruin; Clarke: caught by the neck in a fork, nearly dead already."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: hung between heaven and earth, abandoned of both; God 'created a new thing' to mark so uncommon a criminal."
+    "summary": "Clarke: his neck was caught in a fork; Wesley: hair entangled, as God directed."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: fleeing in terror he ran toward David's men, who let him pass, mindful of the king's charge."
+    "summary": "Gill: hair or head in a forked branch; hung between heaven and earth."
    }
   ],
   "debates": [
    {
-    "question": "Was Absalom held by his hair or his neck?",
+    "question": "What held Absalom in the tree?",
     "sides": [
      {
-      "position": "by his long hair — the emblem of his pride",
+      "position": "his long hair tangled in the boughs (Josephus; Hartley)",
       "holders": [
+       "Matthew Poole",
        "John Wesley",
-       "Matthew Henry"
+       "Matthew Henry",
+       "John Gill"
       ]
      },
      {
-      "position": "by his head/neck jammed in a fork; the text does not say hair",
+      "position": "his head or neck jammed in a fork, with hair at most a help",
       "holders": [
-       "Adam Clarke",
        "Charles Ellicott",
-       "Keil and Delitzsch"
+       "Keil and Delitzsch",
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown",
+       "John Gill"
       ]
      }
     ]
@@ -631,14 +667,14 @@
   "outliers": [],
   "themes": [
    "caught in the oak",
-   "between heaven and earth",
-   "pride the instrument of ruin",
-   "the king's charge kept"
+   "the hair",
+   "the mule",
+   "pride and ruin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -657,54 +693,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.24
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "10": {
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
-   "Matthew Henry"
+   "Adam Clarke"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: a soldier saw Absalom hanged in the oak by the neck, still alive, and told Joab."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "K&D: the man reports; Joab asks why he did not strike, promising silver and a girdle."
+    "summary": "K&D: one of David's men told Joab; Joab asks why he did not strike him down and promises a reward."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the intervals of time imply Absalom was nearly dead, past recovery even if taken down."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the man was one of David's soldiers, who found him in his helpless posture."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Absalom now a spectacle and a mark, none of his courted friends at hand to relieve him."
+    "summary": "Clarke: so much time passed that Absalom's life must have been nearly gone."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the soldier's report",
-   "obedience to the charge",
-   "Absalom nearly dead already"
+   "time passing",
+   "Absalom still alive"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -722,50 +749,50 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.43
+    "expansion": 1.67
    }
   }
  },
  "11": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "K&D: Joab openly declares a bounty for the killing the king had forbidden."
+    "summary": "Gill: ten shekels and a girdle, a mark of honour and a military commission."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the girdle was a soldier's chief ornament and a rich gift (Jonathan to David, Ajax to Hector)."
+    "summary": "Clarke: the military belt was the chief ornament of a soldier and a rich gift among chieftains."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Gill: Joab turns from the report to reprove the very obedience the man had shown."
+    "summary": "JFB: the offer would have made him an officer; the soldier was loyal to the king's wish; Joab's sense of public duty overcame his feelings."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: the reward signifies a captain's commission — promotion offered for a forbidden blow."
+    "summary": "Poole: why did he not smite Absalom down from the oak and nail him to the ground; the girdle a belt of price."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Joab's breach of the charge",
-   "the reward and the girdle",
-   "the general's self-will"
+   "ten shekels and a girdle",
+   "the soldier's loyalty",
+   "Joab's sense of duty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -784,98 +811,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.49
+    "expansion": 0.96
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the soldier spoke 'disdaining' Joab's proposal — scorning a bribe of any size against the king's son."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the soldier's integrity",
-   "the king's charge held sacred",
-   "refusing the bribe"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "40.55x, the most extreme ratio met in this run, and the cause is upstream: catena key 12 contains exactly eleven words — “John Gill: And the man said unto Joab,.... Disdaining his proposal:” — cut off mid-sentence after a colon, so Gill's comment on this verse is effectively absent. The prose rests on the surrounding narrative and the neighbouring keys, all of which were checked. Graded B so the stretch is on record. The Rule 2 sentence removed here (“though the source here is thin — the reformed Gill alone comments directly”) was FACTUALLY TRUE, which is exactly why the rule exists: the defect belongs in the notebook, not in the published prose.",
-    "expansion": 40.55
-   }
-  }
- },
- "13": {
-  "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and K&D: a textual choice between 'mine own life' (margin, English, Vulg.) and 'his life' (LXX, text); the parley exposes Joab's unscrupulous character."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: a strong appeal to Joab's loyalty, against which he was 'proof' — deaf to every generous sentiment."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the soldier would have wronged his own conscience and life, or taken Absalom's, against the king's word."
+    "summary": "Gill: he disdained the offer; the generals were charged to refrain and to watch others."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "K&D: the written text reads \"not for a thousand shekels\"; the Masoretic reading \"if\" is in the versions."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: 'Those that love the treason hate the traitor' — Joab would have prosecuted the deed he now urges."
+    "summary": "Poole: the pronoun reads \"take heed what ye do\"; the soldier gives David's sense, not his words."
    }
   ],
   "debates": [
    {
-    "question": "Whose 'life' would the deed have wronged?",
+    "question": "How is the soldier's Hebrew to be read?",
     "sides": [
      {
-      "position": "the soldier's own life (margin; English; Vulgate)",
+      "position": "the written text: he would not do it for a thousand shekels",
       "holders": [
-       "Charles Ellicott",
-       "Adam Clarke"
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "Absalom's life, taken by the blow (LXX; text)",
+      "position": "the marginal reading, followed by the ancient versions: even if he were paid a thousand shekels",
       "holders": [
        "John Gill"
       ]
@@ -885,15 +859,243 @@
   ],
   "outliers": [],
   "themes": [
-   "nothing hid from the king",
-   "Joab's treachery",
-   "conscience over reward"
+   "a thousand shekels",
+   "the king's charge",
+   "loyalty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.95
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the soldier would have dealt falsely with the king and against his own life; Joab would have turned on him."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: a strong appeal to Joab's loyalty to which he was proof."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: the English follows the margin \"my own life\", the Septuagint \"his life\"; Joab's character is exposed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: two senses of \"against my life\" and two senses of \"set thyself against me\"."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whose life is meant, \"against mine own life\" or \"against his life\"?",
+    "sides": [
+     {
+      "position": "his own life (the Hebrew margin, the Vulgate, the English)",
+      "holders": [
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Absalom's life (the written text, the Septuagint)",
+      "holders": [
+       "John Gill",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "no matter hid from the king",
+   "whose life",
+   "Joab as accuser"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.92
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott: the act was murder though defensible in a lawless age; K&D: three pointed staffs taken in haste; JFB: Joab acted from sincere regard for the king's interests."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: Absalom's life was forfeit four times over, yet Joab's deed was base, disloyal and a cowardly murder."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: three iron-tipped rods through the midst of his body; Absalom still alive."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the wounds were through his middle, not mortal."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Joab right to kill Absalom against the king's command?",
+    "sides": [
+     {
+      "position": "a just end of a rebel, done from regard for the king and the state, though disobedient",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "disobedient and cruel, a wilful murder or cowardly murder",
+      "holders": [
+       "Adam Clarke",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Joab's three darts",
+   "disobedience to the king",
+   "just judgment on a rebel",
+   "Absalom's forfeited life"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.52
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: ten armour-bearers finished Absalom; Joab disobeyed the king but served the nation and king; Jewish teachers read the death as measure for measure."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: the darts did not dispatch him, so the young men smote him again."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Joab judged there was no safety while Absalom lived and risked all to save David against his will, but he leaves open whether he did well."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reports Jewish teachers' measure-for-measure reading of Absalom's hair, ten concubines and three stolen hearts."
+   }
+  ],
+  "themes": [
+   "ten armour-bearers",
+   "measure for measure",
+   "Joab's motive"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -915,195 +1117,48 @@
    }
   }
  },
- "14": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and K&D: the 'darts' were staffs snatched in haste; 'heart' is the same word as 'midst'; it was a distinct disobedience of orders — deliberate murder."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: Absalom's life was quadruply forfeited to the law, yet Joab's act was a base, cowardly murder."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: exquisite torment while yet alive — was this to 'deal gently'? — yet Salus populi suprema lex; real service to king and country."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: Joab resolves to do the deed himself rather than wait on the reluctant soldier."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was Joab's killing of Absalom justified or murder?",
-    "sides": [
-     {
-      "position": "necessary service to the state — it ended the rebellion",
-      "holders": [
-       "Matthew Henry",
-       "Charles Ellicott",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "wilful, deliberate murder in defiance of the king's charge",
-      "holders": [
-       "Adam Clarke",
-       "Charles Ellicott",
-       "Matthew Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "Joab slays Absalom",
-   "murder versus reason of state",
-   "disobedience to the king",
-   "Salus populi suprema lex"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.27
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "K&D: ten of Joab's armour-bearers compassed Absalom and slew him, then Joab stayed the pursuit."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: the darts had not dispatched him, so they smote him again and killed him."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the ten were Joab's own armour-bearers, acting by his orders."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: they made a ring about him in triumph and slew him — 'So let all thy enemies perish, O Lord.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the armour-bearers finish the killing",
-   "shared guilt",
-   "the end of the rebellion"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.57
-   }
-  }
- },
  "16": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: the trumpet parallels 2 Samuel 2:28 and 20:22; with Absalom dead the rebellion was over. K&D: Joab wished to spare the people."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the retreat saved more blood and avoided trying the misled as traitors."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the rebellion extinguished, Joab would not slaughter the 'deluded people.'"
+    "summary": "Clarke: the rebellion was extinguished and the deluded people were spared."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the trumpet was the sign of a retreat."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, K&D and JFB: Joab stopped the slaughter; JFB: a wise statesman, Absalom deserved death under the law."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: no more blood, no prisoners — they are all the king's good subjects again."
+    "summary": "Poole: the head of the rebellion cut off, he stopped the shedding of Israelite blood."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the trumpet of recall",
-   "mercy to a misled people",
-   "reconciliation"
+   "the trumpet",
+   "the people spared",
+   "Joab's policy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1120,10 +1175,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "5.64x against a 77-word key. Ellicott's parallels are grounded (he cites 2 Samuel 2:28 and 20:22; the prose names what happened there, which is the established reference-gloss case). Graded B so the stretch is on record.",
-    "expansion": 5.64
+    "expansion": 1.05
    }
   }
  },
@@ -1133,36 +1187,64 @@
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D: an ignominious cairn like those over Achan (Joshua 7:26) and the king of Ai (Joshua 8:29); Clarke on cairns; Ellicott on 'every one to his tent.'"
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: buried in the wood of Ephraim, on the very ground of his overthrow."
+    "summary": "Gill: hanged, pierced and stoned, as the law prescribes for a rebellious son; or perhaps a king's son's tomb."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D and JFB: an ignominious monument like Achan's; passers-by add stones; Ellicott: \"every man to his tent\" means home."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: a cairn, the burial of heroes and traitors alike, to perpetuate the memory of the event."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: the heap signified he ought to have been stoned as a rebellious son (Deuteronomy 21:21); his beauty and projects perish with him."
+    "summary": "Poole: a monument of sin, shame and righteous judgment; the people went home to avoid the shame of rebellion."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Was the heap of stones a mark of shame or of honour?",
+    "sides": [
+     {
+      "position": "an ignominious monument, as over Achan and the king of Ai",
+      "holders": [
+       "Keil and Delitzsch",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "the ancients' tomb for a hero or a king's son (given beside the first)",
+      "holders": [
+       "John Gill",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "ignominious burial",
-   "the cairn of shame",
-   "stoned as a rebellious son"
+   "the great pit",
+   "a heap of stones",
+   "every man to his tent"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1181,8 +1263,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Corrected an altered attribution. Clarke's block distinguishes the barrows of ENGLAND, where “stones were not plenty” so men heaped up earth, from the cairns of Ireland and Scotland; the prose had “the ancient cairns and barrows of Britain, Ireland, and Scotland”, which both substitutes Britain for England and loses the earth/stone distinction that is Clarke's actual point. Restored.",
-    "expansion": 1.27
+    "expansion": 0.92
    }
   }
  },
@@ -1193,45 +1274,55 @@
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D and Ellicott: the king's dale is the valley of Shaveh (Genesis 14:17), probably near Jerusalem; Clarke notes the 'Absalom's pillar' shown today is modern."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: he reared it to preserve his name, when oblivion would have been more for his honour."
+    "prevalence": "majority",
+    "summary": "K&D, Ellicott and JFB: the king's valley near Jerusalem; the pillar shown today is of later architecture."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Absalom self-devised the scheme in his lifetime to perpetuate his memory."
+    "summary": "Gill: a long travellers' account of the tomb at Kidron; his three sons were all dead."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: 'written childless' though once he had sons (2 Samuel 14:27); a rude heap replaces his marble — those that exalt themselves shall be abased."
+    "prevalence": "several",
+    "summary": "Poole: three harmonies, his sons all dead, one unworthy, or built before they were born; Scofield: before the sons were born, or the sons died young."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the pillar shown now is modern; Wesley: his name would have been better buried."
    }
   ],
   "debates": [
    {
-    "question": "Where was 'the king's dale'?",
+    "question": "How does \"I have no son\" stand with the three sons of 14:27?",
     "sides": [
      {
-      "position": "near Jerusalem, in the valley of the Kidron",
+      "position": "the sons had all died by then (a judgment on Absalom)",
       "holders": [
-       "Charles Ellicott",
-       "Keil and Delitzsch"
+       "Matthew Poole",
+       "John Gill",
+       "C.I. Scofield"
       ]
      },
      {
-      "position": "uncertain — some place it near Sodom",
+      "position": "the pillar was reared before the sons were born",
       "holders": [
-       "Charles Ellicott"
+       "Matthew Poole",
+       "C.I. Scofield"
+      ]
+     },
+     {
+      "position": "the surviving son was thought unfit to keep his name",
+      "holders": [
+       "Matthew Poole"
       ]
      }
     ]
@@ -1240,15 +1331,15 @@
   "outliers": [],
   "themes": [
    "Absalom's pillar",
-   "vanity crossed by providence",
-   "'I have no son'",
-   "self-exaltation abased"
+   "the king's dale",
+   "I have no son",
+   "three sons"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1266,7 +1357,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.21
+    "expansion": 0.36
    }
   }
  },
@@ -1274,36 +1365,38 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "K&D: Ahimaaz would proclaim that the Lord had avenged the king, but Joab judged him 'no man of good tidings to-day.'"
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Ahimaaz, son of Zadok, had stayed with the army after carrying Hushai's message."
+    "summary": "Gill: Ahimaaz would carry news of victory, hoping the king would hear it soon."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D: Ahimaaz means to bring news that the LORD gave justice; JFB: the reasons for Joab's refusal are of no importance."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: Ahimaaz ran from love, not reward; Joab knew the death would spoil the acceptableness of all the rest."
+    "summary": "Henry: the sequence of messengers, Ahimaaz's motives, and a blame and a type in David's grief."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Ahimaaz's eager love",
-   "the poisoned victory",
-   "Joab's discernment"
+   "Ahimaaz asks to run",
+   "Joab refuses",
+   "the messengers",
+   "David's grief blamed and compared with Christ's love"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1322,46 +1415,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.23
    }
   }
  },
  "20": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D and Ellicott: the word is used chiefly of good tidings; Joab, knowing how painful the news would be, forbade Ahimaaz to bear it."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Ahimaaz being a good man and a priest's son, Joab spared him an errand that would not commend him."
+    "summary": "Gill: the tidings of Absalom's death are not fit for a priest or to his advantage; another day he may bring welcome news."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: Ahimaaz was in favour with both; the Hebrew word is used of good tidings."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: such tidings are 'fitter to be brought by a footman than by a priest.'"
+    "summary": "Poole: he is not to bring evil tidings, unwelcome to the king and prejudicial to himself."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "shielding the favourite",
-   "the peril of the messenger",
-   "unwelcome news"
+   "Joab refuses Ahimaaz",
+   "evil tidings",
+   "a priest's office"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1379,46 +1471,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.22
+    "expansion": 2.02
    }
   }
  },
  "21": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill canvasses the Cushite's identity — Ethiopian proselyte, or a dark-complexioned Israelite, perhaps Cush the Benjaminite."
+    "summary": "Gill: Cushi an Ethiopian proselyte or a dark-complexioned Israelite; Jewish teachers identify him with Cush the Benjaminite."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: 'the Cushite,' probably an Ethiopian slave in Joab's service, expendable if he met the king's displeasure; K&D: he bowed and ran."
+    "prevalence": "majority",
+    "summary": "Ellicott and K&D: the Cushite, probably a slave of Joab's; K&D leave open whether the name is a proper name."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the death was not yet public; Joab had told Cushi privately, so Ahimaaz could not tell whether Absalom was dead."
+    "summary": "Clarke: Joab had privately told Cushi of Absalom's death, which Ahimaaz did not know."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: an Ethiopian by birth, perhaps an Israelite by profession."
    }
   ],
   "debates": [
    {
-    "question": "Who was 'Cushi'?",
+    "question": "Who was Cushi?",
     "sides": [
      {
-      "position": "an Ethiopian (Cushite) slave in Joab's service",
+      "position": "a Cushite slave in Joab's service",
       "holders": [
-       "Charles Ellicott"
+       "Charles Ellicott",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "an Israelite of dark complexion, perhaps Cush the Benjaminite",
+      "position": "an Ethiopian by birth, perhaps an Israelite by profession, or an Israelite so called",
+      "holders": [
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "the same as the soldier who refused the reward, or one of the ten young men (Jewish teachers and others, as Gill reports)",
       "holders": [
        "John Gill"
       ]
@@ -1428,14 +1534,14 @@
   ],
   "outliers": [],
   "themes": [
-   "the disposable messenger",
-   "the Cushite",
-   "the full truth entrusted to a slave"
+   "Cushi the messenger",
+   "who he was",
+   "what he had seen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1454,7 +1560,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.54
+    "expansion": 0.99
    }
   }
  },
@@ -1463,37 +1569,57 @@
    "John Gill",
    "Keil and Delitzsch",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D: 'let whatever will happen'; Ahimaaz outran the Cushite. Ellicott: 'no tidings ready' means no message sufficient for a special runner."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: he could not be easy though a messenger was sent, but pressed Joab still."
+    "summary": "Gill: Joab is fond of him and sees no reward or audience for a late runner."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D: \"no striking message for thee\"; Ellicott: \"no tidings sufficient\"; K&D argue the route proves the battle west of the Jordan."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: perhaps vanity in his running, perhaps tenderness to prepare the king gradually — Henry holds both."
+    "summary": "Poole: \"my son\" speaks of his youth and Joab's tender affection."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does \"no tidings ready\" mean?",
+    "sides": [
+     {
+      "position": "no striking or sufficient message, since Cushi has already gone",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "no tidings leading to profit (Septuagint), or \"thou wilt not be a bearer of good tidings\" (Vulgate)",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "Ahimaaz's persistence",
-   "'no tidings ready'",
-   "two motives for running"
+   "Ahimaaz presses",
+   "my son",
+   "tidings ready"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1511,40 +1637,66 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.6
+    "expansion": 0.88
    }
   }
  },
  "23": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: 'the way of the plain' means the circuit/surrounding country (Nehemiah 12:28) — a longer but smoother road, so Ahimaaz outran the Cushite; K&D: David sat between the gates."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: being importunate, Ahimaaz was granted leave to run."
+    "summary": "Gill: the plain road was longer but easier; Cushi took the shorter mountain way."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott: the word means \"circuit\"; JFB: a region called ciccar, a descent from Mahanaim, or a manner of running."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the plain road was smoother and easier, though longer."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is \"the way of the plain\"?",
+    "sides": [
+     {
+      "position": "a longer, smoother road, not necessarily in the Jordan valley",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "the circle or region of the Jordan, perhaps a place in Gilead, or a manner of running",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the footrace",
-   "'the way of the plain'",
-   "geography defended"
+   "the way of the plain",
+   "a smoother road",
+   "overrunning Cushi"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1562,52 +1714,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.21
+    "expansion": 1.14
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "John Wesley",
-   "Matthew Henry"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D: two gates with a small court between; JFB: the tower-house over the gate and a watchtower; JFB on David's grief as a father."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Mahanaim had two walls and two gates; David sat between them waiting for news."
+    "summary": "Gill: David sat waiting between the two walls' gates while the watchman looked from the roof."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: David in the seat of justice, a sentinel on the turret; Wesley: the double gates for security, the king seated to hear tidings."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "K&D: the two gates are the outer and inner city gate, with a court between where the king waited."
+    "summary": "Clarke: perhaps the seat of justice, with a sentinel's turret; Wesley: the gates were thick and double for security."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: David stayed at Mahanaim on the border, sitting in the gate expecting to hear."
+    "summary": "Poole: the watchman at the top of the tower, as at Jezreel."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the two gates",
+   "between the two gates",
    "the watchman",
-   "the waiting king"
+   "a man running alone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1625,7 +1778,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.69
+    "expansion": 0.9
    }
   }
  },
@@ -1633,37 +1786,44 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke"
+   "Adam Clarke",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: one runner alone means an express, since a rout would bring many; his haste was a sign."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "K&D: a lone runner means good news, for a flight would have shown many fugitives."
+    "summary": "K&D: \"if he is alone there is good news\"; the second runner is also a good messenger."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: 'if he be alone, there is tidings' — that is, good tidings; a lost battle scatters men in all directions."
+    "summary": "Clarke: tidings here means good tidings, because a lost battle would send men running everywhere."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill: the watchman called from the tower to the king seated between the gates."
+    "summary": "Poole: a lone runner is sent with a special message; fugitives would be many."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the lone runner",
-   "reading the field",
-   "dramatic irony"
+   "a man running alone",
+   "the king reads the signs",
+   "good tidings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1681,45 +1841,35 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.5
+    "expansion": 1.47
    }
   }
  },
  "26": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "K&D: a second lone runner, also read as a herald; the watchman recognises Ahimaaz's running."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the watchman saw another man running, at a further distance."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Ahimaaz so good a man that his message is presumed good; a wish that gospel tidings came by good men."
+    "summary": "Gill: the second runner also alone, hence another messenger; the custom of sending one after another."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the second runner",
-   "confidence in the messenger",
-   "the news drawing near"
+   "the porter",
+   "messenger after messenger"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1737,7 +1887,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.94
+    "expansion": 2.29
    }
   }
  },
@@ -1745,37 +1895,57 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "K&D: recognised by his swiftness; Joab would not have sent so good a man with bad news."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: 'me thinketh' means 'I see, I perceive; so it appears to me.'"
+    "summary": "Gill: Ahimaaz was famous for his running; the king trusts his courage and goodwill."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "K&D: recognised by his running; Joab would not have chosen him to bring other than good news."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: Ahimaaz known by his running and reputed good; the king's sound reasoning is about to fail him."
+    "summary": "Poole: he loves me well and would not bring me evil tidings."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Why did the king trust that Ahimaaz brought good news?",
+    "sides": [
+     {
+      "position": "his own character and goodwill to the king",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Joab would not have chosen him for any other news",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "recognised by his running",
-   "the good messenger",
-   "irony of misplaced confidence"
+   "the running of Ahimaaz",
+   "a good man",
+   "good tidings expected"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1791,10 +1961,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "9.14x against a 44-word key; the king's confidence and Ahimaaz's repute are grounded in Henry's block and in the neighbouring keys. Graded B so the stretch is on record.",
-    "expansion": 9.14
+    "expansion": 1.27
    }
   }
  },
@@ -1803,38 +1972,38 @@
    "John Gill",
    "Keil and Delitzsch",
    "Charles Ellicott",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: \"peace\" as a blessing on the king; he gives the victory to the LORD as a priest."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D and Ellicott: 'Shalom!' — Peace — the eager cry, then a reverent prostration and a distinct announcement of the victory."
+    "prevalence": "majority",
+    "summary": "K&D and Ellicott: \"Shalom\", the eager greeting; he falls down in reverence and announces the victory."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: as a priest he gives God the glory; blessing God prepares David for 'the approaching news of its allay.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: he called out with a loud voice as soon as he came within hearing."
+    "summary": "Poole: \"delivered up\" means into thy hand and power, or to destruction."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "'Peace!'",
-   "giving God the glory",
-   "thanksgiving before grief",
-   "the significant silence"
+   "peace",
+   "Blessed be the LORD",
+   "falling down before the king"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1852,7 +2021,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.59
+    "expansion": 1.67
    }
   }
  },
@@ -1862,46 +2031,53 @@
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Ahimaaz concealed what he knew, an evasion for which he cannot be excused from lying."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D: Ahimaaz spoke as if sent before the fate was known; Ellicott: he 'skilfully, though untruthfully, evades the question.'"
+    "prevalence": "majority",
+    "summary": "K&D: his answer spoke as if sent before Absalom's fate was known; Ellicott: a skilful, untruthful evasion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: probably Ahimaaz did not know of the death; others think he knew and told an untruth to spare David."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: David's question shows he cared more for Absalom than for the army's success."
+    "summary": "Clarke: he may not have known; others think he knew all and told an untruth."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: Ahimaaz left the matter doubtful, referring the king to the next messenger, lest the blow fall too suddenly."
+    "summary": "Poole: he seems to tell an untruth, though his words might be true as far as the particulars go."
    }
   ],
   "debates": [
    {
-    "question": "Did Ahimaaz not know of Absalom's death, or did he dissemble?",
+    "question": "Did Ahimaaz lie when he said he knew not what the tumult was?",
     "sides": [
      {
-      "position": "he honestly did not yet know the outcome",
+      "position": "he knew Absalom was dead and told an untruth or evasion",
       "holders": [
-       "Adam Clarke",
-       "Keil and Delitzsch"
+       "John Gill",
+       "Matthew Poole",
+       "Charles Ellicott"
       ]
      },
      {
-      "position": "he knew and gently evaded, to spare the king",
+      "position": "he probably did not know that Absalom was dead",
       "holders": [
-       "Charles Ellicott",
-       "Matthew Henry"
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "his words, taken literally, said only what he had seen",
+      "holders": [
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -1909,15 +2085,16 @@
   ],
   "outliers": [],
   "themes": [
-   "'Is the young man safe?'",
-   "the evasion",
-   "a father who forgets he is a king"
+   "is the young man safe",
+   "a great tumult",
+   "a lie or an evasion",
+   "the king cares only for Absalom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1935,7 +2112,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.1
+    "expansion": 0.97
    }
   }
  },
@@ -1948,38 +2125,33 @@
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: the king set him aside to learn the true state of things from both messengers."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "K&D: 'Turn, and stand here,' that he might hear the further news from the Cushite."
+    "summary": "K&D: the king wanted the Cushite's further news."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: David meant to confront two messengers and compare their accounts."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: Ahimaaz to stand by until the other came, that David might learn the true state from both."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Ahimaaz, having delivered his message, refers the king to the next runner for a fuller account."
+    "summary": "Clarke: the king meant to compare the two accounts."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "comparing the accounts",
-   "the king's prudence",
-   "the deferred blow"
+   "stand aside",
+   "two messengers compared"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1997,40 +2169,41 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Removed a Rule 2 violation: “and the witnesses, though brief, read the command as…” narrated the brevity of the commentary.",
-    "expansion": 1.59
+    "expansion": 1.62
    }
   }
  },
  "31": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "K&D: the Cushite proclaims that the Lord has procured the king justice out of the hand of all who rose against him."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the Cushite came 'a little after' the swifter Ahimaaz."
+    "summary": "Gill: Cushi brings good news; the LORD has avenged the king on all who rose against him."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "K&D: the LORD has procured justice for the king out of the hand of all who rose up against him; compare the words of Ahimaaz in verse 19."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the second report",
-   "the Lord has avenged the king",
-   "the unanswered question"
+   "Cushi's tidings",
+   "the LORD avenges",
+   "victory announced"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2048,7 +2221,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.79
+    "expansion": 1.52
    }
   }
  },
@@ -2057,37 +2230,44 @@
    "John Gill",
    "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D: the death is 'indicated clearly enough' in the courteous wish; Ellicott: the Cushite answers plainly, not appreciating the king's feelings."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: David repeats the question, showing what lay nearest his heart."
+    "summary": "Gill: the king's first thought was Absalom; Cushi's answer told his death in words that blamed no one."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D and Ellicott: the death was indicated clearly, though courteously, by a messenger who did not weigh the king's feelings."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: this fixation on Absalom merited Joab's later reproof (2 Samuel 19:5)."
+    "summary": "Clarke: the king's only solicitude was Absalom, which Joab later reproved."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: \"May they perish and be cut off, as he is.\""
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the veiled announcement",
-   "'as that young man is'",
-   "courteous but plain truth"
+   "is the young man safe",
+   "as that young man is",
+   "the king's one question"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2105,7 +2285,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.36
+    "expansion": 1.52
    }
   }
  },
@@ -2114,65 +2294,72 @@
    "John Gill",
    "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Matthew Henry"
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "K&D: paternal weakness and anger at Joab blind David to Absalom's guilt and to God's penal justice; Ellicott: grief sharpened by his own sin, yet 'criminally weak.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: blamable for over-fond love and quarrelling with divine justice, yet a shadow of the Saviour who died for his enemies."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke hopes Absalom may have implored mercy while hanging; Wesley thinks the cry rather the effect of strong, unadvised passion."
+    "prevalence": "majority",
+    "summary": "K&D: passionate and sinful sorrow from excessive tenderness and anger at Joab; Ellicott: his own sin lay behind the grief, yet he was criminally weak."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the king was greatly troubled, his affections and passions stirred."
+    "summary": "Gill: natural affection indulged too far, perhaps with care for Absalom's state."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "majority",
+    "summary": "Wesley and Clarke: a deep sense of his eternal state, or strong passion; Clarke offers a charitable conjecture of mercy for Absalom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: he retired to give himself wholly to lamentation, perhaps from a sense of Absalom's eternal state."
    }
   ],
   "debates": [
    {
-    "question": "Did David's grief spring from concern for Absalom's soul, or from blamable passion?",
+    "question": "What lay behind David's wish that he had died in Absalom's place?",
     "sides": [
      {
-      "position": "a tender hope for Absalom's eternal state",
+      "position": "a deep concern for Absalom's eternal state and his own part in the sin",
       "holders": [
-       "Adam Clarke"
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill"
       ]
      },
      {
-      "position": "the effect of excessive passion and paternal weakness",
+      "position": "strong passion and natural affection indulged to excess",
       "holders": [
-       "Matthew Henry",
+       "John Gill",
        "John Wesley",
-       "Charles Ellicott",
-       "Keil and Delitzsch"
+       "Keil and Delitzsch",
+       "Charles Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone suggests Absalom may have sought God's mercy while hanging in the tree, as a charitable conjecture."
+   }
+  ],
   "themes": [
-   "David's lament",
-   "'would God I had died for thee'",
-   "father versus king",
-   "a shadow of Christ's love"
+   "O my son Absalom",
+   "would God I had died for thee",
+   "excessive grief",
+   "a father's love"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -2191,7 +2378,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.32
+    "expansion": 0.61
    }
   }
  }
