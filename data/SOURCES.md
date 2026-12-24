@@ -88,6 +88,14 @@ changed, or removed. Include the commit hash or version tag so re-syncs are not 
 - **Last pulled:** 2026
 - **Commit/version:** n/a (file download, not a git repo)
 
+### BSB cross-references (curated set)
+- **Source:** https://bereanbible.com/bsb_usfm.zip (Berean Standard Bible USFM: footnote and section-heading references)
+- **Build script:** `python -X utf8 scripts/crossrefs/build-bsb-refs.py bsb_usfm.zip`
+- **Data path:** `data/crossrefs-curated/bsb.json`
+- **License:** Public domain (Berean terms, 2023-04-30: all files offered for download are dedicated to the public domain)
+- **Last pulled:** 2026-12-23
+- **Plan:** docs/plans/crossref-strength.md
+
 ---
 
 ## Commentaries

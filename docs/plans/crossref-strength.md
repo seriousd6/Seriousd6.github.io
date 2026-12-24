@@ -1,0 +1,68 @@
+# Cross-references: a curated strong set and our own evaluation
+
+David, 2026-12-23: "I think some of these cross references are weak, where do they come from?" and, after hearing the
+sources, "check the BSB cross references, and we will build our own curated strong set from open source, and our own
+evaluation".
+
+## The problem
+
+Almost every link on the site is OpenBible.info's (CC BY 4.0): the Treasury of Scripture Knowledge (TSK, 1830s) plus
+readers' votes. The TSK lists every link anyone might want, so many are one shared word or a broad theme. Of its
+341,279 links, 38% have 1-2 votes, 49% 3-9, 11% 10-49 and 1% 50 or more. Votes are the only strength the explorer
+knows, and a verse's own list shows all of its links, the weakest too.
+
+## Open sources
+
+| Source | Licence | What it gives | Size |
+|---|---|---|---|
+| OpenBible cross-references (TSK + votes) | CC BY 4.0 | coverage, readers' votes | 341,279 |
+| BSB cross-references (`data/crossrefs-curated/bsb.json`, from bsb_usfm.zip) | public domain | hand-chosen: quotations (q), explanatory notes (n), section-heading links (h) | 3,580 (714 q, 840 n, 2,026 h) |
+| The site's study notes (`data/ot-in-nt`, `data/echoes`, `data/parallels`) | site's own, AI-assisted | kinds: quotation, prophecy and fulfilment, type, allusion, theme, parallel | ~14,000 |
+| Strong's-tagged text (`data/interlinear`) and the BSB text | public domain | our own word test: what the two passages share | every verse |
+
+Looked at and left out: the enhanced TSK (670,558 links, more of the loose kind, conditional licence); the ESV,
+NA28/UBS, Thompson and Logos sets (licensed); Scofield 1917 and Cambridge KJV margins (public domain, but no usable
+digital data, and Scofield's would need a tradition label).
+
+The BSB's heading links are not all strong (Psalm 21's heading lists all of Proverbs 21 for "the king's heart"), so
+every source is a signal to be weighed, not a verdict.
+
+## The method
+
+1. **Signals for every link** (`scripts/crossrefs/build-strength.py`, to come): readers' votes; listed from both
+   sides in the TSK; in the BSB's references (and which kind); a kind in the site's study notes; the same five words
+   in a row; shared rare words. That means Hebrew or Greek lemmas within a Testament, and English words across the
+   two, each weighted by how rare it is and scaled by the passages' length, so a whole-chapter target does not win
+   by size.
+2. **Our own evaluation.** A sample of about 400 links, drawn evenly from each vote band and each Testament pairing,
+   plus BSB-only and notes-only links. Each link is judged blind to its votes and sources by two independent
+   readers (Sonnet helpers, at most two at a time) against one written rubric:
+   - **3 Strong:** a quotation, the same event told twice, a prophecy and the event it names, or the same
+     distinctive phrase, name or rite.
+   - **2 Real:** a clear allusion or the same specific subject (person, place, promise, law) that a reader sees once
+     shown.
+   - **1 Loose:** only a common word or a broad theme (love, sin, heaven, praise).
+   - **0 None:** no connection a reader can see.
+
+   Where the two disagree by more than one step, a third read settles it. Their agreement is reported (Cohen's
+   kappa). The rubric judges what the two texts visibly share, not doctrine. Whether a link is a type or a
+   prophecy stays with the kinds and N - theology's wording.
+3. **A score from the signals,** fitted on half the judged sample and tested on the other half. Each link gets a
+   tier:
+   - **Strong:** mostly 3s.
+   - **Good:** mostly 2 or better.
+   - **Loose:** the rest.
+
+   Each tier's measured precision is written on the About page beside the method.
+4. **The explorer and lists:** by default show Strong and Good, plus any link with a kind, with a "Show loose links
+   too" switch. The vote slider stays for readers who want it. The reader's cross-reference panel is B - Reader's
+   lane; offer them the tiers.
+
+## Pieces
+
+- [x] BSB cross-references extracted (`scripts/crossrefs/build-bsb-refs.py`)
+- [ ] Signals for every link
+- [ ] Judged sample, two readers, agreement
+- [ ] Fitted score, tiers, measured precision
+- [ ] Explorer: tiers by default; About page: the method and its numbers
+- [ ] Offer the tiers to B - Reader and B - Mgr
