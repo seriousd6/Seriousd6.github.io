@@ -2,6 +2,7 @@
 // WorkshopApp.astro — the Original Languages page shell, shared by /ol/word/ and /ol/verse/.
 // workshop.js takes its mode from the path, so the markup is the same for both.
 import Base from '../layouts/Base.astro';
+import PassagePreload from './PassagePreload.astro';
 const { title, description } = Astro.props;
 // workshop.js adds these from the path once it runs (_solo); here from the start, since the solo
 // page has no top padding and the late class moved the whole page up 64 px.
@@ -11,6 +12,7 @@ const solo = Astro.url.pathname.startsWith('/ol/word') ? 'word' : Astro.url.path
 <Base title={title} description={description} bodyAttrs={{"class": solo ? `ws-body sw-solo sw-solo-${solo}` : "ws-body"}} bibleUi={false} appJs={false} footer={false}>
 <Fragment slot="head-end">
 <link rel="stylesheet" href="../../assets/css/workshop.css">
+{solo === 'verse' && <PassagePreload strongs />}
 </Fragment>
 <main id="workshop-container" class="ws-page">
     <h1 class="sr-only">{title.split(' — ')[0]}</h1>

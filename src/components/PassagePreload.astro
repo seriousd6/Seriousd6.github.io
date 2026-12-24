@@ -1,0 +1,34 @@
+---
+// Starts the downloads a passage page always waits for, from the head, before any script runs.
+// The reader, the verse page and Passage Study draw their text with script, and the script fetched these
+// one after another: page, scripts, the four core lists, then the passage's book. On a slow phone
+// network that was 3 to 4 round trips before the text (cold Lighthouse LCP 3.0 s on the reader, 3.4 s on
+// the verse page; UX review F6, 2026-12-23). Here the core lists start with the page, and a tiny script
+// reads ?ref= and starts the book's file too (and, for the verse page, its dictionary entries).
+// as="fetch" with crossorigin="anonymous" matches the scripts' plain fetch(), so nothing is fetched twice.
+// CHANGE? If core.js moves these files or the version key (bsw_version), change them here too.
+import fs from 'node:fs';
+interface Props { strongs?: boolean }
+const { strongs = false } = Astro.props;
+const names: Record<string, string> = {};
+for (const b of JSON.parse(fs.readFileSync('./data/bible/books.json', 'utf8'))) {
+  for (const k of [b.name, b.id, ...(b.abbrevs || [])]) names[String(k).toLowerCase().replace(/[^a-z0-9]/g, '')] = b.id;
+}
+const core = ['/data/books-content.json', '/data/topics.json', '/data/versions/versions.json', '/data/bible/books.json'];
+---
+{core.map((href) => <link rel="preload" href={href} as="fetch" crossorigin="anonymous" />)}
+<script is:inline define:vars={{ names, strongs }}>
+(function () {
+  try {
+    var ref = new URLSearchParams(location.search).get('ref') || '';
+    var m = ref.trim().match(/^(.*?)\s*\d+(?:\s*[:.]\s*\d+.*)?$/);
+    var id = m && names[m[1].toLowerCase().replace(/[^a-z0-9]/g, '')];
+    if (!id) return;
+    var v = null; try { v = localStorage.getItem('bsw_version'); } catch (e) {}
+    if (!v || v === 'HEB-GRK') v = 'BSB';
+    var add = function (href) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = href; document.head.appendChild(l); };
+    add('/data/bible/' + encodeURIComponent(v) + '/' + id + '.json');
+    if (strongs) add('/assets/strongs/book/' + id + '.json');
+  } catch (e) {}
+})();
+</script>

@@ -81,6 +81,23 @@ export function wireRefLinks(root) {
   });
 }
 
+// Text nodes the reference taggers may read: every one of them needs a digit, so text without one is
+// passed over, and skipped elements take their whole subtree with them (one test per element, in place
+// of a closest() for every text node: 58 ms on /library/ at 4x slowdown, four walks a page).
+var _REF_SKIP = { script:1, style:1, code:1, pre:1, textarea:1, a:1, button:1, select:1, option:1, label:1 };
+var _REF_SKIP_SEL = '[data-ref], .bsw-tooltip, .bsw-modal-backdrop';
+function _refTextNodes(minLen) {
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+    acceptNode: function (node) {
+      if (node.nodeType === 1) return (_REF_SKIP[node.tagName.toLowerCase()] || node.matches(_REF_SKIP_SEL)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP;
+      return node.nodeValue.length > minLen && /\d/.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
+    }
+  });
+  var nodes = [], n;
+  while ((n = walker.nextNode())) nodes.push(n);
+  return nodes;
+}
+
 // ── autoTagRefs ──────────────────────────────────────────────────────────
 // INTENT: Walks all text nodes in the document body and turns plain-text Bible
 //   references into clickable .ref links. The TreeWalker's acceptNode filter
@@ -111,27 +128,8 @@ export function autoTagRefs() {
 
   // Matches "Book Ch:V" with optional verse range.
   var REF_RE = /\b((?:[1-4]\s+)?[A-Za-z]+(?:\s+[A-Za-z]+){0,3})\s+(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?/g;
-  // Tags to skip — we don't want to nest links or tag code samples.
-  var SKIP   = { script:1, style:1, code:1, pre:1, textarea:1, a:1, button:1, select:1, option:1, label:1 };
-
-  var walker = document.createTreeWalker(
-    document.body,
-    NodeFilter.SHOW_TEXT,
-    {
-      acceptNode: function (node) {
-        var el = node.parentElement;
-        if (!el) return NodeFilter.FILTER_REJECT;
-        if (SKIP[el.tagName.toLowerCase()]) return NodeFilter.FILTER_REJECT;
-        // Don't tag inside existing ref links, the tooltip, or the modal backdrop.
-        if (el.closest('[data-ref], .bsw-tooltip, .bsw-modal-backdrop')) return NodeFilter.FILTER_REJECT;
-        return NodeFilter.FILTER_ACCEPT;
-      }
-    }
-  );
-
-  var nodes = [];
-  var n;
-  while ((n = walker.nextNode())) { if (n.nodeValue.length > 4) nodes.push(n); }
+  // Links, buttons, code and form controls are skipped (_refTextNodes), so links never nest.
+  var nodes = _refTextNodes(4);
 
   nodes.forEach(function (textNode) {
     var text = textNode.nodeValue;
@@ -223,20 +221,7 @@ export function autoTagChapterRefs() {
   if (!bookLookup || !metaBooks) return;
   // Matches "Genesis 1" or "Romans 5-8" but NOT "John 3:16" (the :16 excludes it).
   var BOOK_CH_RE = /\b((?:[1-4]\s+)?[A-Za-z]+(?:\s+[A-Za-z]+){0,3})\s+(\d+)(?:\s*[-–]\s*(\d+))?(?!\s*[:\d])/g;
-  var SKIP = { script:1, style:1, code:1, pre:1, textarea:1, a:1, button:1, select:1, option:1, label:1 };
-
-  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-    acceptNode: function (node) {
-      var el = node.parentElement;
-      if (!el) return NodeFilter.FILTER_REJECT;
-      if (SKIP[el.tagName.toLowerCase()]) return NodeFilter.FILTER_REJECT;
-      if (el.closest('[data-ref], .bsw-tooltip, .bsw-modal-backdrop')) return NodeFilter.FILTER_REJECT;
-      return NodeFilter.FILTER_ACCEPT;
-    }
-  });
-
-  var nodes = []; var n;
-  while ((n = walker.nextNode())) { if (n.nodeValue.length > 3) nodes.push(n); }
+  var nodes = _refTextNodes(3);
 
   nodes.forEach(function (textNode) {
     var text = textNode.nodeValue;
@@ -323,20 +308,7 @@ export function autoTagChapterRefs() {
 //   confirm "3:16" (without "John") auto-links to the modal for John 3:16.
 export function autoTagBareRefs(bookId, bookName) {
   var BARE_RE = /\b(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?/g;
-  var SKIP    = { script:1, style:1, code:1, pre:1, textarea:1, a:1, button:1, select:1, option:1, label:1 };
-
-  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-    acceptNode: function (node) {
-      var el = node.parentElement;
-      if (!el) return NodeFilter.FILTER_REJECT;
-      if (SKIP[el.tagName.toLowerCase()]) return NodeFilter.FILTER_REJECT;
-      if (el.closest('[data-ref], .bsw-tooltip, .bsw-modal-backdrop')) return NodeFilter.FILTER_REJECT;
-      return NodeFilter.FILTER_ACCEPT;
-    }
-  });
-
-  var nodes = []; var n;
-  while ((n = walker.nextNode())) { if (n.nodeValue.length > 2) nodes.push(n); }
+  var nodes = _refTextNodes(2);
 
   nodes.forEach(function (textNode) {
     var text = textNode.nodeValue;
@@ -406,20 +378,7 @@ export function autoTagBareRefs(bookId, bookName) {
 //   confirm they become clickable whole-chapter .ref links after load.
 export function autoTagBareChapters(bookId, bookName) {
   var CHAP_RE = /\b[Cc]hap?\.?\s*(\d+)(?:\s*[-–]\s*(\d+))?/g;
-  var SKIP    = { script:1, style:1, code:1, pre:1, textarea:1, a:1, button:1, select:1, option:1, label:1 };
-
-  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-    acceptNode: function (node) {
-      var el = node.parentElement;
-      if (!el) return NodeFilter.FILTER_REJECT;
-      if (SKIP[el.tagName.toLowerCase()]) return NodeFilter.FILTER_REJECT;
-      if (el.closest('[data-ref], .bsw-tooltip, .bsw-modal-backdrop')) return NodeFilter.FILTER_REJECT;
-      return NodeFilter.FILTER_ACCEPT;
-    }
-  });
-
-  var nodes = []; var n;
-  while ((n = walker.nextNode())) { if (n.nodeValue.length > 2) nodes.push(n); }
+  var nodes = _refTextNodes(2);
 
   nodes.forEach(function (textNode) {
     var text = textNode.nodeValue;

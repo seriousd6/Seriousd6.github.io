@@ -711,6 +711,7 @@ export function markVersionLang(el, versionId, bookId) {
 var _MKT_TIER = { 'MKT-L': 'literal', 'MKT-M': 'mediating', 'MKT-T': 'thought' };
 var _MKT_ROOT = _resolve('../../data/translation/draft');
 
+var _bookInflight = {};
 export function loadBook(version, bookId) {
   var marks = version === ORIGINAL ? originalMarks() : 'all';
   var key = version + ':' + bookId + (marks === 'all' ? '' : ':' + marks);
@@ -719,11 +720,12 @@ export function loadBook(version, bookId) {
       ? Promise.resolve(bookCache[key])
       : Promise.reject(new Error('cached miss'));
   }
+  if (_bookInflight[key]) return _bookInflight[key];   // two callers at once share one download
   var tier = _MKT_TIER[version];
   var url = tier
     ? _MKT_ROOT + '/' + tier + '/' + bookId + '.json'
     : DATA_ROOT + '/' + version + '/' + bookId + '.json';
-  return fetch(url)
+  var p = _bookInflight[key] = fetch(url)
     .then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
@@ -745,6 +747,8 @@ export function loadBook(version, bookId) {
       bookCache[key] = null;
       throw err;
     });
+  p.then(function () { delete _bookInflight[key]; }, function () { delete _bookInflight[key]; });
+  return p;
 }
 
 // ── loadCrossRefs ─────────────────────────────────────────────────────────

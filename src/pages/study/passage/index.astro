@@ -3,10 +3,12 @@
 // On the Desk it is a linkable panel that follows a reader; standalone it
 // studies ?ref= directly. The in-reader drawer remains for single-window use.
 import Base from '../../../layouts/Base.astro';
+import PassagePreload from '../../../components/PassagePreload.astro';
 ---
 
 <Base entry="study-panel" title={"Passage Study — Kingdom Bible Study"} description={"Passage study: outline, speakers, key words, places, context, cross references, and echoes for any chapter."} bodyAttrs={{"class":"study-solo"}} footer={false}>
 <Fragment slot="head-end">
+<PassagePreload />
 <link rel="stylesheet" href="/assets/css/reader.css">
 <link rel="stylesheet" href="/assets/css/reader-study.css">
 </Fragment>
