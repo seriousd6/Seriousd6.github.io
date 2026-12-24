@@ -4,45 +4,73 @@
     "voices": [
       "John Gill",
       "John Wesley",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
       "Adam Clarke",
-      "Keil and Delitzsch",
+      "Matthew Henry",
       "Charles Ellicott",
-      "Matthew Henry"
+      "Keil and Delitzsch"
     ],
     "schools": [
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill rules out two readings: the phrase points not back to the psalm of the preceding chapter but forward, and cannot mean the last words David…"
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB: the last words are the last David spoke under inspiration, or his last poem; Poole answers the charge of arrogance."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley takes the second, that these are not simply the last he spoke but the last he spake by the Spirit of God, assisting and directing…; Clarke narrows it to form, supposing the last poetical composition to be meant — David might have spoken many words after these in prose, but none…"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch hold that the introduction rests, in form and in substance, upon Balaam's last sayings concerning the future history of Israel ( Numbers 24:3…; Ellicott reaches the parallel through a single word, noting that the term rendered said, used twice here, is a peculiar form employed…"
+        "summary": "Wesley takes the last words he spoke by the Spirit; Clarke the last poetical composition."
       },
       {
         "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Henry takes the son of Jesse for the meanness of David's origin, and draws the lesson that it is good for those advanced to be corner-stones…"
+        "summary": "Henry: the last will and testament of David, a legacy beside the last words of Jacob and Moses."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch read the preface beside Balaam in Numbers 24 and the special form of the word said."
       }
     ],
-    "debates": [],
-    "outliers": [],
+    "debates": [
+      {
+        "question": "What are the last words of David?",
+        "sides": [
+          {
+            "position": "The last he spoke by the Spirit",
+            "holders": [
+              "Gill",
+              "Wesley",
+              "Poole"
+            ]
+          },
+          {
+            "position": "His last poetical composition",
+            "holders": [
+              "Clarke",
+              "JFB (as one option)"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [
+      {
+        "voice": "Gill",
+        "note": "Reports that Jewish teachers, citing Maimonides, grant the Holy Spirit but not prophecy, while the Targum calls the words a prophecy of the Messiah."
+      }
+    ],
     "themes": [
       "last words",
       "inspiration",
-      "Messianic prophecy",
-      "David the psalmist"
+      "sweet psalmist of Israel",
+      "Balaam"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
+      "generated": "2026-12-23",
       "grade": "A",
       "checks": [
         "length",
@@ -61,7 +89,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.17
+        "expansion": 0.12
       }
     }
   },
@@ -70,39 +98,47 @@
     "voices": [
       "John Gill",
       "Adam Clarke",
+      "John Wesley",
+      "Matthew Poole",
       "Charles Ellicott",
-      "John Wesley"
+      "Jamieson, Fausset and Brown",
+      "Keil and Delitzsch",
+      "Matthew Henry"
     ],
     "schools": [
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill takes it to reach back over everything he ever composed"
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB: the matter and the very words of the psalms were given by the Spirit, not David's genius or learning."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke divides the sentence and refuses to let either half absorb the other; Wesley widens the scope backwards across the psalter"
+        "summary": "Clarke and Wesley: both the matter and the words were directly inspired."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: David avows his inspiration, which honours the Psalms for use in devotion."
       },
       {
         "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott reaches the same destination by a shorter road, observing that in keeping with the preceding sentence this clause and the one beside it assert as…"
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: the most explicit assertion of divine inspiration; the saying itself begins at verse 3."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "verbal inspiration",
-      "the Spirit of the Lord",
-      "prophecy",
-      "words and matter"
+      "inspiration",
+      "the Spirit of the LORD",
+      "his word in my tongue"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
+      "generated": "2026-12-23",
+      "grade": "B",
       "checks": [
         "length",
         "refs-linked",
@@ -120,7 +156,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.79
+        "expansion": 1.16
       }
     }
   },
@@ -129,42 +165,80 @@
     "pericope_label": "He that ruleth in the fear of God, and the morning without clouds",
     "voices": [
       "John Gill",
+      "Matthew Henry",
+      "Matthew Poole",
       "John Wesley",
       "Adam Clarke",
       "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
       "Keil and Delitzsch"
     ],
     "schools": [
       {
         "school": "reformed",
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB read the ruler as the duty of kings and as the Messiah; Gill hears the Son and Spirit in the divine names."
+      },
+      {
+        "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Gill takes the God of Israel to be the covenant God of Israel literally considered, and also the covenant God and Father of the whole spiritual…"
+        "summary": "Henry: the king's duty first, then Christ the light and the tender grass."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley makes it the strength and defence and protector of his people — manifested, he adds, in God's directing kings and rulers so to manage their…; Clarke makes the Rock the Fountain whence Israel was derived, Wesley makes it the strength and defence and protector of his people — manifested, he…"
+        "summary": "Wesley and Clarke: the two tables of a king's duty; Clarke, Christ rules hearts by the fear of God."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Ellicott concedes that the original is exceedingly elliptical both here and in the next verse, but holds the English gives the true sense, and calls this…; Keil and Delitzsch rule out one construction of the next verse on grounds of theology rather than grammar"
+        "summary": "Keil and Delitzsch take the ruler as the Messiah and verse 4 as an independent thought; Ellicott ties it to Nathan's promise."
       }
     ],
-    "debates": [],
-    "outliers": [],
+    "debates": [
+      {
+        "question": "Who is the just ruler of verse 3?",
+        "sides": [
+          {
+            "position": "A rule for kings, Solomon first",
+            "holders": [
+              "Gill",
+              "Poole",
+              "Wesley",
+              "Henry"
+            ]
+          },
+          {
+            "position": "The Messiah",
+            "holders": [
+              "Keil and Delitzsch",
+              "Gill",
+              "Poole",
+              "Henry",
+              "Clarke"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [
+      {
+        "voice": "Keil and Delitzsch",
+        "note": "Reject joining verse 4 to verse 3 as \"when one rules justly, as I do\", because it overlooks Nathan's promise."
+      }
+    ],
     "themes": [
-      "just government",
-      "the fear of God",
-      "Rock of Israel",
-      "Messianic ruler",
-      "light of the morning"
+      "just ruler",
+      "fear of God",
+      "Messiah",
+      "morning without clouds",
+      "Rock of Israel"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
+      "generated": "2026-12-23",
+      "grade": "B",
       "checks": [
         "length",
         "refs-linked",
@@ -182,176 +256,81 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.75
+        "expansion": 0.16
       }
     }
   },
   "5": {
     "pericope_label": "The everlasting covenant with David's house",
     "voices": [
-      "John Wesley",
+      "Charles Ellicott",
       "Keil and Delitzsch",
       "Adam Clarke",
-      "Charles Ellicott",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley reads it the same way and makes the admission explicit: God knows that neither David nor his children had lived and ruled as they should…; Clarke arrives at the same place by a change of vowels, reading the word not as so but as established, and taking the whole verse as…"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch hold that the first and last clauses can only be made to yield a sense in harmony with the context by being taken…; Ellicott sets the two options side by side and then declines the fashionable one"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill expects the house to be firm and stable in the Messiah who should spring from him, and Clarke holds that all is sure with respect…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "everlasting covenant",
-      "sure mercies of David",
-      "covenant of grace",
-      "David's failing house"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.59
-      }
-    }
-  },
-  "6": {
-    "range": "6-7",
-    "pericope_label": "The worthless as thorns that must be rooted out",
-    "voices": [
       "John Gill",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
       "John Wesley",
-      "Charles Ellicott",
-      "Keil and Delitzsch",
-      "Adam Clarke"
+      "Matthew Henry"
     ],
     "schools": [
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill makes the point by setting the two images against each other: not the tender grass that springs up and flourishes after rain and sunshine, but…"
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB: the concessive reading, David's troubled house and the everlasting covenant fulfilled in the Messiah."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Wesley reads the turn structurally, as the account of the enemies of a kingdom whose nature and stability the preceding verses had settled; Clarke notes that there is no word for sons in the text at all, only the good-for-nothing man, and suggests the reference may be first to…"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott observes that according to the Masoretic punctuation the word stands not in its common form but in the stronger abstract form, meaning worthlessness itself;; Keil and Delitzsch say the same and draw the consequence, that the abstract is stronger than the phrase worthless man and depicts…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "sons of Belial",
-      "thorns",
-      "judgment on the wicked",
-      "worthlessness",
-      "judgment by fire"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.47
-      }
-    }
-  },
-  "8": {
-    "pericope_label": "The catalogue of the mighty men, and the first of the three",
-    "voices": [
-      "Charles Ellicott",
-      "John Wesley",
-      "Matthew Henry",
-      "John Gill",
-      "Keil and Delitzsch",
-      "Adam Clarke"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott accounts for the position: a list of David's chief heroes belongs naturally in the summary closing his reign; Keil and Delitzsch fasten on the heading, where this text has the names of the mighty men and the Chronicles their number — striking, since Chronicles…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley agrees the catalogue, though placed here, was taken long before, which he thinks manifest from Asahel and Uriah being named in it; Clarke gives it as Jashobeam the Hachmonite, and Ellicott concurs, adding that he came to David at Ziklag ( 1 Chronicles 12:1 ) and afterwards became…"
+        "summary": "Wesley and Clarke: the covenant of royalty and of grace; Clarke reads the clauses as a question."
       },
       {
         "school": "puritan-evangelical",
         "prevalence": "single",
-        "summary": "Henry assigns the record four purposes: the honour of David, who trained these men and set them an example of conduct and courage;"
+        "summary": "Henry draws five marks: everlasting, ordered, sure, all our salvation, all our desire."
       },
       {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill sets out three classes: the first and highest of three only, who were general officers;"
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott sets out both readings; Keil and Delitzsch defend the question, resting on 2 Samuel 7."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Is verse 5 a concession or a question?",
+        "sides": [
+          {
+            "position": "Concession: though my house is not so, the covenant stands",
+            "holders": [
+              "Gill",
+              "Poole",
+              "Wesley",
+              "JFB",
+              "Henry",
+              "Ellicott (the ancient versions)"
+            ]
+          },
+          {
+            "position": "Question: is not my house so with God?",
+            "holders": [
+              "Keil and Delitzsch",
+              "Clarke",
+              "Ellicott (most moderns)"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "the mighty men",
-      "textual corruption",
-      "Jashobeam",
-      "religion and courage"
+      "everlasting covenant",
+      "ordered in all things",
+      "my house",
+      "covenant of grace"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
+      "generated": "2026-12-23",
       "grade": "A",
       "checks": [
         "length",
@@ -374,46 +353,53 @@
       }
     }
   },
-  "9": {
-    "range": "9-10",
-    "pericope_label": "Eleazar's stand until his hand clave to the sword",
+  "6": {
+    "range": "6-7",
+    "pericope_label": "The worthless as thorns that must be rooted out",
     "voices": [
-      "Keil and Delitzsch",
-      "John Gill",
-      "Charles Ellicott",
       "Adam Clarke",
-      "John Wesley"
+      "Charles Ellicott",
+      "Keil and Delitzsch",
+      "Matthew Poole",
+      "John Gill",
+      "Jamieson, Fausset and Brown",
+      "John Wesley",
+      "Matthew Henry"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch gloss it the same way, as next to him in rank; Ellicott notes that the Hebrew margin and the Chronicles give Dodo while the text here gives Dodai, as does the passage where he appears as the…"
-      },
-      {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill reads the phrase after him as meaning the next to the Tachmonite, the second worthy of the first class, and Keil and Delitzsch gloss it…"
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB: thorns as the wicked and rebellious enemies of the kingdom, to be removed by force and burned."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke reaches the same battle by a different route, supposing the defiance here to refer to the war in which David slew Goliath; Wesley takes the English as it stands, glossing gone away as fled away, being dismayed at the approach of their enemies — which leaves the two…"
+        "summary": "Wesley and Clarke: God thrusts away the enemies of his kingdom; Clarke the hedger's bill."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry gives three uses: a charge to magistrates, a caution to David's sons, a prediction of the ruin of Christ's enemies."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: Belial as abstract worthlessness; burning at the place where they grow, at the final judgment."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "Eleazar",
-      "the field of Goliath",
-      "standing alone",
-      "textual variants",
-      "perseverance"
+      "sons of Belial",
+      "thorns",
+      "judgment",
+      "fire"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
+      "generated": "2026-12-23",
       "grade": "A",
       "checks": [
         "length",
@@ -432,7 +418,168 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.63
+        "expansion": 0.26
+      }
+    }
+  },
+  "8": {
+    "pericope_label": "The catalogue of the mighty men, and the first of the three",
+    "voices": [
+      "Matthew Henry",
+      "John Wesley",
+      "Matthew Poole",
+      "Charles Ellicott",
+      "John Gill",
+      "Keil and Delitzsch",
+      "C.I. Scofield",
+      "Adam Clarke",
+      "Jamieson, Fausset and Brown"
+    ],
+    "schools": [
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry gives four reasons for the catalogue and says the praise of every victory is God's."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley: religion inspires courage; Clarke, with Kennicott, finds the text of this verse miscopied and reads it by Chronicles."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB harmonise the names and numbers with 1 Chronicles 11."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Ellicott, Keil and Delitzsch and Scofield: the three classes, Jashobeam and the Chronicles text; Joab left out."
+      }
+    ],
+    "debates": [
+      {
+        "question": "How do the eight hundred and the names agree with 1 Chronicles 11:11?",
+        "sides": [
+          {
+            "position": "Two battles, or his men killed some, or two persons",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "The Hebrew of this verse was miscopied; read by Chronicles",
+            "holders": [
+              "Clarke",
+              "Ellicott",
+              "Keil and Delitzsch",
+              "JFB"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "mighty men",
+      "Adino",
+      "Jashobeam",
+      "three classes",
+      "eight hundred"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.06
+      }
+    }
+  },
+  "9": {
+    "range": "9-10",
+    "pericope_label": "Eleazar's stand until his hand clave to the sword",
+    "voices": [
+      "Charles Ellicott",
+      "John Gill",
+      "Matthew Poole",
+      "Adam Clarke",
+      "Keil and Delitzsch",
+      "John Wesley",
+      "Jamieson, Fausset and Brown",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB: Eleazar left alone, his hand clave to the sword, the victory the LORD's."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke: the men of Israel fled; Clarke connects it with the war of Goliath."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: Eleazar defied the Philistines as they had defied Israel; those who quit the field return for spoil."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch compare Chronicles for Pas-dammim and lines dropped there; the cramped hand."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "Eleazar",
+      "Pas-dammim",
+      "hand clave to the sword",
+      "great victory"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.53
       }
     }
   },
@@ -441,42 +588,47 @@
     "pericope_label": "Shammah in the field of lentiles",
     "voices": [
       "John Gill",
-      "Keil and Delitzsch",
       "Charles Ellicott",
+      "Keil and Delitzsch",
       "Adam Clarke",
-      "John Wesley"
+      "John Wesley",
+      "Matthew Poole",
+      "Matthew Henry"
     ],
     "schools": [
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill names him the third of the first three and derives the patronymic from the country, following the Targum in taking it of the mountainous region…"
-      },
-      {
-        "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Keil and Delitzsch treat the form here as a contraction of the longer form that occurs later in the list, and introduce him as the third…; Ellicott records that Josephus, using different vowels, read it as a place name — Lehi, the scene of Samson's exploit ( Judges 15:9 ) — but…"
+        "summary": "Gill and Poole: Shammah defended the field; the lentiles and the barley."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "several",
-        "summary": "Clarke notes that where this text has lentiles the Chronicles has barley, and judges one of the two Hebrew words a probable mistake for the other;; Wesley proposes the same solution and extends it, since the Chronicles ascribes the exploit to Eleazar while implying he had partners — so Eleazar…"
+        "summary": "Wesley and Clarke: lentiles or barley, both in one field."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: Shammah routed a foraging party."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch on the troop, Lehi and the crop."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
       "Shammah",
-      "defending the field",
-      "the small inheritance",
-      "harmonizing the accounts",
-      "standing one's ground"
+      "field of lentiles",
+      "the LORD wrought a great victory"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
+      "generated": "2026-12-23",
+      "grade": "B",
       "checks": [
         "length",
         "refs-linked",
@@ -494,7 +646,7 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.85
+        "expansion": 0.55
       }
     }
   },
@@ -503,40 +655,169 @@
     "pericope_label": "Three go down to David at the cave of Adullam",
     "voices": [
       "John Gill",
-      "Keil and Delitzsch",
+      "Matthew Poole",
       "Charles Ellicott",
+      "Keil and Delitzsch",
+      "Matthew Henry",
       "Adam Clarke"
     ],
     "schools": [
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill reports that some understand the three already named, Josephus among them, on the view that having related particular exploits of theirs the historian now records…"
-      },
-      {
-        "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Keil and Delitzsch argue the opposite from the grammar: because the numeral carries no article here or in the Chronicles, the three intended are not Jashobeam…; Ellicott agrees on the same ground and names his candidates, another three more eminent than the rest of the thirty, two of them no…"
+        "summary": "Gill and Poole: which three of the thirty; harvest time and the cave of Adullam."
       },
       {
         "school": "wesleyan-arminian",
         "prevalence": "single",
-        "summary": "Clarke makes the word an office rather than a count, noting that it can scarcely be said with propriety that we have thirty-seven out of thirty…"
+        "summary": "Clarke: the word thirty may mark an office; the war of 2 Samuel 5."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry places the scene in Saul's reign and takes the second three."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: another three, not the first; the thirty a band of aides-de-camp."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "Which three came to David?",
+        "sides": [
+          {
+            "position": "The first three",
+            "holders": [
+              "Gill"
+            ]
+          },
+          {
+            "position": "The second triad, Abishai and Benaiah among them",
+            "holders": [
+              "Poole",
+              "Ellicott",
+              "Keil and Delitzsch",
+              "Henry"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "the cave of Adullam",
+      "three of the thirty",
+      "Adullam",
       "valley of Rephaim",
-      "the thirty",
-      "harvest time",
-      "Bethlehem in enemy hands"
+      "harvest"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.73
+      }
+    }
+  },
+  "15": {
+    "range": "15-16",
+    "pericope_label": "Bethlehem's water fetched, and poured out to the LORD",
+    "voices": [
+      "John Gill",
+      "John Wesley",
+      "Adam Clarke",
+      "Matthew Henry",
+      "Matthew Poole",
+      "Charles Ellicott",
+      "Jamieson, Fausset and Brown",
+      "Keil and Delitzsch"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "majority",
+        "summary": "Gill and Poole: why David longed and why he poured it out; Gill reports the spiritual readings."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke: the water of his own city; Clarke compares Alexander."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: his weakness, and the reasons he poured it out, ending in the blood of the covenant."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, JFB and Keil and Delitzsch: the well, David's well, and the libation."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What did David's longing mean?",
+        "sides": [
+          {
+            "position": "Thirst for the water of his own city",
+            "holders": [
+              "Gill",
+              "Clarke",
+              "Wesley",
+              "Poole"
+            ]
+          },
+          {
+            "position": "A weakness he corrected",
+            "holders": [
+              "Henry"
+            ]
+          },
+          {
+            "position": "A longing for the Messiah or the law (spiritual reading)",
+            "holders": [
+              "Gill (reporting)",
+              "Henry (Bishop Patrick)"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [
+      {
+        "voice": "Adam Clarke",
+        "note": "Adduces Alexander pouring back the cup of water; David added piety to bravery."
+      }
+    ],
+    "themes": [
+      "the well of Bethlehem",
+      "longing",
+      "drink offering",
+      "self-denial"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
       "grade": "A",
       "checks": [
         "length",
@@ -555,20 +836,409 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.74
+        "expansion": 0.35
       }
     }
   },
-  "15": {
-    "range": "15-16",
-    "pericope_label": "Bethlehem's water fetched, and poured out to the LORD",
+  "17": {
+    "range": "17-18",
+    "pericope_label": "David refuses the water; Abishai chief of the second three",
+    "voices": [
+      "John Gill",
+      "Keil and Delitzsch",
+      "Charles Ellicott",
+      "Matthew Poole",
+      "Matthew Henry",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill and Poole: the water as the price of their blood; Gill compares Alexander."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Wesley: the three jointly, then two named singly."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: the blood of the covenant is to be valued more."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch and Ellicott: an aposiopesis; the life is in the blood."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Is the number three hundred or eight hundred?",
+        "sides": [
+          {
+            "position": "Eight hundred is right; Abishai's three hundred shows it",
+            "holders": [
+              "Gill"
+            ]
+          },
+          {
+            "position": "Three hundred in Chronicles crept in from verse 18",
+            "holders": [
+              "Keil and Delitzsch"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "blood of the men",
+      "Abishai",
+      "the three"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.91
+      }
+    }
+  },
+  "19": {
+    "range": "19-20",
+    "pericope_label": "Benaiah's lineage and the lion in the pit",
+    "voices": [
+      "John Gill",
+      "John Wesley",
+      "Matthew Poole",
+      "Keil and Delitzsch",
+      "Matthew Henry",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "Adam Clarke"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "majority",
+        "summary": "Gill and Poole: Abishai's other deeds; Benaiah's lion in the pit."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley: he fell short of the first three; Clarke lists the readings of the two Moabites."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: not all great men are of one size."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott, JFB and Keil and Delitzsch: Benaiah's office and the lion-like men."
+      }
+    ],
+    "debates": [
+      {
+        "question": "Who were the two lionlike men of Moab?",
+        "sides": [
+          {
+            "position": "Two princes or giants, great warriors",
+            "holders": [
+              "Gill",
+              "Ellicott",
+              "Keil and Delitzsch",
+              "Clarke (Targum)"
+            ]
+          },
+          {
+            "position": "Two lions, or two fortresses",
+            "holders": [
+              "Clarke (reporting)",
+              "Poole"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "Abishai",
+      "Benaiah",
+      "the lion in the pit",
+      "lionlike men"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.49
+      }
+    }
+  },
+  "21": {
+    "range": "21-22",
+    "pericope_label": "Benaiah and the Egyptian with the spear",
+    "voices": [
+      "John Gill",
+      "Charles Ellicott",
+      "Adam Clarke",
+      "Keil and Delitzsch",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill: the Egyptian's size and Benaiah's dexterity."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Clarke: a staff in skilled hands, with the story of Dioxippus."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry lists Benaiah's deeds and his preferment."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: the Egyptian's stature and the spear; Benaiah's place."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "Benaiah",
+      "the Egyptian",
+      "the spear",
+      "a staff"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.53
+      }
+    }
+  },
+  "23": {
+    "range": "23-25",
+    "pericope_label": "Benaiah set over the guard, and the thirty begun",
+    "voices": [
+      "John Gill",
+      "Matthew Poole",
+      "Matthew Henry",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "Keil and Delitzsch",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "several",
+        "summary": "Gill and Poole: over the guard of Cherethites and Pelethites; Asahel chief of the thirty."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke: the harmonies of names; Clarke on the Vulgate's privy counsellor."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: Elhanan, Asahel and the surnames."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: private audience, the date of the list, Chronicles' names."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What does \"over his guard\" mean?",
+        "sides": [
+          {
+            "position": "The bodyguard of Cherethites and Pelethites",
+            "holders": [
+              "Gill",
+              "Poole"
+            ]
+          },
+          {
+            "position": "His privy council",
+            "holders": [
+              "Clarke",
+              "Ellicott",
+              "Keil and Delitzsch"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [],
+    "themes": [
+      "over his guard",
+      "Asahel",
+      "Elhanan",
+      "Harodite"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.57
+      }
+    }
+  },
+  "26": {
+    "range": "26-28",
+    "pericope_label": "The divisional commanders among the thirty",
     "excluded_voices": [
-      "Jamieson, Fausset and Brown"
+      "John Wesley"
     ],
     "voices": [
       "John Gill",
-      "Adam Clarke",
-      "John Wesley",
+      "Keil and Delitzsch",
+      "Charles Ellicott",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill: the places and the names."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: surnames from birthplaces; several were captains of the monthly courses."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: the divisions of the army from 1 Chronicles 27."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "Helez",
+      "Ira",
+      "Abiezer",
+      "Sibbechai",
+      "divisions of the army"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 1.34
+      }
+    }
+  },
+  "29": {
+    "range": "29-31",
+    "pericope_label": "Names that can be placed, and names that cannot",
+    "voices": [
+      "John Gill",
       "Charles Ellicott",
       "Keil and Delitzsch"
     ],
@@ -576,38 +1246,158 @@
       {
         "school": "reformed",
         "prevalence": "single",
-        "summary": "Gill supplies the circumstances — harvest time, the summer season, hot weather, and the king thirsty — and stresses that the three heard him express himself…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke explains why this water in particular: Bethlehem was David's own city, he knew the excellence of the water there, and being near the place and…; Wesley puts the same point from David's side, that he was far from desiring or expecting that any of his men should hazard their lives to…"
+        "summary": "Gill: places and the Chronicles forms."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Ellicott sets against this Ritter's statement that a little north of the town is David's well, with its deep shaft and its clear cool water; Keil and Delitzsch narrow the obstacle to the outpost, holding that what the men broke through was the camp before the gate at Bethlehem"
+        "summary": "Ellicott and Keil and Delitzsch: the divisions, places, and the Abi-albon and Abiel readings."
       }
     ],
-    "debates": [],
-    "outliers": [
+    "debates": [
       {
-        "voice": "Adam Clarke",
-        "note": "Adduces the classical parallel of Alexander pouring back the cup of water when his army thirsted — noble, yet David 'added piety to bravery.'"
+        "question": "Abi-albon or Abiel?",
+        "sides": [
+          {
+            "position": "Abiel is probably correct",
+            "holders": [
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "Chronicles wrongly writes Abiel",
+            "holders": [
+              "Keil and Delitzsch"
+            ]
+          }
+        ]
       }
     ],
+    "outliers": [],
     "themes": [
-      "the well of Bethlehem",
-      "longing",
-      "David's weakness",
-      "self-restraint",
-      "self-denial"
+      "Ittai",
+      "Benaiah the Pirathonite",
+      "Hiddai",
+      "Abi-albon"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 1.22
+      }
+    }
+  },
+  "32": {
+    "range": "32-34",
+    "pericope_label": "Broken names, and a son of Ahithophel",
+    "voices": [
+      "John Gill",
+      "Charles Ellicott",
+      "Keil and Delitzsch",
+      "Matthew Henry"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill: the Chronicles forms and Eliam, son of Ahithophel."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: the son famous in the camp as the father at the council-board."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: the broken names and the readings of Chronicles."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "Jonathan",
+      "Eliphelet",
+      "Eliam",
+      "Ahithophel"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.92
+      }
+    }
+  },
+  "35": {
+    "range": "35-37",
+    "pericope_label": "Foreigners in the list, and Joab's armourbearer",
+    "voices": [
+      "John Gill",
+      "Charles Ellicott",
+      "Keil and Delitzsch"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill: places and the Chronicles forms of Hezro, Naarai, Joel and Mibhar."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Ellicott and Keil and Delitzsch: the foreigners in the list; the armourbearer."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "foreigners in the list",
+      "Zelek the Ammonite",
+      "Joab's armourbearer"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
       "checks": [
         "length",
         "refs-linked",
@@ -629,235 +1419,77 @@
       }
     }
   },
-  "17": {
-    "range": "17-18",
-    "pericope_label": "David refuses the water; Abishai chief of the second three",
-    "voices": [
-      "Charles Ellicott",
-      "John Gill",
-      "Keil and Delitzsch",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott observes that the Hebrew here is simply an interrogative exclamation — the blood of the men?; Keil and Delitzsch record the outcome in the verse's own terms, that he therefore would not drink it"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill keeps to the plain sense of what was being declined, that he would not drink of the water these men had brought him"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Wesley takes the three to be named jointly here, with two of them then mentioned severally in the verses that follow"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "the blood of the men",
-      "sanctity of life",
-      "self-command",
-      "sacramental restraint",
-      "Abishai"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 1.1
-      }
-    }
-  },
-  "19": {
-    "range": "19-20",
-    "pericope_label": "Benaiah's lineage and the lion in the pit",
+  "38": {
+    "range": "38-39",
+    "pericope_label": "Uriah the Hittite, and the count of thirty and seven",
     "voices": [
       "John Gill",
-      "John Wesley",
-      "Charles Ellicott",
       "Keil and Delitzsch",
+      "Charles Ellicott",
+      "Matthew Henry",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
       "Adam Clarke"
     ],
     "schools": [
       {
         "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill answers the question affirmatively and adds the record it rests on: besides the exploit just told, Abishai went down with David into Saul's camp and…"
+        "prevalence": "majority",
+        "summary": "Gill, Poole and JFB: Uriah, and how the thirty-seven are counted."
       },
       {
         "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley reads the shortfall simply as a shortfall, that he fell short of the first three in strength and valour; Clarke canvasses the alternatives without settling them — some think two real lions are meant, some two savage gigantic men, others two fortresses — and records…"
+        "prevalence": "single",
+        "summary": "Clarke prints the names Chronicles adds."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Henry: Uriah revives the remembrance of David's sin; the apostles, whose names are written in heaven."
       },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Delitzsch and Ellicott both identify the father with Jehoiada the priest ( 1 Chronicles 27:5 ) and raise the possibility that he is the Jehoiada who…; Keil and Delitzsch and Ellicott both identify the father with Jehoiada the priest ( 1 Chronicles 27:5 ) and raise the possibility that he is the…"
+        "summary": "Ellicott and Keil and Delitzsch: the count and the sixteen further names."
       }
     ],
-    "debates": [],
+    "debates": [
+      {
+        "question": "How is \"thirty and seven\" counted?",
+        "sides": [
+          {
+            "position": "Three, three and thirty, with Joab as general",
+            "holders": [
+              "Gill"
+            ]
+          },
+          {
+            "position": "Thirty-six named; the unnamed third, or Joab, makes the number",
+            "holders": [
+              "Poole",
+              "Ellicott"
+            ]
+          },
+          {
+            "position": "Three, two and thirty-two by the amended text",
+            "holders": [
+              "Keil and Delitzsch"
+            ]
+          }
+        ]
+      }
+    ],
     "outliers": [],
     "themes": [
-      "degrees of honour",
-      "captain of the second three",
-      "Abishai's exploits",
-      "not of the first three",
-      "Benaiah"
+      "Uriah the Hittite",
+      "thirty and seven",
+      "Joab",
+      "Chronicles"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.83
-      }
-    }
-  },
-  "21": {
-    "range": "21-22",
-    "pericope_label": "Benaiah and the Egyptian with the spear",
-    "voices": [
-      "Charles Ellicott",
-      "John Gill",
-      "Adam Clarke",
-      "John Wesley",
-      "Keil and Delitzsch"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott explains the word rendered goodly by appeal to the Chronicles, where the man is termed one of stature and his height put at five cubits;; Keil and Delitzsch add only the standing the verse confers, a name among the three mighty men"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill repeats that figure and reckons the difference, observing that he fell a cubit and a span short of Goliath"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke converts the measure, making five cubits about seven feet six inches; Wesley reads the pit as the circumstance that closed off every alternative, since there Benaiah lay under a necessity either of killing or of being killed…"
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Adam Clarke",
-        "note": "Illustrates the feat at length from Quintus Curtius — the naked, club-bearing Dioxippus overthrowing the fully armed Horratas before Alexander."
-      }
-    ],
-    "themes": [
-      "staff against spear",
-      "the Egyptian giant",
-      "echo of David and Goliath",
-      "Benaiah's valour",
-      "the name that abides"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.59
-      }
-    }
-  },
-  "23": {
-    "range": "23-25",
-    "pericope_label": "Benaiah set over the guard, and the thirty begun",
-    "voices": [
-      "Charles Ellicott",
-      "Adam Clarke",
-      "John Gill",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott holds the word translated guard means rather private audience, so that David either made Benaiah a member of his council or set him over it…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke reports the Vulgate's rendering, that David made him his privy counsellor, and gives the Hebrew idiom behind it — he put him to his ears…; Wesley states the principles he will apply throughout: the same names of persons and places are differently pronounced according to the dialects of…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill notes he was more honourable than the thirty whose names are recorded next, while the text still withholds the first three from him"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "trust rewarded",
-      "captain of the guard",
-      "nearness to the king",
-      "Benaiah's future greatness",
-      "Asahel"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
+      "generated": "2026-12-23",
       "grade": "A",
       "checks": [
         "length",
@@ -877,295 +1509,6 @@
         "grade": "A",
         "checked_by": "self",
         "expansion": 0.67
-      }
-    }
-  },
-  "26": {
-    "range": "26-28",
-    "pericope_label": "The divisional commanders among the thirty",
-    "excluded_voices": [
-      "John Wesley"
-    ],
-    "voices": [
-      "Charles Ellicott",
-      "Keil and Delitzsch",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Delitzsch and Ellicott between them assign Helez the seventh division, Ira the sixth, Abiezer the ninth, the man called Mebunnai here the eighth, and Maharai the…; Keil and Delitzsch and Ellicott between them assign Helez the seventh division, Ira the sixth, Abiezer the ninth, the man called…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill and Ellicott note what it would later be famous for — Ellicott calling it a priestly city of Benjamin and both naming it the home…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "Helez and Ira",
-      "Tekoah",
-      "monthly army divisions",
-      "a map of the kingdom",
-      "Anathoth"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.72
-      }
-    }
-  },
-  "29": {
-    "range": "29-31",
-    "pericope_label": "Names that can be placed, and names that cannot",
-    "voices": [
-      "Keil and Delitzsch",
-      "Charles Ellicott",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch pause over this run of names to say what the reader should expect of it: apart from Uriah at the very end, none…; Delitzsch and Ellicott make the first man of these verses chief of the twelfth division, and both assign Benaiah the Pirathonite the eleventh — Ellicott adding…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill independently places it in Ephraim;. Ellicott corrects the next epithet to the Baharumite, of the Bahurim mentioned earlier in the book ( 2 Samuel 16:5…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "Ittai of Gibeah",
-      "not Ittai the Gittite",
-      "Gibeah of Saul",
-      "obscure but enrolled",
-      "Ephraim"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.56
-      }
-    }
-  },
-  "32": {
-    "range": "32-34",
-    "pericope_label": "Broken names, and a son of Ahithophel",
-    "voices": [
-      "Keil and Delitzsch",
-      "John Gill",
-      "Charles Ellicott"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch propose that it may survive in a modern village ( Joshua 19:42 ); Ellicott attacks the same difficulty with a copyist's explanation"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill puts Shaalbon in the tribe of Dan and wonders whether it answers to the Silbonitis of Josephus;"
-      }
-    ],
-    "debates": [],
-    "outliers": [
-      {
-        "voice": "Charles Ellicott",
-        "note": "Notes it 'interesting' that a son of David's astute but treacherous counsellor Ahithophel stood among the thirty heroes."
-      }
-    ],
-    "themes": [
-      "a corrupt verse",
-      "scholarly honesty",
-      "a name half-lost",
-      "kept nonetheless",
-      "valour running in families"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.6
-      }
-    }
-  },
-  "35": {
-    "range": "35-37",
-    "pericope_label": "Foreigners in the list, and Joab's armourbearer",
-    "voices": [
-      "Charles Ellicott",
-      "Keil and Delitzsch",
-      "John Gill"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott fixes Carmel seven miles south-south-east of Hebron and remarks that it was famous in David's early history; Keil and Delitzsch place the Carmelite's Carmel in the mountains of Judah ( 1 Samuel 25:2 ) and the Arbite's Arab in the same region (…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill follows the Targum in reading the first epithet of Carmel or Carmela and notes the alternative form of the man's name"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "Carmel of Judah",
-      "Nabal and Abigail",
-      "David's own story",
-      "undecided forms",
-      "Zobah and the Syrian war"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.5
-      }
-    }
-  },
-  "38": {
-    "range": "38-39",
-    "pericope_label": "Uriah the Hittite, and the count of thirty and seven",
-    "voices": [
-      "Keil and Delitzsch",
-      "John Gill",
-      "Charles Ellicott",
-      "Adam Clarke"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch take the same gentile name but trace it to a family settled in Kirjath-jearim ( 1 Chronicles 2:53 ); Ellicott counts the names as the text gives them and finds only thirty-six, then offers two ways of making up the difference: either the unnamed third…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill follows the Targum in deriving the epithet from Jether and makes them descendants of Caleb, of the tribe of Judah;"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke sets out the sixteen further names appended there — Zabad son of Ahlai, Adina son of Shiza the Reubenite with thirty under him, Hanan son…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "Kirjath-jearim",
-      "the ark's old town",
-      "two of one family",
-      "the least still remembered",
-      "Uriah the Hittite"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-08",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.32
       }
     }
   }
