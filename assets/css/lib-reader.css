@@ -189,6 +189,14 @@
     max-height: none;
   }
   .lr-main { width: 100%; }   /* a column flex item sizes to its content; keep it to the screen */
+  /* UX review mockup C: a work starts with its text. Text size, volumes, edition and Save my place
+     fold behind the "Aa" button; the Christian response and the perspective note stay in view. */
+  .lr-title-row .lr-aa-btn { display: inline-flex; }
+  .lr-header:not(.lr-header--aa) > :is(.lr-text-controls, .lr-reader-volumes, .nb-bar, .lr-about-row, .lr-texttype, .lr-edition:not(.lr-perspective, .lr-response-panel)) { display: none; }
+  .lr-header--aa > :is(.lr-text-controls, .lr-reader-volumes, .nb-bar, .lr-about-row, .lr-texttype, .lr-edition:not(.lr-perspective, .lr-response-panel)) {
+    border-left: 3px solid var(--color-primary); padding-left: .7rem;
+  }
+  .lr-header--aa .lr-aa-btn { background: color-mix(in srgb, var(--color-primary) 12%, transparent); color: var(--color-primary); }
 }
 
 @media (max-width: 640px) {
@@ -316,6 +324,12 @@
   transition: color .12s, background .12s;
 }
 .lr-find-btn:hover { color: var(--color-primary); background: color-mix(in srgb, var(--color-primary) 8%, transparent); }
+.lr-aa-btn {
+  display: none; /* phones only (the 700 px rule above) */
+  min-width: 44px; min-height: 44px; align-items: center; justify-content: center;
+  background: none; border: 1px solid var(--color-border); border-radius: 8px; cursor: pointer;
+  font-family: var(--font-body); font-size: 1.05rem; color: var(--color-text); flex-shrink: 0;
+}
 
 /* ── In-reader find bar ────────────────────────────────────────────────────── */
 

@@ -296,6 +296,18 @@ function _wireTextControls(header) {
   });
 }
 
+// Phones: the "Aa" button opens the reading options (text size, volumes, edition, Save my place), which
+// lib-reader.css keeps folded so a work starts with its text (UX review mockup C). One listener for every
+// redraw of the header; the open state is the header's class, so it survives them.
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('.lr-aa-btn');
+  if (!b) return;
+  var header = document.getElementById('lib-reader-header');
+  if (!header) return;
+  var open = header.classList.toggle('lr-header--aa');
+  b.setAttribute('aria-expanded', String(open));
+});
+
 function _render(doc, docId, content, entry) {
   document.title = doc.title + ' — Library — Kingdom Bible Study';
 
@@ -317,6 +329,7 @@ function _render(doc, docId, content, entry) {
       '<div class="lr-title-row">' +
         '<h1 class="lr-doc-title">' + escHtml(doc.title) + '</h1>' +
         '<button class="lr-find-btn" id="lr-find-btn" title="Find in document" aria-label="Find in document">&#x1F50D;</button>' +
+        '<button class="lr-aa-btn" type="button" aria-expanded="' + header.classList.contains('lr-header--aa') + '" aria-label="Reading options: text size, volumes, edition, save my place" title="Reading options">Aa</button>' +
       '</div>' +
       '<div class="lib-meta">' +
         '<span class="lib-badge lib-badge--' + escHtml(badge) + '">' + escHtml(label) + '</span>' +
