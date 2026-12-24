@@ -2,65 +2,308 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refuses the indictment on both counts: Job had uttered nothing vain enough to be compared with wind, and the fear in question is the grace of fear, a covenant blessing that can never be lost."
+    "prevalence": "several",
+    "summary": "Gill defends Job and holds the fear of God a covenant grace never lost; Poole reads the charge as Job casting off reverence by his speeches."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry turns first on the speaker, since proud men take it amiss when they may not dictate to all about them, and then grants the general truths about vain knowledge and idle words that the charge is built on."
+    "summary": "Henry says the charges rest on Job refusing to call himself a hypocrite and grants the truths about vain knowledge and idle words."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes the east wind the stormy wind of the Levant, so that Job's speech is a tempest of words, and hears the old serpent in the tongue of the crafty; Wesley calls such discourse pernicious, not merely unprofitable."
+    "summary": "Clarke reads a tempest of words and the serpent in the crafty; Wesley calls such talk pernicious."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch open the second course of the controversy with Eliphaz as the most influential of the three, reading Job's answers as impassioned tirades; Ellicott reduces the charge to the bare claim that Job is not wise."
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown read the charge as the tendency of Job's principles to void prayer and devotion."
    }
   ],
   "debates": [
    {
-    "issue": "How far Eliphaz's indictment of Job can be allowed",
-    "positions": [
+    "question": "Whether the mouth proclaims the iniquity or the iniquity teaches the mouth",
+    "sides": [
      {
-      "school": "reformed",
-      "view": "Gill denies both charges outright, the second on the doctrinal ground that saving fear is a gift without repentance."
+      "position": "Ellicott allows both, inclining to the iniquity teaching the mouth; Gill takes the iniquity as teacher",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott allows that Job's tendency to fatalism would in fact check prayer and set a dangerous example."
-     },
-     {
-      "school": "puritan-evangelical",
-      "view": "Henry calls the construction unjust but not wholly without colour, and faults the friends for provoking the words they now use against him."
+      "position": "The mouth declares the guilt",
+      "holders": [
+       "Keil and Delitzsch",
+       "Wesley"
+      ]
      }
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "Eliphaz opens the second round",
-   "vain knowledge and the east wind",
-   "casting off fear and restraining prayer",
-   "the tongue of the crafty",
-   "a man condemned by his own mouth"
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone rejects the charge outright and holds the grace of fear can never be lost."
+   }
   ],
+  "themes": [
+   "second speech of Eliphaz",
+   "the east wind",
+   "fear and prayer",
+   "the tongue of the crafty"
+  ],
+  "range": "1-6",
+  "pericope_label": "Should a wise man utter vain knowledge: thine own mouth condemneth thee",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the first man as Adam and the wisdom before the hills as the Son of God, and finds Job knew some of God's secrets; Poole reads the secret council as God's counsels of government."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke hears sarcasm at a fallen descendant of Adam; Wesley takes the consolations as those offered on Job's repentance."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown work out the Hebrew of the first man, the divan and the winking eyes."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads Eliphaz as a type of the heretic who borrows the defence of God to display his own learning."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whom Eliphaz means by the aged who are with us",
+    "sides": [
+     {
+      "position": "Himself and his friends",
+      "holders": [
+       "Clarke",
+       "Jamieson, Fausset and Brown",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Those of their own generation, not Eliphaz himself",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the second question about the hills asks",
+    "sides": [
+     {
+      "position": "Whether Job is Wisdom, the eternal Son of God",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Whether Job is a higher spirit-nature brought forth before the hills",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Takes the whole run of questions as the speech of heretics who parade learning and antiquity."
+   }
+  ],
+  "themes": [
+   "the first man",
+   "the secret council of God",
+   "the aged",
+   "the consolations of God",
+   "the winking eyes"
+  ],
+  "range": "7-13",
+  "pericope_label": "Art thou the first man that was born: why doth thine heart carry thee away",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole read man as frail and unclean from birth; the holy ones are angels or sanctified men not trusted with their own preservation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley take the holy ones as angels whose goodness is derived, and man as habituated to sin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown, and Keil and Delitzsch read the repetition of the earlier oracle as aimed at Job's claim to righteousness."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the woman's part in the first unrighteousness and the changeableness of every creature."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What born of a woman adds",
+    "sides": [
+     {
+      "position": "Birth is a defilement and the source of corruption and guilt",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Gregory the Great"
+      ]
+     },
+     {
+      "position": "It simply names man, with no argument for depravity",
+      "holders": [
+       "Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who the holy ones and the heavens are",
+    "sides": [
+     {
+      "position": "The angels",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Barnes",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Holy men, or the angels, or heaven-born men, or the natural heavens",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Reads the speech as true in general and misapplied to Job, for which the friends are reproved."
+   }
+  ],
+  "themes": [
+   "what is man",
+   "born of a woman",
+   "the holy ones",
+   "the heavens not clean",
+   "drinking iniquity like water"
+  ],
+  "range": "14-16",
+  "pericope_label": "What is man, that he should be clean: how much more abominable is man",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,73 +324,95 @@
     "checked_by": "self",
     "expansion": 0.12
    }
-  },
-  "range": "1-6",
-  "pericope_label": "Should a wise man utter vain knowledge: thine own mouth condemneth thee"
+  }
  },
- "7": {
+ "17": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill concedes only that a deceitful heart sometimes carries away even good men, and that if this was Job's case at all it was owing to his own heart."
+    "prevalence": "several",
+    "summary": "Gill and Poole defend the testimony of the wise ancients and read the land as given by God to worthy rulers."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry answers the appeal to antiquity by noting the oldest are not always the wisest, and charges Eliphaz with wanting candour, since to construe a tempted man's words so is in effect to give the cause on Satan's side."
+    "summary": "Henry sets out the thesis that the wicked are miserable and so the miserable wicked, and urges handing on good learning."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the sarcasm as asking whether Job was born before Adam, identifies the grey-headed with Eliphaz and his two companions, catalogues eight renderings of the verse on God's consolations, and makes the winking eye the furious rolling of a deranged man."
+    "summary": "Clarke and Wesley call the sayings good but misapplied and read the land as God's gift to famous men."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott treats the opening as a retort on Job's earlier claim and calls the consolations verse very difficult to decide; Keil and Delitzsch supply the assumption that the first man had the profoundest insight, and render the spirit turned against God as snorting."
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown read tradition, experience and Arab pride of pure descent."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory sees the arrogance of claiming authority from sight and from the fathers."
    }
   ],
   "debates": [
    {
-    "issue": "Whether the verse on the consolations of God can be settled",
-    "positions": [
+    "question": "Who the ones to whom the earth was given are",
+    "sides": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke lays out eight renderings, observes that scarcely any two translators agree even on the meaning, and leaves the reader to choose."
+      "position": "Noah and his sons, or rulers of kingdoms",
+      "holders": [
+       "Gill"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott calls it very difficult to decide and lists further possibilities, while Keil and Delitzsch simply decide for the promises made in accordance with God's majesty, spoken in a gentle tone."
+      "position": "More clearly the Israelites",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Famous worthy men of their own land, free from foreign admixture",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Barnes",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Matthew Henry",
-    "view": "That Eliphaz's construction of Job's words was in effect to give the cause on Satan's side, and to own that Job had done what Satan said he would."
+    "voice": "Gregory the Great",
+    "note": "Reads the claim of ancient fathers and no stranger as the pattern of heretics."
    }
   ],
   "themes": [
-   "Art thou the first man that was born",
-   "the secret of God",
-   "the appeal to grey hairs and antiquity",
-   "the consolations of God",
-   "a spirit turned against God"
+   "Eliphaz's thesis",
+   "experience and tradition",
+   "the wise ancients",
+   "the land given to them alone"
   ],
+  "range": "17-19",
+  "pericope_label": "I will shew thee, hear me: that which wise men have told from their fathers",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -166,152 +431,198 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.07
    }
-  },
-  "range": "7-13",
-  "pericope_label": "Art thou the first man that was born: why doth thine heart carry thee away"
+  }
  },
- "14": {
+ "20": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill renders the noun woeful man, says the question is put by way of contempt to abate a man's conceit of himself, and takes the holy ones for sanctified men whom God trusts with much but never with themselves."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry presses the use being made of a true doctrine, since Job had said the same thing two chapters earlier, and holds that a man not clean as born of a woman is clean as born again of the Spirit."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues that the particle should be rendered how much less rather than how much more, cites the Vulgate for the sense that among God's saints none is immutable, and sets the bad man who thirsts after sin against the good man who thirsts after righteousness; Wesley takes the holy ones for angels, pure from corruption but not from imperfection."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes that this is the ceaseless burden of the book, and that language so strong in general terms is meant to reflect on Job."
-   }
-  ],
-  "debates": [
-   {
-    "issue": "Who the holy ones are in whom God puts no trust",
-    "positions": [
-     {
-      "school": "wesleyan-arminian",
-      "view": "Wesley and Clarke take them for the angels, many of whom fell, all their goodness being derived and dependent."
-     },
-     {
-      "school": "reformed",
-      "view": "Gill takes them for sanctified men, whom God trusts with His messages but not with their own preservation."
-     },
-     {
-      "school": "puritan-evangelical",
-      "view": "Henry allows both and keeps the comparative force of the argument."
-     }
-    ]
-   },
-   {
-    "issue": "Whether the particle means how much more or how much less",
-    "positions": [
-     {
-      "school": "wesleyan-arminian",
-      "view": "Clarke holds that since God puts no trust in His holy ones the sense must be how much less would He confide in man."
-     },
-     {
-      "school": "puritan-evangelical",
-      "view": "Henry, working from the received text, reaches the same sense by the parallel that if the heavens are not pure, much less man, who is degenerated."
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "What is man, that he should be clean",
-   "the holy ones and the heavens",
-   "how much more or how much less",
-   "drinking iniquity like water",
-   "a doctrine Job had already granted"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.5
-   }
-  },
-  "range": "14-16",
-  "pericope_label": "What is man, that he should be clean: how much more abominable is man"
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill states the thesis being defended, that only wicked and not righteous men are afflicted of God, and argues that the men to whom the earth was given cannot be the patriarchs but are more likely Noah and his sons."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notes how apt men are to commend their own reasoning while condemning another's, defends both the observing of providences and the transmitting of what the ancients knew, and answers the taunt by denying that those who are impoverished are therefore not God's people."
+    "prevalence": "several",
+    "summary": "Gill and Poole read the wicked man's fear as guilty conscience and the end as just punishment of one who took others' bread."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the favoured men for the Israelites and judges the whole collection of ancient sayings good in itself but sinfully misapplied to Job; Wesley presses the insinuation that God would have warded off every enemy from Job too, had Job been such a one."
+    "summary": "Clarke and Wesley read the self-tormenting oppressor and the fear of an unknown day of death."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch mark that the dogma now rests on observation and tradition rather than on the revelation of the first speech; Ellicott notes that the appeal to the fathers borrows the language of another of the friends."
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the poetry of terror, from an ancient fragment or from experience."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the pride of the wicked all his days and the fear of the evil mind."
    }
   ],
   "debates": [
    {
-    "issue": "Who the men were to whom alone the earth was given",
-    "positions": [
+    "question": "What returning out of darkness means",
+    "sides": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke takes them for the Israelites, who received the promised land from God with no stranger permitted to dwell in it."
+      "position": "Calamity: he despairs of deliverance",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
      },
      {
-      "school": "reformed",
-      "view": "Gill objects that the patriarchs did not yet enjoy the land, and reads it of Noah and his sons, among whom the whole earth was divided."
+      "position": "Fear of the assassin in the dark; Clarke doubts it denies resurrection",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The Gentile without hope of a glorious resurrection",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads the first clause of pride, not of pain."
+   }
+  ],
+  "themes": [
+   "the wicked man's torment",
+   "the sound of terror",
+   "the sword",
+   "wandering for bread",
+   "a king ready to battle"
+  ],
+  "range": "20-24",
+  "pericope_label": "The wicked man travaileth with pain: trouble and anguish shall make him afraid",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole read presumptuous sin against God, riches that make him proud and desolation as punishment; Poole sets out three readings of the cities."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke applies it to a ruler oppressing his subjects and reads the end as aimed at Job; Wesley reads the breath of God's mouth."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the image of war, fat and desolate cities."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the head of the wicked as Antichrist and each proud man in his measure."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who runs upon whom in verse 26",
+    "sides": [
+     {
+      "position": "The wicked man runs upon God",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Barnes",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "God marches on the wicked man",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "The desolate cities of verse 28",
+    "sides": [
+     {
+      "position": "A divinely appointed punishment: he dwells in ruins",
+      "holders": [
+       "Barnes",
+       "Keil and Delitzsch",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Robbers who seize houses of the banished",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Tyranny, pride or punishment",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Cities he destroys and rebuilds, or a man who chooses desert places",
+      "holders": [
+       "Gill"
+      ]
      }
     ]
    }
@@ -319,292 +630,135 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "view": "That the wise sayings Eliphaz is about to quote are all good enough in themselves, but sinfully misapplied to the case of Job."
+    "note": "Hears the whole of the end aimed at Job as a tyrant."
    }
   ],
   "themes": [
-   "I will shew thee, hear me",
-   "experience and the tradition of the fathers",
-   "the earth given to the favoured alone",
-   "no stranger passed among them",
-   "prosperity as evidence of standing with God"
+   "stretching out his hand against God",
+   "the thick bosses of his shields",
+   "fatness",
+   "desolate cities",
+   "the flame shall dry up his branches"
   ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.14
-   }
-  },
-  "range": "17-19",
-  "pericope_label": "I will shew thee, hear me: that which wise men have told from their fathers"
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill divides the pain between the labour of iniquity, the sorrows of keeping wealth and the gripes of conscience, adds that it cannot be said of every wicked man, and turns the dreadful sound on Job, whose troubles arrived by one messenger after another."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry traces the terror to conscience, which shows the sinner a flaming sword turning every way and himself running upon it, and asks what the hell before him is if this be the hell within him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the man a self-tormentor and sole author of his own ruin, doubts that the darkness means the grave, and quotes the poet that few usurpers go down to the shades by a dry death."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch render the verb as writhing in inward distress; Ellicott corrects the division of the sentence, judges the portrait overdrawn in places, and leaves the man the tennis-ball of calamity."
-   }
-  ],
-  "debates": [
-   {
-    "issue": "Whether the darkness he will not return from is the grave",
-    "positions": [
-     {
-      "school": "reformed",
-      "view": "Gill allows the sense of the infidel without hope of a glorious resurrection, laid in the dark and silent grave."
-     },
-     {
-      "school": "wesleyan-arminian",
-      "view": "Clarke doubts it, holding that a future judgment was understood wherever the knowledge of the true God had reached, and keeps the plainer sense of the assassin's dagger."
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the wicked man travaileth with pain",
-   "a dreadful sound in his ears",
-   "no return out of darkness",
-   "wandering abroad for bread",
-   "trouble and anguish as a king ready to battle"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.37
-   }
-  },
-  "range": "20-24",
-  "pericope_label": "The wicked man travaileth with pain: trouble and anguish shall make him afraid"
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill has the wicked man run upon God with a stretched-out neck, as the he-goat of the vision ran upon the ram, and reads the desolate cities as ruins of his own making, rebuilt greater to perpetuate his name."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry presses the absurdity, that a sinner out of God's reach still stretches out his hand as though he would ungod him, and gets two things from the fat that covers him, a bold face and a soft life that will prove poor shelter against the darts of God's wrath."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke follows Calmet in making God the one who rushes upon the ungodly and seizes him by the throat, reports an Arabic proverb about laying the Pleiades on the Hyades for boundless ambition, and counts six threatened evils all aimed at Job; Wesley calls it the madness of a poor worm that dared fight the omnipotent God."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reassigns the shield from God to the wicked man's own prosperity, which has blinded him; Keil and Delitzsch deny that the desolate cities are his ruins at all, reading a careless security without fear of God's judgments."
-   }
-  ],
-  "debates": [
-   {
-    "issue": "Who runs upon whom in the clause about the thick bosses of the shield",
-    "positions": [
-     {
-      "school": "reformed",
-      "view": "Gill makes the wicked man the assailant, grappling with God as a warrior takes his antagonist by the throat."
-     },
-     {
-      "school": "wesleyan-arminian",
-      "view": "Clarke, following Calmet, reverses the subject: God marches against the ungodly like a conquering hero, and the mail cannot protect the throat He seizes."
-     },
-     {
-      "school": "grammatical-historical",
-      "view": "Ellicott keeps the wicked man as subject but holds it less probable that the armour is God's, making it the man's own prosperity."
-     }
-    ]
-   },
-   {
-    "issue": "Whose ruins the desolate cities are",
-    "positions": [
-     {
-      "school": "reformed",
-      "view": "Gill, with Henry, makes them cities he destroyed himself and then rebuilt or emptied so as to dwell alone in them."
-     },
-     {
-      "school": "wesleyan-arminian",
-      "view": "Clarke makes the ruins his punishment, a tyrant obliged to lodge in a city his own wars had wrecked."
-     },
-     {
-      "school": "grammatical-historical",
-      "view": "Keil and Delitzsch deny they are his ruins, since the verb points to an appointed future, and read a powerful man settling down without fear of judgment."
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "stretching out the hand against God",
-   "the thick bosses of the shield",
-   "a face covered with fatness",
-   "dwelling in desolate cities",
-   "he shall not be rich"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.25
-   }
-  },
   "range": "25-30",
-  "pericope_label": "He stretcheth out his hand against God: the flame shall dry up his branches"
+  "pericope_label": "He stretcheth out his hand against God: the flame shall dry up his branches",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
  },
  "31": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill traces the deceiving to Satan, to a man's own heart and to the deceitfulness of sin, distinguishes a death before a man's own expected term from one before the term fixed in God's decree, and thinks Eliphaz has his eye on Job's own household."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the mischiefs that befall others our warning against leaning on a broken reed, and names malice and falsehood as the stock in trade of him who was a liar and a murderer from the beginning."
+    "prevalence": "several",
+    "summary": "Gill and Poole name what deceives the wicked and read the vain trust, the hypocrite's house and the loss of children against Job."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke says flatly that Job is here classed with hypocrites and accused of taking bribes, and closes with the sufferer himself, whose enemies were all chained and could not go beyond that chain; Wesley reads the recompense as an exchange of one vanity for another."
+    "summary": "Clarke follows the Vulgate on an early death and sees conception and birth of deceit; Wesley reads an exchange of vanities."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott catches Eliphaz throwing Job's own uncommon word for desolate back at him, and judges the peroration to be only the familiar maxim that the wicked are punished in this life, which fails utterly against afflictions like Job's; Keil and Delitzsch make the family of the ungodly a lifeless stony mass."
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the warning, the tree figures and the insinuation of bribery."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads alms that cannot redeem the still-sinning and the days foreknown to God."
    }
   ],
   "debates": [
    {
-    "issue": "Whether the closing argument proves anything against Job",
-    "positions": [
+    "question": "What the vine and olive stand for",
+    "sides": [
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott holds that the speech only repeats the orthodox maxim that the wicked are punished in life, a maxim which fails in the face of Job's afflictions unless he was one of the wicked."
+      "position": "The man's substance or his children snatched away before maturity",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole"
+      ]
      },
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke reads the last verses as two direct insinuations against Job, of hypocrisy and of bribery, and answers them by pointing to the chain on all his enemies."
+      "position": "The sinner's ruin as his own act",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the days before his time mean",
+    "sides": [
+     {
+      "position": "Before the time he and his friends thought, not the time fixed by God",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Days foreordained by foreknowledge that cannot change, but may be lengthened by tears or shortened by wickedness as foreknown",
+      "holders": [
+       "Gregory the Great"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "view": "That the rare word for desolate was Job's own, so that there may be an intentional reference to his use of it."
+    "voice": "Gregory the Great",
+    "note": "Draws from the verse the limits of alms as a price while sin goes on."
    }
   ],
   "themes": [
-   "let not him that is deceived trust in vanity",
-   "cut off before his time",
-   "the unripe grape and the olive flower",
-   "the congregation of hypocrites",
-   "they conceive mischief and bring forth vanity"
+   "trust in vanity",
+   "dying before his time",
+   "vine and olive",
+   "the tabernacles of bribery",
+   "conceiving mischief"
   ],
+  "range": "31-35",
+  "pericope_label": "He shall not be established: they conceive mischief and bring forth vanity",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -623,10 +777,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.07
    }
-  },
-  "range": "31-35",
-  "pericope_label": "He shall not be established: they conceive mischief and bring forth vanity"
+  }
  }
 }

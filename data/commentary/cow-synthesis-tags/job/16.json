@@ -2,58 +2,805 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
+   "John Wesley",
+   "Albert Barnes",
+   "Matthew Poole",
    "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill has heard the same sayings from teachers and parents and calls the repetition nauseous rather than merely needless."
+    "prevalence": "several",
+    "summary": "Gill grants the friends' sincerity but finds the repetition nauseous; Poole says they feed Job on terrors, censures and scoffs."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry warns that the saw of contention grows hotter the longer it is drawn, and separates needless repetition from unskilful application."
+    "summary": "Henry warns that the saw of contention grows hotter the longer it is drawn and separates needless repetition from unskilful application."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the verse into a charge of pretended consolation; Wesley extends the triviality to all creatures before a soul under conviction."
+    "summary": "Clarke makes it a charge of pretended consolation; Wesley extends the triviality to all creatures before a soul under conviction."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott reads the speech as an abandonment of argument; Keil and Delitzsch render the phrase as troublesome comforters."
+    "summary": "Ellicott reads an abandonment of argument; Keil and Delitzsch render troublesome comforters; Barnes says the words only irritated."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gregory the Great makes the friends' slander a pattern of how the wicked charge their own faults on the good, and the sufferer's patience a type of the Church."
+    "summary": "Gregory reads the Church under oppression and warns against upbraiding the sorrowful."
    }
   ],
   "debates": [
    {
-    "question": "What is the character of this reply?",
+    "question": "What is the fault of the friends' reply",
     "sides": [
      {
-      "position": "A retort in kind, easy and endless, which stirs passion without convincing judgement",
+      "position": "Needless repetition and nauseous staleness",
       "holders": [
-       "Matthew Henry"
+       "Gill"
       ]
      },
      {
-      "position": "Not argument at all, but complaint, appeal and a declaration that the case is desperate",
+      "position": "Unskilful application to the case",
       "holders": [
-       "Charles Ellicott"
+       "Henry"
       ]
      },
      {
-      "position": "The forbearance of a holy man who bears what he never did, and so figures the Church",
+      "position": "Trite rather than true",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "An accusation wounding instead of soothing",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads the comforters as heretics mixing error into sweet words."
+   }
+  ],
+  "themes": [
+   "miserable comforters",
+   "many such things",
+   "words of wind",
+   "the saw of contention"
+  ],
+  "range": "1-3",
+  "pericope_label": "Miserable comforters are ye all; shall vain words have an end?",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads a denial that Job would so speak and a real comfort, as he gave before; Poole reads multiplied accusations and derision."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says that for Job neither complaint nor silence gave relief, each being misread by the friends."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says Job could quote sayings to prove them hypocrites, but would that be fair."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, and Jamieson, Fausset and Brown read the strung maxims, the nodding and the lip comfort of verse 5."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the wish for the friends to learn pity by experience and the Church's grief at speech and silence."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What Job says he would do in their place",
+    "sides": [
+     {
+      "position": "He could but would not speak as they do",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "He could string together proverbs and accusations as they do",
+      "holders": [
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "He would comfort them in gentleness",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Poole"
+      ]
+     },
+     {
+      "position": "He could offer only heartless lip comfort, in irony",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads the wish of the verse as a prayer for correction."
+   }
+  ],
+  "themes": [
+   "if your soul were in my soul's stead",
+   "shaking the head",
+   "speech and silence",
+   "no relief"
+  ],
+  "range": "4-6",
+  "pericope_label": "I also could speak as ye do; but my grief is not eased",
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads God as the one who tears Job, in Job's mistaken apprehension, and Poole allows God or Eliphaz."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads weariness of speech, silence, friends and life, and the household scattered and the body wasted."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads Satan and his demons as the assailants; Wesley reads God and the children and servants destroyed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes chooses Eliphaz; Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown choose God and dispute the Hebrew of verse 8."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the Church worn down and the devil gathering his fury through persecutors."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who tears and gnashes in verse 9",
+    "sides": [
+     {
+      "position": "God, in Job's complaint",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Satan and his demons",
+      "holders": [
+       "Clarke",
+       "Gregory the Great"
+      ]
+     },
+     {
+      "position": "Eliphaz and the friends",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "God or Eliphaz",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the wrinkles and leanness are",
+    "sides": [
+     {
+      "position": "A witness of Job's affliction, turned against him by the friends",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A fettering that disables him as witness, with his leanness as false witness",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone reads the assailant of verses 9-14 as Satan and his demons."
+   }
+  ],
+  "themes": [
+   "made me weary",
+   "my company desolate",
+   "wrinkles a witness",
+   "who gnashes with his teeth"
+  ],
+  "range": "7-9",
+  "pericope_label": "He hath made me weary; he teareth me in his wrath",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole read the friends as instruments, and Gill sees Job as a type of Christ in his sufferings; Poole prefers the Sabeans and Chaldeans for the wicked of verse 11."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the friends gaping, a type of Christ, and God shooting at Job as at a mark."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the mockers as friends or men who envied his prosperity, and the figures of God as warrior."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the elect shut up with the ungodly under persecution."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who the mockers and the ungodly are",
+    "sides": [
+     {
+      "position": "The three friends",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Men about him who envied his prosperity",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The Sabeans and Chaldeans",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Satan, the friends or the raiders",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads the verses of the Church under the old adversary."
+   }
+  ],
+  "themes": [
+   "they have gaped on me",
+   "delivered to the ungodly",
+   "I was at ease",
+   "set up for a mark"
+  ],
+  "range": "10-12",
+  "pericope_label": "They have gaped upon me with their mouth; God hath delivered me to the wicked",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill sees Satan, the friends or the diseases as the archers and Christ as antitype; Poole reads God's judgments as archers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the hunt metaphor; Wesley says all enemies are God's archers and Job's sackcloth is humility."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work out the archers, the breaches and the sackcloth of elephantiasis."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the Church's weak members broken and sackcloth and ashes as penance."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who the archers are",
+    "sides": [
+     {
+      "position": "Satan, the friends or the diseases of his body",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The friends under God's control",
+      "holders": [
+       "Barnes",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "God's plagues and judgments",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Any enemies, seen as God's archers",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the sackcloth on the skin is",
+    "sides": [
+     {
+      "position": "Voluntary mourning, closely sewed",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Dictated by the distortion of elephantiasis",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A figure for hard rugged skin",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reads the archers and the breaches of the verses as true of Christ, the antitype of Job and of Joseph."
+   }
+  ],
+  "themes": [
+   "his archers",
+   "breach upon breach",
+   "sackcloth sewed on the skin",
+   "my horn in the dust"
+  ],
+  "range": "13-15",
+  "pericope_label": "His archers compass me round about; I have sewed sackcloth upon my skin",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill limits Job's claim to injustice in his hands and a prayer free of hypocrisy, in faith of Christ; Poole says the cause is known only to God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Job acknowledged sins of infirmity but could charge himself with no enormous crime, and that his prayer was pure of allowed guile."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke has Job protest innocence to his last breath; Wesley says he does not cast off God's fear."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown settle the Hebrew of red or swelled and read the typology of Christ."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the Church's rulers weeping for the weak and Christ's pure prayer in his passion."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What kind of innocence Job claims",
+    "sides": [
+     {
+      "position": "Nothing unjust in his hands, though he acknowledges sin generally",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "That the charges are groundless; afflicted not for his iniquities",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "That he is no hypocrite needing penance",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What foul with weeping means",
+    "sides": [
+     {
+      "position": "Red, flushed, as with wine",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Swelled or red; defilement is not in the word",
+      "holders": [
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Red, swelled and blubbered",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads Job's innocence and pure prayer of Christ praying for his persecutors."
+   }
+  ],
+  "themes": [
+   "face foul with weeping",
+   "the shadow of death",
+   "no injustice in my hands",
+   "my prayer is pure"
+  ],
+  "range": "16-17",
+  "pericope_label": "My face is foul with weeping; not for any injustice in mine hands",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole read blood Job is charged with shedding and God as his witness; Henry gives both senses and the witness in heaven as comfort."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke prefers the blood as Job's own, crying like Abel's; Wesley reads God as witness besides conscience."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown read the blood as Job's own wrong and faith rising to a witness in heaven."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the Redeemer's blood not covered by the earth and the Father as witness to the Son."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whose blood the earth is asked not to cover",
+    "sides": [
+     {
+      "position": "Job's own, as of one innocently slain, crying like Abel's",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Blood he is charged with shedding, to be disclosed if he is guilty",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Either sense",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "The blood of Christ",
       "holders": [
        "Gregory the Great"
       ]
@@ -63,557 +810,22 @@
   ],
   "outliers": [
    {
-    "voice": "Gregory the Great",
-    "note": "The only patristic voice here, and the only one who reads the quarrel as a type of the Church bearing with those she cannot correct."
-   }
-  ],
-  "themes": [
-   "I have heard many such things",
-   "miserable comforters",
-   "vain words",
-   "put your soul in my soul's stead"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  },
-  "range": "1-3",
-  "pericope_label": "Miserable comforters are ye all; shall vain words have an end?"
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill turns the offer into two questions, whether he ought to speak so and whether he would, and answers both from conscience."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets out the double bind, that speaking brought no ease and silence brought no nearer anything."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke prefers plain futures with Mr. Good and reports a rendering that makes the promise a threat of unanswerable speech."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott raises the crux of the head-shaking, which may be mockery or sympathy, and notes the phrase differs from the one used elsewhere for derision."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the shaking of the head here mockery or sympathy?",
-    "sides": [
-     {
-      "position": "Mockery, in contrast with the comfort offered in the next verse",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Possibly sympathy, in parallel with it, since the phrase is not the one used elsewhere for derision",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone in reporting Mr. Good's rendering, in which the speaker would overpower his friends with his own mouth until his lips failed."
-   }
-  ],
-  "themes": [
-   "I also could speak",
-   "if your soul were in my soul's stead",
-   "though I speak",
-   "though I forbear"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
-   }
-  },
-  "range": "4-6",
-  "pericope_label": "I also could speak as ye do; but my grief is not eased",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "7": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill traces the weariness to God and reads the wrinkles as affliction's furrows, not age's."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports the Latin and Mr. Good, suggests elephantiasis, and refers the tearing to Satan permitted to show himself; Wesley makes every enemy God's archer."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch work the rare verb for wrinkling; Ellicott notes the oscillation between speaking of God and addressing him."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who is the enemy that tears him in wrath?",
-    "sides": [
-     {
-      "position": "God, though on a mistaken apprehension of one who hates none of his creatures",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "God, plainly, since he is openly named just afterwards",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Satan and his demons, permitted to show themselves, since the figures are too strong for three human friends",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The neighbours who envied his prosperity, at least in the mocking verses",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone in making Satan visible in the scene, and in quoting Mr. Heath's reading of the whole passage as a hunting metaphor."
-   }
-  ],
-  "themes": [
-   "he hath made me weary",
-   "filled me with wrinkles",
-   "a witness against me",
-   "he teareth me in his wrath"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.44
-   }
-  },
-  "range": "7-9",
-  "pericope_label": "He hath made me weary; he teareth me in his wrath"
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill lists four candidates for the wicked one and carries the gaping mouths over to the passion of Christ."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley makes the same typological application and supplies the wrestler and the target for the shaking and the mark."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch work the two intensive verbs of breaking; Ellicott hears a retort in the words ungodly and wicked."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who are the ungodly into whose hands he was delivered?",
-    "sides": [
-     {
-      "position": "Satan, or Eliphaz, or the friends collectively, or the raiders who took his goods",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The friends, on whom he retorts the terms they had used of others",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
     "voice": "Charles Ellicott",
-    "note": "Alone in giving the passage its memorable image, the sufferer become a St. Sebastian for the arrows of God."
+    "note": "Hears in the witness and record on high a declaration that anticipates the Gospel."
    }
   ],
   "themes": [
-   "they gaped upon me",
-   "delivered to the ungodly",
-   "I was at ease",
-   "set up for a mark"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.53
-   }
-  },
-  "range": "10-12",
-  "pericope_label": "They have gaped upon me with their mouth; God hath delivered me to the wicked"
- },
- "13": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill offers four identifications of the archers and keeps the sackcloth literal and voluntary."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke writes the chapter's longest note, on the horn as an emblem of power still worn on the forehead in Abyssinia; Wesley reads the whole as deliberate self-abasement."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch attribute the sewing of sackcloth to the body's distortion by disease; Ellicott makes the skin itself the comparison."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why was the sackcloth sewed to the skin?",
-    "sides": [
-     {
-      "position": "Because elephantiasis had so distorted the body that ordinary clothing would not serve",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Because the skin itself had grown hard and rugged as sackcloth, the clause being figurative",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Because the mourner resolved to keep his humiliation on as long as the affliction lasted",
-      "holders": [
-       "John Wesley",
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone in documenting the horn from a traveller's account of Abyssinian governors, and in rejecting Mr. Good's turban on that evidence."
-   }
-  ],
-  "themes": [
-   "his archers compass me",
-   "breach upon breach",
-   "sackcloth upon my skin",
-   "my horn in the dust"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.48
-   }
-  },
-  "range": "13-15",
-  "pericope_label": "His archers compass me round about; I have sewed sackcloth upon my skin"
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill bounds the denial carefully, to nothing unjustly got rather than to sinlessness."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry divides the conscience toward men and toward God, and makes the purity of prayer depend on the justice of the hands."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes it a dying assertion; Wesley adds that the fear and service of God had not been cast off."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch prefer redness to kindling in the eyes and reject a prepositional reading of the next clause; Ellicott compares the construction in Isaiah."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the foulness of the face mean?",
-    "sides": [
-     {
-      "position": "Redness all over from weeping, from the root that names the Alhambra",
-      "holders": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "A face swollen and red with excessive tears, as the Arabic sense of the word suggests",
-      "holders": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Keil and Delitzsch",
-    "note": "Alone in observing that all this misery belongs to a man who is no disguised hypocrite with penance to do."
-   }
-  ],
-  "themes": [
-   "my face is foul with weeping",
-   "the shadow of death",
-   "no injustice in my hands",
-   "my prayer is pure"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.28
-   }
-  },
-  "range": "16-17",
-  "pericope_label": "My face is foul with weeping; not for any injustice in mine hands"
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the verse a curse on himself, that any sin deserving the name of blood might stand published rather than hidden."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sets out both constructions and prefers the call for vengeance; Wesley takes the second half as the other arm of the curse."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads the cry as one that should fill the whole earth, and treats the witness in heaven as the preparation for the book's great confession."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the appeal to the earth ask for?",
-    "sides": [
-     {
-      "position": "Vengeance on his destroyers, as Abel's blood cried against Cain",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "That his own guilt, if any, should be uncovered rather than hidden",
-      "holders": [
-       "John Gill",
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone in judging that no other book of the Bible shows faith clinging to the all-just God for justification as this one does."
-   }
-  ],
-  "themes": [
-   "O earth, cover not my blood",
+   "cover not my blood",
    "let my cry have no place",
    "my witness is in heaven",
-   "my record on high"
+   "my record is on high"
   ],
+  "range": "18-19",
+  "pericope_label": "O earth, cover not my blood; my witness is in heaven",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -632,51 +844,77 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.58
+    "expansion": 0.14
    }
-  },
-  "range": "18-19",
-  "pericope_label": "O earth, cover not my blood; my witness is in heaven"
+  }
  },
  "20": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the Son of man as Christ the advocate who pleads his blood; Poole sets out the Christ reading and the God-as-judge reading."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill distinguishes what was scorned, the arguments and not the diseases, and gives three forms of the plea for a hearing."
+    "summary": "Henry reads a gospel sense, a Friend in the Son of man, on whom all hope of acceptance is bottomed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke prefers Mr. Good's rendering of the numbered years and argues that the next chapter's first verse belongs here; Wesley reads the journey as the going to the dead."
+    "summary": "Clarke reads death at hand; Wesley says Job wants the cause settled before he dies."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Keil and Delitzsch read the wish for a hearing with God, and Jamieson, Fausset and Brown see Christ's advocacy prefigured."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott proposes reading the verse as an apostrophe to the scorners, and raises a critical doubt about the narrative's character."
+    "summary": "Gregory reads the eye as intention and the wish to be judged like a man with his neighbour."
    }
   ],
   "debates": [
    {
-    "question": "How should the numbered years be taken?",
+    "question": "Who pleads for a man with God in verse 21",
     "sides": [
      {
-      "position": "Years easily counted, or years allotted and determined",
+      "position": "Christ, the Son of man, as advocate with the Father",
       "holders": [
-       "John Gill",
-       "Charles Ellicott"
+       "Gill",
+       "Henry",
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Years already come: the man expected death hourly and could not look for a few more",
+      "position": "God, to decide Job's cause at his own tribunal",
       "holders": [
-       "Adam Clarke"
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A hearing, with Job or an appointed pleader before God",
+      "holders": [
+       "Barnes",
+       "Ellicott",
+       "Gill"
       ]
      }
     ]
@@ -684,20 +922,22 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Alone in suggesting that a tormented man sustaining so long an argument may show the narrative to be an ideal rather than a record."
+    "voice": "Matthew Poole",
+    "note": "Sets out both the Christ reading and the reading of God as judge, and prefers the latter for the scope of the place."
    }
   ],
   "themes": [
    "my friends scorn me",
-   "mine eye poureth out tears",
-   "that one might plead for a man",
+   "one that might plead for a man with God",
+   "the Son of man for his friend",
    "the way whence I shall not return"
   ],
+  "range": "20-22",
+  "pericope_label": "My friends scorn me; mine eye poureth out tears unto God",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -716,10 +956,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.19
    }
-  },
-  "range": "20-22",
-  "pericope_label": "My friends scorn me; mine eye poureth out tears unto God"
+  }
  }
 }

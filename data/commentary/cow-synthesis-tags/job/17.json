@@ -4,103 +4,112 @@
   "pericope_label": "My breath is corrupt, my days are extinct, the graves are ready for me: are there not mockers with me?",
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notices that the man has stopped counting in years, the long journey of an earlier chapter having already begun, and reads the going breath and the extinguished days as two figures of one thing, a candle wasting from the moment it is lit; on the graves he asks whether one would not serve and answers from the sepulchres of the fathers, hearing in the plural not only an expectation of death but a desire for it."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill rules out the mockers of religion and fixes on the friends; Poole reads a lamp going out and scoffs that keep him awake."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill takes the corrupt breath medically, as an ill smell that made the man strange to his wife, notes that the Hebrew word carries pain even to the pains of travail, allows the alternatives of spirit and of mind, and rules out the obvious mockers, those who make a mock at sin, in favour of the friends, by whom this man thought himself mocked."
+    "summary": "Henry notes that Job is no longer counting years, hears a desire for the grave and gives the lesson to be ready for it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke prefers my spirit is oppressed and collects manuscripts reading made weak or worn down, reads the second noun as sepulchral cells with a probable reference to niched cemeteries, and finds the mockers clause so uncertain that he simply lists the renderings and remarks that the reader has translations enough; Wesley repeats the point about the fathers’ sepulchres and the bed soon made, and puts the mockers clause as the question it is."
+    "summary": "Clarke prefers my spirit is oppressed and lists renderings of verse 2; Wesley repeats the sepulchres of the fathers."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott says the corrupt breath is what happens in elephantiasis, treats the plural graves as Hebrew idiom standing for a singular as the word for blood does, and renders the second clause as a bitter reproach in which the eye has nothing else to look upon; Delitzsch defends the chapter division against those who would move it and refuses the rendering my spirit is destroyed, since the verb means corrupted or troubled and the subject is the breath, grown short and offensive."
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown settle the breath, the plural graves and the lodging eye."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the spirit wasted by the fear of judgment."
    }
   ],
   "debates": [
    {
-    "question": "What is corrupt, the breath or the spirit?",
+    "question": "What is corrupt in verse 1",
     "sides": [
      {
-      "position": "the breath, grown short and offensive, announcing suffocation and decay as no longer far off; the verb means corrupted or troubled, not destroyed",
+      "position": "The breath, short and offensive",
       "holders": [
-       "Keil and Delitzsch"
+       "Keil and Delitzsch",
+       "Poole",
+       "Ellicott"
       ]
      },
      {
-      "position": "the spirit is oppressed, or on some manuscripts made weak or worn down, the Latin giving exhausted",
+      "position": "The spirit, oppressed or worn down",
       "holders": [
-       "Adam Clarke"
+       "Clarke",
+       "Barnes"
       ]
      },
      {
-      "position": "the breath, with an ill smell, drawn with pain; but my spirit and my mind are both possible",
+      "position": "The breath, or spirit, or mind",
       "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "the breath, as in elephantiasis, though my spirit is consumed is also read",
-      "holders": [
-       "Charles Ellicott"
+       "Gill"
       ]
      }
     ]
    },
    {
-    "question": "Why are the graves plural?",
+    "question": "Why the graves are plural",
     "sides": [
      {
-      "position": "they are the sepulchres of the fathers, graves in consort, the congregation of the dead to which he must be gathered",
+      "position": "The sepulchres of the fathers, graves in consort",
       "holders": [
-       "Matthew Henry",
-       "John Wesley"
+       "Henry",
+       "Wesley"
       ]
      },
      {
-      "position": "Hebrew idiom, the plural standing for the singular as with the word for blood: the sense is simply the grave is my portion",
+      "position": "Hebrew idiom, plural for singular",
       "holders": [
-       "Charles Ellicott"
+       "Ellicott",
+       "Poole"
       ]
      },
      {
-      "position": "sepulchral cells, with a probable reference to cemeteries where several niches each held a corpse",
+      "position": "Sepulchral cells with niches",
       "holders": [
-       "Adam Clarke"
+       "Clarke"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Clarke alone gives up on the second verse and prints five renderings of it, from the Latin and Greek versions to Calmet and Coverdale, before concluding that the general meaning is plain and the reader has translations enough.",
-   "Henry alone turns the extinguished days into a rule about redeeming the time, since a candle wasting from its lighting may also be quenched by a thousand accidents."
+   {
+    "voice": "Adam Clarke",
+    "note": "Gives up on verse 2 and lists six renderings before concluding the reader has translations enough."
+   }
   ],
   "themes": [
-   "a man who has stopped counting in years",
-   "breath standing at the door it entered by",
-   "a bed soon made",
-   "friends heard as mockers"
+   "my breath is corrupt",
+   "the graves are ready",
+   "mockers with me",
+   "my eye lodges"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-17",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -119,7 +128,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.1
    }
   }
  },
@@ -128,90 +137,110 @@
   "pericope_label": "Lay down now, put me in a surety with thee: who is he that will strike hands with me?",
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads the request as a demand for a present pledge of a vindication already believed in, matches it to Hezekiah’s prayer undertake for me, argues that the surety must be divine if the witness is in the heavens, and remarks how the language fits what has since been learnt of the persons in the Godhead; on the verse about flattery he calls the three Hebrew words most obscure from their very brevity and reports two attempts at sense."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads Christ as surety of God's appointing; Poole gives the surety as Christ or a challenge, and God blinding the friends."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill reads the opening word as asking God to put his heart and mind to the case and admit someone to plead it, takes the hidden hearts to be the friends’ and sets the hiding among God’s other acts of the kind, including the hiding of his own providences from Asaph and Jeremiah and Habakkuk, and identifies two specific flatteries in what the friends had said."
+    "summary": "Henry sees a glance at the mediation of Christ, and God infatuating and abasing the friends."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the request outward as a challenge to the friends to stake their conduct and their souls on the issue, refuses to let the verb about hiding be pressed beyond permission, and notes that the clause about not exalting them was fulfilled exactly, since all three were condemned and not restored until the man they accused interceded for them; Wesley takes the request as a humble desire that God be surety or appoint one, and draws the inference that a wiser judge is needed."
+    "summary": "Clarke reads a challenge to the friends and God permitting their blindness; Wesley reads a plea that God be surety."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Barnes, Ellicott and Jamieson, Fausset and Brown read a pledge from God, with the Hebrew of verse 5 obscure."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the passion, resurrection and ascension of Christ."
    }
   ],
   "debates": [
    {
-    "question": "Who is asked to give the pledge, and to whom?",
+    "question": "Who the surety is",
     "sides": [
      {
-      "position": "God is asked to be surety for him with himself, since a witness in the heavens requires a divine surety, the witness of God to God",
+      "position": "Christ, appointed by the Father",
       "holders": [
-       "Charles Ellicott"
+       "Gill",
+       "Henry",
+       "Jamieson, Fausset and Brown",
+       "Poole"
       ]
      },
      {
-      "position": "God is asked to put his mind to the case and to admit or appoint someone to plead it",
+      "position": "God himself, as judge and bondsman",
       "holders": [
-       "John Gill",
-       "John Wesley"
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Wesley"
       ]
      },
      {
-      "position": "the friends are challenged to deposit a pledge and stake their conduct and souls against his before God",
+      "position": "A pledge that God will meet Job on equal terms",
       "holders": [
-       "Adam Clarke"
+       "Barnes"
       ]
      }
     ]
    },
    {
-    "question": "What does he that speaketh flattery to his friends mean?",
+    "question": "How God hides the friends' heart",
     "sides": [
      {
-      "position": "the words are most obscure from their brevity, running literally for a portion he will tell friends; either the friends are denounced for a prey, or a surety would expect them to share the liability",
+      "position": "God blinds them",
       "holders": [
-       "Charles Ellicott"
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Keil and Delitzsch",
+       "Henry"
       ]
      },
      {
-      "position": "no settled sense: the general moral is that a man who expects much from his friends will be disappointed, and may leave his children looking for bread",
+      "position": "God permits it, represented as doing it",
       "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "a charge with specific content, the promise of prosperity on repentance and the deceitful speaking for God that infers wickedness from affliction",
-      "holders": [
-       "John Gill"
+       "Clarke"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Ellicott alone argues from this verse that a sense of obligation demanding exact fulfilment or expiation is itself planted by God, so that only God can answer it.",
-   "Clarke alone observes that the prediction about the friends not being exalted came true to the letter, since they were condemned and only restored when the man they had accused sacrificed for them."
+   {
+    "voice": "Adam Clarke",
+    "note": "Says God is represented as doing what in his providence he only permits."
+   }
   ],
   "themes": [
-   "a pledge asked of the judge",
-   "hands struck in a bargain nobody will make",
-   "understanding hidden by the one appealed to",
-   "three obscure words"
+   "lay down now, put me in a surety",
+   "strike hands with me",
+   "hid their heart from understanding",
+   "flattery to friends"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-17",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -230,7 +259,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.56
+    "expansion": 0.11
    }
   }
  },
@@ -239,96 +268,109 @@
   "pericope_label": "He hath made me also a byword of the people: yet the righteous shall hold on his way",
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads a reproach in the byword and the righteous justified by the Redeemer and going on; Poole reads proverbial misery and the astonishment of the good."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill observes that the name has indeed become a proverb, for poverty and for patience, neither of which is a disgrace, so that something more reproachful must be meant; he has the eye dimmed by excessive weeping, expects the astonishment of upright men at both the afflictions and the unkindness, and describes the holding on as perseverance set against going back, turning aside and standing still."
+    "summary": "Henry reads the astonishment and the animation of upright men at Job's sufferings."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the proverbs as current in his own day, refuses the received rendering of the tabret clause and would make the man a consuming fire before his friends, reads several of these verses as spoken in foresight of the restoration, and names the book’s use as the text-book of godly men under persecution; Wesley locates the astonishment in judgments that fall on innocent men while the worst prosper, and has the innocent answer by opposing the hypocrites who make such providences an objection to religion."
+    "summary": "Clarke alters the tabret to a furnace; Wesley reads wonder at God's judgments."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott makes the tabret a signal of warning and compresses the sequence into its logic, the warning astonishing the upright, encouraging the innocent and making the righteous wax bold; Delitzsch settles the disputed noun etymologically, dismissing the derivation from the valley of the Moloch sacrifices and deriving it from a verb meaning to spit out, confirmed by Ethiopic and Coptic and by an Arabic verb meaning to treat with contempt."
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown dispute the tabret and read the righteous holding on."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the byword and the indignation of the elect."
    }
   ],
   "debates": [
    {
-    "question": "What does the second clause of the byword verse say?",
+    "question": "What the tabret is",
     "sides": [
      {
-      "position": "not a tabret at all: reading one pronoun differently, he becomes a furnace or consuming fire before his friends, who will have little reason to mock at the end",
+      "position": "The delight of the people, once met with music",
       "holders": [
-       "Adam Clarke"
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "a tabret or drum openly, that is, a signal of warning, his case being fraught with warning for others — though some render it an open abhorrence, one in whose face they spit",
+      "position": "An object of abhorrence or one spat upon",
       "holders": [
-       "Charles Ellicott"
+       "Barnes",
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      },
      {
-      "position": "the noun comes from a verb meaning to spit out, not from the place of the Moloch sacrifices, so the fire of hell is a mistake of the older expositors",
+      "position": "A furnace to his false friends",
       "holders": [
-       "Keil and Delitzsch"
+       "Clarke"
       ]
      }
     ]
    },
    {
-    "question": "What does the astonishment of upright men accomplish?",
+    "question": "Who holds on his way in verse 9",
     "sides": [
      {
-      "position": "it is simple amazement, lasting into later ages, at afflictions laid on so good a man and at the censures cast on him",
+      "position": "Job himself, growing stronger",
       "holders": [
-       "John Gill"
+       "Barnes"
       ]
      },
      {
-      "position": "it is answered by zeal, the innocent opposing the hypocrites who make such providences an objection to religion",
+      "position": "Righteous men generally, who take courage from the case",
       "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "it is part of a prophesied use: once the whole history is known, nobody will be stumbled at seeing a godly man oppressed, and the righteous will gain strength by every blast of adversity",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "the warning astonishes the upright, encourages the innocent and makes the righteous persevere and wax bold",
-      "holders": [
-       "Charles Ellicott"
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Henry",
+       "Gill"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Clarke alone names one grand use of the whole book, that it casts light on seemingly partial displays of providence and has always been the text-book of godly men under persecution.",
-   "Delitzsch alone traces the disputed word through two passages in the Talmud, Ethiopic and Coptic, and the onomatopoeia of the Greek and Latin words for spitting."
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone changes the Hebrew so that Job is a furnace to his false friends."
+   }
   ],
   "themes": [
-   "a name that became a proverb",
-   "a drum beaten as a warning",
-   "nothing left but skin and bone",
-   "a way held on to rather than found"
+   "a byword of the people",
+   "the tabret",
+   "mine eye is dim",
+   "upright men astonished",
+   "the righteous holds on his way"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-17",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -347,7 +389,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.4
+    "expansion": 0.1
    }
   }
  },
@@ -356,103 +398,112 @@
   "pericope_label": "But as for you all, do ye return and come now: my days are past, my purposes are broken off",
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill offers three readings of the summons, a challenge to continue the dispute, a call to repent of their hard speeches, or an invitation to sit and listen, is careful that no day actually passed the bound God sets, and turns the man’s reckoning of his own days into evidence that friends who promise long life on repentance have no wisdom in them."
+    "prevalence": "several",
+    "summary": "Gill reads a bold challenge or a call to repent, and the friends as changing night into day; Poole gives renewed debate or second thoughts."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes the friends’ comfort itself the folly, since comfort fetched from the possibility of recovery in this world fails when the recovery does, and lists the broken purposes, border and stock and children and the pious designs besides, before drawing the rule that the period of our days is the period of all our contrivances for this world though not of a purpose that cleaves to the Lord; on the changed night he counts a double loss, the repose of the night and the entertainment of the day."
+    "summary": "Henry urges comfort from God's promise and hope of eternal life, not from recovery."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the summons as a dismissal to men too full of self-importance to profit by what they see, calls the verse about past days a relapse into the former gloom and notes how such transitions mark the struggle of piety against gloomy providences, and renders the last clause as light lying too close to darkness to be severed from it, a fine picture of a mind generally dark with occasional gleams of hope; Wesley reads the summons as consent to a debate the friends are resolved on and the changed night as thoughts that will not stop."
+    "summary": "Clarke reads a rebuke to pride and the gloom of the soul; Wesley reads thoughts that give no sleep."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read ironic challenge, broken purposes and the friends' false promise of light."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott hears irony in the summons and sharpens the grammar to match, not I cannot find a wise man among you but I shall not find one if you renew the argument, and gives the clause about light to the friends, who so little entered into the case that they wanted the man to believe his night of trial was the reverse of darkness."
+    "summary": "Gregory reads the exhortation to the elect and the Church's nights and days."
    }
   ],
   "debates": [
    {
-    "question": "In what tone are the friends told to return?",
+    "question": "The tone of \"return, and come now\"",
     "sides": [
      {
-      "position": "as a challenge, or a call to repent, or an invitation to listen — all three are possible",
+      "position": "A bold challenge to renew the debate",
       "holders": [
-       "John Gill"
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Ellicott",
+       "Wesley"
       ]
      },
      {
-      "position": "as a dismissal: consider your ways and go back to school until you acquire humility and knowledge",
+      "position": "A call to repent or reconsider",
       "holders": [
-       "Adam Clarke"
+       "Gill",
+       "Poole",
+       "Clarke"
       ]
      },
      {
-      "position": "with irony, and the following clause should read and I shall not find a wise man, if you do renew the argument",
+      "position": "Gregory: an exhortation to the elect",
       "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "as consent to a debate the friends are plainly resolved on",
-      "holders": [
-       "John Wesley"
+       "Gregory the Great"
       ]
      }
     ]
    },
    {
-    "question": "Who changes the night into day?",
+    "question": "Who changes the night into day",
     "sides": [
      {
-      "position": "the friends, who wanted him to believe his night of trial was the reverse of darkness and that light was at hand",
+      "position": "The friends, with promises of light",
       "holders": [
-       "Charles Ellicott"
+       "Gill",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "his own broken thoughts, which cost him the repose of the night and the comfort of the day together",
+      "position": "His thoughts, so that he cannot sleep",
       "holders": [
-       "Matthew Henry",
-       "John Wesley",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "either the friends or the thoughts, which comes to one thing; and on another reading the friends put day before night, against the order of nature",
-      "holders": [
-       "John Gill"
+       "Wesley",
+       "Poole",
+       "Gregory the Great"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Henry alone draws a thanksgiving out of the verse, that health and ease which let us welcome the evening shadows and the morning light equally are worth being grateful for.",
-   "Clarke alone reads the light that is near as light too close to darkness to be separated from it, and calls the clause a fine picture of a mind with occasional gleams of hope."
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads the exhortation to turn and come as spoken to the elect."
+   }
   ],
   "themes": [
-   "comfort built on a recovery that may not come",
-   "purposes buried with the days that held them",
-   "a night as wearisome as the day",
-   "wisdom looked for and not found"
+   "return and come now",
+   "not one wise man among you",
+   "my purposes are broken off",
+   "night into day"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-17",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -471,7 +522,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.09
    }
   }
  },
@@ -480,90 +531,113 @@
   "pericope_label": "If I wait, the grave is mine house: where is now my hope? They shall go down to the bars of the pit",
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads an outward hope refused while the true hope is unseen; Poole reads the house promised for repentance against the grave."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill will not let the conditional be read as doubt about waiting on God, and aims it at the friends’ offer of a peaceable tabernacle; he rules out two other corruptions before fixing on what the body turns to in the grave, reads the kinship through the household the figure borrows, distinguishes the grace of hope and the object laid up in heaven from the hope of restored prosperity that had no foundation left, and sends man and friends and proffered hopes down together to be barred up."
+    "summary": "Henry hears a consolation in the bed of the grave and a hope out of sight, and the friends resting together in the dust."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke makes the reckoning indifferent to length of days, offers his own rendering of the address to the ditch and the worm, takes the word for bars as branches or claws so that it may personify the grave or name the alleys of a catacomb, and explains the gloom historically, since deep shades hung in those times over the state of man after death; Wesley turns the expectation into a discipline of conscience and resurrection hope, hears a child’s claim on a parent’s house, and finds the one consolation in good men resting together where they could not agree."
+    "summary": "Wesley sees Christ in the bed and the resurrection beyond; Clarke notes the shades over the afterlife in those days."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the conditional structure, the bars of Sheol and despair of rest outside the grave."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott calls the closing verse the most difficult in a chapter that is itself among the most difficult, and lays out the problem of agreement: the bars are masculine and the verb feminine plural, hope is feminine singular, the rule about verbs preceding their subjects does not apply since the verb must follow, and the corruption and worm just named are already in the grave rather than going down to it."
+    "summary": "Gregory reads the patriarchs awaiting Christ's descent and our corrupt origin."
    }
   ],
   "debates": [
    {
-    "question": "What goes down to the bars of the pit?",
+    "question": "What the grave as house means for hope",
     "sides": [
      {
-      "position": "the grammar will not say: the bars are masculine and the verb feminine plural, hope is singular, and the only other candidates are already in the grave",
+      "position": "A refusal of the friends' hope of outward prosperity, with true hope unseen",
       "holders": [
-       "Charles Ellicott"
+       "Gill",
+       "Poole",
+       "Henry"
       ]
      },
      {
-      "position": "all that he has, the word for bars meaning branches or claws, so either the grave is a monster holding bodies in its gripe or these are the alleys of a catacomb",
+      "position": "A bed made easy by a clear conscience, Christ and the resurrection",
       "holders": [
-       "Adam Clarke"
+       "Wesley",
+       "Henry"
       ]
      },
      {
-      "position": "he, his friends and the hopes they pressed on him, barred up together, the hopes never to rise",
+      "position": "The patriarchs awaiting Christ's descent",
       "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "his hopes, spoken of in the singular a verse earlier and now in the plural, as is usual in the poetical books",
-      "holders": [
-       "John Wesley"
+       "Gregory the Great"
       ]
      }
     ]
    },
    {
-    "question": "Which hope is being asked after?",
+    "question": "What goes down to the bars of the pit",
     "sides": [
      {
-      "position": "not the grace of hope, an anchor sure and steadfast, nor the object laid up in heaven, but the hope of restored prosperity the friends had pressed",
+      "position": "His hopes, buried with him",
       "holders": [
-       "John Gill"
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Barnes"
       ]
      },
      {
-      "position": "the happiness the friends would have him expect, of no use in such circumstances since nobody would live to see it realised",
+      "position": "The members of his body, or the friends and hopes together",
       "holders": [
-       "Adam Clarke",
-       "John Wesley"
+       "Gill"
+      ]
+     },
+     {
+      "position": "Uncertain: verb and noun disagree",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
    }
   ],
   "outliers": [
-   "Wesley alone makes the grave a bed to be prepared, kept easy by a pure conscience, by seeing Christ lying in it and so turning it into a bed of spices, and by looking past it to the resurrection.",
-   "Clarke alone explains the uncertainty as historical rather than personal, since the true light was not then come and even the best of the older believers were left in perplexity about the state after death."
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads the verse of the patriarchs awaiting Christ's descent."
+   }
   ],
   "themes": [
-   "a house that is a grave",
-   "corruption addressed as a parent",
-   "hope asked after and not found",
-   "contenders who will rest together"
+   "the grave is mine house",
+   "corruption my father, the worm my mother",
+   "where is my hope",
+   "the bars of the pit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-17",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -582,7 +656,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.06
    }
   }
  }

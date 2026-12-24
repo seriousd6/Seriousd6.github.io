@@ -2,6 +2,10 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "John Wesley"
@@ -10,31 +14,36 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs the absolute 'my eye hath seen all things' — Job an eyewitness to some of God's works and discerning others with enlightened understanding, yet not to be pressed to omniscience, for many things in nature his eye never saw."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears a man forced, as Paul was by the Corinthians, to commend his own knowledge in self-justification, and warns that disputants are tempted to magnify themselves and vilify their brethren."
+    "summary": "Gill uses the verse to map the chapter: Job refuses the friends as judges, appeals to God, and warns them they are liable to divine scrutiny."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: 'Ye have brought nothing new to me; I know those maxims as well as you'; Wesley refers 'all this' to the power and wisdom of God, known both by seeing (observation) and by hearing from his ancestors."
+    "summary": "Clarke hears a plain rebuke that the friends have brought nothing new; Wesley takes all this as the power and wisdom of God which Job knows by observation and by hearing from his ancestors."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sees Job forced to commend himself, as the Corinthians forced Paul, and warns that disputation tempts to pride; Poole says the friends tedious discourses were not needed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say Job now repeats as proved that he is not inferior; Jamieson, Fausset and Brown and Barnes refer all this to the dealings of providence."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "mine eye hath seen all this",
-   "parity of knowledge",
-   "the temptation of disputation",
-   "seen and heard"
+   "mine ear hath heard and understood it",
+   "not self-applause but self-justification",
+   "disputation tempts to pride"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -53,46 +62,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.11
    }
   }
  },
  "2": {
   "voices": [
    "John Gill",
+   "Charles Ellicott",
+   "Gregory the Great",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill keeps it concrete: Job's knowledge is the same as his friends' concerning God's perfections and his providences, ordinary and extraordinary."
+    "summary": "Gill takes what the friends know to be the perfections of God and his dealings with men, and Job to know them as well."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry hears Job repeat that he needs no teaching from the friends, and warns that disputation tempts to pride."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch read the dative as ethical ('made it intelligible to itself') and 'not inferior' as 'he does not stand back behind them,' knowledge equal to theirs (cf. ch. 12:3); Ellicott renders 'I fall not short of you,' and finds the inscrutableness of God driving Job to reason with Him."
+    "summary": "Ellicott says Job sense of how inscrutable God dealings are makes him long to meet God face to face; Keil and Delitzsch say Job knowledge will bear comparison with theirs."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the words as great humility, Job being far above his friends by holiness and prophecy."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Draws from the contest the lesson that truth may be spoken for God by what is not reckoned orthodox, and that 'more ultimate truth may exist in honest doubt than in half the creeds,' quoting Tennyson."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "what ye know I know also",
-   "not inferior unto you",
-   "honest doubt and the creeds",
-   "the longing to reason with God"
+   "what ye know, the same do I know also",
+   "I am not inferior unto you",
+   "humility",
+   "longing to reason with God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -110,7 +126,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.15
+    "expansion": 0.62
    }
   }
  },
@@ -119,37 +135,54 @@
    "John Gill",
    "Adam Clarke",
    "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads 'surely' as 'therefore' — Job will have no more to do with his friends as judges but appeal to God, the Judge of all the earth who will do right; not the language of prayer merely."
+    "summary": "Gill says Job speaks to God in a judicial way, as at a bar, not in prayer and not to justify himself by his own righteousness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke fixes the particle as a wish ('O that'), spoken with reference to a court: 'O that God himself would appear!'; Wesley: 'I had rather debate the matter with God than with you,' unafraid to present his cause to a witness of his integrity."
+    "summary": "Clarke reads the language of a court where Job could prove his innocence if God appeared; Wesley says Job had rather debate with God than with the friends."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry draws comfort for those unjustly condemned who may speak to the Almighty; Poole says it answers the friends wish."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say Job confidence in God grows as his distrust of the friends grows; Barnes and Jamieson, Fausset and Brown say he would carry his cause directly to God."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: Job could find no satisfaction talking to his friends and longed to reason with God, who would not be so hard on him — the confidence of those whose hearts do not condemn them of reigning hypocrisy."
+    "summary": "Gregory distinguishes speaking to God in prayer from reasoning with him, and reads the reasoning of the judgment to come."
    }
   ],
-  "debates": [],
+  "debates": [
+   "Whether Job would speak to God or for God, where Gill mentions the second rendering and judges the first best."
+  ],
   "outliers": [],
   "themes": [
    "I would speak to the Almighty",
-   "reasoning with God",
-   "the boldness of a clear conscience",
-   "from friends to the Judge"
+   "I desire to reason with God",
+   "a court of justice",
+   "confidence in God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -168,46 +201,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.4
+    "expansion": 0.31
    }
   }
  },
  "4": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill owns the harshness — Job in passion retorts the friends' charge — but softens 'lies' to falsehoods or untruths, or doctrinal lies like the false prophets' untempered mortar."
+    "summary": "Gill calls the saying harsh, spoken in passion, and asks whether Job means falsehoods rather than lies in the strict sense."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: 'physicians of no value' means feeble reasoners and inefficient healers; every ancient wise man professed the healing art, so the retort is double-edged; 'forgers' (taphal, to sew together) is surgical — 'chirurgeons of falsity.'"
+    "summary": "Clarke says the friends frame deceitful arguments and are as ineffectual in physic as in divinity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole names the false doctrine that great afflictions are for hypocrites; Henry adds that forging lies is worse than repeating them and that creatures without Christ are physicians of no value."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: Job retorts in terms not more deferential than theirs, calling them patchers-up of falsehood and physicians powerless to heal or understand; Keil and Delitzsch set the line at the head of the strophe (to v.11) and name the fault — advocacy of God that accepts his person."
+    "summary": "Ellicott, Keil and Delitzsch, Jamieson, Fausset and Brown and Barnes give the Hebrew sense of patching on lies and the friends failure to heal."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the friends as in the likeness of heretics and says a lie is built with words as a house with stones."
    }
   ],
-  "debates": [],
+  "debates": [
+   "Whether Job means lies in the strict sense, which Gill doubts, or false doctrine, as Barnes and Poole say."
+  ],
   "outliers": [],
   "themes": [
-   "forgers of lies",
+   "ye are forgers of lies",
    "physicians of no value",
-   "the surgical image",
-   "the friends' failed advocacy"
+   "false doctrine about affliction",
+   "physicians without Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -226,7 +276,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.6
+    "expansion": 0.3
    }
   }
  },
@@ -235,47 +285,123 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the wish as regret they ever broke the silence of the first seven days, since their speech was neither true nor comforting."
+    "summary": "Gill says Job wishes they had never broken silence after the first seven days, and calls the saying a biting expression."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke ties the line to Prov. 17:28 ('even a fool holding his peace is counted wise') as a general apophthegm of all nations, the occasion for his opinion that Job is not ancient and Solomon its likelier author."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott finds the sentiment 'singularly like' Prov. 17:28: their wisdom will consist in listening to Job's wisdom, not displaying their folly."
+    "summary": "Clarke sets the saying beside the proverb that a fool is counted wise when he holds his peace."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says silence would have hidden their folly; Henry says silence is both evidence and means of wisdom."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says their wisdom lies in listening; Barnes and Jamieson, Fausset and Brown set it beside Proverbs and an Arab saying."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: silence would conceal their ignorance and ill-nature, and is not only an evidence of wisdom but a means of it, giving time to think and hear."
+    "summary": "Gregory compares a silent fool to a house with the door shut."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Uses the proverb's likeness to Prov. 17:28 to argue that the high antiquity claimed for Job is unfounded, and that Solomon is the likelier author, or the book at least not written till his day."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "hold your peace, it is wisdom",
-   "the proverb of Prov. 17:28",
-   "silence as wisdom and its means",
-   "the date and authorship of Job"
+   "hold your peace",
+   "it should be your wisdom",
+   "silence and wisdom",
+   "a fool counted wise"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.7
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Job asks the friends to be hearers, since affliction has not driven out his reason, and to let God give judgment."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the speeches are conceived as pleadings in a court of justice and most terms are forensic."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole asks for serious attention to Job arguments; Henry draws the rule that we should gladly hear those of whom we are tempted to think hard."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch, with Hirzel, read the Hebrew as correction and reproof in an ethical sense, not defence and proofs."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads reproofs and then judgment, since reproof must first put down the swelling of the fool."
+   }
+  ],
+  "debates": [
+   "Whether Job offers defence and proofs or correction and reproof, where Keil and Delitzsch, with the Septuagint and Vulgate, take the second."
+  ],
+  "outliers": [],
+  "themes": [
+   "hear now my reasoning",
+   "the pleadings of my lips",
+   "reproof before judgment",
+   "a fair hearing"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -298,105 +424,57 @@
    }
   }
  },
- "6": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill marks the reversal Job asks — friends to be hearers not speakers — insisting that, afflicted as he was, his reason and wisdom were not driven out but ready for his own defence, even before God."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke fixes the forensic setting: the speeches are conceived as delivered in a court, the terms ('reasoning,' 'pleadings') being those of counsellors pleading against one another."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads it as a claim of justice — hear, and not merely hear but hearken — for many a man, could he be fairly heard, would be fairly acquitted even by those who run him down."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "hear now my reasoning",
-   "the forensic setting",
-   "reason not driven out by affliction",
-   "a fair hearing"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "3.85x against a 123-word key. The substance is Henry's, from his chapter-wide block in catena key 1 (“fairly heard … fairly acquitted”, “those that run him down”); checked against the whole-chapter catena. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 3.85
-   }
-  }
- },
  "7": {
   "voices": [
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill unfolds the double fault — pleading God's justice by denying he afflicts good men, yet speaking wickedly of Job as a hypocrite — needlessly, since they could uphold that justice and yet allow God afflicts the good."
+    "summary": "Gill says the friends vindicated God justice at the expense of Job character, when they might have defended both."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: to support their own cause they assert God could not so afflict Job without flagrant iniquity, and so 'tell lies for God's sake, and wickedly contend for their Maker.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott hears a sublime truth: God, no respecter of persons, desires no favour shown to Himself; to flatter Him damages their cause, for words as well as actions are weighed by a God of truth."
+    "summary": "Clarke says they told lies for God sake and contended wickedly for their Maker."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole asks whether God needs such defences; Henry says a good intention does not justify a bad word and that God truth needs not our lie."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says no unjust principle may be advanced to vindicate God; Keil and Delitzsch call such perversion of truth an abomination; Ellicott hears a God of truth who weighs words."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: God needs no such advocates and can plead for himself; a good intention will not sanctify a bad word — 'pious frauds are impious cheats.'"
+    "summary": "Gregory says God has no need of a lie, and heretics use the shadow of falsehood to show the light."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "speaking wickedly for God",
-   "lying for God's sake",
-   "God is a God of truth",
-   "pious frauds are impious cheats"
+   "speak wickedly for God",
+   "talk deceitfully for him",
+   "the end does not justify the means",
+   "a God of truth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -415,52 +493,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.32
+    "expansion": 0.36
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill draws the courtroom sense: to accept persons is what judges must never do; the friends considered only what God was, but neglected Job's cause, giving it against him because he was poor and miserable."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch name the offence: the friends set themselves up as God's advocates and 'accept his person,' as one accepts a gratifying gift, a partiality God will not leave unpunished."
+    "summary": "Gill says the friends looked only at the perfections of God and did not examine Job cause, and that God needs no such advocates."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke asks whether they think to conciliate God's esteem by telling lies in his favour; Wesley glosses 'accept his person' as judging by the person, not the right of the cause."
+    "summary": "Clarke hears Job asking whether they think to win God esteem by lies; Wesley says accepting a person is judging by quality, not by the right of the cause."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: God's cause is so just it needs no such methods; he can plead for himself (Judg. 6:31), and to condemn a man their consciences might acquit makes his cause suffer by their management."
+    "summary": "Poole takes contending as cavilling at Job speeches in order to gratify God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown say they were partial for God with sophistical arguments against Job."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says foolish men judge others eagerly, and to take the face of God is to assume his authority in judging."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "will ye accept his person",
-   "partiality toward God",
-   "God can plead for himself",
-   "the friends' officious advocacy"
+   "will ye contend for God",
+   "partiality for God",
+   "God needs no advocates"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -479,7 +564,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.99
+    "expansion": 0.31
    }
   }
  },
@@ -488,42 +573,51 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the searching judicially — 'first in his own cause seemeth just, but his neighbour searcheth him' (Prov. 18:17): the friends seem right in their own eyes, but God the searcher of hearts shows the fallacy of their arguments."
+    "summary": "Gill says God searches in a judicial sense and saw through the friends coverings, as he showed when he gave judgment against them."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke turns the question on their conscience: were they tried as Job is, how would they appear? and warns against thinking to deceive God as an undiscerning mortal."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott glosses the mockery precisely: 'as one man, with mingled flattery and deception, seeks to impose upon another.'"
+    "summary": "Clarke asks whether it would be to their credit if God tried their hearts as Job is tried."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole lists three ways of mocking God; Henry says it is good for the upright to be searched and bad for the double-minded."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown say God cannot be deceived as one man deceives another."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry weighs it as a summons to self-examination: it is good to the upright that God search him ('Search me, O God'), but bad to the man who looks one way and rows another; God is not mocked."
+    "summary": "Gregory says heretics defending God fight against his truth."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "is it good that he search you out",
-   "the neighbour searcheth him",
-   "cajoling omniscience",
-   "God is not mocked"
+   "is it good that he should search you out",
+   "as one man mocketh another",
+   "God cannot be deceived",
+   "the searcher of hearts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -542,7 +636,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.38
+    "expansion": 0.39
    }
   }
  },
@@ -550,23 +644,36 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill dwells on the doubled Hebrew ('in reproving he will reprove you'): God never leaves sin unreproved, rebuking by Spirit, word, ministers, and afflictive providences, in love or in hot displeasure."
+    "summary": "Gill dwells on the doubled Hebrew: God never leaves sin unreproved, rebuking by Spirit, word, ministers and afflictive providences, in love or in hot displeasure."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke keeps the warning heavy: they may expect not only God's disapprobation but his hot displeasure."
+    "summary": "Clarke keeps the warning heavy: they may expect not only God disapprobation but his hot displeasure."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says God will resent secret partiality as a prince resents a base act done under his name; Poole says he sees what even conscience does not perceive."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry: if they accept persons even secretly, God will resent it as a great provocation, as a prince would a base act done under his name; what we do amiss we shall certainly be reproved for."
+    "summary": "Barnes takes it as a proverbial rule that partiality is never right, even for the righteous or for God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads two kinds who take the face of God in secret: those who know the truth and speak falsehood, and those who tremble in prayer and return to sin."
    }
   ],
   "debates": [],
@@ -574,13 +681,16 @@
   "themes": [
    "he will surely reprove you",
    "secret partiality exposed",
-   "reproof by Spirit, word, and providence",
-   "done under God's name"
+   "reproof by Spirit, word and providence",
+   "done under God name"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -599,48 +709,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.56
+    "expansion": 0.41
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "11": {
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill unfolds the 'excellency' — in God's name, nature, and works — and the alternative renderings 'his height' (the Most High) and 'his lifting up' upon a throne of judgment (Targum)."
+    "summary": "Gill gives three renderings, his excellency, his height and his throne of judgment, and says the fear of God should deter from sin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the very apprehension of God's wrath is sufficient to crush them to nothing."
+    "summary": "Clarke says the very apprehension of God wrath is enough to crush them."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears Job speak as one who himself feared God: there is in God a dreadful excellency, his very goodness dreadful to sinful man, and a holy awe of it should make us afraid to offend (Neh. 5:9)."
+    "prevalence": "several",
+    "summary": "Henry says there is in God a dreadful excellency and a holy awe should fall on us; Poole says wisdom, justice and power should make them afraid of speaking falsely."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes reads exaltation or majesty that restrains fallacy and sophism, and notes Rosenmuller and Noyes read it as what actually occurred; Jamieson, Fausset and Brown say the fear is of sophisms in his name."
    }
   ],
-  "debates": [],
+  "debates": [
+   "Whether the verse says what ought to be, as Barnes takes it, or what actually occurred, as Rosenmuller and Noyes take it."
+  ],
   "outliers": [],
   "themes": [
-   "his excellency make you afraid",
-   "the dreadful excellency of God",
-   "the Most High on his throne",
-   "holy awe against sinning"
+   "shall not his excellency make you afraid",
+   "his dread fall upon you",
+   "a holy awe",
+   "dreadful excellency"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -659,7 +776,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.84
+    "expansion": 0.64
    }
   }
  },
@@ -667,67 +784,56 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
    "Keil and Delitzsch",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill ranges the senses of 'remembrances' — the friends' arguments and memorable sentences, or the memorials (houses, wealth, learning) by which men hope to outlive themselves — all but ashes; men are dust and ashes (Aben Ezra)."
+    "summary": "Gill reads remembrances as mementos or as whatever the friends hoped would perpetuate their memory, and the bodies of clay as men themselves."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: 'your memorable sayings are proverbs of dust,' the second clause 'swelling heaps of mire,' high-flown speeches all sound and no sense; Wesley: mementos like ashes, our mortality a reason to fear offending God."
+    "summary": "Clarke reads proverbs of dust and swelling heaps of mire; Wesley says the thought of mortality should make us afraid of offending God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole offers active and passive senses of remembrances and three senses of bodies; Henry reads all the friends hope to be remembered for as ashes."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch render 'proverbs of dust... strongholds of clay'; Ellicott gives both parallelisms — saws worthless as dust, or 'your high fabrics are fabrics of clay.'"
+    "summary": "Keil and Delitzsch, Barnes and Jamieson, Fausset and Brown work from the Hebrew of memorable sayings and ramparts of clay; Ellicott gives both readings."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: our meanness and mortality should make us fear God and not trample our brethren; records Bishop Patrick's turn — the friends' remonstrances 'no better than dust... heaps of dirt.'"
+    "summary": "Gregory says the remembrance of those who build a name is carried off like ashes, while the righteous are remembered for ever."
    }
   ],
   "debates": [
-   {
-    "question": "Do the 'remembrances' name the friends' memorable sayings, or their own frail bodies and strongholds?",
-    "sides": [
-     {
-      "position": "their memorable sayings and arguments, proverbs of dust",
-      "holders": [
-       "Gill",
-       "Clarke",
-       "Wesley",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "the second line taken independently, 'your strongholds/high fabrics are of clay'",
-      "holders": [
-       "Ellicott",
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
+   "What the bodies of clay are: the friends bodies, their eminences and lofty discourses, or ramparts of arguments, as Gill, Poole and Keil and Delitzsch differ."
   ],
   "outliers": [],
   "themes": [
-   "remembrances like ashes",
-   "bodies of clay",
+   "your remembrances are like unto ashes",
+   "your bodies to bodies of clay",
    "proverbs of dust",
-   "mortality and humility"
+   "ramparts of clay"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -746,52 +852,1026 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.13
+    "expansion": 0.13
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill catches the occasion: Job saw his friends about to interrupt and desired them silent that he might go on."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch render 'be silent from me' — he alone will defend the cause they abandoned, let happen what may ('quidquid est'); Ellicott hears him bracing for a declaration like chapter 19, resolved to face God in judgment."
+    "summary": "Gill says a good man who knows his cause is good does not fear reproach, and that God will lay on him only what is common to men."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: 'your pleadings are irrelevant; it is high time you had done. I will now defend myself and leave the cause to its issue.'"
+    "summary": "Clarke says the friends have left law and justice behind and Job will leave his cause to its issue."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole hears Job submit the event to God, who will not judge as partially as the friends do; Henry says Job takes fresh hold of his integrity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes recalls Strike, but hear me; Keil and Delitzsch say Job alone will defend against God the cause the friends abandoned; Ellicott says he resolves to face God in judgment."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry opens the long meditation to the speech's end: Job takes fast hold of his integrity, welcoming every event — 'come what will, with a heart well prepared he is ready for it.'"
+    "summary": "Gregory says the friends spoke by the perception of the flesh and Job speaks as his mind bids him, in a spiritual way."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "let me alone that I may speak",
+   "hold your peace, let me alone",
    "let come on me what will",
-   "holding fast integrity",
-   "bracing to face God"
+   "resolved to face God",
+   "fresh hold of his integrity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sets out three senses: biting the lips to keep in words, asking what sin brought such afflictions, and a temptation to self-destruction."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads a proverb of risking everything on the justice of his cause; Wesley reads a reason for desiring liberty of speech."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole weighs agony, grief needing vent, and an antidote against despair; Henry takes suffering agonies or stifling protestations of innocence."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes lists famine, struggling animals, dropped prey and bold courage and takes the verse as a declaration; Ellicott and Jamieson, Fausset and Brown read a resolve to risk or save life."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads teeth as holy preachers or as the interior senses numbed by sin."
+   }
+  ],
+  "debates": [
+   "Whether the verse is a question or a resolve, where Gill, Poole and Henry take it as a question and Ellicott and Barnes as a declaration."
+  ],
+  "outliers": [],
+  "themes": [
+   "take my flesh in my teeth",
+   "put my life in mine hand",
+   "a proverbial expression",
+   "risking all"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sets out the text as read and as written and chooses to trust and hope in God even in death, and to argue his ways before him."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke cites the versions and manuscripts that read him and hears a man hoping to come forth as gold."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole has Job refuse despair and assert his integrity while confessing what was amiss; Henry calls it a high expression of faith to trust God though he slay us."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the Mishnah on love or fear and the eighteen places; Barnes keeps the read form; Jamieson, Fausset and Brown and Ellicott follow the written form with Job maintaining his ways."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says patience shows in affliction and reads rebuking our own ways as judging ourselves before we are judged."
+   }
+  ],
+  "debates": [
+   "Whether the clause is read as written, not, or as read, him, where Gill, Clarke and Barnes keep the read form and Jamieson, Fausset and Brown, Ellicott and Noyes follow the written one."
+  ],
+  "outliers": [],
+  "themes": [
+   "though he slay me, yet will I trust in him",
+   "the text written and read",
+   "I will maintain mine own ways",
+   "trust in affliction"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.21
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads eternal salvation by the Son, Job living Redeemer, and says a hypocrite may worship outwardly but cannot stand before God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says God will save him because he trusts, and that a wicked man cannot stand before him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole rests assured of temporal or eternal salvation; Henry says Job knew himself no hypocrite and so would not be rejected."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown read the appeal to God as bringing deliverance and speaking for him; Ellicott says Job trust sets him apart from his friends."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says we come before God now by judging ourselves with tears and at the last judgment, and the hypocrite refuses the first."
+   }
+  ],
+  "debates": [
+   "Whether salvation means rescue from the trial, as Barnes reads it, or eternal salvation, as Gill, Poole and Henry read it."
+  ],
+  "outliers": [],
+  "themes": [
+   "he also shall be my salvation",
+   "an hypocrite shall not come before him",
+   "eternal salvation",
+   "two comings before God"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.6
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads in hearing hear, asking them to stay and hear him out when they might rise to go after his confident words."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says Job now comes closer to his business, the foregoing verses being preface."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Job repeats his request because they showed neglect or wished to interrupt."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read confession and declaration as the proof of his innocence; Barnes refers it to his confidence in God in verses 15 and 16; Jamieson, Fausset and Brown to his wish to justify himself before God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory notes that the word riddles shows the speech is framed in figures."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "hear diligently my speech",
+   "my declaration with your ears",
+   "a second call for a hearing",
+   "the proof of innocence"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.44
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the justification of Job whole state before God, by the righteousness of Christ laid hold of by faith, past, present and future."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke has Job ready for court; Wesley says he has seriously considered the state of his case."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads acquittal from the charge of hypocrisy, human infirmities excepted; Henry says Job knew he would be justified because his Redeemer lived."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes takes the word as a term of law, acquitted of the charge, different from the justification of a sinner; Keil and Delitzsch and Jamieson, Fausset and Brown say the cause is prepared for defence."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says Job tells what the Lord declared of him, and that sinner made righteous by free gift can rejoice to be found just."
+   }
+  ],
+  "debates": [
+   "Whether justified means acquitted of the charge of hypocrisy, as Barnes and Poole say, or includes Job whole justification before God, as Gill says."
+  ],
+  "outliers": [],
+  "themes": [
+   "I have ordered my cause",
+   "I know that I shall be justified",
+   "acquitted of the charge",
+   "justified by free gift"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.44
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill hears a challenge to the friends or to God, a Christ who speaks in like words when justified, and a Job who must plead or die."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke calls the plaintiff forward and reads defence as breath or silence while the accuser speaks."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says grief and reproaches would break his heart if he gave it no vent."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch take the Hebrew as then I would be silent and die; Ellicott reads a confession that giving up innocence is giving up God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says holy men guard outward acts but conscience within is always on slippery ground."
+   }
+  ],
+  "debates": [
+   "Whether the verse says Job will die if he holds his tongue, as the common version has it, or that he would be silent and die if any could prove him wrong, as Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch read it."
+  ],
+  "outliers": [],
+  "themes": [
+   "who is he that will plead with me",
+   "if I hold my tongue",
+   "then I would be silent and die",
+   "innocence and God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Job addresses God, settling the terms of the dispute before pleading."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives two reasons from the court: a man in grievous affliction cannot plead, nor one overwhelmed by the judge majesty."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says then he will boldly present himself; Henry says we need to be composed when we converse with God and warns against putting off repentance to a death-bed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says Job wants equal terms and restored vigour; Keil and Delitzsch say the hand and dread would confound him; Ellicott gives the Hebrew sense I shall not be hidden."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the face of God as his visitation, in which he beholds and punishes."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "only do not two things unto me",
+   "then will I not hide myself from thee",
+   "a fair hearing before God",
+   "composed before God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.42
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Job needs the hand removed to recollect his arguments, and freedom from the slavish fear of God wrath."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley asks that torments be suspended during the pleading and that God not appear in terrible majesty."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole adds that God should hear him meekly as one man hears another."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Barnes read freedom from physical pain and terror so that Job can plead calmly; Jamieson, Fausset and Brown refer to his earlier speech."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads a prophetic longing for the season of grace in which love casts out fear."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "withdraw thine hand far from me",
+   "let not thy dread make me afraid",
+   "freedom to plead",
+   "from fear to love"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.59
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "John Gill",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sets out both ways, God as plaintiff or Job as plaintiff, grants the saying seems irreverent, and says Job spoke from agony of spirit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the proposal savoured of self-confidence and irreverence for which God reproved Job."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says choose your own method and also notes the self-confidence; Henry says Job is ready to hear or to pray and expects an answer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes reads a fair trial in which God chooses his position; Keil and Delitzsch quote Mercerus that his innocence makes him a Titan."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads God calling when he appeared in the flesh and disclosed men their sins."
+   }
+  ],
+  "debates": [
+   "Who is plaintiff and who defendant in the proposal, with Gill setting out both ways."
+  ],
+  "outliers": [],
+  "themes": [
+   "call thou, and I will answer",
+   "let me speak, and answer thou me",
+   "a fair trial",
+   "boldness before God"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.53
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the heap of words covers all sorts of sins, and that Schultens takes the question as meaning there are no such sins."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke hears an indictment demanding the specific charges; Wesley says Job confesses he is a sinner but not guilty of what the friends suppose."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says if my heart deceive me, show me; Henry takes the request three ways and says a true penitent is willing to know the worst of himself."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch distinguish the Hebrew words for sin; Barnes and Jamieson, Fausset and Brown say the catalogue ought to be great and he is conscious of none; Ellicott says Job confesses personal sin beside his claim to be righteous."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads calling as God choosing us and answering as obedience, and says the righteous search their doings closely."
+   }
+  ],
+  "debates": [
+   "Whether the question is a demand to know how many sins, or a denial that there are such, as Gill reports from Schultens."
+  ],
+  "outliers": [],
+  "themes": [
+   "how many are mine iniquities and sins",
+   "make me to know my transgression",
+   "confession beside a claim of righteousness",
+   "a penitent willing to know the worst"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says God withdrew the light of his countenance, a loss sin sometimes causes but not always, and Job wants to know the reason."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke asks why Job no longer enjoys God approbation and is treated as the vilest of sinners."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says God withdrew favour and help and dealt as with an enemy; Henry says Job laments more than outward loss, the soul vexed, and sees Christ sufferings foreshadowed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the turned face expresses disapprobation; Jamieson, Fausset and Brown see the sun clouded over and an enemy robbed of power."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says man lost the light of contemplation in Paradise and seeks the face of God again through punishment."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "wherefore hidest thou thy face",
+   "holdest me for thine enemy",
+   "the light of his countenance",
+   "the withdrawing of God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.62
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the leaf is Job outward frailty, not his spiritual estate, since a good man is like a tree whose leaf does not wither."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke asks whether it is becoming God dignity to concern himself with so contemptible a creature."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole asks whether God majesty should crush so frail a creature; Henry says God will not break the bruised reed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes reads a worthless leaf and asks whether it is worthy of God to pursue it; Ellicott says the confession approaches the condition of the ungodly; Jamieson, Fausset and Brown picture a leaf already fallen."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says man is a leaf who fell in Paradise, blown by the gusts of temptation."
+   }
+  ],
+  "debates": [
+   "Whether the leaf is Job outward weakness only, as Gill says, or a confession that approaches the state of the ungodly, as Ellicott says."
+  ],
+  "outliers": [],
+  "themes": [
+   "wilt thou break a leaf driven to and fro",
+   "the dry stubble",
+   "human frailty",
+   "the bruised reed"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.45
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the bitter things are afflictions written in the book of God purposes, and that the youthful sins had been forgiven according to the covenant of grace."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says writest means appointest or inflictest, a metaphor from judges; Clarke has Job acknowledge the levities of his youth yet protest his integrity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry hears Job complain that former sins are remembered and says God punishes them to oblige renewed repentance; Poole says the punishment of all his sins, those of youth included, comes at once."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the language as drawn from courts of justice and Job as treating his affliction as the inheritance of the sins of his youth."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says God writes because his scourges last, and that the just dread the sins of their youth."
+   }
+  ],
+  "debates": [
+   "Whether the bitter things are afflictions, as Gill says, or charges and sins recalled against Job, as Barnes says."
+  ],
+  "outliers": [],
+  "themes": [
+   "thou writest bitter things against me",
+   "the iniquities of my youth",
+   "a judicial sentence written down",
+   "time does not wear out the guilt of sin"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -814,944 +1894,59 @@
    }
   }
  },
- "14": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads 'take my flesh in my teeth' as biting the lips to keep in his words: 'I will not do it.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch: a proverbial phrase found nowhere else — intent on life as a beast on its prey — with 'life in one's hand' the standing idiom for extreme danger (Judg. 12:3; 1 Sam. 19:5); Ellicott would drop the question and read a bold resolve, 'at all risks I will take my flesh in my teeth.'"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: a proverb of daring — 'I risk everything, I run all hazards, fearless of consequences' (1 Sam. 28:21); Wesley makes it the reason for craving speech — he must tear himself to pieces if he had no vent for grief."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the verse a wondering question or a bold resolve?",
-    "sides": [
-     {
-      "position": "a question — why should I thus imperil myself by speaking?",
-      "holders": [
-       "Gill",
-       "Keil and Delitzsch",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "not interrogative but a defiant resolve — 'come what may, I will take my flesh in my teeth'",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "flesh in my teeth",
-   "life in my hand",
-   "running all hazards",
-   "question or resolve"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.09
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill lays bare the double reading — Keri 'in him' (which the AV follows), Ketib 'not' ('I shall not hope') — and allows the second agrees with Job's other professions of no hope of long life."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch note it is one of eighteen Ketib-'lo'/Keri-'lo' passages (Job 6:21 another), their own rendering keeping the trust; Ellicott presses the Ketib — 'Behold he will slay me, I have no hope; yet will I maintain my ways' — judging the familiar trust-rendering 'very doubtful.'"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke weighs the manuscripts — 29 of Kennicott and De Rossi, plus Vulgate, Syriac, Arabic, Chaldee — for 'him,' concluding 'our translators followed the best reading'; the trust is faith's summit, 'I shall come forth as gold.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry keeps the received reading as a high expression of faith — to trust God though he slay us, well pleased with him as friend even when he seems an enemy."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the disputed word (Ketib lo / Keri lo) yield 'yet will I trust in him' or 'I have no hope'?",
-    "sides": [
-     {
-      "position": "'yet will I trust in him' (Keri, the pronoun) — the received, best-attested reading",
-      "holders": [
-       "Gill",
-       "Clarke",
-       "Henry",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "'I have no hope' (Ketib, the negative) — the better and likelier reading",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "though he slay me yet will I trust",
-   "the Ketib-Qere crux",
-   "I will maintain mine own ways",
-   "faith or devout despair"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "“Ketib” is the modern spelling of what this catena writes three different ways — Gill has “Cetib”, Keil and Delitzsch have “Chethib”. The prose normalised them, which a diacritic-folding grounding check cannot see, so the term reads as ungrounded apparatus when it is nothing of the kind. “Masoretic” likewise answers to K&D's “Masora magna”. Every substantive claim verified: K&D's eighteen passages and Job 6:21, Clarke's Vulgate/Syriac/Arabic/Chaldee with the twenty-nine Kennicott and De Rossi MSS and the two Polyglots, Coverdale's rendering, and Ellicott's case for the Ketib all appear verbatim. Henry's contribution is in catena key 13, where his block names v15 explicitly.",
-    "expansion": 1.02
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: Job rests not on his works but on the Lord himself for a spiritual and eternal salvation, knowing God as his Saviour and living Redeemer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the second clause as the proof of sincerity: a wicked man could not stand before God, and were Job a secret sinner he would not dare make this appeal."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch keep the forensic frame — the confession and declaration Job longs to lay before God; Ellicott makes the verse the hinge of the book, Job (outside the pale of Israel) sharing the faith of God's people and trusting God unreservedly, as Abraham did (Gen. 15:6)."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Argues that Job, probably living outside the pale of Israel, uniquely shared the faith of God's chosen people, trusting God as the sinner's hope while his friends rested on vague generalities — exhibiting in Job what was manifest in Abraham."
-   }
-  ],
-  "themes": [
-   "he shall be my salvation",
-   "a hypocrite shall not come before him",
-   "trust as the mark of sincerity",
-   "the faith of Abraham in Job"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.63
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads 'in hearing hear' as a plea that the friends not merely attend but keep attending and hear him out, lest they rise or interrupt as he speaks so boldly."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley marks the structure: Job now 'comes more closely to his business, the foregoing verses being mostly by way of preface.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render 'hear, O hear my confession, and let my declaration echo in your ears,' the 'declaration' a rare word found in the Hebrew OT only in Job — the formal opening of a defence."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "hear diligently my speech",
-   "the preface ended",
-   "the formal opening of the defence",
-   "keep listening to the end"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "3.22x against a 133-word key. The courtroom reading rests on blocks filed at keys 13 and 16; nothing is added. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 3.22
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill unfolds the legal image: Job had reviewed and arranged his cause in regular form, and could draw the confident conclusion."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: 'I am ready to come into court, and care not how many I contend with, provided they speak truth'; Wesley: 'I have seriously considered my case, and am ready to plead.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render 'I have arranged the cause; I know that I shall maintain the right,' carrying it into the challenge 'who then can contend with me?'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry grounds the certainty in Job's knowing his Redeemer lived (ch. 19:25): the upright, through Christ, face no condemnation — yet not a claim to justify every word, only that his cause in the main is good."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "I have ordered my cause",
-   "I know I shall be justified",
-   "the Redeemer liveth",
-   "the peace of a settled conscience"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.18
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill hears a man daring any comer to the lists, and reads the words also of Christ the surety justified as a public person, and of the believer acquitted of every charge; Job would rather God himself plead with him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: 'Let my accuser come forward; I will defend my cause' — defending himself will be as respiration, or he will be so silent as scarcely to breathe while his adversary speaks."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott calls it a marvellous confession: to hold his tongue is to give up faith in his salvation and his innocence, and so to perish — 'to give up my innocence is to give up Him in whom I live.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: if he holds his tongue and does not speak for himself, his silence will for ever silence him, for he shall give up the ghost; if not cleared, let him be eased."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "who will plead with me",
-   "if I hold my tongue I shall give up the ghost",
-   "innocence bound to faith",
-   "the challenge to any accuser"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "Rewritten to remove a Rule 5 requote: the prose quoted “if I hold my tongue, I shall give up the ghost” twice, once as the lemma and once inside Ellicott's gloss. Ellicott is now quoted as the catena actually has him (“a marvellous confession, equivalent to …”), which is both more accurate and removed the duplication.",
-    "expansion": 1.19
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill marks that this is spoken to God himself, not Zophar in God's place: before pleadings begin Job would settle the terms, asking two things."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke names the two — withdraw the afflicting hand, and let not the dread terrify — with the reasons: no man can plead under bodily torment or the overwhelming majesty of the judge."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch tie it to the two conditions of ch. 9:34 (respite and no overwhelming majesty); Ellicott glosses 'I will not hide myself' as 'I shall not be hidden,' a different word from Adam's hiding in Gen. 3:10."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "only do not two things",
-   "the terms of the trial",
-   "hand and dread withdrawn",
-   "a fair field not a favour"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.52
-   }
-  }
- },
- "21": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the first condition as a plea against pain: unless God's afflicting hand be removed, Job cannot command his reasoning, for bodily affliction affects soul, memory, understanding, and judgment."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley joins both petitions: 'suspend my torments during my pleading, that my mind may be at liberty; present not thyself in terrible majesty, nor deal in rigorous justice.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: 'cease to torture me bodily and terrify me mentally'; Keil and Delitzsch note the word, though usually the open palm, means here the heavy hand of God whose pressure would prevent Job's answering."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "withdraw thine hand",
-   "let not thy dread make me afraid",
-   "competence to plead",
-   "the rod and the terror laid by"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.11
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sets the alternatives as a courtroom: God may call and Job answer, or Job speak and God answer — either way he is ready, asking only fair pleadings."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render the verse the same way, as the last of the terms following the two petitions — God to grant relief, then open the cause by questioning or hearing."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley alone warns that the proposal 'savoured of self-confidence and of irreverence towards God,' for which Job is later reproved (ch. 38:2-3)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry holds boldness and limit together: Job doubted not the goodness of his cause, yet how hard to reason with God on a bed of pain — a folly to put off repentance to a death-bed; still the upright may come boldly to the throne of grace."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is Job's offer to plead a fitting boldness or an over-confidence God will rebuke?",
-    "sides": [
-     {
-      "position": "a reverent, upright boldness that finds mercy at the throne of grace",
-      "holders": [
-       "Henry",
-       "Gill"
-      ]
-     },
-     {
-      "position": "a self-confidence and irreverence for which God later reproves him",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "note": "Judges the whole proposal to savour of self-confidence and irreverence towards God, the sort of speech for which the Lord afterwards reproves Job out of the whirlwind (ch. 38-40)."
-   }
-  ],
-  "themes": [
-   "call thou and I will answer",
-   "the terms of pleading",
-   "boldness or over-confidence",
-   "access to the throne of grace"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.81
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the heap of words means all sorts of sins, Job asking their quality and quantity; yet records Schultens's turn that the interrogation has the force of a negation ('how few') — Job's sins few beside his affliction."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke demands the bill of particulars: 'to say I must be a sinner to be afflicted is nothing; tell me the sins, show me the proofs'; Wesley: 'that I am a sinner I confess, but not guilty of such crimes as my friends suppose; if so, do thou discover it.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott holds both sides together — Job's claim to righteousness runs beside a deep confession of sin, understood only in the light of Him who convicts of sin before convincing of righteousness."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes it three ways — passionate complaint, prudent appeal from the friends' censures, or pious request like Elihu's 'teach thou me' (ch. 34:32) — a true penitent willing to know the worst of himself."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "how many are mine iniquities",
-   "make me to know my transgression",
-   "confession beside the claim of innocence",
-   "the appeal past the friends to God"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.23
-   }
-  }
- },
- "24": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sets aside the lighter senses and reads a withdrawal of God's face and favour — once enjoyed, now hidden — the Lord's end being to try Job's patience and integrity, sin not always the cause."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch hear a conscience unable to square the affliction with God's justice: Job, who prayed 'remember not the sins of my youth' (Ps. 25:7), can only take his suffering as their entailed inheritance."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: 'Why do I no longer enjoy thy approbation? Treatest me as if I were the vilest of sinners?'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: this, not the outward losses, is the sorest trouble — favours suspended, terrors inflicted, God holding him for an enemy (ch. 6:4); Job's sufferings typical of Christ's, from whom God hid his face (Isa. 53:3)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "wherefore hidest thou thy face",
-   "held for thine enemy",
-   "the withdrawal of God's presence",
-   "a type of Christ's dereliction"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.15
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill draws the image — a withered leaf driven by the wind — of Job's outward frailty, not his spiritual estate (a good man's leaf withers not); to break so weak a thing adds affliction to affliction."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke sharpens it to God's dignity: 'Is it becoming thy dignity to concern thyself with a creature so contemptible?'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott hears a confession bordering on despair, Job's driven leaf and stubble approaching the psalmist's picture of the ungodly, chaff before the wind (Ps. 1:4)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads a pleading of utter inability — 'is it for thy honour to trample one already down?' — turned to hope, for God will not break the bruised reed (Matt. 12:20)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "wilt thou break a leaf",
-   "the dry stubble pursued",
-   "the plea of helplessness",
-   "the bruised reed not broken"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.7
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill will not let 'bitter things' be sins recorded (Job is asking to be told his sins), but afflictions — bitter, grievous, not joyous — that God writes against him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: 'the indictment is filled with bitter charges'; the levities of youth he owns, but no ground for charges against an unimpeachable life; Wesley glosses 'writest' as 'appointest or inflictest,' a metaphor from judges who wrote their sentences."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the confession 'exquisitely plaintive and affecting'; Keil and Delitzsch feel the perplexity — Job can only take the affliction as the inheritance of youthful sins, having none of his mature years to reproach."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: God writes bitter things against his best servants to humble and prove them; the sins of youth are the smart of age (Jer. 31:18-19), time not wearing out sin's guilt — the design, to make us possess and so forsake our iniquities."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Are the 'bitter things' God writes sins recorded, or afflictions inflicted?",
-    "sides": [
-     {
-      "position": "afflictions, bitter and grievous, written against him",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "the charges of an indictment / sentence inflicted",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "thou writest bitter things",
-   "the iniquities of my youth",
-   "time wears not out sin's guilt",
-   "possessing our iniquities"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.48
-   }
-  }
- },
  "27": {
   "voices": [
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the stocks as a punishment and reservation for further affliction, hemming Job in; notes Aben Ezra's 'feet in lime' (steps marked) but thinks it foreign to Job's mind."
+    "summary": "Gill says the stocks are a punishment that holds a man for further punishment and that Job looked on his afflictions as punishment for he knew not what."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke fills in the picture — the clog tied to slaves' feet, still used in the West Indies as 'the pudding' — and reads 'lookest narrowly' and the 'print upon the heels' of God seeing every step, or pursuing him as a hound by the scent."
+    "summary": "Clarke explains the clog tied to the feet of slaves to stop them running away."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole has God encompass Job so that he cannot escape; Henry says God is not thus extreme to mark what we do amiss and that this was the language of Job melancholy."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott confesses a real difficulty in the pronouns (illustrated by Ps. 88:8; 142:7), the subject being the fetter, or Job, or man of the next chapter; the word for fetter (only here and Job 33:11) may be feminine; Keil and Delitzsch keep the same watching-and-wasting sense."
-   }
-  ],
-  "debates": [],
-  "outliers": [
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott explain the stocks, the narrow watching and the line drawn round the soles, and Ellicott notes the difficulty of the pronouns."
+   },
    {
-    "voice": "Charles Ellicott",
-    "note": "Notes a genuine grammatical difficulty in the pronouns of vv.27-28 (feminine and second-masculine future being alike), the subject variously the fetter, Job himself, or man — probably the object of all this watching and persecution."
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads ways as actions and paths as the thoughts of them, which God examines."
    }
   ],
+  "debates": [
+   "Whether the print upon the soles is the mark of the stocks or the disease, or a line drawn round the soles beyond which Job may not move."
+  ],
+  "outliers": [],
   "themes": [
-   "feet in the stocks",
-   "lookest narrowly on my paths",
-   "the slave's clog",
-   "the difficulty of the pronouns"
+   "thou puttest my feet in the stocks",
+   "thou lookest narrowly unto all my paths",
+   "the print upon the heels of my feet",
+   "God is not extreme to mark what we do amiss"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1778,38 +1973,54 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill ties the verse to the driven leaf of v.25 and reads it of Job's own frail body, like a rotten tree (Ben Melech), consuming and clothed with worms and clods of dust."
+    "summary": "Gill connects the verse with the driven leaf and says the body is like a rotten thing and a moth-eaten woollen garment, decaying slowly yet certainly."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: 'I am like a vessel of skin, rotten with age, or a garment corroded by the moth' (so the Septuagint, Syriac, Arabic); Wesley marks the third person — 'this poor frail creature, this body of mine,' perhaps pointed at with his finger, consumes and pines away."
+    "summary": "Wesley and Clarke take the he as Job speaking of himself, this poor frail creature, rotten with age or like a garment corroded by the moth."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry give both readings, that the he is man or Job, or that it is God, and Henry notes that man at the best wears fast."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown and Barnes take the third person as Job speaking of himself, a transition to the general lot of man."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry allows both subjects — man consuming like a moth-eaten garment, or God consuming Job like rottenness and moth (Hos. 5:12) — for man at his best wears fast, and soonest under God's rebukes."
+    "summary": "Gregory says man contains rottenness and the occasion of his temptation in himself, as the garment contains its moth."
    }
   ],
-  "debates": [],
+  "debates": [
+   "Whether the he is Job speaking of himself, man in general, or God, as Poole and Henry set out."
+  ],
   "outliers": [],
   "themes": [
    "as a rotten thing consumeth",
-   "the moth-eaten garment",
-   "the frailty of the flesh",
-   "decay but not despair"
+   "a garment that is moth eaten",
+   "the third person for himself",
+   "man wears fast"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1828,7 +2039,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.28
+    "expansion": 0.32
    }
   }
  }
