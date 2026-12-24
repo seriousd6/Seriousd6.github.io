@@ -4,34 +4,78 @@
 // /today/ and by / (which, on wide screens, redirects to the Desk — the
 // daily page remains the phone landing and the Desk's default first panel).
 // All URLs are root-absolute so the component renders at any path depth.
+//
+// `home` (the opening page /, UX review mockup B, GOV.UK start page): the page first says what the site
+// is, the box takes a verse or a question, four top tasks come next, the verse card carries the date,
+// and the disciplines fold into one line. /today/ keeps the full daily layout.
+interface Props { home?: boolean }
+const { home = false } = Astro.props;
 ---
 
 <main>
     <div class="container daily-page">
 
       <!-- Greeting -->
+      {home ? (
+      <div class="daily-header daily-header--home">
+        <h1 class="daily-home-title">Read the Bible and study it, free</h1>
+        <p class="daily-home-sub">The text, the Greek and Hebrew, answers to hard questions and older Christian writers, in one place, on or offline.</p>
+      </div>
+      ) : (
       <div class="daily-header">
         <p id="daily-greeting" class="daily-greeting"></p>
         <h1 id="daily-date" class="daily-date"></h1>
+      </div>
+      )}
+      <div hidden>
         <!-- Filled before the first paint: written later by daily.js, the two lines pushed every card down (layout shift 0.65 on a phone). daily.js writes the same words again. -->
         <script is:inline>(function(){var n=new Date(),h=n.getHours(),g=document.getElementById('daily-greeting'),d=document.getElementById('daily-date');
-g.textContent=h<12?'Good morning':h<17?'Good afternoon':'Good evening';
-d.textContent=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][n.getDay()]+' • '+['January','February','March','April','May','June','July','August','September','October','November','December'][n.getMonth()]+' '+n.getDate()+', '+n.getFullYear();})();</script>
+if(g)g.textContent=h<12?'Good morning':h<17?'Good afternoon':'Good evening';
+if(d)d.textContent=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][n.getDay()]+' • '+['January','February','March','April','May','June','July','August','September','October','November','December'][n.getMonth()]+' '+n.getDate()+', '+n.getFullYear();})();</script>
       </div>
 
       <!-- HP-G: Quick verse lookup -->
       <form class="daily-search-row" id="daily-verse-form" role="search">
-        <input class="daily-search-input" id="daily-verse-input" type="search" placeholder="Look up a verse — John 3:16, Romans 8…" aria-label="Verse lookup">
+        {home
+          ? <input class="daily-search-input" id="daily-verse-input" type="search" placeholder="A verse, a book or a question" aria-label="Look up a verse or ask a question">
+          : <input class="daily-search-input" id="daily-verse-input" type="search" placeholder="Look up a verse — John 3:16, Romans 8…" aria-label="Verse lookup">}
         <button class="daily-search-btn" type="submit">Go</button>
       </form>
+
+      {home && (
+      <nav class="daily-tasks" aria-label="Start here">
+        <a class="daily-task" id="daily-task-continue" href="/read/?ref=John+1"><b>Read the Bible</b><span>Start with John 1</span></a>
+        <a class="daily-task" href="/discipline/?tab=plans"><b>Today's reading</b><span>Your reading plan</span></a>
+        <a class="daily-task" href="/biblepedia/q/"><b>Ask a question</b><span>Short answers first</span></a>
+        <a class="daily-task" href="/ol/word/"><b>Study a word</b><span>Greek and Hebrew</span></a>
+      </nav>
+      )}
+      {home && (
+        /* Where the reader stopped (the reader's history, bsw_history), set before the first paint: the line keeps its size. */
+        <script is:inline>(function(){try{var h=JSON.parse(localStorage.getItem('bsw_history')||'[]')[0];if(!h)return;var a=document.getElementById('daily-task-continue');a.href='/read/?ref='+encodeURIComponent(h);a.firstChild.textContent='Continue '+h;a.lastChild.textContent='Where you stopped';}catch(e){}})();</script>
+      )}
 
       <!-- ── Verse of the Day ── -->
       <section class="daily-card" id="daily-votd-card">
         <div class="daily-card__head">
-          <h2 class="daily-card__title">Verse of the Day</h2>
+          <h2 class="daily-card__title">Verse of the Day{home && <> · <span id="daily-votd-date"></span></>}</h2>
         </div>
         <div id="daily-votd-content" class="daily-votd-body"></div>
       </section>
+      {home && (
+        <script is:inline>(function(){var n=new Date(),d=document.getElementById('daily-votd-date');if(d)d.textContent=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][n.getDay()]+' '+n.getDate()+' '+['January','February','March','April','May','June','July','August','September','October','November','December'][n.getMonth()];})();</script>
+      )}
+
+      {home && (
+      <details class="daily-card daily-fold" id="daily-tracker-card">
+        <summary class="daily-card__head daily-fold__head">
+          <h2 class="daily-card__title">Your disciplines today</h2>
+          <span id="daily-tracker-count" class="daily-tracker-count"></span>
+        </summary>
+        <ul class="daily-tracker-list" id="daily-tracker-list" aria-label="Today's discipline checklist"></ul>
+        <p class="daily-tracker-hint">Most rows tick themselves when you use the tools. Click any circle to mark it by hand. <a href="/discipline/?tab=history">History →</a></p>
+      </details>
+      )}
 
       <!-- ── Today's Reading ── -->
       <section class="daily-card" id="daily-reading-card">
@@ -64,6 +108,7 @@ d.textContent=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Satu
       </section>
 
       <!-- ── Today's Disciplines tracker ── -->
+      {!home && (
       <section class="daily-card" id="daily-tracker-card">
         <div class="daily-card__head">
           <h2 class="daily-card__title">Today's Disciplines</h2>
@@ -75,6 +120,7 @@ d.textContent=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Satu
         </ul>
         <p class="daily-tracker-hint">Most rows tick themselves when you use the tools. Click any circle to mark it by hand.</p>
       </section>
+      )}
 
       <!-- ── Studies ── -->
       <section class="daily-card" id="daily-studies-card">
@@ -302,7 +348,10 @@ d.textContent=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Satu
     _verseForm.addEventListener('submit', function (e) {
       e.preventDefault();
       var q = document.getElementById('daily-verse-input').value.trim();
-      if (q) window.location.href = ROOT + 'read/?ref=' + encodeURIComponent(q);
+      // A reference opens the passage; anything else (a question, a word) goes to the Search page, which also
+      // opens a book name or a reference it recognises.
+      if (q) window.location.href = /^\s*([1-3]\s*)?[A-Za-z]+\.?\s+\d+([:.]\d+)?(\s*[-–]\s*\d+)?\s*$/.test(q)
+        ? ROOT + 'read/?ref=' + encodeURIComponent(q) : ROOT + 'search/?q=' + encodeURIComponent(q);
     });
   }
 

@@ -817,3 +817,29 @@
   .daily-votd-body:empty,
   .daily-votd-body:has(> .daily-loading:only-child) { min-height: 10.75rem; }
 }
+
+/* ── The opening page (/, DailyHome home; UX review mockup B) ─────────────────── */
+.daily-header--home { margin-bottom: 1rem; }
+.daily-home-title {
+  font-size: 1.6rem; font-weight: 700; line-height: 1.2; margin: 0;
+  color: var(--color-heading, var(--color-text));
+}
+.daily-home-sub { margin: .4rem 0 0; color: var(--color-muted); font-size: .95rem; line-height: 1.45; }
+.daily-tasks { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 0 0 1.25rem; }
+.daily-task {
+  display: flex; flex-direction: column; gap: .15rem; min-height: 44px;
+  padding: .75rem .85rem; border: 1px solid var(--color-border); border-radius: 10px;
+  background: var(--color-surface); text-decoration: none; color: var(--color-text);
+}
+.daily-task b { font-size: .95rem; color: var(--color-heading, var(--color-text)); }
+.daily-task span { font-size: .8rem; color: var(--color-muted); }
+.daily-task:hover { border-color: var(--color-primary); }
+.daily-fold > summary { cursor: pointer; list-style: none; border-bottom: 0; min-height: 44px; }
+.daily-fold > summary::-webkit-details-marker { display: none; }
+.daily-fold > summary::after { content: '›'; font-size: 1.2rem; color: var(--color-muted); transition: transform .15s; }
+.daily-fold[open] > summary { border-bottom: 1px solid var(--color-border, #e0e0e0); }
+.daily-fold[open] > summary::after { transform: rotate(90deg); }
+.daily-fold .daily-tracker-count { margin-left: auto; }
+@media (max-width: 700px) {
+  .daily-page { padding-top: .25rem; }   /* main already leaves 1.25rem under the top bar (UX review F8) */
+}

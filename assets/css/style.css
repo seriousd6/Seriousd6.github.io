@@ -709,6 +709,10 @@ html.qs-open { overflow: hidden; }
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .qs__desc:empty { display: none; }
+/* The verse that leads a search (UX review mockup A): its text in full, and what Enter does. */
+.qs__row--best a { background: color-mix(in srgb, var(--color-primary) 7%, transparent); }
+.qs__row--best .qs__desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; white-space: normal; font-family: var(--font-body); color: var(--color-text); }
+.qs__enter { display: block; font-size: var(--type-min, .72rem); color: var(--color-muted); margin-top: .15rem; }
 .qs__keys { margin: 0; padding: 0.45rem 1rem; border-top: 1px solid var(--color-border); font-size: 0.72rem; color: var(--color-muted); }
 .qs__keys kbd { font: inherit; border: 1px solid var(--color-border); border-radius: 3px; padding: 0 0.25rem; margin-right: 0.15rem; }
 @media (max-width: 1023px) {
@@ -777,6 +781,10 @@ body.sb-open .sidebar-backdrop { display: block; }
 /* ── Main Content ── */
 main {
   padding: var(--space-xl) 0;
+}
+/* Phones: 64 px of empty band under the top bar was 8% of the screen (UX review F8). */
+@media (max-width: 700px) {
+  main { padding-top: 1.25rem; }
 }
 
 h1, h2, h3, h4 {
