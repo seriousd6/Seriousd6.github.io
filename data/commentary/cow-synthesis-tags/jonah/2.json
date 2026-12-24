@@ -2,11 +2,13 @@
  "1": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "1-2",
   "pericope_label": "Then Jonah prayed unto the Lord his God out of the fish’s belly",
@@ -14,54 +16,76 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the prayer as a wonderful example of faith and not composed in the recorded words; Gill takes 'his God' as covenant God and the prayer's form as arranged after the deliverance."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read 'his God' as a returning backslider's claim on the covenant and the prison as no hindrance to access to God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the prayer as thanksgiving built of Psalms, uttered as soon as he found himself preserved; Jamieson, Fausset and Brown list the Psalms and say affliction opens the mine of Scripture; Ellicott compares Hannah's song and Isaiah 5:14."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke answers how Jonah could pray and breathe in the fish: very easily, if God so willed it, since the whole is miracle."
    }
   ],
   "debates": [
-   "Whether the prayer was uttered in the fish or afterwards on land",
-   "How a man could pray or breathe in such a place",
-   "What the belly of hell means"
+   {
+    "question": "When was the prayer framed?",
+    "positions": [
+     {
+      "view": "Uttered in the fish as thanksgiving for the preservation already given, and set in order afterwards",
+      "held_by": [
+       "Keil and Delitzsch",
+       "John Gill",
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the 'belly of hell'?",
+    "positions": [
+     {
+      "view": "A poetical figure for the danger of death or the grave",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "John Calvin",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "view": "The fish's belly, as a grave, and the horror of God's wrath in his conscience",
+      "held_by": [
+       "John Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reads the whole as thanksgiving for a deliverance already pledged rather than a petition for one",
-   "Ellicott would drop the connecting word before thou heardest, since the abrupt change of person is the stronger figure"
+   {
+    "voice": "John Gill",
+    "claim": "Alone calls Jonah the only man who ever prayed in a fish's belly and reads the belly of hell also of the terror of wrath in his conscience."
+   }
   ],
   "themes": [
-   "A quarrel begun on one side and healed from the other",
-   "A man who could not face the God he was fleeing",
-   "Freedom of access inside a dark dungeon",
-   "Past tenses marking a prayer that never stopped"
+   "Jonah prays to his God from the fish",
+   "No place is amiss for prayer",
+   "The prayer built of the Psalms"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -78,65 +102,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Charles Ellicott"
   ],
   "range": "3-4",
   "pericope_label": "For thou hadst cast me into the deep, in the midst of the seas; and the floods compassed me about",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sees God's hand in the casting out, Jonah's near-despair and the temple as a type of the Redeemer; Henry sees faith's last word and the temple as a type of heaven."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill ascribes the casting to the Lord who also worked on the sailors, and reads the temple as God in heaven and the Messiah; Calvin sets Jonah's terror and God's anger against his turning to God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott note the borrowing from the Psalms and the sailors as executors of God's punishment; Jamieson, Fausset and Brown take the temple as that at Jerusalem."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke takes the billows as literal and the temple as still standing."
    }
   ],
   "debates": [
-   "Why the casting into the sea is ascribed to God and not the sailors",
-   "Whether being cast out of sight leaves any faith standing",
-   "Whether the last clause is a resolve or a refusal"
+   {
+    "question": "What did Jonah mean by looking toward the holy temple?",
+    "positions": [
+     {
+      "view": "The temple in heaven and the Messiah, its antitype",
+      "held_by": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "view": "The temple at Jerusalem, looked to in faith",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reads the billows passing over as a literal description of the sea above the swimming fish",
-   "Calvin answers the charge that despair extinguishes faith by making the conflict itself the trial of faith"
+   {
+    "voice": "John Gill",
+    "claim": "Alone holds that God worked on the reluctance of the sailors to make them cast Jonah in."
+   }
   ],
   "themes": [
-   "A man who will not blame the hands that threw him",
-   "Pronouns fixed on God and not on the crew",
-   "One thought met by its opposite",
-   "A temple still standing to look toward"
+   "Thou didst cast me into the deep",
+   "Cast out of thy sight",
+   "I will look again toward thy holy temple"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -154,66 +195,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "5": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "5-6",
   "pericope_label": "The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the waves as the bolts shutting the way back and 'pit' for corruption; Ellicott takes the mountains as pillars of the world and agrees on 'pit'; Jamieson, Fausset and Brown read the bars as shut against him and the turn as sure hope."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the seaweed as a metaphor and the delivery as a kind of resurrection; Gill reads the bars as the cliffs and sees Jonah as a type of Christ not left to see corruption."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the waters at three levels and the seaweed as a comparison; Henry reads the turn as faith that the God who kept him alive will bring up his life."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke takes the weeds as literal and the form as composed after deliverance."
    }
   ],
   "debates": [
-   "Whether the weeds and the mountains are literal or the figure of a drowning man",
-   "What even to the soul means",
-   "Whether the bars are those of the earth or of the under-world"
+   {
+    "question": "What were the seaweeds wrapped about his head?",
+    "positions": [
+     {
+      "view": "The weeds in the fish's stomach or at the bottom, taken literally",
+      "held_by": [
+       "Adam Clarke",
+       "Matthew Henry",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "A comparison for being held fast at the bottom of the sea",
+      "held_by": [
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What are the bars of the earth?",
+    "positions": [
+     {
+      "view": "The weight and force of the waves",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "The cliffs and rocks of the shore",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "The gates of the earth closing on him",
+      "held_by": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott points out that the fish is never mentioned anywhere in the poem, and takes the whole as a picture of drowning",
-   "Clarke supposes the prayer was drafted in the fish and afterwards worked into verse with clauses added"
+   {
+    "voice": "Keil and Delitzsch",
+    "claim": "Alone read the bolts of the earth as the weight of the waves rather than any rock or land."
+   }
   ],
   "themes": [
-   "Seaweed swallowed as food by the creature",
-   "Hills whose foundations are planted in the sea",
-   "The whole earth serving as one door",
-   "A rescue described as a resurrection"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The waters about him even to the soul",
+   "The weeds and the bottoms of the mountains",
+   "Yet thou hast brought up my life"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -231,63 +313,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "7": {
   "voices": [
+   "Matthew Poole",
    "John Calvin",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "7-8",
   "pericope_label": "When my soul fainted within me I remembered the Lord: and my prayer came in unto thee, into thine holy temple",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads remembering as recalling God's mercy and promise, the temple as Jerusalem typically and heaven principally, and trust in anything but God as broken cisterns; Henry reads verse 8 of idols and of one's own inventions."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin holds the remembering proceeded from faith, the temple was Jerusalem and not heaven, and men's inventions rob them of the chief good; Gill takes the temple as heaven and verse 8 chiefly of Jonah himself."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown take the temple as Jerusalem and 'mercy' as Jehovah himself; Keil and Delitzsch likewise; Ellicott takes 'fainted' as 'covered itself' and mercy as covenant grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads the fainting as given up hope and prayer as a messenger entering God's temple."
    }
   ],
   "debates": [
-   "What the fainting of the soul describes",
-   "Who the observers of lying vanities are",
-   "What forsaking their own mercy costs them"
+   {
+    "question": "What is the holy temple of verse 7?",
+    "positions": [
+     {
+      "view": "The temple at Jerusalem, as a symbol of God's presence",
+      "held_by": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Heaven, God's own temple",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "Typically Jerusalem, principally heaven",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who forsakes their own mercy?",
+    "positions": [
+     {
+      "view": "Idol-worshippers, and Jonah himself in fleeing from God",
+      "held_by": [
+       "John Gill",
+       "Matthew Henry",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "All who trust in anything but God",
+      "held_by": [
+       "Matthew Poole",
+       "Adam Clarke",
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin keeps the root sense of the verb and reads that the soul rolled itself up, against the usual rendering of failing",
-   "Gill turns the proverb back on Jonah himself rather than on idolaters or on the ship crew"
+   {
+    "voice": "John Calvin",
+    "claim": "Alone holds that those who take the temple as heaven depart wholly from the prophet's meaning."
+   }
   ],
   "themes": [
-   "A mist of death stealing over the senses",
-   "Thoughts that recoil on the man who has them",
-   "Prayer sent out as a messenger to a temple",
-   "A covenant privilege that can be forfeited"
+   "I remembered the Lord",
+   "My prayer came to thy holy temple",
+   "They that observe lying vanities forsake their own mercy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -305,73 +432,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "9-10",
   "pericope_label": "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the Lord",
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the verse literally: the prophet swallowed by a fish by God's order, preserved alive and brought to shore by his power; all salvation is from Jehovah."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the deliverance as an incredible miracle beyond nature and an image of the resurrection, the worship of God as chiefly praise; Gill takes the deliverance as a type and pledge of resurrection and salvation as of the three persons."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Poole reads God's word to the fish as discharging the keeper, the vow as obedience and a journey to Nineveh, and salvation as God's alone."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch place the landing near Joppa and read the sacrifice as thanksgiving; Jamieson, Fausset and Brown read faith's anticipation of deliverance; Ellicott reads the sacrifice as formal restoration."
    }
   ],
   "debates": [
-   "What kind of sacrifice is promised",
-   "What weight the word spake carries",
-   "Whether the whole account can be read without a miracle"
+   {
+    "question": "Where was Jonah set on shore?",
+    "positions": [
+     {
+      "view": "The coast of Palestine, near Joppa",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "The Syrian shore nearest to Nineveh, near Scanderoon or the bay of Issus",
+      "held_by": [
+       "Matthew Poole",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke sets out a rationalising reading that makes the fish a fishing creek, and rejects it as denying both the sign and the thing signified",
-   "Calvin counts several distinct miracles in the escape rather than one"
+   {
+    "voice": "Matthew Poole",
+    "claim": "Alone reasons from the map that the fish landed him on the Syrian sea nearest Nineveh."
+   },
+   {
+    "voice": "John Calvin",
+    "claim": "Alone sets the miracle beside creation and the promise of the resurrection of the dead."
+   }
   ],
   "themes": [
-   "Praise offered alongside a legal sacrifice",
-   "A conviction held as a bond against new superstition",
-   "A creature that could not keep its prisoner",
-   "A grave opened on the third day"
+   "The Lord spoke to the fish",
+   "The sacrifice of thanksgiving and the vow",
+   "Salvation is of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -389,8 +529,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

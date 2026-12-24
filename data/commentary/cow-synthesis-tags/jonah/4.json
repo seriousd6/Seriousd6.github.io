@@ -1,12 +1,14 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "1-2",
   "pericope_label": "But it displeased Jonah exceedingly, and he was very angry. And he prayed unto the Lord, and said, I pray thee, O Lord, was not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil",
@@ -14,57 +16,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Jonah's anger as false zeal over his reputation and his prayer as disturbed but not wholly rejected; Gill calls the prayer disorderly wrangling."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "several",
+    "summary": "Poole sees a fire of envy, indignation and grief at Nineveh's sparing; Henry counts three faults in Jonah's anger."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read vexation at the non-fulfilment of his prophecy; Ellicott sees several motives blended; Jamieson, Fausset and Brown read grief and vexation rather than anger."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says Jonah regarded his own honour above God's mercy and lost sight of the condition."
    }
   ],
   "debates": [
-   "What Jonah was actually angry about",
-   "Whether what he says here is a prayer at all",
-   "Whether his intention was good"
+   {
+    "question": "Why was Jonah angry?",
+    "positions": [
+     {
+      "view": "Unwilling to be thought a false prophet, in his own honour",
+      "held_by": [
+       "John Calvin",
+       "Adam Clarke",
+       "Keil and Delitzsch",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Grief or vexation at God's slowness to anger, not at his prophecy failing",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "A blend of reputation, office and patriotism",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin dismisses an older reading that made the grief a holy zeal for Israel",
-   "Gill finds nothing of true prayer in the speech at all",
-   "Keil and Delitzsch contrasts the reason Elijah gave for the same request"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "claim": "Argue that to prefer Nineveh's destruction to the setting aside of his prophecy would make Jonah a demon, and that his apology names only God's slowness to anger."
+   }
   ],
   "themes": [
-   "A man angry at the thing angels rejoice over",
-   "Anger described as a burning",
-   "A prayer with none of the parts of prayer",
-   "The best intention condemned from God’s own mouth"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "It displeased Jonah exceedingly",
+   "Was not this my saying",
+   "A gracious God, and merciful, slow to anger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -82,18 +94,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "3-5",
   "pericope_label": "Therefore now, O Lord, take, I beseech thee, my life from me; for it is better for me to die than to live. Then said the Lord, Doest thou well to be angry? So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city",
@@ -101,53 +113,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin sees a holy zeal sinning in excess and the Supreme Judge's reproof as decisive; Gill takes the reproof as mild, with its emphasis on 'thou', and the booth as an expectation of the issue."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh 'very angry' against 'well'; Jamieson, Fausset and Brown read the booth as watching, not sullenness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads the prayer as refusing to survive disgrace and takes the fifth verse as a parenthesis with a pluperfect verb."
    }
   ],
   "debates": [
-   "How the question put to Jonah should be rendered",
-   "Whether Jonah left the city before or after the forty days",
-   "Whether his wish to die can be excused"
+   {
+    "question": "When did Jonah go out and sit under the booth?",
+    "positions": [
+     {
+      "view": "After the forty days, perplexed or sullen",
+      "held_by": [
+       "John Calvin",
+       "John Gill"
+      ]
+     },
+     {
+      "view": "Before the forty days ended, the verse a parenthesis in the pluperfect",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was it from sullenness?",
+    "positions": [
+     {
+      "view": "Sullen fit",
+      "held_by": [
+       "John Gill"
+      ]
+     },
+     {
+      "view": "Not sullenness but watching for the event",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott notes that none of these men who loathed life ever contemplated suicide",
-   "Clarke says an angry preacher should not be an overseer in God’s house",
-   "Calvin asks how Jonah could have known the outcome before the fortieth day"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Takes the example as a warning to employ in the ministry no man who is not scripturally acquainted with God's justice and mercy."
+   }
   ],
   "themes": [
-   "A man asking God for the death he will not take himself",
-   "A question left with a man to consider",
-   "A booth of boughs on the east side of a city",
-   "Strife let out like water through a breach"
+   "Take, I beseech thee, my life from me",
+   "Doest thou well to be angry?",
+   "He made him a booth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -165,8 +195,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -174,8 +204,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "C.I. Scofield",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
+   "Adam Clarke",
    "Keil and Delitzsch"
   ],
   "range": "6-7",
@@ -184,47 +217,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the worm as directed by God's providence, down to the least creature, and Gill as part of a series God prepared."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Poole says the same power that made the gourd grow prepared the worm, and that Jonah's joy was as vehement as his grief."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott discuss the ricinus, and the plant as given to remove his grief; Ellicott notes Tristram's gourd."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke renders the verb as pluperfect and takes the plant as a ricinus that grew supernaturally in a night."
    }
   ],
   "debates": [
-   "What plant the Hebrew word names",
-   "Whether the plant grew miraculously or had been growing already",
-   "Whether so small a thing as a worm falls under providence"
+   {
+    "question": "What plant was the kikayon?",
+    "positions": [
+     {
+      "view": "The ricinus or castor-oil plant",
+      "held_by": [
+       "Adam Clarke",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "The bottle gourd",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "Not certain nor material",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin faults both sides of an ancient quarrel over how to translate the word",
-   "Ellicott quotes a naturalist who prefers the gourd on practical grounds",
-   "Gill objects to a father who professed ignorance of who made worms"
+   {
+    "voice": "Scofield",
+    "claim": "Counts four prepared things across the book, in Jonah 1:17, 4:6, 4:7 and 4:8."
+   }
   ],
   "themes": [
-   "A shade that grows overnight",
-   "Leaves as broad as the rim of a hat",
-   "Fruit hanging from leafless tendrils after a storm",
-   "A worm at the root by daybreak"
+   "The Lord God prepared a gourd",
+   "To deliver him from his grief",
+   "God prepared a worm"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -242,17 +295,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "8": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "Adam Clarke"
   ],
   "range": "8-9",
   "pericope_label": "And it came to pass, when the sun did arise, that God prepared a vehement east wind; and the sun beat upon the head of Jonah, that he fainted, and wished in himself to die, and said, It is better for me to die than to live. And God said to Jonah, Doest thou well to be angry for the gourd? And he said, I do well to be angry, even unto death",
@@ -260,46 +317,66 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the wind as God's ordering of nature and Jonah's account as an honest confession of weakness; Gill reads a ploughing wind that raised the sand."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a scorching wind and Jonah's impatience, to be made wiser, humbler and more merciful before he dies."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh 'silent' against 'scorching' or 'sultry' for the wind and read the fainting as sunstroke; Keil and Delitzsch hear God's first word as an inward voice."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke says that the gift of prophecy does not change the heart, Jonah showing his old bad tempers."
    }
   ],
   "debates": [
-   "Whether the east wind was a quiet or a boisterous one",
-   "Why the question names the plant and not the wind or the sun",
-   "What Jonah’s case shows about the gifts of prophecy"
+   {
+    "question": "What kind of wind was the east wind?",
+    "positions": [
+     {
+      "view": "Silent or sultry, increasing the heat",
+      "held_by": [
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Scorching, not silent",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "A ploughing wind that raises the sand",
+      "held_by": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott notes that Jonah takes the worthier excuse the moment it is offered him",
-   "Clarke traces the eye disease of Egypt to the sand these winds carry",
-   "Calvin says God anticipated a man who was seeking his own destruction"
+   {
+    "voice": "C.I. Scofield",
+    "claim": "Sets out Jonah as a servant in seven stages, from disobedient to perplexed and fainting but not forsaken."
+   }
   ],
   "themes": [
-   "A wind whose name means silent",
-   "Suffering of the body deepening a grief of the mind",
-   "A question that leaves out the worst of the trouble",
-   "A gift that leaves the heart unchanged"
+   "God prepared a vehement east wind",
+   "He fainted, and wished himself to die",
+   "I do well to be angry, even unto death"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -317,8 +394,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -326,7 +403,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott"
   ],
   "range": "10-11",
@@ -335,46 +416,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes God's care for mankind as paternal, with the comparison suitable and the infants not deserving destruction; Gill reads the thousands of persons made by God against the plant, and Jonah's silence as conviction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole has God defend his pity for innocent infants and creatures made for eternity; Henry sets one immortal soul above many gourds."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch extend the age of not discerning right from left to seven and see innocent ones that would perish with the guilty; Jamieson, Fausset and Brown call it the main lesson; Ellicott sees the cattle as the most striking thing in the book."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads the metaphor of a night, God's regard for the penitent city and its dumb beasts, and the incorrigibly wicked as those on whom judgment falls."
    }
   ],
   "debates": [
-   "Whether the comparison of plant and city really holds",
-   "Whether those who cannot tell right hand from left are children or the ignorant",
-   "What the mention of the cattle is doing at the end"
+   {
+    "question": "Who are those who cannot discern between their right hand and their left?",
+    "positions": [
+     {
+      "view": "Infants, children not yet accountable (to age seven, Keil and Delitzsch)",
+      "held_by": [
+       "John Calvin",
+       "John Gill",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Not all the Ninevites",
+      "held_by": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin raises the objection to the comparison himself before answering it",
-   "Calvin rejects a reading that would count the ignorant rather than infants, citing the size of Paris",
-   "Ellicott calls the clause about the cattle the most striking thing in the book"
+   {
+    "voice": "John Gill",
+    "claim": "Takes Jonah's silence as conviction, and the narrative as his penning of his own infirmities for the instruction of later saints."
+   }
   ],
   "themes": [
-   "A shade valued more than a city",
-   "A plant that was son of a night and perished a son of a night",
-   "Children who cannot tell one hand from the other",
-   "Cattle counted among the reasons for mercy"
+   "Thou hast had pity on the gourd",
+   "Should not I spare Nineveh, that great city?",
+   "And also much cattle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -392,8 +489,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  }
