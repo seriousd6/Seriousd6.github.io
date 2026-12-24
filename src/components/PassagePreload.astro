@@ -6,10 +6,15 @@
 // the verse page; UX review F6, 2026-12-23). Here the core lists start with the page, and a tiny script
 // reads ?ref= and starts the book's file too (and, for the verse page, its dictionary entries).
 // as="fetch" with crossorigin="anonymous" matches the scripts' plain fetch(), so nothing is fetched twice.
-// CHANGE? If core.js moves these files or the version key (bsw_version), change them here too.
+// `line` (the reader): the three small files the reader waits for before it first draws the chapter (red letters
+// and the connections chips' counts, reader.js _lineReady) start here too. Requested by reader.js they began only once
+// its script had run, after the book had already arrived: the text waited about 0.7 s more on a slow phone network.
+// CHANGE? If core.js moves these files or the version key (bsw_version), change them here too; likewise for
+// reader.js _RED_LETTER_URL, _RED_PHRASES_URL and _RED_PHRASES, and parallels.js loadEchoCounts and bsw_echoes.
 import fs from 'node:fs';
-interface Props { strongs?: boolean }
-const { strongs = false } = Astro.props;
+interface Props { strongs?: boolean; line?: boolean }
+const { strongs = false, line = false } = Astro.props;
+const phrases = ['BSB', 'MSB', 'LSV', 'WEB', 'KJV', 'ASV', 'HEB-GRK'];   // reader.js _RED_PHRASES
 const names: Record<string, string> = {};
 for (const b of JSON.parse(fs.readFileSync('./data/bible/books.json', 'utf8'))) {
   for (const k of [b.name, b.id, ...(b.abbrevs || [])]) names[String(k).toLowerCase().replace(/[^a-z0-9]/g, '')] = b.id;
@@ -17,16 +22,22 @@ for (const b of JSON.parse(fs.readFileSync('./data/bible/books.json', 'utf8'))) 
 const core = ['/data/books-content.json', '/data/topics.json', '/data/versions/versions.json', '/data/bible/books.json'];
 ---
 {core.map((href) => <link rel="preload" href={href} as="fetch" crossorigin="anonymous" />)}
-<script is:inline define:vars={{ names, strongs }}>
+<script is:inline define:vars={{ names, strongs, line, phrases }}>
 (function () {
   try {
+    var add = function (href) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = href; document.head.appendChild(l); };
+    var v = null, echoes = null; try { v = localStorage.getItem('bsw_version'); echoes = localStorage.getItem('bsw_echoes'); } catch (e) {}
+    if (line) {
+      add('/data/red-letter.json');
+      var rv = v || 'BSB';
+      if (phrases.indexOf(rv) !== -1) add('/data/red-letter/' + encodeURIComponent(rv) + '.json');
+      if (echoes !== '0') add('/assets/echo-counts.json');
+    }
     var ref = new URLSearchParams(location.search).get('ref') || '';
     var m = ref.trim().match(/^(.*?)\s*\d+(?:\s*[:.]\s*\d+.*)?$/);
     var id = m && names[m[1].toLowerCase().replace(/[^a-z0-9]/g, '')];
     if (!id) return;
-    var v = null; try { v = localStorage.getItem('bsw_version'); } catch (e) {}
     if (!v || v === 'HEB-GRK') v = 'BSB';
-    var add = function (href) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = href; document.head.appendChild(l); };
     add('/data/bible/' + encodeURIComponent(v) + '/' + id + '.json');
     if (strongs) add('/assets/strongs/book/' + id + '.json');
   } catch (e) {}

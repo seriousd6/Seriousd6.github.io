@@ -1594,6 +1594,12 @@ CHECKS.push({ name: 'Search window: a quoted verse comes first, Enter opens it',
     if (!await type('augustine') || document.querySelector('.qs__kind').textContent === 'Verse') bad.push('a single word shows a verse first');
     return bad; })()` });
 // (Mockup E): the connections chip says "3 links" and is 28 px tall; adding it moves no line.
+// The reader waits for red letters and the chips' counts before it first draws the chapter: the page starts those
+// files itself (PassagePreload line), and each is fetched once.
+CHECKS.push({ name: 'Reader: the page starts the red-letter and chip-count files', url: '/read/?ref=John+3', fresh: true,
+  ready: `!!document.querySelector('.reader-verse') && document.readyState === 'complete'`,
+  test: `['/data/red-letter.json', '/data/red-letter/BSB.json', '/assets/echo-counts.json'].flatMap((u) => { const e = performance.getEntriesByName(location.origin + u);
+    return e.length !== 1 ? [u + ' fetched ' + e.length + ' times'] : e[0].initiatorType !== 'link' ? [u + ' was started by ' + e[0].initiatorType + ', not the page'] : []; })` });
 CHECKS.push({ name: 'Reader: connections chips say what they count, at a size to tap', url: '/read/?ref=John+3', phone: true, fresh: true, ready: `document.querySelectorAll('.reader-echo-marker').length > 3`,
   test: `(() => { const bad = [], m = [...document.querySelectorAll('.reader-echo-marker')];
     const txt = (e) => (e.querySelector('.reader-echo-marker__count') || e).textContent.trim(), odd = m.filter(e => !/^\\d+ links?$/.test(txt(e))); if (odd.length) bad.push(odd.length + ' chips do not say "N links": ' + txt(odd[0])); const named = m.filter(e => !(e.getAttribute('aria-label') || '').startsWith(txt(e))); if (named.length) bad.push(named.length + ' chips have a name that does not start with their words (WCAG 2.5.3): ' + named[0].getAttribute('aria-label'));
