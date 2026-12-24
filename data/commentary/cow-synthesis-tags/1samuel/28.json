@@ -2,55 +2,245 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes David's reply to Achish for the answer of a man genuinely undetermined rather than a studied evasion."
+    "summary": "Gill sees David as undetermined and hoping God would extricate him, and takes the keeper of the head as a post close to the king."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the Philistine muster against Israel's own apostasy and reconstructs the mental reservation by which David kept himself unpromised."
+    "prevalence": "several",
+    "summary": "Henry and Poole hold David to have kept Achish expecting help, Henry judging the evasion unworthy of an Israelite indeed, Poole reading it of acting for Israel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley call the answer ambiguous and leave the sequel to interpret it."
+    "summary": "Wesley and Clarke call the answer ambiguous or equivocal, and Clarke adds Newton on the Philistine armies."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch weigh the scale of the muster, the line of march, and the long consequences of David's position in Philistia."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott take the answer as a studied ambiguity, from a man without a way out, and set the campaign on the plain of Jezreel."
    }
   ],
   "debates": [
    {
-    "question": "How should David's answer to Achish be read?",
+    "question": "What did David's answer to Achish promise?",
     "sides": [
      {
-      "position": "Equivocal, with only his later conduct able to settle which way it pointed",
+      "position": "Nothing definite: an ambiguous reply, hoping God would show a way out",
       "holders": [
-       "Adam Clarke",
-       "John Wesley"
+       "Keil and Delitzsch",
+       "Gill",
+       "JFB",
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "position": "A deliberate mental reservation, leaving the expectation standing without the promise",
+      "position": "Understood by Achish of help against Israel, though David meant help for Israel",
       "holders": [
-       "Matthew Henry"
+       "Poole",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone treats the flight to Philistia as want of faith and patience, with consequences for the later division of the kingdom."
+   }
+  ],
+  "themes": [
+   "Achish summons David",
+   "an ambiguous answer",
+   "keeper of mine head",
+   "the Philistine muster"
+  ],
+  "range": "1-2",
+  "pericope_label": "Achish said to David, Thou shalt be my bodyguard",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the reasons for the war and for Saul's fear, and lists the motives for his earlier edict."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole shows a wicked man obeying some commands, and gives three causes of Saul's trembling."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says no accredited prophet was left, and Wesley says a man close to God need not fear all the Philistines."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott explain the terms for mediums and trace Saul's fear to the sense that God had left him."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did Saul tremble at the sight of the Philistines?",
+    "sides": [
+     {
+      "position": "Chiefly the sense that God had forsaken him",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Wesley",
+       "Clarke"
       ]
      },
      {
-      "position": "The reply of a man who was quite undetermined",
+      "position": "Their numbers, Samuel's death and David's loss, with a guilty conscience",
       "holders": [
-       "John Gill"
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone gives the meaning of the Hebrew for the mediums and the wizards as the wise people."
+   }
+  ],
+  "themes": [
+   "Samuel dead at Ramah",
+   "mediums put out of the land",
+   "Shunem and Gilboa",
+   "Saul afraid"
+  ],
+  "range": "3-5",
+  "pericope_label": "Samuel was dead; the Philistines pitched in Shunem",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.29
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "C.I. Scofield",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Saul inquired as if not at all, and reports the Jewish tradition about the woman."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say Saul inquired faintly and too late, and turned to the devil when God did not answer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke names the three channels and Wesley explains the familiar spirit."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB answer the Urim question from the tabernacle at Gibeon and set out the geography of Endor."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How could Saul inquire by the Urim when Abiathar had the ephod with David?",
+    "sides": [
+     {
+      "position": "Another high priest served at the tabernacle moved to Gibeon, with Zadok",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "No priest could be consulted that way, since Abiathar had carried the ephod away",
+      "holders": [
+       "Gill",
+       "Poole"
       ]
      }
     ]
@@ -59,19 +249,21 @@
   "outliers": [
    {
     "voice": "John Gill",
-    "note": "Alone in reading David as undecided rather than deliberately ambiguous."
+    "note": "Alone weighs the proposals that Saul sent to Abiathar or made a new ephod, and finds neither probable."
    }
   ],
   "themes": [
-   "Philistine muster",
-   "David and Achish",
-   "equivocal speech",
-   "providence in a dilemma"
+   "the Lord answered not",
+   "dreams, Urim and prophets",
+   "a woman with a familiar spirit",
+   "Endor"
   ],
+  "range": "6-7",
+  "pericope_label": "The LORD answered him not; seek me a woman that hath a familiar spirit",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -90,64 +282,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.11
    }
-  },
-  "range": "1-2",
-  "pericope_label": "Achish said to David, Thou shalt be my bodyguard"
+  }
  },
- "3": {
+ "8": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill makes Samuel's death the hinge, explaining both the renewal of the war and the recourse to a witch."
+    "summary": "Gill sees a work of darkness and an oath that could not save the woman from eternal punishment."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry canvasses the date of the edict against the mediums and fills in what a guilty conscience supplied to Saul's fear."
+    "summary": "Poole gives shame and suspicion as the reasons for the disguise and the woman's fear of an informer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes that no accredited prophet was left to consult, and Wesley reduces the terror to a condition: closeness to God would have made the armies harmless."
+    "summary": "Clarke and Wesley say Saul disguised himself so as not to be known and refused."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch work on the terms for the two classes of practitioner and on the ground between Gilboa and Shunem."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott describe the necromancy asked for, the woman's fear of the law and the oath, and JFB sets out both views on the apparition."
    }
   ],
   "debates": [
    {
-    "question": "What lay behind Saul's terror at the Philistine army?",
+    "question": "Was there a real appearance of Samuel?",
     "sides": [
      {
-      "position": "The feeling that God had forsaken him, since he had beaten these enemies before",
+      "position": "A deception by the woman or an accomplice, from her skill and the vagueness of the answer",
       "holders": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
+       "JFB (as the view of many)"
       ]
      },
      {
-      "position": "The enemy's superiority, his own army's state, and above all his state towards God",
+      "position": "Samuel really appeared, since the apparition came before her arts and surprised her",
       "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "His sins set in order before his eyes, Amalekite blood spared and priestly blood spilt",
-      "holders": [
-       "Matthew Henry"
+       "JFB (as the view of many eminent writers)"
       ]
      }
     ]
@@ -156,19 +340,21 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "note": "Alone in admitting that the first term for these practitioners has never been explained with certainty."
+    "note": "Alone remarks that the dead are still invoked and questioned in his own day."
    }
   ],
   "themes": [
-   "Samuel's death",
-   "familiar spirits",
-   "Gilboa and Shunem",
-   "a forsaken king's fear"
+   "Saul in disguise",
+   "necromancy",
+   "the oath",
+   "a real appearance of Samuel?"
   ],
+  "range": "8-10",
+  "pericope_label": "Saul disguised himself and came by night; as the LORD liveth",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -187,61 +373,150 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.48
+    "expansion": 0.35
    }
-  },
-  "range": "3-5",
-  "pericope_label": "Samuel was dead; the Philistines pitched in Shunem",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
- "6": {
+ "11": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill doubts the enquiry deserved the name, not being made heartily or persisted in, and notes that Saul confided only in servants he could trust."
+    "summary": "Gill thinks it folly to suppose a good man's spirit at a witch's beck, and reads the appearance as of him she took for Samuel."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry lays two charges against the errand, contempt of the God of Israel and self-contradiction after his own edict."
+    "summary": "Poole says Saul learned this practice from the nations and that the woman cried for fear of her life."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley gloss the woman's title bluntly, as mistress of a Pythonic spirit who converses with the devil or the dead."
+    "summary": "Clarke and Wesley hold that Samuel did appear, not raised by the witch or the devil, and that the woman was astonished."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch and Ellicott fix the term and the place, Endor surviving under its old name ten miles off past a hostile camp."
+    "summary": "Ellicott and Keil and Delitzsch hold that she saw what she did not expect, whether or not she was an impostor."
    }
   ],
   "debates": [
    {
-    "question": "Did Saul truly enquire of the Lord before turning elsewhere?",
+    "question": "What power raised Samuel at the woman's word?",
     "sides": [
      {
-      "position": "Not truly or heartily, so that it was as if no enquiry had been made",
+      "position": "None of hers: what she saw was outside her art, and she cried in alarm",
       "holders": [
-       "John Gill"
+       "Clarke",
+       "Wesley",
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "He enquired and was refused, which is what drove him to the medium",
+      "position": "A woman's enchantment could not have brought up a good man; she saw one she took for Samuel",
       "holders": [
-       "Matthew Henry",
-       "Charles Ellicott",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone reports that the early rabbinic schools thought the bringing up owed to the witch's power within twelve months of death."
+   }
+  ],
+  "themes": [
+   "bring me up Samuel",
+   "the woman cried",
+   "how she knew Saul",
+   "the pathos of the king"
+  ],
+  "range": "11-12",
+  "pericope_label": "Bring me up Samuel; the woman cried with a loud voice",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the figure for a diabolical spectre in Samuel's likeness and the plural for one majestic person."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues the figure was the devil and gives four reasons."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads two apparitions and Samuel as real; Wesley presses that Saul perceived it was Samuel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch weigh the plural, the mantle and the seeing of a spirit."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was the figure Samuel or a spirit in his shape?",
+    "sides": [
+     {
+      "position": "A diabolical spirit in the form of Samuel",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Samuel himself, not raised by the woman or the devil",
+      "holders": [
+       "Clarke",
+       "Wesley",
        "Keil and Delitzsch"
       ]
      }
@@ -250,206 +525,22 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Alone in using a modern survey of Endor and in reporting the tradition that the king's companions were Abner and Amasa."
-   }
-  ],
-  "themes": [
-   "unanswered enquiry",
-   "Endor",
-   "mistress of a familiar spirit",
-   "Saul's self-contradiction"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.19
-   }
-  },
-  "range": "6-7",
-  "pericope_label": "The LORD answered him not; seek me a woman that hath a familiar spirit"
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains the disguise as a common soldier's dress and marvels that a man on such an errand could swear so solemnly by the Lord."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the disguise as degradation and finds providence in the timing, the king hearing his own edict quoted at the moment he broke it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley add the practical fear that the woman would refuse if she knew him, and the shame of being thought guilty of the thing."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch set out what necromancy was taken to be and defend the idiom of bringing a spirit up."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What moved the woman's objection?",
-    "sides": [
-     {
-      "position": "Genuine fear that the man who expelled the necromancers had sent an informer",
-      "holders": [
-       "Keil and Delitzsch",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "Real danger, but also an opening to extort a larger present",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone in pressing the question of what the familiar spirit was, and in noting that no other commentator here touches it."
-   }
-  ],
-  "themes": [
-   "disguise",
-   "necromancy",
-   "oath by the living Lord",
-   "the king and his own law"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.43
-   }
-  },
-  "range": "8-10",
-  "pericope_label": "Saul disguised himself and came by night; as the LORD liveth",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports what such practitioners professed, and holds the methods withheld to check curiosity and prevent imitation."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts the Samuel never consulted while he lived at Ramah with the Samuel now called for, and reads the narrative's silence as deliberate."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke limits the art to making a familiar personify the man named, allowing it no power over human souls at all."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch argue from the woman's cry that she met with something essentially unlike anything her craft had produced."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the woman's loud cry prove?",
-    "sides": [
-     {
-      "position": "That she saw an apparition she had not anticipated and could not have produced",
-      "holders": [
-       "Keil and Delitzsch",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Nothing about the apparition's nature, the narrative withholding the method on purpose",
-      "holders": [
-       "Matthew Henry",
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
     "voice": "Adam Clarke",
-    "note": "Alone in working out what the art could do even if founded on true principles, and in denying it any power over human souls."
+    "note": "Alone reads the gods ascending as an angelic appearance followed by Samuel as a second one."
    }
   ],
   "themes": [
-   "bring me up Samuel",
-   "the limits of the art",
-   "a seeming chasm",
-   "the woman's cry"
+   "gods ascending",
+   "the prophet's mantle",
+   "real Samuel or demon",
+   "Saul's obeisance"
   ],
+  "range": "13-14",
+  "pericope_label": "I saw gods ascending; an old man covered with a mantle",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -468,59 +559,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 0.27
    }
-  },
-  "range": "11-12",
-  "pericope_label": "Bring me up Samuel; the woman cried with a loud voice"
+  }
  },
- "13": {
+ "15": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains why the king may have seen nothing, the woman standing between him and the apparition."
+    "summary": "Gill says the speech shows the figure was not the true Samuel, whose soul rests in Abraham's bosom."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry alone holds the figure to be the devil in Samuel's shape, and reads the obeisance as the stooping of a man who would not stoop to the word of God."
+    "prevalence": "several",
+    "summary": "Henry and Poole say the devil speaks in Samuel's person, to ensnare Saul and drive him to despair."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke infers two successive apparitions and takes the plural noun for Hebrew idiom or heathen speech, and Wesley presses the dilemma that follows from denying it was Samuel."
+    "summary": "Clarke takes the complaint against Saul as Samuel's own, and Wesley says it was too late."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch weigh the plural for one God-like form and ask how a spirit could be seen as an old man and clothed."
+    "summary": "Keil and Delitzsch and Ellicott say the words do not settle what power called Samuel, and point to the contradiction in Saul's reply."
    }
   ],
   "debates": [
    {
-    "question": "Was the figure Samuel or a spirit personating him?",
+    "question": "Do the words \"why hast thou disquieted me\" show the figure was not Samuel?",
     "sides": [
      {
-      "position": "The devil in Samuel's shape, permitted so that men who refused the truth should be deluded",
+      "position": "They show it was not the true Samuel, whose rest no witch can disturb",
       "holders": [
-       "Matthew Henry"
+       "Gill",
+       "Henry",
+       "Poole"
       ]
      },
      {
-      "position": "Samuel himself, raised neither by the woman nor by the devil",
+      "position": "They show Samuel was disturbed; whether by the witch or by God's miracle is left undecided",
       "holders": [
-       "Adam Clarke",
        "Keil and Delitzsch",
-       "John Wesley"
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Samuel speaks, and the complaint is against Saul, not the witch",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -529,111 +626,21 @@
   "outliers": [
    {
     "voice": "Matthew Henry",
-    "note": "The only voice here denying that Samuel appeared."
-   }
-  ],
-  "themes": [
-   "gods ascending",
-   "the prophet's mantle",
-   "seeing a departed spirit",
-   "Saul's obeisance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.47
-   }
-  },
-  "range": "13-14",
-  "pericope_label": "I saw gods ascending; an old man covered with a mantle"
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill treats the reproach as decisive against the apparition, a soul in Abraham's bosom being beyond disquieting by men or devils."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds in the complaint a man who never missed God until trouble came, and in the answer a cold comfort calculated to drive him to despair."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke aims the reproach at Saul rather than the woman, and Wesley regrets only that Samuel, or rather the God of Samuel, was not called sooner."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch refuse to settle from these words what power raised the spirit, and account for the unmentioned oracle of the breastplate."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the reproach settle what power raised the spirit?",
-    "sides": [
-     {
-      "position": "Yes: no true prophet would own such a power in magical arts",
-      "holders": [
-       "John Gill",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "No: the words assert the disturbance and ask its reason, leaving the agent undecided",
-      "holders": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone in canvassing why the Urim goes unmentioned, preferring an answer from the Talmud to the brevity of the narrative."
+    "note": "Alone compares the apparition to the devil with Judas, tempter then tormentor."
    }
   ],
   "themes": [
    "why hast thou disquieted me",
-   "God departed",
-   "the silent oracle",
-   "wherefore ask of me"
+   "God is departed",
+   "the silence of the Urim",
+   "Saul's distress"
   ],
+  "range": "15-16",
+  "pericope_label": "Why hast thou disquieted me, to bring me up?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -652,57 +659,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.2
    }
-  },
-  "range": "15-16",
-  "pericope_label": "Why hast thou disquieted me, to bring me up?"
+  }
  },
  "17": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the opening clause as spoken about David, and holds that the prediction needed no revelation."
+    "summary": "Gill takes the speech for the devil's, ambiguous, and doubts that Saul was saved."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry hears both charges as calculated cruelty and reckons the morrow strictly of the day then beginning."
+    "summary": "Poole reads the words as ambiguous like a heathen oracle."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues the pronoun should be second person, and both he and Wesley carry a hymn stanza that hopes for more than death in the promise of company."
+    "summary": "Clarke and Wesley hope that \"with me\" means rest, while allowing it may mean only death."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott divides the sentence into three judgments and reads the promise of company as a likeness of condition, not of doom."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott take it of the state of the dead and the three judgments."
    }
   ],
   "debates": [
    {
-    "question": "What does the promise that Saul would be with Samuel mean?",
+    "question": "What does \"to morrow shalt thou and thy sons be with me\" say of Saul?",
     "sides": [
      {
-      "position": "No more than that he and his sons would die",
+      "position": "Only that they would die and be with the dead",
       "holders": [
-       "Adam Clarke",
-       "John Wesley"
+       "Keil and Delitzsch",
+       "Poole",
+       "Ellicott"
       ]
      },
      {
-      "position": "A mild word of like condition in death, meant to draw him to repentance rather than crush him",
+      "position": "A ray of hope of mercy for the soul",
       "holders": [
-       "Charles Ellicott"
+       "Clarke",
+       "Wesley (verse)"
+      ]
+     },
+     {
+      "position": "A lie or an ambiguity of the demon",
+      "holders": [
+       "Gill"
       ]
      }
     ]
@@ -711,19 +725,21 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "Alone in collecting manuscript and version evidence for reading the pronoun as second person, which Ellicott calls a needless change."
+    "note": "Alone declares his faith, hope and charity for Saul's soul."
    }
   ],
   "themes": [
    "the kingdom rent",
-   "Amalek remembered",
-   "to-morrow with me",
-   "three judgments"
+   "Amalek",
+   "thou and thy sons",
+   "with me"
   ],
+  "range": "17-19",
+  "pericope_label": "The LORD hath rent the kingdom; tomorrow shalt thou be with me",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -742,57 +758,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
+    "expansion": 0.27
    }
-  },
-  "range": "17-19",
-  "pericope_label": "The LORD hath rent the kingdom; tomorrow shalt thou be with me"
+  }
  },
  "20": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has the king fall at full length at once, as though thunderstruck."
+    "summary": "Gill says Saul fell from fear and a long fast, and that the woman had risked her life."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry presses the fast and the conscience behind it, and judges the king terrified to despair yet never humbled."
+    "prevalence": "several",
+    "summary": "Henry and Poole say Saul was dispirited and not humbled, with Henry drawing a warning for others."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the collapse as a swoon and the woman's help as common humanity, and Wesley refuses to affirm that Saul felt no contrition."
+    "summary": "Clarke says Saul swooned and Wesley asks who can say he felt no contrition."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch reconstruct the posture, the night walk from Gilboa, and where the woman stood."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch give the history of interpretation and hold that Samuel really appeared by God's miracle; Ellicott says the woman's pity contradicts hatred of Saul."
    }
   ],
   "debates": [
    {
-    "question": "Was there any contrition in Saul's collapse?",
+    "question": "Who raised Samuel, and was it really he?",
     "sides": [
      {
-      "position": "None: terrified to despair, with no confession, sacrifice or supplication",
+      "position": "Samuel really appeared, by a miracle of God and not by the witch",
       "holders": [
-       "Matthew Henry"
+       "Keil and Delitzsch",
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "position": "His past sins were surely brought to mind, and no man may affirm he felt nothing",
+      "position": "A diabolical phantom in Samuel's form (as reported of Ephraem, Luther and Calvin)",
       "holders": [
-       "John Wesley"
+       "Keil and Delitzsch (as reported)",
+       "Gill",
+       "Henry",
+       "Poole"
       ]
      }
     ]
@@ -800,20 +820,22 @@
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "note": "The only voice defending the possibility of unrecorded contrition."
+    "voice": "Keil and Delitzsch",
+    "note": "Alone gives the history of interpretation, from the fathers and reformers to the seventeenth century."
    }
   ],
   "themes": [
-   "the fall",
-   "fasting and fear",
-   "the woman returns",
-   "a wretched comforter"
+   "Saul fell all along",
+   "the woman's fear",
+   "history of the interpretation",
+   "a miracle of God"
   ],
+  "range": "20-21",
+  "pericope_label": "Saul fell straightway all along on the earth",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -832,58 +854,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.17
    }
-  },
-  "range": "20-21",
-  "pericope_label": "Saul fell straightway all along on the earth"
+  }
  },
  "22": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill states the woman's plea as an exchange of obligations and doubts the king could have eaten at all."
+    "summary": "Gill says the woman pressed him to eat out of regard for her own safety and the calf was a dainty dish."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry weighs the courteous compulsion, the departure before daylight, and a hardness that never turned to repentance."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the woman as moved by fear for herself and Saul by hardness of heart."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the speed of the cookery from the climate and closes with numbered articles holding that Samuel truly appeared."
+    "summary": "Clarke sets out eight beliefs ending in Samuel's real appearance, and Wesley notes the unleavened bread."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch describe the divan, the ten miles back to Gilboa, and ascribe the woman's kindness to natural sympathy."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB read natural sympathy, describe the divan and the unleavened bread, and Saul's stolid despair."
    }
   ],
   "debates": [
    {
-    "question": "Why did Saul refuse the food?",
+    "question": "Why did the woman press Saul to eat?",
     "sides": [
      {
-      "position": "He chose famine over the sword, dying obscurely rather than honourably",
+      "position": "Natural sympathy and a woman's pity",
       "holders": [
-       "Matthew Henry"
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      },
      {
-      "position": "He could not eat, his stomach loathing food under grief, his appetite gone with his strength",
+      "position": "Prudent care for herself, lest Saul die in her house",
       "holders": [
-       "John Gill",
-       "Adam Clarke"
+       "Poole",
+       "Gill",
+       "Henry"
       ]
      }
     ]
@@ -891,20 +915,22 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Alone in denying the familiar picture of a cave, placing the scene in a house of the woman's own at Endor."
+    "voice": "Adam Clarke",
+    "note": "Alone sets out eight articles of belief on the spirit world and the appearance."
    }
   ],
   "themes": [
    "a morsel of bread",
-   "courteous compulsion",
-   "the fatted calf",
-   "back to Gilboa"
+   "the fat calf",
+   "unleavened bread",
+   "Saul goes to meet his fate"
   ],
+  "range": "22-25",
+  "pericope_label": "Let me set a morsel of bread before thee; they rose up and went",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -923,10 +949,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.32
    }
-  },
-  "range": "22-25",
-  "pericope_label": "Let me set a morsel of bread before thee; they rose up and went"
+  }
  }
 }

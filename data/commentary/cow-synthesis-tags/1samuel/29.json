@@ -1,41 +1,79 @@
 {
   "1": {
     "voices": [
-      "Keil and Delitzsch",
-      "Charles Ellicott",
-      "Adam Clarke",
       "John Gill",
-      "Matthew Henry"
+      "Keil and Delitzsch",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "Matthew Henry",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Wesley"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "majority",
-        "summary": "This Aphek (distinct from the towns of the same name) lies in the plain of Jezreel near Shunem; the fountain is Ain Jalud, and the LXX's 'En-dor' is corrected."
-      },
-      {
         "school": "reformed",
         "prevalence": "single",
-        "summary": "Gill weighs which Aphek is meant and settles on one near Jezreel and Shunem."
+        "summary": "Gill sets the armies and David in the rear, hoping for Providence to deliver him."
       },
       {
         "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Matthew Henry: David is in a 'great strait' of his own making, yet God will not let him be tempted above what he can bear."
+        "prevalence": "several",
+        "summary": "Henry and Poole read the princes' demand as God's way of escape, though David's own course had caused the strait."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke point to God's providence and the kindness he showed David."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Keil and Delitzsch, JFB and Ellicott identify the fountain and Aphek and describe the objection of the princes."
       }
     ],
-    "debates": [],
-    "outliers": [],
+    "debates": [
+      {
+        "question": "Was the princes' objection God's doing?",
+        "sides": [
+          {
+            "position": "Yes: God inclined them or ordered it as David's way of escape",
+            "holders": [
+              "Henry",
+              "Poole",
+              "Wesley",
+              "JFB"
+            ]
+          },
+          {
+            "position": "The princes spoke from their own policy and suspicion",
+            "holders": [
+              "Gill",
+              "Keil and Delitzsch",
+              "Ellicott"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [
+      {
+        "voice": "Jamieson, Fausset and Brown",
+        "note": "Alone compares the account of Gilboa to the evidence that Waterloo took place."
+      }
+    ],
     "themes": [
       "Aphek and the fountain of Jezreel",
-      "geography of the last battle",
-      "David's moral strait",
-      "providence"
+      "the princes object",
+      "a way of escape",
+      "Providence"
     ],
+    "range": "1-5",
+    "pericope_label": "The Philistines gathered their armies: is not this David?",
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-28",
+      "generated": "2026-12-23",
       "grade": "A",
       "checks": [
         "length",
@@ -54,156 +92,177 @@
       "fidelity": {
         "grade": "A",
         "checked_by": "self",
-        "expansion": 0.2
+        "expansion": 0.13
       }
-    },
-    "range": "1-5",
-    "pericope_label": "The Philistines gathered their armies: is not this David?",
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
-    ]
+    }
   },
   "6": {
     "voices": [
+      "John Gill",
       "Keil and Delitzsch",
-      "Charles Ellicott",
+      "Matthew Poole",
       "Matthew Henry",
       "Adam Clarke",
-      "John Gill"
+      "Charles Ellicott"
     ],
     "schools": [
       {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "'As the LORD liveth' is a striking oath on a Philistine's lips; Ellicott and Keil read it as courtesy toward David or the king's equivalent for his own gods."
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill notes the oath by Jehovah and that David was less sincere than Achish thought."
       },
       {
         "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Matthew Henry: Achish, one of five and over-voted, gives David a generous testimonial Saul never would; God's people should earn the good word of all."
+        "prevalence": "several",
+        "summary": "Henry and Poole read Achish's oath and testimony and the lords' veto."
       },
       {
         "school": "wesleyan-arminian",
-        "prevalence": "minority",
-        "summary": "Clarke: the praise rests on ignorance — Achish had not heard that David deceived him about fighting Israel."
+        "prevalence": "single",
+        "summary": "Clarke says Achish thought David upright because he had not heard of his raids."
       },
       {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill: Achish, being near, calls David to himself."
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch and Ellicott take the oath as meant to convince David or suit his hearing."
       }
     ],
     "debates": [
       {
-        "question": "What does Achish's oath 'as the LORD liveth' reveal?",
+        "question": "Why did Achish swear by the LORD?",
         "sides": [
           {
-            "position": "a real leaning toward the God of Israel, learned from David",
+            "position": "Out of courtesy to David, to gain credit for his words",
             "holders": [
-              "Clarke"
+              "Poole",
+              "Ellicott",
+              "Keil and Delitzsch"
             ]
           },
           {
-            "position": "diplomatic courtesy — swearing by David's God to reassure him",
+            "position": "From some knowledge of the true God learned from David",
             "holders": [
+              "Gill",
+              "Poole"
+            ]
+          }
+        ]
+      }
+    ],
+    "outliers": [
+      {
+        "voice": "John Gill",
+        "note": "Alone records the Jewish distinction between going in peace and going to peace."
+      }
+    ],
+    "themes": [
+      "as the LORD liveth",
+      "thou hast been upright",
+      "the lords favour thee not",
+      "go in peace"
+    ],
+    "range": "6-7",
+    "pericope_label": "Thou hast been upright in my sight: return, that thou displease not the lords",
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-23",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.38
+      }
+    }
+  },
+  "8": {
+    "voices": [
+      "John Gill",
+      "Keil and Delitzsch",
+      "Matthew Poole",
+      "Matthew Henry",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Wesley"
+    ],
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill calls the reply dissimulation but sees God's providence in the early start that saved Ziklag."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry and Poole call it dissimulation and trace David's plight to his irregular course."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley and Clarke judge the reply unjustifiable and see God's mercy in David's release."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "majority",
+        "summary": "Keil and Delitzsch read the reply as ambiguous and a test of Achish; Ellicott sees a ring of falseness."
+      }
+    ],
+    "debates": [
+      {
+        "question": "What are David's words to Achish?",
+        "sides": [
+          {
+            "position": "Dissimulation and flattery, not to be justified",
+            "holders": [
+              "Wesley",
+              "Poole",
+              "Gill",
+              "Clarke",
               "Ellicott",
+              "Henry"
+            ]
+          },
+          {
+            "position": "An ambiguous reply, partly a vindication and a test of Achish",
+            "holders": [
               "Keil and Delitzsch"
             ]
           }
         ]
       }
     ],
-    "outliers": [],
-    "themes": [
-      "oath by Jehovah",
-      "honourable discharge",
-      "Achish outvoted",
-      "dramatic irony of praise"
+    "outliers": [
+      {
+        "voice": "Adam Clarke",
+        "note": "Alone thinks Achish may have favoured the Jewish religion."
+      }
     ],
+    "themes": [
+      "what have I done",
+      "as an angel of God",
+      "master's servants",
+      "return to Ziklag"
+    ],
+    "range": "8-11",
+    "pericope_label": "What have I done: David rose up early to depart",
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-28",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.47
-      }
-    },
-    "range": "6-7",
-    "pericope_label": "Thou hast been upright in my sight: return, that thou displease not the lords"
-  },
-  "8": {
-    "voices": [
-      "John Gill",
-      "John Wesley",
-      "Charles Ellicott",
-      "Adam Clarke",
-      "Keil and Delitzsch"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "David's protest 'rings of falseness,' but 'my lord the king' is ambiguous (Achish or Saul), so his words deceive without strictly lying; Ellicott floats that David engineered his own dismissal."
-      },
-      {
-        "school": "reformed",
-        "prevalence": "minority",
-        "summary": "Gill: David feigns concern though 'heartily glad' to be dismissed."
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley: 'deep dissimulation and flattery, no way to be justified'; Clarke: God's providence spared David a choice of two sins."
-      }
-    ],
-    "debates": [
-      {
-        "question": "Did David deliberately provoke his own dismissal?",
-        "sides": [
-          {
-            "position": "possibly — he engineered the princes' suspicion to escape an impossible position",
-            "holders": [
-              "Ellicott"
-            ]
-          },
-          {
-            "position": "no — he was simply caught and relieved, covering his gladness with courtly words",
-            "holders": [
-              "Gill",
-              "Wesley"
-            ]
-          }
-        ]
-      }
-    ],
-    "outliers": [],
-    "themes": [
-      "David's dissimulation",
-      "the ambiguous 'my lord the king'",
-      "a choice of two sins",
-      "providence sparing sin"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-28",
+      "generated": "2026-12-23",
       "grade": "A",
       "checks": [
         "length",
@@ -224,8 +283,6 @@
         "checked_by": "self",
         "expansion": 0.27
       }
-    },
-    "range": "8-11",
-    "pericope_label": "What have I done: David rose up early to depart"
+    }
   }
 }

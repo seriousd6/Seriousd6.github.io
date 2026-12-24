@@ -1,47 +1,77 @@
 {
  "1": {
   "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
    "John Wesley"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Henry turns the defeat into a reckoning: Saul must account for the blood of the Amalekites he spared and the priests he spilt, and the men dying round him were likely the troops he had used to hunt David, so that those who served him in his sin went before him in his fall."
+    "summary": "Gill says the Israelites fled at the first onset and reads the death of Jonathan as providence clearing David's way."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the day as the recompense of Saul and the death of Jonathan as God's ordering for David."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the rout as immediate and takes the other side of the chapter's crux, that the archers mortally wounded Saul - had he not been beyond hope of recovery he would never have asked to be dispatched. Wesley finds providence in Jonathan's death, that David should receive his crown from God alone and not from a friend, and that the succession should not divide the people."
+    "summary": "Wesley and Clarke read Jonathan's death as exercising David's faith, and the sons as selling their lives dear."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the narrator's abruptness the first thing to notice, a patriot hurrying over an unwelcome task, and sides with 'sore afraid' against 'sore wounded' while filling in the picture both readings share - bowmen told off to aim at the one figure towering above the rest with the crown still on his head. Keil and Delitzsch read the verb as alarm and argue that a man too wounded to kill himself need not have asked his armourbearer to do it."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott describe the battle on Jezreel and Gilboa and weigh the rendering of the archers' wounding."
    }
   ],
   "debates": [
-   "Whether the archers wounded Saul or only terrified him - the same request to the armourbearer is used as proof both ways",
-   "Whether the historian's silence about the battle is reticence or reluctance"
+   {
+    "question": "Was Saul wounded by the archers or afraid of them?",
+    "sides": [
+     {
+      "position": "Sore afraid of the archers, not yet wounded",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Mortally wounded by them, as his request implies",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry's point that Saul might have escaped, since the pursuers he feared did not reach the place until the next day"
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone gives the lesson that good and bad are distinguished in the other world, not by the manner of death."
+   }
   ],
   "themes": [
-   "the archers hit him",
-   "the sons fall before their father",
-   "a day of recompence",
-   "the elegy withheld until the next book"
+   "the battle of Gilboa",
+   "Jonathan slain",
+   "providence and David's crown",
+   "the archers"
   ],
+  "range": "1-3",
+  "pericope_label": "The Philistines fought against Israel: and the archers hit him",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -59,52 +89,108 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.13
    }
-  },
-  "range": "1-3",
-  "pericope_label": "The Philistines fought against Israel: and the archers hit him"
+  }
  },
  "4": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports the Jewish tradition that the armourbearer was Doeg the Edomite, promoted for slaying the priests, and settles the rival account in a clause: the armourbearer saw Saul dead by his own hands and not by the Amalekite's, which he would scarcely have suffered."
+    "summary": "Gill says the excuses for Saul's suicide will not do and calls the Amalekite's tale a lie."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole condemn the act and name Saul's fear of insult."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke builds an argument on the article - the text says Saul took THE sword, not his own - so that king and executioner fell by the very blade with which they had massacred the priests of God."
+    "prevalence": "several",
+    "summary": "Clarke answers that Saul was no self-murderer but mortally wounded and distracted, and Wesley repeats Henry on the souls."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott describes the heavy war sword set hilt down on the ground, offers three motives for the armourbearer's refusal, and sets out the Amalekite's rival story with the two ways of taking it, invention or harmonisable fact; on the suicide he counts it almost without parallel among the chosen people, reports the divided judgments of theologians, and pleads for the fearless human sympathy of the Biblical writers."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott read the act as despair and set out the Amalekite's account, with Scofield giving the order of events."
    }
   ],
   "debates": [
-   "Whether the Amalekite of 2 Samuel 1 invented his story to extract a reward, or finished what the arrows and the sword had all but done",
-   "Whether Saul's death was self-murder at all, and how the king should be judged for it"
+   {
+    "question": "Was Saul's death by his own hand self-murder?",
+    "sides": [
+     {
+      "position": "A heinous sin, done in despair and without repentance",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A fit of desperation by a man already mortally wounded; mercy hoped for his soul",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Extenuated by the king's awful position, without justifying the act",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How does the Amalekite's account in 2 Samuel 1 stand beside this one?",
+    "sides": [
+     {
+      "position": "The Amalekite invented his tale to win a reward",
+      "holders": [
+       "Ellicott (citing Keil, Lange, Hervey)",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Both may be harmonised: Saul rallied briefly after falling on his sword",
+      "holders": [
+       "Ellicott (citing Ewald)",
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott's plea that Saul be judged as posterity has judged the noble heathens who died the same way"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone answers that Saul was not a self-murderer and speaks of derangement."
+   }
   ],
   "themes": [
-   "draw thy sword and thrust me through",
-   "the armourbearer would not",
-   "so Saul died",
-   "all his men that same day"
+   "draw thy sword",
+   "Saul fell upon it",
+   "the armourbearer",
+   "the Amalekite's account"
   ],
+  "range": "4-6",
+  "pericope_label": "Saul took a sword, and fell upon it: so Saul died, and his three sons",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -123,63 +209,82 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.26
    }
-  },
-  "range": "4-6",
-  "pericope_label": "Saul took a sword, and fell upon it: so Saul died, and his three sons",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "7": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
    "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports only the king's head taken and fastened in the temple of Dagon, and observes that nothing was more common among the Gentiles than to hang in their temples the arms taken from enemies, as the Jews did with Goliath's sword."
+    "summary": "Gill describes the flight of the cities and the hanging of the bodies."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry judges the armourbearer's suicide a foolish compliment, since by surviving he might have carried the bodies away by night and buried them decently; and he notices that the delay before the Philistines found the bodies shows Saul might have escaped the thrust he feared."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the Philistines giving their idols the glory and the king as a plague to his people."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the flight as panic, reasons that the sons were beheaded too, guesses iron hooks for the fastening, and reconciles the later account that puts the bodies in the street of Beth-shan. Wesley takes the religious point, that the victors gave their idols the glory and so shame those who withhold it from the living God."
+    "summary": "Clarke and Wesley note the panic and the Philistine honour to idols."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott turns the delay into a tribute to the defenders' valour, notes that the crown was already gone with the Amalekite, limits the Philistine advance from Abner's proclaiming Saul's heir twenty miles east of Jordan, and suggests Beth-shan was chosen because its Canaanite inhabitants would welcome the spectacle. Keil and Delitzsch describe the circuit of the trophies through the idol-temples."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott place Beth-shean and compare the Chronicles with the temple of Dagon."
    }
   ],
   "debates": [
-   "Whether only Saul was beheaded or his three sons with him",
-   "How far the Philistine victory actually extended beyond the battlefield"
+   {
+    "question": "Did the Philistines treat the sons' bodies as they did Saul's?",
+    "sides": [
+     {
+      "position": "Yes: verse 12 shows the bodies of the sons were also fastened to the wall",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Only Saul's head and armour are named in these verses",
+      "holders": [
+       "Clarke (as a possibility)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry's charge that the armourbearer's death cost his master a decent burial"
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone argues that the armour-bearer could have saved the bodies at night."
+   }
   ],
   "themes": [
-   "the country forsakes its cities",
-   "found on the morrow",
-   "the head sent round the temples",
-   "fastened to the wall of Bethshan"
+   "the cities forsaken",
+   "Saul's head and armour",
+   "the house of Ashtaroth",
+   "the wall of Beth-shan"
   ],
+  "range": "7-10",
+  "pericope_label": "They cut off his head, and fastened his body to the wall of Bethshan",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -198,54 +303,86 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.13
    }
-  },
-  "range": "7-10",
-  "pericope_label": "They cut off his head, and fastened his body to the wall of Bethshan"
+  }
  },
  "11": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill traces the bones and ashes to a tree near Jabesh, said elsewhere to be an oak, and puts the city some eight miles from Beth-shan against Ellicott's fourteen."
+    "summary": "Gill gives three reasons for the burning and says the bones were buried under an oak."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the fast as sorrow and see the book end where it began, with honour from God preferred."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke grounds the rescue in gratitude for the deliverance from the Ammonites at the reign's beginning, explains the burning as the only honourable disposal available, and closes with a sustained verdict on the whole reign - a good man in private life but a bad king - answering plainly that Saul was NOT a self-murderer, being already mortally wounded. Wesley adds the public motive, the honour of Israel and its crown."
+    "summary": "Clarke sums up Saul's reign and Wesley reads the fast as sorrow and prayer."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sees a first deed of patriotism bearing fruit after many years, and states the difficulty of the burning at its sharpest: it was never an Israelite custom and was reserved for the worst criminals, so the Aramaic paraphrase makes it a burning of spices - which he rejects, since the text says plainly that they burnt them. Keil and Delitzsch read the tree as a tamarisk and the fast as mourning for a former deliverer."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott read the burning from the headless and putrid bodies and the burial under the tamarisk."
    }
   ],
   "debates": [
-   "Whether the men of Jabesh burned the bodies or only burned spices at the burial, as the Aramaic paraphrase has it",
-   "Whether Saul died a self-murderer, which Clarke denies outright against the rest of the catena"
+   {
+    "question": "Why were the bodies burnt?",
+    "sides": [
+     {
+      "position": "To prevent further desecration and because the bodies were mutilated or putrid",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Gill",
+       "Clarke",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A burning of spices, as the Chaldee reads it",
+      "holders": [
+       "Gill (as one reading)",
+       "Keil and Delitzsch (as reported)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke's closing verdict on the reign, the only sustained assessment of Saul's kingship in the chapter"
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone gives a full estimate of Saul as a man and as a king."
+   }
   ],
   "themes": [
-   "a debt of gratitude repaid",
-   "they went all night",
-   "burnt them there",
-   "buried under a tree and fasted seven days"
+   "the men of Jabesh-gilead",
+   "burning the bodies",
+   "bones under the tree",
+   "the seven days' fast"
   ],
+  "range": "11-13",
+  "pericope_label": "The men of Jabesh-gilead went all night, and took the bodies",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-29",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -264,10 +401,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.18
    }
-  },
-  "range": "11-13",
-  "pericope_label": "The men of Jabesh-gilead went all night, and took the bodies"
+  }
  }
 }
