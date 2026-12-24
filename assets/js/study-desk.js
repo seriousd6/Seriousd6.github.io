@@ -2478,20 +2478,24 @@ _BLADES['placetime'] = _renderPlaceTimeBlade;
 export function initStudyDesk() {
   var browseBar = document.querySelector('.reader-browse-bar');
   var layout = document.querySelector('.reader-layout');
-  if (!browseBar || !layout || document.getElementById('reader-study-btn')) return;
+  if (!browseBar || !layout || _btn) return;
 
-  _btn = document.createElement('button');
-  _btn.id = 'reader-study-btn';
-  _btn.className = 'reader-study-btn';
-  _btn.type = 'button';
-  _btn.textContent = 'Study this chapter';
-  _btn.title = 'Outline, key words and your own notes, beside the text';
-  _btn.setAttribute('aria-pressed', 'false');
-  // Step 4 (2026-12-19): the way from reading to studying is a button of its own in the reader's bar, before
-  // Study Tools, so that a beginner finds it; it used to be the last line of the Study Tools menu.
-  var hint  = browseBar.querySelector('.reader-browse-hint');
-  var stWrap = browseBar.querySelector('.reader-studytools-wrap');
-  browseBar.insertBefore(_btn, stWrap || hint || null);
+  // The reader's entry draws this button before this module loads (entries/reader.js initStudyDeskLater): take it over.
+  _btn = document.getElementById('reader-study-btn');
+  if (!_btn) {
+    _btn = document.createElement('button');
+    _btn.id = 'reader-study-btn';
+    _btn.className = 'reader-study-btn';
+    _btn.type = 'button';
+    _btn.textContent = 'Study this chapter';
+    _btn.title = 'Outline, key words and your own notes, beside the text';
+    _btn.setAttribute('aria-pressed', 'false');
+    // Step 4 (2026-12-19): the way from reading to studying is a button of its own in the reader's bar, before
+    // Study Tools, so that a beginner finds it; it used to be the last line of the Study Tools menu.
+    var hint  = browseBar.querySelector('.reader-browse-hint');
+    var stWrap = browseBar.querySelector('.reader-studytools-wrap');
+    browseBar.insertBefore(_btn, stWrap || hint || null);
+  }
   _btn.addEventListener('click', function () { _setOpen(!_open); });
   document.addEventListener('keydown', _onKeydown);
 

@@ -14,7 +14,6 @@ import {
   initParaViewToggle
 } from '../reader.js';
 import { initReaderAudio } from '../reader-audio.js';
-import { initStudyDesk } from '../study-desk.js';
 import { initInterlinearToggle, initBookInfoToggle } from '../interlinear.js';
 import { initEchoToggle } from '../parallels.js';
 import { initParallelsToggle } from '../synoptic.js';
@@ -23,6 +22,34 @@ import { initReaderRail } from '../reader-rail.js';
 import { initWordTap } from '../reader-wordtap.js';
 import { initPlacePopup } from '../reader-place.js';
 import { initBibleNotes } from '../bible-notes.js';
+
+// The study desk (study-desk.js, the reader's largest module) is not needed to show the chapter. Loaded with the
+// page it shared a slow line with the chapter and reader.js, so the text came later. Its button is drawn now, in
+// its place in the bar; the module loads once the page has loaded, or at once when the button is pressed, and
+// takes the button over (initStudyDesk adopts #reader-study-btn).
+function initStudyDeskLater() {
+  var bar = document.querySelector('.reader-browse-bar');
+  if (!bar || !document.querySelector('.reader-layout') || document.getElementById('reader-study-btn')) return;
+  var btn = document.createElement('button');
+  btn.id = 'reader-study-btn';
+  btn.className = 'reader-study-btn';
+  btn.type = 'button';
+  btn.textContent = 'Study this chapter';
+  btn.title = 'Outline, key words and your own notes, beside the text';
+  btn.setAttribute('aria-pressed', 'false');
+  bar.insertBefore(btn, bar.querySelector('.reader-studytools-wrap') || bar.querySelector('.reader-browse-hint') || null);
+  var loading = null;
+  function load() {
+    return loading || (loading = import('../study-desk.js').then(function (m) {
+      btn.removeEventListener('click', early);
+      m.initStudyDesk();
+    }));
+  }
+  function early(e) { e.stopImmediatePropagation(); load().then(function () { btn.click(); }); }
+  btn.addEventListener('click', early);
+  var idle = function () { if (window.requestIdleCallback) window.requestIdleCallback(load, { timeout: 1500 }); else setTimeout(load, 300); };
+  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, { once: true });
+}
 
 boot(function () {
   initReaderPage();
@@ -45,7 +72,7 @@ boot(function () {
   initReaderModeToggle();
   initParaViewToggle();
   initReaderAudio();
-  initStudyDesk();
+  initStudyDeskLater();
   _injectShortcutsBtn();
   initReaderRail();
   initWordTap();
