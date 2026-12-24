@@ -34,10 +34,10 @@ Search files are N - Bible Study's: other sessions ask before changing them.
    kbs-box under itself) and never from a stale clone:
    `T=$(mktemp -d); for f in queue-refresh refresh-box box-check; do git show origin/master:scripts/box/$f.sh > $T/$f.sh; done`
    then, in the background: `bash $T/queue-refresh.sh COMMIT`. It waits for GitHub's runs, refuses unless Validate
-   passed, waits for the box's lock, then refreshes. A refresh takes the **newest master when it starts**, but only
-   once Validate has passed on that very commit (David, 2026-12-23): it waits for that run, follows a run cancelled by a
-   newer push to the newer master, and on a failed run copies nothing (the box keeps what it has) and names the commit.
-   It prints "Validate success on the newest master X" and then that commit; check with
+   passed, waits for the box's lock, then refreshes. A refresh takes the **newest master commit whose own Validate
+   passed** (David, 2026-12-23): newer commits still testing are listed and go with a later refresh (waiting on the tip
+   never settled: Validate takes ~14 min, pushes come every few minutes); a failed one is named for its owner and not
+   copied. It prints "Validate success on the newest passed master X" and then that commit; check with
    `git merge-base --is-ancestor COMMIT <that commit>` whether a commit is in it. Validate cancelled on COMMIT itself
    (superseded) makes queue-refresh follow the newest master. After the refresh it fast-forwards the main clone when
    the clone is clean and not ahead.
