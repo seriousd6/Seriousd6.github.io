@@ -61,6 +61,7 @@ PEOPLE = re.compile(r'\bthe Jews (had|were|held|counted|rejected|killed)\b')
 VOICE_PEOPLE = re.compile(r'\bthe Jews(?:,|[\u2019\'] [a-z]|\s+(?!(?:of|and|in|at|to|from|as|or|on|by|for|with|but|nor|than|themselves|alone|also|only|then|there|here|which|whom|whose|who|that|this|is|had|were|held|counted|rejected|killed)\b)[a-z]+)')
 PLACEHOLDER = re.compile(r"\{[A-Za-z_]\w*\(|\{[A-Za-z_]\w*\}")
 STRANDED = re.compile(r'[A-Za-z],\.|[A-Za-z]:\.|\);[A-Z]')
+STRANDED_P = re.compile(r'[;,:]</p>')  # a paragraph ending on a cut clause (Acts 6:3, 2026-12-23)
 
 
 def strings(x, path=''):
@@ -95,7 +96,7 @@ def check_text(name, data):
         m = PLACEHOLDER.search(t)
         if m:
             problems.append(f'{name}: {where}: "{m.group(0)}": a builder placeholder left in the text')
-        m = STRANDED.search(re.sub(r'<[^>]+>', '', t))
+        m = STRANDED.search(re.sub(r'<[^>]+>', '', t)) or STRANDED_P.search(t)
         if m:
             problems.append(f'{name}: {where}: "{m.group(0)}": stranded punctuation, probably from a cut')
         m = SLUR.search(text)
