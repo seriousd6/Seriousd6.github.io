@@ -1,71 +1,56 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
    "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
-  "range": "1-2",
-  "pericope_label": "Hear ye this word which I take up against you, even a lamentation, O house of Israel. The virgin of Israel is fallen; she shall no more rise",
   "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Henry says the word of God must be heard and that Israel has no helper. Matthew Poole takes virgin ironically."
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Gill reads the lamentation and gives reasons for the title virgin and the hope of a return. John Calvin says virgin means delicacy and the no more rise may carry a condition of repentance."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch say the elegy is the theme of the next chapters. Jamieson, Fausset and Brown read no more rise as of the present order and look to Messianic restoration. Charles Ellicott says she is obliterated as a nation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "John Wesley says she was a virgin when first espoused to God."
    }
   ],
   "debates": [
    "Why Israel is called a virgin",
-   "How final the fall is",
-   "Who raises the lamentation"
+   "Whether no more rise is absolute, conditional or for the present order"
   ],
   "outliers": [
-   "Calvin rejects as too refined the reading that makes the virgin a figure of spiritual espousal, since the prophets call Babylon and Egypt and Tyre virgins too, and takes it instead of a people living in delicacies",
-   "Clarke says the ten tribes are now totally lost among the nations, where Ellicott holds that Israel is not annihilated but obliterated as a nation and Calvin insists a tenth part would remain"
+   "Gill and Jamieson, Fausset and Brown report or hold that the ten tribes will be restored"
   ],
   "themes": [
-   "A word to be heard whether it is for us or against us",
-   "Judgment returning in each section louder than before",
-   "A people courted while high and slighted once fallen",
-   "A vessel broken to pieces on its own ground"
+   "a lamentation",
+   "the fallen virgin",
+   "forsaken upon her land",
+   "no one to raise her"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "1-2",
+  "pericope_label": "Hear ye this word which I take up against you, even a lamentation, O house of Israel. The virgin of Israel is fallen; she shall no more rise",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -83,73 +68,59 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
-  "range": "3-4",
-  "pericope_label": "For thus saith the Lord God; The city that went out by a thousand shall leave an hundred. For thus saith the Lord unto the house of Israel, Seek ye me, and ye shall live",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says remnants are preserved, the call to repent is common to all, and God's secret counsel draws the elect. John Gill reads seek me and live as fear of God, prayer, and life here and eternal."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Poole finds a conditional proviso amid the threats. Matthew Henry laments the lessening of God's spiritual Israel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley says the city loses nine parts of ten. Adam Clarke ties the diminishing to Shalmaneser and says their case is not desperate."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Charles Ellicott says seeking God is rewarded by finding him. Jamieson, Fausset and Brown say the fault is theirs if they perish."
    }
   ],
   "debates": [
-   "What the proportion of survivors means",
-   "Whether the call to seek God is open to all",
-   "What it is to live"
+   "Why the call to repent is made to all if most are past recovery"
   ],
-  "outliers": [
-   "Calvin inverts the military figure, noting that armies were decimated by losing a tenth while here only a tenth is saved, and holds that the word was designed to embitter the hypocrites as well as to comfort the few",
-   "Calvin distinguishes the design of public teaching, which calls all in common, from the secret purpose of God, which draws the elect and leaves the reprobate inexcusable, where Clarke and Gill present the offer simply as open on repentance"
-  ],
+  "outliers": [],
   "themes": [
-   "A thousand marching out and a hundred coming back",
-   "A remnant hidden among a condemned multitude",
-   "A call that hardens some and gathers others",
-   "Repentance preached without faith effecting nothing"
+   "one in ten left",
+   "a faithful remnant",
+   "seek me and live"
   ],
+  "range": "3-4",
+  "pericope_label": "For thus saith the Lord God; The city that went out by a thousand shall leave an hundred. For thus saith the Lord unto the house of Israel, Seek ye me, and ye shall live",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -167,65 +138,58 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "5": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Adam Clarke"
   ],
-  "range": "5-6",
-  "pericope_label": "But seek not Bethel, nor enter into Gilgal, and pass not to Beersheba: for Gilgal shall surely go into captivity, and Bethel shall come to nought",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet defines true repentance and that superstition is itself condemnable. John Gill names the idolatrous places and reads the Lord as perhaps the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says seek God at Jerusalem, his appointed place, and that no sacrifice at Bethel will quench the fire."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown note the wordplay and that Beer-sheba once was Abraham's altar. Charles Ellicott reads lest he rush down like fire and the curse still conditional."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "John Wesley glosses seek not as consult not. Adam Clarke notes the paronomasia on Gilgal and Bethel."
    }
   ],
   "debates": [
-   "What the play on the names of the shrines is",
-   "Why the call to seek God is repeated",
-   "Whether the threatened evil is still avoidable"
+   "Whether the prophet condemns hypocrites' disguises or the false worship itself"
   ],
-  "outliers": [
-   "Calvin sets aside the reading that makes the verse only a rebuke of hypocritical evasion, and holds that seeking God and seeking Bethel are wholly contrary things, superstition being condemnable in itself",
-   "Gill takes the repetition as a spur to a backward people, where Calvin makes it serve to leave hypocrites without excuse; Ellicott alone stresses that the curse is still conditional"
-  ],
+  "outliers": [],
   "themes": [
-   "A house of God renamed a house of vanity",
-   "Men who take a circuitous road when called back",
-   "Worshippers asking why God will not indulge them a little",
-   "Fire rushing down on a kingdom"
+   "not Bethel, Gilgal or Beer-sheba",
+   "wordplay on Gilgal and Bethel",
+   "fire in the house of Joseph"
   ],
+  "range": "5-6",
+  "pericope_label": "But seek not Bethel, nor enter into Gilgal, and pass not to Beersheba: for Gilgal shall surely go into captivity, and Bethel shall come to nought",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -243,76 +207,59 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
-  "range": "7-9",
-  "pericope_label": "Ye who turn judgment to wormwood, and leave off righteousness in the earth, Seek him that maketh the seven stars and Orion",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet now turns to the second table and that verse 8 is the power of God set before hypocrites. John Gill says rulers turned just judgment to wormwood."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Matthew Poole reads the stars as bringing the rain withheld."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown note wormwood from a root to execrate and the shepherd's stars. Charles Ellicott renders as for him who made the Pleiades and cast righteousness down."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke says the judge perverts judgment so the winner mourns. John Wesley says the stars bring seasonable rain and frost."
    }
   ],
   "debates": [
-   "Whether the doxology explains the rebuke before it",
-   "What the risings of the constellations mark",
-   "Who is strengthened against whom"
+   "How verse 8 connects with verse 7",
+   "What strengthening the spoiled against the strong means"
   ],
-  "outliers": [
-   "Ellicott renders the closing line as desolation made to gleam upon the strong and to come upon the stronghold, where Gill, Clarke and Wesley all read it as the spoiled being strengthened against their conquerors",
-   "Wesley dates the rising of the seven stars to September and of Orion to November, where Ellicott makes the first a sign of spring and the second of the winter solstice; Calvin denies outright that the doxology explains the verse before it"
-  ],
+  "outliers": [],
   "themes": [
-   "Justice turned as bitter as wormwood",
-   "A winner of his suit mourning over the costs",
-   "A god imagined small enough to be pacified cheaply",
-   "Judgments that used to pass by and now pass through"
+   "judgment turned to wormwood",
+   "the Pleiades and Orion",
+   "the spoiled against the strong"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "7-9",
+  "pericope_label": "Ye who turn judgment to wormwood, and leave off righteousness in the earth, Seek him that maketh the seven stars and Orion",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -330,8 +277,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -339,58 +286,51 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
+   "Adam Clarke",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
-  "range": "10-11",
-  "pericope_label": "They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly. Forasmuch therefore as your treading is upon the poor",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet accuses the judges who would not bear reproof and that God will strip their plunder. John Gill takes the rebuker in the gate as the prophets reproving judges."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says judges hate prophets and people hate impartial judges."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Jamieson, Fausset and Brown take the rebuker as the judge and the upright speaker as the prophet. Charles Ellicott says the person might be the prophet himself and the burdens of wheat are gifts for luxury. Keil and Delitzsch reject Jerome's reading of the monitor as the prophets."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Adam Clarke says they cannot bear an upright magistrate. John Wesley says judges and people hate it and the poor are robbed of wheat."
    }
   ],
   "debates": [
-   "Who hates the reprover in the gate",
-   "Who the reprover is",
+   "Who the one that rebukes in the gate is",
    "What the burdens of wheat are"
   ],
-  "outliers": [
-   "Clarke makes the wheat a fee taken for doing the poor man justice, where Ellicott makes it a voluntary gift of sifted corn offered to purchase the good will of the bench",
-   "Gill prefers the reading in which corrupt judges hate the prophets who reprove them, over the one in which a corrupt people hate faithful judges; Calvin agrees the judges are meant and extends the complaint to rulers of his own day"
-  ],
+  "outliers": [],
   "themes": [
-   "A bench that cannot bear to be corrected",
-   "The poor made into the road their rulers walk on",
-   "A gift the giver was never obliged to make",
-   "A single word that may mean trampling or loading"
+   "hatred of the reprover",
+   "oppression of the poor",
+   "houses built but not lived in"
   ],
+  "range": "10-11",
+  "pericope_label": "They hate him that rebuketh in the gate, and they abhor him that speaketh uprightly. Forasmuch therefore as your treading is upon the poor",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -408,8 +348,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
@@ -417,59 +357,51 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
-  "range": "12-13",
-  "pericope_label": "For I know your manifold transgressions and your mighty sins: they afflict the just, they take a bribe, and they turn aside the poor in the gate from their right",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says God speaks so the threat has authority and that the prudent are silent under tyranny. John Gill says their sins were numerous and known to God and the prudent are private persons."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says the prudent are private men whose silence is chosen or before God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Jamieson, Fausset and Brown say the prudent keep quiet and wait on God. Charles Ellicott says the I may be the prophet and the silence is a curse. Keil and Delitzsch say the verse leads to the call to seek good."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke says it is useless to complain without bribes. John Wesley says they are forced to silence in an evil time."
    }
   ],
   "debates": [
-   "Who says that he knows their sins",
-   "Who the prudent are that keep silence",
-   "Why the silence is called prudent"
+   "Whether the I is God or the prophet",
+   "Who the prudent are and why they are silent"
   ],
-  "outliers": [
-   "Ellicott holds that the speaker who says I know is the prophet rather than Jehovah, against most commentators and against Calvin, who has God introduced as speaker precisely to give the threat authority",
-   "Gill excludes the prophets from the silent, since it was always their business to reprove, where Calvin allows that the teachers themselves did not oppose the torrent because it was not the time to resist violent men"
-  ],
+  "outliers": [],
   "themes": [
-   "A judge whose splendour hides what a higher judge sees",
-   "A ransom paid to escape a harsh sentence",
-   "An office so heavy that some blame is expected",
-   "A prudent man laying his hand on his own mouth"
+   "bribes",
+   "silence of the prudent",
+   "an evil time"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "12-13",
+  "pericope_label": "For I know your manifold transgressions and your mighty sins: they afflict the just, they take a bribe, and they turn aside the poor in the gate from their right",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -487,8 +419,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
@@ -496,57 +428,51 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
-  "range": "14-15",
-  "pericope_label": "Seek good, and not evil, that ye may live: and so the Lord, the God of hosts, shall be with you, as ye have spoken",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says Israel brought the evil on itself and the call to repent holds out hope of pardon. John Gill takes seeking good as seeking God the chief good and Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole takes seeking good as studying and doing the law."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say it may be implies the difficulty of repentance and not doubt in God. Keil and Delitzsch say life is only in fellowship with God and not in outward covenant membership."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Adam Clarke says purify the seats of justice then expect mercy to the remnant. John Wesley says the remnant is what wars have spared."
    }
   ],
   "debates": [
-   "What the people meant by saying God was with them",
-   "Why hating evil is named before loving good",
-   "What the remnant of Joseph is"
+   "What seeking good means",
+   "Who the remnant of Joseph is"
   ],
-  "outliers": [
-   "Keil and Delitzsch and Calvin agree that the clause about what the people say reproves a merely outward confidence in descent and covenant, which Calvin says made circumcision a royal diadem to them",
-   "Clarke takes the remnant of Joseph for the posterity of the ten tribes at large, where Wesley limits it to what the invasions of enemies and the civil wars had left in Samaria and Israel"
-  ],
+  "outliers": [],
   "themes": [
-   "A people seeking a curse while a blessing was offered",
-   "Men who reject God and still want him obliged to them",
-   "Satan gaining ground by degrees until right and wrong blur",
-   "An exhortation superfluous to one already willing"
+   "seek good and not evil",
+   "establish justice in the gate",
+   "the remnant of Joseph"
   ],
+  "range": "14-15",
+  "pericope_label": "Seek good, and not evil, that ye may live: and so the Lord, the God of hosts, shall be with you, as ye have spoken",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -563,73 +489,59 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "16": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
-  "range": "16-17",
-  "pericope_label": "Therefore the Lord, the God of hosts, the Lord, saith thus; Wailing shall be in all streets; and they shall say in all the highways, Alas! alas!",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says God's judgment can no longer be deferred and God will pass through the land as an enemy. John Gill says all exhortation having failed God declares wailing in streets and vineyards."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Poole says the prophet foreseeing obstinacy denounces judgment. Matthew Henry says the threat is introduced with solemn titles of God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Jamieson, Fausset and Brown say the husbandmen shall be called to do the work of mourners. Charles Ellicott says the tone turns more mournful. Keil and Delitzsch say therefore links to verse 13 that all admonition is fruitless."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke compares the passing through to the destroying angel in Egypt. John Wesley says even husbandmen shall be called to public mourning."
    }
   ],
   "debates": [
-   "What the therefore looks back to",
-   "Why the husbandman is called to mourn",
-   "What passing through the midst means"
+   "What therefore points back to"
   ],
-  "outliers": [
-   "Clarke explains the summons of the husbandman by a failure of the crops and a ground tilled in vain, where Ellicott and Wesley take it rather as proof that the disaster reached men who had no part in such ceremonies",
-   "Ellicott corrects the rendering of the two words for streets and would invert the last clause, so that the wailing is called to those skilled in lamentation rather than the reverse"
-  ],
+  "outliers": [],
   "themes": [
-   "Mourning that will not stay indoors or keep decency",
-   "Hired mourners brought in where natural grief falls short",
-   "Wide squares by the gate and narrow alleys within",
-   "A visit longed for that comes as an enemy"
+   "wailing in the streets",
+   "the Lord passes through"
   ],
+  "range": "16-17",
+  "pericope_label": "Therefore the Lord, the God of hosts, the Lord, saith thus; Wailing shall be in all streets; and they shall say in all the highways, Alas! alas!",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -647,76 +559,60 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "18": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
-  "range": "18-20",
-  "pericope_label": "Woe unto you that desire the day of the Lord! to what end is it for you? the day of the Lord is darkness, and not light",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says hypocrites who rely on the name of God will find no light in his day. John Gill reads the day as the coming of Christ in the flesh or as the Lord's judgments."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Poole reads the desire as scoffing and the figure as one evil after another. Matthew Henry says it is a dark day to impenitent sinners."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "minority",
+    "summary": "Jamieson, Fausset and Brown read the desire as irony that God turns against the scoffer. Charles Ellicott says the day brings the reverse of the deliverance expected. Keil and Delitzsch say Israel hoped to be exalted over the nations by outward membership in the covenant people."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke applies the figure to Menahem calling in Pul. John Wesley says the desire is scoffing."
    }
   ],
   "debates": [
-   "Who desires the day of the Lord and why",
-   "What the lion and bear and serpent stand for",
-   "Whether the woe leaves any room for hope"
+   "Whether the day of the Lord is the first coming of Christ or judgment",
+   "Whether the desire for the day is sincere hope or scoffing"
   ],
-  "outliers": [
-   "Calvin rejects the exposition that makes the day of the Lord here the day of death and the desirers of it men bent on self-destruction, holding that the prophet is rousing hypocrites instead",
-   "Gill allows that the day desired may be the coming of Christ, wanted for temporal deliverance rather than salvation, where Clarke, Wesley and Henry all take it of the threatened judgment and Henry adds those who long for war in hope of rising on their country ruins"
-  ],
+  "outliers": [],
   "themes": [
-   "A dark side to the pillar of fire",
-   "One evil escaped by calling in a worse ally",
-   "Hypocrites imitating faith as flowers without fruit",
-   "Darkness thick enough to be felt"
+   "the day of the Lord is darkness",
+   "the lion, the bear and the serpent"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "18-20",
+  "pericope_label": "Woe unto you that desire the day of the Lord! to what end is it for you? the day of the Lord is darkness, and not light",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -734,71 +630,57 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "21": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
-  "range": "21-22",
-  "pericope_label": "I hate, I despise your feast days, and I will not smell in your solemn assemblies. Though ye offer me burnt offerings and your meat offerings, I will not accept them",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the Israelites deceived themselves that sacrifices pacified God and used them to cover their sins. John Gill says the ten tribes imitated Jerusalem and trusted in their feasts, offered without repentance and without faith in Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Poole says the apostate Israelites kept the festivals as will-worship. Matthew Henry says God detested their show of devotion while they sinned."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say the feasts were of human not divine institution. Keil and Delitzsch say heartless worship does not make them the people of God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Adam Clarke says God abominates festivals without piety."
    }
   ],
   "debates": [
-   "Whose feasts are rejected",
-   "Why the sacrifices are hateful rather than merely useless",
-   "What the fat beasts of the peace-offerings are"
+   "Whether the feasts were rejected for hypocrisy or because they were not of God's institution"
   ],
-  "outliers": [
-   "Gill reports Kimchi referring the rejected feasts to the kingdom of Judah, which kept the feasts God commanded, and declines that reading in favour of the ten tribes imitating the worship at Jerusalem",
-   "Calvin distinguishes this prophet from the other prophets, who blame sacrifice for want of sincerity, holding that Amos blames it because the worshippers were apostates with a spurious temple"
-  ],
+  "outliers": [],
   "themes": [
-   "Worshippers sitting as the people of God sit",
-   "A gift meant to buy leave to go on sinning",
-   "A blessing spoken loud enough to count as a curse",
-   "Veils spread before God to hide what he sees"
+   "I hate your feasts",
+   "sacrifice without justice"
   ],
+  "range": "21-22",
+  "pericope_label": "I hate, I despise your feast days, and I will not smell in your solemn assemblies. Though ye offer me burnt offerings and your meat offerings, I will not accept them",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -816,8 +698,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -825,56 +707,48 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
-  "range": "23-24",
-  "pericope_label": "Take thou away from me the noise of thy songs; for I will not hear the melody of thy viols. But let judgment run down as waters, and righteousness as a mighty stream",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin lists readings of the verse as exhortation, prophecy of the gospel or threat and prefers the first. John Gill takes the songs as noise to God and justice as plenty of justice or God's vindictive justice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole takes justice as that administered by rulers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say the songs are a burden to God. Charles Ellicott says the songs were a burden to Jehovah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke says their music was noise because the heart was not right. John Wesley says justice is to be administered constantly."
    }
   ],
   "debates": [
-   "Why the music in particular is refused",
-   "Whether the last verse is exhortation or prophecy",
-   "How the verb about the stream should be rendered"
+   "Whether justice rolling down is a call to rulers, a threat or a promise of the gospel"
   ],
-  "outliers": [
-   "Calvin sets out three expositions of the closing verse, an exhortation to purity of heart, a description of renewed life by its fruits, and a prophecy of the grace of Christ rolling on like a violent stream, and settles on the second",
-   "Clarke splits the two figures, making justice like fertilising showers and righteousness like a river that carries every abomination into the Dead Sea, where Ellicott merely corrects mighty stream to perennial stream"
-  ],
+  "outliers": [],
   "themes": [
-   "Worship heaped up until no one can count it",
-   "Music that is only cutting and scraping without heart",
-   "An instrument named whose kind is now unknown",
-   "A river that sweeps the filth of a nation out to sea"
+   "noise of songs",
+   "justice rolling like waters"
   ],
+  "range": "23-24",
+  "pericope_label": "Take thou away from me the noise of thy songs; for I will not hear the melody of thy viols. But let judgment run down as waters, and righteousness as a mighty stream",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -892,8 +766,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
@@ -901,59 +775,50 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
-  "range": "25-27",
-  "pericope_label": "Have ye offered unto me sacrifices and offerings in the wilderness forty years, O house of Israel? But ye have borne the tabernacle of your Moloch and Chiun your images",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet charges departure from the law from the beginning and that Stephen followed a mistaken Greek rendering. John Gill says the sacrifices were offered to idols and gives Siccuth and Chiun as names of idols."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole takes the tabernacle as the portable shrine of an idol."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say the question affirms that they offered while bearing idols and that beyond Babylon includes beyond Damascus. Keil and Delitzsch say the idolatry in the wilderness is a further reason for punishment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Adam Clarke asks whether they offered in a way pleasing to God and says Stephen extends the captivity to Judah. John Wesley says the shrine was carried in the wilderness."
    }
   ],
   "debates": [
-   "Whether sacrifices were offered at all in the wilderness",
-   "What was carried, and when",
-   "Why Damascus is named as the limit of the exile"
+   "Whether the question denies all sacrifice in the wilderness or only acceptable sacrifice",
+   "The Hebrew and the Greek wording quoted by Stephen",
+   "Whether Stephen's beyond Babylon extends the text"
   ],
-  "outliers": [
-   "Keil and Delitzsch reject the reading that turns the verse into a threat of idols carried away into exile, holding that a vanquished nation does not carry its gods but has them carried off by the conquerors",
-   "Clarke denies that the question means no sacrifices at all were offered in the wilderness, listing those made at the covenant and the dedication, and takes it to ask whether they were offered in a way that pleased God"
-  ],
+  "outliers": [],
   "themes": [
-   "Fathers and sons tied up in one bundle",
-   "A portable shrine carried along with the camp",
-   "A translator misled by one letter of a name",
-   "A fortress supposed to keep every enemy out"
+   "idols in the wilderness",
+   "captivity beyond Damascus"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "25-27",
+  "pericope_label": "Have ye offered unto me sacrifices and offerings in the wilderness forty years, O house of Israel? But ye have borne the tabernacle of your Moloch and Chiun your images",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -971,8 +836,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

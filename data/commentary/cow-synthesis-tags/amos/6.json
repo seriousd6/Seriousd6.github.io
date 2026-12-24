@@ -4,9 +4,12 @@
    "John Calvin",
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Adam Clarke"
   ],
   "range": "1",
   "pericope_label": "Woe to them that are at ease in Zion, and trust in the mountain of Samaria, which are named chief of the nations, to whom the house of Israel came",
@@ -21,9 +24,10 @@
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
+    "prevalence": "several",
     "summary": [
-     "Henry"
+     "Henry",
+     "Poole"
     ]
    },
    {
@@ -36,31 +40,30 @@
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
+    "prevalence": "several",
     "summary": [
+     "Jamieson, Fausset and Brown",
+     "Keil and Delitzsch",
      "Ellicott"
     ]
    }
   ],
   "debates": [
-   "What being at ease is blamed for",
-   "Who exactly is addressed",
-   "What the title chief of the nations means"
+   "What the ease of the chiefs is blamed for",
+   "Who the chief of the nations are"
   ],
   "outliers": [
-   "Clarke would change one letter so that the word means leaning confidently rather than dwelling at ease",
-   "Calvin explains the indifference of the great by the profit they take from public calamity, since war and famine enrich the men who deal in them"
+   "Clarke would change one letter so that the word means leaning confidently rather than dwelling at ease"
   ],
   "themes": [
-   "A woe pronounced on what the world calls happiness",
-   "Church privileges used as a mattress",
-   "A hill that grew as holy as the holy hill",
-   "Men who grow fat while the poor are burdened"
+   "Security in privilege",
+   "A woe on those at ease",
+   "War and famine as the rich man's gain"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -78,19 +81,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "2": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "2-3",
   "pericope_label": "Pass ye unto Calneh, and see; and from thence go ye to Hamath the great: then go down to Gath of the Philistines: be they better than these kingdoms? or their border greater than your border? Ye that put far away the evil day, and cause the seat of violence to come near",
@@ -104,6 +109,13 @@
     ]
    },
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": [
+     "Poole"
+    ]
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
     "summary": [
@@ -115,33 +127,28 @@
     "school": "grammatical-historical",
     "prevalence": "several",
     "summary": [
+     "Jamieson, Fausset and Brown",
      "Ellicott",
      "Keil and Delitzsch"
     ]
    }
   ],
   "debates": [
-   "Whether the three cities are named as ruins or as rivals",
-   "Which way the comparison of borders runs",
-   "What putting far away the evil day amounts to"
+   "Whether the three cities are ruins or rivals",
+   "What the evil day and the seat of violence are"
   ],
   "outliers": [
-   "Keil and Delitzsch deny that the verse can refer to cities already destroyed, against the reading the other voices assume",
-   "Calvin illustrates the folly with a drunkard who laughs at the physician warning him of the fever he is drinking towards"
+   "Keil and Delitzsch deny that the cities are ruins and read the question of the two kingdoms themselves"
   ],
   "themes": [
-   "Ruined capitals held up as a mirror",
-   "A border no larger than the one that will be lost",
-   "A day of reckoning always thought distant",
-   "Judges strengthening themselves in their own tyranny"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Warning from other nations",
+   "The evil day put far off",
+   "The seat of judgment turned to violence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -159,8 +166,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -168,10 +175,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "4-5",
   "pericope_label": "That lie upon beds of ivory, and stretch themselves upon their couches, and eat the lambs out of the flock, and the calves out of the midst of the stall; That chant to the sound of the viol, and invent to themselves instruments of musick, like David",
@@ -186,40 +194,44 @@
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
+    "prevalence": "single",
     "summary": [
-     "Wesley",
      "Clarke"
+    ]
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": [
+     "Poole"
     ]
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
     "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
+     "Jamieson, Fausset and Brown",
+     "Keil and Delitzsch",
+     "Ellicott"
     ]
    }
   ],
   "debates": [
-   "Whether luxury as such is what is condemned",
-   "What the chanting was",
-   "Whether the comparison with David praises or blames him"
+   "What the prophet blames in the feasting and music",
+   "What the comparison with David means"
   ],
   "outliers": [
-   "Clarke reads the verse as a reproof of David himself for bringing so many instruments into worship, where Calvin denies that music is condemned at all",
-   "Calvin dates the arrival of ivory beds in Italy to a particular conquest, to show that the same furniture may be costly in one country and common in another"
+   "Ellicott calls the comparison with David ironical"
   ],
   "themes": [
-   "Beds inlaid with what a court can afford",
-   "Furniture that is innocent until the country is starving",
-   "A voice quivering to match twelve strings",
-   "New instruments invented for an old amusement"
+   "Ivory beds and fattened calves",
+   "Music for self-gratification",
+   "Feasting in a time of mourning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -237,18 +249,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "6": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Keil and Delitzsch"
   ],
   "range": "6-7",
   "pericope_label": "That drink wine in bowls, and anoint themselves with the chief ointments: but they are not grieved for the affliction of Joseph. Therefore now shall they go captive with the first that go captive, and the banquet of them that stretched themselves shall be removed",
@@ -270,88 +285,10 @@
     ]
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   "What is reprehended in the drinking bowls",
-   "Why anointing is blamed when it is not sinful",
-   "Who goes first into captivity and why"
-  ],
-  "outliers": [
-   "Clarke suggests the cost of the vessels rather than the quantity drunk is the fault reproved",
-   "Ellicott notes that the word for these bowls is the one used elsewhere of the basons of sacrifice"
-  ],
-  "themes": [
-   "Bowls used where cups would do",
-   "An ointment innocent in any other year",
-   "Men who feel nothing for a ruined country",
-   "The head of the procession into exile"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.47
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "8",
-  "pericope_label": "The Lord God hath sworn by himself, saith the Lord the God of hosts, I abhor the excellency of Jacob, and hate his palaces: therefore will I deliver up the city with all that is therein",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "puritan-evangelical",
     "prevalence": "single",
     "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
+     "Poole"
     ]
    },
    {
@@ -359,29 +296,28 @@
     "prevalence": "several",
     "summary": [
      "Ellicott",
+     "Jamieson, Fausset and Brown",
      "Keil and Delitzsch"
     ]
    }
   ],
   "debates": [
-   "Why the oath is sworn by himself",
-   "What the excellency of Jacob is",
-   "Whether the word for it is used in a good or a bad sense"
+   "Whether the bowls or the heart are blamed",
+   "What the breach of Joseph is",
+   "Who goes first into captivity"
   ],
   "outliers": [
-   "Ellicott narrows the excellency to the shrine at Samaria with its offerings and calf-worship",
-   "Calvin insists the word is used in a good sense, so that the point is the worthlessness of privilege rather than the sin of pride"
+   "Calvin says the anointing itself is not blamed, since Christ and David were anointed"
   ],
   "themes": [
-   "An oath with nothing greater to swear by",
-   "Privileges that become abominable when trusted",
-   "A dignity stripped off and counted as nothing",
-   "A city handed over with everything in it"
+   "Wine in bowls and the best oils",
+   "Unmoved by the nation's wound",
+   "First in luxury, first in captivity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -399,8 +335,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.25
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "Matthew Henry",
+   "John Gill",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Calvin"
+  ],
+  "range": "8",
+  "pericope_label": "The Lord God hath sworn by himself, saith the Lord the God of hosts, I abhor the excellency of Jacob, and hate his palaces: therefore will I deliver up the city with all that is therein",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": [
+     "Henry",
+     "Poole"
+    ]
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": [
+     "Gill",
+     "Calvin"
+    ]
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": [
+     "Ellicott",
+     "Keil and Delitzsch",
+     "Jamieson, Fausset and Brown"
+    ]
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": [
+     "Clarke",
+     "Wesley"
+    ]
+   }
+  ],
+  "debates": [
+   "What the excellency of Jacob is"
+  ],
+  "outliers": [
+   "Calvin reads the word as excellency in a good sense: God's own gift, now despised because abused"
+  ],
+  "themes": [
+   "God swears by himself",
+   "Excellency of Jacob",
+   "The city delivered up"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -409,7 +431,8 @@
    "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "range": "9-10",
@@ -425,42 +448,43 @@
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
+    "prevalence": "single",
     "summary": [
-     "Wesley",
-     "Clarke"
+     "Wesley"
+    ]
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": [
+     "Poole"
     ]
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
+    "prevalence": "several",
     "summary": [
+     "Jamieson, Fausset and Brown",
      "Keil and Delitzsch"
     ]
    }
   ],
   "debates": [
-   "What the number ten signifies",
-   "Why a kinsman does the burying",
-   "Why the survivor is told to be silent"
+   "Whether the dead are burned or the bones carried",
+   "What the command to hold the tongue means"
   ],
   "outliers": [
-   "Calvin reconstructs the scene so that the uncle burns the bodies indoors in order to carry out only the bones",
-   "Clarke reports an authority who reads the whole verse as the effects of famine and pestilence during a siege"
+   "Calvin has the uncle burn the dead at home so that he may carry out the bones only"
   ],
   "themes": [
-   "A household of ten with nobody left to mourn",
-   "A servile office falling to the heir",
-   "Bones carried out because a body is too heavy",
-   "A name that may not be spoken aloud"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Ten left in one house",
+   "Burial in the plague",
+   "The name of the LORD not mentioned"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -478,18 +502,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "range": "11-12",
   "pericope_label": "For, behold, the Lord commandeth, and he will smite the great house with breaches, and the little house with clefts. Shall horses run upon the rock? will one plow there with oxen? for ye have turned judgment into gall, and the fruit of righteousness into hemlock",
@@ -503,6 +530,15 @@
     ]
    },
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": [
+     "Jamieson, Fausset and Brown",
+     "Ellicott",
+     "Keil and Delitzsch"
+    ]
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
     "summary": [
@@ -511,32 +547,30 @@
     ]
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
     "summary": [
-     "Ellicott"
+     "Poole"
     ]
    }
   ],
   "debates": [
-   "What the two sizes of house mark",
-   "Why horses and rocks are the figure chosen",
-   "What the two bitter plants are"
+   "What the great house and the little house are",
+   "What the horses on the rock mean"
   ],
   "outliers": [
-   "Clarke gives four separate reasons why the image is absurd, beginning with the fact that horses were then unshod",
-   "Ellicott corrects hemlock to wormwood, on the ground that the same word is so rendered everywhere else"
+   "Jerome, reported by Jamieson, Fausset and Brown, takes the great house for Israel and the little for Judah"
   ],
   "themes": [
-   "Death knocking at cottage and tower alike",
-   "Walls that crack because the earth will not hold",
-   "A horse race over bare rock",
-   "Justice turned into a bitter weed"
+   "God commands and it is done",
+   "Great and small alike",
+   "Horses on a rock",
+   "Justice turned to gall"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -554,8 +588,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
@@ -563,9 +597,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "13-14",
   "pericope_label": "Ye which rejoice in a thing of nought, which say, Have we not taken to us horns by our own strength? But, behold, I will raise up against you a nation, O house of Israel, saith the Lord the God of hosts; and they shall afflict you from the entering in of Hemath unto the river of the wilderness",
@@ -579,6 +616,13 @@
     ]
    },
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": [
+     "Poole"
+    ]
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
     "summary": [
@@ -588,31 +632,30 @@
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
+    "prevalence": "several",
     "summary": [
-     "Ellicott"
+     "Jamieson, Fausset and Brown",
+     "Ellicott",
+     "Keil and Delitzsch"
     ]
    }
   ],
   "debates": [
    "What the thing of nought is",
-   "What the horns stand for",
-   "How far the threatened invasion reaches"
+   "What the horns are"
   ],
   "outliers": [
-   "Gill includes works of righteousness among the things of nought, with a careful distinction about when they are not",
-   "Ellicott observes that the region marked out for invasion is exactly the region a recent king had won, so that the conquest is measured by the boast"
+   "Gill gathers works of righteousness, idols, riches and profession under the thing of nought"
   ],
   "themes": [
-   "Riches counted as things that are not",
-   "Wine that furnishes the poor with horns",
-   "A frontier named by the victory that reached it",
-   "A spacious country made strait everywhere"
+   "Rejoicing in nothing",
+   "Horns of strength",
+   "The Assyrian nation raised up"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -630,8 +673,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }
