@@ -308,6 +308,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 29
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/1-chronicles/",
+        "sessions": 6,
+        "covers": "chosen passages from the whole book"
       }
     },
     "2chronicles": {
@@ -325,6 +331,12 @@
         "coverage": "none",
         "chapters_done": [],
         "chapters_total": 36
+      },
+      "group_guide": {
+        "exists": true,
+        "url": "study-guides/2-chronicles/",
+        "sessions": 6,
+        "covers": "chosen passages from the whole book"
       }
     },
     "ezra": {
@@ -1148,10 +1160,15 @@
         "url": "topics/luke/deep-dive.html"
       },
       "commentary": {
-        "exists": false,
+        "exists": true,
         "url": "topics/luke/commentary.html",
-        "coverage": "none",
-        "chapters_done": [],
+        "coverage": "partial",
+        "chapters_done": [
+          1,
+          2,
+          3,
+          4
+        ],
         "chapters_total": 24
       },
       "group_guide": [
