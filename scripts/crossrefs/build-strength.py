@@ -363,6 +363,86 @@ FLOOR = set("qft")                            # N - theology 2026-12-23: a link 
                                               # type (stated in Scripture) is never below Good, whatever the blind judges saw
 OUT_TIERS = os.path.join(DATA, "crossrefs-strength")
 
+# ── The reading loop: book by book, every link in scope read once against the rubric ──
+# David 2026-12-23: "i do like the direction, fortunately, it is a candle burned at both ends, so by the end most of the
+# work would have been done in the earlier passes". A link is read once, from whichever book reaches it first.
+REVIEW = os.path.join(DATA, "crossrefs-curated", "review")
+SCOPE_VOTES = 5                               # read: every Strong or Clear link, and a left-out one with this many votes
+
+def reviewed():
+    """(a, b) -> {score, why} from every reading so far; a second reader's audit is kept apart."""
+    out = {}
+    if not os.path.isdir(REVIEW): return out
+    for f in sorted(os.listdir(REVIEW)):
+        if f.endswith(".json") and "-audit" not in f:
+            for it in json.load(open(os.path.join(REVIEW, f), encoding="utf-8-sig"))["items"]:
+                out[(it["a"], it["b"])] = it
+    return out
+
+def score_rows(rows):
+    import numpy as np
+    m = json.load(open(os.path.join(EVAL, "model.json"), encoding="utf8"))
+    X = np.array([features(r) for r in rows])
+    p2, p3 = 1 / (1 + np.exp(-X @ np.array(m["good"]))), 1 / (1 + np.exp(-X @ np.array(m["strong"])))
+    return [2 if x3 >= STRONG_AT else 1 if x2 >= GOOD_AT else 0 for x2, x3 in zip(p2, p3)]
+
+def queue(work, book, size=220, audit=0.1, seed=11):
+    """Write the next readings for a book to WORK/queue/: batches of SIZE, and an audit list (one in ten, read again
+    by the reader of the other batch)."""
+    import random
+    name = NAMES.get(fid(book), book)
+    rows = read_signals(work)
+    done = reviewed()
+    ts = score_rows(rows)
+    todo = [r for r, t in zip(rows, ts) if (t or int(r["votes"]) >= SCOPE_VOTES) and (r["a"], r["b"]) not in done
+            and name in (REF.match(r["a"]).group(1), REF.match(r["b"]).group(1))]
+    qdir = os.path.join(work, "queue"); os.makedirs(qdir, exist_ok=True)
+    for f in os.listdir(qdir):
+        if f.startswith(fid(name) + "-"): os.remove(os.path.join(qdir, f))
+    def item(r):
+        it = {"a": r["a"], "b": r["b"], "a_text": passage(r["a"]), "b_text": passage(r["b"])}
+        sw = shared_words(r["a"], r["b"])
+        if sw: it["shared_original_words"] = sw
+        return it
+    rnd = random.Random(seed); rnd.shuffle(todo)
+    batches = [todo[i:i + size] for i in range(0, len(todo), size)]
+    for k, b in enumerate(batches, 1):
+        json.dump({"book": name, "batch": k, "items": [item(r) for r in b]},
+                  open(os.path.join(qdir, f"{fid(name)}-{k}.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
+    picks = [r for r in todo if rnd.random() < audit]
+    json.dump({"book": name, "items": [item(r) for r in picks]},
+              open(os.path.join(qdir, f"{fid(name)}-audit.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
+    print(f"queue {name}: {len(todo)} to read in {len(batches)} batch(es) of up to {size}; audit {len(picks)}; "
+          f"already read: {len(done)} -> {qdir}")
+
+def report(work, book):
+    """What the readings changed for a book: each read link's tier by the score alone against its tier after reading,
+    and the audit (links read twice, blind) as the readers' agreement."""
+    name = NAMES.get(fid(book), book)
+    rows = read_signals(work); ts = score_rows(rows); done = reviewed()
+    move = collections.Counter(); n = 0
+    for r, t in zip(rows, ts):
+        rv = done.get((r["a"], r["b"]))
+        if not rv or name not in (REF.match(r["a"]).group(1), REF.match(r["b"]).group(1)): continue
+        after = 2 if rv["score"] >= 3 else 1 if rv["score"] >= 2 else 0
+        if after == 0 and FLOOR & set(r["kinds"]): after = 1
+        move[(t, after)] += 1; n += 1
+    label = ["left out", "Clear", "Strong"]
+    print(f"{name}: {n} links read")
+    for (a, b), c in sorted(move.items(), key=lambda x: (-x[0][0], -x[0][1])):
+        print(f"  {label[a]:>8} -> {label[b]:<8} {c:5d}" + ("" if a == b else "  (moved)"))
+    first = {}
+    for f in sorted(os.listdir(REVIEW)):
+        if f.startswith(fid(name) + "-audit"):
+            for it in json.load(open(os.path.join(REVIEW, f), encoding="utf-8-sig"))["items"]:
+                first[(it["a"], it["b"])] = it["score"]
+    pairs = [(done[k]["score"], v) for k, v in first.items() if k in done]
+    if pairs:
+        same = sum(x == y for x, y in pairs); near = sum(abs(x - y) <= 1 for x, y in pairs)
+        side = sum((x >= 2) == (y >= 2) for x, y in pairs)
+        print(f"  audit: {len(pairs)} read twice; same score {same / len(pairs):.0%}, within one {near / len(pairs):.0%}, "
+              f"same side of shown/left out {side / len(pairs):.0%}; weighted kappa {kappa([x for x, _ in pairs], [y for _, y in pairs]):.2f}")
+
 def tiers(work):
     import numpy as np
     m = json.load(open(os.path.join(EVAL, "model.json"), encoding="utf8"))
@@ -372,8 +452,11 @@ def tiers(work):
     p2, p3 = 1 / (1 + np.exp(-X @ b2)), 1 / (1 + np.exp(-X @ b3))
     per = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
     count = collections.Counter()
+    done = reviewed()
     for r, x2, x3 in zip(rows, p2, p3):
         t = 2 if x3 >= STRONG_AT else 1 if x2 >= GOOD_AT else 0
+        rv = done.get((r["a"], r["b"]))
+        if rv: t = 2 if rv["score"] >= 3 else 1 if rv["score"] >= 2 else 0; count["read"] += 1
         if t == 0 and FLOOR & set(r["kinds"]): t = 1
         count[t] += 1
         if not t: continue
@@ -390,15 +473,19 @@ def tiers(work):
         json.dump(out, open(p, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
         size += os.path.getsize(p)
     n = sum(count.values())
-    print(f"tiers: Strong {count[2]} ({count[2] / n:.0%}), Good {count[1]} ({count[1] / n:.0%}), the rest {count[0]}; "
+    read = count.pop("read", 0); n = sum(count.values())
+    print(f"tiers: Strong {count[2]} ({count[2] / n:.0%}), Good {count[1]} ({count[1] / n:.0%}), the rest {count[0]}; read {read}; "
           f"{len(per)} books, {size / 1e6:.1f} MB -> {os.path.relpath(OUT_TIERS, ROOT)}")
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["signals", "sample", "evaluate", "tiers"])
+    ap.add_argument("step", choices=["signals", "sample", "evaluate", "tiers", "queue", "report"])
+    ap.add_argument("book", nargs="?")
     ap.add_argument("--work", default=os.path.join(ROOT, "..", "kbs-xr-work"))
     a = ap.parse_args()
     if a.step == "signals": signals(os.path.abspath(a.work))
     if a.step == "sample": sample(os.path.abspath(a.work))
     if a.step == "evaluate": evaluate(os.path.abspath(a.work))
     if a.step == "tiers": tiers(os.path.abspath(a.work))
+    if a.step == "queue": queue(os.path.abspath(a.work), a.book)
+    if a.step == "report": report(os.path.abspath(a.work), a.book)
