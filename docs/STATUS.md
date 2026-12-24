@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Job 8–11 live (batch 201, 40 passages). N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Job 1–7 live (batch 200, 33 passages). N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Ezra 7–10 live (batch 199, 41 passages); Ezra complete. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Esther 1–10 and Ezra 1–4 live (batches 196 and 197, 85 passages); Esther complete. N - theology's changes are in.)

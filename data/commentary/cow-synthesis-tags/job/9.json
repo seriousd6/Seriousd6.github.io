@@ -1,80 +1,202 @@
 {
  "1": {
   "voices": [
-   "Gregory the Great",
    "John Gill",
-   "Matthew Henry",
    "Keil and Delitzsch",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Gregory the Great",
+   "Albert Barnes",
+   "Charles Ellicott"
   ],
   "range": "1-4",
   "pericope_label": "Then Job answered and said, I know it is so of a truth: but how should man be just with God? If he will contend with him, he cannot answer him one of a thousand. He is wise in heart, and mighty in strength: who hath hardened himself against him, and hath prospered?",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch fixes the assent to Bildad rather than to Eliphaz and reads it as irony, since what God does is always right because God does it; Ellicott takes man as the subject of the contending and offers two senses of one of a thousand."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes that Job ignores Bildad's harsh expressions and goes straight to the argument, gives both directions of the contending, and dwells on the infinite wisdom that sees every thought and action."
+    "summary": "Gill reads \"just\" as a legal term, a man pronounced righteous in a judicial way, not infused righteousness, and holds that no works of man can justify him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke concedes the maxims while holding all his righteousness nothing beside immaculate holiness, and turns the thousand offences toward justification by faith; Wesley states the concession without heat."
+    "summary": "Clarke owns the general truth but finds all his own righteousness nothing beside God's holiness, and sees the need of justification by faith; Wesley says no man is absolutely just if God is severe to mark what is amiss."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read an ironical confirmation of Bildad's maxim; Barnes calls it the most important question man has asked; Ellicott reads \"once in a thousand times\"."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry notices what Job lets pass, draws the rule that a truth is not to be resisted because an adversary urged it, and prefers a pious confession of sinfulness to the reading that makes the words a complaint of God's severity."
+    "summary": "Henry takes it as a pious confession of man's sinfulness, with a rule for disputing."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gregory the Great makes the reply a lesson in how to argue, the good condemning what is amiss while adopting whatever was rightly said, and figures it as a tiller pulling the thorn while sparing the ear."
+    "summary": "Gregory says a man set with God loses the righteousness he received."
    }
   ],
   "debates": [
    {
-    "question": "What is Job conceding when he says I know it is so?",
-    "positions": [
+    "question": "How does Job mean \"I know it is so of a truth\"?",
+    "sides": [
      {
-      "position": "A pious confession of man's sinfulness, his own included; the complaint reading is known and set aside",
-      "held_by": [
-       "Matthew Henry"
+      "position": "A sincere agreement that God is just, and a confession of man's sinfulness",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Barnes",
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "position": "Irony: what God does is always right, because God does it",
-      "held_by": [
+      "position": "An ironical confirmation of Bildad's maxim",
+      "holders": [
        "Keil and Delitzsch"
       ]
      },
      {
-      "position": "A flat personal acknowledgment that his own righteousness is nothing beside God's holiness",
-      "held_by": [
-       "Adam Clarke"
+      "position": "A complaint of God's strictness (a reading Henry reports and sets aside)",
+      "holders": [
+       "Henry"
       ]
      }
     ]
    },
    {
-    "question": "Who contends with whom?",
-    "positions": [
+    "question": "What does \"be just with God\" mean?",
+    "sides": [
      {
-      "position": "Either way: God with man, or man with God, a potsherd striving with its maker",
-      "held_by": [
-       "John Gill"
+      "position": "To be declared righteous in a judicial way, not made righteous by infusion",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "position": "Man with God, who cannot answer one question of a thousand",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "To be found sinless before a holy God's scrutiny",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "I know it is so of a truth",
+   "how should man be just with God",
+   "one of a thousand",
+   "wise in heart and mighty in strength"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Charles Ellicott"
+  ],
+  "range": "5-8",
+  "pericope_label": "Which removeth the mountains, and they know not: which overturneth them in his anger. Which shaketh the earth out of her place, and the pillars thereof tremble. Which commandeth the sun, and it riseth not; and sealeth up the stars. Which alone spreadeth out the heavens, and treadeth upon the waves of the sea.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill keeps several senses open for the removing of mountains, gives a landslip as evidence, rules out earthquakes for the shaking of the earth, and gives several readings of the sun that does not rise."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke takes the convulsions for earthquakes, suddenly and without warning, and the sealed stars for a letter closed; Wesley reads the mountains as sensing God's anger."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB, Barnes and Ellicott read the mountains unaware, the pillars of the earth, the eclipse and the sea of high waves; Keil and Delitzsch argue the spreading of the heavens is creation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives the ordinary and the extraordinary senses of the sun that does not rise."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads mountains and the sun and stars as the preachers of the Church."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Are the convulsions of verses 5-6 literal earthquakes?",
+    "sides": [
+     {
+      "position": "Yes: mountains, valleys and islands carried off in an instant with no warning",
+      "holders": [
+       "Clarke",
+       "Barnes",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Not ordinary earthquakes, which are partial; the shaking belongs to the last day or to the flood",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does \"spreadeth out the heavens\" mean creation or governing?",
+    "sides": [
+     {
+      "position": "The creation of the firmament, as in Isaiah 40:22 and Isaiah 44:24",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The bowing of the heavens in a storm, a mark of governing power",
+      "holders": [
+       "JFB",
+       "Wesley",
+       "Poole"
       ]
      }
     ]
@@ -83,22 +205,19 @@
   "outliers": [
    {
     "voice": "Gregory the Great",
-    "claim": "Reads the opening as a rule of controversy: men in the heat of opposition reject even the truth from an unwelcome speaker, while the good sit as the most even umpires of an opponent's meaning."
+    "note": "Reads mountains, sun and stars as the preachers whose loftiness of life and light the Lord withdraws or shows."
    }
   ],
   "themes": [
-   "Then Job answered and said,",
-   "I know it is so of a truth: but how should man be just with God?",
-   "If he will contend with him, he cannot answer him one of a thousand.",
-   "He is wise in heart, and mighty in strength: who hath hardened himself against him, and hath prospered?"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "removeth the mountains",
+   "shaketh the earth out of her place",
+   "commandeth the sun and it riseth not",
+   "alone spreadeth out the heavens"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -117,158 +236,92 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
-   }
-  }
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke"
-  ],
-  "range": "5-8",
-  "pericope_label": "Which removeth the mountains, and they know not: which overturneth them in his anger. Which shaketh the earth out of her place, and the pillars thereof tremble. Which commandeth the sun, and it riseth not; and sealeth up the stars. Which alone spreadeth out the heavens, and treadeth upon the waves of the sea.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Delitzsch renders the passage as walking upon the heights of the sea and reports that Ewald, Hirzel and others construe the verb for spreading in the opposite sense, of letting the heavens down."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill keeps several senses open for the removing of mountains, produces a modern village swallowed by a landslip as evidence, rules earthquakes out of the shaking of the earth, gives five explanations of the sun that does not rise, and makes the spreading of the heavens a continuing act rather than a past one."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke takes the removing of mountains for earthquakes and fastens on the suddenness, compresses the darkened sun into cloud or eclipse, and reads the sealing of the stars as a letter closed so that it cannot be read."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Are these convulsions literal earthquakes?",
-    "positions": [
-     {
-      "position": "Yes: mountains, valleys and whole islands carried off in an instant, with no warning",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Not ordinary earthquakes, which are partial; the shaking belongs to the last day or to the flood",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "claim": "Reads the spreading of the heavens as maintenance rather than creation: God continues to hold them spread so that they are not yet rolled up like a scroll, and does it alone, without angels or men."
-   }
-  ],
-  "themes": [
-   "Which removeth the mountains, and they know not: which overturneth them in his anger.",
-   "Which shaketh the earth out of her place, and the pillars thereof tremble.",
-   "Which commandeth the sun, and it riseth not; and sealeth up the stars.",
-   "Which alone spreadeth out the heavens, and treadeth upon the waves of the sea."
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.42
+    "expansion": 0.08
    }
   }
  },
  "9": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "range": "9-13",
   "pericope_label": "Which maketh Arcturus, Orion, and Pleiades, and the chambers of the south. Which doeth great things past finding out; yea, and wonders without number. Lo, he goeth by me, and I see him not: he passeth on also, but I perceive him not. Behold, he taketh away, who can hinder him? who will say unto him, What doest thou? If God will not withdraw his anger, the proud helpers do stoop under him.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch renders the four constellations and takes God's working among men to be as invisible and irresistible as his working in nature, answerable to no one; Ellicott twice catches Job borrowing Eliphaz's own words, and calls the passage a depiction of unapproachable majesty whose truth is universally granted and constantly contravened in practice, while admitting that Rahab cannot be identified."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies the first constellation against a rival rabbinic reading, sets out the degrees in which God is and is not seen, distinguishes what God never takes from his people from what he removes at pleasure, and separates the anger that does not last from the anger that never withdraws."
+    "summary": "Gill reads the three names as constellations, with the Pleiades the Seven Stars, and the chambers as the hidden southern stars; God never takes away his love or grace from his people."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke states the incomprehensibility in a line and the practical upshot in another, that it is of no use to contend with God; Wesley presses that Job repeats Eliphaz word for word in the original, deliberately, to show his agreement about the divine perfections."
+    "summary": "Clarke lists how the old versions render the names and doubts that constellations are meant; Wesley reads Arcturus, Orion and the Pleiades as constellations God governs."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch name the Bear, Orion and the Pleiades; Barnes names Ursa Major as a bier with mourners and Orion as a giant; JFB read the Arabic \"covereth up\"; Ellicott finds Job's astronomy and the Gospel prepared."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads constellations of greatest note, noted for storms, under which all stars are governed."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says Scripture uses the customary names of the stars without following the fables of the poets, as God speaks of repenting."
    }
   ],
   "debates": [
    {
-    "question": "Who are the helpers of Rahab?",
-    "positions": [
+    "question": "What are Arcturus, Orion and the Pleiades?",
+    "sides": [
      {
-      "position": "Impossible to say whether Rahab is Egypt or a name for the fallen archangel; on the first there is probably an allusion to Pharaoh's overthrow, but the evidence is lacking",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "The Great Bear (Arabic \"the bier\" with its mourners), Orion the giant bound in the sky, and the Pleiades the cluster of seven stars",
+      "holders": [
+       "Keil and Delitzsch",
+       "Barnes",
+       "Gill",
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "Rendered as stooping beneath him, with God not restraining his anger until it has done its work",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "Not clearly constellations: the Hebrew words may name conditions of heat and cold, so the old versions differ",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "God is said to \"cover up\" rather than make them, a governing power over the stars",
+      "holders": [
+       "JFB"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "claim": "Points out that Job here quotes his opponent Eliphaz in the very same words of the original, and that the repetition is deliberate, to show how far he agrees with him."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Which maketh Arcturus, Orion, and Pleiades, and the chambers of the south.",
-   "Which doeth great things past finding out; yea, and wonders without number.",
-   "Lo, he goeth by me, and I see him not: he passeth on also, but I perceive him not.",
-   "Behold, he taketh away, who can hinder him? who will say unto him, What doest thou?",
-   "If God will not withdraw his anger, the proud helpers do stoop under him."
+   "Arcturus, Orion, and Pleiades",
+   "the chambers of the south",
+   "he goeth by me, and I see him not",
+   "who can hinder him",
+   "the proud helpers stoop"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -287,16 +340,22 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.05
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "range": "14-17",
   "pericope_label": "How much less shall I answer him, and choose out my words to reason with him? Whom, though I were righteous, yet would I not answer, but I would make supplication to my judge. If I had called, and he had answered me; yet would I not believe that he had hearkened unto my voice. For he breaketh me with a tempest, and multiplieth my wounds without cause.",
@@ -304,72 +363,69 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill measures the disproportion in Job's own terms and hears proportion rather than despair, distinguishes the righteousness of Job's cause and of his Redeemer from the legal and civil righteousness actually in question, gives two renderings of the calling and answering, and reports a rendering of the tempest as the burning wind of the east."
+    "summary": "Gill reads God as invisible and sovereign, so that no point can be disputed with him; Job's own righteousness is his legal and civil one, never what he would bring before God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke holds that a man clear of every charge would still not dare stand before immaculate holiness, and takes Job's hesitation as evidence confuting the friends' slander that he was presumptuous; Wesley has Job unable to credit an answer while the tokens of displeasure remain."
+    "summary": "Clarke: not even a righteous man could stand before God's holiness; Wesley: no creature can resist or comprehend him."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, Keil and Delitzsch and Ellicott read the court-room language, the humble supplication and the tempest; Barnes offers a more literal rendering."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads Job as diffident because God's actions seemed to contradict his words; Henry reads the sense of the imperfection of his own righteousness and notes a hasty word."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry sets aside the explanation that the despair springs from hard thoughts of God and traces it instead to Job's sense of his own imperfect righteousness and his cloudy apprehensions of God."
+    "summary": "Gregory says all human righteousness is unrighteousness if strictly judged, and that the mind, struck by temptation, cannot discern itself."
    }
   ],
   "debates": [
    {
-    "question": "Where does Job's despair of gaining God's favour come from?",
-    "positions": [
+    "question": "Why does Job say he would not believe God had heard him?",
+    "sides": [
      {
-      "position": "Not from hard thoughts of God but from the sense of his own imperfect righteousness",
-      "held_by": [
-       "Matthew Henry"
+      "position": "God's majesty is so great and his present afflictions so heavy that an answer would seem a dream",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "From the disproportion itself: a feeble creature cannot enter the lists with the wise in heart and mighty in strength",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How should the verse about calling and answering be read?",
-    "positions": [
-     {
-      "position": "As a question, if I cry will he answer me, on Broughton's rendering; or as past tense, though I have called and he has answered",
-      "held_by": [
-       "John Gill"
+      "position": "The joy would be too great to credit, as with the apostles after the resurrection",
+      "holders": [
+       "Gill"
       ]
      },
      {
-      "position": "Even an answer would not persuade him while the tokens of displeasure remain; he would take it for a pleasant dream",
-      "held_by": [
-       "John Wesley"
+      "position": "No worth in his prayers could be the cause: any answer would be grace alone",
+      "holders": [
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Takes Job's doubt that God would notice so mean a being as sufficient refutation of the friends' charge that he was presumptuous and had no becoming notion of God's majesty."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "How much less shall I answer him, and choose out my words to reason with him?",
-   "Whom, though I were righteous, yet would I not answer, but I would make supplication to my judge.",
-   "If I had called, and he had answered me; yet would I not believe that he had hearkened unto my voice.",
-   "For he breaketh me with a tempest, and multiplieth my wounds without cause."
+   "how much less shall I answer him",
+   "though I were righteous, yet would I not answer",
+   "supplication to my judge",
+   "he breaketh me with a tempest"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -387,98 +443,89 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.21
+    "expansion": 0.07
    }
   }
  },
  "18": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Keil and Delitzsch"
   ],
   "range": "18-21",
   "pericope_label": "He will not suffer me to take my breath, but filleth me with bitterness. If I speak of strength, lo, he is strong: and if of judgment, who shall set me a time to plead? If I justify myself, mine own mouth shall condemn me: if I say, I am perfect, it shall also prove me perverse. Though I were perfect, yet would I not know my soul: I would despise my life.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads the breath as recovery after complete exhaustion, calls the passage the most uncompromising acknowledgment of man's inability to stand in judgment while granting that its expression is enigmatic, and states the paradox that saying I am perfect is the act that proves a man perverse; Delitzsch sets out and rejects the usual reading of the innocence claim in favour of Job not knowing his own soul."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports the medical reading of the breathlessness and prefers the hot wind, takes the phrase as measuring how thick the blows came, and notes that the perfection supposed is only supposed."
+    "summary": "Gill reads the burning winds of the East, no match for God by strength or right, and holds that to say one is righteous or free from sin is a lie that condemns."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke observes that almost every term from here on is forensic and re-renders one clause as asking who would be a witness for me, and holds that God must have a reason he does not choose to explain; Wesley reduces the clause to pleading one's own innocency against God."
+    "summary": "Clarke reads the courts of justice and a refusal to justify himself; Wesley: if he thought himself perfect he would not acknowledge it before the pure and piercing eyes of God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Barnes and Keil and Delitzsch read a trial scene, the claim of perfection that betrays ignorance of oneself, and a life that is a mystery to its owner."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads continual and violent afflictions, and the claim of righteousness condemned from his own mouth."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the just as chastened within and without, and says that good we know we do must be counted as nothing."
    }
   ],
   "debates": [
    {
-    "question": "What does not being suffered to take breath describe?",
-    "positions": [
+    "question": "What does Job mean by \"though I were perfect, yet would I not know my soul\"?",
+    "sides": [
      {
-      "position": "Job's disease, an asthma or quinsy; or, preferably, the hot winds that take a man's breath away",
-      "held_by": [
-       "John Gill"
+      "position": "He would not acknowledge or plead it before God, or any claim to perfection shows ignorance of oneself",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Barnes"
       ]
      },
      {
-      "position": "Simply that there is no respite, the body suffering continually and the mind harassed",
-      "held_by": [
-       "Adam Clarke"
+      "position": "He would not value his life, even if declared perfect",
+      "holders": [
+       "Poole",
+       "Gill"
       ]
      },
      {
-      "position": "The action of breathing again after complete exhaustion",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is the line an affirmation of innocence or a confession of self-ignorance?",
-    "positions": [
-     {
-      "position": "Usually taken as innocence flung out in scorn of his own life, which Delitzsch names four scholars for holding",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Rather that he does not know his own soul: the contradiction has made him a stranger to himself",
-      "held_by": [
+      "position": "His self-consciousness is deceptive against the contradiction of his lot, so that he is a mystery to himself",
+      "holders": [
        "Keil and Delitzsch"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Observes that almost all the terms of this part of the speech are forensic, taken from legal process and pleadings in the gate, and re-renders the clause about setting a time as asking who would be a witness for him."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "He will not suffer me to take my breath, but filleth me with bitterness.",
-   "If I speak of strength, lo, he is strong: and if of judgment, who shall set me a time to plead?",
-   "If I justify myself, mine own mouth shall condemn me: if I say, I am perfect, it shall also prove me perverse.",
-   "Though I were perfect, yet would I not know my soul: I would despise my life."
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "he will not suffer me to take my breath",
+   "who shall set me a time to plead",
+   "if I justify myself",
+   "though I were perfect, yet would I not know my soul"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -497,87 +544,92 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.51
+    "expansion": 0.1
    }
   }
  },
  "22": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
+   "Matthew Henry",
+   "Gregory the Great",
    "Charles Ellicott"
   ],
   "range": "22-24",
   "pericope_label": "This is one thing, therefore I said it, He destroyeth the perfect and the wicked. If the scourge slay suddenly, he will laugh at the trial of the innocent. The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch renders the opening as a conclusion Job maintains rather than an observation, and takes the one thing to be that it is all one whether a man is innocent or not; Ellicott states without softening that God is pictured as laughing at the calamity of the innocent, and then places the argument as that of a man deliberately shutting faith out in order to confront his friends with the logic of facts."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill collects four renderings of the opening words, rules Satan out of the scourge, and refuses any inference from prosperity, since love and hatred are not to be known by these things."
+    "summary": "Gill says the one event for righteous and wicked is amazing but that Job agreed with his friends on God's justice."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read afflictions as sent without distinction, with Wesley adding that the scourge is the trial of the innocent."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes and Ellicott read the verse as Job's main contention against his friends and God's seeming indifference."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the trial of faith as the reason for God's pleasure and note Job's heat."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Clarke states as plain experience that the worst men hold most of this world's goods, and offers two ways of relieving the hard clause, the idiom by which God is said to do what he permits, and Good's rendering which makes Injustice the agent."
+    "summary": "Gregory reads the verses by their inner sense, the earth as the flesh and the wicked as the devil."
    }
   ],
   "debates": [
    {
-    "question": "Who covers the faces of the judges?",
-    "positions": [
+    "question": "What does Job mean that God laughs at the trial of the innocent?",
+    "sides": [
      {
-      "position": "God, but by permission rather than action, so that he permits the eyes of judgment to be blinded",
-      "held_by": [
-       "Adam Clarke"
+      "position": "God disregards the pining of the innocent, whom he seems not to rescue",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Barnes",
+       "Ellicott"
       ]
      },
      {
-      "position": "Not God at all: on Good's rendering the earth is given over to Injustice, and she hoodwinks the judges",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How is the picture of God laughing at the innocent to be taken?",
-    "positions": [
-     {
-      "position": "As Job's deliberate pessimism, the argument of a man shutting out faith to confront his friends with facts they cannot explain",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "God is pleased because the trial proves their faith to praise and honour",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Henry"
       ]
      },
      {
-      "position": "As the one thing Job maintains, that innocence makes no difference to the outcome",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "The words sound proud outside but must be sifted for their inner sense",
+      "holders": [
+       "Gregory the Great"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "claim": "Draws the conclusion the book will need later: since the wicked hold the earth by God's own ordinance, the giving of worldly goods is no proof of goodness and their removal no evidence of wickedness."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "This is one thing, therefore I said it, He destroyeth the perfect and the wicked.",
-   "If the scourge slay suddenly, he will laugh at the trial of the innocent.",
-   "The earth is given into the hand of the wicked: he covereth the faces of the judges thereof; if not, where, and who is he?"
+   "this is one thing",
+   "he destroyeth the perfect and the wicked",
+   "if the scourge slay suddenly",
+   "the earth is given into the hand of the wicked",
+   "if not, where, and who is he"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -596,97 +648,111 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.09
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
-   "John Wesley"
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Gregory the Great"
   ],
   "range": "25-28",
   "pericope_label": "Now my days are swifter than a post: they flee away, they see no good. They are passed away as the swift ships: as the eagle that hasteth to the prey. If I say, I will forget my complaint, I will leave off my heaviness, and comfort myself: I am afraid of all my sorrows, I know that thou wilt not hold me innocent.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Delitzsch supplies a fourth rendering of the swift vessels, ships of reeds, and renders the resolution as giving up dark looks for a cheerful face."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the first comparison as a courier chosen for speed and, following Broughton, limits the days to the prosperous ones; he gives three renderings of the ships and lists what would have to be forgotten."
+    "summary": "Gill reads the days as swifter than a runner and says Job never despaired of his salvation but thought God would not clear him from his afflictions."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports the Latin version that turns leaving off heaviness into changing the countenance, and parts from Coverdale and the Latin on the last clause, which means not that God does not favour an evildoer but that he will not acquit Job so as to remove his afflictions; Wesley finds the endeavour vain because fear outlasts suspended grief, and calls the closing words despair and impatience."
+    "summary": "Wesley and Clarke read the swiftness of time and the irrecoverable flight of the days; Clarke offers the pirates' ships."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, JFB, Barnes and Ellicott read the couriers and reed skiffs and the strophe as Job's own lot; Ellicott reads the confession of innocence as anticipating the Gospel."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the days of life, and Henry calls the complaint of God language of corruption."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry marks the change of temperature, distinguishes complaining to God from complaining of God, and exempts the lament over lost prosperity as proper enough."
+    "summary": "Gregory reads the post and the ships as the ancient Fathers who foretold the Redeemer, and the fear for works as fear of sloth and deceit."
    }
   ],
   "debates": [
    {
-    "question": "What are the swift vessels Job compares his days to?",
-    "positions": [
+    "question": "Which days are swifter than a post?",
+    "sides": [
      {
-      "position": "The lightest-built ships, or oared vessels that go where one pleases, or pirate craft fast because unladen",
-      "held_by": [
-       "John Gill"
+      "position": "His prosperous days, which no sooner came than they were gone",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "Ships of reeds",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "The days of his life, since it would be absurd to say that prosperous days saw no good",
+      "holders": [
+       "Poole",
+       "Wesley"
       ]
      }
     ]
    },
    {
-    "question": "Is the complaint in this passage legitimate?",
-    "positions": [
+    "question": "What are the swift ships?",
+    "sides": [
      {
-      "position": "The lament over lost prosperity is proper; what follows is complaining of God, which is not",
-      "held_by": [
-       "Matthew Henry"
+      "position": "Light reed or papyrus skiffs of the Nile",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Barnes",
+       "Ellicott"
       ]
      },
      {
-      "position": "The closing words proceed from despair and impatience",
-      "held_by": [
-       "John Wesley"
+      "position": "Ships of desire, or fruit-laden ships hurrying to port",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Pirate ships, on the reading &ldquo;ships of enemies&rdquo;",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Refuses the Latin and Coverdale reading of the last clause, which makes it a statement that God does not favour an evildoer, insisting the original means only that God will not acquit Job by taking his afflictions away."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Now my days are swifter than a post: they flee away, they see no good.",
-   "They are passed away as the swift ships: as the eagle that hasteth to the prey.",
-   "If I say, I will forget my complaint, I will leave off my heaviness, and comfort myself:",
-   "I am afraid of all my sorrows, I know that thou wilt not hold me innocent."
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "my days are swifter than a post",
+   "swift ships and the eagle",
+   "I will forget my complaint",
+   "I am afraid of all my sorrows",
+   "thou wilt not hold me innocent"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -705,69 +771,86 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.06
    }
   }
  },
  "29": {
   "voices": [
    "John Gill",
+   "Adam Clarke",
+   "John Wesley",
    "Keil and Delitzsch",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "range": "29-31",
   "pericope_label": "If I be wicked, why then labour I in vain? If I wash myself with snow water, and make my hands never so clean; Yet shalt thou plunge me in the ditch, and mine own clothes shall abhor me.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Delitzsch renders the washing with a second cleanser beside the snow water and follows the plunging into the pit with the clothes abhorring the man who wears them."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill gives two senses of the vain labour, notes that prayer is fitly called labour as a wrestling with God, explains snow water as an ancient wash that whitens the skin, denies that ablutions or moral duties or repentance can cleanse a man before God, and leaves the ditch open between the ditch of sin and the ditch of afflictions."
+    "summary": "Gill reads the vain labour as prayer, or as a plea of innocence before one who counts him wicked, and the washings as no human cleansing before a holy God."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read Job as if the sinner his friends suppose, and the washing as the clearing of himself before men."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, JFB and Barnes read the verse as guilt in relation to God and a submission to power, not conviction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the washing as declaring or proving innocence and note a good construction of the plunging."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Clarke applies the vain labour to the resolution just abandoned, that it would be useless to counterfeit joy and leave off complaining."
+    "summary": "Gregory reads snow water as the tears of humility and says even prayer needs the Judge's pity."
    }
   ],
   "debates": [
    {
-    "question": "What is the ditch Job would be plunged into?",
-    "positions": [
+    "question": "What does Job mean by being wicked and labouring in vain?",
+    "sides": [
      {
-      "position": "Either the ditch of sin, in which he must appear exceedingly impure beside God's holiness, or the ditch of afflictions, present or still to come",
-      "held_by": [
-       "John Gill"
+      "position": "Were he the hypocrite his friends say, prayer to God would be lost labour",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley"
       ]
      },
      {
-      "position": "A pit, followed by the man's own clothes abhorring him",
-      "held_by": [
-       "Keil and Delitzsch"
+      "position": "He is counted guilty by God, and contending with so mighty a God is useless",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Barnes",
+       "Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "claim": "Denies that anything a man can do makes him clean before God - not the ceremonial washings that may have been in use in Job's time, which purify only the flesh, nor moral duties, nor even repentance."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "If I be wicked, why then labour I in vain?",
-   "If I wash myself with snow water, and make my hands never so clean;",
-   "Yet shalt thou plunge me in the ditch, and mine own clothes shall abhor me."
+   "if I be wicked, why then labour I in vain",
+   "snow water",
+   "thou plunge me in the ditch",
+   "mine own clothes shall abhor me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -786,75 +869,116 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.35
+    "expansion": 0.11
    }
   }
  },
  "32": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "range": "32-35",
   "pericope_label": "For he is not a man, as I am, that I should answer him, and we should come together in judgment. Neither is there any daysman betwixt us, that might lay his hand upon us both. Let him take his rod away from me, and let not his fear terrify me: Then would I speak, and not fear him; but it is not so with me.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Delitzsch's rendering keeps the gesture the English loses, an arbitrator who should lay his hand upon them both, and leaves the closing line where the chapter leaves it."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains the human members ascribed to God as spoken after the manner of men, quotes the observation that an umpire must be wiser and mightier than both parties, insists the rod to be removed is the rod of affliction and not the sceptre of government, and allows a devotional sense of the last verse before preferring the plainer one."
+    "summary": "Gill says no creature wiser and mightier than God can umpire, and that a believer speaks boldly through Christ the Mediator."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the English word daysman through the law to arbitration by consent, allows that the rod may be the sceptre and the scene a judgment seat too appalling to speak before, and preserves the Masoretic note on the enlarged letter; Wesley states the disparity in half a line."
+    "summary": "Wesley and Clarke read Christ as the Daysman Job did not yet know, and Clarke cites the Septuagint and 1 Timothy 2:5."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes, K&D and Ellicott read the word as umpire or arbiter, and read the rod as power and the last clause as conscience."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the rod and fear as God's majesty and wrath and Christ as the Daysman for us."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the rod as the Law removed at the Incarnation, so that fear gives way to love."
    }
   ],
   "debates": [
    {
-    "question": "Is the rod Job asks to have removed the rod of affliction or the sceptre of rule?",
-    "positions": [
+    "question": "Is the daysman Christ the Mediator?",
+    "sides": [
      {
-      "position": "The rod of affliction; Job had no wish to be freed from God's government",
-      "held_by": [
-       "John Gill"
+      "position": "Job's word means an umpire or arbiter, not a mediator",
+      "holders": [
+       "Barnes",
+       "Poole",
+       "Gill"
       ]
      },
      {
-      "position": "Possibly the sceptre: God seated in majesty on the judgment seat, a sight that makes prayer impossible",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Christ is the Daysman, whom Job did not yet know or whom the gospel makes clear",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Christians know a Mediator on a level with both, though not as umpire",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Job mean by &ldquo;it is not so with me&rdquo;?",
+    "sides": [
+     {
+      "position": "I am not free from his terror and cannot plead",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "I am not so, in my conscience, as you suppose",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Preserves the Masoretic note that the word for his rod is written with an oversized letter standing for nine, marking the nine calamities Job asked God to remove."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "For he is not a man, as I am, that I should answer him, and we should come together in judgment.",
-   "Neither is there any daysman betwixt us, that might lay his hand upon us both.",
-   "Let him take his rod away from me, and let not his fear terrify me:",
-   "Then would I speak, and not fear him; but it is not so with me."
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "he is not a man, as I am",
+   "neither is there any daysman betwixt us",
+   "let him take his rod away from me",
+   "then would I speak, and not fear him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -872,7 +996,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.08
    }
   }
  }

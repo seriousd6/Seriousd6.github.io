@@ -1,109 +1,74 @@
 {
  "1": {
-  "range": "1-2",
-  "pericope_label": "My soul is weary of my life: I will say unto God, do not condemn me; show me wherefore thou contendest with me",
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "1-2",
+  "pericope_label": "My soul is weary of my life: I will say unto God, do not condemn me; show me wherefore thou contendest with me",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill measures how strange the weariness is, since no temporal blessing is more desirable than life, and rules out the usual causes of it; on the petition he denies that eternal condemnation was ever the fear, since there is none for those in Christ, and would render the words do not account me wicked, that is, do not treat me so by keeping the afflicting hand upon me."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry traces the speech to a man daunted by God’s majesty who cannot plead his cause and so eases himself by venting resentment, draws the line between violent hands and violent words, hears grace put in a word when the complaint is left upon the complainer, and reads the prayer as asking to lie under the cross and not the curse, adding the rule that when God afflicts he contends and when he contends there is always a cause."
+    "summary": "Gill says Christ's sufferings secure believers from the condemnation of law and justice, so that afflictions are fatherly chastisement and not condemnation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke draws from the word for soul a proof that Job was no materialist but credited the immortality of the soul, and supplies the alternatives Job does not consider, that God afflicts only for past sin, or to try his followers, or to show his grace in delivering them; Wesley reduces the opening to a question put to himself, concedes that God might deal so in rigorous justice, and asks that integrity be shown by removing the stroke."
+    "summary": "Clarke reads Job as believing in the soul's immortality and asks to be shown the sin; Wesley reads a plea to be pronounced not wicked."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, JFB, Barnes and Ellicott read the freeing of his complaint and a plea not to be treated as guilty without reasons."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott reports a reading that gives free vent to the complaint and calls the petition a model of prayer joining the publican’s plea to a plea for light; Delitzsch finds the motive in self-consciousness, a man who has renounced all claim on a life he is weary of and will at least let his complaints run their course, praying that the Author of his sufferings not let him die the death of the wicked."
+    "summary": "Poole and Henry read the prayer as a plea not to be condemned and to learn the cause, with Henry noting weak grace."
    }
   ],
   "debates": [
    {
-    "question": "Why was he weary of his life?",
+    "question": "What does Job mean by &ldquo;I will leave my complaint upon myself&rdquo;?",
     "sides": [
      {
-      "position": "not from guilt pressing him as with Cain and Judas, nor from indwelling sin, nor from grief at the sins of others, but from the state of the body itself",
+      "position": "I will give free vent to my complaint",
       "holders": [
-       "John Gill"
+       "Jamieson, Fausset and Brown",
+       "Barnes",
+       "Ellicott"
       ]
      },
      {
-      "position": "because, daunted by God’s majesty, he could not plead his cause, and so went against the dictates of nature through weakness of grace",
+      "position": "I will bear the blame and not charge God foolishly",
       "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "the question is what the word for soul proves, namely that he meant the immortal mind and not animal life",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does do not condemn me ask for?",
-    "sides": [
-     {
-      "position": "not escape from eternal condemnation, impossible for those in Christ, but that God not account him wicked by keeping the afflicting hand upon him",
-      "holders": [
-       "John Gill",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "that he be spared the sting of the affliction, lying under the cross and not the curse",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "that he not be made to die the death of the wicked against the testimony of his own conscience",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "it is a model of prayer for everyone, joining the publican’s plea to the plea for light",
-      "holders": [
-       "Charles Ellicott"
+       "Poole",
+       "Clarke",
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Gill alone refuses to read the hands and the pronouns of this passage as the Son and the Spirit, calling it too great a strain on the words.",
-   "Henry alone presses the duty of self-restraint in complaint, that wisdom and grace are given us to keep the mouth as with a bridle."
-  ],
+  "outliers": [],
   "themes": [
-   "a life its owner has fallen out with",
-   "complaint kept short of accusation",
-   "the curse feared more than the cross",
-   "a reason asked for, not a reprieve"
+   "my soul is weary of my life",
+   "I will leave my complaint upon myself",
+   "do not condemn me",
+   "show me wherefore thou contendest with me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -122,95 +87,86 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.11
    }
   }
  },
  "3": {
-  "range": "3-7",
-  "pericope_label": "Is it good unto thee that thou shouldest oppress? Hast thou eyes of flesh, that thou enquirest after mine iniquity?",
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
+  "range": "3-7",
+  "pericope_label": "Is it good unto thee that thou shouldest oppress? Hast thou eyes of flesh, that thou enquirest after mine iniquity?",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill answers the first question from God’s own conduct, since he disapproves oppression in others and promises to help the oppressed and so will never practise it, grants that the hand presses hard without injustice, says plainly that these verses take too much freedom with the Almighty, catalogues what fleshly eyes cannot do against what God’s eyes reach, and limits the final protest to a denial of hypocrisy rather than of sin."
+    "summary": "Gill reads the eyes and days of God against the changing providences Job charges, and says Job was not the hypocrite his friends took him for."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the first question outward, since distressing the children of men can gratify nobody and seems to confirm the verdict of the wicked that religion brings no benefit, finds the argument about days in the Hebrew’s two different words for man, and asks whether it befits infinite dignity to concern itself with a despicable mortal’s transgressions; Wesley keeps both sides, far from thinking God wronged him yet unable to reconcile the providences with the justice, and explains why eternity needs no scrutiny where a short life must hurry its inquiries."
+    "summary": "Clarke and Wesley read the questions as a plea, with Wesley saying Job is at a loss to reconcile God's providences with his justice."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, JFB, Barnes and Ellicott read the three questions as Job's search for an explanation worthy of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the questions as asking whether God would act as men do, and Henry calls Job's manner peevish."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott sharpens the last claim from a character to a verdict, that he shall not be found guilty, and distinguishes it from the appeal of Peter."
+    "summary": "Gregory reads &ldquo;the poor man&rdquo; as one who presents poverty, not innocence, to the Judge."
    }
   ],
   "debates": [
    {
-    "question": "Do the questions about eyes and days deny the likeness or only distinguish it?",
+    "question": "What does &ldquo;none can deliver out of thine hand&rdquo; mean?",
     "sides": [
      {
-      "position": "they distinguish: fleshly eyes are bounded by distance, place, darkness and surface, while God’s reach everywhere and into the heart",
+      "position": "God needs no prison to keep him from escape or rescue, so he should relent",
       "holders": [
-       "John Gill",
-       "John Wesley"
+       "Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "the Hebrew uses one word for wretched mortal man and another for the strong man, so neither man at his lowest nor at his best can be set beside God",
+      "position": "If God will not deliver him, none else can, so he must submit to God's will",
       "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does thou knowest that I am not wicked claim?",
-    "sides": [
-     {
-      "position": "not sinlessness, already confessed, but that he is not the hypocrite his friends suppose, one over whom sin has dominion",
-      "holders": [
-       "John Gill",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "not a character but a verdict, that he shall not be found guilty",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "that God is sifting him as though to find sin, and treating him as a transgressor when none can be found",
-      "holders": [
-       "Adam Clarke"
+       "Poole",
+       "Wesley",
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Gill alone rebukes the speaker he is expounding, saying the expostulations of these verses take too much freedom with the Almighty.",
-   "Clarke alone observes that the complaint about God troubling himself with a despicable mortal is a word spoken in the heart of most sinners."
-  ],
+  "outliers": [],
   "themes": [
-   "oppression weighed against God’s own law",
-   "eyes that cannot be deceived",
-   "a trial prolonged by one who needs no evidence",
-   "innocence claimed only of hypocrisy"
+   "is it good unto thee that thou shouldest oppress",
+   "hast thou eyes of flesh",
+   "are thy days as the days of man",
+   "thou knowest that I am not wicked"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -228,108 +184,95 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.11
    }
   }
  },
  "8": {
-  "range": "8-13",
-  "pericope_label": "Thine hands have made me and fashioned me: thou hast granted me life and favour, and these things hast thou hid in thine heart",
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Henry"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "8-13",
+  "pericope_label": "Thine hands have made me and fashioned me: thou hast granted me life and favour, and these things hast thou hid in thine heart",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill says the passage exists to move compassion, since not the man nor his parents but God only made him, so that the hands which formed him are the hands none can deliver out of; he declines to read those hands of the Son and the Spirit, as some do, calling it too great a strain on the words."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry follows the formation step by step, the body cast as a potter casts clay so that we are earthen vessels neither to be proud of nor to be dishonoured, skin and flesh for clothing and bones and sinews for defensive armour, then counts life and favour as two gifts and has God keep the lamp supplied with fresh oil, and turns the remembering into an argument usable both as an inducement to duty and as a plea for mercy."
+    "summary": "Gill reads the formation as God's own work, not the parents', and the hidden things as God's eternal purpose to afflict Job."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke insists against learned men who confine the image to nutrition that generation is the true notion, leaving his Latin authorities untranslated, and makes continued visitation the reason any man’s life is preserved; Wesley calls the description modest and accurate, man congealed by degrees from a liquid and as it were milky substance, itemises what came with the life, and puts the question the passage builds towards, whether one who has been a monument of mercy is to be made a spectacle of vengeance."
+    "summary": "Clarke and Wesley read the formation as proof of wisdom and the life and favour as God's continuing providence."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, JFB, Barnes and Ellicott read the formation of the embryo and the secret counsel of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the plea that God not destroy his own work and the hidden things as former mercies or present afflictions."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott needs four words for the embryo and one sentence for the last verse, where he hears the sense of goodness embittered because God had these trials in reserve while he was showering good."
+    "summary": "Gregory reads the formation against Manichaeus and the visitation as chastisement that delivers from woe."
    }
   ],
   "debates": [
    {
-    "question": "What is poured me out as milk?",
+    "question": "What are the things hid in God's heart?",
     "sides": [
      {
-      "position": "generation, not nutrition: the chyle reading fails because that process properly begins only after birth",
+      "position": "His purpose of the present afflictions",
       "holders": [
-       "Adam Clarke"
+       "Gill",
+       "Barnes",
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "an allusion to the embryo",
+      "position": "His former mercies, which he remembers exactly",
       "holders": [
-       "Charles Ellicott"
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "position": "man made from a small liquid and as it were milky substance, congealed by degrees into the frame of the body",
+      "position": "Both his favours and his frowns, however they seem",
       "holders": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What was hidden in God’s heart?",
-    "sides": [
-     {
-      "position": "the trials held in reserve while the kindness was being shown, which embitters the sense of the goodness",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "gracious purposes not yet made known, the visitations and mercy being proof enough of kindness",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "both the former favours and the present frowns, which are of one will and therefore consistent however they seem",
-      "holders": [
-       "John Wesley",
-       "Matthew Henry"
+       "Wesley",
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Clarke alone presses the Hebrew of the next clause, which says not destroy but swallow up, and observes that men ordinarily prize the works they have spent most pains on.",
-   "Henry alone turns the plea into a double use, the same fact serving as an inducement to duty when pressed on ourselves and as an argument for mercy when pressed on God."
-  ],
+  "outliers": [],
   "themes": [
-   "a maker argued with from his own workmanship",
-   "the embryo as evidence",
-   "life counted a favour before its comforts",
-   "a purpose kept hidden on purpose"
+   "thine hands have made me",
+   "as the clay",
+   "poured me out as milk",
+   "skin and flesh, bones and sinews",
+   "life and favour",
+   "these things hast thou hid in thine heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -348,121 +291,111 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.05
    }
   }
  },
  "14": {
-  "range": "14-17",
-  "pericope_label": "If I sin, then thou markest me: thou huntest me as a fierce lion and renewest thy witnesses against me",
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Henry"
   ],
+  "range": "14-17",
+  "pericope_label": "If I sin, then thou markest me: thou huntest me as a fierce lion and renewest thy witnesses against me",
   "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry is willing to call this justice bordering on severity, with conscience as God’s deputy charging each twitch of pain to a particular fault, yet insists we must acknowledge the contrary, that God does not deal with us in extremity; he takes the woe of the wicked as a warning with double force for those long under the means of grace, and finds the bitterness of the hunt in the indignation felt inside the affliction, which turns the sores of the body into wounds in the spirit."
-   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the marking as surveillance, every sin inquired into and laid up for another day, reports a rendering by Gussetius that turns the clause into a sacrifice offered for sin and still unregarded, puts the woe of the wicked in both worlds, and hears the affliction lifting itself in waves, noting a reading that makes the clause a wish for it to reach its height at once."
+    "summary": "Gill says a good man gets peace not from his own righteousness but from the righteousness of Christ, and reads the witnesses as afflictions."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke answers the second branch doctrinally, since a righteous man is only in the state his duty requires and can claim nothing from his Maker’s justice as favour, turns the lion round so that the friends are the hunters, and agrees that the whole speech is forensic; Wesley flattens the distinction as the verse does, wicked meaning the hypocrite his friends take him for and righteous an upright man, and identifies the witnesses as the judgments themselves."
+    "summary": "Clarke and Wesley read Job as one who cannot hope for favour by his own duty and whose miseries show God's wrath."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Barnes and Ellicott read Job's perplexity, the forensic figure and the host-after-host rendering."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the severity Job complains of as impatience and the afflictions as witnesses of God's displeasure."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott recasts the passage as a conditional in which neither guilt nor righteousness would let him lift up his head, calls the verse about increase very obscure and offers three possible subjects for it, and takes the renewed witnesses as forensic rather than physical, relays of accusers coming host after host."
+    "summary": "Gregory reads the remembered sin, the lioness in the pit and the renewed witnesses of the elect."
    }
   ],
   "debates": [
    {
-    "question": "What are the witnesses renewed against him?",
+    "question": "What does &ldquo;for it increaseth&rdquo; mean?",
     "sides": [
      {
-      "position": "relays of accusers, host after host, the ministers of a divine anger: the figure is forensic, not physical",
+      "position": "The affliction increases",
       "holders": [
-       "Charles Ellicott"
+       "Gill",
+       "Barnes",
+       "Clarke"
       ]
      },
      {
-      "position": "the sores on his person, which his friends regarded as proofs of guilt",
+      "position": "If Job lifts up his head, God hunts him as a lion",
       "holders": [
-       "reported by Charles Ellicott"
-      ]
-     },
-     {
-      "position": "the judgments themselves, evidence at once of his sins and of God’s wrath",
-      "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "fresh witnesses brought in continual succession, the terms of the speech being forensic throughout",
-      "holders": [
-       "Adam Clarke"
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "Who is the lion, and who is hunted?",
+    "question": "What are God's witnesses against Job?",
     "sides": [
      {
-      "position": "God hunts the man, as a fierce lion runs down its prey, and shows himself marvellous upon him",
+      "position": "His afflictions, repeated and renewed",
       "holders": [
-       "Matthew Henry"
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Henry"
       ]
      },
      {
-      "position": "the friends attack him as hunters attack the king of beasts in the forest",
+      "position": "Afflictions and the reproaches of his friends",
       "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is the subject of for it increaseth?",
-    "sides": [
-     {
-      "position": "the affliction, which lifts itself up in waves that threaten to overwhelm, though some read the clause as a wish that it would reach its height at once",
-      "holders": [
-       "John Gill"
+       "Jamieson, Fausset and Brown",
+       "Barnes"
       ]
      },
      {
-      "position": "the verse is very obscure: the subject may be the affliction, or the head of the previous verse, or a question whether it is glorious to hunt a man and then hide the motive",
+      "position": "The lives of the elect, which confront our wickedness",
       "holders": [
-       "Charles Ellicott"
+       "Gregory the Great"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Clarke alone reports a rendering in which God springs on the sufferer like a rousing beast of prey.",
-   "Gill alone passes on Gussetius’s rendering, by which the clause becomes a sacrifice offered for sin that was still not regarded."
-  ],
+  "outliers": [],
   "themes": [
-   "a fault charged to every twitch of pain",
-   "both verdicts losing",
-   "relays of witnesses",
-   "affliction that rises when the tide should ebb"
+   "if I sin, then thou markest me",
+   "if I be wicked, woe unto me",
+   "thou huntest me as a fierce lion",
+   "thou renewest thy witnesses against me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -481,86 +414,90 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.05
    }
   }
  },
  "18": {
-  "range": "18-22",
-  "pericope_label": "Wherefore then hast thou brought me forth out of the womb? A land of darkness, as darkness itself",
   "voices": [
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
+  "range": "18-22",
+  "pericope_label": "Wherefore then hast thou brought me forth out of the womb? A land of darkness, as darkness itself",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill ascribes the bringing forth to God as David does, notes that this is the complaint the friends had blamed and that their arguments carried no force, distinguishes what an untimely birth would and would not have been, and is at pains to deny that the going whence there is no return denies the resurrection, since the man understood that doctrine and asserts it elsewhere."
+    "summary": "Gill reads the land of darkness as the grave, not the state of the damned, and says Job did not deny the resurrection."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke asks why being was given to one foreseen to suffer so, reads the crowd of dislocated terms as admirably expressive of a subject nobody can describe, glosses the shadow of death as a place where death rules and casts his shade and the absence of order as the levelling of rich and poor and king and beggar, gathers Sophocles and the Latin version and Coverdale for light that is as darkness, and breaks into an apostrophe on eternity; Wesley presses the shortness of the life as the plea for ease."
+    "summary": "Clarke and Wesley read the plea for a little ease and ask how little we know of separate spirits."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "K&D, Barnes, JFB and Ellicott read the wish for death and the three words for darkness; Barnes reads the place as Hades, the abode of departed spirits."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the plea of few days and Henry reads the grave as a place of no order and no light."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott marks the return to the strain of the original curse, notes a third-person reading of the request to be let alone, and judges the whole reply to move on the very verge of blasphemy, redeemed only by a pervading reverence and a deep undertone of faith."
+    "summary": "Gregory reads the land of darkness as hell and the shortness of life as a reminder of the end."
    }
   ],
   "debates": [
    {
-    "question": "Does I shall not return deny the resurrection?",
+    "question": "What is the land of darkness and the shadow of death?",
     "sides": [
      {
-      "position": "no: only return to this world is denied, to a house, a family, a set of friends; the doctrine is understood and asserted elsewhere",
+      "position": "The grave, a long home from which none returns until the resurrection",
       "holders": [
-       "John Gill"
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "position": "he shall not return from the dust to have a dwelling among men again",
+      "position": "The region beyond the grave, the abode of departed spirits, the Hades of the ancients",
       "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is the land of darkness?",
-    "sides": [
-     {
-      "position": "a land of obscurity like darkness, where death rules and casts his shade and there are no distinctions of inhabitants, measured by no attribute of time",
-      "holders": [
-       "Adam Clarke"
+       "Barnes",
+       "Clarke"
       ]
      },
      {
-      "position": "darkness itself and not merely like it, thick as the darkness of Egypt that could be felt",
+      "position": "Hell, the caverns of Tartarus where the damned are kept",
       "holders": [
-       "John Gill"
+       "Gregory the Great"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Ellicott alone passes a verdict on the speech as a whole, that it moves on the verge of blasphemy and is saved from it by reverence, the man wrestling like Jacob in the dark without giving up his faith.",
-   "Clarke alone leaves the commentary altogether for an apostrophe on eternity, which has no bounds, no substance and no past or present or future, and which he says he cannot know until he dies."
-  ],
+  "outliers": [],
   "themes": [
-   "a wish repeated after being rebuked",
-   "a hand’s breadth of days",
-   "a country with no arrangements",
-   "light that is as darkness"
+   "wherefore hast thou brought me forth out of the womb",
+   "are not my days few",
+   "before I go whence I shall not return",
+   "a land of darkness, without any order"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -579,7 +516,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.05
    }
   }
  }
