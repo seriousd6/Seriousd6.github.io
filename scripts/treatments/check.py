@@ -109,6 +109,17 @@ def check_text(name, data):
             problems.append(f'{name}: {where}: leaked wording "{m.group(0)}"')
         for m in PEOPLE.finditer(text):
             warnings.append(f'{name}: {where}: "{text[max(0, m.start() - 40):m.end() + 40].strip()}": a whole people? name the persons or group')
+        # Sentences about the voices as a group, "hard" verses and manuscript remarks (N - theology, 2026-12-24):
+        # go straight to the named readings; never call a verse hard; one approved manuscript sentence only.
+        plain = re.sub(r'\u201c[^\u201d]*\u201d', ' ', text)
+        for pat, why in ((FRAMING, 'a sentence about the voices as a group: go straight to the named readings'),
+                         (HARD, 'a verse called hard or difficult: cut the remark'),
+                         (MSS, 'a manuscript remark: only the approved sentence may stand')):
+            for m in pat.finditer(plain if pat is not MSS else plain.replace(MS_OK, ' ')):
+                warnings.append(f'{name}: {where}: "{plain[max(0, m.start() - 40):m.end() + 40].strip()}": {why}')
+        m = DOUBLED.search(t)
+        if m:
+            warnings.append(f'{name}: {where}: "{m.group(1)[:60]}": the same quotation printed twice')
         for sent in re.split(r'(?<=[.;!?])\s+', t):
             if '<strong>' in sent or 'witnesses' in where:
                 st = re.sub(r'<[^>]+>', ' ', sent)
@@ -132,6 +143,18 @@ def check_text(name, data):
                     problems.append(f'{name}: {where}: \u201c{q[:90]}\u201d is not the BSB\'s wording')
                     break
     return quotes
+
+
+FRAMING = re.compile(r'\b(?:[Tt]he|[Mm]ost(?: of the)?|[Aa]ll(?: the)?|[Ss]everal|[Ss]ome|[Oo]ther) voices\b|'
+                     r'\bEvery voice\b|(?:^|[.;:] )(?:All|Most) (?:take|read|hear|see)\b|\b(?:Two|Three|Four|Several) readings are given\b|'
+                     r'\bdraws? (?:careful |much |close |word )?(?:comment|studies|discussion)\b|\b[Ww]hatever the reading\b|'
+                     r'\b(?:is |are )?read (?:in )?(?:two|three|four|several|different|many) ways\b|\b[Oo]thers locate\b|'
+                     r'\balive or dead\?')
+HARD = re.compile(r'\b[Tt]he (?:hard|harder|hardest|difficult) (?:verse|saying|sayings|phrase|clause|part|word|question|sentence)\b|'
+                  r'\b(?:verse|saying|sentence|phrase|clause) (?:is|are) (?:hard|difficult)\b')
+MSS = re.compile(r'\bmanuscripts?\b', re.I)
+MS_OK = 'Some manuscripts lack this verse, and the Berean Standard Bible omits it.'
+DOUBLED = re.compile(r'(\u201c[^\u201d]{20,}\u201d) \1')
 
 
 VLINK = re.compile(r'<a class="ref" data-ref="([^"]+?) (\d+):[^"]*">(vv?\.\s?\d[^<]*)</a>')
