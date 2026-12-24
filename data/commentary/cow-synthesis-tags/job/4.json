@@ -1,66 +1,120 @@
 {
  "1": {
   "voices": [
+   "Gregory the Great",
    "John Gill",
    "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
    "Charles Ellicott",
-   "John Wesley"
+   "C.I. Scofield",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
+  "range": "1-6",
+  "pericope_label": "Then Eliphaz the Temanite answered: thou hast instructed many, but now it is come upon thee",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the friends&rsquo; reproach proclaims Job&rsquo;s virtues, and that the froward assail the righteous by calling their words wrong or unpractised."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill supposes a consultation in which the three friends settled a plan and the order of proceeding, takes Eliphaz for the senior of them, and notes that he said nothing by way of condolence but reproached Job as wicked and hypocritical."
+    "summary": "Gill says Eliphaz speaks for his friends, praises Job as an instructor of the stumbling and calls fear the grace God implants."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry credits the opening with real modesty and tenderness, grants that the charge of faint-heartedness had too much ground, calls the charge of hypocrisy utterly groundless, and catches Eliphaz using Satan's own word when he says only that the trouble touches Job."
+    "prevalence": "several",
+    "summary": "Henry reads Eliphaz&rsquo;s modesty and tenderness; Poole says Job taught lessons he had not learned and refused to submit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke has the friends awed into seven days' silence until Eliphaz loses the feeling of the friend in the haughtiness of the censor, yet judges the beginning plausible and far from insincere; Wesley reads the closing verse as the plain charge that Job's religion was mere talk and appearance."
+    "summary": "Wesley reads Eliphaz&rsquo;s modesty and Job&rsquo;s fear as mere talk; Clarke reads the question as Job pretending to what he had not, or else having lost the fear of God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott finds a conspicuous want of feeling in Eliphaz, thinks he almost rejoices that one who helped so many now needs help himself, and states the premise governing all the friends' speeches, that it is the wicked who suffer and all who suffer must be wicked."
+    "prevalence": "several",
+    "summary": "Ellicott on awe and a want of feeling; Barnes and Jamieson, Fausset and Brown on the gentle apology of the mildest accuser; Scofield on a hard and cruel dogmatist; Keil and Delitzsch on piety as Job&rsquo;s confidence."
    }
   ],
   "debates": [
    {
-    "issue": "What moved Eliphaz to speak as he does",
+    "question": "What is Eliphaz&rsquo;s tone?",
     "positions": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke calls the opening plausible and certainly far from insincere, since it is a duty to rise up on God's part even at the cost of grieving a friend."
+      "view": "Modest and tender, a gentle apology",
+      "held_by": [
+       "Henry",
+       "Wesley",
+       "Barnes"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott finds a conspicuous want of feeling, with the outward signs of sympathy given but an almost malevolent satisfaction underneath."
+      "view": "The mildest of the three, though pious friends count a touch what we feel as a wound",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Wanting in feeling, outward signs only",
+      "held_by": [
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "Hard and cruel though he says many true things",
+      "held_by": [
+       "Scofield"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does is not this thy fear mean?",
+    "positions": [
+     {
+      "view": "His fear of God was but talk and appearance",
+      "held_by": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Should not thy piety be thy hope?",
+      "held_by": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "view": "That the note struck here, that the wicked suffer and all who suffer must be wicked, is in one form or another the sum and substance of everything the three friends have to say."
+    "voice": "C.I. Scofield",
+    "claim": "Alone calls Eliphaz a dogmatist resting on one remarkable experience."
+   },
+   {
+    "voice": "Gregory the Great",
+    "claim": "Alone finds Job&rsquo;s virtues proclaimed by his reviling friends."
    }
   ],
   "themes": [
-   "the seven days' silence broken",
-   "wilt thou be grieved if we speak",
-   "thou hast instructed many",
-   "it toucheth thee, and thou art troubled",
-   "is not this thy fear, thy confidence"
+   "Eliphaz speaks first",
+   "Thou hast instructed many",
+   "Where is now thy fear"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -79,90 +133,122 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.05
    }
-  },
-  "range": "1-6",
-  "pericope_label": "Then Eliphaz the Temanite answered: thou hast instructed many, but now it is come upon thee",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "7": {
   "voices": [
+   "Gregory the Great",
    "John Gill",
    "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
    "Charles Ellicott",
-   "John Wesley"
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown"
   ],
+  "range": "7-11",
+  "pericope_label": "Who ever perished, being innocent: the old lion perisheth for lack of prey",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the friends as an image of heretics and the tiger as the changeable man they wrongly think Job to be."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill sifts what innocence and perishing can mean here and lays out three readings of the lions, by God himself, by beasts of prey, or by oppressive rulers, preferring the last."
+    "summary": "Gill takes the blast as the east wind blighting corn, and the lion&rsquo;s roaring as God tearing the wicked."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry distinguishes final from temporal perishing, refutes the principle with Abel and Lot, and suspects that in tracing destruction to a blast and a breath Eliphaz points at the wind that blew the house down on Job's children."
+    "prevalence": "several",
+    "summary": "Henry says the principle is true of final destruction and untrue of temporal calamity, and ill applied to Job; Poole asks for one example of one so undone, and reads the blast as God&rsquo;s anger."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke gathers the parallels for ploughing iniquity and reaping the same, lists the derivations of the five words for lion and then deflates his own list; Wesley takes the opening question as the bare charge that Job is guilty of a secret crime now found out."
+    "summary": "Wesley reads Eliphaz as concluding Job guilty of secret crimes; Clarke reads sowing and reaping as proverbial and the lions as tyrants."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott calls the question a half-truth that is after all true, offers the more gracious reading of Eliphaz's object, and infers from the five words for lion that such animals were common and various in Job's country."
+    "prevalence": "several",
+    "summary": "Barnes says the inference was too broad; Ellicott on whether Eliphaz insinuates sin or gives hope; Jamieson, Fausset and Brown and Scofield on the breath of God&rsquo;s anger and the five lions."
    }
   ],
   "debates": [
    {
-    "issue": "What the question about the innocent perishing is worth",
+    "question": "How far is Eliphaz&rsquo;s argument right?",
     "positions": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Wesley takes it as an accusation: Job is guilty of some secret crime which has now found him out."
+      "view": "True of final destruction, untrue of temporal calamity",
+      "held_by": [
+       "Henry"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott thinks the more probable and more gracious object is to show Job that if he is what he was taken to be, that is itself a ground of hope."
+      "view": "Too broad, as not all wicked are punished here nor all righteous spared",
+      "held_by": [
+       "Barnes"
+      ]
      },
      {
-      "school": "puritan-evangelical",
-      "view": "Henry denies the principle outright for temporal calamity, since Abel was innocent and cut off early and Lot was burnt out of house and harbour."
+      "view": "Meant to insinuate Job&rsquo;s secret guilt",
+      "held_by": [
+       "Wesley"
+      ]
+     },
+     {
+      "view": "Perhaps meant graciously to give hope",
+      "held_by": [
+       "Ellicott"
+      ]
      }
     ]
    },
    {
-    "issue": "Who the lions of the closing verses are",
+    "question": "What are the lions?",
     "positions": [
      {
-      "school": "reformed",
-      "view": "Gill reports that one Jewish commentator took them for God himself and two others for actual beasts of prey, but prefers oppressive rulers, and the other voices agree."
+      "view": "Wicked men or tyrants who perish despite their strength",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "God himself in his wrath",
+      "held_by": [
+       "Gill"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Matthew Henry",
-    "view": "That Eliphaz, in tracing the destruction of the wicked to the blast and breath of God, may be pointing at the wind that blew the house down on Job's children, as though they were sinners above all men."
+    "voice": "Gregory the Great",
+    "claim": "Alone reads the friends as heretics and the tiger as Job wrongly thought changeable."
+   },
+   {
+    "voice": "John Gill",
+    "claim": "Alone cites Aben Ezra that the lion is God."
    }
   ],
   "themes": [
-   "who ever perished, being innocent",
-   "they that plough iniquity reap the same",
-   "the blast of God",
-   "the five names for the lion",
-   "whether Job is the lion meant"
+   "Who ever perished, being innocent",
+   "They that plough iniquity reap the same",
+   "The old lion perisheth"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -181,82 +267,113 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.05
    }
-  },
-  "range": "7-11",
-  "pericope_label": "Who ever perished, being innocent: the old lion perisheth for lack of prey"
+  }
  },
  "12": {
   "voices": [
+   "Gregory the Great",
    "John Gill",
    "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
    "Charles Ellicott",
-   "John Wesley"
+   "C.I. Scofield",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
+  "range": "12-16",
+  "pericope_label": "A spirit passed before my face: the hair of my flesh stood up",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the description as the way of heretics who claim a secret revelation and are their own witnesses against themselves."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports that some have called the vision a fiction and some a diabolical one, and answers on three grounds: nothing in its manner or matter disagrees with a divine vision, Eliphaz was a good man, and Job never charges him with falsehood here."
+    "summary": "Gill takes the vision as a revelation from God through an angel in visible form, to show men&rsquo;s frailty."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry holds the apparition real and not a fancy, will not let false visions disprove apparitions altogether, and judges that the vision grounds a reproof of Job's murmuring but not a charge of hypocrisy."
+    "prevalence": "several",
+    "summary": "Henry says the vision came from God but would reprove Job&rsquo;s murmuring, not condemn him as a hypocrite; Poole calls it a real vision and thinks it uncharitable to call it fiction or diabolical delusion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke grants the vision but suspects that Eliphaz professes it to give himself the more authority and applies it otherwise than it was designed, and quotes a writer who finds no rival to the passage in ancient or modern poetry; Wesley distinguishes dreams, given to men asleep, from visions, given to men awake."
+    "summary": "Wesley takes the spirit for an angel in visible shape in the age before Scripture; Clarke says it is not known whether the spectre was from heaven or hell, and that Eliphaz applied it to a different end."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes that the word was literally stolen for him, that the term for little occurs only once more and in Job's own mouth, and denies that spiritual essences can be seen by the bodily eye, allowing instead that inner perceptions may be vivid enough to seem outward."
+    "prevalence": "several",
+    "summary": "Barnes says no one can show God could not so communicate; Ellicott reads it as a vivid inner perception; Jamieson, Fausset and Brown say it was not a delusive dream; Scofield says it ground a hard dogmatism."
    }
   ],
   "debates": [
    {
-    "issue": "What it was that passed before Eliphaz's face",
+    "question": "What was the spirit and was the vision true?",
     "positions": [
      {
-      "school": "puritan-evangelical",
-      "view": "Henry holds it a real apparition, an image plainly before his eyes, and defends the possibility of apparitions of spirits."
+      "view": "An angel in visible shape, a real revelation from God",
+      "held_by": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
      },
      {
-      "school": "wesleyan-arminian",
-      "view": "Wesley takes it for an angel in visible shape, since otherwise it could not have been discerned."
+      "view": "A vision from God, whose purport Eliphaz misapplied",
+      "held_by": [
+       "Henry",
+       "Clarke"
+      ]
      },
      {
-      "school": "reformed",
-      "view": "Gill reports a reading that makes it a stormy wind, but prefers an angel in human form."
+      "view": "Source unknown, heaven or hell",
+      "held_by": [
+       "Clarke"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott calls the notion of seeing a spirit absurd in itself, and substitutes an inner perception so vivid as to take on the character of an outward manifestation."
+      "view": "An inner perception so vivid as to seem outward",
+      "held_by": [
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "The mark of heretics claiming private visions",
+      "held_by": [
+       "Gregory"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "view": "That Eliphaz professes the vision in order to give himself the more authority, and applied it in a different way from what the communication itself designed."
+    "voice": "Gregory the Great",
+    "claim": "Alone reads the description of the vision as the way of heretics."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Alone argues that a spirit cannot be seen by the bodily eye."
    }
   ],
   "themes": [
-   "a thing secretly brought to me",
-   "visions of the night",
-   "fear came upon me, and trembling",
-   "a spirit passed before my face",
-   "whether the vision was genuine"
+   "A spirit passed before my face",
+   "The hair of my flesh stood up",
+   "Not a delusive dream"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -275,88 +392,128 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.03
    }
-  },
-  "range": "12-16",
-  "pericope_label": "A spirit passed before my face: the hair of my flesh stood up"
+  }
  },
  "17": {
   "voices": [
+   "Gregory the Great",
    "John Gill",
-   "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
+  "range": "17-21",
+  "pericope_label": "Shall mortal man be more just than God: they die, even without wisdom",
   "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says human righteousness is as a candle in the sun beside God&rsquo;s, and reads the left as the despised whom the Lord takes."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill objects that no revelation was needed to teach what reason already shows, so that the comparative sense cannot be the point of the oracle, and holds that the oracle itself runs to the end of the chapter."
+    "summary": "Gill reads shall man be justified by God, takes the clay as the body and the excellency as the soul departing."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry takes the question as a reproof of murmuring rather than proof of hypocrisy, asks whether the clay shall contend with the potter, gets a sense of the angels' verse by repeating the negation, and has death still working in us like a mole digging our grave at each remove."
+    "summary": "Poole reads Eliphaz applying the vision to Job and warning against accusing God of injustice, with the angels&rsquo; fall as proof."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders the question as whether sinful man can be justified before God, protests against inferring that no man can be justified at all, prefers the Latin's how much more to the familiar how much less, and turns the phrase about dying without wisdom on his own age's ignorance; Wesley agrees that the angels charged with folly are the fallen ones."
+    "summary": "Wesley reads the angels as those who fell and the houses of clay as bodies that clog immortal spirits; Clarke says justification is God&rsquo;s work and it is false to infer that no man can be justified."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott calls the question the friends' perpetual burden, orthodox and yet inadequate to Job's case, since the dilemma remains of where God's justice is if he punishes the innocent as the guilty; and he holds the verse about the angels to be general, not a reference to any past act."
+    "prevalence": "several",
+    "summary": "Ellicott calls the doctrine orthodox but inadequate for Job; Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch on the angels, the day between morning and evening and the cord of the tent."
    }
   ],
   "debates": [
    {
-    "issue": "Whether the angels charged with folly are the fallen angels",
+    "question": "How is the oracle to be read against Job?",
     "positions": [
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke insists the verb is charged and not chargeth, so that the folly belongs to those who kept not their first estate and is not laid to those who stand; Wesley agrees."
+      "view": "Orthodox but inadequate to Job&rsquo;s case, which asks where God&rsquo;s justice lies",
+      "held_by": [
+       "Ellicott"
+      ]
      },
      {
-      "school": "grammatical-historical",
-      "view": "Ellicott holds the statement general, referring to no act in the past, and would read putteth and chargeth."
+      "view": "A rebuke of those who find fault with God&rsquo;s providence",
+      "held_by": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Self-evident without an oracle",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Justification is God&rsquo;s own work",
+      "held_by": [
+       "Clarke"
+      ]
      }
     ]
    },
    {
-    "issue": "What the oracle's question actually asks",
+    "question": "What is their excellency?",
     "positions": [
      {
-      "school": "reformed",
-      "view": "Gill rejects the comparative sense as too obvious to need a revelation at all."
+      "view": "The soul departing from the body",
+      "held_by": [
+       "Gill"
+      ]
      },
      {
-      "school": "wesleyan-arminian",
-      "view": "Clarke renders it as asking whether man can be justified before God, and limits the meaning to the impossibility of self-atonement."
+      "view": "Natural, moral and civil accomplishments",
+      "held_by": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "view": "The cord of a tent plucked up",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
      }
     ]
    }
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "view": "That whether the apparition came from heaven or hell we do not know, since its communication rankles a wound without providing a cure."
+    "voice": "Gregory the Great",
+    "claim": "Alone reads the left as the despised of the world whom the Lord takes."
+   },
+   {
+    "voice": "John Gill",
+    "claim": "Alone notes that some hold a secret revealed to the angels to be the cause of their fall."
    }
   ],
   "themes": [
-   "shall mortal man be more just than God",
-   "his angels he charged with folly",
-   "them that dwell in houses of clay",
-   "crushed before the moth",
-   "they die, even without wisdom"
+   "Shall mortal man be more just than God",
+   "His angels charged with folly",
+   "Houses of clay and the moth"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-23",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -374,13 +531,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.04
    }
-  },
-  "range": "17-21",
-  "pericope_label": "Shall mortal man be more just than God: they die, even without wisdom",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  }
 }

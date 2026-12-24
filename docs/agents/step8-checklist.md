@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 214 batches live, 0 written and awaiting review, 3 assigned, 75 open; 4743 of 7299 keys live.**
+**136 of 213 batches live, 0 written and awaiting review, 3 assigned, 74 open; 4743 of 7266 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,10 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 200 | job 1 (4); job 2 (3); job 3 (6); job 4 (4); job 5 (3); job 6 (9); job 7 (4) | 33 | assigned | B - Reader helper, 2026-12-24 |
 | 201 | job 8 (22); job 9 (9); job 10 (5); job 11 (4) | 40 | assigned | B - Reader helper, 2026-12-24 |
 | 202 | job 12 (4); job 13 (28); job 14 (4) | 36 | assigned | B - Reader helper, 2026-12-24 |
-| 203 | job 15 (7); job 16 (8); job 17 (5) | 20 | open |  |
+| 203 | job 15 (7); job 16 (8); job 17 (5) | 20 | assigned | B - Reader helper, 2026-12-24 |
 | 204 | job 18 (21); job 19 (6); job 20 (11) | 38 | open |  |
 | 205 | job 21 (34) | 34 | open |  |
 | 206 | job 22 (17); job 23 (17); job 24 (5) | 39 | open |  |
