@@ -692,12 +692,12 @@ function _riShowPopover(tile, strongsDict, tok, parse) {
     (entry.deriv ? '<p class="ri-popover__deriv">' + escHtml(entry.deriv) + '</p>' : '') +
     '<div class="ri-popover__links">' +
       (window.bswStudyDesk
-        ? '<button type="button" class="ri-popover__desk" title="Study this word in the passage desk">Study in desk ▸</button>'
+        ? '<button type="button" class="ri-popover__desk" title="Study this word in the passage desk">Open in the study desk</button>'
         : '') +
       '<a class="vs-context-btn" href="' + escHtml(READER_URL + '?strongs=' + encodeURIComponent(strongs)) + '" ' +
-         'title="Read every occurrence of this word in context">All occurrences →</a>' +
+         'title="Read every occurrence of this word in context">Every verse with this word →</a>' +
       '<a class="vs-context-btn" href="' + escHtml(WORD_URL + '?s=' + encodeURIComponent(strongs)) + '" ' +
-         'title="Full lexical dossier for this word">Word Dossier →</a>' +
+         'title="Meanings, translations and related words">Full word study →</a>' +
     '</div>';
 
   document.body.appendChild(pop);

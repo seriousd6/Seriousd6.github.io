@@ -87,6 +87,9 @@ var _ECHO_BADGE_LABEL = {
   theme:       ['Shares a theme with', 'Shares a theme with'],
   parallel:    ['Parallel', 'Parallel'],
 };
+// The chip says what the number counts ("3 links"), not a bare number (UX review mockup E).
+function linksText(n) { return n + (n === 1 ? ' link' : ' links'); }
+
 function _echoLabel(bClass, fromRef, target) {
   var pair = _ECHO_BADGE_LABEL[bClass] || _ECHO_BADGE_LABEL.allusion;
   var a = fromRef ? _canonicalKey(fromRef) : null, b = _canonicalKey(target);
@@ -214,7 +217,7 @@ export function placeEchoCounts(resultsEl) {
     marker.setAttribute('aria-label', 'Connections: ' + n + ' for ' +
       ((verse.getAttribute('data-book') || '') + ' ' + verse.getAttribute('data-ch') + ':' + verse.getAttribute('data-v')).trim());
     marker.innerHTML = '<span class="reader-echo-marker__icon" aria-hidden="true">🔗</span>' +
-      '<span class="reader-echo-marker__count" aria-hidden="true">' + n + '</span>';
+      '<span class="reader-echo-marker__count" aria-hidden="true">' + linksText(n) + '</span>';
     // Pressed before the full chip is in: load it now, then open this verse's.
     marker.addEventListener('click', function () {
       var ch = verse.getAttribute('data-ch'), v = verse.getAttribute('data-v');
@@ -336,7 +339,7 @@ function _markEchoVerses(allEntries) {
           'Connections: ' + items.length + ' for ' + verseRef);
         marker.innerHTML =
           '<span class="reader-echo-marker__icon" aria-hidden="true">🔗</span>' +
-          '<span class="reader-echo-marker__count" aria-hidden="true">' + items.length + '</span>';
+          '<span class="reader-echo-marker__count" aria-hidden="true">' + linksText(items.length) + '</span>';
         verse.appendChild(marker);
 
         var inlineBlock = document.createElement('div');

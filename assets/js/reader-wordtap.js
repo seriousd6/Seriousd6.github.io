@@ -177,7 +177,7 @@ function _fillLexeme(pop, word, verse, at, shown) {
       // P22 word lock: any resolved word tap also feeds linked Word Dossier
       // panels on the Desk (no-op outside it).
       emitDeskWord(tok.s);
-      if (original) _addAction(pop, 'All occurrences', null, WORD_URL + '?s=' + tok.s);
+      if (original) _addAction(pop, 'Full word study', null, WORD_URL + '?s=' + tok.s);
       if (window.bswStudyDesk) {
         _addAction(pop, 'Full word study', function () {
           _closePopover();
@@ -265,7 +265,7 @@ function _openWordPopover(word, termKey, verseEl, rect, node, offset) {
   var verse = v ? parseInt(v, 10) : (numEl ? parseInt(numEl.textContent, 10) : null);
 
   var pop = _showPopover(word, rect);
-  if (!/[\u0370-\u1fff]/.test(word)) _addAction(pop, 'All occurrences', null, '/search/?q=' + encodeURIComponent(word.toLowerCase()));
+  if (!/[\u0370-\u1fff]/.test(word)) _addAction(pop, 'Search for this word', null, '/search/?q=' + encodeURIComponent(word.toLowerCase()));
   if (verse) _fillLexeme(pop, word, verse, node && verseEl.classList.contains('reader-verse') ? _offsetInVerse(verseEl, node, offset) : -1, verseEl ? _verseText(verseEl) : '');
   else { var lexEl = pop.querySelector('.bsw-wordtap__lex'); if (lexEl) lexEl.remove(); }
   if (mayBeName(word, book && ch && v ? book + ' ' + ch + ':' + v : '', '')) _fillArticle(pop, word, termKey);
