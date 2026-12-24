@@ -1,49 +1,58 @@
 {
  "1": {
   "voices": [
+   "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes after these things of the finished temple, dedication and passover, makes Artaxerxes the Darius of the previous chapter, and calls Ezra a younger son of the slain high priest Seraiah."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch read 'after these things' as a loose formula fixing nothing exactly (cf. Genesis 15:1; 22:1) and summarise Ezra's return with a royal commission; Ellicott reckons the gap at fifty-seven years, filled by the story of Esther, and 'son' by the genealogical law."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, JFB and Ellicott read the formula loosely, name Artaxerxes Longimanus and count about fifty-seven years after the dedication; Keil and JFB reckon Ezra a grandson or later descendant of Seraiah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "minority",
-    "summary": "Clarke sets the seventh year about sixty-eight years after Cyrus and shows 'son of Seraiah' must mean descendant, else Ezra were 122; Wesley reads 'the son' as grandson."
+    "summary": "Clarke follows Calmet to a date sixty-eight years after Cyrus and reads son as descendant; Wesley says grandson."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "minority",
-    "summary": "Henry sees grace in Ezra's priesthood — God honouring a priesthood the captivity had eclipsed; takes Seraiah for the high priest slain at Riblah, not Ezra's immediate father."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill refers 'after these things' to the finished temple, its dedication, and the passover of the previous chapter."
+    "summary": "Henry sees God honouring a priesthood the captivity had eclipsed and sets out the dates that others give; Poole equates Artaxerxes with the king of 6:14 and Seraiah with a grandfather."
    }
   ],
   "debates": [
    {
-    "question": "How large was the interval marked by 'after these things'?",
+    "question": "How long after the temple does Ezra come up?",
     "sides": [
+     {
+      "position": "the year after the temple, the king the same as Darius",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "about fifty-seven years later, under Artaxerxes Longimanus",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
      {
       "position": "about sixty-eight years after Cyrus sent Zerubbabel back",
       "holders": [
        "Adam Clarke"
-      ]
-     },
-     {
-      "position": "fifty-seven years after the events just closed, spanning the story of Esther",
-      "holders": [
-       "Charles Ellicott"
       ]
      }
     ]
@@ -51,16 +60,15 @@
   ],
   "outliers": [],
   "themes": [
-   "'after these things'",
-   "chronology of Ezra's return",
-   "the son of Seraiah",
-   "priesthood restored",
-   "the royal commission"
+   "after these things",
+   "Artaxerxes",
+   "son of Seraiah",
+   "priesthood honoured"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -79,53 +87,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.19
    }
   }
  },
  "6": {
   "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
-   "John Gill"
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: 'sopher machir' means not a swift penman but one skilled to expound the law (so the NT 'scribe,' the Syriac 'wise scribe'); Wesley reports the tradition that Ezra collected and fixed the Old Testament canon, a second Moses."
+    "summary": "Clarke reads the ready scribe as a skilled expounder of the law; Wesley calls him a learned and expert doctor and passes on the Jewish teachers’ report that he collected and collated the copies of the law."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears the 'ready writer' of Psalms 45:1, sets the scribe's function as guarding and interpreting the law (v.10), and reads 'the hand of the LORD upon him' as the standing formula of special providence dear to Ezra and Nehemiah."
+    "prevalence": "majority",
+    "summary": "Ellicott hears the ready writer of Psalm 45:1 and the guardian and interpreter of the law; JFB makes him a rabbi learned in the law and polity; Keil and Delitzsch trace how scribe came to mean one learned in the Scripture."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says it was Ezra’s second going up, that ready means well versed and not quick of hand, and that the good hand is either favour with the king or God’s influence on the king’s heart."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "minority",
-    "summary": "Henry makes the good hand of God the moral of the whole expedition — every creature is to us what God makes it, and we must see God's hand in events."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill notes this was Ezra's second going up from Babylon, distinct from the first return under Zerubbabel."
+    "summary": "Poole reads ready scribe as a learned and expert doctor and the good hand as God disposing the king’s heart; Henry says Ezra had the words ready and understood their sense."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the ready scribe",
-   "expositor of the law",
-   "Ezra and the canon",
-   "the good hand of God"
+   "ready scribe",
+   "the law of Moses",
+   "the good hand of God",
+   "Ezra the second going up"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -143,49 +154,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.76
+    "expansion": 0.75
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "7": {
   "voices": [
-   "Keil and Delitzsch",
    "John Gill",
-   "Matthew Henry"
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch fix the partitive 'some' — a remnant of every order, laity and temple servants — and note the company's going with Ezra is stated in the edict (v.13) and the journey account (v.28)."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the company as Israelites, perhaps some of the ten tribes, who had stayed in Babylon and now came to take their places in the finished temple, and cites many learned men for Artaxerxes Longimanus."
    },
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill widens 'children of Israel' to include some of the ten tribes, and explains the long delay as caution: they waited to see Judea settle, then went up when the temple was finished and the returners prospered."
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the verse as a company going up with Ezra, as the edict and chapter 8 confirm, in the seventh year and arriving in the fifth month."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the crowd that followed as the honour God put on Ezra — they would not stay in Babylon once he left, nor fear Jerusalem once he had gone thither."
+    "prevalence": "single",
+    "summary": "Poole says the verse gives the matter in general, with the particulars to follow."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "a remnant of every order",
-   "the second migration",
-   "delay and confidence",
-   "a trusted leader"
+   "company that went up",
+   "priests and Levites",
+   "seventh year"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -201,50 +208,54 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "5.42x against an 83-word key. K&D's partitive “some”, Gill's motives for the delay and Henry's tribute to Ezra all sit in neighbouring keys; nothing is added. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 5.42
+    "expansion": 0.75
    }
   }
  },
  "8": {
   "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
    "John Gill",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks the doubled notes of time and the book's habit of summarising a company's arrival beforehand; Keil holds the framework — first of the first month to first of the fifth, all by the good hand of God."
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reasons from verse 9 that they travelled over four months, slowly because of the aged, the infirm, women and children, and by a circuitous route."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reckons the journey at upwards of four months, slowed by the aged, infirm, women and children, and a circuitous route (cf. Ezra 8:24ff.)."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott marks the repeated notes of time and the summary of the company; JFB sets the fifth month at late July or early August and explains the slow stages of a poor caravan."
    },
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill places the fifth month in high summer, answering to part of July and August."
+    "prevalence": "single",
+    "summary": "Gill names the fifth month and says it fell in the seventh year of the king."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield gives the fifth month as August."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the four-month journey",
-   "an encumbered caravan",
-   "anticipatory dating",
-   "safety by providence"
+   "the fifth month",
+   "four months on the road",
+   "the journey"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -262,7 +273,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.13
+    "expansion": 1.46
    }
   }
  },
@@ -270,104 +281,38 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
-   "Charles Ellicott"
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry ties the good hand of God to both the king's favour and the safe journey, and reflects that God kept Ezra in Babylon until he had work for him — the book's own lesson of seeing God's hand in events."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill dates the start to Nisan and the arrival to Ab, four months, and reads the good hand as God’s power and providence keeping the company."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil keeps the departure and arrival framework; Ellicott names 'the good hand of his God upon him' the full formula for the special providence Ezra and Nehemiah loved to own."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch explain the appointed first day and the actual departure on the twelfth, with the good hand as divine favour arranging for Ezra."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill names the first month Nisan (part of March and April) and its first day the Jewish New Year."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield gives the first month as April and the fifth as August."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the New Year's departure",
+   "first of the first month",
    "the good hand of God",
-   "providence over the journey",
-   "God's timing of his servant"
+   "four months"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "11.34x against a 35-word key. Gill's Nisan/New-Year note is in key 9 itself; the “good hand” formula Henry and Ellicott expound sits in keys 1, 8 and 6. Every claim checked against the whole-chapter catena. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 11.34
-   }
-  }
- },
- "10": {
-  "voices": [
-   "Adam Clarke",
-   "John Gill",
-   "John Wesley",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke opens 'prepared' as fixed, purposed, determined with all his powers to seek, do, and teach the law; Wesley marks the observable order — understand for practice, then practise, then teach."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott traces the threefold movement of study, obedience, teaching as a perfect description of a congregation's teacher, and cautions that God's providence was the reason of Ezra's prepared heart, not its reward."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: Ezra chose the law over Chaldean star-lore, and first learned then taught, first did then taught, so his example confirmed his doctrine."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: Ezra set his heart to master the law by reading, searching, and meditating."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a prepared heart",
-   "seek, do, and teach",
-   "the anatomy of a teacher",
-   "obedience before instruction"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -385,53 +330,140 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.54
+    "expansion": 2.31
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "majority",
+    "summary": "Clarke calls it a fine character of a minister of God; Wesley notes the order of understanding, practising and teaching."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads study, practice and teaching as a perfect description of a teacher in the congregation; JFB and Keil and Delitzsch add the life-work and the rule of action."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Ezra set his heart on knowing the law and doing it, so as to teach by example."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry set out the same order of seeking, doing and teaching, Henry adding five marks of Ezra’s piety."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "prepared his heart",
+   "seek, do, teach",
+   "the order of study and practice",
+   "the minister of God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.93
    }
   }
  },
  "11": {
   "voices": [
    "John Gill",
-   "Charles Ellicott",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says priest is rightly given Ezra as a son of the high priest, and the doubled scribe shows him learned in the matter as well as the language of the law."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the scribe's function weightier than the priest's — expositor of moral commandments and ceremonial statutes; Keil hears the Persian chancery terms for 'copy' and 'letter' (cf. Ezra 4:7, 11) and notes the Aramaic document begins."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch note the titles priest and scribe across Ezra and Nehemiah; Ellicott judges the scribe’s function the weightier here; JFB give two accounts of what moved the king."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry surveys the commission as ample beyond expectation, faults 'King of kings' as a title too high for a mortal, and notes Ezra prized 'scribe of the law of the God of heaven' above any court honour."
+    "prevalence": "several",
+    "summary": "Poole and Henry read the emphatic phrase as explaining both words and things and call the commission very ample."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: 'the words of the commandments' is emphatic — Ezra explained both words and things to a people who had lost the language and the law."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: 'the priest' is justly set first, Ezra being of high-priestly descent from Aaron."
+    "prevalence": "single",
+    "summary": "Wesley says the phrase teaches both the language and the knowledge of God’s commands."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What moved the king to grant the commission?",
+    "sides": [
+     {
+      "position": "the influence of Esther as queen (Hales)",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "the pressing of Ezra, who like Daniel showed the king the prophecies, or of leading Jews after the deaths of Zerubbabel, Jeshua, Haggai and Zechariah",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the copy of the letter",
-   "priest and scribe",
-   "the office of the scribe",
-   "a formal royal decree"
+   "scribe of the words of the commandments",
+   "who moved the king",
+   "Ezra priest and scribe"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -449,48 +481,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "K&D's comment for this verse sits in catena key 8, where their block spans vv. 8-11 — the technical terms for “copy” and “letter” and the Ezra 4:11 / 4:7 cross-references are theirs verbatim. Their note that the document stands in its Chaldee original is in key 12, one verse FORWARD, so the span cuts both directions. “The administrative language of the Persian chancery” is the prose's own framing of those terms rather than K&D's words; it is a gloss, not a claim they make.",
-    "expansion": 0.25
+    "expansion": 0.23
    }
   }
  },
  "12": {
   "voices": [
    "John Gill",
-   "Charles Ellicott",
    "Keil and Delitzsch",
-   "Adam Clarke"
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott gives the Persian/Hebrew forms of Artaxerxes and traces 'king of kings' to Babylon (Daniel 2:37), noting the historian never uses the grand style; Keil reads the qualifier as 'the perfect scribe' (Vulgate 'doctissimo')."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch take the perfect as an adverb on the scribe, Ellicott as an obscure salutation following Esdras, and JFB read king of kings as an oriental phrase."
    },
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill defends 'king of kings' as truth not boast after Cyrus, citing Cyrus's tomb and Agamemnon at Troy."
+    "prevalence": "single",
+    "summary": "Gill reads perfect as Ezra’s title, most learned scribe, and gives the royal title’s history."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke marks the shift to Aramaic from here to v.26 and renders the royal name as the Persian 'Ardsheer shahinshah,' supreme king."
+    "prevalence": "single",
+    "summary": "Clarke notes that the letter runs in Aramaic from here to verse 26 and gives the title in Persian."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry judges king of kings too high a title for a man and finds Ezra valuing more his place as scribe of God’s law than any office of the empire."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "king of kings",
-   "the perfect scribe",
-   "the Aramaic letter",
-   "a difficult salutation"
+   "a scribe of the law of the God of heaven",
+   "perfect peace, and at such a time",
+   "Aramaic letter"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -508,54 +546,51 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.8
+    "expansion": 0.65
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "13": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke lingers on 'of their own freewill' — none forced to go or stay — and turns it into a probe: he who loves his God will seize the opportunity."
-   },
-   {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill reads 'I make a decree' as an unalterable law of the Medes and Persians — an irreversible charter, not a revocable favour."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry: the first article is leave to go up, since captives could not quit the realm without royal license."
+    "prevalence": "single",
+    "summary": "Gill reads the decree as leave only, not compulsion, for those who had stayed in Babylon."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Keil keeps the terms precise — laity and clergy alike, on the one condition of a willing mind, to travel in Ezra's charge."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the decree as an order that willing Israelites go up with Ezra, sent with the king and his counsellors."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says none were forced to go or to stay and that one who loves God will use the opportunity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says captives needed the king’s licence to leave his dominions."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the unalterable decree",
    "leave to go up",
-   "freewill, not compulsion",
-   "faith tested by an open door"
+   "free will",
+   "the edict"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -574,7 +609,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.67
+    "expansion": 1.52
    }
   }
  },
@@ -582,40 +617,48 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Charles Ellicott",
    "Adam Clarke",
-   "John Wesley"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Ellicott identify the seven counsellors as the supreme court (Esther 1:14), Ellicott linking them to the families who aided Darius against the false Smerdis, and read the errand as an enquiry to conform Judah to the divine law."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB explain the seven counsellors as the king’s supreme council and the inquiry as into the religious and civil state of Judah by the law of God."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Ezra had the law with him and could at once judge whether the people lived by it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke finds the seven's names in Esther 1:10; Wesley reads the commission as inquiry into all abuses and their redress, the law being ever in Ezra's hand as his daily study."
+    "summary": "Clarke names the seven in Esther; Wesley says the inquiry is into abuses and deviations."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill explains the Persian institution of seven counsellors from Darius Hystaspis, chosen out of seven nobles."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry see the inquiry as reform by the law, Henry comparing Titus in Crete."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the seven counsellors",
-   "a commission of reform",
-   "the law in Ezra's hand",
-   "Judah measured by God's law"
+   "inquiry according to the law",
+   "Ezra’s powers",
+   "the law in thine hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -633,7 +676,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.03
+    "expansion": 0.75
    }
   }
  },
@@ -645,34 +688,33 @@
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry's threefold reflection: the gift honours God among idolaters (cf. Psalms 45:12), praises a heathen king who honoured Israel's God, and reproaches the kings of Judah who plundered the temple a heathen now enriches."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the king and nobles freely offered silver and gold to the God of Israel for vessels or sacrifices in the finished temple."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil sorts the benefaction into three streams — crown, Gentile province, and countrymen — all flowing toward the one house at Jerusalem."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch distinguish three offerings: the gifts of the king and his counsellors, what Ezra gathered in Babylon, and the free-will gifts of his countrymen."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill takes it for a voluntary contribution of king and nobles for vessels or sacrifices, entrusted to Ezra."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sees honour to the one true God, praise to the heathen king, and a reproach to wicked kings of Judah, and Ezra entrusted with the money for his integrity."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the freewill offering",
-   "three streams of gifts",
-   "a heathen king honouring God",
-   "the reproach of Judah's kings"
+   "silver and gold freely offered",
+   "the God of Israel whose habitation is Jerusalem",
+   "three kinds of offering"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -690,49 +732,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Henry's Ps. 45:12 citation is grounded as “See Ps. xlv. 12” in catena key 11 — roman numerals and a span at once. “The daughter of Tyre” is the prose glossing the content of the cited reference, the established legitimate case, not an added claim.",
-    "expansion": 1.57
+    "expansion": 1.73
    }
   }
  },
  "16": {
   "voices": [
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill (with Jarchi) guards 'find' — no license to seize, but to take only what was freely offered, whatever Ezra could gather that way."
+    "prevalence": "single",
+    "summary": "Gill says Ezra might take only what the owners freely offered."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley traces 'find' as 'procure' (cf. Genesis 6:8), a free gift not an exaction; Clarke: the king and counsellors had given, and Ezra may now receive whatever any inhabitant chose to add."
+    "summary": "Clarke says Ezra is empowered to receive any gift from the province of Babylon; Wesley and Poole read find as procure, by free gift."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Ellicott reads the recurring 'which is in Jerusalem' as more than the period's fixed formula — a mark of deep reverence for the place God named."
+    "prevalence": "single",
+    "summary": "Ellicott says the repeated mention of Jerusalem implies deep reverence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Ezra was trusted to lay out the money as well as to carry it."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "'find' means procure, not seize",
-   "willing gifts",
-   "Jew and Gentile givers",
-   "reverence for Jerusalem"
+   "silver and gold in Babylon",
+   "freewill offering",
+   "found",
+   "deep reverence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -750,48 +797,47 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Wesley's Gen 6:8 is his own citation in key 16 (“Find - Procure, as that word is used, Gen 6:8 26:12 Psal 84:3”); “Noah found grace” is the prose glossing that reference's content.",
-    "expansion": 1.08
+    "expansion": 1.29
    }
   }
  },
  "17": {
   "voices": [
+   "John Gill",
    "Charles Ellicott",
    "Keil and Delitzsch",
-   "John Gill",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes sacrifice the first priority, explains the meat- and drink-offerings by the rule of Numbers 15, and judges these liturgical phrases to be Ezra's own dictation into the decree; Keil reads the connecting particle as 'for this very reason.'"
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the purchase as burnt offerings with their meat and drink offerings, the king having a right knowledge of the law of Moses."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill marks the buying done 'with this money,' the sum freely contributed from every quarter."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott says the sacrifices come first and the phrases were dictated by Ezra; Keil and Delitzsch say the gifts were destined for public worship."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry notes Ezra was trusted to lay out the money in the sacrifices offered on God's altar."
+    "prevalence": "single",
+    "summary": "Henry says the money was to be laid out in sacrifices and as the will of their God directed."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "sacrifice first",
+   "bullocks, rams, lambs",
    "meat and drink offerings",
-   "Ezra's own dictation",
-   "pagan gold for Israel's altar"
+   "buy speedily",
+   "the altar of the house of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -807,10 +853,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "8.79x against a 48-word key. Ellicott's priority-of-sacrifice reading, the Numbers 15 rule and his observation that Ezra dictated the liturgical detail are all in keys 16 and 17; K&D's connecting particle likewise. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 8.79
+    "expansion": 1.37
    }
   }
  },
@@ -818,452 +863,39 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Matthew Henry",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott weighs the clause of 'large latitude' as the means of beautifying the temple (v.27); Keil reads it as leaving all further disposal to Ezra and his brethren under the one condition of God's will."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the priests Ezra took to help him could decide the use of what remained, after the will of God as the law prescribed."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke marvels that the king bound them to no form or mode of worship, leaving everything to their own institutions."
+    "prevalence": "single",
+    "summary": "Clarke says the king gave the fullest liberty to order everything by their own institutions."
    },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry fixes on 'after the will of your God' as the king's own rule — let God's will govern what we lay out for his service."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill takes 'thy brethren' for the priests Ezra should call to his assistance."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "surplus to Jewish discretion",
-   "no rite imposed",
-   "after the will of God",
-   "freedom as reverence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.38
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott says the vessels were offered to be added to Zerubbabel's (cf. Ezra 8:25); Keil enlarges the donors to king, counsellors, princes, and all Israel, and glosses 'deliver' as to complete, consign, render up whole, 'before the God of Jerusalem.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill distinguishes these new vessels of silver, gold, and fine copper from the old temple vessels Cyrus had already restored to Sheshbazzar."
+    "prevalence": "majority",
+    "summary": "Ellicott says the clause is of large latitude for beautifying the temple; Keil and Delitzsch read the will of God as the precept of the law."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the sacred vessels",
-   "new gifts, not Cyrus's restored ones",
-   "faithful consignment",
-   "before the God of Jerusalem"
+   "the rest of the gold and silver",
+   "after the will of your God",
+   "liberty"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "5.49x against a 78-word key. Gill's distinction from the Cyrus vessels, Ellicott's forward pointer to Ezra 8:25 and K&D's verb of completion are all grounded across keys. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 5.49
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil reads an open provision for unforeseen costs, drawn from the royal treasury via the treasurers beyond the river, and marks the emphatic 'I, even I'; Ellicott grounds it in each satrap's local treasury and foretells the qualification to come."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry admires the considerate warrant on the royal revenues — Ezra modest in demand, the king showing great affection for the temple and confidence in the man."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill takes the clause of further expenses for beautifying and adorning the temple."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a draft on the royal treasury",
-   "provision for the unforeseen",
-   "the king's confidence in Ezra",
-   "generosity soon to be capped"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.63
-   }
-  }
- },
- "21": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil marks the emphatic royal self-assertion 'I, even I' and the swift obedience required of the treasurers, and (with Ellicott) notes the command runs straight into the schedule that caps the open draft of v.20."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill identifies the treasurers beyond the river as the receivers of royal tribute west of the Euphrates, toward the land of Israel."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "'I, even I Artaxerxes'",
-   "the treasurers beyond the river",
-   "Ezra's honoured title",
-   "promise turning to provision"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.77
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott weighs the paradox — a restriction 'almost indefinite,' silver perhaps £24,000 — and grounds the grant in Palestine's produce, with salt unlimited because plentiful near the Dead Sea; Keil glosses the cor as the older chomer (1 Kings 5:2; Ezekiel 45:14)."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gives the measures their content — the cor above seventy-five gallons, the bath some seven gallons — making the schedule a definite reckoning."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill values the hundred talents at some thirty-five thousand pounds, chiefly (per Jarchi) for the offerings."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the schedule of provision",
-   "a ceiling almost indefinite",
-   "salt without measure",
-   "Judea's taxes for Judea's altar"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.95
-   }
-  }
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks 'the God of heaven' twice and the king's deprecation of wrath, dates the seventh year to 458 B.C. amid Persia's reverses in Egypt, and notes the eighteen sons; Keil reads the verse as the ground of the whole authorisation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke enters the royal motive — Artaxerxes believed himself God's appointed and feared the kingdom cut off from his posterity if the work were neglected."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill grounds 'whatsoever is commanded by the God of heaven' in the law given by Moses."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the God of heaven",
-   "a heathen king's fear of wrath",
-   "the realm and his sons",
-   "worship as a nation's safety"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.23
-   }
-  }
- },
- "24": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Gill",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks the emphatic 'we certify you' freeing the whole temple staff from every impost; Keil addresses it to the treasurers, forbidding toll, tribute, or custom on any servant of the house."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill notes the king's exact knowledge of the distinct offices — priests, Levites, singers, porters, Nethinim — so the exemption is granted with understanding."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke supplies the fairness: men with no private revenue could not reasonably be taxed."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry draws the honour and its bound — dignity and freedom to serve, but only for need, not for trade and merchandise."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "tax exemption of the ministry",
-   "the ordered temple staff",
-   "justice, not favouritism",
-   "a privilege tied to the calling"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.33
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Ellicott restrict 'all the people beyond the river' by 'such as know the laws of thy God' — Ezra made supreme over the Jewish population, with judges of their own nation, and charged both to judge and to teach."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry counts this the crowning favour — self-government under judges of Ezra's nomination, encouraged even to make proselytes by teaching the law."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill hears in 'the wisdom of thy God in thine hand' both Ezra's God-given wisdom and the law itself, framed with highest wisdom."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: the wisdom God put in Ezra's heart, shown in the works of his hand, to order the judicature of his people."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "judges for the Jews",
-   "wisdom and law in his hand",
-   "self-rule under the divine law",
-   "judging and teaching"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1285,44 +917,528 @@
    }
   }
  },
+ "19": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the vessels were new gifts, not those Cyrus returned, and that the Aramaic asks for the full number to be delivered and dedicated."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch tie the vessels to the offerings of chapter 8 and read before the God of Jerusalem as an abbreviated expression."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says these vessels were given over and above what Cyrus restored, so the temple received its own with interest."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the vessels for the service",
+   "before the God of Jerusalem",
+   "gifts added to Zerubbabel’s"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.49
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the extra needs are for beautifying and ornamenting the temple, drawn from the king’s exchequer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read expenses beyond the gifts defrayed from the royal treasury; Ellicott notes the local satrap treasury and that qualifications follow."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the reparation, adorning or completing of the house; Henry says the warrant was considerate, kind and a sign of confidence in Ezra."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "whatsoever more shall be needful",
+   "the king’s treasure house",
+   "a warrant on the treasurers"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.44
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill calls the treasurers the receivers of tribute and says the apparent blank grant is limited by the verses that follow."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read an order that whatever Ezra requires be done immediately; Ellicott says the large powers are qualified by what follows."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sees the grant as considerate, with Ezra modest in his demand."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the treasurers beyond the river",
+   "whatsoever Ezra shall require",
+   "a grant limited"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.37
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the measures, with Jarchi on the use of each, and says salt is cheap and used in all offerings."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and JFB give the weights and measures and treat the amounts as a limit; JFB add that the commission concerned the temple and not the walls."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the talent and the measures."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says salt was of mean price and of necessary use in all sacrifices."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "a hundred talents of silver",
+   "wheat, wine, oil and salt",
+   "the limit set",
+   "the temple, not the walls"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.52
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the commanded service is the law given by Moses and that neglect by the king’s treasurers would bring wrath."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the king believed himself appointed by God to do the work and feared the loss of his kingdom if he did it ill."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott calls the God of heaven the strongest ground for the grant and notes the historical date; Keil and Delitzsch read the word for diligently as Persian for exact and compare 6:10; JFB see a persuasion in the Persian court of God’s providence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the danger was discerned by natural light and by Ezra’s information; Henry marks the king’s honour for God, his strictness to the law and his fear of wrath."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the God of heaven",
+   "why should there be wrath",
+   "diligently done",
+   "the king and his sons"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.22
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the king knew the distinct offices and that heathen custom freed priests from taxes, so that ministers could attend divine service freely."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the ministers had no private revenues, so taxing them would be unreasonable."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott marks the emphatic exemption of the entire ministry; Keil and Delitzsch read the temple servants broadly and compare Antiochus; JFB read it as the royal sanction of the law."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the exemption honoured them and let them serve with more cheerfulness, covering only what their ministry needed."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "no toll, tribute or custom",
+   "ministers of the house of God",
+   "exemption of the temple servants"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.18
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the wisdom as God’s law and the judges as those the law directs, with Jarchi’s alternative that Ezra’s wisdom exceeded theirs."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott limit the jurisdiction to Jews and read the teaching of Jews who had left the law; Ellicott gives Ezra supreme authority in the province."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Wesley read wisdom as God’s gift in Ezra’s heart and works, or the law; Henry reads the teaching as making proselytes."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whom is Ezra told to teach?",
+    "sides": [
+     {
+      "position": "Jews who had lived among the heathen and not made the law their rule",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "the heathen, by way of making proselytes",
+      "holders": [
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "ignorant judges (Jarchi, reported by Gill)",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "magistrates and judges",
+   "the wisdom of thy God",
+   "teach them that know not",
+   "jurisdiction beyond the river"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.78
+   }
+  }
+ },
  "26": {
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the penalties by the nature of the crime, and the law of the king as civil, with the alternative that it is this decree."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil identifies 'the law of the king' with the present edict and glosses banishment as a 'rooting out'; Ellicott stresses that civil authority is here added to religious, an unusual combination in one man demanding express statement."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the law of the king as the present edict; Ellicott and JFB set out the combined authority."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: the penalties cover almost every species of punishment in a civilised state, and with this verse the Aramaic portion ends; Wesley wonders what David himself could have done more for God's honour."
+    "summary": "Clarke says the penalties cover almost every punishment of a civilised state; Wesley asks what David himself could have done more."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill weighs two offenders — the judge who fails to execute justice, or the people who disobey God's law and the king's."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole limits the king’s law to these matters, not the empire’s civil laws; Henry says the judges had the sword but no power to make new laws."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is “the law of the king”?",
+    "sides": [
+     {
+      "position": "this decree, the commission entrusted to Ezra",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "the king’s civil law, or this decree giving the Jews power to execute their own laws",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "God’s law become the king’s by his sanction, concerning these matters, not the empire’s civil laws",
+      "holders": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "penal enforcement",
-   "the law of God and of the king",
-   "civil joined to religious power",
-   "the end of the Aramaic letter"
+   "the law of thy God and the law of the king",
+   "death, banishment, confiscation, imprisonment",
+   "civil authority added to religious"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1340,53 +1456,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.06
+    "expansion": 0.94
    }
   }
  },
  "27": {
   "voices": [
-   "Matthew Henry",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry marks the doxology in place of 'God save the king' — God put the thing into the king's heart, for he works in us to will and to do — and locates the temple's true beauty in ordinances rightly administered, not gilding."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Ezra rightly took the decree to come from God, who works in the king to will and to do."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes 'beautify' as the general restoration and the ejaculation as Ezra's own artless devotion (like Nehemiah's); Keil measures how Artaxerxes went beyond Cyrus and Darius in granting the community its own jurisdiction."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: this is Ezra's thanksgiving to God for the whole decree."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the thanksgiving as for beautifying the house and the re-establishment of the community’s religious life; Ellicott and JFB hear Ezra’s private devotion."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: Ezra cannot proceed in his story without inserting this thankful acknowledgment of God's goodness."
+    "prevalence": "single",
+    "summary": "Wesley says Ezra cannot proceed without acknowledging God’s goodness to him and the people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says we must own God’s hand in every good thing in ourselves, in rulers and in princes who encourage religion."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "blessed be the Lord",
-   "God in the king's heart",
-   "the true beautifying of the temple",
-   "grace traced to its source"
+   "Blessed be the Lord God of our fathers",
+   "God put it into the king’s heart",
+   "to beautify the house",
+   "Ezra’s thanksgiving"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1404,54 +1521,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.53
+    "expansion": 0.49
    }
   }
  },
  "28": {
   "voices": [
    "John Gill",
-   "Charles Ellicott",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Matthew Henry",
+   "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke admires the amiable piety that points past the king to the Lord God of the fathers as the true agent; Wesley draws the lesson — with God's hand we are bold, without it weak as water, and God must have all the glory."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Ezra was animated by divine favour and gathered chief men by showing them the decree."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say Ezra gathered the heads of houses because their decision would be the rule for their families; Ellicott marks the honour done him as God’s mercy."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Ellicott makes Ezra's ascription of court-honour to God's mercy the key to his humility; Keil notes the strengthened Ezra gathered the chief men of Israel to go up with him, as the next chapter records."
+    "summary": "Clarke sees in Ezra’s reflections a most amiable spirit of piety; Wesley says all the glory belongs to God."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry sharpens the humility — the king eyed Ezra's merit, but Ezra, though a man of courage, ascribes preferment and strength wholly to God's mercy and hand."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill details the mercy: favour before king, counsellors, and nobles to carry the offerings, bear the commands, and lead up the willing Jews."
+    "prevalence": "single",
+    "summary": "Henry says Ezra, a man of courage, ascribed it to God’s hand, not his own heart."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "mercy before the king",
-   "strengthened by God's hand",
-   "courage ascribed to God",
-   "gathering the chief men"
+   "I was strengthened",
+   "chief men gathered",
+   "the hand of the Lord my God upon me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1469,49 +1586,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Recorded expansion (0.36x) is misleading in the OTHER direction from the usual span problem: 692 of this key's 1342 words are StudyLight page chrome — navigation furniture (“Apocalyptic Books NASB KJV HCS … Bible Lexicons”) attributed to Ellicott where the scrape overran the commentary into the site footer. Against the ~650 real source words the true ratio is about 0.73x. Chrome SUPPRESSES a stretch signal rather than raising a false one.",
-    "expansion": 0.36
+    "expansion": 1.14
    }
   }
  },
  "2": {
   "voices": [
+   "John Gill",
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
    "Matthew Henry",
+   "Matthew Poole",
    "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil lays out the priestly line to Aaron; Ellicott sets the omitted names under the genealogical law by which every ancestor is a 'father' and every descendant a 'son,' the links of 1 Chronicles 6 easily supplied."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott explain the dropped generations by the habit of shortening long lists and by the genealogical law of father and son."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names the six generations left out and points to 1 Chronicles 6 to supply them."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "minority",
-    "summary": "Clarke counts sixteen generations here against twenty-two in 1 Chronicles 6:3ff., the gap to be filled between Meraioth (6:7) and Azariah son of Johanan (6:10)."
+    "summary": "Clarke counts sixteen generations here against twenty-two in Chronicles and supplies the missing ones from there; Wesley says the omitted persons may be read in 1 Chronicles."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "minority",
-    "summary": "Henry (with Wesley) notes the line carried up to Aaron with many names dropped for brevity, and reads the descent as God's fitting of a man for eminent service, as Moses in Egypt."
+    "summary": "Henry and Poole say the line runs up to Aaron with many names left out for brevity."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the Aaronic pedigree",
-   "genealogical compression",
-   "descent from Aaron",
-   "the credential of the reformer"
+   "omitted generations",
+   "Ezra from Aaron"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1529,7 +1651,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.03
+    "expansion": 20.05
    }
   }
  }
