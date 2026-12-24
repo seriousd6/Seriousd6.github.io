@@ -161,6 +161,7 @@
           '<div class="set-grp__head">' +
             '<span class="set-grp__label">' + g.label + '</span>' +
             '<span class="set-grp__size">' + sizeText(g) + '</span>' +
+            '<button class="set-grp__rm" id="grp-rm-' + g.id + '" type="button">Remove</button>' +
           '</div>' +
           '<div class="set-grp__desc">' + g.desc + '</div>' +
           '<div class="set-grp__barwrap" id="grp-barwrap-' + g.id + '" style="display:none">' +
@@ -172,7 +173,6 @@
             (current ? 'Downloaded' : stored ? 'Update available' : 'Not stored') + '</span>' +
           '<div class="set-grp__btns">' +
             '<button class="set-btn set-btn--dl" id="grp-dl-' + g.id + '" type="button">Download</button>' +
-            '<button class="set-btn set-btn--rm" id="grp-rm-' + g.id + '" type="button">Remove</button>' +
           '</div>' +
         '</div>';
       $('grp-dl-' + g.id).addEventListener('click', function () { download(g.id); });

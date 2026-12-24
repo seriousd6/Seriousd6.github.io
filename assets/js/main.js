@@ -159,6 +159,9 @@
       // /progress/ and /bookmarks/, which left the menu in Step 11).
       var also = (a.getAttribute('data-also') || '').split(' ').filter(Boolean);
       var here = _norm(window.location.href.split(/[?#]/)[0]);
+      // A link to a part of a page (Use offline: /settings/#offline) is current only on that part.
+      if (a.hash && a.hash !== window.location.hash) return;
+      if (!a.hash && a.pathname === window.location.pathname && window.location.hash && sidebar.querySelector('a[href="' + a.getAttribute('href') + window.location.hash + '"]')) return;
       if (isActive(a.href) || also.some(function (p) { return here === _norm(_r(p.replace(/^\//, ''))); })) {
         a.setAttribute('aria-current', 'page');
         if (a.classList.contains('sb-group-btn')) a.classList.add('is-active');

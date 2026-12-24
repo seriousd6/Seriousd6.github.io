@@ -63,7 +63,18 @@ const offlineGroups = JSON.parse(fs.readFileSync('data/offline-manifest.json', '
     .set-grp__status--done { color: #1d7a4d; font-weight: 600; }
     .set-grp__status--working { color: var(--color-primary); }
     .set-grp__btns { display: flex; gap: 0.35rem; }
-    .set-grp__btns .set-btn { padding: 0.3rem 0.7rem; font-size: 0.75rem; }
+    /* 44 px buttons (Apple HIG, WCAG 2.5.5); Remove sits apart, at the end of the title line, as a
+       quiet text button, so a tap meant for Download cannot land on it (UX review mockup G). */
+    .set-grp__btns .set-btn { min-height: 44px; min-width: 7.5rem; padding: 0.5rem 1rem; font-size: 0.85rem; }
+    .set-grp__rm {
+      font-family: var(--font-ui); font-size: 0.8rem; color: var(--color-muted); background: none;
+      border: 0; padding: 0 0.4rem; margin: -0.6rem 0 -0.6rem auto; min-height: 44px; cursor: pointer;
+      text-decoration: underline; text-underline-offset: 2px;
+    }
+    .set-grp__rm:hover:not(:disabled) { color: var(--color-ember); }
+    .set-grp__rm:disabled { visibility: hidden; } /* kept in the line so showing it moves nothing */
+    .set-summary .set-btn { min-height: 44px; }
+    #offline { scroll-margin-top: 1rem; }
 
     .set-nosw, .set-err {
       font-family: var(--font-ui); font-size: 0.85rem; color: var(--color-ember);
@@ -114,14 +125,12 @@ const offlineGroups = JSON.parse(fs.readFileSync('data/offline-manifest.json', '
         </script>
       </section>
 
-      <section class="set-section">
-        <h2 class="set-section__title">Offline data</h2>
+      <section class="set-section" id="offline">
+        <h2 class="set-section__title">Use offline</h2>
         <p class="set-section__note">
-          The app stays light by default: only the pages and passages you open are saved for offline
-          use, which keeps things fast on mobile data. To have a whole part of the site without a
-          connection, its pages and everything they use, download it below; download every part
-          for the whole site. You can remove any part later to free up space. Everything is stored
-          privately on this device.
+          Keep the site on this device. Download a part below and its pages open with no connection;
+          download everything for the whole site. Pages you have opened are saved already. Downloads
+          stay private on this device, and each part can be removed later to free up space.
         </p>
 
         <div class="set-nosw" id="set-nosw" style="display:none">
@@ -139,12 +148,12 @@ const offlineGroups = JSON.parse(fs.readFileSync('data/offline-manifest.json', '
         <div id="set-groups">{offlineGroups.map((g) => (
           <div class="set-grp" data-grp={g.id}>
             <div class="set-grp__main">
-              <div class="set-grp__head"><span class="set-grp__label" set:html={g.label}></span><span class="set-grp__size">&nbsp;</span></div>
+              <div class="set-grp__head"><span class="set-grp__label" set:html={g.label}></span><span class="set-grp__size">&nbsp;</span><button class="set-grp__rm" type="button" disabled>Remove</button></div>
               <div class="set-grp__desc" set:html={g.desc}></div>
             </div>
             <div class="set-grp__side">
               <span class="set-grp__status">&nbsp;</span>
-              <div class="set-grp__btns"><button class="set-btn set-btn--dl" type="button" disabled>Download</button><button class="set-btn set-btn--rm" type="button" disabled>Remove</button></div>
+              <div class="set-grp__btns"><button class="set-btn set-btn--dl" type="button" disabled>Download</button></div>
             </div>
           </div>
         ))}</div>
