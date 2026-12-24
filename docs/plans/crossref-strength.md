@@ -61,8 +61,8 @@ every source is a signal to be weighed, not a verdict.
 ## Pieces
 
 - [x] BSB cross-references extracted (`scripts/crossrefs/build-bsb-refs.py`)
-- [ ] Signals for every link
-- [ ] Judged sample, two readers, agreement
+- [x] Signals for every link (`build-strength.py signals`: 303,368 links once each, 35 s)
+- [ ] Judged sample, two readers, agreement (`build-strength.py sample`: 475 links in `data/crossrefs-curated/eval/`, rubric there; two Sonnet judges started 2026-12-23)
 - [ ] Fitted score, tiers, measured precision
 - [ ] Explorer: tiers by default; About page: the method and its numbers
 - [ ] Offer the tiers to B - Reader and B - Mgr
