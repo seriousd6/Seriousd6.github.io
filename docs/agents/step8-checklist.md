@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 224 batches live, 0 written and awaiting review, 3 assigned, 85 open; 4743 of 7638 keys live.**
+**136 of 223 batches live, 0 written and awaiting review, 4 assigned, 83 open; 4743 of 7602 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -67,7 +67,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 43 | romans 1 (14); romans 2 (8); romans 3 (10) | 32 | live | 49fc485fe |
 | 44 | romans 4 (16); romans 5 (6); romans 6 (8); romans 7 (10) | 40 | live | 49fc485fe |
 | 45 | romans 8 (14); romans 9 (13); romans 10 (7) | 34 | live | 5a233d2ea |
-| 46 | romans 11 (36) | 36 | live | ec5028074 |
+| 46 | romans 11 (36) | 36 | live | this push |
 | 47 | romans 12 (9); romans 13 (4); romans 14 (7) | 20 | live | 5a233d2ea |
 | 48 | romans 15 (22); romans 16 (13) | 35 | live | ec5028074 |
 | 49 | 1corinthians 1 (11); 1corinthians 2 (8); 1corinthians 3 (8); 1corinthians 4 (9) | 36 | live | ec5028074 |
@@ -159,10 +159,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
 | 190 | 2kings 16 (4); 2kings 17 (7); 2kings 18 (14) | 25 | assigned | B - Reader helper, 2026-12-24 |
-| 191 | 2kings 19 (36) | 36 | assigned | B - Reader helper, 2026-12-24 |
 | 192 | 2kings 20 (20); 2kings 21 (3); 2kings 22 (2); 2kings 23 (5); 2kings 24 (4); 2kings 25 (3) | 37 | assigned | B - Reader helper, 2026-12-24 |
-| 193 | nehemiah 1 (11); nehemiah 2 (4); nehemiah 3 (10); nehemiah 4 (3); nehemiah 5 (3); nehemiah 6 (4); nehemiah 7 (5) | 40 | open |  |
-| 194 | nehemiah 8 (3); nehemiah 9 (4); nehemiah 10 (7); nehemiah 11 (10); nehemiah 12 (10) | 34 | open |  |
+| 193 | nehemiah 1 (11); nehemiah 2 (4); nehemiah 3 (10); nehemiah 4 (3); nehemiah 5 (3); nehemiah 6 (4); nehemiah 7 (5) | 40 | assigned | B - Reader helper, 2026-12-24 |
+| 194 | nehemiah 8 (3); nehemiah 9 (4); nehemiah 10 (7); nehemiah 11 (10); nehemiah 12 (10) | 34 | assigned | B - Reader helper, 2026-12-24 |
 | 195 | nehemiah 13 (20) | 20 | open |  |
 | 196 | esther 1 (4); esther 2 (4); esther 3 (3); esther 4 (4); esther 5 (3); esther 6 (14); esther 7 (3); esther 8 (4); esther 9 (6); esther 10 (1) | 46 | open |  |
 | 197 | ezra 1 (2); ezra 2 (30); ezra 3 (2); ezra 4 (5) | 39 | open |  |
