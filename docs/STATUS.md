@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: 2 Kings 1–9 live (batches 185 and 186, 71 passages). N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: 1 Kings 19–22 live (batch 184, 27 passages); 1 Kings complete. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: 1 Kings 11–18 live (batches 182 and 183, 93 passages). N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: 1 Kings 1–5 and 8–10 live (batches 179 and 181, 70 passages); Ephesians 5:32 is now the seat for marriage as a sacrament. N - theology's changes are in.)
