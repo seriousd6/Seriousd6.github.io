@@ -113,6 +113,31 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
 - Never cut a voice's own reading to avoid a pointer or because it "could be misread". A cut needs an
   editorial reason: a digression, a duplicate, length, or a paraphrase of someone else (N - theology,
   2026-12-24).
+- Further cut reasons: off verse; whole-people; jab; unverifiable; misfiled; conjecture against the
+  received text with no manuscript (an "interpolation", a "later hand", an "anachronism"). Not reasons:
+  "speculation", "polemic", "contempt for a class", "whole-sex", "millennial", "passing". Women are not a
+  people: a voice's reading of a verse about women stays, attributed, unless length or duplicate
+  (N - theology, 2026-12-24).
+- Our voice never frames the voices: no "the voices differ/agree/read", "draws careful comment", "is
+  read in several ways", "Whatever the reading", and no framing questions ("Is he alive or dead?"). Our
+  voice may state the text's plain sense ("Yet it had real glory", 2 Corinthians 3:7); a disputed or
+  doctrinal reading keeps its owners' names ("which Clarke and Poole read as cunning"). Labels such as
+  "Verse 20 is taken two ways:" are fine (N - theology, 2026-12-24).
+- Pointer rulings (N - theology, 2026-12-24): confession (James 5:16) only for confession to a minister,
+  absolution or satisfaction, never inward penitence; the coercion sentence only where a voice argues FOR
+  the magistrate forcing religion; a voice's Eucharistic sacrifice, even in allegory, takes the Supper
+  pointer; extent of the atonement points to 1 Timothy 2:5 in the synthesis (2:6 in the Full
+  Treatments); perseverance in the synthesis is seated at Galatians 5:4; God hardening, infatuating or not
+  enlightening takes the full form (providence and sin, Genesis 45:5; grace and the will, Ephesians 1:5)
+  if kept, and length is a valid reason to cut it near the ceiling. Synthesis: once per chapter per topic,
+  never to a seat in the same chapter. Full Treatments: once per pericope, never to a seat in the same
+  pericope.
+- Full Treatment seats added (N - theology, 2026-12-24): providence and sin, Matthew 10:29; priesthood,
+  1 Peter 2:5; Sabbath, Colossians 2:16; sin in believers, 1 John 1:8; mortal and venial, 1 John 5:16-17;
+  the one Mediator, 1 Timothy 2:5; extent of the atonement, 1 Timothy 2:6; ordination, 1 Timothy 4:14;
+  rapture, 1 Thessalonians 4:17; Antichrist, 2 Thessalonians 2:3 (the Pope as Peter's successor is
+  Catechism 882; the Antichrist 675-676); punishment of the impenitent, 2 Thessalonians 1:9; sharing in
+  the divine nature, 2 Peter 1:4.
 - Groups that approve what Scripture calls sin are never shown as a Christian option.
 - Never present a voice's private speculation as the church's teaching. Never suggest a Gospel is in
   error or that Jesus was mistaken; give the voices' harmonies.
