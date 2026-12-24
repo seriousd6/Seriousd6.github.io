@@ -29,7 +29,7 @@
 
 | # | Book | T | Ch | Full Treatment |
 |---:|------|:--:|--:|:--------------:|
-| 1 | Genesis | OT | 50 | 🟨 1-11 of 50, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-11 |
+| 1 | Genesis | OT | 50 | 🟨 1-25 of 50, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-25 |
 | 2 | Exodus | OT | 40 | ⬜ |
 | 3 | Leviticus | OT | 27 | ⬜ |
 | 4 | Numbers | OT | 36 | ⬜ |
@@ -51,7 +51,7 @@
 | 20 | Proverbs | OT | 31 | ⬜ |
 | 21 | Ecclesiastes | OT | 12 | ⬜ |
 | 22 | Song of Solomon | OT | 8 | ⬜ |
-| 23 | Isaiah | OT | 66 | 🟨 1-12 of 66, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-12 |
+| 23 | Isaiah | OT | 66 | 🟨 1-27 of 66, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-27 |
 | 24 | Jeremiah | OT | 52 | ⬜ |
 | 25 | Lamentations | OT | 5 | ⬜ |
 | 26 | Ezekiel | OT | 48 | ⬜ |
