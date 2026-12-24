@@ -1545,7 +1545,7 @@ CHECKS.push({ name: 'Search window: a quoted verse comes first, Enter opens it',
     if (!await type('augustine') || document.querySelector('.qs__kind').textContent === 'Verse') bad.push('a single word shows a verse first');
     return bad; })()` });
 // (Mockup E): the connections chip says "3 links" and is 28 px tall; adding it moves no line.
-CHECKS.push({ name: 'Reader: connections chips say what they count, at a size to tap', url: '/read/?ref=John+3', phone: true, ready: `document.querySelectorAll('.reader-echo-marker').length > 3`,
+CHECKS.push({ name: 'Reader: connections chips say what they count, at a size to tap', url: '/read/?ref=John+3', phone: true, fresh: true, ready: `document.querySelectorAll('.reader-echo-marker').length > 3`,
   test: `(() => { const bad = [], m = [...document.querySelectorAll('.reader-echo-marker')];
     const txt = (e) => (e.querySelector('.reader-echo-marker__count') || e).textContent.trim(), odd = m.filter(e => !/^\\d+ links?$/.test(txt(e))); if (odd.length) bad.push(odd.length + ' chips do not say "N links": ' + txt(odd[0]));
     const small = m.filter(e => e.getBoundingClientRect().height < 27.5); if (small.length) bad.push(small.length + ' chips under 28 px: ' + Math.round(small[0].getBoundingClientRect().height));
