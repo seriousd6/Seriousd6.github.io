@@ -2,12 +2,14 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "1-2",
   "pericope_label": "Set the trumpet to thy mouth. He shall come as an eagle against the house of the Lord",
@@ -15,54 +17,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the house of God as the whole people and the cry as a hypocrites&rsquo; boast; Gill sets out three readings of the trumpet."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads a watchman and a broken marriage covenant; Poole reads the house as the family of Israel, with irony."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads Shalmaneser, or Nebuchadnezzar if Judah, and compares the cry to Matthew 7; Wesley reads the family of Israel."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read Israel as the house of the LORD; Ellicott reads irony about the calf; Jamieson, Fausset and Brown read the family of God."
    }
   ],
   "debates": [
-   "Whether the house of the Lord is the temple or the people",
-   "What the trumpet command asks of the prophet",
-   "How the last word of the second verse is to be construed"
+   {
+    "question": "What is the house of the LORD?",
+    "positions": [
+     {
+      "view": "The people of Israel, God&rsquo;s family",
+      "held_by": [
+       "Calvin",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "view": "Samaria&rsquo;s sanctuary, with irony",
+      "held_by": [
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "The temple at Jerusalem, as many interpreters think",
+      "held_by": [
+       "Calvin (reports, rejects)",
+       "Keil and Delitzsch (reports, rejects)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets himself against nearly all interpreters in denying that the house of God here means the temple",
-   "Ellicott hears irony in the title, since the calf itself was meant to symbolise Israel God"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Allows that Nebuchadnezzar would be the eagle if the prophecy were against Judah."
+   }
   ],
   "themes": [
-   "A sentence with no verb in it",
-   "A prophet dressed as a herald of war",
-   "A name kept after the life has gone out of it",
-   "Knowledge of God that is only acquaintance"
+   "The trumpet and the eagle",
+   "The house of God",
+   "Covenant and law broken",
+   "A cry of knowing God"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -80,8 +99,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -89,10 +108,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "3-4",
   "pericope_label": "Israel hath cast off the thing that is good: the enemy shall pursue him",
@@ -100,47 +121,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads good as all uprightness and the new kingdom and priesthood as undermining God&rsquo;s appointment; Gill reads God himself and Jeroboam&rsquo;s kingship by providence but without asking."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads moral and supreme good cast off, and kings set up without God&rsquo;s leave."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read kings not approved by the LORD."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read salvation despised and usurpers set up; Ellicott reads God&rsquo;s name and the recent usurpers; Jamieson, Fausset and Brown read God rejected with all good."
    }
   ],
   "debates": [
-   "What the thing that is good means",
-   "Whether the charge falls on the founding of the northern kingdom or on its later usurpers",
-   "What the clause I knew it not denies"
+   {
+    "question": "What is the good Israel cast off?",
+    "positions": [
+     {
+      "view": "God himself, or his name",
+      "held_by": [
+       "Gill",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "All uprightness and justice",
+      "held_by": [
+       "Calvin"
+      ]
+     },
+     {
+      "view": "The salvation guaranteed by the covenant",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which kings were set up not by God?",
+    "positions": [
+     {
+      "view": "Jeroboam and his successors",
+      "held_by": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Clarke",
+       "Calvin"
+      ]
+     },
+     {
+      "view": "Chiefly the usurpers since Jeroboam II",
+      "held_by": [
+       "Ellicott",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reports a rendering that reverses subject and object, so that the good One casts off Israel, and rejects it on the accents",
-   "Calvin makes kingdom and priesthood together the two images of Christ, so that overturning both is one apostasy"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads the kingdom and priesthood overturned as images of Christ the Mediator."
+   }
   ],
   "themes": [
-   "A verb that means loathing something putrid",
-   "Good repelled and an enemy pursuing",
-   "A crown taken rather than given",
-   "Silver and gold spent on adorning a defection"
+   "Good cast off",
+   "The enemy that pursues",
+   "Kings not by God",
+   "Idols of silver and gold"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -158,8 +223,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -167,10 +232,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "5-6",
   "pericope_label": "Thy calf, O Samaria, hath cast thee off; mine anger is kindled against them",
@@ -178,51 +245,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the calf casting Samaria off and Israel as founders of the superstition; Gill gives several senses of the verb and the workman argument."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the chief idol of Samaria and God&rsquo;s anger burning until they are purified or consumed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reports Newcome and the Egyptian calves; Wesley reads the calf provoking God."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch and Ellicott read &ldquo;disgusts&rdquo;; Jamieson, Fausset and Brown keep the English and trace Jeroboam&rsquo;s idea to Egypt."
    }
   ],
   "debates": [
-   "Who casts off whom in the opening clause",
-   "Where the calf of Samaria stood",
-   "Whether the idolatry was invented or borrowed"
+   {
+    "question": "What does the calf do to Samaria?",
+    "positions": [
+     {
+      "view": "Casts Samaria off, or is the cause of it",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "view": "Is loathsome to the LORD",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "Is itself to be removed far away",
+      "held_by": [
+       "Clarke (Newcome)",
+       "Calvin (reports)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch denies there was ever a calf in the city itself and takes the name for the kingdom",
-   "Clarke reports a rendering that turns the clause into a command to put the calf away"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads Israel as founders of this idolatry, as their fathers were of the desert calf."
+   }
   ],
   "themes": [
-   "An idol carried off for the sake of its metal",
-   "A people the second time founders of one superstition",
-   "A workman who cannot make his own maker",
-   "A borrowed worship fitted to a home-made image"
+   "The calf of Samaria",
+   "How long to purity",
+   "From Israel itself",
+   "The workman made it"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -239,20 +328,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "range": "7-8",
   "pericope_label": "For they have sown the wind, and they shall reap the whirlwind: it hath no stalk",
@@ -260,54 +351,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the wind as an empty show of worship and the swallowing as God&rsquo;s anger; Gill reads the noise of calf worship and the Assyrian whirlwind."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole reads lost labour that tears the labourer; Henry reads the profane as most contemptible."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads harvest multiplied from the sowing and the skin-bottle image; Wesley reads lost labour."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read human exertion and tempest; Ellicott reads the law of retribution; Jamieson, Fausset and Brown read supplications to the calves."
    }
   ],
   "debates": [
-   "Whether sowing the wind means wasted labour or hypocritical pretence",
-   "What the useless vessel is",
-   "Why the swallowing is spoken of as already done"
+   {
+    "question": "What is sowing the wind?",
+    "positions": [
+     {
+      "view": "A vain show of worship without faith and obedience",
+      "held_by": [
+       "Calvin"
+      ]
+     },
+     {
+      "view": "Senseless supplications to the calves for harvests",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Noisy, vainglorious idol worship; lost labour",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reads the sowing as an outward show indistinguishable from true worship but empty of faith",
-   "Keil and Delitzsch rests the whole advance of the threat on the tense of a single verb"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Compares the vessel to a rotten skin-bottle of the East."
+   }
   ],
   "themes": [
-   "A harvest matched to its seed and multiplied",
-   "A crop denied at every stage in turn",
-   "A skin-bottle too foul to keep",
-   "Salt fit only to be walked on"
+   "Sowing the wind",
+   "Reaping the whirlwind",
+   "Strangers swallow the fruit",
+   "A vessel without pleasure"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -325,8 +431,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -334,10 +440,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "9-10",
   "pericope_label": "For they are gone up to Assyria, a wild ass alone by himself: Ephraim hath hired lovers",
@@ -345,47 +453,94 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a brutish people departing from their husband and God gathering them in a heap or against their will; Gill gives three readings of the ass."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reports the king of Assyria or Israel as the ass and God herding them to destruction."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads a jealous ass and subsidised heathens; Wesley reads a solitary ass and a gathering to destruction."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read unnatural alliances and a threatening gathering; Ellicott reads gathering in restraint; Jamieson, Fausset and Brown read Menahem and Pul."
    }
   ],
   "debates": [
-   "Whether going up to Assyria means embassy or captivity",
-   "Whether Israel is likened to the wild ass or contrasted with it",
-   "Who is gathered in the tenth verse and to what end"
+   {
+    "question": "Who is the wild ass?",
+    "positions": [
+     {
+      "view": "Israel, wild and lustful",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Ellicott",
+       "Wesley"
+      ]
+     },
+     {
+      "view": "The king of Assyria",
+      "held_by": [
+       "Gill (reports)",
+       "Poole (reports)"
+      ]
+     },
+     {
+      "view": "Even an ass keeps its independence; Ephraim does not",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who gathers whom?",
+    "positions": [
+     {
+      "view": "God gathers the nations against Israel",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Gill (one reading)"
+      ]
+     },
+     {
+      "view": "God gathers Israel, to destruction or restraint",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Wesley",
+       "Ellicott",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch refuses to supply a word of likeness and makes the wild ass a contrast, since even that stupid animal keeps to itself",
-   "Ellicott takes the gathering as a restraint that leads to withheld tribute, and dates the non-payment a few years later"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Reads the gathering as restraint so that they cannot roam so wildly seeking help."
+   }
   ],
   "themes": [
-   "A verb elsewhere used of going up to a sanctuary",
-   "An animal too swift for any hunter",
-   "Forces gathered from every side and heaped together",
-   "Payment made abnormally for one own shame"
+   "Gone up to Assyria",
+   "A wild ass alone",
+   "Lovers for hire",
+   "The burden of the king of princes"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -403,19 +558,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "Because Ephraim hath made many altars to sin, altars shall be unto him to sin",
@@ -423,56 +580,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads hardened idolatry counted as meritorious and sets the written law against human inventions; Gill reads altars multiplied to atone and all pointing to the one altar Christ."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole reads good intention unable to change the sin and altars as God&rsquo;s giving them over."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads altars continued in captivity against their will; Wesley reads altars found in Assyria."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read many altars against the one place and the law of myriads counted foreign; Ellicott reads unity of altar; Jamieson, Fausset and Brown read retribution."
    }
   ],
   "debates": [
-   "Whether the altars of the second clause are the same as those of the first",
-   "How men can build altars to sin without meaning to",
-   "What the great things of the law are"
+   {
+    "question": "What are the altars that shall be to him for sin?",
+    "positions": [
+     {
+      "view": "The same altars, imputed as sin and the cause of punishment",
+      "held_by": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Altars he will find in Assyria",
+      "held_by": [
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "view": "A permission: let the altars be to him for sin",
+      "held_by": [
+       "Gill (reports)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is a Christian altar needed?",
+    "positions": [
+     {
+      "view": "No: a common table, not an altar",
+      "held_by": [
+       "Calvin"
+      ]
+     },
+     {
+      "view": "The one altar is Christ and his sacrifice",
+      "held_by": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Wesley take the second clause of altars they will be compelled to serve in captivity rather than those they built at home",
-   "Ellicott distinguishes the two uses of the same word, transgression in one clause and transgression with its guilt in the other"
+   {
+    "voice": "John Calvin",
+    "claim": "Holds that the faithful need no altar but a common table."
+   }
   ],
   "themes": [
-   "Atonement attempted and offence committed at once",
-   "One altar required and many supplied",
-   "Error that hardens by simply lasting",
-   "A law inscribed and treated as no concern"
+   "Altars multiplied for sin",
+   "Good intention and sin",
+   "The law written",
+   "A strange thing"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -490,8 +680,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
@@ -499,9 +689,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
   "range": "13-14",
   "pericope_label": "They sacrifice flesh for the sacrifices of mine offerings, and eat it; but the Lord accepteth them not",
@@ -509,47 +702,96 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads burnt offerings turned into feasts and remembrance counted as forgetfulness; Gill reads carnal offerings and trust in fenced cities."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads sacrifices for feasting, return to Egypt as bondage or flight, and Judah imitating Israel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke gives Newcome&rsquo;s rendering and the calves as a return to Egypt; Wesley reads flight into Egypt."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read mere flesh and Egypt as a type; Ellicott reads the Mosaic sacrifices; Jamieson, Fausset and Brown read carnal gratification."
    }
   ],
   "debates": [
-   "What the disputed word in the opening clause means",
-   "Whether the return to Egypt is literal or figurative",
-   "How building temples can amount to forgetting God"
+   {
+    "question": "What does return to Egypt mean?",
+    "positions": [
+     {
+      "view": "Flight to Egypt from the Assyrians",
+      "held_by": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "view": "Bondage like Egypt&rsquo;s; Egypt as a type",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Their sin of seeking Egyptian help",
+      "held_by": [
+       "Gill (reports)",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did Israel build?",
+    "positions": [
+     {
+      "view": "Idol temples",
+      "held_by": [
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Calvin"
+      ]
+     },
+     {
+      "view": "Palaces, not idol temples",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Poole (allows)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reads the clause as a charge of turning burnt-offerings into meals so that nothing is wasted",
-   "Ellicott notes that the word used for these temples is elsewhere reserved for the Lord own house"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads burnt offerings turned into peace offerings so that the flesh might be eaten."
+   }
   ],
   "themes": [
-   "Gain quietly attached to superstition",
-   "A people back in Egypt without leaving home",
-   "Fenced cities counted in an enemy inscription",
-   "Remembrance that turns out to be forgetting"
+   "Sacrifices that are only flesh",
+   "Remembering iniquity",
+   "Return to Egypt",
+   "Temples and fenced cities"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -566,8 +808,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  }

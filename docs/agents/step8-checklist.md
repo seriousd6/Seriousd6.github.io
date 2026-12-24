@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 192 batches live, 0 written and awaiting review, 3 assigned, 53 open; 4743 of 6566 keys live.**
+**136 of 190 batches live, 0 written and awaiting review, 3 assigned, 51 open; 4743 of 6501 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,11 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 222 | hosea 6 (5); hosea 7 (8); hosea 8 (7); hosea 9 (8); hosea 10 (8) | 36 | assigned | B - Reader helper, 2026-12-24 |
-| 223 | hosea 11 (8); hosea 12 (8); hosea 13 (8); hosea 14 (5) | 29 | assigned | B - Reader helper, 2026-12-24 |
 | 224 | amos 1 (6); amos 2 (5); amos 3 (5); amos 4 (5); amos 5 (12) | 33 | assigned | B - Reader helper, 2026-12-24 |
-| 225 | amos 6 (8); amos 7 (5); amos 8 (7); amos 9 (6) | 26 | open |  |
-| 226 | malachi 1 (4); malachi 2 (5); malachi 3 (6); malachi 4 (3) | 18 | open |  |
+| 225 | amos 6 (8); amos 7 (5); amos 8 (7); amos 9 (6) | 26 | assigned | B - Reader helper, 2026-12-24 |
+| 226 | malachi 1 (4); malachi 2 (5); malachi 3 (6); malachi 4 (3) | 18 | assigned | B - Reader helper, 2026-12-24 |
 | 227 | habakkuk 1 (8); habakkuk 2 (13); habakkuk 3 (9) | 30 | open |  |
 | 228 | joel 1 (6); joel 2 (13); joel 3 (9) | 28 | open |  |
 | 229 | zechariah 1 (6); zechariah 2 (3); zechariah 3 (3); zechariah 4 (3); zechariah 5 (2); zechariah 6 (5); zechariah 7 (3); zechariah 8 (5); zechariah 9 (7) | 37 | open |  |

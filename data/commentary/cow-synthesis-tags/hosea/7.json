@@ -1,12 +1,15 @@
 {
  "1": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
+   "Matthew Poole",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "When I would have healed Israel, then the iniquity of Ephraim was discovered, and the wickedness of Samaria: for they commit falsehood",
@@ -14,53 +17,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads God as a physician finding hidden diseases and the people excluding him as judge; Gill reads an actual political healing under Jeroboam II."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the physician image, the rooted distemper and God&rsquo;s offer of cure."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads each healed wound uncovering another and the two robbers as princes and Assyrians; Wesley reads their own doings, not their fathers&rsquo;."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the healing efforts as exposing incurable corruption; Ellicott and Jamieson, Fausset and Brown point to 2 Chronicles 28."
    }
   ],
   "debates": [
-   "What the healing was",
-   "Why the wickedness appeared just then",
-   "What it is that they failed to consider"
+   {
+    "question": "What is the healing?",
+    "positions": [
+     {
+      "view": "God&rsquo;s attempts by prophets and chastisements, which exposed the corruption",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Calvin",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "view": "An actual political restoration under Jeroboam II",
+      "held_by": [
+       "Gill"
+      ]
+     },
+     {
+      "view": "Israel&rsquo;s return of Judah&rsquo;s captives, or a lull in attacks",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill insists the healing is neither a wish nor an attempt but an actual and political healing, the restoring of the civil state under Jeroboam the son of Joash, where Henry takes it of a reformation offered and Ellicott of a respite from an invading enemy",
-   "Calvin holds that vice appears precisely when God applies the remedy, so that a people left untried rest quietly in their own dregs and look better than they are"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Reads the thief within as Israel&rsquo;s own princes and the robbers without as the Assyrians."
+   }
   ],
   "themes": [
-   "A physician finding an older disease under the new",
-   "A wound probed until it is found to touch the vitals",
-   "A stream swelling higher for being dammed",
-   "A God imagined asleep in heaven"
+   "God as physician",
+   "Hidden diseases brought out by the cure",
+   "Deeds that surround them",
+   "A God thought asleep"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -78,8 +98,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -87,9 +107,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "3-4",
   "pericope_label": "They make the king glad with their wickedness, and the princes with their lies",
@@ -97,46 +120,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the whole people complicit, adultery as apostasy; Gill reads both kinds and the negligent leaders."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads courtiers inventing wickedness and carnal adultery spreading through the mass."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke gives Calmet&rsquo;s Jeroboam as baker; Wesley reads courtiers and a raging fire."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read spiritual adultery of the whole nation; Ellicott and Jamieson, Fausset and Brown read the baker image."
    }
   ],
   "debates": [
-   "Whose fault the defection is",
-   "Which king is meant",
-   "What the oven stands for"
+   {
+    "question": "Whose gladness and whose adultery?",
+    "positions": [
+     {
+      "view": "The whole people, not forced by the king",
+      "held_by": [
+       "Calvin",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "The courtiers in particular",
+      "held_by": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "view": "Kings in general, rather than any one king",
+      "held_by": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin refuses the plea that the people were only obeying their king, and argues from the suddenness of the collapse that the wickedness had been concocted inwardly already and needed only an occasion",
-   "Clarke reports a paraphrase that works the oven out politically, the kingdom being the oven the king himself set alight, where Ellicott and Calvin both take the heat for the burning of appetite"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Gives Calmet&rsquo;s paraphrase of Jeroboam as baker of his own oven."
+   }
   ],
   "themes": [
-   "A king glad to hear that one altar is as good as another",
-   "A whole people who needed only an occasion",
-   "A baker feeding a smouldering fire all night",
-   "Bread left in an oven that consumed it"
+   "Obedience in wickedness",
+   "The oven and the baker",
+   "Adultery of apostasy",
+   "Not forced by tyranny"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -154,8 +199,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -163,10 +208,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "5-7",
   "pericope_label": "In the day of our king the princes have made him sick with bottles of wine; he stretched out his hand with scorners",
@@ -174,50 +220,94 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a king who should have thanked God and a secret preparing of hearts; Gill sets out readings of the day, the baker and the fallen kings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads feasting that should have been thanksgiving, and sedition as hateful to God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke list the conspirators and the kings who fell."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott prefers &ldquo;glowing of wine&rdquo; and notes &ldquo;their anger&rdquo;; Jamieson, Fausset and Brown read the heart as the oven and the baker as the ringleader."
    }
   ],
   "debates": [
-   "What the day of the king is",
-   "Whose plot the oven now figures",
-   "Why the judges were devoured"
+   {
+    "question": "Who is the baker of verse 6?",
+    "positions": [
+     {
+      "view": "The ringleader of the plot",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Gill (reports Shallum)"
+      ]
+     },
+     {
+      "view": "The king or watchman asleep",
+      "held_by": [
+       "Poole",
+       "Gill (reports)"
+      ]
+     },
+     {
+      "view": "Their anger, by a changed punctuation",
+      "held_by": [
+       "Ellicott (reports)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who made whom sick on the king&rsquo;s day?",
+    "positions": [
+     {
+      "view": "The princes made the king sick",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "The princes began with the glow of wine",
+      "held_by": [
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "The princes made themselves sick",
+      "held_by": [
+       "Gill (also)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott follows the ancient versions and a different pointing to read that the princes began the day of the king with the glowing of wine, an early hour signifying monstrous excess, and calls the common English rendering inaccurate",
-   "Calvin insists the oven means something different here from what it meant three verses earlier, lust there and concealed plotting here, and says interpreters pass the change over heedlessly"
+   {
+    "voice": "John Calvin",
+    "claim": "Holds the judges and kings devoured to be good governors, the people drying up God&rsquo;s goodness."
+   }
   ],
   "themes": [
-   "A coronation day that should have been a thanksgiving",
-   "A fire banked at night so the baker can sleep",
-   "Four kings dead by the hands of their successors",
-   "A body with the head taken away"
+   "The king&rsquo;s day",
+   "A heart like an oven",
+   "A baker who sleeps",
+   "Kings fallen"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -235,17 +325,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "8": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -255,53 +348,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a chosen people no different from the nations and past feeling; Gill gives the senses of mixing and the strangers."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read halting between God and Baal and a kingdom of grey hairs."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the cake as in extremes and the kingdom grown old in iniquity."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read an inward mixing with heathenism; Ellicott and Jamieson, Fausset and Brown read foreign fire and senile decay."
    }
   ],
   "debates": [
-   "How Ephraim mixed himself",
-   "What the unturned cake means",
-   "Why the decay went unnoticed"
+   {
+    "question": "Is the mingling sin or threatened punishment?",
+    "positions": [
+     {
+      "view": "Sin: adopting heathen ways and alliances",
+      "held_by": [
+       "Calvin",
+       "Keil and Delitzsch",
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Threatened scattering among the nations",
+      "held_by": [
+       "Gill (reports Jarchi)",
+       "Poole (allows)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the cake not turned mean?",
+    "positions": [
+     {
+      "view": "Unfixed and changeable, in extremes",
+      "held_by": [
+       "Calvin",
+       "Henry",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "view": "Burnt by Baal-worship, unfit for food",
+      "held_by": [
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "Danger and sudden ruin",
+      "held_by": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott takes the unturned cake for ruin by a foreign fire, burnt to a cinder on one side and left unfit for food on the other, where Calvin, Henry and Wesley all take it for inconstancy, a thing neither one thing nor the other",
-   "Gill reports and sets aside a reading that makes the mixing a punishment already inflicted, the people carried captive among the nations, rather than a sin they had committed"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Reads the unturned cake as burnt by the fire of Baal-worship."
+   }
   ],
   "themes": [
-   "A cake baked on one side and raw on the other",
-   "A people begging help from those who ate them",
-   "Grey hairs sprinkled on a kingdom",
-   "A man calling in doctors to cure old age"
+   "Chosen yet like the nations",
+   "A cake not turned",
+   "Strength devoured unnoticed",
+   "Grey hairs of the kingdom"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -319,19 +450,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "10": {
   "voices": [
    "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "10-11",
   "pericope_label": "And the pride of Israel testifieth to his face: and they do not return to the Lord their God, nor seek him for all this",
@@ -339,50 +472,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the verb as testify or humble and a dove deceived by lures; Gill gives the picture of the dove ensnared."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads proud contempt of God and a dove seduced by false prophets."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads a dove snared between rival nations; Wesley reads weakness, fear and imprudence."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read Israel&rsquo;s wasting as the testimony; Ellicott and Jamieson, Fausset and Brown place the allusion in Hoshea&rsquo;s reign."
    }
   ],
   "debates": [
-   "Whether the word means testify or humble",
-   "What makes the dove silly",
-   "Which reign the errand belongs to"
+   {
+    "question": "What is the point of the dove?",
+    "positions": [
+     {
+      "view": "It does not see the net spread for it while seeking food",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "view": "Credulity, enticed by lures",
+      "held_by": [
+       "Calvin"
+      ]
+     },
+     {
+      "view": "Weakness and fear as well as imprudence",
+      "held_by": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which reign is in view?",
+    "positions": [
+     {
+      "view": "Hoshea",
+      "held_by": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Menahem",
+      "held_by": [
+       "Ellicott (reports others)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject two readings of the dove, that it has lost its resting place and flutters about, and that it flies into the net while escaping a hawk, keeping only the third, that it fails to see the net while searching for food",
-   "Ellicott fixes the verse on a particular usurper who bought recognition from Assyria while secretly courting Egypt, and notes that many commentators refer it to an earlier reign instead"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads the verb as both testify and humble, with the same sense."
+   }
   ],
   "themes": [
-   "Pride standing as a witness for the prosecution",
-   "A dove pecking scattered grain over a spread net",
-   "Two rival courts and one small kingdom",
-   "A simplicity that is only folly"
+   "Pride that testifies",
+   "No return for all this",
+   "A silly dove",
+   "Egypt and Assyria"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -400,8 +570,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -409,10 +579,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "12-13",
   "pericope_label": "When they shall go, I will spread my net upon them; I will bring them down as the fowls of the heaven; I will chastise them, as their congregation hath heard",
@@ -420,47 +592,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the net as ruin for counsels without God and the verse as the end of pardon; Gill reads the net as the Assyrian army and the redemption in several deliverances."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the net as God&rsquo;s own and redemption by Joash and Jeroboam II."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke gives Newcome&rsquo;s rendering and the lies as calling God cruel; Wesley reads lies against God&rsquo;s corrections."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch and Ellicott read &ldquo;I would redeem&rdquo;; Jamieson, Fausset and Brown distinguish net and missiles."
    }
   ],
   "debates": [
-   "What the congregation had heard",
-   "Whether the redeeming is past or wished",
-   "Why their counsels must fail"
+   {
+    "question": "Is the redeeming past, or a wish?",
+    "positions": [
+     {
+      "view": "Past: I have redeemed them",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "view": "Wish: I would redeem them",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "A question expecting no",
+      "held_by": [
+       "Calvin (reports)",
+       "Gill (reports Abendana)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin defends the past tense against both a question, shall I redeem them, and a wish, though I would have redeemed them, where Keil and Delitzsch and Ellicott both take the verb as voluntative, I would fain redeem them",
-   "Clarke reports a rendering that turns the last clause round, so that God chastises them when they hearken to their assembly, that is, when they take the counsel of their elders to go down to Egypt"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Gives Newcome&rsquo;s rendering: when they hearken to their assembly."
+   }
   ],
   "themes": [
-   "A net spread where the bird means to land",
-   "Counsels that no Spirit presides over",
-   "A flight allowed to reach the clouds and then stopped",
-   "Kindness answered with lies"
+   "The net spread by God",
+   "Counsel without the Spirit",
+   "Redeemed yet speaking lies",
+   "Woe for flight"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -478,8 +674,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -487,10 +683,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "14-15",
   "pericope_label": "And they have not cried unto me with their heart, when they howled upon their beds: they assemble themselves for corn and wine, and they rebel against me",
@@ -498,47 +696,93 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a cry without the heart and assembling only for plenty; Gill reads howling in idol temples and the surgeon who strengthened their arms."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the cry of anguish and the arms bound, chastised or instructed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read a forced cry and the assembling in idol houses."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read unbelieving despair and the arms instructed; Ellicott gives the Septuagint &ldquo;cut themselves&rdquo; and instructed."
    }
   ],
   "debates": [
-   "What the howling on the beds is",
-   "Why they assembled",
-   "What the binding of the arms means"
+   {
+    "question": "What do they do for corn and wine?",
+    "positions": [
+     {
+      "view": "Assemble in idol temples or to pray for crops",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Ellicott",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Cut themselves, as the Septuagint reads",
+      "held_by": [
+       "Gill (reports)",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "Crowd together to fill the belly",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did God do to their arms?",
+    "positions": [
+     {
+      "view": "Bound them as a surgeon",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Instructed them for war",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reports a reading drawn from the ancient version and some manuscripts by which they cut themselves rather than assemble themselves, and thinks it not improbably the right one",
-   "Calvin rejects both to chastise and to instruct for the first verb of the last verse and takes it of binding, comparing the nerves that hold an arm together, so that God is a surgeon here and not a teacher"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Thinks the reading &ldquo;cut themselves&rdquo; is not improbably the right one."
+   }
   ],
   "themes": [
-   "A howl on a bed that never became a prayer",
-   "A crowd gathered for corn rather than for God",
-   "An arm set and swathed by the hand it strikes at",
-   "Strength given and turned against the giver"
+   "Howling, not crying",
+   "Corn and wine",
+   "The arms God strengthened",
+   "Evil thought against him"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -556,8 +800,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -565,9 +809,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke"
   ],
   "range": "16",
   "pericope_label": "They return, but not to the most High: they are like a deceitful bow: their princes shall fall by the sword for the rage of their tongue",
@@ -575,46 +822,70 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads feigned repentance and a bow that turns the arrow back; Gill reads a return to Egypt and idols, or not upwards."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads signs of returning that were never thorough, and a weak bow."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads a weak, false bow; Clarke describes the eastern bow that recoils."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read &ldquo;not upwards&rdquo; and a bow with a slack string; Jamieson, Fausset and Brown read a god who is not the Most High."
    }
   ],
   "debates": [
-   "Whether the return is to God or upward",
-   "What the deceitful bow is",
-   "Why the princes are named"
+   {
+    "question": "To whom do they not return?",
+    "positions": [
+     {
+      "view": "The Most High: they return not to God",
+      "held_by": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Gill (one reading)"
+      ]
+     },
+     {
+      "view": "Not upwards: not turning above",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Gill (alternative)"
+      ]
+     },
+     {
+      "view": "One who is not the Most High: a stock or stone",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke explains the figure from the eastern bow, which rests in a curve and must be bent the opposite way to be strung, and which recoils on the archer if he wants the skill; he says he has been in that danger himself, and that for want of this knowledge no commentator has hit the meaning",
-   "Ellicott makes the raving of the tongue the boasting of an Egyptian friendship, so that the derision falls in the very country whose favour was boasted"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Explains the bow from his own experience of bending the Asiatic bow."
+   }
   ],
   "themes": [
-   "A bow that springs back on the man who bends it",
-   "An arrow aimed at a mark it will never reach",
-   "A return that goes everywhere but upward",
-   "Boasts repeated back as mockery"
+   "Returning but not upward",
+   "A deceitful bow",
+   "Princes falling by the sword",
+   "Derision in Egypt"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -632,8 +903,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  }

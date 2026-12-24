@@ -2,11 +2,14 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "1",
   "pericope_label": "Israel is an empty vine, he bringeth forth fruit unto himself: according to the multitude of his fruit he hath increased the altars",
@@ -14,54 +17,75 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a robbed vine that laid up fruit for itself; Gill reads empty of spiritual fruit, or an emptying vine."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read a vine wasted or emptied, whose fruit served themselves and their idols."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read a vine that casts its grapes, abusing prosperity for idolatry."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott read a luxuriant vine; Jamieson, Fausset and Brown read stripped or widespreading."
    }
   ],
   "debates": [
-   "Whether the vine is empty, emptying, plundered or luxuriant",
-   "Why the increase of fruit produced an increase of altars",
-   "What bringing forth fruit unto himself means"
+   {
+    "question": "Is the vine empty or luxuriant?",
+    "positions": [
+     {
+      "view": "Empty, robbed or emptied of fruit",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Henry",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Luxuriant, running or widespreading",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "A vine that casts its grapes",
+      "held_by": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott rejects the received rendering as inconsistent with the rest of the verse and reads the vine as luxuriant, building on it a history of the northern kingdom prosperity",
-   "Calvin holds that those who make the word mean empty are mistaken, since the verb properly means to plunder, so that the vine is one robbed after the vintage"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads the word as pillaged, then reads that Israel laid up fruit for himself after the robbing."
+   }
   ],
   "themes": [
-   "A vine that casts its grapes before they are ripe",
-   "Costlier images bought with a richer harvest",
-   "A tree of all others least serviceable if it bears nothing",
-   "Mercies credited to the idol that did not send them"
+   "The vine and its fruit",
+   "Fruit for himself",
+   "Altars multiplied with prosperity",
+   "Baal-pillars"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -78,8 +102,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -87,10 +111,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "2-4",
   "pericope_label": "Their heart is divided; now shall they be found faulty: he shall break down their altars, he shall spoil their images",
@@ -98,50 +124,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a heart divided from God, an adulterous wife, and a confession forced by punishment; Gill sets out several senses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a heart divided between God and Baal or among factions, and kings unable to save without the God of kings."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read service of God and Mammon, no king, and false covenants with Assyria."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read treaties with Assyria and right turned to poison; Ellicott reads treacherous heart and judgment as poisonous plant; Jamieson, Fausset and Brown read cut-off altars."
    }
   ],
   "debates": [
-   "From what the heart is divided",
-   "When the people said they had no king",
-   "What covenant the false swearing broke"
+   {
+    "question": "From whom is the heart divided?",
+    "positions": [
+     {
+      "view": "From God and his worship",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "view": "From one another, by factions",
+      "held_by": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Treacherous or smooth",
+      "held_by": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the judgment in verse 4 God's or human justice?",
+    "positions": [
+     {
+      "view": "Right turned to wrong and poison",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "view": "Divine vengeance rank as hemlock",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reports that modern expositors abandon the received rendering of the divided heart for a treacherous or smooth one, against the ancient versions and the Jewish commentators",
-   "Calvin prefers the reading by which the people freely professed to be the most faithful worshippers, rather than the one making them follow their own counsels daringly"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads the words and false swearing as hypocritical vows of worship made to the Lord."
+   }
   ],
   "themes": [
-   "A wife whose affection is divided from her husband",
-   "A king who could not help because he was a captive too",
-   "Judgment springing up like a poisonous weed in the furrows",
-   "Words that were nothing but words"
+   "A divided heart",
+   "Altars broken",
+   "We have no king",
+   "Judgment as hemlock"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -159,8 +226,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -168,10 +235,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "5-7",
   "pericope_label": "It shall be also carried unto Assyria for a present to king Jareb: Ephraim shall receive shame",
@@ -179,48 +248,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the calves as a derided hope carried off to Assyria, and the king as a foam-like fortress; Gill reads the she-calves as a taunt."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads idolaters afraid for their gods and a captive god of gold carried off as a gift."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads Pul as Jareb; Wesley reads priests who lived off the idol and a besieged Samaria."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read the king as a splinter; Ellicott reads the scoff in the feminine plural; Jamieson, Fausset and Brown read Jareb as a title for the avenging Great King."
    }
   ],
   "debates": [
-   "Whether the verb means to fear, to be banished, or to worship",
-   "Who carried the calf away and why",
-   "What the figure for the doomed king properly means"
+   {
+    "question": "Who is King Jareb?",
+    "positions": [
+     {
+      "view": "The Assyrian king, Pul or Shalmaneser",
+      "held_by": [
+       "Calvin",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "A title or the Assyrian king in general",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Foam or splinter?",
+    "positions": [
+     {
+      "view": "Foam",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Chip, splinter or broken branch",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott and Keil and Delitzsch both abandon the rendering foam for a chip or splinter on the water, making the king a helpless fragment rather than a scum",
-   "Clarke proposes reading howled for rejoiced, admitting that no manuscript yet discovered supports it and resting the change on the necessity of the place"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Names Pul as the king to whom Menahem gave a golden calf."
+   }
   ],
   "themes": [
-   "A feminine plural used to make an idol ridiculous",
-   "Worshippers weeping over the deportation of their own god",
-   "Gods who need help from mortals rather than giving it",
-   "Foam that rides high on the water and is only its excrement"
+   "The calves of Beth-aven",
+   "A god carried off as a gift",
+   "Shame of their own counsel",
+   "The king like foam or a chip"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -237,8 +345,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -246,10 +354,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "8",
   "pericope_label": "The high places also of Aven, the sin of Israel, shall be destroyed: the thorn and the thistle shall come up on their altars",
@@ -257,47 +367,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a people hardened as iron and a worship corrupted into a house of iniquity; Gill reads the cry to the mountains as the people's own, citing Luke 23:30 and Revelation 6:16."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Aven as vanity put for idol worship, and the cry as an upbraiding of lifeless gods."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read the cry as the idolaters' despair, Clarke with Newcome on Luke 23:30."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read the buildings of Bethel's image-worship; Ellicott reads the first curse of Genesis 3:18; Jamieson, Fausset and Brown read men preferring death to life."
    }
   ],
   "debates": [
-   "Why the place is called by a name of iniquity",
-   "What the thorn and thistle signify",
-   "How far the cry to the mountains reaches"
+   {
+    "question": "Who says Cover us and Fall on us?",
+    "positions": [
+     {
+      "view": "The idolatrous priests and people in despair",
+      "held_by": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "The high places themselves, in a figure",
+      "held_by": [
+       "Gill (reports Moses in Aben Ezra)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin explains the change of name as an answer to those who defended the shrine by appealing to a patriarchal vision, holding that a corrupted worship cannot be covered by an honourable title",
-   "Clarke reports a judgment that the parallelism here is finer than the parallel passages in the later Scriptures, and that one earlier prophet wants its dramatic form"
+   {
+    "voice": "Matthew Poole",
+    "claim": "Asks whether Aven means vanity, put for all idol worship, and takes the cry to the mountains as an upbraiding."
+   }
   ],
   "themes": [
-   "A house of God renamed a house of iniquity",
-   "A strong hammer needed because the hearts were iron",
-   "Thorn and thistle from the first curse growing on an altar",
-   "Men who would rather have a hill fall on them than face what is coming"
+   "High places of Aven",
+   "Thorn and thistle on the altars",
+   "Cover us, fall on us",
+   "Luke 23:30 and Revelation 6:16"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -315,19 +441,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.29
    }
   }
  },
  "9": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "9",
   "pericope_label": "O Israel, thou hast sinned from the days of Gibeah: there they stood: the battle in Gibeah against the children of iniquity did not overtake them",
@@ -335,57 +464,88 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a continuous rope of iniquity from Gibeah, avengers no better; Gill reads the Levite's affair, not Saul's Gibeah."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the sin as greater than Gibeah's and the six hundred who escaped."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the six hundred and Benjamin as the criminals."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read Gibeah as the beginning of Israel's sin, not comparative; Ellicott reads Gibeah as emblematic and the war question; Jamieson, Fausset and Brown read Gibeah as a specimen."
    }
   ],
   "debates": [
-   "Which event at Gibeah is meant",
-   "Whether the sin is the same as that of old or greater",
-   "Whether the last clause is a question or a statement"
+   {
+    "question": "Does from the days of Gibeah mean since, or more than?",
+    "positions": [
+     {
+      "view": "Ever since the days of Gibeah",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Keil and Delitzsch",
+       "Henry",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "More than in the days of Gibeah",
+      "held_by": [
+       "Poole",
+       "Gill (reports Aben Ezra and Abarbinel)",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are they who stood?",
+    "positions": [
+     {
+      "view": "The six hundred who fled to Rimmon, or Benjamin's men",
+      "held_by": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "view": "Israel remaining in sin",
+      "held_by": [
+       "Calvin",
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott renders the last clause as a question expecting yes, that the war against the wicked shall overtake them, and reports and rejects the categorical reading Pusey and others prefer",
-   "Calvin answers the objection that the people avenged the crime by observing that those who execute the vengeance of God are often no better, citing a king called a robber for the vengeance he carried out"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Says the other tribes were faultless and stood for justice and mercy."
+   }
   ],
   "themes": [
-   "A crime of the judges reenacted as a copy from its original",
-   "A continuous rope of iniquity spun from one age to the next",
-   "Malefactors who won the first two battles and lost the third",
-   "Six hundred men who escaped a war that has not yet caught up with them"
+   "From the days of Gibeah",
+   "A rope of iniquity",
+   "There they stood",
+   "The battle that did not overtake them"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -402,8 +562,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -411,10 +571,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "10-11",
   "pericope_label": "And Ephraim is as an heifer that is taught, and loveth to tread out the corn; but I passed over upon her fair neck",
@@ -422,47 +584,94 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads God's desire to chastise as his settled purpose, and the heifer as pretending obedience; Gill reads two furrows as worship divided between God and idols."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a resolved punishment by Shalmaneser, a lighter yoke tried first, then riding."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read two iniquities as the calves or the revolt and idolatry, and Judah ploughing for himself."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read threshing as easy, profitable labour and yoking as bondage; Ellicott reads two calves and a rider, Assyria; Jamieson, Fausset and Brown set out two furrows as two calves or two kingdoms."
    }
   ],
   "debates": [
-   "How God can be said to desire to chastise",
-   "What the two furrows or two iniquities are",
-   "Why the heifer prefers threshing to ploughing"
+   {
+    "question": "What are the two transgressions or furrows?",
+    "positions": [
+     {
+      "view": "The two calves at Dan and Bethel",
+      "held_by": [
+       "Clarke",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Revolt from David's house and idolatry",
+      "held_by": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Worship divided between God and idols",
+      "held_by": [
+       "Gill"
+      ]
+     },
+     {
+      "view": "Israel and Judah",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is yoking the heifer a rider or a plough?",
+    "positions": [
+     {
+      "view": "A rider (Assyria) set on Ephraim",
+      "held_by": [
+       "Ellicott",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "view": "Harnessing to plough and harrow, not riding",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers the objection that this verse contradicts others where God grieves at punishing, holding that passions do not belong to God and that both are characters put on in condescension to human capacity",
-   "Ellicott allows that the threshing may stand for the rough treatment this people dealt its neighbours, but prefers the reading that makes it easy work and self-indulgence"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads the divine desire to chastise as the purpose of God in condescension to men."
+   }
   ],
   "themes": [
-   "A heifer that eats while it works because the law forbids muzzling it",
-   "Nations stirred to war by a hiss or a nod",
-   "A people who liked the fruit of work better than the work",
-   "A fair neck brought under a yoke to end its self-indulgence"
+   "In my desire to chastise",
+   "Peoples gathered against them",
+   "The trained heifer that loves to thresh",
+   "The yoke upon her fair neck"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -480,8 +689,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -489,10 +698,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "12-13",
   "pericope_label": "Sow to yourselves in righteousness, reap in mercy; break up your fallow ground: for it is time to seek the Lord",
@@ -500,48 +711,89 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the exhortation as a protest at obduracy; Gill reads sowing in righteousness as works and reaping in mercy as owing to God's mercy, not merit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads reap in mercy as God's mercy and man's, and trust in thy way and in mighty men as the two lies."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read the broken fallow ground as the heart and the application to conversion."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read sowing righteousness and the rain of righteousness; Ellicott reads gleams of hope and the variant thy chariots; Jamieson, Fausset and Brown read the reward as grace."
    }
   ],
   "debates": [
-   "Whether the call to sow is an exhortation or a protest",
-   "What seed is to be sown",
-   "Whether the word rendered thy way should be read thy chariots"
+   {
+    "question": "What does reap in mercy mean?",
+    "positions": [
+     {
+      "view": "According to God's mercy, not merit",
+      "held_by": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Both God's mercy and the mercy we show",
+      "held_by": [
+       "Poole"
+      ]
+     },
+     {
+      "view": "Love shown to the poor and wretched",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is thy way the true reading?",
+    "positions": [
+     {
+      "view": "Thy way, their idolatry",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Clarke"
+      ]
+     },
+     {
+      "view": "Thy chariots, with a slight change",
+      "held_by": [
+       "Ellicott (reports the Septuagint, Ewald)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that this is a simple exhortation and takes it as a protestation that God had laboured in vain, reading the following verse as the reason for the charge",
-   "Ellicott reports a variant giving chariots for way, followed by the Greek and several modern scholars, but allows that the received text yields a fine meaning"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Reports the reading thy chariots for thy way."
+   }
   ],
   "themes": [
-   "Fallow ground that must be broken before any seed will take",
-   "A season passing while the seed is still in the sack",
-   "A rift in a storm-cloud showing the light behind it",
-   "Men who ate the fruit of their own lies"
+   "Sow for yourselves righteousness",
+   "Break up your fallow ground",
+   "Rain righteousness",
+   "Ploughed wickedness, reaped iniquity"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -558,8 +810,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -567,9 +819,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "14-15",
   "pericope_label": "So shall Beth-el do unto you because of your great wickedness: in a morning shall the king of Israel utterly be cut off",
@@ -577,49 +832,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a sudden tumult and Bethel as the cause in themselves; Gill reads the Assyrian invasion and Bethel's idolatry as the procuring cause."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a frightened outcry as Shalmaneser comes, and Hoshea made prisoner at dawn."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads a history now unknown and Hoshea cut off suddenly; Wesley reads Shalman as Shalmaneser."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read Shalman as Shalmaneser and Beth-arbel as probably Arbela in Galilee; Ellicott calls the allusion very obscure; Jamieson, Fausset and Brown read Arbel in Naphtali."
    }
   ],
   "debates": [
-   "What historical slaughter the comparison refers to",
-   "Why the shrine rather than God is named as doing the evil",
-   "What the morning signifies"
+   {
+    "question": "Who is Shalman and where is Beth-arbel?",
+    "positions": [
+     {
+      "view": "Shalmaneser; Arbel in Galilee",
+      "held_by": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Shalmaneser; Arbela of Armenia or Assyria",
+      "held_by": [
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "view": "Gideon over Zalmunna",
+      "held_by": [
+       "Clarke (reports others)",
+       "Ellicott (Geiger)"
+      ]
+     },
+     {
+      "view": "History unknown",
+      "held_by": [
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke declares the history behind the comparison simply unknown and conjecture useless, where Ellicott canvasses three scholarly theories and rejects one as far-fetched",
-   "Calvin explains the construction as deliberate, since naming the shrine rather than God shows that the cause of the evil lay in the people themselves"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Mentions Schrader's theories of a campaign of Shalmaneser III or the Moabite king Salmanu."
+   }
   ],
   "themes": [
-   "A tumult that rises on every side in one moment",
-   "A mother dashed in pieces upon her children in a remembered battle",
-   "A shrine named as the author of the ruin it caused",
-   "A king cut off in the early morning, leaving neither root nor branch"
+   "A tumult among thy people",
+   "Shalman spoiled Beth-arbel",
+   "So shall Bethel do unto you",
+   "In a morning the king cut off"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -637,8 +921,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }

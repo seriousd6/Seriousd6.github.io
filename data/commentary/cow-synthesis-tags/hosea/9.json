@@ -1,13 +1,15 @@
 {
  "1": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "1-2",
   "pericope_label": "Rejoice not, O Israel, for joy, as other people: for thou hast gone a whoring from thy God, thou hast loved a reward upon every cornfloor",
@@ -15,55 +17,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads security under God&rsquo;s forbearance and want as the means that restores or leaves inexcusable; Gill reads fruits that do not nourish."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads spiritual adultery and the two senses of reward; Poole reads the adulteress whose joy ends in shame."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read the corn-floor reward as a harlot&rsquo;s hire credited to idols."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read heathen-style rejoicing at harvest; Ellicott reads the harvest as harlot&rsquo;s hire; Jamieson, Fausset and Brown read the league with Pul."
    }
   ],
   "debates": [
-   "Whether the reward is given to the idols or received from them",
-   "What the rejoicing was actually over",
-   "How far the failure of the harvest goes"
+   {
+    "question": "What is the reward upon every corn-floor?",
+    "positions": [
+     {
+      "view": "The harvest received as a reward from idols",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "view": "The rewards given to idols from every floor",
+      "held_by": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry says the same sin is not the same offence in a people who were married to God",
-   "Calvin makes the taking away of blessings the only method that restores men to a sane mind",
-   "Ellicott corrects winepress to wine-vat and fail to deceive, on two old versions"
+   {
+    "voice": "John Calvin",
+    "claim": "Likens Israel stripped of her gains to a harlot who owns her folly in poverty."
+   }
   ],
   "themes": [
-   "Fires in the streets over a prosperity already ending",
-   "Offerings grudged to God and lavished on idols",
-   "Starved men standing in the middle of plenty",
-   "A harlot who reckons only when the gain stops"
+   "Not to rejoice like the nations",
+   "The harlot&rsquo;s hire",
+   "The floor that does not feed",
+   "New wine that lies"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,8 +93,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -90,10 +102,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "3-4",
   "pericope_label": "They shall not dwell in the LORD’S land; but Ephraim shall return to Egypt, and they shall eat unclean things in Assyria",
@@ -101,51 +115,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads exile as repudiation and uncleanness as losing Israel&rsquo;s distinction, and the sacrifices as vain expiations; Gill reads the land of promise and the unclean food in Assyria."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads many fleeing to Egypt and the rest captive, and the wine offering as a sign of the Spirit of grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the daily sacrifice and wine offering withheld; Clarke reads the bread of mourners as defiled."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read Egypt as a type and Assyria as a new Egypt; Ellicott reads funeral food; Jamieson, Fausset and Brown cite Fairbairn on the bondage."
    }
   ],
   "debates": [
-   "Whether the threat is the cessation of sacrifice in exile or the refusal of sacrifice now",
-   "Whether the Lord’s land means Jerusalem, Judea, or the whole land of promise",
-   "What makes exile worse than famine"
+   {
+    "question": "Does Egypt mean the country or bondage?",
+    "positions": [
+     {
+      "view": "Egypt as a type: Assyria a new Egypt",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Some flee to Egypt, the rest to Assyria",
+      "held_by": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Are the wine offerings those of exile or of the present?",
+    "positions": [
+     {
+      "view": "The present worship, unacceptable",
+      "held_by": [
+       "Calvin",
+       "Gill (Kimchi)"
+      ]
+     },
+     {
+      "view": "Exile, where none can offer",
+      "held_by": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin makes the unclean food, not the hunger, the dreadful part of the sentence",
-   "Ellicott says these verses show Hosea did not treat the northern worship as illegal in itself",
-   "Ellicott reaches his rendering only by abandoning the Hebrew accentuation"
+   {
+    "voice": "John Calvin",
+    "claim": "Reads uncleanness in Assyria as blending Israel with the Gentiles, ending the distinction of adoption."
+   }
   ],
   "themes": [
-   "A land held by the tenure of obedience",
-   "A father disinheriting his son",
-   "A badge of adoption dropped at the table",
-   "Funeral food carried into the house of God"
+   "Not in the LORD&rsquo;s land",
+   "Return to Egypt",
+   "Unclean food in Assyria",
+   "The bread of mourners"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -163,8 +208,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -172,10 +217,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "5-6",
   "pericope_label": "What will ye do in the solemn day, and in the day of the feast of the LORD? For, lo, they are gone because of destruction: Egypt shall gather them up, Memphis shall bury them",
@@ -183,48 +230,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads exile as silence of God and Egypt as a sepulchre; Gill gives the missed feasts and Memphis as burial place."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads captors unwilling to let them keep their feasts and flight to Memphis for trade."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads remaining Israelites still worshipping imperfectly, and flight to Egypt only to die; Wesley reads feasts forbidden."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read the loss of festal joy; Ellicott reads the refuge of 721 B.C.; Jamieson, Fausset and Brown read sepulchres and necropolis."
    }
   ],
   "debates": [
-   "Whether the flight to Egypt has begun or is still to come",
-   "Whether the loss is the sacrifices or the presence they signified",
-   "What the silver clause is asking for"
+   {
+    "question": "Why do the exiles go to Egypt?",
+    "positions": [
+     {
+      "view": "Flight for safety or trade, ending in death",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "Egypt gathers them into its sepulchres",
+      "held_by": [
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott turns Memphis into the irony of the passage, the house of the dead they were emancipated from",
-   "Clarke reports that those left behind kept the true worship imperfectly and schismatically",
-   "Calvin reads the absence of nettles from inhabited ground as a measure of the exile"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Holds that the Israelites who remained still worshipped the true God, though imperfectly and schismatically."
+   }
   ],
   "themes": [
-   "Trumpets that no longer sound from the whole land",
-   "A festival kept in a country of strangers",
-   "A refuge that turns out to be a sepulchre",
-   "Bought villas standing under nettles"
+   "The solemn day without a feast",
+   "Egypt gathers and buries",
+   "Memphis the necropolis",
+   "Nettles in their tents"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -242,19 +305,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "7": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "7-8",
   "pericope_label": "The days of visitation are come, the days of recompence are come; Israel shall know it: the prophet is a fool, the spiritual man is mad",
@@ -262,55 +328,100 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the days of visitation as God's fixed days and the prophet as a watchman turned snare; Gill reads the true watchmen of old against false ones now."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read false prophets exposed by the event and Israel taught by suffering."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the prophet as false, the watchman as the true prophet."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read false prophets and a lying spirit, with Israel seeking revelations beside Jehovah; Ellicott prefers the true prophet driven mad by persecution; Jamieson, Fausset and Brown follow Calvin on the house of his god."
    }
   ],
   "debates": [
-   "Whether the fool and the madman are the false prophets or the true one",
-   "Whether a verb must be supplied to make sense of the watchman",
-   "Why God let the flatterers be believed"
+   {
+    "question": "Is the prophet who is called a fool a false prophet or a true one?",
+    "positions": [
+     {
+      "view": "The false prophet, convicted by events",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Henry",
+       "Wesley",
+       "Clarke",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "The true prophet, driven mad by persecution",
+      "held_by": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the watchman of Ephraim in 9:8?",
+    "positions": [
+     {
+      "view": "The true prophets of old, now contrasted with false ones",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "The prophet himself, who is a snare though a watchman",
+      "held_by": [
+       "Calvin"
+      ]
+     },
+     {
+      "view": "Ephraim looks for revelations beside Jehovah",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "Ephraim is a lier-in-wait with my God or as the people of my God",
+      "held_by": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott ends by saying no rendering yet proposed has any decisive superiority",
-   "Calvin rejects an exposition he approves in substance because the words have to be forced",
-   "Ellicott would read Ephraim as the people of my God lying in wait"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Reads the fool and the madman as the true prophet driven mad by persecution."
+   }
   ],
   "themes": [
-   "A school where God teaches by the hand, not the mouth",
-   "Men rocked asleep in their security",
-   "A prophet driven distracted by his own hearers",
-   "A watch-tower used to spot prey"
+   "Days of visitation",
+   "Fools and madmen",
+   "The watchman turned snare",
+   "Hatred in the house of God"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -327,8 +438,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -336,9 +447,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "9-10",
   "pericope_label": "They have deeply corrupted themselves, as in the days of Gibeah: therefore he will remember their iniquity, he will visit their sins. I found Israel like grapes in the wilderness",
@@ -346,50 +460,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Gibeah as the pattern of incurable corruption and the grapes as free love, not merit; Gill reads God's sovereign good pleasure."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the greatness, not the cause, of God's love, and Baal-peor as the sin of those brought out of Egypt."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read Israel as acceptable while faithful and then abominable like their idol."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the fruit figure with Deuteronomy 32:10 and Baal-peor as the place of the sin; Ellicott reads Baal as the love; Jamieson, Fausset and Brown follow the Vulgate."
    }
   ],
   "debates": [
-   "Whether the days of Gibeah mean the outrage or the asking of a king",
-   "Whether the finding implies anything found in the people",
-   "What the shame in the last clause stands for"
+   {
+    "question": "Who are the fathers found like early figs?",
+    "positions": [
+     {
+      "view": "The generation brought out of Egypt",
+      "held_by": [
+       "Poole",
+       "Wesley",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "The patriarchs and leaders such as Abraham, Moses and Samuel",
+      "held_by": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why is Israel compared to grapes?",
+    "positions": [
+     {
+      "view": "God's delight, not their worth",
+      "held_by": [
+       "Calvin",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "view": "Israel was acceptable while faithful",
+      "held_by": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the hand is extended in vain to a man already sinking in a shipwreck",
-   "Gill holds that what is good in the converted is not found in them but put there",
-   "Ellicott reads the word for shame as a substitute for the name of the idol"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Reads the fathers as Abraham, Isaac, Jacob, Moses, Joshua, Caleb and Samuel."
+   }
   ],
   "themes": [
-   "Roots too deep to be pulled out",
-   "A city near the temple site behaving worse than beasts",
-   "A grape found by a traveller in a barren place",
-   "A young tree bearing its first fruit"
+   "As in the days of Gibeah",
+   "God remembers iniquity",
+   "Grapes in the wilderness",
+   "Baal-peor and shame"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -407,20 +553,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "11": {
   "voices": [
+   "Keil and Delitzsch",
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "As for Ephraim, their glory shall fly away like a bird, from the birth, and from the womb, and from the conception",
@@ -428,55 +575,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the three steps as gradations of God's vengeance and the departure of God as the root of all evils; Gill reads the glory as numerous posterity."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Poole reads the glory as children and the loss as by famine, war, pestilence or captivity; sadder to lose God than children."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the glory as children, taken away suddenly, and the departure of God as the completion of misery."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read childlessness and the sword as punishment for luxurious worship; Ellicott reads an ascending climax; Jamieson, Fausset and Brown read the name Ephraim as fruitfulness."
    }
   ],
   "debates": [
-   "Whether the glory is God, or their wealth, or their posterity",
-   "Whether the three terms ascend or run backwards",
-   "What the departure at the end of the verse adds to the threat"
+   {
+    "question": "What is the glory that flies away?",
+    "positions": [
+     {
+      "view": "Their children and posterity",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Clarke",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "Offspring as a part standing for all wealth, glory and power",
+      "held_by": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says those who confine the sentence to offspring have narrowed a part standing for the whole",
-   "Wesley makes losing God the sadder loss of the two",
-   "Henry passes on a conjecture linking the place-name to Golgotha"
+   {
+    "voice": "John Gill",
+    "claim": "Reports readings that take the glory as God himself or as their wealth."
+   }
   ],
   "themes": [
-   "A glory that leaves like a startled bird",
-   "Judgment reaching back past birth to conception",
-   "Promising children who will not outlive their parents",
-   "Prosperity promised to oneself while God withdraws"
+   "The glory that flies like a bird",
+   "Birth, womb and conception",
+   "Bereaved of every man",
+   "Woe when God departs"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -494,19 +651,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "13": {
   "voices": [
    "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "13-14",
   "pericope_label": "Ephraim, as I saw Tyrus, is planted in a pleasant place: but Ephraim shall bring forth his children to the murderer. Give them, O LORD: what wilt thou give?",
@@ -514,48 +673,91 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads prosperity as a snare and the prophet as an anxious suppliant desiring barrenness; Gill reads Ephraim like Tyre in strength and fall."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Ephraim as secure as Tyre and the children as sent out to the slaughter, God having departed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads Tyre and Samaria as strong and pleasant but not saved; Wesley reads the children sent out to the murderer."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read Ephraim as selected to be a Tyre; Ellicott reads the Tyre reference as obscure; Jamieson, Fausset and Brown read it as looking towards Tyre."
    }
   ],
   "debates": [
-   "What the comparison with Tyre is actually asserting",
-   "How the broken prayer of the second verse should be construed",
-   "Whether the pleasant place is a meadow or a resting-place"
+   {
+    "question": "What does as I saw Tyrus mean?",
+    "positions": [
+     {
+      "view": "Ephraim was like Tyre in situation and security",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "God selected Ephraim to be a Tyre",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "Ephraim, like Tyre, would suffer judgement",
+      "held_by": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is give them a miscarrying womb a prayer or a threat?",
+    "positions": [
+     {
+      "view": "The prophet's pathetic prayer, a lesser evil",
+      "held_by": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "A petition cut short as the prophet sees it will not be answered",
+      "held_by": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin makes Ephraim a tree kept indoors through the winter at great expense",
-   "Clarke reads the petition as cut short by the prophetic light before it could be finished",
-   "Ellicott reports that the old Greek carries a different text altogether"
+   {
+    "voice": "John Gill",
+    "claim": "Reports that some take the children brought to the murderer as sacrifices to Moloch, but prefers sons sent out to fight."
+   }
   ],
   "themes": [
-   "A fortress in the sea that did not save its people",
-   "Gardens raised where men struggle with nature",
-   "A petition abandoned halfway through",
-   "Barrenness asked for as a mercy"
+   "Tyre planted in a pleasant place",
+   "Children brought to the murderer",
+   "The prophet's perplexed prayer",
+   "A miscarrying womb"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -573,8 +775,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
@@ -582,10 +784,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "15-17",
   "pericope_label": "All their wickedness is in Gilgal: for there I hated them: for the wickedness of their doings I will drive them out of mine house",
@@ -593,51 +797,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Gilgal as the chief evil because of superstitious worship, and the prophet as defending God's justice; Gill adds the Gilgal history and a future conversion under the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Gilgal as the beginning of Israel's rejection of God and the house as the land."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads Gilgal as where hatred began to show; Clarke reads the prophet as vindicating divine justice."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read the hatred as inchoative and the house as the congregation of Jehovah; Ellicott takes my house as the holy land; Jamieson, Fausset and Brown note the divorce image."
    }
   ],
   "debates": [
-   "Whether the house is the land, the sanctuary, or the household",
-   "Why one place can be charged with all the wickedness of a nation",
-   "What became of the wanderers"
+   {
+    "question": "What is the house from which Ephraim is driven?",
+    "positions": [
+     {
+      "view": "The land, Canaan",
+      "held_by": [
+       "Poole",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "The congregation of Jehovah",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "The Hebrew divorce of the wife from the house",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds corrupted worship more offensive than a life with no religion at all",
-   "Ellicott supports his reading of house from an Assyrian usage naming a people and its land together",
-   "Clarke passes on a claim that the lost tribes survive among the American Indians"
+   {
+    "voice": "John Gill",
+    "claim": "Reads the casting away as lasting until the conversion of them in the times of the Messiah."
+   }
   ],
   "themes": [
-   "A holy place chosen precisely because it was holy",
-   "Religion brought forward as compensation for wickedness",
-   "A wife turned out of house and home",
-   "A tree torn up by the roots, not merely pruned"
+   "All their wickedness is in Gilgal",
+   "Driven out of the house",
+   "The smitten tree",
+   "My God will cast them away"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -655,8 +876,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }

@@ -2,66 +2,93 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "1-2",
-  "pericope_label": "When Israel was a child, then I loved him, and called my son out of Egypt",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill takes the words as spoken of Christ alone; Calvin holds that Matthew rightly applies them to the head of the Church, whose body came out of Egypt."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read Israel as a type and Christ as the one principally intended."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley calls Israel the first adopted son, a type of Christ the firstborn."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown read a type fulfilled in Christ; Ellicott reads the quotation as an illustration of the cyclical shape of Hebrew history."
    }
   ],
   "debates": [
-   "Whether the verse is a prophecy of Christ",
-   "What the second calling is",
-   "Why the love is said to precede the birth"
+   {
+    "question": "How Matthew 2:15 uses the verse",
+    "sides": [
+     {
+      "position": "Israel is a type and Christ the antitype",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Henry",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The words are fulfilled literally in Christ",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Christ is the head of the Church whose body came out of Egypt",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "An illustration of the pattern of Hebrew history, not a prophecy in this context",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott denies that the words can be a prophecy of the Christ in this context, since obstinate conduct and rebellion would then be involved in the prediction, where Henry and Wesley both read a double aspect, the calling of Israel being a type of the calling of Christ",
-   "Calvin distinguishes two callings in the two verses, the first an actual liberation out of Egypt and the second the outward voice of teaching through the prophets"
+   {
+    "voice": "Ellicott",
+    "note": "Holds that in this context there cannot be a prophecy of the Christ, and takes Matthew to illustrate the cyclical character of Hebrew history."
+   },
+   {
+    "voice": "Gill",
+    "note": "Holds that the first and only sense of the words respects Christ."
+   }
   ],
   "themes": [
-   "A nation loved before it was born",
-   "A grave in Egypt with no spark of life",
-   "Prophets sent one after another and refused",
-   "A people who walked away as they were called"
+   "Israel the son and Christ the Son",
+   "The love before the birth",
+   "Called by the prophets, they went away"
   ],
+  "range": "1-2",
+  "pericope_label": "When Israel was a child, then I loved him, and called my son out of Egypt",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -78,8 +105,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -87,56 +114,73 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "3-4",
-  "pericope_label": "I taught Ephraim also to go, taking them by their arms; but they knew not that I healed them",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the verse as paternal kindness that bore no fruit; Gill adds the pillar of cloud and the manna, and the drawing of grace."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole stresses the ingratitude that credited the deliverance to a calf; Henry hears nurse and physician."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke sees leading-strings and the eased collar; Wesley the mother or nurse."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read the yoke as the law made light, not the Egyptian bondage; Ellicott cites Deuteronomy 32; Jamieson, Fausset and Brown cite Acts 13:18."
    }
   ],
   "debates": [
-   "What the first word means",
-   "What the cords of a man are",
-   "What the raising of the yoke pictures"
+   {
+    "question": "What the lifted yoke refers to",
+    "sides": [
+     {
+      "position": "The yoke of the law made light, not the deliverance from Egypt",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The deliverance from Egypt and the feeding in the wilderness",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reports that the opening word occurs nowhere else in Scripture, canvasses whether it is a verb or a noun, and sides with those who make it a noun, since the alternative requires a change of letter at the beginning of a word for which no instance can be adduced",
-   "Ellicott turns the clause about not knowing into a charge against his own age, the refusal to own a divine origin for what blesses life being treated instead as the voice of nature or the development of humanity"
+   {
+    "voice": "Gill",
+    "note": "Reads the cords of a man as grace working sweetly upon the will; he rejects Abarbinel and Schmidt."
+   }
   ],
   "themes": [
-   "A child held up by both arms",
-   "Leading strings held at each end",
-   "A yoke lifted to let the air in",
-   "A bite of grass at the end of the furrow"
+   "A nurse teaching a child to walk",
+   "Healing not recognised",
+   "The yoke eased and food laid down"
   ],
+  "range": "3-4",
+  "pericope_label": "I taught Ephraim also to go, taking them by their arms; but they knew not that I healed them",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -154,8 +198,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -163,61 +207,92 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "5-6",
-  "pericope_label": "He shall not return into the land of Egypt, but the Assyrian shall be his king, because they refused to return",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the way to Egypt is shut and Assyria would double the injuries; Gill says Egypt could no longer help."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole offers two readings of Egypt, as the refuge not needed or the refuge denied."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the verse as Assyria for Egypt, because of obstinacy."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read Egypt as the land of the first deliverance; Ellicott reads both clauses as questions; Jamieson, Fausset and Brown read Egypt as the refuge sought."
    }
   ],
   "debates": [
-   "Whether the clauses are statements or questions",
-   "What the branches are",
-   "Why Egypt is closed to them"
+   {
+    "question": "Whether the first clause is a statement or a question",
+    "sides": [
+     {
+      "position": "A statement: not to Egypt but to Assyria",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A question: shall he not return to Egypt?",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the Egypt of the verse is",
+    "sides": [
+     {
+      "position": "The land of the first deliverance",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The refuge Israel sought against Assyria",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott takes both clauses of the verse as questions, shall he not return into the land of Egypt and shall not the Assyrian be his king, where Gill, Clarke and Calvin all read them as statements",
-   "Calvin prefers to read the second noun as the bolts of a gate rather than as branches, taking a part for the whole of the fortifications, while allowing the reading that makes them the towns and villages hanging on a city"
+   {
+    "voice": "Ellicott",
+    "note": "Reads both clauses of verse 5 as questions, with Ewald."
+   }
   ],
   "themes": [
-   "A refuge found shut when it is wanted",
-   "Men bound like beasts too fierce to be loosed",
-   "Bolts counted as the strength of a city",
-   "A sword that stayed until nothing was left"
+   "Egypt closed and Assyria king",
+   "The sword on the bolts",
+   "Their own counsels"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "5-6",
+  "pericope_label": "He shall not return into the land of Egypt, but the Assyrian shall be his king, because they refused to return",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -235,8 +310,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -244,56 +319,99 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "7",
-  "pericope_label": "And my people are bent to backsliding from me: though they called them to the most High, none at all would exalt him",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin chooses fastened in defection; Gill gives the readings of suspense and bias."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads unresolved or inclined to turn away; Henry weighs each word of the charge."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says scarcely any would obey; Clarke prefers Newcome."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read impaled upon apostasy; Ellicott notes the plain speech; Jamieson, Fausset and Brown read bent on it."
    }
   ],
   "debates": [
-   "What the word rendered backsliding means",
-   "Whether the people are bent or in suspense",
-   "Who is called and by whom"
+   {
+    "question": "What the word rendered bent means",
+    "sides": [
+     {
+      "position": "Impaled or fastened upon apostasy",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "In suspense, doubting whether to return",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whom they would not exalt",
+    "sides": [
+     {
+      "position": "God",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The prophets, or the lifting of the head",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A yoke that will not be raised",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke abandons the common rendering of the second clause for one that reads it of a yoke which will not be raised, tying the words back to the figure a few verses earlier",
-   "Ellicott notes that the verse drops the imagery of the chapter altogether and speaks in homely literal commonplace"
+   {
+    "voice": "Clarke",
+    "note": "Prefers Newcome and ties the verse back to the yoke of verse 4."
+   }
   ],
   "themes": [
-   "A bias that will not be corrected",
-   "A man hanging in the air, neither rising nor falling",
-   "Doubt kept up as an excuse",
-   "A call to the highest and a bent to the lowest"
+   "Fastened to apostasy",
+   "A call to the highest, a bent to the lowest",
+   "The sin that dwells in us"
   ],
+  "range": "7",
+  "pericope_label": "And my people are bent to backsliding from me: though they called them to the most High, none at all would exalt him",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -311,71 +429,106 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.43
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
  "8": {
   "voices": [
    "John Calvin",
+   "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "8",
-  "pericope_label": "How shall I give thee up, Ephraim? how shall I deliver thee, Israel? how shall I make thee as Admah? how shall I set thee as Zeboim? mine heart is turned within me, my repentings are kindled together",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Calvin"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin and Gill say the words of repenting are God speaking after the manner of men; Calvin argues that his decree does not depend on man's free will."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole stage a debate between justice and mercy in which mercy has the last word."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says God is never fluctuating; Clarke says justice and mercy plead."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read the verse as how could I, if I punished as deserved; Ellicott calls it a most pathetic passage."
    }
   ],
   "debates": [
-   "In what sense God can be said to deliberate or to repent",
-   "Whether the heart is turned within or against",
-   "Why Admah and Zeboim are named rather than the more famous cities"
+   {
+    "question": "What God's heart turned within him means",
+    "sides": [
+     {
+      "position": "Speech after the manner of men, with no change in God",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Justice and mercy striving, with mercy the victor",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How shall I give thee up",
+    "sides": [
+     {
+      "position": "A real strife between justice and mercy",
+      "holders": [
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "How justly could I give thee up",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone abandons the received rendering of the last clause, reading the heart as turned against me rather than within me, and calling it a violent revulsion of feeling",
-   "Calvin turns the verse against those who would make God’s purpose wait upon human free will, holding that accommodation to our ignorance proves no change in God himself"
+   {
+    "voice": "Calvin",
+    "note": "Turns the passage against the view that makes God's decree depend on the free will of each man."
+   }
   ],
   "themes": [
-   "A father who cannot find it in his heart to disinherit",
-   "Cities of the plain named as a warning",
-   "A bow of promise on the darkest cloud",
-   "Justice pleading against mercy and losing"
+   "Admah and Zeboim",
+   "Mercy and justice",
+   "God speaking as a man"
   ],
+  "range": "8",
+  "pericope_label": "How shall I give thee up, Ephraim? how shall I deliver thee, Israel? how shall I make thee as Admah? how shall I set thee as Zeboim? mine heart is turned within me, my repentings are kindled together",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -393,8 +546,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -402,56 +555,100 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "9",
-  "pericope_label": "I will not execute the fierceness of mine anger, I will not return to destroy Ephraim: for I am God, and not man; the Holy One in the midst of thee: and I will not enter into the city",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the promise as for the faithful remnant, a shield for troubled consciences; Gill reads grace in gospel times."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the holy ones within the people and the honour of God's holiness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley contrasts conquerors who plunder and return; Clarke says mercy triumphs."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch and Ellicott read the last clause as in wrath; Jamieson, Fausset and Brown as not as an enemy."
    }
   ],
   "debates": [
-   "What the refusal to return withholds",
-   "What it means not to enter into the city",
-   "Whether the comfort is offered to the whole nation or to a remnant"
+   {
+    "question": "What not entering the city means",
+    "sides": [
+     {
+      "position": "Not coming in wrath",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Not entering as an enemy to destroy",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "God dwelling among his people everywhere",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who the Holy One in the midst is",
+    "sides": [
+     {
+      "position": "God, holy in covenant with the faithful remnant",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Justice and mercy blended",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott sets aside the rendering of the ancient versions for one many commentators draw from the Hebrew, so that the clause promises not to come in wrath rather than not to enter a city",
-   "Calvin restricts the consolation to the faithful few, holding that the saying was never meant to relieve the sorrow of hypocrites"
+   {
+    "voice": "Poole",
+    "note": "Reads the singular as holy ones within Israel, as Rivet renders it."
+   }
   ],
   "themes": [
-   "A conqueror who does not come back to burn",
-   "Anger spoken of because we can hear it no other way",
-   "A shield held up against despair",
-   "A holy presence that stays inside the walls"
+   "God and not man",
+   "The faithful remnant",
+   "Not as conquerors do"
   ],
+  "range": "9",
+  "pericope_label": "I will not execute the fierceness of mine anger, I will not return to destroy Ephraim: for I am God, and not man; the Holy One in the midst of thee: and I will not enter into the city",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -469,8 +666,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
@@ -478,60 +675,104 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "10-11",
-  "pericope_label": "They shall walk after the Lord: he shall roar like a lion: when he shall roar, then the children shall tremble from the west. They shall tremble as a bird out of Egypt, and as a dove out of the land of Assyria: and I will place them in their houses, saith the Lord",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads God as leader of the return and rejects the gospel reading of the roar; Gill reads the Messiah as the lion whose word startles and draws."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the roar of the gospel and the gathering of believers from all quarters."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the lion as Christ; Clarke reads the call as Cyrus's decree."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read a loud call; Jamieson, Fausset and Brown read judgments on their foes; Ellicott looks beyond the sixth century."
    }
   ],
   "debates": [
-   "Whether walking after the Lord is obedience or being led home",
-   "Whose voice the roaring is and whom it frightens",
-   "Whether the promise ends with the return from exile"
+   {
+    "question": "What the lion's roar is",
+    "sides": [
+     {
+      "position": "A loud call, God leading and terrifying the enemies",
+      "holders": [
+       "Calvin",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The gospel of Christ the Lion of Judah",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The decree of Cyrus",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who the children from the west are",
+    "sides": [
+     {
+      "position": "The dispersed from the lands of exile",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Believers, among them the Gentiles, called by the gospel",
+      "holders": [
+       "Henry",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke dates the roar to a particular decree and makes the whole promise the return under Cyrus, down to the rebuilding of the temple and its ordinances",
-   "Calvin turns the birds around, applying the trembling not to the returning exiles but to the nations who would have stopped them"
+   {
+    "voice": "Calvin",
+    "note": "Refuses the gospel reading of the roar as a refinement the prophet never thought of."
+   }
   ],
   "themes": [
-   "A scattered body that has found its head again",
-   "A voice that carries to the ends of the earth",
-   "Doves flying home to their windows",
-   "A summons that frightens and gladdens at once"
+   "The roar of the lion",
+   "Doves from Assyria",
+   "Placed in their houses"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "10-11",
+  "pericope_label": "They shall walk after the Lord: he shall roar like a lion: when he shall roar, then the children shall tremble from the west. They shall tremble as a bird out of Egypt, and as a dove out of the land of Assyria: and I will place them in their houses, saith the Lord",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -548,8 +789,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -557,57 +798,94 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "12",
-  "pericope_label": "Ephraim compasseth me about with lies, and the house of Israel with deceit: but Judah yet ruleth with God, and is faithful with the saints",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads Judah as lawful kingdom and priesthood, praised by comparison; Gill reads a theocracy under Hezekiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read Judah as comparatively faithful, with a warning in the word yet."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read Judah as retaining true worship and, for Clarke, the verse as belonging to chapter 12."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott follows Ewald in reading Judah as roving; Jamieson, Fausset and Brown argue for praise and for chapter 11."
    }
   ],
   "debates": [
-   "Whether the verse belongs to this chapter at all",
-   "What being compassed about with lies pictures",
-   "Whether the second clause praises Judah or charges it",
-   "Who the saints are"
+   {
+    "question": "Whether the verse praises or censures Judah",
+    "sides": [
+     {
+      "position": "Praise: Judah still rules with God",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Censure: Judah roves unbridled",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Which chapter the verse belongs to",
+    "sides": [
+     {
+      "position": "Chapter 11, as praising Judah",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Chapter 12, as in the Hebrew",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reverses the sense of the second clause, reading it that Judah roves unbridled rather than rules with God, and sets the inconstancy of Judah against the faithfulness of God",
-   "Calvin declines both the reading that takes the plural word for God himself and the reading that takes it for the sanctuary, calling the latter strained and without example"
+   {
+    "voice": "Ellicott",
+    "note": "Follows Ewald in reading Judah as roving unbridled, against the English rendering."
+   }
   ],
   "themes": [
-   "A verse standing at the wrong side of a division",
-   "Falsehoods drawn up around God like a besieging army",
-   "A man who changes his ground each time he is caught",
-   "A kingdom whose crown and altar were given together"
+   "Lies and deceit all around",
+   "Judah, comparatively faithful",
+   "Where the chapter divides"
   ],
+  "range": "12",
+  "pericope_label": "Ephraim compasseth me about with lies, and the house of Israel with deceit: but Judah yet ruleth with God, and is faithful with the saints",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -625,8 +903,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }

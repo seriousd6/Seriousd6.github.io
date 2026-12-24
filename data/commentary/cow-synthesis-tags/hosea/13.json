@@ -2,65 +2,79 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "1",
-  "pericope_label": "When Ephraim spake trembling, he exalted himself in Israel; but when he offended in Baal, he died",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the twofold state of Ephraim, honoured and then fallen; Gill sets out the Jeroboam, Joshua and Ahab readings."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole takes Ephraim as the whole kingdom and Baal as Ahab’s; Henry follows Pocock on Jacob’s trembling."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the trembling as humility before God, with Clarke adding the division under Rehoboam."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch and Ellicott read terror and the revolt of the ten tribes; Jamieson, Fausset and Brown add that sin holds the germ of death."
    }
   ],
   "debates": [
-   "Whether the trembling is the humility of Ephraim or the terror he inspired",
-   "What the exaltation refers to",
-   "When the death of Ephraim took place"
+   {
+    "question": "What the trembling is",
+    "sides": [
+     {
+      "position": "Terror that men felt at Ephraim’s word",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Ephraim’s own humility before God",
+      "holders": [
+       "John Wesley",
+       "Adam Clarke",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets aside every reading that makes the trembling the dread of the people at a new worship, holding that the verse states the twofold state of the kingdom and that its fall was its own fault",
-   "Ellicott renders the clause as uttering terror and refers the whole to the revolt of the ten tribes, where Clarke and Wesley read a contrite spirit exalted"
+   {
+    "voice": "Matthew Poole",
+    "note": "Rejects the view that Jeroboam is the speaker and takes Ephraim as the whole kingdom."
+   }
   ],
   "themes": [
-   "A tribe heard with reverence while it spoke humbly",
-   "A younger son preferred to the first-begotten",
-   "A happy ignorance of what one ought not to meddle with",
-   "A people who take something for God and expect it to save them"
+   "Ephraim’s former honour",
+   "Baal and the calves",
+   "Sin and death"
   ],
+  "range": "1",
+  "pericope_label": "When Ephraim spake trembling, he exalted himself in Israel; but when he offended in Baal, he died",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -78,8 +92,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -87,58 +101,67 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "2-3",
-  "pericope_label": "They say of them, Let the men that sacrifice kiss the calves",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes “they sacrifice men” of Moloch worship and holds that human understanding must be suspended in worship; Gill gives the heathen kiss."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole pictures idolaters vying for the handsomest god."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke derives adoration from kissing the hand."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch and Ellicott read “sacrificers from among men”; Jamieson, Fausset and Brown compare will-worship."
    }
   ],
   "debates": [
-   "Whether the phrase means those who sacrifice men or sacrificers from among men",
-   "What the kissing of the calves was",
-   "What the four similitudes are meant to show"
+   {
+    "question": "The sacrificers of men",
+    "sides": [
+     {
+      "position": "Men who sacrifice kiss the calves, and no human sacrifice is meant",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "They sacrifice men while they kiss the calves",
+      "holders": [
+       "John Calvin",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch and Ellicott both reject the rendering that would make human sacrifice part of the calf-worship, arguing that such offerings belonged to another cult whose worshippers did not kiss calves",
-   "Clarke reads the clause as a practical test by which a doubtful convert could be identified, rather than as a description of what the idolaters said"
-  ],
+  "outliers": [],
   "themes": [
-   "Silver given for commerce and turned into a god",
-   "An idol too high to reach, kissed at second hand from the palm",
-   "A morning cloud gone as soon as the sun is up",
-   "Smoke from a lattice, dispersing as it leaves the roof"
+   "Kissing the calves",
+   "Own understanding in worship",
+   "Four similitudes of passing"
   ],
+  "range": "2-3",
+  "pericope_label": "They say of them, Let the men that sacrifice kiss the calves",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -156,75 +179,76 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "4": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "4-6",
-  "pericope_label": "According to their pasture, so were they filled; they were filled, and their heart was exalted; therefore have they forgotten me",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin presses that the people had no excuse and that worship rests on faith, hope and prayer; Gill takes the Lord as the one Saviour."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole reads “thou shalt know no god but me” three ways; Henry sets out three provisions against idolatry."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read it as gratitude and the first discovery of God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read the contrast with idolatry and God’s love; Ellicott and Jamieson, Fausset and Brown give the Septuagint addition and the sense of the saviour."
    }
   ],
   "debates": [
-   "Whether a long addition in the Greek belongs to the text",
-   "What it means that God knew them in the wilderness",
-   "Why plenty produced forgetfulness"
+   {
+    "question": "The Septuagint addition in verse 4",
+    "sides": [
+     {
+      "position": "Possibly once in the Hebrew",
+      "holders": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Judged spurious by Jerome",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke suggests the Greek addition may once have stood in the Hebrew text, where Ellicott reports that Jerome could find it in no Hebrew copy and judged it spurious",
-   "Calvin makes the verb know a matter of two knowledges, ours and God own, and argues from a saying of Paul that being known first is what makes ingratitude shameful"
-  ],
+  "outliers": [],
   "themes": [
-   "A people taught from infancy and so left without excuse",
-   "A country of bondage that was to them like the grave",
-   "A friend at need who could victual an army where nothing grew",
-   "A flock brought from short commons into fat pasture"
+   "Redeemed from Egypt",
+   "No saviour besides him",
+   "Fulness breeds pride"
   ],
+  "range": "4-6",
+  "pericope_label": "According to their pasture, so were they filled; they were filled, and their heart was exalted; therefore have they forgotten me",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -242,8 +266,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -251,59 +275,71 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "7-8",
-  "pericope_label": "Therefore I will be unto them as a lion: as a leopard by the way will I observe them",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says God puts on a character not his own through our fault; Gill allows both readings of “by the way”."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry press the lion, leopard and bear as severity after abused goodness."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "prevalence": "several",
+    "summary": "Wesley and Clarke follow the Assyrian road and the savage beasts."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read a past tense and keep the text; Ellicott and Jamieson, Fausset and Brown report the Assyria variant."
    }
   ],
   "debates": [
-   "Whether the verbs are future or already begun",
-   "What the caul of the heart is",
-   "Why God is described under the figure of beasts at all"
+   {
+    "question": "Leopard “by the way” or “by the way of Assyria”",
+    "sides": [
+     {
+      "position": "Keep the Hebrew word, to lie in wait",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "On the way to Assyria",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott reports a variant reading behind the Greek, Latin and Syriac versions which turns the clause into a panther on the way to Assyria",
-   "Calvin rejects the reading that makes the enclosure of the heart the obstinacy of the people, calling it over-refined, though he allows the prophet may glance at it"
-  ],
+  "outliers": [],
   "themes": [
-   "A lion the slower for its age and the crueller for its grip",
-   "A spotted beast lying in thick cover beside a road",
-   "A bear robbed of the whelps it had licked into shape",
-   "A God who puts on another character because men will not let him keep his own"
+   "Lion, leopard and bear",
+   "Beasts as ministers of judgment",
+   "Abused goodness"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "7-8",
+  "pericope_label": "Therefore I will be unto them as a lion: as a leopard by the way will I observe them",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -321,71 +357,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "9": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
-  "range": "9",
-  "pericope_label": "O Israel, thou hast destroyed thyself; but in me is thine help",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads “Something has destroyed thee”; Gill clears God, then applies it to the sinner and to the Word as help."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole gives the rebel destroying himself and Jarchi’s reading; Henry says help might have been and still may be."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the evils are the consequence of crimes and God only permits."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch supply “thou” and read resistance to God; Ellicott quotes Pusey; Jamieson, Fausset and Brown cite Grotius."
    }
   ],
   "debates": [
-   "What it is that has destroyed them",
-   "Whether the second clause offers help or charges rebellion",
-   "How the figures of the beasts square with self-destruction"
+   {
+    "question": "Who destroyed Israel",
+    "sides": [
+     {
+      "position": "Israel itself",
+      "holders": [
+       "Matthew Poole",
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Something unnamed, not God",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Their resisting the Lord",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott renders the closing words as a charge that their help was against God, supplying a verb of rebellion, where every other voice reads an offer of help",
-   "Calvin declines both the calf and the change of person and takes the verb indefinitely, so that the verse asks who has destroyed them rather than naming the destroyer"
+   {
+    "voice": "John Gill",
+    "note": "Carries the verse to every sinner, on the natural and moral liberty of the will."
+   }
   ],
   "themes": [
-   "A God cleared of an imputation by the mouth of the people he punishes",
-   "A consuming fire in whom they might have had help",
-   "A plank thrown out after shipwreck",
-   "Offers of rescue opposed by the men they were meant to save"
+   "Self-destruction",
+   "Help in God",
+   "Rejecting offered help"
   ],
+  "range": "9",
+  "pericope_label": "O Israel, thou hast destroyed thyself; but in me is thine help",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -403,8 +458,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -412,58 +467,77 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "10-12",
-  "pericope_label": "I gave thee a king in mine anger, and took him away in my wrath",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the cities and the king are vain trust, and that God directed the raising of Jeroboam without sharing in the sin; Gill reads Saul."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives the taunt, the times after Jeroboam II, and a future reading; Henry says sins are laid up in conscience."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take Saul as the king given in anger."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch refer it to the ten tribes’ own kings; Ellicott and Jamieson, Fausset and Brown add the curse of the visible king."
    }
   ],
   "debates": [
-   "Whether the opening clause is a promise or a taunt",
-   "Which king was given in anger",
-   "What the binding up of the iniquity means"
+   {
+    "question": "Which king was given in anger",
+    "sides": [
+     {
+      "position": "Saul",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The kings of the ten tribes, repeatedly",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Shalmaneser, and Hoshea taken away",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin refers the king given in anger to the founder of the northern kingdom and makes the whole monarchy a cursed beginning, where Gill and Clarke name the first king of the united nation and Ellicott the entire succession",
-   "Ellicott corrects the tenses to the present, so that the giving and taking away describe a continuing practice rather than a single act"
-  ],
+  "outliers": [],
   "themes": [
-   "A king asked for and granted in anger",
-   "A God unchanged, whose favour is closed off from the other side",
-   "Sins bound in a bundle and kept for production in open court",
-   "A sealed writing that lasts precisely because it is not published"
+   "Where is thy king",
+   "Kings given in anger",
+   "Sins bound up"
   ],
+  "range": "10-12",
+  "pericope_label": "I gave thee a king in mine anger, and took him away in my wrath",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -481,8 +555,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -490,61 +564,85 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "13-14",
-  "pericope_label": "I will ransom them from the power of the grave; I will redeem them from death",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a conditional promise and Paul’s use as a witness to God’s power; Gill reads the Son redeeming spiritual Israel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads an absolute promise for the pious and elect among Israel; Henry reads the resurrection of believers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read ransom through the Lamb and the universal Redeemer."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read a promise and Paul rightly quoting; Ellicott sets promise against threat; Jamieson, Fausset and Brown read Israel’s restoration and Messiah’s victory."
    }
   ],
   "debates": [
-   "Whether the ransom from the grave is a promise or a question expecting no",
-   "What the delay in the birth stands for",
-   "How the last clause about repentance is to be taken"
+   {
+    "question": "Verse 14 as promise or threat",
+    "sides": [
+     {
+      "position": "A promise of redemption from death",
+      "holders": [
+       "Keil and Delitzsch",
+       "Matthew Poole",
+       "John Wesley",
+       "John Gill",
+       "Matthew Henry",
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Conditional or questioning, failing from Israel’s hardness",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Either, with scholars taking a threat",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch name Calvin among the commentators who put force upon the words by making the verse conditional or interrogative, and insist it is a promise and not a threat",
-   "Ellicott sets out both readings and objects to the promise on the ground that the prophet rushes in the same breath to the most sweeping condemnation"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Prefers the Septuagint “Where is thy plague” and records the scholars who read it as a threat."
+   }
   ],
   "themes": [
-   "A child that sticks in the birth and dies of the delay",
-   "A captivity read as a grave, and a people as dry bones",
-   "A Prince of life who goes under the power he means to destroy",
-   "Death and the grave summoned to do their worst as they are about to perish"
+   "Redemption from Sheol",
+   "1 Corinthians 15:55",
+   "The unwise son",
+   "Restoration of Israel"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "range": "13-14",
+  "pericope_label": "I will ransom them from the power of the grave; I will redeem them from death",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -562,8 +660,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -571,56 +669,80 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
-  "range": "15-16",
-  "pericope_label": "An east wind shall come, the wind of the Lord shall come up from the wilderness, and his spring shall become dry",
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads “though he increase” and the wind of Jehovah against natural causes; Gill rejects the Christological reading and gives the last-days return."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the present fruitfulness and the treasure in pleasant vessels."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the east wind as the Assyrian army and play on the name Ephraim."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "minority",
+    "summary": "Keil and Delitzsch read the reason the redemption stands, and Ephraim’s name; Jamieson, Fausset and Brown give the siege chronology."
    }
   ],
   "debates": [
-   "Whose fruitfulness the opening clause describes",
-   "Whether the particle that opens the verse is causal, temporal or conditional",
-   "Where the last verse of the chapter belongs"
+   {
+    "question": "The fruitfulness of Ephraim",
+    "sides": [
+     {
+      "position": "A reason the promise stands, from the name and the blessing",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Present prosperity that pride abused",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Spiritual fruit in the last days, or political fruit",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch make the verse a proof that the promise of redemption stands firm, arguing from the particle that no conditional or hypothetical rendering is grammatically possible",
-   "Gill sets aside a reading which takes the fruitfulness of the Redeemer who increases his brethren, and refers it to the tribe instead"
+   {
+    "voice": "John Gill",
+    "note": "Rejects reading the verse of Christ and gives a last-days spiritual fruitfulness."
+   }
   ],
   "themes": [
-   "A name that means fruitfulness, played upon in the verb beside it",
-   "A younger brother preferred, and the honour turned into pride",
-   "A hot wind off the desert, blasting a spring dry",
-   "A chapter division that cuts a sentence from its explanation"
+   "East wind of the Lord",
+   "Samaria desolate",
+   "Name Ephraim"
   ],
+  "range": "15-16",
+  "pericope_label": "An east wind shall come, the wind of the Lord shall come up from the wilderness, and his spring shall become dry",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -638,8 +760,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }

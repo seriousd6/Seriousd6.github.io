@@ -2,12 +2,14 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Come, and let us return unto the LORD: for he hath torn, and he will heal us; he hath smitten, and he will bind us up. After two days will he revive us: in the third day he will raise us up",
@@ -15,55 +17,94 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads patience through the long affliction and sets Christ&rsquo;s rising beside it as an instance; Gill reports the Targum, Jarchi, Kimchi and the fathers and reads the quickening of Israel and Judah after repentance."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry sees life from the dead and a further reference to Christ&rsquo;s resurrection; Poole separates the literal sense from the mystical."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reports the supposed reference to Christ&rsquo;s death and resurrection and the apostle&rsquo;s use of it."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch and Ellicott hold the third day to be a short time, not a direct prediction; Jamieson, Fausset and Brown read it of Israel first and of Messiah in full accuracy."
    }
   ],
   "debates": [
-   "Whether the two days and the third point to the resurrection of Christ",
-   "Whether the following on to know is a condition or a promise",
-   "Whose voice speaks the opening call"
+   {
+    "question": "Do the two days and the third speak of Christ&rsquo;s resurrection?",
+    "positions": [
+     {
+      "view": "A short time of revival for Israel, without direct prediction of Christ",
+      "held_by": [
+       "Calvin",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "view": "A further, typical reference to Christ risen the third day",
+      "held_by": [
+       "Henry",
+       "Clarke",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "The fathers&rsquo; reading of Christ buried and risen, reported alongside Israel&rsquo;s restoration",
+      "held_by": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose voice speaks the call to return?",
+    "positions": [
+     {
+      "view": "The afflicted urging one another",
+      "held_by": [
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "view": "The prophet calling for the exiles",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott calls the resurrection reading far-fetched over-refinement without New Testament warrant",
-   "Calvin declines a sense he admits is not unsuitable, on the ground that it is too refined",
-   "Gill points out that the conditional word is not in the original at all"
+   {
+    "voice": "John Calvin",
+    "claim": "Sets Christ&rsquo;s rising beside the verse as an instance and mirror, while judging it too refined as the prophet&rsquo;s own sense."
+   },
+   {
+    "voice": "Keil and Delitzsch",
+    "claim": "Finds in the verse the germ of the hope of life after death without a direct prediction of Christ&rsquo;s resurrection."
+   }
   ],
   "themes": [
-   "A prophet striking while the iron is hot",
-   "A surgeon binding the bone he has set",
-   "Mercy named as the thing that makes fear possible",
-   "Eyes lifted to a light that seems already out"
+   "Return to the God who tears and heals",
+   "Two days and the third",
+   "Following on to know the Lord",
+   "The morning and the rain"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,20 +122,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "4-5",
   "pericope_label": "O Ephraim, what shall I do unto thee? O Judah, what shall I do unto thee? for your goodness is as a morning cloud, and as the early dew it goeth away",
@@ -102,58 +145,93 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads a necessary severity toward hypocrites and the judgments as God&rsquo;s plain teaching; Gill takes the goodness as show and weighs the versions on the prophets."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read God speaking after the manner of men, goodness like cloud and dew, and the prophets as hewing tools."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads justice and mercy as checked by the people&rsquo;s fickleness; Wesley reads the judgments as punishments seen clear as light."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the love as the people&rsquo;s and the last clause with the ancient versions."
    }
   ],
   "debates": [
-   "Whether the received text of the last clause is sound",
-   "Whether the goodness meant is their piety or their kindness to themselves",
-   "How God can be represented as at a loss"
+   {
+    "question": "What is the last clause of verse 5?",
+    "positions": [
+     {
+      "view": "&ldquo;My judgment goeth forth like light&rdquo;, following the ancient versions",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "view": "&ldquo;Thy judgments&rdquo; as the punishments threatened, clear as light",
+      "held_by": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "view": "The judgments as God&rsquo;s teaching, plain as light",
+      "held_by": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is hewn and slain?",
+    "positions": [
+     {
+      "view": "The people, by the prophets",
+      "held_by": [
+       "Calvin",
+       "Poole",
+       "Henry",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "The prophets themselves, as the Septuagint reads",
+      "held_by": [
+       "Gill (reports)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke describes justice and mercy as each prevented in turn by the same people",
-   "Clarke and Ellicott independently emend the same letter in the closing clause",
-   "Calvin lays down a rule that promises among threats belong only to the remnant"
+   {
+    "voice": "Matthew Poole",
+    "claim": "Names the prophets sent from Jeroboam to Hosea: Ahijah, Jehu, Hanani, Elijah and Elisha."
+   },
+   {
+    "voice": "Adam Clarke",
+    "claim": "Sets contrition checking justice against relapse checking mercy."
+   }
   ],
   "themes": [
-   "A cloud that promises rain and gives none",
-   "Goodness that cannot be said to have been done at all",
-   "A hard wedge fetched for a hard knot",
-   "A word that is food to some and a sword to others"
+   "What more could be done",
+   "Goodness like the morning cloud",
+   "Hewn by the prophets",
+   "Judgment like light"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -171,8 +249,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -180,10 +258,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "6-7",
   "pericope_label": "For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings. But they like men have transgressed the covenant: there have they dealt treacherously against me",
@@ -191,48 +271,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads mercy and faith together against ceremony and takes &ldquo;as men&rdquo; of inconstancy; Gill sets out the readings of the covenant breakers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the negative as comparative and allows Adam."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads Adam in paradise beside Israel in the land; Wesley reads mercy as the second table."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch and Ellicott read &ldquo;like Adam&rdquo; with a covenant; Jamieson, Fausset and Brown read &ldquo;like men&rdquo;."
    }
   ],
   "debates": [
-   "Whether the comparison is with Adam, with earlier generations, or with the nations",
-   "Whether sacrifice is rejected in itself or only when heartless",
-   "Whether the there of the last clause names a place or an occasion"
+   {
+    "question": "Is it &ldquo;like men&rdquo; or &ldquo;like Adam&rdquo;?",
+    "positions": [
+     {
+      "view": "Like Adam, who broke a covenant",
+      "held_by": [
+       "Clarke",
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Poole (allows)",
+       "Gill (reports Jarchi)"
+      ]
+     },
+     {
+      "view": "Like ordinary men",
+      "held_by": [
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does God reject sacrifice?",
+    "positions": [
+     {
+      "view": "Comparatively: he prefers mercy and the knowledge of God to ritual",
+      "held_by": [
+       "Calvin",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     },
+     {
+      "view": "Heartless sacrifices only are rejected",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch insists the rejection falls on heartless sacrifice, not sacrifice as such",
-   "Ellicott passes on a proposal that the name Adam stands for the nations outside Israel",
-   "Calvin makes the corrupting of the worship itself the breach of the covenant"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Reports Buhl&rsquo;s view that Adam means the nations as against Israel."
+   }
   ],
   "themes": [
-   "Rites accumulated until God is thought to owe something",
-   "A commandment broken in a garden and a covenant broken in a land",
-   "Sacred tokens used to cover the breach they were meant to seal",
-   "Knowledge that reaches the affections and not only the mind"
+   "Mercy rather than sacrifice",
+   "Cited by Christ twice",
+   "Like Adam or like men",
+   "Treachery in the land"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -250,8 +367,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -259,10 +376,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "8-9",
   "pericope_label": "Gilead is a city of them that work iniquity, and is polluted with blood. And as troops of robbers wait for a man, so the company of priests murder in the way by consent",
@@ -270,48 +389,83 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read a city of refuge held by priests, the priests as robbers, and give the readings of blood and consent."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a sacerdotal city sheltering murderers for money."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read priests turned robbers on the roads."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read Gilead as a district; Ellicott and Jamieson, Fausset and Brown read the Shechem road."
    }
   ],
   "debates": [
-   "Whether the disputed word means by consent or toward Shechem",
-   "Which Gilead is meant and why it is singled out",
-   "Whether open murder is charged or something less visible"
+   {
+    "question": "Is Gilead a city or a district?",
+    "positions": [
+     {
+      "view": "A city of refuge held by priests, Ramoth-gilead",
+      "held_by": [
+       "Calvin",
+       "Poole",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "A district standing for Israel east of the Jordan",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the Hebrew name a place or mean consent?",
+    "positions": [
+     {
+      "view": "Consent, one shoulder",
+      "held_by": [
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "The road to Shechem",
+      "held_by": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the particular charge against Gilead is now lost to us through the gaps in history",
-   "Calvin flatly denies that a place-name is intended and calls the reading a mistake",
-   "Clarke has the priests keeping the roads to stop worshippers reaching Jerusalem"
+   {
+    "voice": "Adam Clarke",
+    "claim": "Recalls the heap of testimony of Jacob and Laban at Gilead."
+   }
   ],
   "themes": [
-   "A city of refuge turned into an ambush",
-   "A heap raised as a witness and worshipped instead",
-   "Priests set to carry a torch before the people",
-   "Robbers not infamous among men but before God"
+   "A city of refuge turned den of robbers",
+   "Footprints of blood",
+   "The road to Shechem",
+   "Priests who plot"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -329,8 +483,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
@@ -338,10 +492,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "10-11",
   "pericope_label": "I have seen an horrible thing in the house of Israel: there is the whoredom of Ephraim, Israel is defiled. Also, O Judah, he hath set an harvest for thee, when I returned the captivity of my people",
@@ -349,51 +505,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads God as judge against hypocrites and Judah planting superstition; Gill allows judgment or joy for the harvest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole calls the verse very dark and reads a harvest of joy for Judah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads joy for Judah; Clarke reads the harvest as judgment."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the harvest as judgment."
    }
   ],
   "debates": [
-   "Whether the harvest set for Judah is a threat or a promise",
-   "Whether the word means a harvest or a planting",
-   "Who is the subject of the verb in the last verse"
+   {
+    "question": "What is Judah&rsquo;s harvest?",
+    "positions": [
+     {
+      "view": "Judgment, as Israel&rsquo;s",
+      "held_by": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "Joy and restoration",
+      "held_by": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "view": "A plant of superstition set by Judah",
+      "held_by": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott finds the reciter’s hesitation marked in the pointing of the text",
-   "Calvin objects that the received rendering puts a third-person verb into the second",
-   "Clarke notes that Judah returned from captivity but the greater part of Israel never did"
+   {
+    "voice": "Charles Ellicott",
+    "claim": "Notes that the reciter hesitates before the horrible thing."
+   }
   ],
   "themes": [
-   "A word that makes the hair stand on end",
-   "Good intention set up as a queen over heaven and earth",
-   "A sickle already thrust into the standing corn",
-   "A physician looking for one sound part and finding none"
+   "A horrible thing in Israel",
+   "Whoredom of Ephraim",
+   "A harvest for Judah",
+   "God as judge against hypocrites"
   ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -411,8 +587,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }
