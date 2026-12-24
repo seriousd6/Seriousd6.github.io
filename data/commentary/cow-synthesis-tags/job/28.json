@@ -1,47 +1,199 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
    "John Wesley",
-   "Charles Ellicott"
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott names the design of the whole chapter — a magnificent contrast between human skill and Divine wisdom — and warns that the person spoken of throughout is man, not God."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls it the oldest and finest piece of natural history in the world, fixing 'vein' (motsa) as a mine or 'going out'; Wesley sets the hymn in the flow of Job's argument about the depths of Divine wisdom."
+    "summary": "Barnes, Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the verse of mining and refining as the first proof of human skill; Keil and Delitzsch give the Hebrew terms and the washing and smelting of gold."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains why silver is named before gold — first known and coined — and derives its name from a word for 'desire,' the vein running like veins in the body."
+    "summary": "Gill says silver is named first because it was known first and coined first, and traces the vein and the places of gold from Havilah to Ophir."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke calls the chapter the oldest and finest piece of natural history and fixes the sense of the Hebrew word for vein; Wesley says the caverns of the earth may be discovered, not the counsels of heaven."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sets the chapter against Job's argument about providence; Henry says the wealth of the world lies hidden in the earth and shames the sluggard in religion."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry states the governing lesson: the caverns of the earth may be discovered, but not the counsels of heaven."
+    "summary": "Gregory reads silver as speech drawn from Holy Scripture and gold as the wisdom of believers tried in tribulation."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the hymn to wisdom begins",
    "the vein for the silver",
-   "human skill versus divine wisdom",
-   "man not God"
+   "the place for gold which they refine",
+   "human skill against divine wisdom",
+   "the riches hidden in the earth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown read the Hebrew word as copper, not brass, and say iron was harder to smelt and so later in common use."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill notes that iron comes out of the dust near the surface, cites Tubal-cain, and sets the four metals beside the four kingdoms of Nebuchadnezzar's image."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says men have found out how to separate iron from its ore, and explains how brass could be made from copper and calamine."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says iron is dug out of the earth and brass or copper is parted from the stone by fire and the art of the metallist."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads iron taken out of earth as strong preachers drawn out of an earthly life, and the melted stone as a hard heart changed by the fire of love."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "iron taken out of the earth",
+   "brass or copper molten out of the stone",
+   "Tubal-cain",
+   "earth made iron and brass in Christ"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.35
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown read the verse of man the miner carrying light into the deepest darkness and searching the stones to the utmost."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill prefers the miner but mentions that some take it of God, and says those who search the Scriptures should not be discouraged by darkness."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the verse of man's persevering industry in the bowels of the earth; Wesley takes the stones of darkness as precious stones lying in the dark caverns."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole allows man the miner, God, or God as author and man as his instrument, and takes all perfection as metals and minerals brought to maturity."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the verse of God setting bounds to the wicked and seeing the end of each, and the darkness turned to light in the Church."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "he setteth an end to darkness",
+   "man the miner or God",
+   "the stones of darkness and the shadow of death",
+   "a time set to darkness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -63,179 +215,50 @@
    }
   }
  },
- "2": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill marks iron as the common, easily-won metal taken 'out of the dust,' and names Tubalcain, the heathen's Vulcan, instructor in brass and iron."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render 'he poureth forth stone as copper,' note that copper is the last-named metal binding the strophe, and weigh the observations of actual mining men."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke argues nechushah is properly copper ('the stone is poured out for brass'), though the common rendering may point to the making of brass from copper and calamine."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "iron and copper",
-   "the useful metals",
-   "the Hebrew nechushah",
-   "Tubalcain the smith"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.03
-   }
-  }
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads 'man setteth an end to darkness'; Keil and Delitzsch settle nachal as the perpendicular shaft and record the mining men's debate over 'valley' as a surface-vein."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes that some refer the verse to God but prefers the miner, whose lamp ends the darkness that reigned since the creation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley take it of man's persevering industry into the shadow of death — 'stones of darkness' the gems hid where no living thing can dwell (Mr. Good, 'the region of darkness')."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the miner ends the ancient darkness",
-   "the shaft",
-   "the stones of the shadow of death",
-   "man not God"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.86
-   }
-  }
- },
  "4": {
   "voices": [
-   "John Gill",
+   "John Wesley",
+   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes follows Gesenius in reading the flood as a shaft sunk away from men's dwellings, with the miners hanging on cords; Ellicott gives two renderings; Jamieson, Fausset and Brown find three hardships of the miner."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads 'so that there is no inhabitant' — the miner flees when the usual flood of water breaks into the mine."
+    "summary": "Gill reads the flood as the water that breaks into a mine and is drawn off by pumps and buckets, and likens it to the temptations and afflictions that spiritual miners overcome by God's grace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke owns the verse 'very difficult,' adopting the mining sense (the drowned, abandoned shaft) while reporting Peters's navigation reading; Wesley keeps to the flooded mine drained by engines."
+    "summary": "Clarke calls the verse very difficult and sets the mining reading beside Peters's reading of navigation; Wesley says water breaks in on the miners and is drawn off by engines."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott calls it 'very uncertain,' offering either the shaft broken where none sojourns or the river whose course man so obliterates that men forget it was ever there."
+    "summary": "Poole prefers an accident common in mines, a flood breaking in on the diggers, to a work of God changing the courses of rivers."
    }
   ],
-  "debates": [
-   {
-    "question": "Does the obscure verse describe mining or navigation?",
-    "sides": [
-     {
-      "position": "mining — the inrushing flood that drowns and empties the shaft",
-      "holders": [
-       "Gill",
-       "Wesley",
-       "Clarke",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "navigation — a torrent or arm of the sea dividing nations until ships are found",
-      "holders": [
-       "Mr. Peters (as reported by Clarke)"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the obscure verse",
-   "the flooded mine",
-   "mining or navigation",
-   "textual uncertainty"
+   "the flood breaketh out",
+   "forgotten of the foot",
+   "miners hung on ropes",
+   "a verse hard to translate"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -254,73 +277,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to the catena. The conjecture about navigation is Mr. Peters's and is attributed to him, not to Clarke, who records it and then rejects it in favour of the mining sense; Clarke's own doubt is kept. Mr. Good's rendering in the same block is not used.",
-    "expansion": 0.68
+    "expansion": 0.27
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
+   "Albert Barnes",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes 'bread' for bread-corn, the wheat cast into the earth, with the traveller's lore of roots made into bread."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch fix 'the earth' as the surface (adamah, a flat covering) set against 'that which is beneath'; Ellicott reads the miner's and the volcano's perpetual fires below the corn-bearing crust."
+    "summary": "Barnes, Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott set the earth's surface that gives bread against the depths man turns up, as if by fire; Barnes reads the fire as glowing precious stones."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the bread as corn and the fire as coal, brimstone or precious stones, all from the same earth."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the 'fire' for a combustible fossil like coal, with an allusion to Sodom's overthrow; Wesley for coals and brimstone, unless a central fire be meant."
-   }
-  ],
-  "debates": [
+    "summary": "Clarke reads the earth as sending out bread by its own vegetative power and the fire as stone coal, and notes the Vulgate's allusion to Sodom; Wesley reads coals, brimstone and other materials of fire."
+   },
    {
-    "question": "What is the 'fire' turned up beneath the earth?",
-    "sides": [
-     {
-      "position": "combustible minerals dug by man — coal, brimstone",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "the earth's own subterranean or volcanic (central) fire",
-      "holders": [
-       "Ellicott",
-       "Wesley"
-      ]
-     }
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the fire as gold and gems that sparkle like fire, or as coals and brimstone."
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "From the Vulgate's 'the land destroyed by fire' he draws a probable allusion to the overthrow of Sodom and Gomorrah, carried even into the pathless region of the next verses."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "bread from the surface",
-   "fire beneath",
-   "coal and brimstone",
-   "surface and depth"
+   "out of the earth cometh bread",
+   "under it is turned up as it were fire",
+   "coals, brimstone or glowing gems",
+   "miner's fires and volcanic fire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -339,48 +344,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.71
+    "expansion": 0.3
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the sapphire (sky-coloured, gold-flecked, a breastplate stone) for all precious stones, hearing in its blue the pavement under God's feet."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch weigh whether the gold-dust belongs to the sapphire or names gold ore, and, with Schultens and Schlottmann, take it for gold ore; Ellicott lets the wonder of sapphire-stones and golden dust stand."
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown describe the sapphire's setting in the rock and read the dust of gold as ore or lumps of gold."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the sapphire for all precious stones and argues that the dust of gold belongs to the earth, not to the sapphire."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the place the gangue or matrix and reads plain gold dust; Wesley makes the dust a second kind of gold, distinct from that found in the mass."
+    "summary": "Clarke gives the sapphire's matrix and renders gold dust; Wesley says the sapphire stands for the rest and the dust of gold is distinct from gold in the mass."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the sapphire stands for all precious stones and the dust of gold is a distinct thing from gold in the lump."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the stones as the hearts of the holy, laid in sapphires and gold, among the prophets, teachers and ancient fathers."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "sapphire and gold dust",
-   "lapis lazuli and the true sapphire",
-   "treasures in the rock",
-   "the sapphire put for all gems"
+   "the place of sapphires",
+   "the dust of gold",
+   "the sapphire for all precious stones",
+   "the stones of the earth as holy souls"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -398,45 +416,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.9
+    "expansion": 0.3
    }
   }
  },
  "7": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown read the path as the miner's way into the earth, unseen by the sharpest-sighted bird of prey."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill makes the path the miners' track to the ores, unseen even by the eagle — quick-sighted king of birds — which is outdone by the labouring miner."
+    "summary": "Gill reads the path first as the miner's and then of God's paths in providence, grace and the way of Christ, which carnal men do not know."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke marvels at bird-instinct yet finds vulture's scent and eagle's eye useless here, and turns the verse against the confident geologists of his day; Wesley glosses the vulture's very quick and strong eye."
+    "summary": "Clarke speaks of the instinct of birds and says Job may refer to mines still undiscovered; Wesley says the vulture's eye searches all places for its prey."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the vulture finds all places for its prey but cannot reach these depths, which man finds by the direction of God's providence."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory takes the bird and the vulture of Christ, who rose into the heights and came down to take our mortal flesh."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Records the Chaldee Targum's strange allegory — the path of the tree of life, unknown to Satan flying like a bird, unseen by the eye of Eve, unturned-to by the serpent."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the hidden path",
+   "a path no bird knoweth",
    "the vulture's eye",
-   "the eagle outdone",
-   "man alone finds the way down"
+   "the miner's way beyond the keenest sight",
+   "the path of God unsearchable",
+   "Christ as the bird"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -455,45 +488,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.67
+    "expansion": 0.34
    }
   }
  },
  "8": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
    "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown read the lion's whelps as the fiercest beasts, which dare not go where the miner goes."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill dwells on the ranging fierceness of the lion that searches every den yet never trod the miners' paths, and lifts it to the tyrant-persecutors who never trod the way of holiness ('children of pride')."
+    "summary": "Gill reads the lion's whelps as cruel and hungry beasts, and the sons of pride as persecutors and self-righteous persons who do not walk the way of Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley notes that birds and beasts often lead men to hidden places, but never to these mines — the finding of them a special gift of God."
+    "summary": "Wesley says beasts and birds have led men to places they would not have found, but not to the mines, whose finding is a special gift of God."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry sets the picture in its frame: the path untrodden by the lion's whelps that traverse all the paths of the wilderness."
+    "summary": "Poole calls the lions sons of pride and says the finding of mines is a special gift of God and of the wisdom he has put into man."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory takes the lioness for the Church, which kills the sinner to his sin and makes him one of her members, and the Lord himself as lion and lioness."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
+   "the sons of pride",
    "the fierce lion",
-   "the untrodden path",
-   "the mine a gift of God",
-   "the peak of the human triumph"
+   "a special gift of God",
+   "the Church as lioness",
+   "instructors or dealers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -512,66 +559,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.75
+    "expansion": 0.5
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
    "Adam Clarke",
+   "Albert Barnes",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the miner setting his hammer to the rock, using fire and vinegar (Pliny) to split it and lay bare the ore within."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the verse of the miner cleaving the flint and undermining the mountains, with Pliny's account of blasting."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott reads tunnelling and canal-cutting so accurate the cisterns did not weep or trickle — the work of man over nature."
+    "summary": "Gill takes the miner as the best sense, while noting Jarchi and Aben Ezra read the verse of God's works and applying it to grace breaking rocky hearts."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes it of man overturning the mountains to extract the metals; Wesley alone refers this verse and the next two to God, whose works these are."
-   }
-  ],
-  "debates": [
+    "summary": "Clarke reads the verse of mining, literally as well as poetically; Wesley reads this and the next two verses of works of God."
+   },
    {
-    "question": "Is the agent of the hand upon the rock (vv.9-11) man the miner or God?",
-    "sides": [
-     {
-      "position": "man the miner, in his excavating and tunnelling",
-      "holders": [
-       "Gill",
-       "Clarke",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "God, whose eminent works overturn the rocks and produce new rivers",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole allows works of God overturning rocks and producing rivers, but prefers the miners' breaking through the hardest rock."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the flint as the hardness of the Gentiles, the mountains as the powerful of this world, and their roots as inmost thoughts."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the hand upon the rock",
-   "overturning the mountains",
-   "man or God",
-   "fire and vinegar"
+   "he putteth forth his hand upon the rock",
+   "the mountains overturned by the roots",
+   "the miner or God",
+   "blasting and undermining",
+   "the flint as the hard hearts of the Gentiles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -590,108 +633,133 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to the catena. The man-or-God crux the closing paragraph refers back to is Ellicott's own, from his key-1 block: 'The difficulty to the ordinary reader is in not perceiving that the person spoken of in Job 28:3 is man, and not God.' Pliny is Gill's citation and is credited to him.",
-    "expansion": 1.61
+    "expansion": 0.2
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley"
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the miner cleaving rocks and opening courses to drain his workings, sometimes sunk forty or fifty fathom deep till the water defeats him."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the rivers as channels or galleries cut through the rock to drain the mine and lay bare the ore."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch work at 'rivers among the rocks,' rejecting the 'gathering of drippings' reading and finding a sense of restraining or binding the water (cf. the Arabic for a dam)."
+    "summary": "Gill takes the rivers as drains in the mine, and notes that some ascribe the verse to God, who opens rivers of love and grace and sees every precious thing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke describes canals, adits, and levels driven far underground; Wesley notes the eye that sees precious things no human art was able to discover."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "cutting rivers among the rocks",
-   "draining the mine",
-   "the eye that sees every precious thing",
-   "mastery over the waters"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "A: every claim traces to the catena. Jamieson, Fausset and Brown are declared in excluded_voices: their block under this key reads in full 'that is, at the time when this history was composed; for after the Babylonish captivity there is no trace of either ark or staves' — a fragment of JFB on the staves of the ark of the covenant, misfiled under a verse about cutting rivers among the rocks. Nothing of it is carried.",
-    "expansion": 1.02
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill renders 'he bindeth the floods from weeping' — the miner stops every passage so close the water cannot ooze or drop like a tear."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the miner turning rivers from their beds to reach what lay hidden, crowning the note with Pliny's descent into the bowels of the earth and Ovid's lament over the iron age."
+    "summary": "Clarke reads the rivers as canals, adits and levels cut to find veins of ore; Wesley says the eye sees even what no human art could discover."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry closes the mining hymn: the hidden brought to light and refined — 'Go to the miners, thou sluggard in religion, and be wise'; better to get wisdom than gold."
+    "summary": "Poole says the miner conveys away the water that would spoil his work and at last finds the treasures he sought."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the streams in the rocks as preaching opened in the hard hearts of the Gentiles, and God's eye on every precious thing as his choosing of the lowly."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "binding the floods from weeping",
-   "the hidden brought to light",
-   "the close of the mining hymn",
-   "go to the miners"
+   "he cutteth out rivers among the rocks",
+   "channels to drain the mine",
+   "his eye seeth every precious thing",
+   "God cleaves the rocks",
+   "preaching flowing from hard hearts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.47
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "John Gill",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the floods as the trickling water the miner checks, and the hidden things as the ores brought to light."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the miner's holding back the waters and bringing hidden things to light, and notes that others ascribe it to God in nature, providence and grace."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the springs are kept from drowning the mines, with the means of the ancients unknown to us."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the miner binds the floods to their good behaviour and finds the metals lying hid in the secret parts of the earth."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the floods as the sayings of the ancient fathers, whose depths the Church searches by the spirit rather than the letter."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "he bindeth the floods from weeping",
+   "the hid thing brought to light",
+   "the miner or God",
+   "the end of the description of mining",
+   "the sayings of the fathers searched in their depths"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -710,53 +778,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.96
+    "expansion": 0.15
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
    "Charles Ellicott",
+   "Albert Barnes",
+   "Matthew Poole",
+   "John Wesley",
    "Matthew Henry",
    "Adam Clarke",
-   "John Wesley"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch mark that the question is the designed end of the mining description, the article giving wisdom its transcendency, and distinguish 'understanding' (right criteria) from 'wisdom' (things in their final causes); Ellicott feels the sublime effect of the timing."
+    "summary": "Ellicott, Barnes and Jamieson, Fausset and Brown read the question as turning from human skill to the wisdom that governs the world; Jamieson, Fausset and Brown read Wisdom as a person, the Word."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill draws the contrast of the 'but' — every precious thing is wrung from the earth, but wisdom has no vein and no place to be found."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry names the jewel now sought, the knowing of God and ourselves, greater than all natural philosophy; two things cannot be found — its price and its place."
+    "summary": "Gill reads the wisdom of God's dealings with men, the Gospel, and Christ the Wisdom of God as a divine Person."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke insists the terms mean true religion, another word for happiness, come only by revelation; Wesley grants man the wisdom of nature and art but not the sublime wisdom of the knowledge of God."
+    "summary": "Clarke says wisdom here is the fear of the Lord, true religion, which comes by divine revelation; Wesley calls it a special gift of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says there is no vein for this wisdom on earth; Henry says it is found only in the principles and practice of religion."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory takes the wisdom of whom Job speaks as Christ, the Power and Wisdom of God, not wisdom created but Wisdom creating."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the great refrain",
-   "wisdom versus skill",
-   "the price and the place",
-   "chokmah and binah"
+   "but where shall wisdom be found",
+   "the place of understanding",
+   "the wisdom of God's government",
+   "wisdom as the fear of the Lord",
+   "wisdom as Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -775,52 +852,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The prose supplies the chapter-and-verse for a scripture the source quotes or names but whose citation the scrape stripped; the identification is forced by the quoted words, not imported content. Ellicott's 'with magnificent effect' is his own wording, restored after an earlier draft had 'magnificent force'.",
-    "expansion": 0.27
+    "expansion": 0.11
    }
   }
  },
  "13": {
   "voices": [
+   "Adam Clarke",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
-   "Matthew Henry"
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the price of the worth men fail to set and the equivalent none can find, or 'the order thereof,' the disposal of Providence; the Gospel and Christ himself despised by carnal men."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the price as the worth of wisdom or what could be given for it, with the land of the living as the world of men."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch read 'the land of the living' as the whole world a man might search — the deep, the sea — without laying hold of wisdom as of a buried ore."
+    "summary": "Gill reads the price as the worth of wisdom or the order of providence, which carnal men despise."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: wisdom is of infinite value, the only science of both worlds; without it the wisest man is a beast, and the world by its own wisdom never knew God."
+    "summary": "Clarke says wisdom is of infinite value, the one science that concerns both worlds, and came to the world by divine revelation."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry finds two faults — few value wisdom (the cock and the barley-corn), and none can buy it, for it is the Holy Ghost's gift, without money and without price (Acts 8:20)."
+    "summary": "Poole says man knows neither where to buy wisdom, nor what it is worth, nor what to give for it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the price of Wisdom, which is Christ, is unknown because man has given nothing to deserve it, and the land of those who live sweetly is the soul fed on this life's pleasures."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the inestimable price",
+   "man knoweth not the price thereof",
    "the land of the living",
-   "wisdom by revelation not learning",
-   "the gift not the purchase"
+   "wisdom beyond purchase",
+   "wisdom a gift of grace",
+   "the land of them that live sweetly"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -839,54 +924,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this chapter's catena. The prose supplies the chapter-and-verse for a scripture the source quotes or names but whose citation the scrape stripped; the identification is forced by the quoted words, not imported content. (Henry's 'a gift of the Holy Ghost which cannot be bought with money' -> Acts 8:20. An earlier draft of this entry named Peter and Simon as the actors there; since neither name is anywhere in the catena, the gloss was cut back to the citation alone.)",
-    "expansion": 0.94
+    "expansion": 0.46
    }
   }
  },
  "14": {
   "voices": [
+   "Albert Barnes",
+   "Matthew Poole",
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry"
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the depth the dug mines, which could they speak would own they hold no ore of the value of wisdom."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch read the abyss and the sea as declaring that wisdom lies in no bounded space and is had by no direct exchange."
+    "summary": "Barnes calls the verse a beautiful personification and says the deep means the ocean, whose depths could be sounded without finding true wisdom."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the deep places of the earth and the sea would say that nothing in them is equal to wisdom, and prefers this to a reading of miners and mariners."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the personification into a parable that every voyage and enjoyment proclaims 'true happiness is not here'; Wesley: not found in any part of the sea, nor learned from any creature."
+    "summary": "Clarke says digging and navigation yield riches and comforts but not true happiness; Wesley says wisdom is not found in any part of the sea, nor learned from any creature."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: ask the miners (the depth) and the mariners (the sea) — men break greater difficulties for the world's wealth than the next world's wisdom."
+    "summary": "Poole calls it a common figure of speech and says the creatures show God's power and wisdom in part but not the grounds of his providence."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the depth and the sea disclaim it",
-   "the personification",
-   "beyond diving or trading",
-   "ask the miners and mariners"
+   "the depth saith it is not in me",
+   "the sea saith it is not with me",
+   "a personification",
+   "no creature teaches the wisdom of providence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -904,58 +988,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to the catena, Henry's by span from his key-12 block, which supplies the miners-and-mariners pair, the vein for silver with 'none for grace', and the sentence about rifling the treasures of the earth without finding this rare jewel. Keil and Delitzsch's block here is one of the 203-word truncations; only what it actually contains is used.",
-    "expansion": 1.13
+    "expansion": 0.8
    }
   }
  },
  "15": {
   "voices": [
+   "Albert Barnes",
+   "Keil and Delitzsch",
    "John Gill",
    "Adam Clarke",
-   "Matthew Henry",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the word for gold as the purest gold and note that silver was weighed out before coins."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill fastens on the word for gold that signifies 'shut up' — shut in the earth, then among men's treasures — so 'gold shall not be given instead of it.'"
+    "summary": "Gill reads the word as gold shut up in the earth and then among men's treasures, and silver weighed in lumps or shekels."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke urges the example of Solomon, who had all gold could buy and wisdom besides, yet not this wisdom, so all was vanity."
+    "summary": "Clarke says true religion and happiness cannot be got by earthly property."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: not all the substance of a man's house could be a valuable consideration for wisdom, the Holy Ghost's gift, come without money and without price."
+    "summary": "Poole says the choicest gold laid up in treasures and silver weighed in the balance are no price for wisdom."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch render that pure gold cannot be given nor silver weighed as its price, leading into the catalogue of gems that follows."
+    "summary": "Gregory reads fine gold as the holy angels and silver as the preachers, neither of whom is sent in the stead of the Wisdom who comes himself to redeem."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Takes the verse to fit a Solomonic authorship of the book — the sentiments such as we might expect from the wisest yet unsatisfied of men."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "gold cannot buy it",
-   "segor, gold 'shut up'",
-   "Solomon's wealth and vanity",
-   "the gift not the purchase"
+   "it cannot be gotten for gold",
+   "gold shut up",
+   "silver weighed",
+   "fine gold as the angels",
+   "no angel sent in his stead"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -973,50 +1060,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.75
+    "expansion": 0.36
    }
   }
  },
  "16": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown describe Ophir gold as the most precious and the onyx as a banded chalcedony named from the thumbnail."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill names the gold of Ophir and the breastplate stones onyx and sapphire, none of the value of wisdom; 'valued' may be read 'strowed,' as goods set to sale."
+    "summary": "Gill notes the onyx and sapphire among the stones of the high priest's breastplate and that the Hebrew word for valued may mean laid out for sale."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke lays out the whole treasury of golds and gems and corrects the sapphire — not our modern stone but the lapis lazuli, blue with golden pyrites, whence ultramarine is ground."
+    "summary": "Clarke says Ophir gold is gold made current by stamping, the onyx a banded chalcedony, and the Hebrew sapphire probably lapis lazuli."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch render that wisdom is not outweighed with Ophir's gold nor the precious onyx and sapphire, one couplet among many that abase every jewel."
+    "summary": "Poole says Ophir gold was the best sort and the onyx is the sardonyx."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the colours, the sardonyx and the sapphire as things set beneath the Wisdom of God, Christ, who surpasses the first man, the angels and every saint."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Argues the biblical 'sapphire' is really lapis lazuli, not the modern sapphire, and that the old gem-names are throughout uncertain."
-   }
-  ],
+  "outliers": [],
   "themes": [
    "the gold of Ophir",
-   "onyx and sapphire",
-   "the ancient sapphire as lapis lazuli",
-   "the uncertainty of gem-names"
+   "the precious onyx",
+   "the sapphire",
+   "the dyed colours of India",
+   "no creature compared to Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1035,65 +1131,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.23
    }
   }
  },
  "17": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
+   "Albert Barnes",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill canvasses crystal (once far more prized, Pliny's costly vessel, Nero's broken cups), amber, and glass (from Phoenicia, the Belus, Sidon) — none able to equal wisdom."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch settle on glass for the transparent thing named; Ellicott reads 'the attraction of it,' finds comment superfluous before the passage's sublimity, and notes the likeness to Proverbs 8."
-   }
-  ],
-  "debates": [
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown weigh crystal and glass for the Hebrew word and read the jewels as vessels of fine gold; Ellicott compares the chapter with Proverbs 8."
+   },
    {
-    "question": "Does the transparent treasure (zekukith) name crystal, glass, or amber?",
-    "sides": [
-     {
-      "position": "crystal",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "glass (so the ancient versions)",
-      "holders": [
-       "Keil and Delitzsch",
-       "Gill"
-      ]
-     },
-     {
-      "position": "amber",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill weighs crystal, amber and glass, with Pliny's values, and takes the jewels of fine gold as vessels of refined gold wrought by art."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the Hebrew words for bright gold and hammered gold, and for crystal."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the crystal as crystal, amber or diamond and the jewels as vessels of gold prized for their art."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads gold and glass as the saints in the heavenly city, bright and transparent, who are like God but not equal to him, and the vessels of gold as the prophets."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "crystal or glass or amber",
-   "sublimity beyond comment",
-   "the parallel with Proverbs 8",
-   "exchange or attraction"
+   "the gold and the crystal",
+   "glass or crystal or amber",
+   "jewels or vessels of fine gold",
+   "the heavenly city of gold like clear glass",
+   "the vessels of gold as the prophets"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1112,64 +1204,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.58
+    "expansion": 0.16
    }
   }
  },
  "18": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown weigh coral, pearls and crystal for the Hebrew words and note that the precious stones of the chapter answer to the stones of the high priest's breastplate."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill names coral (Coralia on the Red Sea) and pearls, but owns the Hebrew words uncertain — left untranslated by some, taken by others for stones found in high places."
+    "summary": "Gill follows Bochart in reading the price of wisdom as the extraction of wisdom, above the drawing of pearls from the sea."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch render that pearls and crystal are not to be mentioned and the getting of wisdom is beyond corals, among the costly chapatzim."
+    "summary": "Poole follows Bochart in reading the extraction of wisdom as above the extraction of pearls, and warns that prying boldly into God's counsels brings danger like the pearl-diver's."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Clarke identifies coral (grows head downwards) and pearls (formed coat on coat), and raises whether peninim means rubies or the loadstone, whose 'attraction' wisdom exceeds."
+    "summary": "Gregory says the saints are light lighted by the Light that lights, and being compared to God are nothing; he says Wisdom is drawn from out of sight and takes flesh, and rejects those who call Christ created."
    }
   ],
-  "debates": [
-   {
-    "question": "Does peninim mean rubies or the loadstone (magnet)?",
-    "sides": [
-     {
-      "position": "rubies, the blood-red stone (the common rendering)",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "the loadstone, whose attraction wisdom surpasses",
-      "holders": [
-       "some learned men (as reported by Clarke)"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
    "coral and pearls",
-   "ramoth and gabish",
-   "rubies or the loadstone",
-   "the price above all gems"
+   "the price of wisdom above rubies",
+   "the drawing of pearls and the drawing of wisdom",
+   "light lighting and light lighted",
+   "wisdom drawn from out of sight"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1187,69 +1269,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.06
+    "expansion": 0.22
    }
   }
  },
  "19": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Poole take Ethiopia as Cush, which may be Africa's Ethiopia or southern Arabia, and the topaz as found by the Red Sea."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill places the topaz not in Abyssinia but in the Arabian Cush near Midian and Job's country (whence Zipporah), citing Diodorus and Strabo on the isle of serpents."
+    "summary": "Gill says the topaz is from Cush in Arabia near Job, not from Abyssinia, and not equal in value to wisdom, not even the great Mogul's."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads Cush as the Ethiopia from the Red Sea coast toward Lower Egypt, repeating Diodorus's account but doubting its correctness as too much a legend."
+    "summary": "Clarke sets Ethiopia as the land of Cush by the Red Sea and doubts the legendary form of Diodorus's account of the topaz island."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch render that the topaz of Ethiopia is not equal to wisdom, nor she outweighed by pure fine gold — the verdict that closes the inventory."
+    "summary": "Gregory reads the topaz as the Gentile world's many virtues, none equal to Christ born holy, and the purest dyes as the humble who hold virtues by grace."
    }
   ],
-  "debates": [
-   {
-    "question": "What is the 'Ethiopia' (Cush) whose topaz is named?",
-    "sides": [
-     {
-      "position": "the Arabian Cush near Midian and Job's own country",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "the African Ethiopia from the Red Sea coast toward Lower Egypt",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Doubts the correctness of Diodorus's tale of the topaz-bearing isle of serpents, judging it too much in the form of a legend."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the topaz of Cush",
-   "the isle of serpents",
-   "pure gold outdone",
-   "the inventory closed"
+   "the topaz of Ethiopia",
+   "Cush",
+   "pure gold",
+   "no saint equals Christ born holy",
+   "the purest dyes of humble grace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1267,48 +1335,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to the catena. Gill's judgment that the Ethiopia meant is Cush and not Abyssinia rests on Ludolphus, whom Gill names and the prose now names too; an earlier draft had 'he says', which read as Gill's own report. Diodorus Siculus, Strabo and the isle of Ophiodes are Gill's and Clarke's own citations, and Clarke's doubt of the account is kept.",
-    "expansion": 1.44
+    "expansion": 0.23
    }
   }
  },
  "20": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Henry",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the same questions are repeated to set forth wisdom's excellency and carry the discourse forward."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown say the question of verse 12 is repeated for emphasis, as one no discovery of science could answer."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Henry dwells on the repeated question: God's secret will is out of reach, the plummet of reason cannot fathom the abyss of the divine counsels — God now a God that hideth himself (Isa. 45:15)."
+    "summary": "Gill says the same questions are repeated to set forth the excellency of wisdom and lead on to what follows."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes the words nearly the same as before; Wesley finds by the inquiry a twofold wisdom — one hid in God, the other revealed to man."
+    "summary": "Clarke refers back to verse 12; Wesley says diligent inquiry shows a twofold wisdom, one hid in God and one revealed to man."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole asks where the treasure lies; Henry says the question is too weighty to let fall and brings it to the twofold wisdom, hidden in God and revealed to man."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says Wisdom comes from the invisible Father in whom it was born, and its place of understanding is the mind of man that it fills and makes holy."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the refrain returns",
-   "the twofold wisdom",
-   "the weight of the question",
-   "God hideth himself"
+   "whence then cometh wisdom",
+   "the question repeated",
+   "wisdom hid in God and wisdom revealed",
+   "wisdom born of the Father",
+   "the place of understanding as the mind"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1326,304 +1408,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.07
    }
   }
  },
  "21": {
   "voices": [
-   "Gregory the Great",
-   "John Gill",
    "John Wesley",
-   "Matthew Henry"
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Gill",
+   "Matthew Henry",
+   "Gregory the Great"
   ],
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the verse of the keenest-sighted birds and of the bird divination of the East, which gave no insight into wisdom."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes all living as men, not beasts, and the fowls of the air as devils, holy angels or the highest-flying minds."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the line and plummet of human reason can never fathom the abyss of divine counsels, and we must be content to wait for time and eternity to show them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says men of the most raised understandings cannot find wisdom anywhere in the visible world; Henry says it is hid even from philosophers, politicians and saints."
+   },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gregory the Great reads the veiling as a lesson in self-abasement — if the invisible created things escape our eyes, no wonder the Eternal Wisdom does — God reserving his Appearance for the Elect."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes 'all living' of rational men, not the beasts; the wisdom of God, his spiritual wisdom, the Gospel, and Christ himself hidden from the most prudent natural men."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: the plummet of reason cannot sound the abyss of the divine counsels; be content not to know Providence's events till time, nor its reasons till eternity."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: hid from philosophers, politicians, and saints, and kept close from the high-flying fowls that behold afar off (ch. 39:29) — man wiser than they, yet coming short."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Gregory the Great",
-    "note": "Allegorizes the 'fowls of the air' as sometimes the powers of the air, the evil spirits that, like the birds devouring the wayside seed, pluck the word of life from men's memory."
-   }
-  ],
-  "themes": [
-   "hid from all living",
-   "the fowls of the air",
-   "self-abasement before the Creator",
-   "the birds allegorized"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "A: every claim traces to the catena. Henry's material comes by span from his key-20 block, which carries the eagle that 'behold afar off' at Job xxxix. 29; his key-21 position is empty.",
-    "expansion": 0.96
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes destruction and death for the region of the dead, whose records yield of wisdom but a distant fame."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch render 'with our ears we heard a report of it,' the realm of Abaddon below able to give but an echo; Ellicott finds it natural that death should hear wisdom's fame, since wisdom departs from the evil leading to their abode."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke identifies Abaddon/Apollyon with the great enemy (Rev. 9:11); Wesley hears a gleam beyond the grave — Death saying, 'I will fetch thee shortly where even this wisdom shall be found.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Reads 'Abaddon and death' as the destroyer Apollyon and his offspring, who have only heard wisdom's fame because it is point-blank contrary to the empire of death (Rev. 9:11)."
-   }
-  ],
-  "themes": [
-   "destruction and death",
-   "only the fame heard",
-   "Abaddon and Apollyon",
-   "the world beyond the grave"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.77
-   }
-  }
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: God and God only understands the way wisdom itself takes and the grounds of its course; applied to Christ, the wisdom of God, whose way in the covenant God alone comprehends."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke draws that wisdom can be taught only by God's own revelation, noting a variant ('hath established' for 'understandeth,' 6 MSS and the LXX); Wesley: God alone knows the methods and the place, which is only in his own mind."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reflects that wisdom's relation to man implies the existence of evil (wrong is what is wrung aside from the right), and turns toward the Gospel — wisdom purchasable by the poor (Isa. 55:1)."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Notes a textual variant — six MSS and the Septuagint read 'God hath well established her way' for 'God understandeth the way thereof.'"
-   },
-   {
-    "voice": "Charles Ellicott",
-    "note": "Meditates that the existence of wisdom for man implies the existence of evil, and that Job's wisdom, though not the Gospel, is illustrated by Isaiah's free grace and Christ's pearl of great price."
-   }
-  ],
-  "themes": [
-   "God alone knows the way",
-   "wisdom and evil",
-   "the textual variant",
-   "Christ the wisdom of God"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.69
-   }
-  }
- },
- "24": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the verse as the ground of God's sole knowledge — all quarters of the earth and all things in them lie open to him, so no way or place of wisdom can escape him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: his knowledge unlimited and his power infinite; Wesley: his providence infinite and universal, reaching all places and times, where men have but narrow understandings."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: God omniscient, looking to the ends of the earth in place and time, his eyes running to and fro, so that he alone is a competent judge of every part and every man's affairs."
+    "summary": "Gregory says God was seen by Jacob and Moses in semblances, never in the incomprehensible light of his essence, and that those who see Wisdom die to the world."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "God's all-seeing eye",
-   "the ends of the earth",
-   "omniscience the ground of knowing wisdom",
-   "the miner's lamp and the divine gaze"
+   "hid from the eyes of all living",
+   "kept close from the fowls of the air",
+   "the line and plummet of human reason",
+   "divination by birds",
+   "God seen in semblances not in his essence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.24
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: God makes the wind, holds it in his fists, gives it its bent and force, and can add to or take from its weight so it presses more or less."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the 'weight for the winds' as the atmosphere's gravity, nicely proportioned for life, and the waters weighed as the sea's due proportion to the land; Wesley: God manages the winds by weight, instancing the lightest things to prove his exactness in all."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marvels that what is lighter than the wind is yet poised (Ps. 135:7), the tides and showers weighed and measured — and if Providence be so exact here, how much more in dispensing frowns and favours."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the weight for the winds",
-   "the waters by measure",
-   "God's exact ordering",
-   "reading his justice off his precision"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1646,42 +1485,278 @@
    }
   }
  },
- "26": {
+ "22": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley"
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: God decreed within himself to give the rain, his gift alone; the thunder his voice (plural, its many claps), the lightning going with it, seen before heard."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read destruction and death as the nether world, which knows wisdom only by hearsay; Ellicott says wisdom consists in departing from the evil that leads there."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch render the decree for rain and the course for the lightning, carrying it into the seeing and declaring of wisdom that follows."
+    "summary": "Gill reads the dead who had only a report of wisdom, or the souls of the damned or the saints."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the physics of rain (vapour, cloud, condensation) and reads the word for lightning from a root meaning to notch — the zigzag of the flash; Wesley refers the decree to the fixed statute-law set at creation."
+    "summary": "Clarke reads Abaddon and death as the destroyer and his offspring, and Wesley reads the grave, which says wisdom will be found beyond the veil of flesh."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads destruction and death as the dead, or the grave by prosopopoeia, knowing wisdom only by uncertain rumours."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads destruction and death as the evil spirits, who heard the fame of Wisdom but through pride never saw it."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the decree for rain",
-   "the way for the lightning",
-   "the fixed laws of nature",
-   "the zigzag of the flash"
+   "destruction and death say",
+   "we have heard the fame thereof",
+   "the dead and the grave as witnesses",
+   "Abaddon",
+   "evil spirits who heard but did not see"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.43
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown say wisdom is God's own and only he knows its reasons and place; Ellicott adds that wisdom is for the poor as the Gospel is."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the way and place of wisdom as God's alone, and of Christ the Wisdom of God in the council of peace and the incarnation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says wisdom can be taught only by revelation and notes the reading of six manuscripts; Wesley says the way is God's methods, and the place his own mind."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say God alone knows the methods, grounds and ends of his government."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the way of Wisdom as the passing of the manhood and its place as the settled Godhead, and also as the way prepared and the heart where Wisdom abides."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "God understandeth the way thereof",
+   "he knoweth the place thereof",
+   "wisdom in his own mind",
+   "wisdom as Christ",
+   "the way and place of Wisdom"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.33
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Barnes says God sees and knows everything, while man sees objects dimly and little understands their bearing on each other."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the verse gives reasons why God must know the way and place of wisdom, since everything falls under his omniscience and providence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says his knowledge is unlimited and his power infinite; Wesley says only God's infinite providence reaches all times and places."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say man's narrow understanding cannot judge God's works, which are seen fully only when all the parts are laid together."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads God's regarding as his renewing to grace what was lost."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "he looketh to the ends of the earth",
+   "he seeth under the whole heaven",
+   "God's infinite providence",
+   "the narrow understanding of man",
+   "his regarding as renewing grace"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.54
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the winds weighed and the waters measured as God's laws set at creation, the proof of a wisdom that governs all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says God makes the wind, holds it in his fists, gives it direction and force, and weighs the waters in the hollow of his hand."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the weight of the winds as the atmosphere's pressure and the waters as the sea's proportion to the land; Wesley says God manages every wind by weight, and he alone knows why."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says God appoints every wind its season, proportion and bounds, for mercy or for judgment, and gives the instance of trivial things to imply the greater."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the winds as souls given the weight of maturity, and the waters as the hearts of the elect, kept in measure by temptations lest they be lifted up with pride."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the weight for the winds",
+   "the waters by measure",
+   "God's exact government of the world",
+   "the atmosphere and the seas",
+   "the measure kept on the saints' virtues"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1700,59 +1775,135 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.72
+    "expansion": 0.12
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "Albert Barnes",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Jamieson, Fausset and Brown read the decree as the settled law that fixes the time, place and quantity of rain, and a path for the lightning through the clouds."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says rain is God's gift alone and that he who made the lightning's path knows the path and place of wisdom."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke gives the formation of rain and the zigzag of the lightning; Wesley says the decree was a statute law settled at creation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the decree fixes the times, places, proportions and ends of the rain, whether for correction or for mercy."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the rain as the sayings of preachers and the thunder as their terrible words of judgment, and the decree as the rule that they must practise what they say."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "a decree for the rain",
+   "a way for the lightning of the thunder",
+   "the laws of God's kingdom",
+   "the rain as the preaching of the word",
+   "thunder as the judgment to come"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.32
    }
   }
  },
  "27": {
   "voices": [
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley",
-   "Matthew Henry"
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the 'it' for God's own wisdom, seen in himself and in his works, approved as very good and declared to men by nature and providence."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott parses the four verbs — seeing (intuition), declaring (ratiocination), preparing (determination), searching out (investigation) — each implying mind, against the fatality of blind law; Keil and Delitzsch render the taking of wisdom as a pattern and its testing."
+    "summary": "Ellicott, Barnes, Keil and Delitzsch and Jamieson, Fausset and Brown read the four verbs as God's perceiving, declaring, establishing and testing wisdom at creation, in the manner of Proverbs 8."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads wisdom first as God's own wisdom in his works and then, with Broughton, of his eternal Son, whom he saw, declared and prepared as Redeemer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: when God had tried and proved his finished work he gave the needful revelation; Wesley guards 'searched out' as no ignorance in God but the perfection of his wisdom, spoken after the manner of men."
+    "summary": "Clarke says that when God had tried and proved his work he gave man the needful revelation; Wesley says God looked upon wisdom as the rule by which he would proceed in creation and government."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry notes some read wisdom here as a person, 'then he saw her and showed her,' anticipating the essential Wisdom of the Father, the eternal Word (Prov. 8:22; John 1)."
+    "summary": "Poole gives several senses to each verb and says searching is figurative, as God does all things as exactly as if he had searched long."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory takes the four verbs of Wisdom as the Likeness and the Word of the Father, a remedy and a thing hidden from sight."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "Records the reading of Wisdom as a person — 'then he saw her and showed her' — pointing to the eternal Word who was by God before ever the earth was (Prov. 8:22; John 1:1)."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "God saw, declared, prepared, searched out wisdom",
-   "the four verbs of mind",
-   "wisdom personified",
-   "the eternal Word"
+   "then did he see it and declare it",
+   "he prepared it, yea, and searched it out",
+   "wisdom as the pattern of creation",
+   "wisdom as the Son",
+   "four acts of mind"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1770,76 +1921,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.46
+    "expansion": 0.33
    }
   }
  },
  "28": {
   "voices": [
+   "Albert Barnes",
    "John Gill",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Matthew Henry"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Gregory the Great"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the verse as the sum of God's word to man, true wisdom in veneration of God and departure from evil, noting that the divine name here is Adonai."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs whether the word is spoken 'unto Adam' or, as he prefers, in general to the sons of men — the whole of man being to fear God and keep his commandments."
+    "summary": "Gill reads the verse of mankind, or of Adam, and takes the fear of the Lord as a godly filial fear that is the fruit of grace, and its fruit as the departure from evil."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the revelation given Adam after his fall (who sought wisdom in a forbidden way, Gen. 3:6), the cure being to fear the Lord and depart from evil; Wesley: spoken to Adam and in him to all his posterity, and Job's own self-vindication against the charge of hypocrisy."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott holds it no bare history but universally true — man's primary revelation — and notes the divine name here is Adonai, not the Jehovah Job used in ch. 12:9."
+    "summary": "Clarke reads the verse of Adam after his fall, the cure for seeking wisdom by a forbidden way; Wesley reads it of Adam and in him of all his posterity."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say the fear of the Lord is true religion, the revealed wisdom that is within man's reach, and that it agrees with God's own word of Job in chapter 1."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: the fear of the Lord the spring and summary of all religion, a filial fear showing itself in departing from evil — agreeing exactly with God's character of Job (ch. 1:1)."
+    "summary": "Gregory says Wisdom, whom we cannot grasp in herself, is known in us as the fear of the Lord, which God speaks to man's littleness as a father to a child."
    }
   ],
-  "debates": [
-   {
-    "question": "To whom is 'unto man he said' addressed — Adam, or mankind in general?",
-    "sides": [
-     {
-      "position": "to Adam the first man (and in him his posterity)",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "to the sons of men in general",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Marks that 'the Lord' here is Adonai, not the four-lettered Jehovah used by Job earlier (ch. 12:9), the name later everywhere substituted by the Jews."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the fear of the Lord is wisdom",
-   "to depart from evil",
-   "the address to Adam or mankind",
-   "the close of the hymn and Job's self-vindication"
+   "unto man he said",
+   "the fear of the Lord that is wisdom",
+   "to depart from evil is understanding",
+   "Adam or mankind",
+   "Adonai",
+   "Job's vindication"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-24",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1858,7 +1997,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.12
    }
   }
  }

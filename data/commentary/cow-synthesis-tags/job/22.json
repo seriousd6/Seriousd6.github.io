@@ -1,73 +1,83 @@
 {
  "1": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Gregory the Great",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
   ],
+  "range": "1-2",
+  "pericope_label": "Eliphaz answers: can a man be profitable unto God?",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott hears a harsher tone and a disinterested God; Jamieson, Fausset and Brown say man's goodness adds nothing to God and the cause of ills lies in men; Barnes grants the principle but faults the inference; Keil and Delitzsch trace the verb for being profitable."
+   },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gregory the Great explains why a man who is losing an argument repeats what everyone knows, and distinguishes wisdom held by participation from wisdom held by comparison with God."
+    "summary": "Gregory says our knowledge is ignorance beside God and that we are wise by sharing in his wisdom."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has Eliphaz leading every round of the dispute and betaking himself to calumny instead of solid reasons, and calls the doctrine a great truth misapplied."
+    "summary": "Gill calls the principle a great truth misapplied to Job."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry grounds the denial in the question of debt and holds the innuendo drawn from Job's complaints to be a strained one."
+    "prevalence": "several",
+    "summary": "Henry holds the principle true and good but unjustly applied; Poole reads the wise man as profiting himself."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the principle on the sufferer, that God has no interest in his conduct; Wesley reduces the charge to Job insisting on his own righteousness as if he obliged God by it."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears a far more exaggerated and offensive tone and makes the judgment of God necessarily disinterested; Keil and Delitzsch trace the verb for being profitable, which belongs to this book alone."
+    "summary": "Clarke and Wesley read Eliphaz as telling Job that God is not obliged by his righteousness."
    }
   ],
   "debates": [
    {
-    "question": "Can the commonplace Eliphaz states be charged against Job?",
+    "question": "Is Eliphaz right that man cannot profit God?",
     "sides": [
      {
-      "position": "Very true and good in itself, but unjustly applied, since Job was far from thinking God unjust",
+      "position": "Yes in principle, but misapplied to Job",
       "holders": [
-       "Matthew Henry",
-       "John Gill"
+       "Gill",
+       "Henry",
+       "Barnes"
       ]
      },
      {
-      "position": "Job's insistence on his own righteousness amounts to obliging God by it",
+      "position": "The principle is the ground for charging Job with guilt",
       "holders": [
-       "John Wesley, reporting Eliphaz"
+       "Jamieson, Fausset and Brown",
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      }
     ]
    },
    {
-    "question": "Is the clause about the wise man part of the question or a statement of its own?",
+    "question": "How is the second half of verse 2 read?",
     "sides": [
      {
-      "position": "Probably an independent statement",
+      "position": "The wise man profits himself, read without a question",
       "holders": [
-       "Charles Ellicott"
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
       ]
      },
      {
-      "position": "A truth in its own right, that our wisdom and piety are what we gain by",
+      "position": "A question: as the wise may profit himself, may a man profit God",
       "holders": [
-       "Matthew Henry"
+       "Barnes"
       ]
      }
     ]
@@ -76,19 +86,545 @@
   "outliers": [
    {
     "voice": "Gregory the Great",
-    "note": "He alone accounts for the repetition of a commonplace: those who get the worst in making out a case often repeat what is well known, lest by holding their tongue they should seem defeated."
+    "note": "Reads the verse as a comparison of knowledge: ignorance beside God, wisdom held by participation."
    }
   ],
   "themes": [
-   "can a man be profitable unto God",
-   "the wise man profitable to himself",
-   "a truth misapplied to Job",
-   "the tone of the third round"
+   "no profit to God",
+   "God sufficient in himself",
+   "misapplied truth",
+   "Eliphaz leads the dispute"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "range": "3-4",
+  "pericope_label": "Is it any pleasure to the Almighty that thou art righteous?",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Ellicott find truth in the question and read verse 4 as courtroom language or as God not fearing Job; Keil and Delitzsch choose the subjective reading, fear of God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says all the good we do is done to ourselves, and that Eliphaz slides from idle words into abuse."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says God takes pleasure in his people in Christ but gains nothing, and offers a second sense of fear: Job's piety."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads pleasure as what God needs for his own contentment and fear as fear that Job will grow too great."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke say God needs not us and can neither gain nor lose by men."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"for fear of thee\" mean?",
+    "sides": [
+     {
+      "position": "God does not punish Job from fear of him",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "God does not punish Job for his fear of God",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Judges the question mischievous: no one in his senses thinks the Lord reproves from fear."
+   }
+  ],
+  "themes": [
+   "God needs nothing",
+   "pleasure and gain",
+   "reproof and judgment",
+   "courtroom language"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.23
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "pericope_label": "Is not thy wickedness great, and thine iniquities infinite?",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown and Ellicott say Eliphaz asserts Job's guilt only from his sufferings; Barnes limits the word infinite to number."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory marks the slide from idle words to insults and reads the friends as figures of heretics."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill keeps the common reading and calls the charge uncharitable; sins are infinite in a sense because committed against an infinite God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads evil as affliction proportionable to sins; Henry says the charge is false and a wrong to Job worse than the robbery of his goods."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the evil as affliction procured by sin; Clarke says Job's sins are many and great, without end."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does \"wickedness\" mean Job's sin or his affliction?",
+    "sides": [
+     {
+      "position": "Job's sin, great and without end",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Barnes",
+       "Henry"
+      ]
+     },
+     {
+      "position": "His affliction, caused by his sins",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "In what sense are Job's sins \"infinite\"?",
+    "sides": [
+     {
+      "position": "Innumerable, without end",
+      "holders": [
+       "Barnes",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Also of a kind of infinite weight, as against infinite majesty",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Albert Barnes",
+    "note": "Says the word makes no affirmation about sin in general."
+   }
+  ],
+  "themes": [
+   "the charge of guilt",
+   "conjecture from suffering",
+   "infinite iniquities",
+   "calumny"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "range": "6-7",
+  "pericope_label": "Thou hast stripped the naked of their clothing",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Barnes and Ellicott say Eliphaz reasons from great suffering to great sin; Jamieson, Fausset and Brown explain the pledge as the poor man's outer garment; Barnes adds the law of sunset."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the pledge as the gift of the Spirit and as confession of sin."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the pledge as a trifle or a bondman and says Eliphaz's charges break charity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out the ways a pledge may be taken wrongly and ranks uncharitableness with heinous crimes."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the charges as presumption from Job's calamities and as vexatious exaction."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the pledge Job is charged with taking?",
+    "sides": [
+     {
+      "position": "A garment or goods taken without just claim",
+      "holders": [
+       "Poole",
+       "Barnes",
+       "Jamieson, Fausset and Brown",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The brother himself taken as a bondman",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads pledge spiritually: the gift of the Holy Spirit, or confession of sin."
+   }
+  ],
+  "themes": [
+   "charges of oppression",
+   "pledge and clothing",
+   "hospitality",
+   "inference from suffering"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "range": "8-9",
+  "pericope_label": "The mighty man had the earth, and the widows were sent away empty",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes explains the arm as power and the lifted countenance as honour or pride; Ellicott and Jamieson, Fausset and Brown take the mighty man to be Job."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sets out both readings: Job as respecter of persons, or as himself the mighty man who seized lands."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole offers both readings and prefers the mighty men favoured by Job."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read the mighty man as the rich favoured over the poor by Job's sentence or permission."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is \"the mighty man\" of verse 8?",
+    "sides": [
+     {
+      "position": "The rich and powerful favoured by Job in judgment",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Job himself, who seized lands by force",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Albert Barnes",
+    "note": "Calls the charge about how Job acquired his possessions wholly gratuitous."
+   }
+  ],
+  "themes": [
+   "man of arm",
+   "respect of persons",
+   "widows and fatherless",
+   "figurative broken arms"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.28
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes"
+  ],
+  "range": "10-11",
+  "pericope_label": "Snares are round about thee, and darkness that thou canst not see",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say snares and sudden terrors follow Job's inhuman conduct; Barnes and Jamieson, Fausset and Brown read the snares as Job's own images."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says Job promised himself peace and did not look for tribulation."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the snares as punishments, the darkness as judicial blindness or affliction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the cause of Job's ruin is plain, his own sins; the darkness is confusion of mind or calamity."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says as Job spoiled so is he spoiled, and weighs the Septuagint and Good for verse 11; Wesley reads fear or darkness of misery."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the darkness of verse 11?",
+    "sides": [
+     {
+      "position": "Judicial blindness or confusion of mind",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Calamity and affliction, with waters as variety of troubles",
+      "holders": [
+       "Barnes",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Septuagint's light turned to darkness",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Gives the Septuagint reading, thy light is changed into darkness."
+   }
+  ],
+  "themes": [
+   "snares and sudden fear",
+   "retributive providence",
+   "darkness and floods",
+   "the charge of Eliphaz"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -109,524 +645,65 @@
     "checked_by": "self",
     "expansion": 0.32
    }
-  },
-  "range": "1-2",
-  "pericope_label": "Eliphaz answers: can a man be profitable unto God?"
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill grants at length that God takes pleasure in his people as righteous in Christ, then denies that any of it adds to the complacency of his mind."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry supplies the political figure of curbing a subject's greatness, the slander told to our first parents, and the instances of Pharaoh and Herod."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke rests the case on the divine perfections, which neither gain nor lose by men; Wesley narrows the pleasure to what God would need for his own ease and contentment."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott sharpens the second question into God standing in awe of Job and justifying his dealings with him."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the phrase rendered \"for fear of thee\" mean?",
-    "sides": [
-     {
-      "position": "Out of fear of Job, as magistrates punish offenders who might overturn the state",
-      "holders": [
-       "Matthew Henry",
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "For thy fear of God, thy piety, or as Broughton has it, for thy religion",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Because he standeth in awe of thee",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "He alone supplies the history, Pharaoh oppressing Israel because he feared them and Herod slaying the children of Bethlehem, to show what punishing out of fear looks like in men."
-   }
-  ],
-  "themes": [
-   "no new pleasure added to God",
-   "punishment without self-interest",
-   "for thy fear or for thy piety",
-   "the oldest form of the slander"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.15
-   }
-  },
-  "range": "3-4",
-  "pericope_label": "Is it any pleasure to the Almighty that thou art righteous?"
- },
- "5": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill concedes that all wickedness is great as committed against God, and that sensible sinners own it most readily, which singles nobody out."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks this as the point where the accusation descends to particulars, and turns the occasion into two lessons, anger at unjust censure and pity for the censured."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the second clause as duration rather than number; Wesley compresses the whole argument into a proportion between calamity and sin."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott refuses the premise as mere conjecture from a false assumption about whom a just God may punish."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is meant by calling the iniquities infinite?",
-    "sides": [
-     {
-      "position": "More than could be counted and more heinous than could be conceived, since sin against Infinite Majesty has a kind of infinite malignity",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "Duration rather than number: there is no end to his continuance in them",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "He alone attacks the reasoning rather than the charge, calling it conjecture arising from the false assumption that a just God can punish only the wicked."
-   }
-  ],
-  "themes": [
-   "the first articles of impeachment",
-   "infinite in number or in duration",
-   "the wrong of unjust censure",
-   "innocency no shield against a foul tongue"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.26
-   }
-  },
-  "pericope_label": "Is not thy wickedness great, and thine iniquities infinite?",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill will not read \"for nought\" strictly, and records the harsher rendering in which the brothers themselves stand as the pledge."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes both readings together, adds the stripped clothing the law of Moses forbade, and reads the bread clause as forbidding the giving."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes the exaction a settled habit rather than an incident; Wesley has Eliphaz speaking by strong presumption from the unusual calamities."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott measures the depth to which Eliphaz had sunk by the specificity of charges he could not prove."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What was taken as a pledge?",
-    "sides": [
-     {
-      "position": "A pawn of great value demanded for an inconsiderable debt",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "The brothers themselves, to be sold or held as bondmen because they had nothing to pay",
-      "holders": [
-       "John Gill",
-       "Matthew Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "He alone documents the custom behind the water, including the Indian devotees who stand on the public roads with a skin of water for travellers parched with thirst."
-   }
-  ],
-  "themes": [
-   "a pledge taken for nothing",
-   "the stripped debtor",
-   "water and bread withheld",
-   "charges without evidence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.91
-   }
-  },
-  "range": "6-7",
-  "pericope_label": "Thou hast stripped the naked of their clothing"
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill offers both senses, the mighty man enjoying what Job was too weak to prevent, or holding what Job as judge handed him."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes it a matter of the courts, takes the harshest version of the widows' dismissal, and presses the passive voice of the last clause."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke glosses the man of arm as the man of influence, rapine and plunder, and ends with the spoils of the defenceless; Wesley reads the possession as held by Job's sentence or permission."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch both point the title at Job himself, and Keil and Delitzsch fill out the portrait of a man who fills the place out alone."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who is the mighty man?",
-    "sides": [
-     {
-      "position": "Job himself",
-      "holders": [
-       "Charles Ellicott",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Another man whom Job favoured in his courts",
-      "holders": [
-       "John Gill",
-       "Matthew Henry",
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "He alone makes the passive voice the point, arguing that connivance in the breaking of the fatherless brings the guilt back on the man in power."
-   }
-  ],
-  "themes": [
-   "the man of the arm",
-   "partiality in the courts",
-   "widows sent away empty",
-   "the arms of the fatherless"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.98
-   }
-  },
-  "range": "8-9",
-  "pericope_label": "The mighty man had the earth, and the widows were sent away empty"
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill distinguishes snares that occasion sin from snares that punish it, and itemises the calamities that beset Job."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the syllogism behind \"therefore\", locates the sudden fear in conscience, and warns that those who show no mercy may be denied the hope of finding it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes it a rule of retributive exchange and supplies the hunted elephant; Wesley reads the verse as a choice between fear of further evils and present darkness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch refuse the incidental construction of the clause and put it as a direct question."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How should the clause about darkness be construed?",
-    "sides": [
-     {
-      "position": "As an incidental clause, whether affirmative or interrogative",
-      "holders": [
-       "the older expositors, as reported by Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "As a direct question: dost thou not perceive the darkness and the overflow of waters?",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "The text is damaged, and the word rendered \"or\" was originally the word for light",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "He alone suspects the text, canvassing the Septuagint, Houbigant and Good before settling for a plain sense of his own."
-   }
-  ],
-  "themes": [
-   "the therefore of the argument",
-   "snares that punish rather than tempt",
-   "conscience and sudden fear",
-   "a disputed text"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.64
-   }
-  },
-  "range": "10-11",
-  "pericope_label": "Snares are round about thee, and darkness that thou canst not see",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "12": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch",
-   "John Wesley"
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes"
   ],
+  "range": "12-14",
+  "pericope_label": "Is not God in the height of heaven? and how doth God know?",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Barnes say Eliphaz charges Job with the unbelief that denies God knowledge of earthly things, by inference; Jamieson, Fausset and Brown and Barnes say Job never said it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the dull fear only what they see in bodily form."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill expounds the height of heaven while insisting God is not confined there, and sets out the atheistical reasoning Job is supposed to hold."
+    "summary": "Gill says Job said it not with his lips but in his heart, as Eliphaz imagined."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry names the manoeuvre of holding the truth in unrighteousness, and answers both forms of the denial, by the transparent firmament and by the reach of the sun."
+    "summary": "Poole says Job's principle that good men suffer is turned into the charge that God cannot see."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke protests that the sentiments are fathered on a man who never held them; Wesley makes the height a vantage point and notes that many Heathen philosophers held the opposite."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch trace the charge to the unbelief the Psalms often mention and compare Epicurus on gods who know nothing of earth."
+    "summary": "Clarke says these were sentiments Job never held; Wesley says God looks down from his height."
    }
   ],
   "debates": [
    {
-    "question": "Did Job hold what Eliphaz imputes to him?",
+    "question": "Did Job hold that God does not see earthly things?",
     "sides": [
      {
-      "position": "No; these were sentiments Job never held and never uttered",
+      "position": "No: Eliphaz infers it from Job's denial that the wicked are punished here",
       "holders": [
-       "Adam Clarke",
-       "John Gill"
+       "Barnes",
+       "Clarke",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
       ]
      },
      {
-      "position": "Eliphaz suspected him of them and drew them as an invidious consequence from his complaints",
+      "position": "Job holds it in his heart, as Eliphaz supposes",
       "holders": [
-       "Matthew Henry"
+       "Gill"
       ]
      }
     ]
@@ -634,20 +711,20 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "He alone generalises the tactic: dress a man in a bear's skin and he may be hunted and worried by his own dogs, which is how polemic writers in theology and politics often proceed."
+    "voice": "Albert Barnes",
+    "note": "Notes how common it is to charge a man with what we infer from his opinion."
    }
   ],
   "themes": [
    "God in the height of heaven",
-   "how doth God know",
-   "clouds as an obstruction",
-   "the earth beneath his notice"
+   "imputed unbelief",
+   "thick clouds",
+   "Epicurean thought"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -666,57 +743,70 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.66
+    "expansion": 0.14
    }
-  },
-  "range": "12-14",
-  "pericope_label": "Is not God in the height of heaven? and how doth God know?"
+  }
  },
  "15": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Gregory the Great",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
   ],
+  "pericope_label": "Hast thou marked the old way which wicked men have trodden?",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown and Ellicott render \"keep\"; Keil and Delitzsch say the way of the ancient world; Barnes allows mark or pursue."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says humility is the Redeemer's way, pride the world's."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies the travellers as the way of Cain and of the old world, and describes the beaten road their life made of sin."
+    "summary": "Gill takes the old way as the way of Cain and the old world."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry explains why the appeal to history comes here, pairs the Flood with Sodom, and grants the text itself sound however it is being used."
+    "prevalence": "several",
+    "summary": "Poole reads way as practice or end; Henry sets Flood and Sodom against single instances of the wicked at peace."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes it for another accusation and finds an evident allusion to the Flood; Wesley glosses the phrase as the way of antiquity and its end."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott re-renders the question to ask not whether Job has observed the old way but whether he keeps it and holds its tenets."
+    "summary": "Clarke takes it as another accusation with an allusion to the Flood; Wesley follows Poole."
    }
   ],
   "debates": [
    {
-    "question": "Is the question about having marked the old way or about walking in it?",
+    "question": "Does the verb mean mark or keep?",
     "sides": [
      {
-      "position": "Dost thou keep it, and hold the tenets of those who trod it?",
+      "position": "Observe what became of the wicked",
       "holders": [
-       "Charles Ellicott",
-       "Adam Clarke"
+       "Barnes",
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "position": "Hast thou marked it, and seen what the end of it was?",
+      "position": "Keep or follow their way",
       "holders": [
-       "Matthew Henry"
+       "Jamieson, Fausset and Brown",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Barnes (allowed)"
       ]
      }
     ]
@@ -724,20 +814,20 @@
   ],
   "outliers": [
    {
-    "voice": "Matthew Henry",
-    "note": "He alone reads the choice of examples as a reply to Job's argument from the prosperity of the wicked, single instances being set against destructions by wholesale."
+    "voice": "Gregory the Great",
+    "note": "Moves from the wicked of old to the pride that is the way of the world."
    }
   ],
   "themes": [
-   "the old way wicked men have trodden",
-   "the world of the ungodly",
-   "the Flood and Sodom paired",
-   "a sound text put to a wrong use"
+   "the old way",
+   "the Flood",
+   "Sodom",
+   "mark or keep"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -756,56 +846,69 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.15
    }
-  },
-  "pericope_label": "Hast thou marked the old way which wicked men have trodden?"
+  }
  },
  "16": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Gregory the Great",
    "John Gill",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
   ],
+  "range": "16-17",
+  "pericope_label": "Cut down out of time, they said unto God, Depart from us",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Jamieson, Fausset and Brown, Keil and Delitzsch and Barnes read the Flood; Ellicott notes the age of the Job-record; Barnes says the picture is huddling by waters."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory asks what before their time means, given the foreordained span of life."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill allows all three senses of being cut down out of time, and supplies the axe at the root and the scythe."
+    "summary": "Gill reads out of time as before the common term of life or suddenly."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the foundation as the ground these men built on, adds the parallel of building upon sand, and gives three construals of the closing question."
+    "prevalence": "several",
+    "summary": "Poole and Henry read the earth as their foundation, or their power and riches as a flood that vanished."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke turns the line into reported speech in the mouths of Noah's contemporaries and records a variant that quotes them directly; Wesley notes the words are Job's own, used to a contrary purpose."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott prefers \"snatched away before their time\" and draws a consequence about the age of the record of the Flood."
+    "summary": "Wesley, Clarke say the antediluvians were destroyed with their foundation; Clarke has them reject Noah's preaching."
    }
   ],
   "debates": [
    {
-    "question": "What was overflown with a flood?",
+    "question": "What does \"out of time\" mean?",
     "sides": [
      {
-      "position": "The earth these men built themselves and all their hopes upon",
+      "position": "Before the common term of life, or suddenly",
       "holders": [
-       "Matthew Henry",
-       "John Wesley"
+       "Gill",
+       "Henry",
+       "Poole",
+       "Barnes"
       ]
      },
      {
-      "position": "Their foundation became like a flowing stream, their principles being infectious and bearing all before them",
+      "position": "Before their time in God's creative order",
       "holders": [
-       "Charles Ellicott"
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -813,20 +916,20 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "He alone turns the allusion to the Flood into an argument about the date of that record, since the book itself can hardly fail to be very old."
+    "voice": "Adam Clarke",
+    "note": "Notes that Septuagint, Syriac and Arabic read us for them in verse 17."
    }
   ],
   "themes": [
-   "cut down out of time",
-   "the overflown foundation",
-   "depart from us, in Job's own words",
-   "what can the Almighty do for them"
+   "the Flood",
+   "Depart from us",
+   "untimely death",
+   "Job's own words reused"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -845,67 +948,89 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.73
+    "expansion": 0.2
    }
-  },
-  "range": "16-17",
-  "pericope_label": "Cut down out of time, they said unto God, Depart from us",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "18": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great",
    "John Gill",
-   "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
   ],
+  "range": "18-19",
+  "pericope_label": "Yet he filled their houses with good things",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Ellicott hear sarcasm in the quotation of Job; Barnes and Jamieson, Fausset and Brown read the joy of the righteous as joy at God's vindicated ways."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says God fills the houses of the wicked so that they may repent or be punished the more."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill makes the bounty temporal and good in itself, and gives three reasons why the righteous may be glad at ruin without delighting in misery."
+    "summary": "Gill takes the wicked's good things as providential goodness that aggravates their ingratitude."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry turns the shared repudiation into a rule for disputants and is careful about the object of the gladness and the manner of the scorn."
+    "summary": "Poole says God prospers the wicked for a time, to their greater ruin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke hears sarcasm in the quoted repudiation and reads the gladness as submission to providence; Wesley allows the prosperity but dates its end."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the irony reach its climax in the borrowed formula; Keil and Delitzsch set the verse beside the close of many Psalms."
+    "summary": "Clarke and Wesley hear Eliphaz repeat Job's words with reflection."
    }
   ],
   "debates": [
    {
-    "question": "In what tone does Eliphaz quote Job's own repudiation of the wicked?",
+    "question": "How is Eliphaz's use of Job's words in verse 18 read?",
     "sides": [
      {
-      "position": "Sarcastically, having just ranked Job among the impious",
+      "position": "Sarcastic repetition of Job",
       "holders": [
-       "Adam Clarke",
-       "Charles Ellicott"
+       "Barnes",
+       "Clarke",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "Straight, as genuine agreement against those who live without God in the world",
+      "position": "A sincere abhorrence of the wicked's counsel",
       "holders": [
-       "Matthew Henry"
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why do the righteous rejoice?",
+    "sides": [
+     {
+      "position": "At the vindication of God's justice, not at misery",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "With reflection, since Job said it against his own principle",
+      "position": "At the final inquest",
       "holders": [
-       "John Wesley"
+       "Gregory"
       ]
      }
     ]
@@ -913,20 +1038,20 @@
   ],
   "outliers": [
    {
-    "voice": "Matthew Henry",
-    "note": "He alone draws from the shared repudiation a rule for disputants, that differences in religion must not weaken unanimity against atheism and irreligion."
+    "voice": "Gregory the Great",
+    "note": "Places the rejoicing at the final inquest."
    }
   ],
   "themes": [
-   "houses filled with good things",
-   "the counsel of the wicked far from me",
-   "why the righteous are glad",
-   "mockery in a holy manner"
+   "good things for the wicked",
+   "sarcasm",
+   "the righteous see",
+   "joy at justice"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -945,58 +1070,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.98
+    "expansion": 0.22
    }
-  },
-  "range": "18-19",
-  "pericope_label": "Yet he filled their houses with good things"
+  }
  },
  "20": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great",
    "John Gill",
-   "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
   ],
+  "pericope_label": "Our substance is not cut down, but the remnant of them the fire consumeth",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown, Ellicott and Barnes read the words as the righteous triumphing over their adversary; Barnes explains the remnant."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the punishment will be in spirit and flesh alike."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill canvasses and rejects two readings before hearing Eliphaz and his friends rank themselves among the innocent."
+    "summary": "Gill sets out several readings and reads the fire as Sodom, Job's case, or divine wrath."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry calls the inference a deceitful rule to judge by, since none knows love or hatred from what is before him, and puts thankfulness in place of censure."
+    "summary": "Poole reads our substance as the righteous preserved, or as a question about flood and fire."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies the remnant as those consumed by fire after the Flood had taken the rest, and names the leverage the two examples are for; Wesley fastens on the change of pronoun."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott takes the words for the speech of the righteous and renders them accordingly."
+    "summary": "Clarke reads our substance as those who fear God; Wesley follows Poole."
    }
   ],
   "debates": [
    {
-    "question": "Whose words are \"our substance is not cut down\"?",
+    "question": "Whose words are those of verse 20?",
     "sides": [
      {
-      "position": "The righteous and the innocent of the previous verse",
+      "position": "The righteous, over their adversary",
       "holders": [
-       "Charles Ellicott"
+       "Gill (some)",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Barnes"
       ]
      },
      {
-      "position": "Eliphaz and his friends, ranking themselves among them with an eye on Job's case",
+      "position": "Eliphaz, of the righteous preserved",
       "holders": [
-       "John Gill",
-       "Matthew Henry",
-       "John Wesley"
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the fire?",
+    "sides": [
+     {
+      "position": "Sodom and Gomorrah",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Fire from heaven on Job's goods, or the fire of divine wrath",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Sodom or lightning, undecided",
+      "holders": [
+       "Barnes"
       ]
      }
     ]
@@ -1005,592 +1165,20 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "He alone says plainly what the two examples are for: to terrify Job into compliance with the exhortation that follows immediately."
+    "note": "Notes Good's rendering, our tribe is not cut off."
    }
   ],
   "themes": [
-   "whose substance is not cut down",
-   "the change of pronoun",
-   "prosperity as proof of favour",
-   "a deceitful rule to judge by"
+   "our substance",
+   "the remnant",
+   "fire on the wicked",
+   "Sodom"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.78
-   }
-  },
-  "pericope_label": "Our substance is not cut down, but the remnant of them the fire consumeth"
- },
- "21": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the better temper of the advice and what the exhortation presupposes about every man's estrangement from God."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry almost forgives the earlier censures for the sake of the counsel, explains the two-sided strategy, and spells out what acquaintance and peace involve."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke proposes that the verb means to treasure up an interest with God, and divides the promised good in two; Wesley lists what renewing the acquaintance takes."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott offers the alternative that thine increase shall be good, or that what comes is rest from the obstinate questionings Job was disturbed with."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does \"acquaint now thyself with him\" ask for?",
-    "sides": [
-     {
-      "position": "Acquiesce in God, quieting ourselves in all the disposals of his providence",
-      "holders": [
-       "some, as reported by Matthew Henry"
-      ]
-     },
-     {
-      "position": "Cease being the stranger a man has made himself, and keep up a constant correspondence",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "Treasure up, or procure an interest now with him",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "He alone reads the speech's two halves as a deliberate method, terrors from Mount Sinai followed by comforts from Mount Sion."
-   }
-  ],
-  "themes": [
-   "sweet waters and bitter from one mouth",
-   "acquaintance with God",
-   "peace with God and with oneself",
-   "thereby good shall come unto thee"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.18
-   }
-  },
-  "pericope_label": "Acquaint now thyself with him, and be at peace"
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill denies that the law of Moses can be meant and takes the term for any doctrine or revelation handed down from the patriarchs."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry puts receiving in terms of government and insists the word must be retained as well as received."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke insists with open impatience that the Mosaic Law is meant and calls the alternatives stuff and vanity; Wesley frames it as a choice of rule for the whole life."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott weighs the dating both ways and ends with the inner revelation of the voice of God in the conscience; Keil and Delitzsch render teaching and utterances rather than law and words."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does \"the law\" here mean the law of Moses?",
-    "sides": [
-     {
-      "position": "No; the term covers any doctrine or revelation made to the patriarchs and handed down",
-      "holders": [
-       "John Gill",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Yes, plainly, and the Noahic precepts and the law of nature are stuff and vanity",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Probably not, since the life depicted is patriarchal, though \"his words\" is then hard to explain",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "He alone turns the dating difficulty into a positive suggestion, that the phrase witnesses to the inner revelation of the voice of God in the conscience."
-   }
-  ],
-  "themes": [
-   "receive the law from his mouth",
-   "the dating of the book",
-   "law as government",
-   "laying up the word in the heart"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.0
-   }
-  },
-  "pericope_label": "Receive the law from his mouth, and lay up his words"
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads encouragement in the all-sufficient name rather than demand, since the name signifies one who is sufficient to receive backsliders."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry presses the return home, quite to him, and finds three distinct assurances in the promise of gold."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes being built up as a restored household and sets the versions of the gold clause side by side; Wesley makes the conditional emphatic and allows two senses of putting iniquity away."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the gold clause a command to value treasure no more than brook stones; Keil and Delitzsch gloss the preposition and the verb for building up again."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is promised about the gold?",
-    "sides": [
-     {
-      "position": "Abundance greater than before, held by a surer tenure than iniquity got",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "That treasure be put on a level with the dust and valued no more than the stones of the brooks",
-      "holders": [
-       "Charles Ellicott",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "The line is not fairly rendered at all, and the versions cannot be reconciled",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "He alone abandons the received rendering and lays rival versions side by side without choosing between them."
-   }
-  ],
-  "themes": [
-   "a thorough return to the Almighty",
-   "built up again",
-   "iniquity far from the tabernacle",
-   "gold laid up as dust"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.78
-   }
-  },
-  "range": "23-24",
-  "pericope_label": "If thou return to the Almighty, thou shalt be built up"
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the defence in both registers, the gold already held and the soul kept as in a garrison, and makes the delight conditional on the affections being drawn off riches."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts what wealth usually does with the promised safety, and turns the delight round into the way of having one's heart's desire."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke catalogues how the metals are got and then refuses the doctrine outright, setting the apostles against it; Wesley reduces the lifted face to looking up with cheerfulness."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott prefers treasure and precious silver and glosses the rare qualifier as brightness; Keil and Delitzsch render gold ore in abundance and silver of the brightest lustre."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is the Almighty promised to be?",
-    "sides": [
-     {
-      "position": "A defence, since the same word also signifies a strong-hold",
-      "holders": [
-       "John Gill",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "A treasure, and precious silver",
-      "holders": [
-       "Charles Ellicott",
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "He alone rejects the theology of the promise, setting the apostolic doctrine of peace by faith and glorying in tribulation against the equation of prosperity with favour."
-   }
-  ],
-  "themes": [
-   "defence or gold",
-   "safety instead of exposure",
-   "prosperity as the mark of favour",
-   "delight and the lifted face"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.92
-   }
-  },
-  "range": "25-26",
-  "pericope_label": "The Almighty shall be thy defence, and thou shalt have delight"
- },
- "27": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill draws the manner of prayer out of the verb, makes it privilege as well as duty, and offers three ways of taking a man's decree."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the promise into an exchange of letters with heaven, and reads the established decree as inward satisfaction in outward affairs."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke glosses the verb as unbosoming oneself and promises accomplishment of whatever is purposed in God's strength; Wesley lists the occasions of prayer and the ratifying of purposes."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott supplies Abraham's intercession for Sodom as the instance; Keil and Delitzsch render the decree as a devised plan that is then established."
-   }
-  ],
-  "debates": [
-   {
-    "question": "In what sense can a man decree a thing?",
-    "sides": [
-     {
-      "position": "Strictly only God can, since man appoints and God disappoints",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "As a magistrate, or in his own affairs, or best of all as a praying man",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "As grace framing his purposes so that the issue is to his heart's content",
-      "holders": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "He alone sustains a figure of correspondence through the whole promise, letters sent by prayer, answered by providence, and replied to by praise."
-   }
-  ],
-  "themes": [
-   "the multiplied prayer",
-   "paying the vows",
-   "a decree established",
-   "light upon the ways"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.83
-   }
-  },
-  "range": "27-28",
-  "pericope_label": "Thou shalt make thy prayer unto him, and he shall hear thee"
- },
- "29": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the cast down for the wicked, and shows that the island cannot be an island, the word being a negative particle."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes the collapse and the lifting up, and reasons that the innocent need no deliverance, so that the promise must cover those who are not innocent."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke calls the verse a great difficulty, offers a literal version with its Gospel parallel, and ends with a verdict on the whole speech; Wesley extends the deliverance to those who belong to the man addressed."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the last word of Eliphaz a prophecy of how the book ends; Keil and Delitzsch suspect that the not-guiltless is Job himself in his present condition."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who is delivered in the last line?",
-    "sides": [
-     {
-      "position": "Every innocent person",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The island or country, delivered by the innocent through their counsel and prayers",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Him that is not innocent, delivered by the pureness of another man's hands",
-      "holders": [
-       "Charles Ellicott",
-       "Matthew Henry",
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "He alone closes with a verdict on the speech as a whole, which began with the bitterest charges and ended with common-place exhortations, yielding scarcely one important maxim."
-   }
-  ],
-  "themes": [
-   "there is lifting up",
-   "the humble person saved",
-   "no island of the innocent",
-   "delivered by another's pure hands"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-14",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1610,11 +1198,662 @@
     "checked_by": "self",
     "expansion": 0.3
    }
-  },
+  }
+ },
+ "21": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes"
+  ],
+  "pericope_label": "Acquaint now thyself with him, and be at peace",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Barnes study the verb as friendship and dwelling; Jamieson, Fausset and Brown take it as becoming a companion of God; Barnes adds the knowledge of God's character."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says acquaintance with God begins at conversion and is kept up by prayer and ordinances."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says it is the duty and interest of everyone to acquaint himself with God; Poole reads peace as counsel or promise."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the verb as renew acquaintance or lay up favour."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is \"be at peace\" a promise or a counsel?",
+    "sides": [
+     {
+      "position": "A counsel: reconcile thyself",
+      "holders": [
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A promise, the consequence of the first imperative",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Gill (Aben Ezra)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Asks whether the verb should be treasure up or lay up."
+   }
+  ],
+  "themes": [
+   "acquaint thyself with God",
+   "peace",
+   "good counsel on a false supposition",
+   "conversion"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "pericope_label": "Receive the law from his mouth, and lay up his words",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott weighs whether the law alludes to the Torah and finds an inner revelation in the conscience; Barnes says listen and obey."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says it is not the law of Moses but a revelation to the patriarchs, to be laid up as treasure."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says take the rule from God, his law in the mind and the instructions of holy men."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke takes the law as the Torah given to Israel; Wesley follows Poole on the rule of life."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is \"the law\" Job is to receive?",
+    "sides": [
+     {
+      "position": "The Torah given to Israel",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Revelation made to the patriarchs, or the law written in the mind",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Possibly an inner revelation in the conscience",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Considers Job a Gentile book prior to the Law, yet asks what \"his words\" could be."
+   }
+  ],
+  "themes": [
+   "the law from his mouth",
+   "lay up his words",
+   "revelation to the patriarchs",
+   "heart not head"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.7
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "range": "23-24",
+  "pericope_label": "If thou return to the Almighty, thou shalt be built up",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes and Jamieson, Fausset and Brown read the return as repentance of an assumed sinner and the building as the repair of a house; Barnes and Jamieson read the last clause with if."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the Vulgate of verse 24 spiritually: flint for earth, golden torrents."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sees body, family and soul built up; the last clause a promise."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out condition, spiritual promise and temporal promise; gold readings follow Gill."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the return as a thorough turning and the building as restored prosperity and children; Clarke sets out the versions of verse 24."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How is the last clause of verse 23 read?",
+    "sides": [
+     {
+      "position": "A condition: if thou put away iniquity",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "A promise, spiritual or temporal",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the gold of verse 24 plenty or despised?",
+    "sides": [
+     {
+      "position": "Plenty, as dust",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Counted as dust, put on the ground",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Takes the Vulgate of verse 24 as the strength and bright instruction God gives the converted."
+   }
+  ],
+  "themes": [
+   "return to the Almighty",
+   "built up",
+   "put away iniquity",
+   "gold of Ophir"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "range": "25-26",
+  "pericope_label": "The Almighty shall be thy defence, and thou shalt have delight",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Barnes render the Almighty as thy treasure; Keil and Delitzsch say God becomes a source of highest joy; Barnes adds the lifted face as conscious innocence."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads delights as the banquet of Holy Scripture."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives both senses, defence and gold, and reads the lifted face through Christ's righteousness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads defences and silver of strength, and says God's favour is the spring of blessings."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says look up with cheerfulness; Clarke finds in Eliphaz the doctrine that prosperity shows God's favour and contrasts Paul and John."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the Almighty Job's defence or his gold?",
+    "sides": [
+     {
+      "position": "His treasure in place of riches (apodosis of verse 24)",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Barnes",
+       "Gill"
+      ]
+     },
+     {
+      "position": "His defence, as many munitions",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Says Eliphaz's doctrine is that those God loves best get most earthly good, and contrasts Paul and John."
+   }
+  ],
+  "themes": [
+   "the Almighty as treasure",
+   "delight in God",
+   "lifted face",
+   "prosperity as favour"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "27": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
+  "range": "27-28",
+  "pericope_label": "Thou shalt make thy prayer unto him, and he shall hear thee",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes calls access to God a privilege above wealth; Jamieson, Fausset and Brown and Ellicott read the vows and the allusion to Abraham's intercession."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the disobedient are not heard and that pride undoes good practice."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says prayer is to God alone, for mercy not merit, through Christ, and that the light is grace, word and favour."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads God's hearing and the vows paid, and light as direction and success."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read multiplied prayer and vows paid, and purposes ratified by God."
+   }
+  ],
+  "debates": [
+   {
+    "question": "To whom is prayer to be made?",
+    "sides": [
+     {
+      "position": "To God alone, through Christ the Mediator",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is the decree of verse 28 read?",
+    "sides": [
+     {
+      "position": "As a praying man granted his petitions",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "As purposes ratified and led by God",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "As an allusion to Abraham's intercession",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Albert Barnes",
+    "note": "Says access to God's hearing is worth more than all the honours of this world."
+   }
+  ],
+  "themes": [
+   "prayer heard",
+   "vows paid",
+   "decree established",
+   "light on his ways"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.36
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great",
+   "John Gill",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott"
+  ],
   "range": "29-30",
   "pericope_label": "He shall save the humble person, and deliver the island of the innocent",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown read cast down in several ways and take the island as a negative, so that even the guilty are delivered by the pure hands; Ellicott and Jamieson, Fausset and Brown see the irony of Job's later intercession."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads bending the eyes as humility and the clean hands as grace first, then reward."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the humble as those Job prays for and the guilty delivered by his prayers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads cast down of the wicked or of Job, and the island as the whole country or the guilty."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke gives a literal version and sets it beside Christ's saying; Wesley says Eliphaz and friends were delivered by Job's hands."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who are those \"cast down\" in verse 29?",
+    "sides": [
+     {
+      "position": "The proud and wicked, or Job and his",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Those Job will lift up with his prayers",
+      "holders": [
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "The proud, whose fall shows pride",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"island of the innocent\" mean?",
+    "sides": [
+     {
+      "position": "Him that is not innocent, delivered through Job's intercession",
+      "holders": [
+       "Gill",
+       "Barnes",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Every innocent person, or the house of the innocent",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sees in the last words of Eliphaz the significance of a prophecy fulfilled in Job 42."
+   }
+  ],
+  "themes": [
+   "humble person",
+   "island of the innocent",
+   "pure hands",
+   "Job's intercession"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
  }
 }
