@@ -2,35 +2,81 @@
  "1": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "John Wesley",
    "Keil and Delitzsch",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the words as deeds, leaves Hachaliah unknown, and judges Nehemiah probably of Judah and the cupbearer who went up with Zerubbabel."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch read the title 'words of Nehemiah' as deeds and history (as with David, Solomon, Jeroboam); Ellicott fixes the calendar and identifies Shushan as Susa, the winter residence of the Persian kings."
+    "summary": "Keil and Delitzsch read the verse as the book’s title and distinguish the namesakes; JFB thinks Nehemiah probably of Judah and David’s line; Ellicott fixes the reign and describes Susa."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the words as deeds and doubts whether this is Zerubbabel’s Nehemiah; Henry finds God’s remnant in every place; Scofield dates the company to 444 BC."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke, following Prideaux, dates the mission to the twentieth year of Artaxerxes Longimanus (~445 BC) and the cupbearer's place at court; Wesley glosses 'words' as acts and Shushan as the royal city."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes 'dibre' of deeds as well as words, leaves Hachaliah's line unknown, and judges Nehemiah of the tribe of Judah, later the king's cupbearer."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks Nehemiah's modesty about his office and God's remnant in every place (Obadiah in Ahab's house, saints in Caesar's household), courts made sanctuaries to the church."
+    "summary": "Clarke, with Prideaux, dates the mission to 445-446 BC, holds Hachaliah lived in Shushan, and judges this Nehemiah a different man from Ezra 2:2; Wesley reads the words as acts."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the cupbearer the Nehemiah who came up with Zerubbabel?",
+    "sides": [
+     {
+      "position": "Possibly the same man",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A different man, since the cupbearer would be over a hundred years old",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Open question",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Of what tribe was Nehemiah?",
+    "sides": [
+     {
+      "position": "Probably Judah, perhaps of David's line",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Clarke (eminent family)"
+      ]
+     },
+     {
+      "position": "Priest, if the Maccabees account is true",
+      "holders": [
+       "Henry (conditionally)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the words and deeds of Nehemiah",
@@ -42,7 +88,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -61,7 +107,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.06
+    "expansion": 0.04
    }
   }
  },
@@ -69,113 +115,51 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Charles Ellicott",
+   "Adam Clarke",
    "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the visit as an ordinary inquiry after the escaped remnant and the state of the city; he allows Hanani as a brother by nature or only by nation."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Ellicott identify Hanani as Nehemiah's own brother (Neh. 7:2), come from the province of Judah, and read 'the escaped' as the returned remnant set against those still in heathen lands."
+    "summary": "Keil and Delitzsch and Ellicott take Hanani as Nehemiah’s own brother, from Judah and not sent to court; JFB takes brother more loosely and explains why the walls lay in ruin."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry reads the enquiry as compassion undimmed by dignity or difference of practice; like Moses (Acts 7:23) Nehemiah in spirit visited his brethren, inquiring after the church's state to guide his prayers (not the Athenians of Acts 17:21)."
+    "summary": "Poole takes brethren of family, tribe or nation; Henry makes the inquiry a model of concern for the church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke supplies Josephus's scene: Nehemiah near Susa overhears strangers speaking Hebrew and asks the men from Jerusalem how their brethren fare."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill allows Hanani a brother or fellow-Jew, citing Jarchi's reading of him as a companion or acquaintance."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Hanani the brother",
-   "the escaped remnant",
-   "enquiry after Jerusalem",
-   "compassion across distance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.23
-   }
-  }
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears the pathos of 'the escaped' and 'the remnant that are left' and reads the wall as still prostrate since Nebuchadnezzar (2 Kings 25:10); Keil reports the divided opinion but notes Rambach's reply that no rebuilding by Zerubbabel or Ezra is recorded."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry (with Hanani who feared God, Neh. 7:2) reads the twofold report — the holy seed trampled and the holy city exposed — and the one good work still undone, every Jerusalem below the heavenly one having some defect."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues the broken wall must be a later demolition, the Babylonian ruin being no news to Nehemiah; Wesley reads it plainly as still lying as Nebuchadnezzar left it, the Jews unable and uncommissioned to rebuild."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fixes 'the province' as Judea, now reduced to a province of the Persian empire."
+    "summary": "Clarke gives Josephus’s account of the meeting and its answer."
    }
   ],
   "debates": [
    {
-    "question": "Does the broken-down wall Hanani reports date from Nebuchadnezzar's original overthrow, or from a later demolition?",
+    "question": "Was Hanani Nehemiah's own brother?",
     "sides": [
      {
-      "position": "The ancient Babylonian ruin, never rebuilt — the walls still lie as Nebuchadnezzar left them",
+      "position": "His own brother",
       "holders": [
-       "John Wesley",
-       "Charles Ellicott",
-       "Keil and Delitzsch"
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      },
      {
-      "position": "A later demolition of walls rebuilt after the return, since the old ruin was no news to Nehemiah",
+      "position": "A kinsman or countryman, the term being used loosely",
       "holders": [
-       "Adam Clarke"
+       "JFB",
+       "Poole",
+       "Gill (allowed)"
       ]
      }
     ]
@@ -183,15 +167,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the remnant in affliction and reproach",
-   "the broken wall and burned gates",
-   "one good work undone",
-   "the ruin — ancient or recent?"
+   "Hanani and the men of Judah",
+   "the remnant that escaped",
+   "inquiry after Jerusalem",
+   "concern for the church"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -210,46 +194,160 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.89
+    "expansion": 0.77
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the broken wall as Nebuchadnezzar left it and the affliction as calumny and harassment by enemies."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch hold the walls lay as the Chaldeans left them; Keil and Delitzsch argue against a recent destruction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the Jews had no commission to rebuild the walls; Henry sets the unfinished wall beside the finished temple."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the walls as Nebuchadnezzar left them; Clarke takes the walls as rebuilt after the return and since broken down."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was the state of the walls Hanani reported?",
+    "sides": [
+     {
+      "position": "Still as Nebuchadnezzar left them, never rebuilt",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Walls rebuilt after the return and since broken down",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "affliction and reproach",
+   "the wall broken down",
+   "the gates burned with fire",
+   "the remnant of the captivity"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.98
    }
   }
  },
  "4": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "John Wesley"
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill sees the mourning of an Eastern mourner, with fasting and prayer to the God who made heaven."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Henry reads a grief that continued days and turned Godward: fasting and praying before the God who sees in secret, consecrating his sorrows and taking God along in the first conception of every good design."
+    "summary": "JFB and Keil and Delitzsch read the grief as the patriot’s, and Keil and Delitzsch deny that the walls had lately been rebuilt and thrown down."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry finds three uses of fasting and prayer: consecrating, easing and seeking relief for his sorrows."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke measures the mourning from Chisleu to Nisan (Neh. 2:1), some four months of supplication and waiting on providence, warning that good works are ruined by haste; Wesley marks the God of heaven who sees in secret."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes simply the sad and melancholy account that moved him."
+    "summary": "Clarke counts the days as four months, from Chisleu to Nisan, spent in prayer; Wesley says he prayed in secret."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Did a recent destruction of the walls cause his grief?",
+    "sides": [
+     {
+      "position": "No; the standing ruin and the hostile letter to the king sufficed",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Yes; rebuilt walls had lately been thrown down (reported, not held, by Keil and Delitzsch)",
+      "holders": [
+       "Vaihinger and Bertheau (as reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "grief that turned to prayer",
-   "fasting before the God of heaven",
-   "four months of waiting",
-   "no good work undertaken in haste"
+   "weeping and fasting",
+   "the God of heaven",
+   "secret prayer",
+   "prayer before a design",
+   "four months of waiting"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -268,51 +366,51 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.51
+    "expansion": 0.3
    }
   }
  },
  "5": {
   "voices": [
+   "Matthew Henry",
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
    "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry finds in the address (much like Daniel 9:4) a pattern of drawing near — holy awe of the great and terrible God, whose very terrors comfort those who trust him, joined to holy confidence in a God who keeps covenant beyond his promise."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the titles as God’s greatness and holiness, with covenant keeping that encourages good men in prayer."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Keil and Delitzsch root each epithet in the law — 'great and terrible' (Deut. 7:21), 'keepest covenant and mercy' (Deut. 7:9; Exod. 20:6) — and gather the prayer as the sum of Nehemiah's day-and-night supplications."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch hear in the titles God’s rule of the world and covenant faithfulness, with echoes of Deuteronomy and Exodus."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sets the address beside Daniel’s and reads it as holy awe joined with holy confidence."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke reads the pre-exilic 'Jehovah, God of hosts' confessed afresh: great to do mighty things, terrible to inflict the heaviest judgments."
-   },
-   {
-    "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes Nehemiah prayed not to the host of heaven or the sun the Persians adored, but to the God of heaven, humbly."
+    "summary": "Clarke glosses the Lord God of heaven as the old Jehovah, God of hosts, great in power and terrible in judgment."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the God of heaven, not the host of heaven",
-   "great and terrible, yet keeping covenant",
-   "awe and confidence in prayer",
-   "the pattern of Daniel's prayer"
+   "the God of heaven",
+   "great and terrible",
+   "covenant and mercy",
+   "holy awe and confidence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -331,46 +429,46 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.28
    }
   }
  },
  "6": {
   "voices": [
+   "Matthew Henry",
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry distinguishes saying a prayer from praying it, appeals to the God who formed the eye and planted the ear, and reads 'I and my father's house have sinned' as a penitent's willingness to name himself first among the offenders."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Keil and Delitzsch match 'let thine ear be attentive, thine eyes open' to Solomon's temple prayer (2 Chron. 6:40; 7:15), render the term 'now' rather than 'this day,' and mark the move from communal to personal confession."
+    "prevalence": "single",
+    "summary": "Henry reads the request as asking for God’s attention to a prayer prayed in earnest, and the confession as Nehemiah humbling himself."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the opening as a plain cry that God's ear be attentive to the prayer now made."
+    "summary": "Gill reads the confession as sorrow for his own and his family’s sins, which he counts the cause of the nation’s trouble."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch take the words as an echo of Solomon’s prayer and say ’now’ means at this time, in a season of prayer day and night."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "let thine ear be attentive",
-   "praying, not saying prayers",
-   "I and my father's house have sinned",
-   "confession that spares no one"
+   "prayer day and night",
+   "confession of sins",
+   "I and my father's house have sinned"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -388,51 +486,52 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.04
+    "expansion": 1.63
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Gill",
    "Adam Clarke",
    "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch say corrupt dealing is just failing to keep the commandments, statutes and judgments."
+   },
+   {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry names the double malignity of sin — a corruption of ourselves and an affront to God — and reads the honest 'we have not kept' as itself laying the ground of a plea to the God who gave both command and promise through Moses."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Keil and Delitzsch weigh the intensive infinitive and gloss 'dealt corruptly' as precisely the failure to keep the commandments, statutes, and judgments."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke sorts the three terms — commandments the moral precepts, statutes the rites and ceremonies, judgments the precepts of justice between men — a breach running through the whole law."
+    "summary": "Poole reads corruption of themselves, their ways and worship; Henry names the evil as corruption of ourselves and an affront to God."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the corrupt dealing as a corrupting of God's covenant, laws, and precepts, contrary to his nature, mind, and will."
+    "summary": "Gill takes the three words as moral, ceremonial and judicial law, and the sin as contrary to God’s nature."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke takes commandments as moral, statutes as rites, judgments as justice between men."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "dealt very corruptly against thee",
-   "commandments, statutes, judgments",
-   "sin as corruption and affront",
-   "confession that sharpens the charge"
+   "dealt very corruptly",
+   "commandments, statutes and judgments",
+   "confession of sin"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -451,51 +550,52 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.3
+    "expansion": 0.99
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Matthew Henry"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the word as the threat of scattering that had now come to pass."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes the parallel passages in the law and admires Nehemiah’s knowledge of the Bible in a foreign court."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch unfold the threat-and-promise structure — scatter for sin, gather on repentance to the chosen place — and mark the word as part of the covenant law commanded to Moses."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch take the word as a free summary of Deuteronomy 30:1-5, pleading God’s covenant faithfulness."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry shows the threat fulfilled in the dispersion become a plea, since the same word promised regathering (Deut. 30:1); the best pleas in prayer are drawn from God's promise, the word on which he causes us to hope (Ps. 119:49)."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke traces the citation to Lev. 26:33 and Deut. 4:27; 28:64, praising Nehemiah's accuracy though far from the ordinances of God."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes Nehemiah asks God to remember the word commanded Moses to publish to Israel."
+    "summary": "Henry reads the plea as one grounded on God’s own word of promise; Scofield counts it an instance of faith acting on the written word."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "remember the word to Moses",
-   "if ye transgress, I will scatter",
-   "the threat made a plea",
-   "pleading God's own promise"
+   "remember the word",
+   "scattering and gathering",
+   "Deuteronomy 30",
+   "faith acting on the written word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -514,7 +614,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.54
+    "expansion": 0.49
    }
   }
  },
@@ -522,37 +622,39 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the return as repentance proved by obedience, and the place as Jerusalem with its temple."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch carry the ingathering to the ends of heaven and the chosen place, and mark how the prayer widens to include all God's servants who delight to fear his name."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch apply the general promise of the law to Jerusalem, and read it as the restoration of a community where the Lord dwells."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry weighs the condition and comfort: repentance begun in renounced idolatry, and the distance of Deut. 30:4 put in to magnify a mercy that no dispersion is too wide to reach."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads 'if ye return' as repentance proved by a yielding and continuing obedience."
+    "summary": "Henry finds in the verse the promise Nehemiah grounded his faith on, quoted from Deuteronomy 30:1-5; Scofield lists it among instances of faith acting on the written word."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "if ye return unto me",
-   "gathered from the ends of heaven",
-   "the place I have chosen",
-   "repentance proved in obedience"
+   "the uttermost part of the heaven",
+   "the place that I have chosen",
+   "Jerusalem"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -569,10 +671,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Gill on the reality of the repentance, Keil and Delitzsch on the ingathering from the uttermost part of heaven and the company of praying servants, and Henry on Deut. 30:4 are all reported accurately. But the closing reflection -- that the mercy is not wrung from a reluctant God but claimed from a faithful one whose own word appointed both the scattering and the gathering -- is my synthesis of their direction, not a statement any of the three makes.",
-    "expansion": 1.6
+    "expansion": 2.11
    }
   }
  },
@@ -580,37 +681,56 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "C.I. Scofield",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry builds a double argument — the covenant relation of sworn servants against sworn enemies (Isa. 63:19) and the ancient redemption by great power, still the same — as ground for present mercy."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the redemption as Cyrus’s release of the people, God touching his heart."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Keil and Delitzsch set the words within the prayer's closing movement, laying hold of the people as God's own, redeemed by his great power and strong hand."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the redeeming as Egypt, with echoes of Deuteronomy."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the servants and people as the remnant gathered from several countries and returned to Jerusalem and Judah."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry hears in the verse a plea from covenant relation and from God’s past deeds; Scofield refers redeemed to his note at Exodus 14:30."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What redemption does verse 10 recall?",
+    "sides": [
+     {
+      "position": "The return under Cyrus",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The deliverance from Egypt",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "thy servants and thy people",
    "redeemed by thy great power",
-   "sworn servants, sworn enemies",
-   "the covenant bond as plea"
+   "plea from covenant relation"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -629,7 +749,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 5.61
+    "expansion": 4.05
    }
   }
  },
@@ -637,45 +757,48 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the petition as for himself and the Jews who worship in the temple, and the king’s heart as in God’s hand."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Clarke reads a silent prayer offered as the cup passed to the king and expounds the cupbearer's trust and peril; Wesley marks 'this man' as but a man whose heart is at God's disposal, and the gracious acceptance of those who desire to fear God's name."
+    "summary": "Keil and Delitzsch take the servants who fear God’s name as all Israelites who prayed for redemption; JFB stresses the cupbearer’s rank and influence."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry insists the mercy sought is not the king's but God's in the approach to the king ('who art thou, that thou shouldest be afraid of a man?', Ps. 9:20), favour with men comfortable only when traced to the mercy of God."
+    "summary": "Poole and Henry say the king is but a man whose heart God can turn, and that favour is sweet when seen as God’s mercy; Scofield refers fear to his Psalm 19:9 note."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Keil and Delitzsch note how the prayer widens to God's servants who delight to fear his name, then narrows to 'prosper thy servant this day.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the renewed cry as Nehemiah pressing home the petition he had been making all this while."
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says those who truly desire to fear God’s name will be accepted; Clarke reads the verse as a mental prayer as the cup was handed to the king."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "prosper thy servant this day",
    "mercy in the sight of this man",
+   "servants who desire to fear thy name",
    "the king's cupbearer",
-   "a king's heart at God's disposal"
+   "prayer before approaching the king"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -693,7 +816,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.21
+    "expansion": 0.54
    }
   }
  }

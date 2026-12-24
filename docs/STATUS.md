@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Nehemiah 1–13 live (batches 193–195, 94 passages); Nehemiah complete. N - theology's changes are in. A start line is never a cross-reference stub: where a passage's verses hold only stubs its start entry is {"none": "stub-only"} and no box shows (Nehemiah 10:11, Joshua 21:14); checkstart_all.py checks it.)
 > 2026-12-24 (Step 8 second synthesis refresh: 2 Kings 16–18 and 20–25 live (batches 190 and 192, 62 passages); 2 Kings complete. N - theology's changes are in. The writers' label "Firm" no longer shows in Daniel 9, Revelation 17 and 20, Romans 13 and 14.)
 > 2026-12-24 (Step 8 second synthesis refresh: 2 Kings 19 live (batch 191, 36 passages). N - theology's changes are in. The writers' label "Firm:" no longer shows in Romans 9, Romans 11 and 2 Corinthians 2.)
 > 2026-12-24 (Step 8 second synthesis refresh: 2 Kings 12–15 live (batches 188 and 189, 53 passages). 2 Kings 13:21 is now the seat for relics; two jabs cut from the images seat at Hebrews 11:20. N - theology's changes are in.)

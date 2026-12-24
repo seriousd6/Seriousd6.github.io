@@ -257,6 +257,8 @@ for f in sorted((ROOT / 'data/commentary/cow-start').glob('*/*.json')) if (ROOT 
         n += 1
         where = f'{f.parent.name}/{f.stem}:{v}'
         if not v.isdigit(): bad.append(f'{where}: verse key')
+        # A key whose verses hold only cross-reference stubs has no start line (checkstart_all.py checks the claim).
+        if e == {'none': 'stub-only'}: continue
         if not isinstance(e, dict) or str(e.get('voice', '')).strip().lower() not in _voices: bad.append(f'{where}: voice {e.get("voice") if isinstance(e, dict) else e}')
         if not isinstance(e, dict) or not isinstance(e.get('text'), str) or not e['text'].strip() or '<' in e['text']: bad.append(f'{where}: text')
 check(not bad, f'{n} boxes; problems: {bad[:8]}')
