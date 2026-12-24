@@ -1509,6 +1509,74 @@ CHECKS.push({ name: 'Keyboard: focus on the search box does not open the search 
 for (const url of ['/library/read/westminster-confession/', '/library/read/augustine-confessions/'])
   CHECKS.push({ name: 'Library reader fits a phone: ' + url, url, phone: true, ready: `!!document.querySelector('.lr-pager-select') && performance.now() > 2000`,
     test: `document.documentElement.scrollWidth > innerWidth + 1 ? ['the page is ' + document.documentElement.scrollWidth + ' px wide on a ' + innerWidth + ' px screen'] : []` });
+// (Mockup B): the opening page says what the site is, offers four top tasks, and folds the disciplines.
+CHECKS.push({ name: 'Opening page: what the site is, four top tasks, disciplines in one line', url: '/?classic=1', phone: true, ready: `!!document.querySelector('#daily-votd-content *') && /\\d/.test(document.getElementById('daily-tracker-count')?.textContent || '')`,
+  test: `(() => { const bad = [], h1 = document.querySelector('main h1');
+    if (!h1 || !/Read the Bible/.test(h1.textContent)) bad.push('the heading is ' + (h1 ? JSON.stringify(h1.textContent) : 'missing'));
+    const t = document.querySelectorAll('.daily-tasks .daily-task'); if (t.length !== 4) bad.push(t.length + ' top tasks');
+    else if (t[3].getBoundingClientRect().bottom > innerHeight) bad.push('the top tasks end below the first screen: ' + Math.round(t[3].getBoundingClientRect().bottom));
+    const f = document.querySelector('details#daily-tracker-card'); if (!f || f.open) bad.push('the disciplines are not folded into one line');
+    if (!/\\d+ \\/ 7/.test(document.getElementById('daily-tracker-count').textContent)) bad.push('the folded line does not count the disciplines');
+    if (!/ · \\w+day \\d+ \\w+/.test(document.querySelector('#daily-votd-card .daily-card__title').textContent)) bad.push('the verse card does not carry the date');
+    return bad; })()` });
+// (Mockup C): on a phone a Library work starts with its text; the reading options open from "Aa".
+CHECKS.push({ name: 'Library reader on a phone starts with the text, options under Aa', url: '/library/read/augustine-confessions/', phone: true, ready: `!!document.querySelector('.lr-pager-select') && !!document.querySelector('.nb-bar') && performance.now() > 2000`,
+  test: `(() => { const bad = [], seen = (e) => e && e.getClientRects().length > 0;
+    const aa = document.querySelector('.lr-aa-btn'), tc = document.querySelector('.lr-text-controls');
+    if (!seen(aa)) return ['no Aa button'];
+    if (aa.getBoundingClientRect().height < 43.5) bad.push('Aa is ' + Math.round(aa.getBoundingClientRect().height) + ' px tall');
+    if (seen(tc) || seen(document.querySelector('.nb-bar'))) bad.push('the text size buttons or Save my place show before Aa is pressed');
+    const p = document.querySelector('#lib-reader-content p'), top = p && p.getBoundingClientRect().top + scrollY;
+    if (!top || top > 560) bad.push('the text starts ' + Math.round(top) + ' px down');
+    aa.click();
+    if (!seen(document.querySelector('.lr-text-controls')) || aa.getAttribute('aria-expanded') !== 'true') bad.push('Aa does not open the reading options');
+    aa.click();
+    return bad; })()` });
+// (Mockup A): a quoted verse leads the search window, and Enter opens it in the reader.
+CHECKS.push({ name: 'Search window: a quoted verse comes first, Enter opens it', url: '/about/', ready: `!!window.BibleUI && !!document.querySelector('.sb-search__input')`,
+  open: `document.body.dispatchEvent(new KeyboardEvent('keydown', { key: '/', bubbles: true }))`,
+  test: `(async () => { const bad = [];
+    ${QS_TYPE}
+    if (!await type('love is patient')) return ['no results for "love is patient" in 6 seconds'];
+    const first = document.querySelector('.qs__row');
+    if (!first || first.querySelector('.qs__kind').textContent !== 'Verse' || !/1 Corinthians 13:4/.test(first.textContent)) return ['"love is patient" does not lead with 1 Corinthians 13:4: ' + (first ? first.innerText.replace(/\\s+/g, ' ').slice(0, 80) : 'no rows')];
+    if (!/^\\/read\\/\\?ref=1%20Corinthians%2013%3A4$/.test(first.querySelector('a').getAttribute('href'))) bad.push('the verse row goes to ' + first.querySelector('a').getAttribute('href'));
+    if (document.querySelector('.qs__row--on') !== first) bad.push('the verse is not the row Enter opens');
+    if (!await type('augustine') || document.querySelector('.qs__kind').textContent === 'Verse') bad.push('a single word shows a verse first');
+    return bad; })()` });
+// (Mockup E): the connections chip says "3 links" and is 28 px tall; adding it moves no line.
+CHECKS.push({ name: 'Reader: connections chips say what they count, at a size to tap', url: '/read/?ref=John+3', phone: true, ready: `document.querySelectorAll('.reader-echo-marker').length > 3`,
+  test: `(() => { const bad = [], m = [...document.querySelectorAll('.reader-echo-marker')];
+    const txt = (e) => (e.querySelector('.reader-echo-marker__count') || e).textContent.trim(), odd = m.filter(e => !/^\\d+ links?$/.test(txt(e))); if (odd.length) bad.push(odd.length + ' chips do not say "N links": ' + txt(odd[0]));
+    const small = m.filter(e => e.getBoundingClientRect().height < 27.5); if (small.length) bad.push(small.length + ' chips under 28 px: ' + Math.round(small[0].getBoundingClientRect().height));
+    return bad; })()` });
+// (Mockup F): the exact title match leads the Biblepedia dropdown, above the Questions, and Enter opens it.
+CHECKS.push({ name: 'Biblepedia search: the exact match first, Enter opens it', url: '/biblepedia/aaron/', ready: `!!document.querySelector('#bp-related-body .bp-related-item') && !!document.getElementById('bp-bar-q')`,
+  test: `(async () => { const bad = [], i = document.getElementById('bp-bar-q');
+    i.focus(); i.value = 'trinity'; i.dispatchEvent(new Event('input', { bubbles: true }));
+    for (let n = 0; n < 100 && !(document.querySelector('.bp-bar .bp-search-dropdown') && !document.querySelector('.bp-drop-pending')); n++) await new Promise(r => setTimeout(r, 100));
+    const first = document.querySelector('.bp-bar .bp-search-dropdown .bp-drop-item');
+    if (!first || !first.matches('.bp-drop-item--best') || first.querySelector('.bp-drop-item__term').textContent !== 'Trinity') bad.push('the first result for "trinity" is not the Trinity article: ' + (first ? first.textContent.trim().slice(0, 60) : 'none'));
+    i.form.requestSubmit();
+    for (let n = 0; n < 60 && !/\\/biblepedia\\/trinity\\//.test(location.pathname); n++) await new Promise(r => setTimeout(r, 100));
+    if (!/\\/biblepedia\\/trinity\\//.test(location.pathname)) bad.push('Enter on "trinity" went to ' + location.pathname + location.search);
+    i.value = 'trin'; i.form.requestSubmit();
+    for (let n = 0; n < 60 && !/q=trin/.test(location.search); n++) await new Promise(r => setTimeout(r, 100));
+    if (!/q=trin/.test(location.search)) bad.push('Enter on "trin" did not open the results: ' + location.pathname + location.search);
+    return bad; })()` });
+// (Mockup G): offline has its own menu entry, opening the offline part of Settings; Download is 44 px and named, Remove apart from it.
+CHECKS.push({ name: 'Use offline: menu entry opens the offline part of Settings, big named buttons', url: '/settings/#offline', phone: true,
+  ready: `!!document.getElementById('grp-dl-lessons') && /page/.test(document.getElementById('grp-dl-lessons').closest('.set-grp').textContent)`,
+  test: `(() => { const bad = [], a = document.querySelector('.site-sidebar a[href="/settings/#offline"]');
+    if (!a || !/Use offline/.test(a.textContent)) bad.push('no "Use offline" menu entry');
+    else if (a.getAttribute('aria-current') !== 'page') bad.push('"Use offline" is not marked as the current entry on /settings/#offline');
+    const st = document.querySelector('.site-sidebar a[href="/settings/"]'); if (st && st.getAttribute('aria-current') === 'page') bad.push('Settings and Use offline are both marked current');
+    const sec = document.getElementById('offline'); if (!sec) bad.push('no #offline section'); else if (Math.abs(sec.getBoundingClientRect().top) > 120) bad.push('#offline is not scrolled into view: ' + Math.round(sec.getBoundingClientRect().top));
+    const dl = document.getElementById('grp-dl-lessons'), rm = document.getElementById('grp-rm-lessons');
+    if (dl.getBoundingClientRect().height < 43.5) bad.push('Download is ' + Math.round(dl.getBoundingClientRect().height) + ' px tall');
+    if (!/^(Download|Update|Stored) /.test(dl.getAttribute('aria-label') || '')) bad.push('Download has no name: ' + dl.getAttribute('aria-label'));
+    if (!rm || rm.parentElement === dl.parentElement) bad.push('Remove sits beside Download');
+    return bad; })()` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',
