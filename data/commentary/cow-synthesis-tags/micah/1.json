@@ -2,12 +2,15 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-2",
   "pericope_label": "The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah",
@@ -15,55 +18,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin values the dated heading and reads Micah as speaking to the whole world; John Gill distinguishes the prophet from Micaiah son of Imlah and reads all people as the tribes"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch takes the Morashtite from Moresheth-gath and the two capitals as all Israel; Charles Ellicott reads the threefold Hear as the book structure; Jamieson, Fausset and Brown dates the ministry and cites Jeremiah on it"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "majority",
+    "summary": "Matthew Poole reads earth as an appeal to creatures as witnesses; C.I. Scofield gives three strains each beginning Hear; Matthew Henry receives the book as the word of the living God"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Adam Clarke places Moresa near Eleutheropolis and reads earth as land; John Wesley gives the years of ministry and allows temple or heaven"
    }
   ],
   "debates": [
-   "Which town the surname points to, and whether it is a town at all",
-   "Whether the summons is to the whole world or only to one land",
-   "Whether the holy temple means heaven or the building at Jerusalem"
+   {
+    "question": "Whom does Hear, all ye people address?",
+    "sides": [
+     {
+      "position": "The tribes of Israel and Judah (the land of the Hebrews)",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Either both kingdoms or all peoples of every age; earth as creatures called as witnesses",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The whole world, set before a deaf and obstinate people",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is his holy temple?",
+    "sides": [
+     {
+      "position": "Heaven",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Heaven or the temple at Jerusalem",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reports a version making the word a father name rather than a place, and refuses it",
-   "Calvin infers the prophet knowledge of his hearers from the pitch of his opening, since mildness would have served a teachable people",
-   "Ellicott reads the threefold Hear ye as the structural seam of the whole book"
+   {
+    "voice": "Scofield",
+    "note": "Divides the book into three strains each beginning Hear, and adds Pekahiah, Pekah and Hoshea to the dating."
+   }
   ],
   "themes": [
-   "A village named so that anyone could go and ask",
-   "Two prophets of one name a century and a half apart",
-   "A crier calling a court to silence",
-   "Senseless creatures summoned as witnesses"
+   "the word of the LORD",
+   "Micah the Morasthite",
+   "Samaria and Jerusalem",
+   "Hear, all ye people",
+   "his holy temple"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,66 +114,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
   "range": "3-4",
   "pericope_label": "For, behold, the LORD cometh forth out of his place, and will come down, and tread upon the high places of the earth",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads the Lord as coming forth as judge, trampling all that is high; Adam Clarke pictures a mighty conqueror issuing from his pavilion"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Gill reads the coming as a change of dispensation and the mountains as kingdoms and princes; John Calvin reads the going forth as the Lord ascending his tribunal, not leaving his temple"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole gives both literal and figurative readings of the molten mountains"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown takes the imagery from earthquake and fire and the high places as fortified heights; Charles Ellicott draws the imagery from the giving of the Law"
    }
   ],
   "debates": [
-   "Whether the place God comes out of is heaven or the temple",
-   "Whether the melted mountains are hills or kingdoms",
-   "Which of the two similes belongs to which half of the verse"
+   {
+    "question": "What do the molten mountains mean?",
+    "sides": [
+     {
+      "position": "Kingdoms, princes and great men",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Men of high degree, with the valleys men of low degree",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Also literally, at the last judgment",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the Lord leave his place in anger?",
+    "sides": [
+     {
+      "position": "He comes out of heaven by a manifest exertion of power, not local motion",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "He goes forth from the temple to take his judgment seat",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the reading that makes this God abandoning his temple, and turns it into God leaving the temple to take the bench",
-   "Ellicott reports a writer who traces the imagery to a recorded earthquake rather than to the giving of the law",
-   "Calvin says an old version reversed the two similes because it could not see how they were arranged"
+   {
+    "voice": "Ellicott",
+    "note": "Reports Dean Stanley tying the imagery to the earthquake of Amos 1:1."
+   }
   ],
   "themes": [
-   "A throne of mercy exchanged for a throne of judgment",
-   "A conqueror levelling hills that other armies level by hand",
-   "Ground reeling to and fro like a drunkard",
-   "A verb used of water, of hatching, and of daybreak"
+   "the Lord comes forth",
+   "tread upon the high places",
+   "mountains molten",
+   "as wax before the fire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -158,8 +232,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -167,7 +241,10 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -177,48 +254,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says God is not angry for nothing and the whole body had fallen away; John Gill says the calamities came by righteous judgment for idolatry"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole reads Samaria as the spring of a flood of iniquity"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads Samaria and Jerusalem as the source of idolatry in each kingdom; Adam Clarke reads the royal cities as setting the example of idolatry"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch reads the judgment as occasioned by the apostasy of Jacob; Jamieson, Fausset and Brown reads the verse as answering the question What is our transgression; Charles Ellicott says the corruption of the country came from the capitals"
    }
   ],
   "debates": [
-   "Whether the question asks what the sin is or who is behind it",
-   "Whether the cities are named as the offence itself or as its source",
-   "Whether the sin reproved here is crime or corrupted worship"
+   {
+    "question": "Who is meant by Jacob and the house of Israel?",
+    "sides": [
+     {
+      "position": "Jacob the ten tribes; Israel Judah, or all twelve",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The whole people, a body fallen away everywhere",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin takes the question as quoted from the hypocrites own mouths and turned back on them",
-   "Wesley reads the interrogative as who rather than what, making the capitals the spring of the offence",
-   "Calvin distinguishes a kingdom wholly degenerate from one keeping a form of religion with a mixture in it, and gives both the same sentence"
+   {
+    "voice": "Calvin",
+    "note": "Opens by answering the complaint that God is cruel when he punishes."
+   }
   ],
   "themes": [
-   "A charge laid so that no corner can plead exemption",
-   "Rulers whose diseases spread downward, not upward",
-   "A capital that thinks itself safe while the country burns",
-   "Worship laboriously offered and counted as nothing"
+   "the transgression of Jacob",
+   "Samaria and Jerusalem",
+   "high places",
+   "the just cause of judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -235,69 +326,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Keil and Delitzsch"
   ],
   "range": "6-7",
   "pericope_label": "Therefore I will make Samaria as an heap of the field, and as plantings of a vineyard: and I will pour down the stones thereof into the valley",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Charles Ellicott reads Samaria returning to a vineyard and the hires as idol offerings; Jamieson, Fausset and Brown reads the hires as the wealth Israel thought the reward of her idols; Keil and Delitzsch reads verses 5-7 as the sentence on Samaria"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill says God brought Shalmaneser and the Assyrians broke the idols for their gold; John Calvin says Micah names the idols to show the cause of the vengeance"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole says the Assyrians act as the Lords servants and treat the idols as captives; C.I. Scofield sees the Assyrian invasion as local circumstance for a greater invasion"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke reads the hires as temple earnings returned to the enemy; John Wesley reads the city as dug into heaps and the gifts turned to Assyrian idols"
    }
   ],
   "debates": [
-   "Whether the heap is cleared stones, planting hillocks, or the old vineyard returning",
-   "Whether the hire is literal temple prostitution or the figure of spiritual harlotry",
-   "What exactly the anger falls on when idols are named"
+   {
+    "question": "Whose hand brings Samaria down?",
+    "sides": [
+     {
+      "position": "God through the Assyrians, his servants",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott dates the reversal precisely, to the condition of the hill before it was sold to the founder of the dynasty",
-   "Clarke takes the hire as actual money earned by women at the temples and spent on its fittings",
-   "Calvin says God is not angry with wood and stone but with the abuse of them"
+   {
+    "voice": "Scofield",
+    "note": "Links the Assyrian invasion to a greater invasion in the last days, with Armageddon."
+   }
   ],
   "themes": [
-   "Stones cleared from a field and thrown into a corner",
-   "A capital returning to the vineyard it was built on",
-   "Gold stripped from one set of gods to adorn another",
-   "A new form of worship devised to secure a throne"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Samaria a heap of the field",
+   "a vineyard planting",
+   "idols broken",
+   "the hire of a harlot"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -315,8 +414,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -324,11 +423,13 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "John Gill"
   ],
   "range": "8-9",
   "pericope_label": "Therefore I will wail and howl, I will go stripped and naked: I will make a wailing like the dragons, and mourning as the owls",
@@ -336,55 +437,75 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet takes the mourners character to stir a torpid people and reads wounds as full of grief; John Gill reads the wound as incurable and the nakedness as the prophets put off garment"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Henry sees the prophet as chief mourner at the funeral of a kingdom; Matthew Poole compares the wailing to skilled mourners and the nakedness to cast off garments"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch reads the prophet as going about mourning as a prisoner; Jamieson, Fausset and Brown reads stripped as barefoot and the he of verse 9 as Sennacherib; Charles Ellicott reads jackals and ostriches"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Adam Clarke quotes Newcome on jackals and ostriches; John Wesley reads the wailing as for the slaughter in Israel"
    }
   ],
   "debates": [
-   "Whether the word means incurable or simply full of grief",
-   "Whether the prophet grief is assumed for effect or actually felt",
-   "Whether the capital is reached by the blow or spared"
+   {
+    "question": "What are the creatures of the wailing?",
+    "sides": [
+     {
+      "position": "Jackals (wild dogs or foxes) and ostriches",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Wesley",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the wound incurable?",
+    "sides": [
+     {
+      "position": "Incurable, past recovery",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Full of grief, not incurable",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the rendering incurable as not suiting the place, against the other four voices",
-   "Calvin defends a singular reading held by only two manuscripts, on the grammar of the words around it",
-   "Henry says the prophets dreaded the day they announced more than anyone, and mourned to prove it"
+   {
+    "voice": "JFB",
+    "note": "Takes stripped as barefoot, on the Septuagint, to avoid tautology with naked."
+   }
   ],
   "themes": [
-   "A funeral procession for a kingdom",
-   "A prophet going about like a man out of his senses",
-   "Jackals and ostriches chosen for the noises they make at night",
-   "Gates that stop an army and gates that do not"
+   "the prophet as mourner",
+   "stripped and naked",
+   "jackals and ostriches",
+   "a wound that reaches Jerusalem"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -402,66 +523,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "range": "10-11",
   "pericope_label": "Declare ye it not at Gath, weep ye not at all: in the house of Aphrah roll thyself in the dust",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown reads the silence as not gratifying the exulting enemy; Charles Ellicott sees the lament as in the strain of Davids elegy; Keil and Delitzsch reads the list of cities as the judgment entering Judah"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill reads Gath as put for all the Philistines; John Calvin sees no contradiction in publishing then hiding the calamity"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole advises keeping griefs private from the Philistines"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "John Wesley reads pass ye away as the future of captivity; Adam Clarke notes the wordplay of dust and Aphrah"
    }
   ],
   "debates": [
-   "Why silence is commanded about a disaster nobody could hide",
-   "Whether a town name has dropped out of the second clause",
-   "Whose standing is taken away in the last clause"
+   {
+    "question": "Where are Saphir and Beth-ezel?",
+    "sides": [
+     {
+      "position": "Saphir a village in Judah between Eleutheropolis and Ascalon",
+      "holders": [
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Saphir perhaps Samaria and Jerusalem",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Sites are matters of conjecture",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott recovers a place name by restoring one lost letter, and finds an old Greek version already reading it so",
-   "Calvin turns each town name against its bearer, the splendid city stripped and the town named for removing unable to move",
-   "Calvin explains the order of silence as a feeling rather than a possibility"
+   {
+    "voice": "Wesley",
+    "note": "Takes Saphir as probably Samaria and Jerusalem and reads Zaanan as a garrison that failed to help."
+   }
   ],
   "themes": [
-   "News that cannot be hidden but is still not to be told",
-   "A wish to perish out of the enemy sight",
-   "Rolling in dust in the house of dust",
-   "A town named for traffic that dare not stir"
+   "tell it not in Gath",
+   "house of dust",
+   "Saphir naked",
+   "the march of the invader"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -479,71 +623,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
+   "John Gill",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Keil and Delitzsch"
   ],
   "range": "12-13",
   "pericope_label": "For the inhabitant of Maroth waited carefully for good: but evil came down from the LORD unto the gate of Jerusalem",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads the flood of the Assyrian swelling to Jerusalem and Lachish as the carrier of idolatry; Adam Clarke says Sennacherib took Lachish first to cut off help from Egypt"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Gill gives grieved for good or waited for good, and dromedaries for the swift beast; John Calvin reads the grieving or expecting of Maroth and the flight of Lachish"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Charles Ellicott says Maroth longed for good while evil was the Lords decree; Jamieson, Fausset and Brown reads Lachish as the first Judean city to bring in false worship; Keil and Delitzsch reads the judgment as spreading over the land"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole allows Maroth as Ramoth or a lesser place and the swift beast as flight or derision"
    }
   ],
   "debates": [
-   "Whether the townsmen grieved for good or waited for it in vain",
-   "What animal the chariot is to be bound to",
-   "Why one border town is called the beginning of sin"
+   {
+    "question": "Did Maroth wait for good or grieve for goods?",
+    "sides": [
+     {
+      "position": "Waited for good, in vain",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Grieved for the good things lost, or her goods",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the swift beast?",
+    "sides": [
+     {
+      "position": "Dromedaries or mules",
+      "holders": [
+       "Gill",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A swift steed, for flight",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin allows both senses of the verb and prefers the one he did not begin with",
-   "Gill collects the natural history of the dromedary, a hundred miles a day against a camel thirty",
-   "Ellicott traces the whole charge to the town position on the frontier"
+   {
+    "voice": "Poole",
+    "note": "Allows the bidding to bind the chariot as derision of Lachish’s boasted strength."
+   }
   ],
   "themes": [
-   "A town promised good and given the reverse",
-   "A capital spared by an angel while its neighbours were not",
-   "A flying camel that runs as a bird flies",
-   "Contagion entering at a border and creeping inward"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Maroth waited for good",
+   "evil from the LORD to the gate of Jerusalem",
+   "Lachish",
+   "the beginning of sin to Zion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -561,8 +738,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -570,9 +747,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Charles Ellicott",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole"
   ],
   "range": "14-16",
   "pericope_label": "Therefore shalt thou give presents to Moresheth-gath: the houses of Achzib shall be a lie to the kings of Israel",
@@ -580,47 +759,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says God servants must deal impartially even with their own town; John Gill reads Lachish seeking Philistine help and Mareshah as the prophets own town"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott reads presents as a divorce gift and the heir as Sennacherib; Jamieson, Fausset and Brown reads the heir as the Assyrian and the land as a mother weeping"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads the heir as the Assyrian and Achzib as a lying refuge; Adam Clarke suggests Ahaz sent to Philistine places for help"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Matthew Poole says the presents foretold were no doubt given"
    }
   ],
   "debates": [
-   "Whether the presents are tribute to allies or a bill of divorce",
-   "Whether the bald bird is a moulting eagle or a vulture",
-   "Which captivity the closing verse describes"
+   {
+    "question": "What are the presents given to Moresheth-gath?",
+    "sides": [
+     {
+      "position": "Gifts sent for help against the Assyrian",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A parting gift of divorce or writing of renunciation",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott turns the gift clause into a dismissal, on a word that can mean either a dowry or a divorce",
-   "Calvin says the run of wordplay here is unparalleled anywhere else in the prophets",
-   "Clarke admits the closing verses refer to events no historical book records, so their meaning can only be conjectured"
+   {
+    "voice": "Calvin",
+    "note": "Draws from Micah naming his own birthplace the lesson that God’s servants must not be partial."
+   }
   ],
   "themes": [
-   "A town whose name means lie, and proves one",
-   "A prophet naming his own birthplace in the list",
-   "An inheritance with an heir who takes by force",
-   "Delicate children whose delicacies were a mercy"
+   "presents to Moresheth-gath",
+   "Achzib a lie",
+   "an heir for Mareshah",
+   "make thee bald"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -638,8 +833,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }

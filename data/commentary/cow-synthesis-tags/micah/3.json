@@ -1,10 +1,12 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
    "Keil and Delitzsch"
@@ -13,57 +15,62 @@
   "pericope_label": "And I said, Hear, I pray you, O heads of Jacob, and ye princes of the house of Israel; Is it not for you to know judgment? Who hate the good, and love the evil; who pluck off their skin from off them, and their flesh from off their bones; Who also eat the flesh of my people, and flay their skin from off them; and they break their bones, and chop them in pieces, as for the pot, and as flesh within the caldron",
   "schools": [
    {
-    "school": "reformed",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Wesley says rulers ought above all men to know and do right; Adam Clarke carries on the flock figure and quotes Tiberius on shearing"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Poole says rulers are bound by office and by God to know his laws; Matthew Henry says faithless princes and prophets are arraigned at Gods bar"
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Gill sums up the chapter as rebuke of princes then prophets and reads the cannibal figure as devouring substance; John Calvin says the prophets recorded only the heads of their sermons"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown reads princes as judges who ought to know the judgment awaiting them; Charles Ellicott says the evil influence came from high places; Keil and Delitzsch sees the desolation of Zion as the foil for the Messianic salvation that follows"
    }
   ],
   "debates": [
-   "Whom the address is delivered to",
-   "Whether knowing judgment means understanding it or doing it",
-   "Why greater power calls for greater restraint"
+   {
+    "question": "Why is the prayer of the oppressors not heard?",
+    "sides": [
+     {
+      "position": "Because they would not hear the cry of the oppressed",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Because it is a cry from pain, not repentance",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Calvin both cite an emperor’s answer that a shepherd shears and does not skin",
-   "Calvin notes the whole book could have been delivered in half an hour",
-   "Ellicott sets an older prophet’s words beside the refused cry"
+   {
+    "voice": "K&D",
+    "note": "Reads chapters 3 to 5 as one Messianic address with the ruin of Zion as its foil."
+   }
   ],
   "themes": [
-   "Rulers reproved to their faces",
-   "Judges who know faces instead of causes",
-   "A flock skinned rather than shorn",
-   "Bones broken to reach the marrow"
+   "heads of Jacob",
+   "know judgment",
+   "hate the good and love the evil",
+   "the flock devoured",
+   "prayer unheard"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,8 +88,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -90,9 +97,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "5-7",
   "pericope_label": "Thus saith the Lord concerning the prophets that make my people err, that bite with their teeth, and cry, Peace; and he that putteth not into their mouths, they even prepare war against him. Therefore night shall be unto you, that ye shall not have a vision; and it shall be dark unto you, that ye shall not divine. Then shall the seers be ashamed, and the diviners confounded: yea, they shall all cover their lips; for there is no answer of God",
@@ -100,47 +110,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says Micah charges the prophets with avarice and that they will be stripped of their dignity; John Gill says the false prophets had no gifts to lose, so the night is the end of their pretences"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says Micah deals as plainly with ecclesiastics as with the secular rulers"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke says they prophesy peace while fed and sanctify war against the true prophet; John Wesley reads bite as when well fed and night as heavy calamities"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Charles Ellicott says the Hebrew for bite is used of serpents and fits the lying prophets; Jamieson, Fausset and Brown says they mislead knowingly and promise peace only while fed; Keil and Delitzsch says Micah turns from the princes to the false prophets"
    }
   ],
   "debates": [
-   "What biting with the teeth means",
-   "Whether the night takes away a gift they really had",
-   "Whether covering the lips is mourning or silence"
+   {
+    "question": "What is the night that falls on the prophets?",
+    "sides": [
+     {
+      "position": "Distress and calamity, the end of their pretences",
+      "holders": [
+       "Wesley",
+       "JFB",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Loss of all spiritual light and revelation",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin calls the mourning interpretation of the covered lip frigid",
-   "Ellicott notes the word for bite is properly used of serpents",
-   "Gill denies these men had any prophetic gift that could be withdrawn"
+   {
+    "voice": "Ellicott",
+    "note": "Draws on the Hebrew word for bite, used of serpents, to describe the false prophets."
+   }
   ],
   "themes": [
-   "Peace promised to whoever pays for it",
-   "A war declared against an unpaid prophet",
-   "Night given as the wage of false vision",
-   "A mantle cast away by men who had gloried in it"
+   "prophets that make my people err",
+   "bite with their teeth and cry Peace",
+   "night without a vision",
+   "cover their lips"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -158,74 +183,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "8-9",
   "pericope_label": "But truly I am full of power by the spirit of the Lord, and of judgment, and of might, to declare unto Jacob his transgression, and to Israel his sin. Hear this, I pray you, ye heads of the house of Jacob, and princes of the house of Israel, that abhor judgment, and pervert all equity",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke calls the verse the character of the true prophet; John Wesley reads power as courage, judgment as discernment and might as resolution"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Gill reads Micah speaking of himself against Spiritless false prophets; John Calvin says Micah stands alone against many false teachers and then proves his courage on the princes"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown gives Maurer and Grotius on judgment and takes might as moral intrepidity; Charles Ellicott says Micah has the fearlessness of his namesake and contrasts the lying spirit; Keil and Delitzsch says the address returns to its starting point in verse 1"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole says the power is from the Spirit, not himself, and used without fear or flattery; Matthew Henry says Micah professes divine power going with him in plain dealing"
    }
   ],
   "debates": [
-   "Whether the claim to power is boasting",
-   "What the three gifts named amount to",
-   "Why the Spirit is named before the charge is laid"
+   {
+    "question": "What does judgment mean in I am full of power and of judgment?",
+    "sides": [
+     {
+      "position": "A sense of justice, as opposed to pleasing men (Maurer, as JFB reports)",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Discernment of graver from lighter offences (Grotius, as JFB reports)",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Discernment between the precious and the vile, or right from wrong",
+      "holders": [
+       "Clarke",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the name of God works as a hidden chain on men who would otherwise rage",
-   "Henry asks what the chaff is to the wheat, or painted fire to real fire",
-   "Calvin draws from the verse a lesson for teachers outnumbered by false ones"
+   {
+    "voice": "Gill",
+    "note": "Mentions Gussetius reading full of power, even the Spirit of the Lord."
+   }
   ],
   "themes": [
-   "A man who dares not soften what he was given to say",
-   "Discernment between the precious and the vile",
-   "A crowd appealing to its own size as a shield",
-   "A boast confirmed in the next breath"
+   "full of power by the Spirit",
+   "judgment and might",
+   "declare unto Jacob his transgression",
+   "Hear this"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -243,71 +283,91 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Adam Clarke",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "10-12",
   "pericope_label": "They build up Zion with blood, and Jerusalem with iniquity. The heads thereof judge for reward, and the priests thereof teach for hire, and the prophets thereof divine for money: yet will they lean upon the Lord, and say, Is not the Lord among us? none evil can come upon us. Therefore shall Zion for your sake be plowed as a field, and Jerusalem shall become heaps, and the mountain of the house as the high places of the forest",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Charles Ellicott says judges, priests and prophets all work by bribery yet claim Jehovahs protection; Jamieson, Fausset and Brown says teaching for hire betrayed the priests duty and notes the plough of Terentius Rufus; Keil and Delitzsch distinguishes Zion, Jerusalem and the temple hill"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill says the buildings were paid for by rapine and the good king Hezekiah is excepted; John Calvin says the palaces were built of plunder and the great men were deceived by flattery"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke says the builders lived on exactions and applies it to slave-dealers; John Wesley says the leaders built Zion with violence and Hezekiah repented"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Matthew Henry says faith leans on the Lord as foundation and presumption as a prop; C.I. Scofield reads the verse of the destruction of AD 70"
    }
   ],
   "debates": [
-   "Whether building with blood means murder or plunder",
-   "Whether every judge who takes payment is condemned",
-   "How and when the sentence on the city was fulfilled"
+   {
+    "question": "When was the sentence fulfilled?",
+    "sides": [
+     {
+      "position": "In part by the Chaldeans, more fully by the Romans",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "By the Romans, AD 70",
+      "holders": [
+       "Scofield",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Delayed in Hezekiahs day by repentance",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke applies the verse to fortunes made from the slave trade",
-   "Ellicott records that this prophecy was cited a century later to save another prophet’s life",
-   "Gill excepts the reigning king from the charge and dates the prophecy early in his reign"
+   {
+    "voice": "Clarke",
+    "note": "Applies the verse to slave-dealers and all who profit by wrongs touching the life of man."
+   }
   ],
   "themes": [
-   "Houses whose timbers are bones and whose mortar is blood",
-   "Three offices all carried on by bribes",
-   "A temple leaned on by men who had polluted it",
-   "A plough drawn over the walls of a city"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Zion built with blood",
+   "judge for reward",
+   "priests teach for hire",
+   "Is not the Lord among us",
+   "Zion ploughed as a field"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -325,8 +385,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

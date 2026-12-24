@@ -3,10 +3,14 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch"
   ],
   "range": "1",
   "pericope_label": "Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek",
@@ -14,54 +18,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet reminds the faithful of hard times so that hope does not make them careless; John Gill introduces the siege and then the birthplace of the Messiah"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "majority",
+    "summary": "Matthew Henry reads the summons as a challenge to enemies or to friends and the siege as the abasement of Zion; Matthew Poole gives the sarcasm reading and the Judah repetition reading; C.I. Scofield reads Armageddon preceding the kingdom with verse 2 as a parenthesis"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown says the faithful are warned against carnal security by the calamities before the prosperity; Charles Ellicott reads the smiting as fulfilled in Zedekiah and the verse as belonging with chapter 4; Keil and Delitzsch says now points back to 4:9"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "John Wesley reads the judge as the king of the two tribes; Adam Clarke reads the siege by Nebuchadnezzar and the indignities to Zedekiah"
    }
   ],
   "debates": [
-   "Who the daughter of troops is",
-   "Who the smitten judge is",
-   "Why a threat stands between two promises"
+   {
+    "question": "Who is the judge smitten on the cheek?",
+    "sides": [
+     {
+      "position": "King Zedekiah, in the siege by Nebuchadnezzar",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A time of last-days battle before the kingdom",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill offers a Roman siege as the more natural reference, against the Babylonian one the others assume",
-   "Calvin takes the name daughter of troops as a reproach for making trouble rather than a description of numbers"
+   {
+    "voice": "Scofield",
+    "note": "Places the verse in the last-days battle of Armageddon before the Messianic kingdom."
+   }
   ],
   "themes": [
-   "A city told to muster what it has left",
-   "A judge struck across the face before his people",
-   "Corrupt courts disgraced by their own captors",
-   "Comfort and threat deliberately braided together"
+   "gather thyself in troops",
+   "the siege",
+   "smite the judge of Israel",
+   "hope tempered by warning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -79,71 +91,109 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. One or more proper names the source supplies had been replaced by an epithet; the names are restored, which is both more precise and shorter. Wesley names Nineveh or Babylon and Sennacherib or Nebuchadnezzar, where the prose had “one of the great northern capitals” and “one of their kings”; Ellicott names King Zedekiah, where it had “the last king of Judah.”",
-    "expansion": 0.14
+    "expansion": 0.08
    }
   }
  },
  "2": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "John Calvin"
   ],
   "range": "2",
   "pericope_label": "But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Charles Ellicott reads the Matthew quotation as a paraphrase and the goings forth as contrasted with an eternal nativity; Keil and Delitzsch reads origin before all worlds and repeated goings forth, not the eternal generation; Jamieson, Fausset and Brown says Matthew confirms Micah and reads unto me as unto the Father"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill reads the ruler as Messiah born at Bethlehem and reconciles little with not the least; John Calvin reads Bethlehem as small as David was and says Matthew pointed to its condition at Christs coming"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke reads a manifestation of the Messiah in every age and his eternity as Creator; John Wesley reads the goings forth as the Sons eternal generation"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Matthew Poole reads the goings forth as the eternity of his divine nature; C.I. Scofield sets the child born at Bethlehem against the Son from everlasting"
    }
   ],
   "debates": [
-   "Whether the town is called least or not least",
-   "What the thousands of Judah are",
-   "What the goings forth from of old mean"
+   {
+    "question": "What are his goings forth from of old, from everlasting?",
+    "sides": [
+     {
+      "position": "The Sons eternal generation, equal with the Father",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "His origin before the creation and his appearances in the olden time, not the eternal procession of the Son",
+      "holders": [
+       "K&D"
+      ]
+     },
+     {
+      "position": "A manifestation of the Messiah in every age, from time as it came out of eternity",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How does Matthew 2:6 agree with Micah on Bethlehem being little?",
+    "sides": [
+     {
+      "position": "A paraphrase conveying the prophets intention",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Little in Micahs day, eminent at Christs coming",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin refuses to reconcile the Gospel citation with the prophet by turning the verse into a question, holding that the Evangelist meant only to point out the passage",
-   "Clarke argues from the eternity of the goings forth to the deity of the ruler, since the creator of all things can be no part of what was created"
+   {
+    "voice": "K&D",
+    "note": "Holds that the plural goings forth forbids reading this as the eternal generation of the Son."
+   }
   ],
   "themes": [
-   "A house of bread among sheep pastures",
-   "A town too small to make one division",
-   "A quotation made from memory and still true",
-   "A birth set beside a nativity with no date"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Bethlehem Ephratah",
+   "ruler in Israel",
+   "Matthew 2:6",
+   "goings forth from everlasting"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -161,8 +211,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. Calvin's point about the Evangelist's citation is his own: “Matthew quotes literally neither the Hebrew nor the Septuagint version... He gives the sense, but not the words, even in two instances besides this.” The prose had “the Greek” for the Septuagint; corrected.",
-    "expansion": 0.19
+    "expansion": 0.07
    }
   }
  },
@@ -170,7 +219,9 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
@@ -180,46 +231,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says God afflicts then remembers his covenant, and rejects the application to the virgin as forced; John Gill says God gives them up until the birth of Christ, and quotes Kimchi on the Messiah feeding Israel"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says they are given to the Chaldeans until seventy years are done"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Adam Clarke reads the travailing woman as the church and the remnant as the converted Jews with all Israel saved"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown reads the travailing one as the virgin mother of Isaiah 7:14 and stand as pastoral circumspection; Charles Ellicott reads the smallness of Bethlehem as a parable of the nation brought low before the Virgin-born; Keil and Delitzsch reads therefore as because the Ruler comes from Bethlehem"
    }
   ],
   "debates": [
-   "Why the people are given up before the deliverance",
-   "Who the travailing woman is",
-   "What standing and feeding describe"
+   {
+    "question": "Who is she which travaileth?",
+    "sides": [
+     {
+      "position": "The virgin mother of Isaiah 7:14, answering to Zion in travail",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "The virgin-born Ruler; the nation brought low before the Virgin-borns birth",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The body of the people as a woman with child, not the virgin",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The Christian church in travail",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects as forced the reading that makes the travailing woman the mother of Christ, and takes her for the body of the people",
-   "Clarke reports a variant pointing that turns the promise that they shall abide into a promise that they shall be converted"
+   {
+    "voice": "Clarke",
+    "note": "Reads the woman as the church of Revelation 12:1, with the Jews converted after the fullness of the Gentiles."
+   }
   ],
   "themes": [
-   "Centuries of trouble between a promise and its keeping",
-   "A family fallen far enough to be born in a village",
-   "Sorrow that ends the way a birth ends",
-   "A ruler who prefers the name of shepherd to that of king"
+   "he will give them up",
+   "she which travaileth",
+   "the remnant of his brethren",
+   "he shall stand and feed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -238,8 +314,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. One or more proper names the source supplies had been replaced by an epithet; the names are restored, which is both more precise and shorter. The variant reading is Newcome's, resting on three MSS of Kennicott's and De Rossi's with the Syriac, Chaldee and Vulgate; the prose had reported it as Clarke's own with “three ancient versions” unnamed.",
-    "expansion": 0.2
+    "expansion": 0.09
    }
   }
  },
@@ -247,10 +322,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "5-6",
   "pericope_label": "And this man shall be the peace, when the Assyrian shall come into our land: and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men. And they shall waste the land of Assyria with the sword, and the land of Nimrod in the entrances thereof",
@@ -258,48 +335,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says dwell means quiet under Christ, and the shepherds both feed the church and destroy Asshur; John Gill reads the man as the Messiah, per Kimchi, and the sword as the word of the Spirit"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch says Israel attains perfect peace under his rule; Jamieson, Fausset and Brown reads this as He and He alone, fountain of peace between God and man; Charles Ellicott reads He shall be Peace and the land of Nimrod as the opposing world power"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke reads the seven shepherds as the Maccabees and the Assyria prophecy as new; John Wesley reads the Messiah as peace and seven as a number for an uncertain number"
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole reads this as neuter, this thing shall be our peace"
    }
   ],
   "debates": [
-   "Whether the clause about peace belongs to the verse before",
-   "Who the seven shepherds and eight principal men are",
-   "Whether the wasting is military or spiritual"
+   {
+    "question": "What is the peace?",
+    "sides": [
+     {
+      "position": "The Messiah himself, the author of peace",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "JFB",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "This thing, the strength raised by prayer against the Assyrian",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the seven shepherds and eight princes?",
+    "sides": [
+     {
+      "position": "The Maccabees",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A certain number for an uncertain, Gods instruments",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke sets out three historical identifications of the shepherds and chooses none of them",
-   "Ellicott turns the shepherds into Christian pastors commissioned by the Messiah after admitting the history does not fit"
+   {
+    "voice": "Poole",
+    "note": "Reads this as neuter, at that time this thing shall be our peace."
+   }
   ],
   "themes": [
-   "A man who does not bring peace but is peace",
-   "A number that stands for any number",
-   "Watergates that let a city fall",
-   "Enemies named for one age and meant for all"
+   "this man shall be the peace",
+   "the Assyrian in our land",
+   "seven shepherds and eight princes",
+   "the land of Nimrod"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -317,19 +428,22 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. One or more proper names the source supplies had been replaced by an epithet; the names are restored, which is both more precise and shorter. Clarke's “land of Nimrod” is Assyria with Nineveh its capital and Babylon, which Nimrod also built; the prose had “the same founder.”",
-    "expansion": 0.19
+    "expansion": 0.08
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "C.I. Scofield",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "7",
   "pericope_label": "And the remnant of Jacob shall be in the midst of many people as a dew from the Lord, as the showers upon the grass, that tarrieth not for man, nor waiteth for the sons of men",
@@ -337,53 +451,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the church is kept by Gods favour alone and given strength over its enemies; John Gill reads the converted remnant and all true Israelites, Jews or Gentiles"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "majority",
+    "summary": "Matthew Poole reads the remnant both after the flesh and after the Spirit; Matthew Henry reads the remnant that shall be saved, a little flock in covenant; C.I. Scofield reads the Jewish remnant of the great tribulation proclaiming the gospel of the kingdom"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke reads the Jews honoured under Persia, or the Maccabees; John Wesley says the remnant is a blessing and God gives dew without man"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Charles Ellicott reads the returned exiles and the dispersed Jewish Christians as showers on the grass; Jamieson, Fausset and Brown says a small remnant quickens the many as dew; Keil and Delitzsch says the Messiah gives them power over enemies spiritually and bodily"
    }
   ],
   "debates": [
-   "Who the remnant of Jacob is",
-   "What the figure of dew is meant to teach",
-   "When and where the promise has been kept"
+   {
+    "question": "Who is the remnant of Jacob?",
+    "sides": [
+     {
+      "position": "The elect, Jews and Gentiles, true Israelites",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The Jewish remnant of the great tribulation",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The returned exiles and their influence on the nations",
+      "holders": [
+       "JFB",
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry draws six separate lessons out of the single figure of dew, from its origin and number to its silence and its use",
-   "Ellicott dates the fulfilment to the scattering of Jewish Christians after a martyrdom, where the others look to the captivity or the Maccabean age"
+   {
+    "voice": "Scofield",
+    "note": "Reads the remnant as the Jewish remnant proclaiming the gospel of the kingdom in the great tribulation."
+   }
   ],
   "themes": [
-   "Gold still in the ore, wheat still in the heap",
-   "Dew that falls without anyone sowing",
-   "Drops too small to be counted and too many to number",
-   "A blessing to neighbours who never asked for it"
+   "the remnant of Jacob",
+   "dew from the LORD",
+   "showers that tarry not for man",
+   "a blessing among many people"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -402,70 +532,91 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. One or more proper names the source supplies had been replaced by an epithet; the names are restored, which is both more precise and shorter. Ellicott dates the dispersion of Jewish Christians to the death of St. Stephen; the prose had “a martyrdom.”",
-    "expansion": 0.21
+    "expansion": 0.12
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "John Gill",
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "Keil and Delitzsch"
   ],
   "range": "8-9",
   "pericope_label": "And the remnant of Jacob shall be among the Gentiles in the midst of many people as a lion among the beasts of the forest, as a young lion among the flocks of sheep: who, if he go through, both treadeth down, and teareth in pieces, and none can deliver. Thine hand shall be lifted up upon thine adversaries, and all thine enemies shall be cut off",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Charles Ellicott sets the lion of Judah beside the lamb and reads righteous wrath with mercy; Jamieson, Fausset and Brown distinguishes Israels influence as dew from her vengeance as the lion and the hand as Jehovahs; Keil and Delitzsch says the Messiah endows the rescued people with power over enemies"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill says the remnant is strong as a lion and the hand may be the Messiahs; John Calvin says God arms his people invincibly and the church is victorious, not quiet"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads the lion as strength and courage; Adam Clarke reads the Maccabean victories"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Matthew Poole says the two lion figures are of the same import and the hand is Messiahs or the peoples in his power"
    }
   ],
   "debates": [
-   "How far the figure of the lion may be pressed",
-   "Whose hand is lifted up against the adversaries",
-   "Whether the promise of victory was ever fulfilled"
+   {
+    "question": "What does the lion foretell?",
+    "sides": [
+     {
+      "position": "Strength and courage of the church or remnant over enemies",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Israels vengeance and terror to opponents in contrast to the dew",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "The victories of the Maccabees",
+      "holders": [
+       "Clarke",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin asks openly when this promise was ever kept, and answers that survival itself is the victory promised",
-   "Ellicott sets the lion beside the lamb of the previous figure and makes both belong to the same person"
+   {
+    "voice": "Ellicott",
+    "note": "Sets the lion and the Lamb together as Christ."
+   }
   ],
   "themes": [
-   "Dew in one verse and a lion in the next",
-   "A simile that must not be carried too far",
-   "Meekness that is still a threat to its enemies",
-   "A people never quiet and never destroyed"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a lion among the beasts",
+   "a young lion among the sheep",
+   "thine hand lifted up",
+   "enemies cut off"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -483,67 +634,83 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to the catena, re-read by the writer. This pericope was the chapter's grade B (ttr 0.5773 at 645 words, with five words of headroom); it was lifted to 0.6136 by removing repeated function words only — twelve possessive and pronoun substitutions that cut the definite article from 62 occurrences, plus two synonym swaps for a tenfold ‘enemies’ — so no claim was touched. Keil and Delitzsch were newly carried and declared: their block here is largely verse recitation under the 200-word truncation, but it holds one unused sentence of commentary making this clause the hinge to the destruction of war instruments in the next pericope. Jamieson, Fausset and Brown remain declared in excluded_voices as before.",
-    "expansion": 0.48
+    "expansion": 0.25
    }
   }
  },
  "10": {
   "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "10-11",
   "pericope_label": "And it shall come to pass in that day, saith the Lord, that I will cut off thy horses out of the midst of thee, and I will destroy thy chariots: And I will cut off the cities of thy land, and throw down all thy strong holds",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Charles Ellicott reads the purification of the church from earthly props and says horses were forbidden to the king; Keil and Delitzsch reads the peace completed by destroying instruments of war and idolatry; Jamieson, Fausset and Brown reads horses and chariots as war trust against the command of the law"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley says the cutting off is in mercy, not judgment; Adam Clarke says God will be their defence"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says the cutting off is mercy and the cities need no walls"
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "John Calvin reads an admonition that God preserves even when stripped of helps and hardened in false confidence; John Gill reads the cutting off in the Gospel day with the Lord as their wall"
    }
   ],
   "debates": [
-   "Whether the cutting off is judgment or mercy",
-   "Why lawful things are taken away along with unlawful",
-   "What the list is meant to cover"
+   {
+    "question": "Is the cutting off of horses and cities judgment or mercy?",
+    "sides": [
+     {
+      "position": "Mercy: the people need no such props",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Removal of false confidence in them",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch take the two objects named at the end as standing for the whole of war and the whole of idolatry",
-   "Calvin argues that a Church in flourishing safety would be unbearable, since earth and heaven could not carry the self-confidence it would breed"
+   {
+    "voice": "Gill",
+    "note": "Notes that some take the horses and chariots as an apostrophe to literal Babylon."
+   }
   ],
   "themes": [
-   "Walls pulled down by the defender",
-   "Horses forbidden to a king and filling his land",
-   "Sheep kept deliberately without teeth",
-   "Poverty that still fails to teach dependence"
+   "cut off thy horses and chariots",
+   "cities and strongholds",
+   "that day",
+   "trust only in the LORD"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -562,57 +729,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. One or more proper names the source supplies had been replaced by an epithet; the names are restored, which is both more precise and shorter. Keil and Delitzsch name the ‘ăshērim; the prose had “the sacred posts.” Their “cities with walls, gates, and bolts” and “instar omnium” are carried accurately.",
-    "expansion": 0.28
+    "expansion": 0.14
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke"
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch"
   ],
   "range": "12-13",
   "pericope_label": "And I will cut off witchcrafts out of thine hand; and thou shalt have no more soothsayers: Thy graven images also will I cut off, and thy standing images out of the midst of thee; and thou shalt no more worship the work of thine hands",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley says God in mercy takes away occasions of sin; Adam Clarke reads help to be sought in Jehovah alone"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Calvin says God purges the church of idolatry before keeping her safe and that the kind of sorcery cannot be known; John Gill distinguishes graven images of wood and stone from standing images molten and cast"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says unlawful arts forbidden by the law will go out of use and defines the two kinds of image"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown reads witchcrafts as what Israel now uses and compares Isaiah on idols; Keil and Delitzsch says the verses round off the cutting off of war and idolatry"
    }
   ],
   "debates": [
-   "What the two terms for divination mean",
-   "Whether the promise looks back on a fulfilment or forward to one",
-   "Why the images are abominated"
+   {
+    "question": "What is the difference between graven and standing images?",
+    "sides": [
+     {
+      "position": "Graven: wood or stone; standing: molten statues of metal (Gill)",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Graven: fashioned from wood or stone; standing: statues fixed in chosen places (Poole)",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin declines to identify the two kinds of divination, holding that nothing turns on it",
-   "Gill insists the promise is not about a state the people had already reached, since the idols had gone at the captivity"
+   {
+    "voice": "Calvin",
+    "note": "Says the exact kind of sorcery named cannot be known."
+   }
   ],
   "themes": [
-   "Two names for one dark trade",
-   "A law that forbade what it could not stop",
-   "Obstacles removed before the pardon is asked",
-   "Honour that belongs to one given to another"
+   "no more witchcrafts",
+   "no more soothsayers",
+   "graven and standing images",
+   "worship the work of thine hands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -631,68 +820,82 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. Checked claim by claim against Calvin, Gill, Clarke and Wesley: Calvin's refusal to distinguish the two terms, his “no necessity of much labour”, the Law unable to “restrain the wickedness”, the people's “own fault” and there being “no room” for God's favour; Clarke's “neither soothsayers, images, groves, nor high places, from the captivity to the present day”; Gill's wood-or-stone against molten gold, silver or brass. All hold.",
-    "expansion": 0.46
+    "expansion": 0.23
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Calvin",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "14-15",
   "pericope_label": "And I will pluck up thy groves out of the midst of thee: so will I destroy thy cities. And I will execute vengeance in anger and fury upon the heathen, such as they have not heard",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Charles Ellicott reads groves as Baal and Astarte statues and reads such as they have not heard as not obedient; Jamieson, Fausset and Brown reads groves as Astarte symbols and prefers the nations not hearkening; Keil and Delitzsch says verse 14 sums up the cities and the asherim"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill says all idolatry will be rooted out and the vengeance falls on all enemies of Christ; John Calvin reads groves as idolatrous practices and Gods fury as confidence for the faithful"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley says Christ will give his Son either their hearts or their necks; Adam Clarke says the enemy empires were long since destroyed"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Matthew Poole says God takes the vengeance to himself when his instruments execute it"
    }
   ],
   "debates": [
-   "What the groves stood for",
-   "What the last word of the first verse means",
-   "Whether the unheard-of thing is the nations or the vengeance"
+   {
+    "question": "What does such as they have not heard mean?",
+    "sides": [
+     {
+      "position": "Not obedient, or that have not hearkened",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "In an unprecedented manner",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin attaches the closing relative to the vengeance rather than to the nations, against almost every interpreter",
-   "Calvin turns the verse against reforming kings who removed the idols and left the groves standing, and withholds full praise from them"
+   {
+    "voice": "Wesley",
+    "note": "Adds that Christ will make his enemies either his friends or his footstool."
+   }
   ],
   "themes": [
-   "Divinity imagined under the shade of tall trees",
-   "A reform that stopped short of the hilltops",
-   "Threats of men that look like smoke",
-   "Enemies made friends or made a footstool"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "pluck up thy groves",
+   "Baal and Astarte",
+   "vengeance upon the nations",
+   "nations that have not hearkened"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -711,8 +914,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "A: every claim traces to a block in this pericope's catena, re-read against it by the writer; the chapter carries no direct quotation at all, so fidelity here is a question of paraphrase rather than of quoting, and the paraphrases hold. One or more proper names the source supplies had been replaced by an epithet; the names are restored, which is both more precise and shorter. Ellicott names Baal and Astarte, the statue placed by Manasseh in the house of the Lord, and Josiah who burnt it (2 Kings 23:6); the prose had “two named deities” and “a later king”, and omitted Manasseh entirely. Keil and Delitzsch's block in this range is bare verse text with no comment, so it is correctly left unused and not declared.",
-    "expansion": 0.28
+    "expansion": 0.22
    }
   }
  }
