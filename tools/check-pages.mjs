@@ -1596,6 +1596,12 @@ CHECKS.push({ name: 'Search window: a quoted verse comes first, Enter opens it',
 // (Mockup E): the connections chip says "3 links" and is 28 px tall; adding it moves no line.
 // The reader waits for red letters and the chips' counts before it first draws the chapter: the page starts those
 // files itself (PassagePreload line), and each is fetched once.
+// On a wide screen the side panel opens by default (mockup D): set before the first paint, not by the script once the
+// chapter comes, which moved the whole reading column aside (layout shift 0.35 on a fresh visit).
+CHECKS.push({ name: 'Reader, wide screen: the column does not jump when the chapter comes', url: '/read/?ref=John+3', wide: true, fresh: true,
+  ready: `!!document.querySelector('.reader-verse') && document.readyState === 'complete' && performance.now() > 3000`,
+  test: `new Promise((ok) => { let cls = 0; new PerformanceObserver((l) => l.getEntries().forEach((e) => { if (!e.hadRecentInput) cls += e.value; })).observe({ type: 'layout-shift', buffered: true });
+    setTimeout(() => ok([...(cls > 0.05 ? ['layout shift ' + cls.toFixed(3)] : []), ...(document.querySelector('.reader-layout--notes-open') ? [] : ['the side panel is not open on a wide screen'])]), 300); })` });
 CHECKS.push({ name: 'Reader: the page starts the red-letter and chip-count files', url: '/read/?ref=John+3', fresh: true,
   ready: `!!document.querySelector('.reader-verse') && document.readyState === 'complete'`,
   test: `['/data/red-letter.json', '/data/red-letter/BSB.json', '/assets/echo-counts.json'].flatMap((u) => { const e = performance.getEntriesByName(location.origin + u);

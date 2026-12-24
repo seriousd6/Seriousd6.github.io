@@ -26,7 +26,9 @@ interface Props {
                      //   pages with a feature module name theirs (e.g. "reader", "maps")
   footer?: boolean;  // standard site footer line
   fonts?: 'both' | 'ui' | 'none'; // which faces to preload: 'ui' = Archivo only (a page with no
-                     //   Literata text, e.g. /start/); 'none' = a page that mostly redirects (/)
+                     //   Literata text, e.g. /start/); 'none' = a page that mostly redirects (/), or one whose text is
+                     //   fetched by script, where the faces only compete with it (reader, search: LCP about
+                     //   0.2 s sooner on slow 4G; the size-matched Literata Fallback keeps layout shift at 0.002)
 }
 const {
   title,
