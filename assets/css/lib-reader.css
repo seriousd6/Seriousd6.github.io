@@ -145,6 +145,7 @@
 .lr-pager-select {
   flex: 1;
   min-width: 0;
+  width: 0;          /* grows by flex; its longest section title must not widen the page */
   padding: .3em .5em;
   font-size: .8rem;
   border-radius: 5px;
@@ -187,6 +188,7 @@
     position: static;
     max-height: none;
   }
+  .lr-main { width: 100%; }   /* a column flex item sizes to its content; keep it to the screen */
 }
 
 @media (max-width: 640px) {

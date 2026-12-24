@@ -616,6 +616,8 @@ export function initReaderLookup() {
       var url = new URL(window.location.href);
       url.searchParams.set('ref', q);
       history.replaceState(null, '', url.toString());
+      // The tab, bookmark and history name the passage, not only "The Holy Bible" (WCAG 2.4.2).
+      document.title = localizeRef(q) + ' — The Holy Bible — Kingdom Bible Study';
       // Desk panel linking: tell the surface where this reader landed, so
       // link-toggled sibling readers can follow. Suppressed while THIS
       // lookup is itself following a goto (loop guard).
@@ -766,7 +768,12 @@ export function initReaderLookup() {
         if (!plain) {
         if (isCompareEnabled()) injectComparePanel(window._readerGroups, getCompareVersion(), resultsEl);
         if (isParallelsEnabled()) injectParallelPanels(window._readerGroups, resultsEl);
-        if (getInterlinearEnabled()) injectAllInterlinearRows(resultsEl);
+        if (getInterlinearEnabled()) {
+          resultsEl.classList.add('reader-il-wait');
+          var _ilShow = function () { resultsEl.classList.remove('reader-il-wait'); };
+          injectAllInterlinearRows(resultsEl).then(_ilShow, _ilShow);
+          setTimeout(_ilShow, 2500);
+        }
 
         // P11: crossref + echo markers pull ~700 KB of apparatus data per book;
         // neither blocks reading, so fetch them after first paint settles.

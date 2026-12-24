@@ -78,17 +78,20 @@ function _buildIndex(places) {
 /* ── Text-node walker ────────────────────────────────────────────────────── */
 var _SKIP_TAGS = { SCRIPT:1, STYLE:1, CODE:1, PRE:1, TEXTAREA:1, SVG:1 };
 
+/* Inside these nothing is tagged. .term-link is listed so a place tag never NESTS inside a term tag (two
+   stacked hover tooltips); the upgrade pass in autoTagPlaces converts those term-links instead. Interlinear
+   rows are word tiles, already tappable. */
+var _SKIP_SEL = 'a, [data-ref], .map-place, .term-link, .bsw-term, .bsw-modal-backdrop, .maps-page, .reader-interlinear-row';
+
 function _walkText(root, cb) {
-  var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+  if (root.closest && root.closest(_SKIP_SEL)) return;
+  // Elements are tested once each and a skipped one takes its whole subtree with it (FILTER_REJECT),
+  // in place of a closest() for every text node.
+  var tw = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
     acceptNode: function (node) {
-      var p = node.parentElement;
-      if (!p) return NodeFilter.FILTER_SKIP;
-      if (_SKIP_TAGS[p.tagName]) return NodeFilter.FILTER_SKIP;
-      /* Skip inside existing interactive elements. .term-link is excluded so a
-         place tag never NESTS inside a term tag (two stacked hover tooltips);
-         the upgrade pass in autoTagPlaces converts those term-links instead. */
-      if (p.closest('a, [data-ref], .map-place, .term-link, .bsw-term, .bsw-modal-backdrop, .maps-page'))
-        return NodeFilter.FILTER_SKIP;
+      if (node.nodeType === 1) {
+        return (_SKIP_TAGS[node.tagName.toUpperCase()] || node.matches(_SKIP_SEL)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP;
+      }
       return node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
     }
   });

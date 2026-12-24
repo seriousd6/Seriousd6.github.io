@@ -108,6 +108,11 @@
     var b = !!busy[id], stored = isStored(id), current = isCurrent(id);
     if (dl) { dl.disabled = b || current; dl.textContent = current ? 'Stored' : stored ? 'Update' : 'Download'; }
     if (rm) { rm.disabled = b || !stored; }
+    // Each button names its category to a screen reader ("Download Biblepedia"), not only "Download" (WCAG 2.4.6).
+    var card = (dl || rm) && (dl || rm).closest('.set-grp'), lab = card && card.querySelector('.set-grp__label');
+    var name = lab ? lab.textContent.trim() : '';
+    if (name && dl) dl.setAttribute('aria-label', dl.textContent + ' ' + name);
+    if (name && rm) rm.setAttribute('aria-label', 'Remove ' + name);
   }
 
   function download(id) {

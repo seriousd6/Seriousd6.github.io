@@ -286,14 +286,14 @@ export function autoTagTerms(root) {
 
   var skipTags = new Set(['script','style','svg','canvas','select','option','textarea','input','button','a']);
 
-  var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+  // Elements are tested once each, and a skipped one takes its whole subtree with it (FILTER_REJECT), in place
+  // of a closest() for every text node (about 100 ms on a chapter with interlinear rows, at 4x slowdown).
+  var skipSel = 'a, .term-link, [data-ref], .bsw-tooltip, .bsw-term-tooltip, .site-sidebar, nav, footer, .bsw-reader-mode #reader-results';   // last one: "Just read"
+  if (root.closest && (root.closest(skipSel) || skipTags.has(root.tagName.toLowerCase()))) return;   // the walker never tests the root itself
+  var walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
     acceptNode: function (node) {
-      var p = node.parentElement;
-      if (!p) return NodeFilter.FILTER_REJECT;
-      var tag = p.tagName.toLowerCase();
-      if (skipTags.has(tag)) return NodeFilter.FILTER_REJECT;
-      if (p.closest('a, .term-link, [data-ref], .bsw-tooltip, .bsw-term-tooltip, .site-sidebar, nav, footer, .bsw-reader-mode #reader-results')) {   // last one: "Just read"
-        return NodeFilter.FILTER_REJECT;
+      if (node.nodeType === 1) {
+        return (skipTags.has(node.tagName.toLowerCase()) || node.matches(skipSel)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_SKIP;
       }
       if (!node.textContent.trim()) return NodeFilter.FILTER_REJECT;
       return NodeFilter.FILTER_ACCEPT;

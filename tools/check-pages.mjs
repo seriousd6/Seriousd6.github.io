@@ -99,7 +99,7 @@ const CHECKS = [
       if (!qs.hidden) bad.push('Esc does not close the window');
       return bad; })()` },
   { name: 'Search window keeps to Biblepedia, then the whole site', url: '/biblepedia/paul/', ready: `!!document.querySelector('.bp-article__title') && !!window.BibleUI`,
-    open: `document.querySelector('.sb-search__input').focus()`,
+    open: `document.querySelector('.sb-search__input').click()`,
     test: `(async () => { const bad = [], kinds = () => [...document.querySelectorAll('.qs__row:not(.qs__row--go) .qs__kind')].map(k => k.textContent);
       const qs = document.querySelector('.qs'); if (!qs || qs.hidden) return ['the sidebar search box does not open the search window'];
       const on = document.querySelector('.qs__chip--on'); if (!on || on.textContent !== 'In Biblepedia') bad.push('the window does not start in Biblepedia: ' + (on && on.textContent));
@@ -113,7 +113,7 @@ const CHECKS = [
       if (kinds().every(bp)) bad.push('"Whole site" still shows Biblepedia only: ' + kinds().join(', '));
       return bad; })()` },
   { name: 'Search window in Biblepedia reads only Biblepedia\'s part of the index', url: '/biblepedia/paul/', ready: `!!document.querySelector('.bp-article__title') && !!window.BibleUI`,
-    open: `performance.clearResourceTimings(); document.querySelector('.sb-search__input').focus()`,
+    open: `performance.clearResourceTimings(); document.querySelector('.sb-search__input').click()`,
     test: `(async () => { const bad = [];
       ${QS_TYPE}
       if (!await type('covenant')) return ['no results for "covenant"'];
@@ -1500,6 +1500,15 @@ CHECKS.push({ name: 'Cross-references: the explorer starts with the clearer link
     if (rows() <= clear) bad.push('every link shows no more than the clearer ones: ' + clear + ' and ' + rows());
     if (!/[?&]links=all/.test(location.search)) bad.push('the choice is not in the address');
     return bad; })()` });
+// UX review 2026-12-23 (F1): Tab onto the sidebar search box must not open the search window, or keyboard users
+// loop back to the page top and never reach the menu. A click or a typed key opens it.
+CHECKS.push({ name: 'Keyboard: focus on the search box does not open the search window', url: '/biblepedia/paul/', ready: `document.readyState === 'complete' && !!window.BibleUI && performance.now() > 1500`,
+  open: `document.querySelector('.sb-search__input').focus()`,
+  test: `(() => { const qs = document.querySelector('.qs'); return qs && !qs.hidden ? ['focus alone opened the search window'] : (document.activeElement && document.activeElement.classList.contains('sb-search__input') ? [] : ['the search box lost focus']); })()` });
+// (F2): a Library work's section menu is as wide as its longest title; it must not widen the page on a phone.
+for (const url of ['/library/read/westminster-confession/', '/library/read/augustine-confessions/'])
+  CHECKS.push({ name: 'Library reader fits a phone: ' + url, url, phone: true, ready: `!!document.querySelector('.lr-pager-select') && performance.now() > 2000`,
+    test: `document.documentElement.scrollWidth > innerWidth + 1 ? ['the page is ' + document.documentElement.scrollWidth + ' px wide on a ' + innerWidth + ' px screen'] : []` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',

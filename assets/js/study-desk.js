@@ -2536,6 +2536,7 @@ export function initStudyPanelPage() {
         ? Object.keys(ch).map(function (v) { return { v: parseInt(v, 10), text: String(ch[v]) }; })
         : [];
       window._readerNavState = { bookId: p.bookId, ch: p.ch, bookName: p.bookName };
+      if (window.top === window) document.title = p.bookName + ' ' + p.ch + ' — Passage Study — Kingdom Bible Study';   // WCAG 2.4.2
       _curKey = null;   // force a fresh render for the new chapter
       _ensureStudyCss().then(function () {
         _open = true;

@@ -117,9 +117,16 @@ function buildSearchNav(framed) {
     var box = document.querySelector('.sb-search__input'), btn = document.querySelector('.mobile-topbar__search');
     if (box) {
       // The window takes over from the box: what was typed there carries over.
-      var openFromBox = function (e) { if (e) e.preventDefault(); var q = box.value; box.value = ''; box.blur(); _quickSearch(q); };
-      box.addEventListener('focus', function () { openFromBox(); });
-      box.addEventListener('click', function () { openFromBox(); });   // focus alone is not always told (a page without the window's focus)
+      // It opens on a click or the first key typed, never on focus alone: opening on focus trapped keyboard
+      // users, since Tab landed on the box, the window opened, and closing it put focus back at the page top.
+      // The window gives focus back to the box when it closes (it remembers the focused element).
+      var openFromBox = function (e, extra) { if (e) e.preventDefault(); var q = box.value + (extra || ''); box.value = ''; _quickSearch(q); };
+      box.addEventListener('click', function () { openFromBox(); });
+      box.addEventListener('keydown', function (e) {
+        if (e.ctrlKey || e.metaKey || e.altKey) return;
+        if (e.key.length === 1) openFromBox(e, e.key);
+        else if (e.key === 'ArrowDown') openFromBox(e);
+      });
       box.form && box.form.addEventListener('submit', openFromBox);
       box.addEventListener('pointerenter', function () { if (!_qs) _qs = import('./quick-search.js'); }, { once: true });
     }

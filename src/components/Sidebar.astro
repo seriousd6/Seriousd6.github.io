@@ -106,12 +106,12 @@ const ICONS = {
     <button class="sb-collapse-btn" aria-label="Collapse sidebar" aria-controls="site-sidebar">&#x2039;</button>
   </div>
   <!-- The search box: a plain form to the Search page; with scripts it opens the search window (core-boot.js). -->
-  <form class="sb-search" role="search" action="/search/" method="get">
+  <form class="sb-search" role="search" aria-label="Search the whole site" action="/search/" method="get">
     <svg class="sb-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><Fragment set:html={ICONS.search} /></svg>
     <input class="sb-search__input" type="search" name="q" placeholder="Search the site" aria-label="Search the site" autocomplete="off">
     <kbd class="sb-search__key" aria-hidden="true">/</kbd>
   </form>
-  <div class="sb-nav" role="navigation">
+  <div class="sb-nav" role="navigation" aria-label="Site menu">
     <!-- No separate "Home" entry: the logo above links home, and Home was a
          third home-shaped label beside The Desk (desktop home) and Today
          (the daily page). Two entries, two destinations. -->

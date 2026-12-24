@@ -410,36 +410,38 @@ export function initSidebarToggle() {
 }
 
 // ── injectAllInterlinearRows ──────────────────────────────────────────────
+// Loads each chapter once, then adds every verse's row in one pass: no "Loading…" line per verse
+// that the tile grid then replaces (that grew the page after it was drawn, CLS 0.13 on John 3).
+// Returns a promise that settles when the rows are in, so the reader can hold the text until then.
 export function injectAllInterlinearRows(resultsEl) {
-  if (!resultsEl) return;
-  resultsEl.querySelectorAll('.reader-verse[data-book][data-ch][data-v]').forEach(function (verseEl) {
-    _injectInterlinearForVerse(verseEl);
+  if (!resultsEl) return Promise.resolve();
+  var verses = Array.prototype.slice.call(resultsEl.querySelectorAll('.reader-verse[data-book][data-ch][data-v]'))
+    .filter(function (el) { return !(el.nextElementSibling && el.nextElementSibling.classList.contains('reader-interlinear-row')); });
+  var byChapter = {};
+  verses.forEach(function (el) {
+    var bookName = el.getAttribute('data-book');
+    var bk = metaBooks && metaBooks.find(function (b) { return b.name === bookName || b.id === bookName; });
+    if (!bk) return;
+    var key = bk.id + ' ' + el.getAttribute('data-ch');
+    (byChapter[key] = byChapter[key] || { bk: bk, ch: parseInt(el.getAttribute('data-ch'), 10), els: [] }).els.push(el);
   });
-}
-
-function _injectInterlinearForVerse(verseEl) {
-  if (verseEl.nextElementSibling && verseEl.nextElementSibling.classList.contains('reader-interlinear-row')) return;
-  var bookName = verseEl.getAttribute('data-book');
-  var ch       = parseInt(verseEl.getAttribute('data-ch'), 10);
-  var v        = parseInt(verseEl.getAttribute('data-v'), 10);
-  var bk = metaBooks && metaBooks.find(function (b) { return b.name === bookName || b.id === bookName; });
-  if (!bk) return;
-
-  var row = document.createElement('div');
-  row.className = 'reader-interlinear-row';
-  row.innerHTML = '<p class="reader-hint">Loading interlinear…</p>';
-  verseEl.parentNode.insertBefore(row, verseEl.nextSibling);
-
-  loadChapters('interlinear', bk.id, [ch]).then(function (data) {
-    if (!data) { row.innerHTML = '<p class="reader-hint">No interlinear data for this book.</p>'; return; }
-    var chData = data[String(ch)];
-    // UX-15: remove (not blank) the injected row when a verse has no interlinear data, so
-    // no empty element is left behind and the guard in this fn allows a later re-injection.
-    if (!chData) { row.remove(); return; }
-    var vData  = chData[String(v)];
-    if (!vData || !vData.length) { row.remove(); return; }
-    renderReaderInterlinearRow(row, vData, bk.id);
-  }).catch(function () { row.remove(); });
+  return Promise.all(Object.keys(byChapter).map(function (key) {
+    var g = byChapter[key], rows = [];
+    return loadChapters('interlinear', g.bk.id, [g.ch]).then(function (data) {
+      var chData = data && data[String(g.ch)];
+      if (!chData) return;
+      g.els.forEach(function (verseEl) {
+        if (verseEl.nextElementSibling && verseEl.nextElementSibling.classList.contains('reader-interlinear-row')) return;
+        var vData = chData[verseEl.getAttribute('data-v')];
+        if (!vData || !vData.length) return;
+        var row = document.createElement('div');
+        row.className = 'reader-interlinear-row';
+        verseEl.parentNode.insertBefore(row, verseEl.nextSibling);
+        rows.push(renderReaderInterlinearRow(row, vData, g.bk.id));
+      });
+      return Promise.all(rows);
+    }).catch(function () {});
+  }));
 }
 
 // Code to highlight in strongs-search mode — set by reader.js via setRiHighlightCode()
@@ -574,7 +576,7 @@ function _riApplyWordHl(verseEl, engText) {
 export function renderReaderInterlinearRow(container, tokens, bookId) {
   var isNT = _isNTBook(bookId);
   var lang = isNT ? 'greek' : 'hebrew';
-  Promise.all([loadStrongsBook(lang, bookId), loadAlign(bookId), loadParsing()]).then(function (results) {
+  return Promise.all([loadStrongsBook(lang, bookId), loadAlign(bookId), loadParsing()]).then(function (results) {
     var strongsDict = results[0];
     var alignData   = results[1];   // {ch: {v: {trans: [[start,len]|null, ...]}}}
     var parsing     = results[2];
