@@ -71,7 +71,10 @@ every source is a signal to be weighed, not a verdict.
   a cell, so they join the fit but never the reported shares (the first run said 46% Strong + Good at 82% because of
   them).
 - [ ] Next signal: parallel accounts. Most misses are Samuel-Kings / Chronicles parallels and short quoted commands
-  with few votes (2 Samuel 6:1 / 1 Chronicles 15:25, Deuteronomy 5:19 / Matthew 19:18). Shared proper names, and the
-  parallels file matched by range, should catch them.
+  with few votes (2 Samuel 6:1 / 1 Chronicles 15:25, Deuteronomy 5:19 / Matthew 19:18). Tried 2026-12-23: shared
+  names (the BSB's capitalised words, rarity-weighted) and parallel ranges from data/parallels. Held out, the
+  numbers were unchanged (49% of links at 67%, keeping 80%, against 48% / 67% / 80%), because the random sample holds
+  too few parallel accounts to show a gain. Not shipped. To measure it, judge a second sample drawn from the
+  Samuel-Kings / Chronicles and Gospel book pairs, then compare the two models on that sample.
 - [x] Explorer: the clearer links (Strong + Good) by default, Show menu (?links=strong|all), tier chip + AI badge in the card; method and numbers at /biblepedia/crossrefs/#strength
 - [ ] Offer the tiers to B - Reader and B - Mgr
