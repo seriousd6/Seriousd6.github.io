@@ -1,63 +1,81 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
+   "C.I. Scofield",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Dionysius of Alexandria"
   ],
   "range": "1",
   "pericope_label": "The words of the Preacher",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill receives it as canonical and Solomon's, written after his recovery."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole holds Solomon wrote it in old age, partly dramatically. Henry reads Koheleth as a penitent and preaching soul. Scofield calls it the book of man under the sun."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says Solomon published his repentance. Clarke reports the debate on author and date."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott renders Koheleth as convener. Keil and Delitzsch hold it post-exilian and report the canon debate. Jamieson, Fausset and Brown read Koheleth as Solomon and Wisdom speaking."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Dionysius ties the son of David to Matthew's title for the Lord."
    }
   ],
   "debates": [
-   "Whether Solomon wrote the book, and if so before or after his fall",
-   "Whether the book is a dialogue between believer and unbeliever",
-   "How the title should be rendered"
+   {
+    "question": "Who wrote Ecclesiastes?",
+    "sides": [
+     {
+      "position": "Solomon, in his old age",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "a later writer after the exile, speaking in Solomon's person",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "Repentance published",
-   "Gathering and being gathered",
-   "Canonical worth apart from authorship",
-   "The world without God"
+   "the Preacher",
+   "Koheleth",
+   "authorship",
+   "canon",
+   "son of David"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -76,17 +94,21 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "expansion": 0.02
    }
   }
  },
  "2": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
+   "C.I. Scofield",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Dionysius of Alexandria"
   ],
   "range": "2-3",
   "pericope_label": "Vanity of vanities, and what profit",
@@ -94,48 +116,61 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill calls it the text of the book and everything under sun vain through sin."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads it as the general proposition, vain in relation to happiness. Scofield defines vanity as emptiness apart from God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads it as the general proposition, vain in relation to happiness. Clarke renders it as an exclamation and asks what a man gains."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott hears the key-note of the whole work. Keil and Delitzsch read it as an exclamation from experience. Jamieson, Fausset and Brown say things are vain when made the end, not in themselves."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Dionysius directs toil to a goal beyond the sun."
    }
   ],
   "debates": [
-   "Whether the verb of speaking is present utterance or a recorded saying",
-   "Whether the formula implies a second hand wrote the words down",
-   "Whether worldly things are vain in themselves"
+   {
+    "question": "In what sense is all vanity?",
+    "sides": [
+     {
+      "position": "not in themselves but as sought for happiness",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "vain through sin and compared with God",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley alone insists the creatures are good in their kinds and vain only as objects of happiness"
-  ],
+  "outliers": [],
   "themes": [
-   "A theme stated and returned to",
-   "Breath and vapour",
-   "Labour under the sun",
-   "Gain that does not remain"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "vanity of vanities",
+   "breath and vapour",
+   "profit",
+   "under the sun"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -154,68 +189,85 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "expansion": 0.18
    }
   }
  },
  "4": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Dionysius of Alexandria"
   ],
   "range": "4-6",
   "pericope_label": "Generations, sun and wind on their rounds",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the passing generation as death and the sun as man's changing state."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says man mortal is worse off than earth, sun and wind. Henry draws out lessons on man's brevity and restlessness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says man cannot be happy where all is lost in one age. Clarke reads the sun going to the tropics and the earth unchanged."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott renders hasteth as panteth. Keil and Delitzsch read the earth as a scene of ceaseless change and the wind circling. Jamieson, Fausset and Brown apply the sun's panting to its rising."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Dionysius distinguishes unto the age from unto the ages."
    }
   ],
   "debates": [
-   "Whether the going south and circling north describes the sun or the wind",
-   "What the permanence of the earth is meant to prove"
+   {
+    "question": "Does the first clause of verse 6 speak of the sun or of the wind?",
+    "sides": [
+     {
+      "position": "of the sun",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole (allowed)"
+      ]
+     },
+     {
+      "position": "of the wind",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "Succession as proof of vanity",
-   "Motion without progress",
-   "Weariness of repetition",
-   "A mind too large for the world"
+   "generations",
+   "the earth abides",
+   "the sun hasteth",
+   "the wind circles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -234,72 +286,77 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "expansion": 0.11
    }
   }
  },
  "7": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "7-9",
   "pericope_label": "The sea unfilled and nothing new",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the rivers and sea as the unsatisfied mind of man and excepts miracles from nothing new."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the sea never full as men's dissatisfaction. Henry says eye and ear are never satisfied and modern learning is no new thing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the waters as a perpetual reciprocation. Clarke explains the cycle of rain and rivers."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott offers other renderings and sets Isaiah against nothing new. Keil and Delitzsch read the rivers as the eternal sameness of change. Jamieson, Fausset and Brown draw the analogy of changing men and fixed cycles."
    }
   ],
   "debates": [
-   "Whether the eighth verse speaks of things wearied or of words that would weary",
-   "Whether the rivers return whence they came or go whither they go",
-   "How the denial of novelty stands with the promise of a new thing"
+   {
+    "question": "Is \"no new thing\" meant without exception?",
+    "sides": [
+     {
+      "position": "not meant generally; miracles and grace excepted",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "true of the course of sublunary things",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "The circuit of waters",
-   "Senses never satisfied",
-   "Novelty as illusion",
-   "Newness only by a new nature"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "rivers and the sea",
+   "weariness of eye and ear",
+   "no new thing under the sun"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -318,70 +375,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "expansion": 0.11
    }
   }
  },
  "10": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "10-12",
   "pericope_label": "Nothing new, and the king who tested it",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill says new things are old things forgotten and Solomon is a fit judge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says ignorance of ancient times makes things seem new. Henry says Solomon proves it by experience, beginning with learning."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says the objection of new inventions rests on ignorance of ancient times. Clarke says lost records make old things look new."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott says forgotten things look new. Keil and Delitzsch read I have been king as a historical statement. Jamieson, Fausset and Brown read the Hebrew as ages and was king as past experience."
    }
   ],
-  "debates": [
-   "Whether was king signals humility, a posthumous publication, or a later author speaking in the kings person",
-   "Whether the tenth verse denies novelty or concedes an objection"
-  ],
-  "outliers": [
-   "Keil and Delitzsch hold the speaker to be Solomon revived by a later author, against the others who take the first person at face value"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Novelty tested by observation",
-   "Memory and the loss of records",
-   "Credentials of the witness",
-   "Learning pursued to its depths"
+   "nothing new",
+   "no remembrance",
+   "I was king in Jerusalem",
+   "the search begins"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -400,17 +444,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "expansion": 0.11
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "13-15",
   "pericope_label": "The search, its verdict, and what cannot be mended",
@@ -418,49 +464,58 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the travail as a task and as a punishment for the tree of knowledge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says all knowledge only discovers our diseases."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says all knowledge only discovers our miseries. Clarke says learning is toilsome and nature well ordered."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott reads gave my heart as applied my mind. Keil and Delitzsch read the search as of the world of men and the result unsatisfying. Jamieson, Fausset and Brown read the travail as disciplined inquiry and only God as able to make straight."
    }
   ],
   "debates": [
-   "Whether the phrase means vexation of spirit, feeding on wind, or striving after wind",
-   "Whether the crooked and the wanting describe the divine ordering or only human labour",
-   "Whether nature is in fact defective or a well-ordered whole"
+   {
+    "question": "What is the \"vexation of spirit\"?",
+    "sides": [
+     {
+      "position": "breaking or affliction of the spirit",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "a feeding on wind or pursuit of wind",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Jamieson, Fausset and Brown (Maurer)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke denies the deficiency, holding that closer study shows no link in the chain of nature broken or lost",
-   "Wesley alone traces the sore travail to the eating of the tree of knowledge"
-  ],
+  "outliers": [],
   "themes": [
-   "Two kinds of searching",
-   "Knowledge got only by labour",
-   "Crookedness beyond human remedy",
-   "Ignorance measured by knowledge"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "gave my heart",
+   "sore travail",
+   "vexation of spirit",
+   "the crooked made straight"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -479,17 +534,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "expansion": 0.17
    }
   }
  },
  "16": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Dionysius of Alexandria"
   ],
   "range": "16-18",
   "pericope_label": "Wisdom weighed, and the sorrow it brings",
@@ -497,45 +555,65 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill says Solomon's wisdom was real and showed human wisdom vain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says knowledge increases sorrow in many ways."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says knowledge increases sorrow in many ways. Clarke says the soul was made for God."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott says contraries are studied to know wisdom. Keil and Delitzsch read the verse as a dialogue with his heart. Jamieson, Fausset and Brown say speculative knowledge gives pain."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Dionysius reads the wisdom as that of this world that puffs up."
    }
   ],
   "debates": [
-   "Whether madness and folly should be emended away",
-   "Whether those words carry a bad sense at all",
-   "Whether the grief is indignation, irritation, or sorrow of heart"
+   {
+    "question": "What wisdom is meant by Solomon's great wisdom here?",
+    "sides": [
+     {
+      "position": "real wisdom God gave, vain as a source of happiness",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "the wisdom of this world, not the wisdom God has given",
+      "holders": [
+       "Dionysius"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke proposes gaiety and sobriety for madness and folly, denying the pejorative sense the others assume"
+   {
+    "voice": "Dionysius of Alexandria",
+    "note": "Reads Solomon's great wisdom as worldly wisdom that puffs up, not the wisdom God has given."
+   }
   ],
   "themes": [
-   "Taking stock of the search",
-   "Knowing a thing by its contraries",
-   "Knowledge as sorrowful consciousness",
-   "A soul made for God"
+   "communed with mine own heart",
+   "wisdom and folly",
+   "much wisdom, much grief"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-30",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -554,7 +632,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "expansion": 0.12
    }
   }
  }
