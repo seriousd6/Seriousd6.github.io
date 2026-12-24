@@ -19,9 +19,13 @@ Some guidance:
 
 - **Same topic versus a general theme.** Both passages being about prayer is a 1. Both being about praying for
   enemies is a 2.
-- **Doctrine.** Judge whether the two speak of the same specific thing, not whether a doctrine joins them. If the link
-  needs a reading that neither text states (one as a picture or type of the other) and the wording does not tie them,
-  score it 1. If the later text names the earlier, or the wording ties them, score it by the table.
+- **Doctrine.** Judge whether the two speak of the same specific thing, not whether a doctrine joins them. Where the
+  churches read a link differently, score only what the texts share; the score says nothing about which reading is
+  right. If the link needs a reading that neither text states (one as a picture or type of the other) and they share
+  no distinctive word or phrase, score it 1. If the later text names the earlier, or a distinctive word or phrase ties
+  them, score it by the table. (Wording from N - theology, 2026-12-23. The first sample was judged under an earlier
+  form of this line that read "the wording does not tie them". A type that Scripture states in a third passage is
+  raised when the tiers are fitted, not by the judges.)
 - **A long passage.** Score the link by its best match with the verses shown. Do not mark it down for the parts that
   do not match.
 - **A shared original word in an unrelated sense,** such as "spirit" meaning wind on one side and the Holy Spirit on

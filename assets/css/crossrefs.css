@@ -14,7 +14,8 @@
 
 .xr { font-family: var(--font-ui); }
 .xr-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; margin: 0 0 .5rem; font-size: .92rem; }
-.xr-controls label { display: inline-flex; align-items: center; gap: .35rem; }
+.xr-controls label { display: inline-flex; align-items: center; gap: .35rem; max-width: 100%; min-width: 0; }
+.xr-controls select { max-width: 100%; min-width: 0; }
 .xr-controls label[hidden], .xr-controls button[hidden] { display: none; }
 .xr-controls select, .xr-controls button, .xr-pair-pick select, .xr-pair-pick button { font: inherit; min-height: 32px; padding: .15rem .4rem; }
 .xr-controls input[type="range"] { width: 9rem; }
@@ -40,6 +41,9 @@
 .xr-card-note { margin: 0 0 .5rem; font-size: .88rem; line-height: 1.45; color: var(--color-text); }
 .xr-kind { display: inline-block; padding: .05rem .45rem; border-radius: 999px; border: 1px solid var(--xr-band2);
   background: var(--xr-band); color: var(--color-text); font-family: var(--font-ui); font-size: .74rem; white-space: nowrap; }
+.xr-tier { display: inline-block; padding: .05rem .45rem; border-radius: 999px; border: 1px solid var(--xr-hi); color: var(--color-text);
+  font-family: var(--font-ui); font-size: .74rem; white-space: nowrap; }
+.xr-tier.is-2 { background: var(--xr-hi); color: #1d1a14; font-weight: 650; }
 .xr-card-x { position: absolute; top: .3rem; right: .4rem; font-size: 1.3rem; line-height: 1; background: none; border: 0; cursor: pointer; color: var(--color-muted); min-width: 28px; min-height: 28px; }
 .xr-wait { color: var(--color-muted); }
 .xr-help { font-size: .84rem; color: var(--color-muted); margin: .45rem 0 1rem; }

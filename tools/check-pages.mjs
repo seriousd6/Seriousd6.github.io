@@ -1489,6 +1489,17 @@ CHECKS.push({ name: 'Cross-references verse to verse: a verse of the second book
     if (!refs.includes('Isaiah 53:5')) bad.push('Isaiah 53:5 is not among its links: ' + refs.join(', '));
     if (!/[?&]bv=24/.test(location.search)) bad.push('the verse is not in the address');
     return bad; })()` });
+CHECKS.push({ name: 'Cross-references: the explorer starts with the clearer links, and every link is one choice away', url: '/biblepedia/crossrefs/isaiah/?ch=53&v=5',
+  ready: `document.querySelectorAll('.xr-rows li').length > 0`,
+  test: `(async () => { const bad = [], rows = () => document.querySelectorAll('.xr-rows li').length;
+    const clear = rows(), st = document.querySelector('.xr-status').textContent;
+    if (!st.includes('clearer')) bad.push('the status does not say it shows the clearer links: ' + st);
+    if (!document.querySelector('.xr-rows .xr-tier.is-2')) bad.push('no link is named Strong (1 Peter 2:24 should be)');
+    const sel = document.querySelector('.xr-links-sel'); sel.value = 'all'; sel.dispatchEvent(new Event('change'));
+    for (let n = 0; n < 50 && rows() <= clear; n++) await new Promise(r => setTimeout(r, 100));
+    if (rows() <= clear) bad.push('every link shows no more than the clearer ones: ' + clear + ' and ' + rows());
+    if (!/[?&]links=all/.test(location.search)) bad.push('the choice is not in the address');
+    return bad; })()` });
 // Opened only for the standard, in dark and at phone size; every page above is held to it as well, in light.
 // Step 12 added one page of each kind the survey of 2026-12-20 found failing (compare to the light ones just below).
 for (const url of ['/compare/?ref=John+3:16', '/history/', '/biblepedia/', '/biblepedia/trinity/', '/library/athanasius/', '/library/read/anna-comnena-alexiad/', '/topics/korahs-rebellion/', '/topics/prayer/', '/ol/word/?s=H430', '/read/?ref=John+3', '/library/', '/library/subjects/prayer/', '/library/subjects/sacraments/', '/library/read/?doc=augustine-confessions', '/study/passage/?ref=John+3', '/ol/verse/?ref=John+3:16', '/desk/', '/today/', '/discipline/', '/notes/', '/progress/', '/settings/',

@@ -63,6 +63,22 @@ const opts = all.map((p) => ({ id: p.book.id, name: p.book.name }));
       <p class="bk-ig-lead">The strongest links between chapters, as arcs over the books laid end to end. Pick a book to see where its links run, and tap an arc to read its verse.</p>
       <div class="bp-diagrams" data-diagram="cross-reference-arcs"></div>
     </section>
+
+    {/* David 2026-12-23: "we will build our own curated strong set from open source, and our own evaluation".
+        Numbers from scripts/crossrefs/build-strength.py evaluate (plan docs/plans/crossref-strength.md): rerun and
+        update them here when the sample, the judges or the signals change. */}
+    <section class="bk-ig-part" id="strength">
+      <h2>How strong is each link? <span class="src-badge src-badge--ai">AI-assisted</span></h2>
+      <p class="bk-ig-lead">Not every cross-reference is equally plain. The explorer starts with the clearer links and leaves the rest one choice away.</p>
+      <p><b>Where the links come from.</b> Most come from OpenBible.info (CC BY 4.0). That list starts from the Treasury of Scripture Knowledge, an index of the 1830s, and lets readers vote on each link. The Treasury lists every link a reader might want, so many rest on one shared word or a broad theme. To that we add the Berean Standard Bible's own references (public domain): 3,580 links chosen by its translators, covering quotations, explanatory notes and the passages its section headings set side by side. We also add the kinds of link the site's study notes mark.</p>
+      <p><b>How each link is judged.</b> We drew 475 links at random from every level of votes and both Testaments. Two AI readers (Claude Sonnet) read each one blind, without its votes or its source, and scored it from 0 to 3 against one written rubric. The rubric asks whether one text quotes the other, tells the same event, names the same person or rite, or only shares a common word or theme. The two readers gave the same score 81% of the time and were never more than one step apart. We then fitted a score to their verdicts from what each pair of texts shares: quotations, runs of the same words, rare words in common (in Hebrew or Greek where both texts are in the same Testament), the BSB's references, the study notes' kinds and readers' votes. Each figure below was measured on links the score was not fitted on.</p>
+      <ul>
+        <li><b>Strong links</b> are 7% of all links, and the readers judged 98% of them a real or strong link.</li>
+        <li><b>Strong and clear links together</b> are 46% of all links, and 67% of them were judged real or strong, against 41% of all links. They keep 80% of the links the readers judged real or strong. Hiding links with fewer than three votes would show more (61%) and fewer of them would be real (53%).</li>
+        <li>A link the study notes mark as a quotation, a prophecy and its fulfilment, or a type is always counted at least clear. Many types are stated by Scripture in a third passage, such as Romans 5:14 on Adam.</li>
+      </ul>
+      <p><b>What a score does not say.</b> It measures how plainly the two texts show their link. It says nothing about which church's reading of a passage is right. The readers are AI, not people, and some real links still fall outside the clearer set. Most are short verses or parallel accounts with few votes, such as the same commandment in Deuteronomy 5:19 and Matthew 19:18, or the ark brought up in 2 Samuel 6 and 1 Chronicles 15. In the explorer, Show every link brings back all of them.</p>
+    </section>
   </div>
 </main>
 </Base>

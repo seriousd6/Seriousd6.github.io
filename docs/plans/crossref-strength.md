@@ -62,7 +62,16 @@ every source is a signal to be weighed, not a verdict.
 
 - [x] BSB cross-references extracted (`scripts/crossrefs/build-bsb-refs.py`)
 - [x] Signals for every link (`build-strength.py signals`: 303,368 links once each, 35 s)
-- [ ] Judged sample, two readers, agreement (`build-strength.py sample`: 475 links in `data/crossrefs-curated/eval/`, rubric there; two Sonnet judges started 2026-12-23)
-- [ ] Fitted score, tiers, measured precision
-- [ ] Explorer: tiers by default; About page: the method and its numbers
+- [x] Judged sample, two readers, agreement: 475 judged by two Sonnet readers, 81% exact, weighted kappa 0.81, none 2+
+  apart (so no third read). Caveat: two readers of one model agree more than two people would.
+- [x] Fitted score and tiers (`build-strength.py evaluate`, `tiers`; `data/crossrefs-strength/<book>.json`, 5.5 MB).
+  Held out, random draws only: all links 41% Real or Strong; Strong 7% of links at 98%; Strong + Good 46-48% at
+  67%, keeping 80% of the Real-or-Strong (votes 3+ alone: 61% at 53%, keeping 78%). Thresholds Good 0.4, Strong
+  0.5. N - theology's floor: a q/f/t kind is never below Good. Lesson: the BSB and noted extras are not random within
+  a cell, so they join the fit but never the reported shares (the first run said 46% Strong + Good at 82% because of
+  them).
+- [ ] Next signal: parallel accounts. Most misses are Samuel-Kings / Chronicles parallels and short quoted commands
+  with few votes (2 Samuel 6:1 / 1 Chronicles 15:25, Deuteronomy 5:19 / Matthew 19:18). Shared proper names, and the
+  parallels file matched by range, should catch them.
+- [x] Explorer: the clearer links (Strong + Good) by default, Show menu (?links=strong|all), tier chip + AI badge in the card; method and numbers at /biblepedia/crossrefs/#strength
 - [ ] Offer the tiers to B - Reader and B - Mgr

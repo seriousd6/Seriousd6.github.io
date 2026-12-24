@@ -250,10 +250,155 @@ def sample(work, seed=20261223, per=25, extra=50):
     print(f"sample: {len(items)} links -> {os.path.relpath(os.path.join(EVAL, 'sample.json'), ROOT)}; "
           + ", ".join(f"{k}: {v}" for k, v in sorted(collections.Counter(w.split(' ')[0] for w, _ in picked).items())))
 
+# ── The evaluation: the judges' agreement, a score fitted to their verdicts, tiers measured on links held out ──
+def features(r):
+    k = r["kinds"]
+    return [1.0, math.log1p(int(r["votes"])), float(r["mutual"]),
+            float(r["bsb"] == "q"), float(r["bsb"] == "n"), float(r["bsb"] == "h"),
+            float("q" in k or "w" in k), float("f" in k), float("t" in k), float("a" in k), float("h" in k), float("p" in k),
+            float(r["tp"] == "ON"), float(r["tp"] == "NN"), math.log(int(r["blen"])),
+            min(int(r["run"]), 8) / 8, float(int(r["run"]) >= 4),
+            float(r["en"]), float(r["enmax"]) / 10, float(r["st"]), float(r["stmax"]) / 10]
+FEATURES = ["bias", "log votes", "both sides", "BSB quotation", "BSB note", "BSB heading", "kind quotation/same words",
+            "kind prophecy", "kind type", "kind allusion", "kind theme", "kind parallel", "OT-NT", "NT-NT", "log length",
+            "word run", "run 4+", "English overlap", "rarest English", "original overlap", "rarest original"]
+
+def fit(X, y, w, l2=1.0, steps=60):
+    """Weighted logistic regression by Newton's method, with an L2 penalty (not on the bias)."""
+    import numpy as np
+    b = np.zeros(X.shape[1]); P = np.eye(X.shape[1]) * l2; P[0, 0] = 0
+    for _ in range(steps):
+        p = 1 / (1 + np.exp(-X @ b))
+        g = X.T @ (w * (p - y)) + P @ b
+        Hs = (X * (w * p * (1 - p))[:, None]).T @ X + P
+        b -= np.linalg.solve(Hs, g)
+    return b
+
+def kappa(a, b, cats=(0, 1, 2, 3)):
+    """Cohen's kappa, linearly weighted for an ordered scale."""
+    n = len(a); k = len(cats)
+    wgt = lambda i, j: 1 - abs(i - j) / (k - 1)
+    po = sum(wgt(x, y) for x, y in zip(a, b)) / n
+    ca, cb = collections.Counter(a), collections.Counter(b)
+    pe = sum(wgt(i, j) * ca[i] * cb[j] for i in cats for j in cats) / n / n
+    return (po - pe) / (1 - pe)
+
+def evaluate(work, folds=5, seed=7):
+    import numpy as np
+    sample_items = {it["id"]: it for it in json.load(open(os.path.join(EVAL, "sample.json"), encoding="utf8"))["items"]}
+    judges = {}
+    for j in ("a", "b", "c"):
+        p = os.path.join(EVAL, f"judge-{j}.json")
+        if os.path.exists(p): judges[j] = {it["id"]: it["score"] for it in json.load(open(p, encoding="utf8"))["items"]}
+    both = sorted(set(judges["a"]) & set(judges["b"]))
+    A = [judges["a"][i] for i in both]; B = [judges["b"][i] for i in both]
+    exact = sum(x == y for x, y in zip(A, B)) / len(both)
+    wide = [i for i in both if abs(judges["a"][i] - judges["b"][i]) > 1]
+    print(f"judged by both: {len(both)}; exact agreement {exact:.0%}; weighted kappa {kappa(A, B):.2f}; "
+          f"apart by 2 or more: {len(wide)} (third read: {sum(1 for i in wide if i in judges.get('c', {}))})")
+    # The verdict: the two judges' mean; where they are 2+ apart and a third read exists, the median of the three
+    verdict = {}
+    for i in both:
+        s = [judges["a"][i], judges["b"][i]]
+        if i in wide and i in judges.get("c", {}): s = sorted(s + [judges["c"][i]])[1:2]
+        verdict[i] = sum(s) / len(s)
+    # The signals of each judged link, and its weight: links its vote band x Testament cell stands for
+    rows = read_signals(work)
+    by = {(r["a"], r["b"]): r for r in rows}
+    cellsize = collections.Counter((band(r["votes"]), r["tp"]) for r in rows)
+    ids = [i for i in both if (sample_items[i]["a"], sample_items[i]["b"]) in by]
+    R = [by[(sample_items[i]["a"], sample_items[i]["b"])] for i in ids]
+    # Only the random draws of each cell measure the whole (the BSB and noted extras are not random within a cell):
+    # they carry the weights every reported share uses; the extras join the fit at their cell's weight.
+    strata = json.load(open(os.path.join(EVAL, "sample-strata.json"), encoding="utf8"))
+    rnd_draw = np.array([strata[str(i)].startswith("cell") for i in ids])
+    cell = [(band(r["votes"]), r["tp"]) for r in R]
+    drawn = collections.Counter(c for c, d in zip(cell, rnd_draw) if d)
+    wfit = np.array([cellsize[c] / drawn[c] for c in cell]); wfit = wfit / wfit.mean()
+    w = np.where(rnd_draw, wfit, 0.0)
+    X = np.array([features(r) for r in R]); V = np.array([verdict[i] for i in ids])
+    y2, y3 = (V >= 2).astype(float), (V >= 2.5).astype(float)
+    # Held out: each link scored by a model fitted without its fold
+    rnd = np.random.default_rng(seed); fold = rnd.permutation(len(ids)) % folds
+    p2, p3 = np.zeros(len(ids)), np.zeros(len(ids))
+    for f in range(folds):
+        tr, te = fold != f, fold == f
+        p2[te] = 1 / (1 + np.exp(-X[te] @ fit(X[tr], y2[tr], wfit[tr])))
+        p3[te] = 1 / (1 + np.exp(-X[te] @ fit(X[tr], y3[tr], wfit[tr])))
+    floor = np.array([bool(set("qft") & set(r["kinds"])) for r in R])
+    def tier(a2, a3, t2, t3): return np.where(a3 >= t3, 2, np.where((a2 >= t2) | floor, 1, 0))
+    def report(t2, t3, label):
+        T = tier(p2, p3, t2, t3)
+        out = []
+        for t, name in ((2, "Strong"), (1, "Good"), (0, "Loose")):
+            m = T == t
+            if not m.any(): out.append(f"{name}: none"); continue
+            share = w[m].sum() / w.sum()
+            ok2 = (w[m] * y2[m]).sum() / w[m].sum(); ok3 = (w[m] * y3[m]).sum() / w[m].sum()
+            out.append(f"{name}: {share:.0%} of links, {ok2:.0%} judged Real or Strong, {ok3:.0%} Strong")
+        kept = T >= 1
+        rec = (w * y2 * kept).sum() / (w * y2).sum()
+        print(f"  {label}: " + "; ".join(out) + f"; of the Real-or-Strong links, {rec:.0%} are kept (Strong or Good)")
+    base = (w * y2).sum() / w.sum()
+    print(f"all links (weighted): {base:.0%} judged Real or Strong, {(w * y3).sum() / w.sum():.0%} Strong")
+    for t2, t3 in ((0.5, 0.5), (0.4, 0.5), (0.35, 0.45), (0.6, 0.6)):
+        report(t2, t3, f"thresholds Good {t2}, Strong {t3}")
+    # Votes alone, for comparison: what the explorer could do without the score
+    for vmin in (3, 10):
+        m = np.array([int(r["votes"]) >= vmin for r in R])
+        print(f"  votes {vmin}+ alone: {w[m].sum() / w.sum():.0%} of links, {(w[m] * y2[m]).sum() / w[m].sum():.0%} judged Real or Strong; "
+              f"keeps {(w * y2 * m).sum() / (w * y2).sum():.0%} of the Real-or-Strong")
+    b2, b3 = fit(X, y2, wfit), fit(X, y3, wfit)
+    print("weights (Good or better / Strong):")
+    for n, x, z in zip(FEATURES, b2, b3): print(f"  {n:28s} {x:+.2f}  {z:+.2f}")
+    json.dump({"features": FEATURES, "good": list(map(float, b2)), "strong": list(map(float, b3)),
+               "judged": len(ids), "kappa": round(kappa(A, B), 3)},
+              open(os.path.join(EVAL, "model.json"), "w", encoding="utf8"), indent=1)
+
+# ── The tiers, for every link ──
+GOOD_AT, STRONG_AT = 0.4, 0.5                 # held out, random draws only (2026-12-23): Strong + Good = 48% of links, 67%
+                                              # of them judged Real or Strong (all links: 41%), keeping 80% of those; votes
+                                              # 3+ alone shows 61% at 53% and keeps 78%. Strong alone: 6% of links, 98%.
+FLOOR = set("qft")                            # N - theology 2026-12-23: a link the notes mark as a quotation, prophecy or
+                                              # type (stated in Scripture) is never below Good, whatever the blind judges saw
+OUT_TIERS = os.path.join(DATA, "crossrefs-strength")
+
+def tiers(work):
+    import numpy as np
+    m = json.load(open(os.path.join(EVAL, "model.json"), encoding="utf8"))
+    b2, b3 = np.array(m["good"]), np.array(m["strong"])
+    rows = read_signals(work)
+    X = np.array([features(r) for r in rows])
+    p2, p3 = 1 / (1 + np.exp(-X @ b2)), 1 / (1 + np.exp(-X @ b3))
+    per = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
+    count = collections.Counter()
+    for r, x2, x3 in zip(rows, p2, p3):
+        t = 2 if x3 >= STRONG_AT else 1 if x2 >= GOOD_AT else 0
+        if t == 0 and FLOOR & set(r["kinds"]): t = 1
+        count[t] += 1
+        if not t: continue
+        a, b = parse(r["a"]), parse(r["b"])
+        per[a[0]][a[1]][a[2]].append([show(b[:3] + (b[2],)), t])
+        per[b[0]][b[1]][b[2]].append([show(a[:3] + (a[2],)), t])
+    os.makedirs(OUT_TIERS, exist_ok=True)
+    for f in os.listdir(OUT_TIERS):
+        if f.endswith(".json"): os.remove(os.path.join(OUT_TIERS, f))
+    size = 0
+    for bid, chs in per.items():
+        out = {str(c): {str(v): items for v, items in sorted(vs.items())} for c, vs in sorted(chs.items())}
+        p = os.path.join(OUT_TIERS, bid + ".json")
+        json.dump(out, open(p, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+        size += os.path.getsize(p)
+    n = sum(count.values())
+    print(f"tiers: Strong {count[2]} ({count[2] / n:.0%}), Good {count[1]} ({count[1] / n:.0%}), the rest {count[0]}; "
+          f"{len(per)} books, {size / 1e6:.1f} MB -> {os.path.relpath(OUT_TIERS, ROOT)}")
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["signals", "sample"])
+    ap.add_argument("step", choices=["signals", "sample", "evaluate", "tiers"])
     ap.add_argument("--work", default=os.path.join(ROOT, "..", "kbs-xr-work"))
     a = ap.parse_args()
     if a.step == "signals": signals(os.path.abspath(a.work))
     if a.step == "sample": sample(os.path.abspath(a.work))
+    if a.step == "evaluate": evaluate(os.path.abspath(a.work))
+    if a.step == "tiers": tiers(os.path.abspath(a.work))

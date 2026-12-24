@@ -37,6 +37,10 @@ var LK = [['q', 'Quotations', 'Quotation'], ['w', 'Same words (five or more in a
   ['p', 'Parallel accounts', 'Parallel account']];
 var LKN = {}; LK.forEach(function (k) { LKN[k[0]] = k[2]; });
 var WAYS_ROOT = CROSSREFS_ROOT.replace(/crossrefs\/?$/, 'crossrefs-ways');
+// How plainly the two texts show each link (scripts/crossrefs/build-strength.py, plan docs/plans/crossref-strength.md):
+// 2 strong, 1 clear, absent the rest. A link the BSB holds and OpenBible lacks comes in here as a link of its own.
+var STRENGTH_ROOT = CROSSREFS_ROOT.replace(/crossrefs\/?$/, 'crossrefs-strength');
+var SHOW = [['', 'the clearer links'], ['strong', 'the strongest only'], ['all', 'every link']];
 var START = /^(.+?) (\d+):(\d+)/;
 
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -65,6 +69,7 @@ export function mountExplorer(root) {
     bch: +q.get('bch') || 0,
     bv: +q.get('bv') || 0,      // a verse of the bottom book's chapter: its links bright
     kind: /^[qwftahp*]$/.test(q.get('kind') || '') ? q.get('kind') : '',   // '' every link, '*' any marked kind
+    links: /^(strong|all)$/.test(q.get('links') || '') ? q.get('links') : '',  // '' strong and clear, 'strong', 'all'
     step: -1                    // -1: automatic
   };
   if (q.get('min') && STEPS.indexOf(+q.get('min')) >= 0) S.step = STEPS.indexOf(+q.get('min'));
@@ -85,7 +90,8 @@ export function mountExplorer(root) {
       '<label>to <select class="xr-b"><option value="-1">the whole Bible</option>' + bookOpts + '</select></label>' +
       '<label class="xr-bch-wrap"><span class="xr-sr">Its chapter</span><select class="xr-bch"></select></label>' +
       '<button type="button" class="xr-swap">Swap the two</button>' +
-      '<label>Kind <select class="xr-kind-sel"><option value="">Every link</option><option value="*">Any marked kind</option>' +
+      '<label>Show <select class="xr-links-sel">' + SHOW.map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join('') + '</select></label>' +
+      '<label>Kind <select class="xr-kind-sel"><option value="">Every kind</option><option value="*">Any marked kind</option>' +
         LK.map(function (k) { return '<option value="' + k[0] + '">' + k[1] + '</option>'; }).join('') + '</select></label>' +
       '<label class="xr-strength">Strength <input type="range" class="xr-step" min="0" max="' + (STEPS.length - 1) + '" step="1"></label>' +
     '</div>' +
@@ -93,11 +99,11 @@ export function mountExplorer(root) {
     '<p class="xr-status" aria-live="polite"></p>' +
     '<div class="xr-stage"><canvas class="xr-base" role="img"></canvas><canvas class="xr-over" aria-hidden="true"></canvas>' +
       '<div class="xr-card" hidden></div><div class="xr-tip" hidden></div></div>' +
-    '<p class="xr-help">Tap a chapter along the top to zoom in, then a verse to see its links, each named where it lands. Tap a book along the bottom to draw it alone, then a chapter of it to draw its verses, so verse joins verse. Tap a line to mark both ends and read both verses. Kind picks quotations, prophecies and their fulfilment, types and more, as the site\u2019s study notes mark them <span class="src-badge src-badge--ai">AI-assisted</span>.</p>' +
+    '<p class="xr-help">Tap a chapter along the top to zoom in, then a verse to see its links, each named where it lands. Tap a book along the bottom to draw it alone, then a chapter of it to draw its verses, so verse joins verse. Tap a line to mark both ends and read both verses. Show starts with the clearer links, those whose two texts plainly share a quotation, an event, a name or distinctive words (<a href=\u0022/biblepedia/crossrefs/#strength\u0022>how this is judged</a>); choose every link to see them all. Kind picks quotations, prophecies and their fulfilment, types and more, as the site\u2019s study notes mark them <span class="src-badge src-badge--ai">AI-assisted</span>.</p>' +
     '<div class="xr-list"></div>';
   var $ = function (s) { return root.querySelector(s); };
   var selA = $('.xr-a'), selCh = $('.xr-ch'), selV = $('.xr-v'), selB = $('.xr-b'), selBch = $('.xr-bch'), swap = $('.xr-swap'),
-    range = $('.xr-step'), selKind = $('.xr-kind-sel'), crumbs = $('.xr-crumbs'), status = $('.xr-status'), stage = $('.xr-stage'),
+    range = $('.xr-step'), selKind = $('.xr-kind-sel'), selLinks = $('.xr-links-sel'), crumbs = $('.xr-crumbs'), status = $('.xr-status'), stage = $('.xr-stage'),
     cBase = $('.xr-base'), cOver = $('.xr-over'), card = $('.xr-card'), tip = $('.xr-tip'), listEl = $('.xr-list');
   selA.value = String(A);
 
@@ -106,31 +112,40 @@ export function mountExplorer(root) {
   function waysOf(bi) {
     return fetch(WAYS_ROOT + '/' + AX[bi].id + '.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
   }
+  function strengthOf(bi) {
+    return fetch(STRENGTH_ROOT + '/' + AX[bi].id + '.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+  }
   function linksOf(bi) {
     if (parsed[bi]) return parsed[bi];
-    parsed[bi] = Promise.all([loadCrossRefs(AX[bi].id), waysOf(bi)]).then(function (r) {
+    parsed[bi] = Promise.all([loadCrossRefs(AX[bi].id), waysOf(bi), strengthOf(bi)]).then(function (r) {
       var out = [], at = {};
       var each = function (data, fn) {
         Object.keys(data || {}).forEach(function (ch) { Object.keys(data[ch]).forEach(function (v) { data[ch][v].forEach(function (x) { fn(+ch, +v, x); }); }); });
       };
-      var add = function (ch, v, x, kind) {
+      var add = function (ch, v, x, kind, tier) {
         var m = REF.exec(x[0]) || START.exec(x[0]);
         if (!m) return;
         var ti = byName[m[1]];
         if (ti === undefined) return;
         var key = ch + ':' + v + '|' + ti + ':' + m[2] + ':' + m[3], l = at[key];
+        if (tier) {
+          if (l) l.t = tier;
+          else { l = at[key] = { ac: ch, av: v, bi: ti, bc: +m[2], bv: +m[3], bv2: +(m[4] || m[3]), votes: 0, k: '', t: tier, bsb: 1 }; out.push(l); }
+          return;
+        }
         if (kind) {
           if (l) l.k = kind;
-          else { l = at[key] = { ac: ch, av: v, bi: ti, bc: +m[2], bv: +m[3], bv2: +(m[4] || m[3]), votes: 0, k: kind }; out.push(l); }
+          else { l = at[key] = { ac: ch, av: v, bi: ti, bc: +m[2], bv: +m[3], bv2: +(m[4] || m[3]), votes: 0, k: kind, t: 0 }; out.push(l); }
           return;
         }
         if (l) { if ((+x[1] || 0) > l.votes) l.votes = +x[1] || 0; return; }
-        at[key] = l = { ac: ch, av: v, bi: ti, bc: +m[2], bv: +m[3], bv2: +(m[4] || m[3]), votes: +x[1] || 0, k: '' };
+        at[key] = l = { ac: ch, av: v, bi: ti, bc: +m[2], bv: +m[3], bv2: +(m[4] || m[3]), votes: +x[1] || 0, k: '', t: 0 };
         out.push(l);
       };
       each(r[0], function (ch, v, x) { add(ch, v, x); });
       each(r[1].in, function (ch, v, x) { add(ch, v, x); });
       each(r[1].kinds, function (ch, v, x) { add(ch, v, [x[0]], x[1]); });
+      each(r[2], function (ch, v, x) { add(ch, v, [x[0]], '', x[1]); });
       parsed[bi] = Promise.resolve(out);
       return out;
     });
@@ -150,7 +165,10 @@ export function mountExplorer(root) {
     return kindWords(l).map(function (w) { return '<span class="xr-kind">' + esc(w) + '</span>'; }).join(' ');
   }
   function votesWords(l) {
-    return l.votes ? num(l.votes) + ' readers\u2019 vote' + (l.votes === 1 ? '' : 's') : (l.k ? 'marked in the study notes, not in OpenBible\u2019s list' : 'no votes yet');
+    return l.votes ? num(l.votes) + ' readers\u2019 vote' + (l.votes === 1 ? '' : 's') : l.bsb ? 'in the BSB\u2019s own references, not in OpenBible\u2019s list' : (l.k ? 'marked in the study notes, not in OpenBible\u2019s list' : 'no votes yet');
+  }
+  function tierWords(l) {
+    return l.t === 2 ? '<span class="xr-tier is-2">Strong link</span>' : l.t === 1 ? '<span class="xr-tier">Clear link</span>' : '';
   }
   // The study notes on a kinded pair: the echoes and parallels files of both books, matched by start verse
   function notesFor(l) {
@@ -214,7 +232,8 @@ export function mountExplorer(root) {
 
   function filterView() {
     view = all.filter(function (l) {
-      return (!S.ch || l.ac === S.ch) && (!S.bch || l.bc === S.bch) && (!S.kind || (l.k && (S.kind === '*' || l.k.indexOf(S.kind) >= 0)));
+      return (!S.ch || l.ac === S.ch) && (!S.bch || l.bc === S.bch) && (!S.kind || (l.k && (S.kind === '*' || l.k.indexOf(S.kind) >= 0))) &&
+        (S.links === 'all' || l.t >= (S.links === 'strong' ? 2 : 1));
     });
     var auto = 0;
     if (S.step < 0) {
@@ -295,7 +314,7 @@ export function mountExplorer(root) {
     var batches = {}, fade = S.v ? 0.3 : 1;
     drawn.forEach(function (l, i) {
       X1[i] = xTop(l); X2[i] = xBot(l);
-      var key = kindOf(l) + '|' + Math.min(4, Math.floor(alphaOf(l.votes) / 0.73 * 5));
+      var key = kindOf(l) + '|' + Math.max(l.t === 2 ? 3 : l.t ? 1 : 0, Math.min(4, Math.floor(alphaOf(l.votes) / 0.73 * 5)));
       (batches[key] || (batches[key] = [])).push(i);
     });
     ctx.lineWidth = 1;
@@ -480,7 +499,7 @@ export function mountExplorer(root) {
         '<p class="xr-card-v"><a class="ref" data-ref="' + esc(rb) + '">' + esc(rb) + '</a> ' + (tb ? esc(tb) : '<span class="xr-wait">…</span>') + '</p>' +
         (l.k ? '<p class="xr-card-kind">The study notes read this as ' + chips(l) + ' <span class="src-badge src-badge--ai">AI-assisted</span></p>' +
           (notes && notes.length ? notes.slice(0, 2).map(function (n) { return '<p class="xr-card-note">' + esc(n) + '</p>'; }).join('') : '') : '') +
-        '<p class="xr-card-foot">' + esc(votesWords(l)) + ' · <a href="/read/?ref=' + encodeURIComponent(ra + '; ' + rb) + '">Read both in the reader</a>' +
+        '<p class="xr-card-foot">' + (l.t ? tierWords(l) + ' <span class="src-badge src-badge--ai">AI-assisted</span> <a href="/biblepedia/crossrefs/#strength">how this is judged</a> · ' : '') + esc(votesWords(l)) + ' · <a href="/read/?ref=' + encodeURIComponent(ra + '; ' + rb) + '">Read both in the reader</a>' +
         (l.bi !== A ? ' · <a href="/biblepedia/crossrefs/' + AX[l.bi].id + '/?ch=' + l.bc + '&amp;v=' + l.bv + '">Its links</a>' : '') + '</p>';
       wireRefLinks(card);
       card.querySelector('.xr-card-x').addEventListener('click', function () { card.hidden = true; clearOver(); });
@@ -522,7 +541,7 @@ export function mountExplorer(root) {
         return '<div class="xr-side"><a class="ref" data-ref="' + esc(r) + '">' + esc(r) + '</a> <span class="xr-t" data-t="' + bi + '|' + ch + '|' + v + '|' + v2 + '"></span></div>';
       };
       return '<li>' + (one === 'b' ? '' : side(A, l.ac, l.av, l.av, ra)) + (one === 'a' ? '' : side(l.bi, l.bc, l.bv, l.bv2, rb)) +
-        '<span class="xr-votes">' + (l.k ? chips(l) + ' ' : '') + (l.votes ? num(l.votes) + ' votes' : (l.k ? '' : 'no votes')) + '</span></li>';
+        '<span class="xr-votes">' + (l.t ? tierWords(l) + ' ' : '') + (l.k ? chips(l) + ' ' : '') + (l.votes ? num(l.votes) + ' votes' : (l.k ? '' : 'no votes')) + '</span></li>';
     }).join('') + '</ol>' + (more ? '<p class="xr-none">The 60 strongest are listed; the drawing shows them all.</p>' : '');
     wireRefLinks(listEl);
     fillTexts();
@@ -601,7 +620,9 @@ export function mountExplorer(root) {
     var to = S.b < 0 ? 'the whole Bible' : (S.bch && AX[S.b].ch.length > 1 ? AX[S.b].n + ' ' + S.bch : AX[S.b].n);
     var lit = S.v && S.bv ? refOf(A, S.ch, S.v) + ' and ' + refOf(S.b, S.bch, S.bv) + ' share' : S.v ? refOf(A, S.ch, S.v) + '\u2019s' : S.bv ? refOf(S.b, S.bch, S.bv) + '\u2019s' : '';
     selKind.value = S.kind;
-    var kw = S.kind === '*' ? ' links marked with a kind' : S.kind ? ' links marked \u201c' + LKN[S.kind].toLowerCase() + '\u201d' : ' links';
+    selLinks.value = S.links;
+    var kw = (S.links === 'strong' ? ' strongest' : S.links === 'all' ? '' : ' clearer') +
+      (S.kind === '*' ? ' links marked with a kind' : S.kind ? ' links marked \u201c' + LKN[S.kind].toLowerCase() + '\u201d' : ' links');
     status.textContent = 'Showing ' + num(drawn.length) + ' of the ' + num(view.length) + kw + ' between ' + where + ' and ' + to +
       (min > 0 ? ', those with at least ' + num(min) + ' readers\u2019 vote' + (min === 1 ? '' : 's') : '') + '.' +
       (lit ? ' ' + (S.v && S.bv ? lit + ' ' + num(hi.length) + ' link' + (hi.length === 1 ? '' : 's') + ', bright.' : lit + ' ' + num(hi.length) + (hi.length === 1 ? ' is bright, named where it lands.' : ' are bright, each named where it lands.')) : '');
@@ -614,6 +635,7 @@ export function mountExplorer(root) {
     if (S.bv) { p.set('bch', S.bch); p.set('bv', S.bv); }
     if (S.step >= 0) p.set('min', STEPS[S.step]);
     if (S.kind) p.set('kind', S.kind);
+    if (S.links) p.set('links', S.links);
     var qs = p.toString();
     history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
   }
@@ -632,6 +654,7 @@ export function mountExplorer(root) {
     var p = new URLSearchParams();
     if (S.b >= 0) p.set('with', AX[S.b].id);
     if (S.kind) p.set('kind', S.kind);
+    if (S.links) p.set('links', S.links);
     location.href = '/biblepedia/crossrefs/' + AX[+selA.value].id + '/' + (p.toString() ? '?' + p : '');
   });
   selCh.addEventListener('change', function () { S.ch = +selCh.value; S.v = 0; S.step = -1; card.hidden = true; update(); });
@@ -639,6 +662,7 @@ export function mountExplorer(root) {
   selB.addEventListener('change', function () { bookB(+selB.value); S.step = -1; card.hidden = true; update(); });
   selBch.addEventListener('change', function () { S.bch = +selBch.value; S.bv = 0; S.step = -1; card.hidden = true; update(); });
   selKind.addEventListener('change', function () { S.kind = selKind.value; S.step = -1; card.hidden = true; update(); });
+  selLinks.addEventListener('change', function () { S.links = selLinks.value; S.step = -1; card.hidden = true; update(); });
   swap.addEventListener('click', function () {
     var p = new URLSearchParams();
     p.set('with', AX[A].id);
@@ -647,6 +671,7 @@ export function mountExplorer(root) {
     if (S.ch && AX[A].ch.length > 1) p.set('bch', S.ch);
     if (S.v) { p.set('bch', S.ch); p.set('bv', S.v); }
     if (S.kind) p.set('kind', S.kind);
+    if (S.links) p.set('links', S.links);
     location.href = '/biblepedia/crossrefs/' + AX[S.b].id + '/?' + p;
   });
   range.addEventListener('input', function () {
