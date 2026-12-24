@@ -381,7 +381,7 @@ seat" are readings among the voices rather than church positions: give the readi
   Confession 7.5-6) holds one people of God under one covenant of grace, the promises fulfilled in Christ and his
   Church; dispensational teaching holds Israel and the Church distinct, with promises to national Israel still to be
   fulfilled (Scofield); Catholic teaching: "Although the Church is the new people of God, the Jews should not be
-  presented as rejected or accursed by God" (Nostra Aetate 4; Catechism 839). Use the *Jewish people* sentence; take
+  presented as rejected or accursed by God" (Nostra Aetate 4; Catechism 597). Use the *Jewish people* sentence; take
   no side on any modern state or its politics.
 - *Parallel accounts* (Samuel-Kings and Chronicles; no seat). Give the voices' harmonies. A voice's view that a number
   or name was miscopied in transmission may be given, attributed, as Augustine allowed (Letter 82.3); never say that
