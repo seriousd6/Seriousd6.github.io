@@ -82,6 +82,16 @@ def check_text(name, data):
         text = re.sub(r'<[^>]+>', ' ', t)
         if '"' in text:
             problems.append(f'{name}: {where}: straight double quote in prose (use curly quotes)')
+        # Straight single quotes hid in witness points and reflection questions (Matthew 17-20, Luke 13-16; 2026-12-24).
+        if "'" in text and not re.search(r'\.(range|v|voice|tradition)$', where):
+            i = text.index("'")
+            problems.append(f'{name}: {where}: "{text[max(0, i - 30):i + 30].strip()}": straight single quote in prose (use ‘ ’)')
+        # The verse given again in single quotes right after the BSB quotation (155 notes in Matthew 21-23; 2026-12-24).
+        m = re.match(r'<p>\u201c(.*?)\u201d \u2018((?:[^\u2018\u2019]|\u2019(?=[A-Za-z]))*?[.?!,;:])\u2019(?=[ <])', t)
+        if m:
+            said = set(re.findall(r'[a-z]+', m.group(2).lower()))
+            if len(said) >= 4 and len(said & set(re.findall(r'[a-z]+', m.group(1).lower()))) / len(said) >= 0.6:
+                problems.append(f'{name}: {where}: "\u2018{m.group(2)[:60]}\u2019": the verse repeated in single quotes after the BSB quotation')
         m = LEAK.search(text)
         if m:
             problems.append(f'{name}: {where}: leaked wording "{m.group(0)}"')
