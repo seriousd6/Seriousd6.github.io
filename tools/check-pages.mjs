@@ -1602,6 +1602,12 @@ CHECKS.push({ name: 'Reader, wide screen: the column does not jump when the chap
   ready: `!!document.querySelector('.reader-verse') && document.readyState === 'complete' && performance.now() > 3000`,
   test: `new Promise((ok) => { let cls = 0; new PerformanceObserver((l) => l.getEntries().forEach((e) => { if (!e.hadRecentInput) cls += e.value; })).observe({ type: 'layout-shift', buffered: true });
     setTimeout(() => ok([...(cls > 0.05 ? ['layout shift ' + cls.toFixed(3)] : []), ...(document.querySelector('.reader-layout--notes-open') ? [] : ['the side panel is not open on a wide screen'])]), 300); })` });
+CHECKS.push({ name: 'Compare: the rows come in together, without a jump (phone), one fetch per book', url: '/compare/?ref=John+3:16', phone: true, fresh: true,
+  ready: `document.querySelectorAll('.cmp-row').length > 3 && !document.querySelector('.cmp-row__text--loading') && document.readyState === 'complete'`,
+  test: `new Promise((ok) => { let cls = 0; new PerformanceObserver((l) => l.getEntries().forEach((e) => { if (!e.hadRecentInput) cls += e.value; })).observe({ type: 'layout-shift', buffered: true });
+    setTimeout(() => { const n = {}; performance.getEntriesByType('resource').forEach((e) => { if (/\\/[A-Z0-9-]+\\/john\\.json$/.test(e.name)) n[e.name] = (n[e.name] || 0) + 1; });
+      const dup = Object.keys(n).filter((k) => n[k] > 1);
+      ok([...(cls > 0.05 ? ['layout shift ' + cls.toFixed(3)] : []), ...(Object.keys(n).length ? [] : ['no book file was seen']), ...dup.map((k) => k.replace(location.origin, '') + ' fetched ' + n[k] + ' times')]); }, 300); })` });
 CHECKS.push({ name: 'Reader: the page starts the red-letter and chip-count files', url: '/read/?ref=John+3', fresh: true,
   ready: `!!document.querySelector('.reader-verse') && document.readyState === 'complete'`,
   test: `['/data/red-letter.json', '/data/red-letter/BSB.json', '/assets/echo-counts.json'].flatMap((u) => { const e = performance.getEntriesByName(location.origin + u);

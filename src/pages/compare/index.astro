@@ -75,6 +75,8 @@ import Base from '../../layouts/Base.astro';
 
     /* ── Version rows ────────────────────────────────────── */
     .cmp-list { list-style: none; margin: 0; padding: 0; }
+    .cmp-list:has(> .cmp-wait) { min-height: 100vh; }
+    .cmp-wait { font-family: var(--font-ui); color: var(--color-muted); font-style: italic; padding: 0.85rem 0; }
 
     .cmp-row {
       border: 1px solid var(--color-border);
@@ -244,18 +246,16 @@ import Base from '../../layouts/Base.astro';
       }
 
       // ── Data loading ───────────────────────────────────────────────────────
-      var bookCache = Object.create(null); // "ver:bookId" → chapters or null
+      var bookCache = Object.create(null); // "ver:bookId" → promise of chapters or null
 
       function loadBook(ver, bookId) {
         var key = ver + ':' + bookId;
-        if (key in bookCache) return Promise.resolve(bookCache[key]);
-        return fetch(DATA_ROOT + '/' + ver + '/' + bookId + '.json')
+        // Keep the promise, so the row and the prev/next links share one fetch.
+        if (key in bookCache) return bookCache[key];
+        return (bookCache[key] = fetch(DATA_ROOT + '/' + ver + '/' + bookId + '.json')
           .then(function (r) { return r.ok ? r.json() : null; })
-          .then(function (d) {
-            bookCache[key] = (d && d.chapters) ? d.chapters : null;
-            return bookCache[key];
-          })
-          .catch(function () { bookCache[key] = null; return null; });
+          .then(function (d) { return (d && d.chapters) ? d.chapters : null; })
+          .catch(function () { return null; }));
       }
 
       function getVerse(ver, bookId, ch, v) {
@@ -334,8 +334,10 @@ import Base from '../../layouts/Base.astro';
 
         var rowsEl = document.getElementById('cmp-rows');
 
-        // Render each version row
-        versions.forEach(function (ver) {
+        // Render the rows together once every translation's text is in
+        // (or after 4 s), so the list does not grow row by row and push the
+        // page about. The empty list holds a screen of room meanwhile.
+        var rowEls = versions.map(function (ver) {
           var li = document.createElement('li');
           li.className = 'cmp-row' + (ver.id === preferred ? ' cmp-row--preferred' : '');
           li.innerHTML =
@@ -344,10 +346,8 @@ import Base from '../../layouts/Base.astro';
               '<span class="cmp-row__name">' + _esc(ver.fullname || ver.name || ver.id) + '</span>' +
             '</div>' +
             '<p class="cmp-row__text cmp-row__text--loading">Loading…</p>';
-          rowsEl.appendChild(li);
-
           var textEl = li.querySelector('.cmp-row__text');
-          getVerse(ver.id, parsed.bookId, parsed.ch, parsed.v)
+          var done = getVerse(ver.id, parsed.bookId, parsed.ch, parsed.v)
             .then(function (text) {
               if (text) {
                 textEl.className = 'cmp-row__text';
@@ -357,7 +357,20 @@ import Base from '../../layouts/Base.astro';
                 textEl.textContent = 'Not available in this translation.';
               }
             });
+          return { li: li, done: done };
         });
+        rowsEl.innerHTML = '<li class="cmp-wait">Loading ' + versions.length + ' translations…</li>';
+        var shown = false;
+        var showRows = function () {
+          if (shown || rowsEl !== document.getElementById('cmp-rows')) return;
+          shown = true;
+          var frag = document.createDocumentFragment();
+          rowEls.forEach(function (r) { frag.appendChild(r.li); });
+          rowsEl.textContent = '';
+          rowsEl.appendChild(frag);
+        };
+        Promise.all(rowEls.map(function (r) { return r.done; })).then(showRows);
+        setTimeout(showRows, 4000);
 
         // Adjacent verse links
         adjHref(parsed, -1).then(function (ref) {
