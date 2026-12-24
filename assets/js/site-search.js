@@ -172,7 +172,8 @@ export function createSiteSearch(getJson) {
 
   // Forms a stem cannot join to the word the pages use: "when was jesus born" asks for the Birth of Jesus.
   var FORMS = { born: ['birth'], die: ['death', 'martyrdom'], died: ['death', 'martyrdom'], dies: ['death', 'martyrdom'],
-    ladder: ['stairway'], weed: ['marijuana'], cannabis: ['marijuana'] };
+    ladder: ['stairway'], weed: ['marijuana'], cannabis: ['marijuana'],
+    grieve: ['grief'], grieves: ['grief'], grieved: ['grief'], grieving: ['grief'] };
   // Words that name a kind of page: "ephesians study guide", "greek alphabet lesson". With other words beside
   // them, they are not searched for; that kind's rows holding the other words come first.
   var KIND_WORDS = { study: 's', studies: 's', guide: 's', guides: 's', lesson: 'g', lessons: 'g' };
@@ -197,6 +198,9 @@ export function createSiteSearch(getJson) {
       wanted = new Set(named.map(function (w) { return KIND_WORDS[w]; }));
       content = content.filter(function (w) { return !KIND_WORDS[w]; });
     }
+    // "When did Jerusalem fall", "when was Jesus born": a question about a past date is answered by the History
+    // rows that hold its words, before a study of the same passage (2 Kings' "Jerusalem Falls", 2026-12-23).
+    var dated = !wanted && /^when (did|was|were)\b/i.test(raw);
     var keep = opt.kinds ? new Set(opt.kinds) : null;
     return base().then(function (h) {
       if (!h) return null;
@@ -283,7 +287,7 @@ export function createSiteSearch(getJson) {
         function row(x, j, s, all) {
           var doc = x.d[j];
           return { id: x.first + j, k: x.k, kind: h.kinds[x.k][0], title: doc[0], url: doc[1], work: doc[2] != null ? h.works[doc[2]] : '', score: s, all: all,
-            asked: !!(all && wanted && wanted.has(x.k)) };
+            asked: !!(all && (wanted ? wanted.has(x.k) : dated && x.k === 'e')) };
         }
         var out = [];
         for (var id in score) {
@@ -293,7 +297,10 @@ export function createSiteSearch(getJson) {
           // jerusalem fall to babylon" before the article on Babylon.
           // Not a heading the length of a paragraph, which holds some word of nearly anything.
           if (tw === 1 && n > 1 && x.low[j].length <= 80) { var inT = wordRes.filter(function (re) { return re.test(x.low[j]); }).length; s *= 1 + inT / n; }
-          out.push(row(x, j, tw > 1 ? 2 * tw + s : s, hits[id] === n || tw > 1));   // a title match first, then by its words
+          // A History row whose title holds a word of a past-date question counts as holding all of it: an event's short
+          // description often lacks a word that a long study page holds ("babylon" of "when did jerusalem fall").
+          var dateRow = dated && x.k === 'e' && wordRes.some(function (re) { return re.test(x.low[j]); });
+          out.push(row(x, j, tw > 1 ? 2 * tw + s : s, hits[id] === n || tw > 1 || dateRow));   // a title match first, then by its words
         }
         // Titles that hold what is typed but whose words the index cut differently, found by their letters.
         if (qAll.length >= 2) {
@@ -306,6 +313,12 @@ export function createSiteSearch(getJson) {
           });
         }
         out.sort(function (a, b) { return (b.asked - a.asked) || (b.all - a.all) || b.score - a.score || a.title.length - b.title.length; });
+        // Over the whole site, one row for each study guide, its best: a guide's front page, a session and its leader's
+        // page all hold its title, and filled the window ("grieving the death of a loved one", Song of Songs, 2026-12-23).
+        if (!keep) {
+          var guideSeen = Object.create(null);
+          out = out.filter(function (r) { var g = /^\/study-guides\/([^/]+)\//.exec(r.url); if (!g) return true; if (guideSeen[g[1]]) return false; guideSeen[g[1]] = 1; return true; });
+        }
         if (newer > stamp && !opt.again) {
           // head.json was older than the files it led to: start again from the current one, once.
           forceV = newer; newer = 0; cache = Object.create(null); head = null; kd = Object.create(null);
