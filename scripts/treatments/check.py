@@ -86,6 +86,12 @@ def check_text(name, data):
         if "'" in text and not re.search(r'\.(range|v|voice|tradition)$', where):
             i = text.index("'")
             problems.append(f'{name}: {where}: "{text[max(0, i - 30):i + 30].strip()}": straight single quote in prose (use ‘ ’)')
+        # The writers' label "Firm:" printed on the page (36 places in the Gospels and Acts; 2026-12-24). Write "The churches agree that …".
+        m = re.search(r'\bFirm(?: (?:in|for|throughout)[^:]{0,40})?: ', text)
+        if m:
+            problems.append(f'{name}: {where}: "{text[m.start():m.end() + 30].strip()}": writers\' label "Firm" printed (write "The churches agree that …")')
+        if 'Thirty-nine Articles' in text:
+            problems.append(f'{name}: {where}: "Thirty-nine Articles": write "Thirty-Nine Articles"')
         # The verse given again in single quotes right after the BSB quotation (155 notes in Matthew 21-23; 2026-12-24).
         m = re.match(r'<p>\u201c(.*?)\u201d \u2018((?:[^\u2018\u2019]|\u2019(?=[A-Za-z]))*?[.?!,;:])\u2019(?=[ <])', t)
         if m:
