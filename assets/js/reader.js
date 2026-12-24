@@ -1396,7 +1396,10 @@ export function initNotesPanelToggle() {
   var browseBar = document.querySelector('.reader-browse-bar');
   if (!browseBar || document.getElementById('reader-notes-panel-btn')) return;
 
-  var on = localStorage.getItem(_NOTES_PANEL_KEY) === '1'; // closed until the reader opens it
+  // Closed until the reader opens it, except on a wide screen, where the reading column leaves room for
+  // it beside the text (UX review mockup D); the reader's own choice, once made, holds either way.
+  var stored = localStorage.getItem(_NOTES_PANEL_KEY);
+  var on = stored === '1' || (stored === null && window.matchMedia('(min-width: 1280px)').matches);
   var layout = document.querySelector('.reader-layout');
   if (layout) layout.classList.toggle('reader-layout--notes-open', on);
 
