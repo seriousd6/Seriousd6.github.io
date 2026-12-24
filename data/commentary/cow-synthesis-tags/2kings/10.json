@@ -3,6 +3,8 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott"
@@ -11,46 +13,63 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill allows the seventy to include grandsons."
+    "summary": "Gill allows grandsons among the seventy and gives two reasons for their being in Samaria."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott reconstructs the addressees from the versions and reads the letter as mocking irony; Keil and Delitzsch note only that the ruse worked."
+    "summary": "Keil and Delitzsch argue from the foster-fathers that grandsons are included, and call the letter a ruse; Jamieson, Fausset and Brown take the number as Ahab's whole posterity and the letter as a stroke of policy; Ellicott sets the versions beside the Hebrew and hears mocking irony."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the challenge as upbraiding, and Ahab's numerous house as no protection against vengeance."
+    "prevalence": "several",
+    "summary": "Poole sets sons or grandsons side by side and keeps \"Jezreel\" as court officers; Henry reads the challenge as an upbraiding of cowardice."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke corrects 'Jezreel' to Samaria, explains the fostering of royal children, and spells out the threat behind the irony."
+    "summary": "Clarke reads the context as pointing to Samaria and notes the fostering of royal children."
    }
   ],
   "debates": [
    {
-    "question": "Who were the letters sent to?",
+    "question": "Who were the seventy sons?",
     "sides": [
      {
-      "position": "The rulers of Samaria; \"Jezreel\" is an ancient error",
+      "position": "Sons and grandsons together, the house of Ahab",
       "holders": [
-       "Clarke",
+       "Gill",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Sons by several wives, as a fruitful family",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was Jehu's letter for?",
+    "sides": [
+     {
+      "position": "A ruse or test of the nobles' feelings",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Mocking irony and a dare",
+      "holders": [
        "Ellicott",
-       "the Septuagint and Josephus (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "\"And sent from Jezreel to the princes of Samaria\"",
-      "holders": [
-       "Thenius (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "Read \"Israel\" for \"Jezreel\"",
-      "holders": [
-       "Reuss (as reported by Ellicott)"
+       "Gill",
+       "Henry"
       ]
      }
     ]
@@ -60,13 +79,15 @@
   "themes": [
    "Ahab's seventy sons",
    "the guardians of royal children",
-   "an ironical letter",
-   "Samaria for Jezreel"
+   "Jehu's first letter",
+   "Samaria and Jezreel"
   ],
+  "range": "1-3",
+  "pericope_label": "Jehu's letter to the rulers of Samaria",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -85,243 +106,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.14
    }
-  },
-  "range": "1-3",
-  "pericope_label": "Jehu's letter to the rulers of Samaria"
+  }
  },
  "4": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains what the nobles saw in the letters and identifies the palace officer."
+    "summary": "Gill finds the nobles' argument weak, since the two kings were unarmed."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott doubles the Hebrew fear and names the two offices; Keil and Delitzsch record the submission."
+    "summary": "Ellicott notes the emphatic \"two kings\" and identifies the officials who answered; Keil and Delitzsch say the ruse had its effect and the city submitted; Jamieson, Fausset and Brown explain the royal guardians and their expense."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry puts the submission into the nobles’ own reasoning and turns it into an argument for submitting to God."
+    "prevalence": "several",
+    "summary": "Poole grants the argument a little weakened yet says fear and self-love made them yield; Henry turns it to the reader: argue ourselves into subjection to God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke judges the surrender unconditional and already culpable; Wesley names the two governors."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "they feared mightily",
-   "two kings stood not before him",
-   "We are thy servants",
-   "the prefect of the palace"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.86
-   }
-  },
-  "range": "4-5",
-  "pericope_label": "The fearful answer of the city",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the point already gained and the nobles’ unhesitating compliance."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott times the deadline, lists the manuscript variants, and finds the historian’s judgement in his verb; Keil and Delitzsch summarise the order and its execution."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry asks how guardians could betray such a trust, and recalls their earlier obsequiousness to Jezebel."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues from \"come to me to Jezreel\" that the letters went from Jezreel; Wesley divides the guilt between Jehu and the Samaritans."
+    "summary": "Wesley names the officials as palace governor and city magistrate; Clarke notes that they made no conditions and stood pledged to the murders."
    }
   ],
   "debates": [
    {
-    "question": "Can the order and the obedience be excused?",
+    "question": "Was the nobles' argument sound?",
     "sides": [
      {
-      "position": "Jehu justly required it, since the Lord of all lives had commanded it; the Samaritans wickedly obeyed",
+      "position": "Weak, since the kings were taken unarmed",
       "holders": [
-       "Wesley"
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "position": "Cold-blooded wretches, the whole of them",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The historian's own diction shows he did not sympathise; his interest is in Elijah's word fulfilled by Jehu's wickedness",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does \"the heads of the men your master’s sons\" read?",
-    "sides": [
-     {
-      "position": "Omit \"men\"",
-      "holders": [
-       "the Syriac, Arabic and Vulgate (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "Keep \"men\", marking that only male descendants were to die",
-      "holders": [
-       "Thenius (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "Omit \"sons\", or read \"house\"",
-      "holders": [
-       "the Alexandrian Septuagint and four Hebrew manuscripts (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the second letter",
-   "the heads in baskets",
-   "guardians turned executioners",
-   "arbitrary power recoiling"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.9
-   }
-  },
-  "range": "6-7",
-  "pericope_label": "The second letter, and the seventy heads"
- },
- "8": {
-  "voices": [
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the words as an acquittal of the people and a comparative acquittal of Jehu himself."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the two heaps as calculated terror and the speech as another irony."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott glosses the messenger, the unique word for heaps, and the three possible senses of \"ye be righteous\"."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does \"ye be righteous\" mean?",
-    "sides": [
-     {
-      "position": "Guiltless of these deaths, and so with nothing to dread",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "\"Ye are just, and therefore will judge justly\"",
-      "holders": [
-       "Thenius (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "A question — are ye righteous? — meant to make the people share the guilt",
-      "holders": [
-       "others (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "A plain acquittal of the people before God and the world",
+      "position": "Prudent, since they saw it was pointless to contend",
       "holders": [
        "Henry"
       ]
@@ -329,22 +163,18 @@
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Ellicott",
-    "note": "He reaches for parallels outside Scripture, citing modern Persia and the fixing of traitors’ heads on London Bridge."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "two heaps at the gate",
-   "the place of judgment",
-   "Ye be righteous",
-   "who slew all these"
+   "two kings stood not before him",
+   "submission of the officials",
+   "bringers up of the children"
   ],
+  "range": "4-5",
+  "pericope_label": "The fearful answer of the city",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -365,190 +195,16 @@
     "checked_by": "self",
     "expansion": 0.71
    }
-  },
-  "range": "8-9",
-  "pericope_label": "The heads at the gate, and \"Ye be righteous\""
+  }
  },
- "10": {
+ "6": {
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes the verse a lesson in providence, the actors being only instruments."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott glosses the falling to earth and the emphatic clause about Jehovah; Keil and Delitzsch note the people looked quietly on."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry resolves it into God’s righteous judgement while denying that God is the author of any man’s sin."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke infers that the nobles who beheaded the seventy died in their turn."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What are Ahab’s \"priests\"?",
-    "sides": [
-     {
-      "position": "Court priests, of the kind the heathen kings kept",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Secular counsellors or nearest servants",
-      "holders": [
-       "Thenius (as reported by Keil and Delitzsch)"
-      ]
-     },
-     {
-      "position": "Domestic chaplains employed in the idolatrous services",
-      "holders": [
-       "Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "nothing of the word of the LORD falls",
-   "instruments and agents",
-   "the great men and the priests",
-   "no survivor"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.73
-   }
-  },
-  "range": "10-11",
-  "pericope_label": "Nothing of the word of the LORD falls, and the house of Ahab ends in Jezreel"
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill supplies the errand to Samaria and reads the brethren as nephews."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott prefers the Syriac word order and canvasses the site of Beth-eked; Keil and Delitzsch refuse the transposition on narrative grounds."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry gives three grounds on which Ahaziah’s kinsmen fell within Jehu’s commission."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke explains the shearing house and marks the speed that left the princes no time to escape."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Should the opening verbs be transposed?",
-    "sides": [
-     {
-      "position": "Yes — read simply that he arose and came, with the Syriac",
-      "holders": [
-       "Ellicott",
-       "Böttcher and Thenius (as reported by Keil and Delitzsch)"
-      ]
-     },
-     {
-      "position": "No — transposing would move the slaying to Samaria, which the next paragraph contradicts",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "Beth-eked of the shepherds",
-   "the brethren of Ahaziah",
-   "a visit of pleasure",
-   "taken as in a net"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.61
-   }
-  },
-  "range": "12-13",
-  "pericope_label": "Beth-eked, and the brethren of Ahaziah"
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Matthew Poole",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Matthew Henry"
   ],
@@ -556,47 +212,135 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill traces the princes to Ahab's house through their grandmother, names the political fears behind the killing, but holds they were cut off by God's judgment as idolaters."
+    "summary": "Gill says the guardians complied at once and sent the heads as a present."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the demand as for the male descendants; Ellicott stresses Jehu's urgency and hears cold cynicism; Jamieson, Fausset and Brown note the usurper's slaughter of rivals."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole gives both the divine command and Jehu's fear of a claim or of revenge, and takes the pit as their burial place; Henry has them slain as sheep for the sacrifice."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott suggests resistance, reports Keil's view of Jehu's fear of conspiracy, renders the slaughter \"into the cistern of Betheked\", and reads forty-two as possibly indefinite."
+    "summary": "Poole sees Jezebel requited for her letter about Naboth and divides the guilt; Henry says Jehu made their guardians their murderers and sees God's righteousness in their unrighteousness."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke takes the shearing house as the place where sheep or fleeces were washed."
+    "prevalence": "several",
+    "summary": "Wesley says Jehu justly required it and the Samaritans wickedly obeyed; Clarke calls the guardians cold-blooded."
    }
   ],
   "debates": [
    {
-    "question": "Why were the princes killed?",
+    "question": "Where did the guilt lie?",
     "sides": [
      {
-      "position": "Within Jehu's commission against the house of Ahab",
+      "position": "Jehu's command was just, the Samaritans' obedience wicked",
       "holders": [
-       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The guardians show the same base spirit that obeyed Jezebel against Naboth",
+      "holders": [
+       "Henry",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the second letter",
+   "heads in baskets",
+   "requital for Naboth",
+   "guardians as murderers"
+  ],
+  "range": "6-7",
+  "pericope_label": "The second letter, and the seventy heads",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.52
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reports the two heaps at the gate and takes \"Ye be righteous\" as lessening Jehu's own sin."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sets out two possible audiences and sees the gate as the place of judgment; Henry says Jehu slyly upbraided the executioners."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott gives the main readings of \"Ye be righteous\"; Keil and Delitzsch say Jehu spoke as if it were done by a higher decree; Jamieson, Fausset and Brown read the speech as preparing the public mind for the next slaughter."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke hears irony meant to excuse Jehu and involve the guardians."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did \"Ye be righteous\" mean?",
+    "sides": [
+     {
+      "position": "Irony, to involve the guardians",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A plain acquittal of the people",
+      "holders": [
        "Poole",
        "Ellicott"
       ]
      },
      {
-      "position": "To forestall a claim to the throne or revenge",
+      "position": "A speech to prepare the people for the next slaughter",
       "holders": [
-       "Gill",
-       "Poole"
-      ]
-     },
-     {
-      "position": "Fear of conspiracy with partisans in Samaria",
-      "holders": [
-       "Keil (as reported by Ellicott)"
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -604,992 +348,16 @@
   ],
   "outliers": [],
   "themes": [
-   "judgment on the house of Ahab",
-   "Jehu's zeal"
+   "two heaps at the gate",
+   "Ye be righteous",
+   "who slew all these"
   ],
-  "pericope_label": "Taken alive and slain at the pit",
+  "range": "8-9",
+  "pericope_label": "The heads at the gate, and \"Ye be righteous\"",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.19
-   }
-  }
- },
- "15": {
-  "voices": [
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets Jehonadab’s retired piety against the honour Jehu sought from it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reduces the giving of the hand to a help into the chariot; Wesley calls him a Kenite of singular prudence and piety."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott traces the Rechabites through Ewald and restores the question from the Vatican Greek."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What did the giving of the hand signify?",
-    "sides": [
-     {
-      "position": "A pledge of good faith; striking hands sealed a compact",
-      "holders": [
-       "Ellicott",
-       "Henry"
-      ]
-     },
-     {
-      "position": "Perhaps no more than a help up into the chariot",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the Rechabite",
-   "Is thine heart right",
-   "giving the hand",
-   "piety serving policy"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.23
-   }
-  },
-  "pericope_label": "Jehonadab the son of Rechab gives Jehu his hand"
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill finds vainglory and a pharisaical spirit in the invitation."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders \"look on at\" and explains why Jehu wanted the orthodox party to see him; Keil and Delitzsch keep motive apart from law."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry brings two charges of ostentation but stops short of a verdict on the heart."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke breaks into apostrophe against an ostentatious and murderous hypocrite."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was Jehu’s zeal genuine?",
-    "sides": [
-     {
-      "position": "Vainglory, hypocrisy and a pharisaical spirit",
-      "holders": [
-       "Gill",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Boastful and done to be seen, though his inward state cannot be judged",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "The question of motive is separable from the lawfulness of the act",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Clarke",
-    "note": "He abandons exposition for direct address, arraigning Jehu in the second person."
-   }
-  ],
-  "themes": [
-   "see my zeal for the LORD",
-   "ostentation",
-   "the calves at Dan and Bethel",
-   "objectively right"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.9
-   }
-  },
-  "pericope_label": "\"Come with me, and see my zeal for the LORD\""
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill names who fell with the house of Ahab and distributes the three classes of Baal’s servants."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears a double meaning rather than a lie, and dwells on the rare word for guile; Keil and Delitzsch call it a pretence."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry weighs three readings of the saying and defends the possibility of a good man assisting."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supplies the motive of the calves and calls the whole proceeding the spirit of deceit; Wesley allows no latitude at all."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Can Jehu’s announcement be excused?",
-    "sides": [
-     {
-      "position": "No — manifestly false and designed to deceive; we must not do the least evil that the greatest good may come",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Probably not, though it may have been irony or a test of the people",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "Not a falsehood but a hidden meaning, pointing to the holocaust he intended",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "all that remained unto Ahab",
-   "Ahab served Baal a little",
-   "a great sacrifice to Baal",
-   "in guile"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.89
-   }
-  },
-  "range": "17-19",
-  "pericope_label": "Samaria cleared, and the prophets of Baal summoned"
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains the holy convocation and the keeper of the garments."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott would \"sanctify a solemn meeting\" and canvasses the unique word for the vestry; Keil and Delitzsch argue for the temple wardrobe."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes the Baalites’ delight at the prospect of golden days again."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke derives \"vestry\" and notes that the robes of the two religions were easily distinguished."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does \"from one end to another\" picture?",
-    "sides": [
-     {
-      "position": "The rim of a vessel — the house was brimful",
-      "holders": [
-       "Keil and Delitzsch",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "From corner to corner",
-      "holders": [
-       "Gesenius (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "Head to head",
-      "holders": [
-       "Schulz (as reported by Ellicott)"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Whose wardrobe supplied the vestments?",
-    "sides": [
-     {
-      "position": "The temple of Baal’s, since his priests had their own sacred dress",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Jehu’s palace, supplying festal attire",
-      "holders": [
-       "Thenius (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "Neither — Jehu merely directs the priests to wear their own distinctive dress",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "sanctify a solemn assembly",
-   "full from one end to another",
-   "the vestry",
-   "vestments for all his worshippers"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.82
-   }
-  },
-  "range": "20-22",
-  "pericope_label": "A solemn assembly, a full house, and the vestments",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill infers that Jehonadab was let into the secret."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott locates the courts and renders the rough injunction literally; Keil and Delitzsch adopt the emended pointing."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marvels that the Baalites did not see the snare, and pictures the sealed exits."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke explains how the search looked like piety, citing the heathen custom of excluding the profane."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How should the threat to the guard be pointed?",
-    "sides": [
-     {
-      "position": "As a transitive — \"the man that letteth escape any of the men\"",
-      "holders": [
-       "Keil and Delitzsch",
-       "Thenius (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "As the received text has it, with the old versions",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "none of the servants of the LORD",
-   "a precaution that looked like reverence",
-   "fourscore men without",
-   "his life for his life"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.66
-   }
-  },
-  "range": "23-24",
-  "pericope_label": "Searching out the worshippers, and the eighty at the door"
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill assigns the burnt offering to the chief priest of Baal."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott prefers the Syriac plural, refuses Ewald, and gives \"city\" its sense of citadel; Keil and Delitzsch read the subject as the sacrificing priest."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds a grim symmetry in blood mingled with the sacrifices."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke censures the order of events and explains the ranks of the guard; Wesley takes the \"city\" for the temple outbuildings."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who offered the burnt offering?",
-    "sides": [
-     {
-      "position": "The priests of Baal",
-      "holders": [
-       "Gill",
-       "Keil and Delitzsch",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Jehu himself, in the character of an ardent Baal-worshipper",
-      "holders": [
-       "Ewald (as reported by Ellicott)",
-       "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is \"the city of the house of Baal\"?",
-    "sides": [
-     {
-      "position": "The citadel or stronghold of the temple, rushed into from the court",
-      "holders": [
-       "Ellicott",
-       "Sebastian Schmidt (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "A kind of holy of holies where the most sacred images were kept",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The temple outbuildings, numerous enough to be called a city",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "The sacred enclosure of the temple",
-      "holders": [
-       "Gesenius (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "as soon as he had made an end",
-   "the runners and the adjutants",
-   "the city of the house of Baal",
-   "blood mingled with sacrifice"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.96
-   }
-  },
-  "pericope_label": "The slaughter, and the citadel of the house of Baal"
- },
- "26": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the burned images for lesser deities or decorations and leaves Baal’s identity open."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the word pillars and quotes Cheyne on sacred pillars; Keil and Delitzsch distinguish the wooden attendants from the conical stone."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry runs the demolition together and reads the dunghill as a blotting out of remembrance."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke refuses to soften what the temple became."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was Jehu’s extirpation of Baal religious or political?",
-    "sides": [
-     {
-      "position": "Objectively lawful but subjectively selfish; his keeping Jeroboam’s worship proves policy, not zeal",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "A real extermination of Baal, with the calves left standing beside it",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "A genuine destruction, at least for the present, and a type of God’s triumph over all the gods of the heathen",
-      "holders": [
-       "Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "pillars burned",
-   "the conical stone of Baal",
-   "a draught house",
-   "Baal destroyed out of Israel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.63
-   }
-  },
-  "range": "26-28",
-  "pericope_label": "The pillars burned, the house made a draught house, and Baal destroyed"
- },
- "29": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reasons that the word came by a prophet and reports the Jewish guess."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott identifies the compiler’s qualifying formula; Keil and Delitzsch confine the commendation to the deed."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry answers Jehu’s critics with God’s \"well done\" and counts the generations against Ahab’s house."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke names the four descendants and calls them all the compensation Jehu had; Wesley limits the praise to what is expressed."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How far does the divine commendation reach?",
-    "sides": [
-     {
-      "position": "To the deed only, not the motives, as the following limitation shows",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "In part, and so far as is here expressed",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "To the deed, though whether Jehu acted from a good principle is justly questionable",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "It is qualified by the parenthetic verse about the calves",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who brought the word to Jehu?",
-    "sides": [
-     {
-      "position": "A prophet, supposed by the Jews to be Jonah the son of Amittai",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "Perhaps Elisha",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the sins of Jeroboam retained",
-   "thou hast done well",
-   "the fourth generation",
-   "wasteful and gainful sins"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.38
-   }
-  },
-  "range": "29-30",
-  "pericope_label": "The calves of Bethel and Dan, and four generations"
- },
- "31": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill applies the negligence to Jehu’s moral conversation and notes the irony of the timing."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott begins the paragraph here, explains the Assyrian alignment, and renders the cutting off of extremities; Keil and Delitzsch supply the unstated link to chastisement."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry divides the charge into want of care and want of zeal, and extends the blame to the people."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke says Jehu never made the law his study and prefers the margin’s \"cut off the ends\"."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does \"began to cut Israel short\" mean?",
-    "sides": [
-     {
-      "position": "To cut off part after part of Israelite territory",
-      "holders": [
-       "Ellicott",
-       "Keil and Delitzsch",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The wrath of the LORD began to be strong against Israel",
-      "holders": [
-       "the Targum and Vulgate (as reported by Ellicott)",
-       "Thenius (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "took no heed to walk in the law",
-   "the heedless are graceless",
-   "the LORD began to cut Israel short",
-   "Hazael on the whole border"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.88
-   }
-  },
-  "range": "31-32",
-  "pericope_label": "Jehu not careful to walk in the law, and Israel cut short"
- },
- "33": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill measures the reign and reports the chronicle formula."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott maps the conquered territory, dates it against Ewald, and reads the final \"in Samaria\" as emphasis; Keil and Delitzsch explain why the reign’s length comes last."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sees the brevity of the notice as a judgement on a king who took no heed to serve God."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke asks whether God designed that his decree should be executed by such means."
-   }
-  ],
-  "debates": [
-   {
-    "question": "When did Hazael make these conquests?",
-    "sides": [
-     {
-      "position": "At the outset of the reign, during the internal troubles",
-      "holders": [
-       "Ewald (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "Later — a man of Jehu’s energy must soon have restored domestic tranquillity",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Were the means of Ahab’s destruction of God’s appointing?",
-    "sides": [
-     {
-      "position": "The decree was his, but the means, or at least the manner, were not entirely of his appointing; much is attributed to God that he only permits",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "The commission the young prophet gave was very extensive",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Clarke",
-    "note": "He turns the chronicler’s silence into a character sketch, finding few parallels for Jehu’s barbarity and hypocrisy."
-   }
-  ],
-  "themes": [
-   "all the land of Gilead",
-   "Aroer on the Arnon",
-   "the rest of the acts of Jehu",
-   "twenty-eight years in Samaria"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-08",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1610,8 +378,1209 @@
     "checked_by": "self",
     "expansion": 0.36
    }
-  },
+  }
+ },
+ "10": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the word of the Lord as fulfilled by providence with men as instruments."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the speech quieted the people so that Jehu could go on; Ellicott notes the figure of falling to the earth and renders the last clause."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole asks why Elijah is named and separates the priests from the great men; Henry says God is not the author of sin yet serves his purposes by it, and that this is no precedent."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the obsequious great men fell too."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who were \"his priests\"?",
+    "sides": [
+     {
+      "position": "Court priests such as heathen kings had",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Chief officers of state, as the word is sometimes used",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "nothing of the word of the LORD falls",
+   "the great men and priests",
+   "no precedent"
+  ],
+  "range": "10-11",
+  "pericope_label": "Nothing of the word of the LORD falls, and the house of Ahab ends in Jezreel",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.66
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Keil and Delitzsch",
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch explain why Jehu's journey was not direct and what the brethren were; Ellicott takes Beth-eked as a shepherds' rendezvous and the brethren as kinsmen; Jamieson, Fausset and Brown take them as step-brothers seized as a danger to Jehu."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives meanings of Beth-eked and takes the brethren as brothers' sons."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes them as brothers' sons and shearing as feasting."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says \"brethren\" means relatives and that they had not heard the news."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who were Ahaziah's brethren?",
+    "sides": [
+     {
+      "position": "Sons of his brothers",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Step-brothers and kinsmen",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Kinsmen generally",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Beth-eked",
+   "the brethren of Ahaziah",
+   "a visit of courtesy"
+  ],
+  "range": "12-13",
+  "pericope_label": "Beth-eked, and the brethren of Ahaziah",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.37
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says they were of Ahab's house by their grandmother and cut off as idolaters."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke takes the pit as where sheep were washed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott renders the cistern and sets out why they were slain; Keil and Delitzsch narrate the seizing and slaying; Jamieson, Fausset and Brown give the fear of strengthening Ahab's party."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives compliance with 2 Kings 9:8 and fear of a claim or revenge; Henry gives three reasons and says God's justice is to be noticed."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why were the forty-two slain?",
+    "sides": [
+     {
+      "position": "As of Ahab's house by their grandmother",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "As a danger to Jehu's rule",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "take them alive",
+   "the pit of the shearing house",
+   "forty and two men"
+  ],
+  "pericope_label": "Taken alive and slain at the pit",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.42
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill calls Jehonadab a wise and good Kenite and sets out the exchange."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch describe the Rechabite rule and Jehu's purpose in honouring him; Jamieson, Fausset and Brown read \"give me thine hand\" as a league; Ellicott prefers the Septuagint wording and reads the hand as a pledge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole weighs who speaks \"If it be\"; Scofield notes the name Jonadab in Jeremiah 35; Henry asks \"Is thy heart right?\" of every reader."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke asks whether the hand was only a help into the chariot; Wesley says Jehonadab came to encourage Jehu."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did \"give me thine hand\" mean?",
+    "sides": [
+     {
+      "position": "A pledge or league",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A help into the chariot, to win esteem",
+      "holders": [
+       "Clarke",
+       "Gill (Ben Melech)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who says \"If it be\"?",
+    "sides": [
+     {
+      "position": "Jehu",
+      "holders": [
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Jehonadab, doubling his answer",
+      "holders": [
+       "Gill (Kimchi)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Jehonadab the Rechabite",
+   "Is thine heart right",
+   "give me thine hand"
+  ],
+  "pericope_label": "Jehonadab the son of Rechab gives Jehu his hand",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.18
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the invitation savours of vain glory and hypocrisy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Jehu boasted and wished to be seen, though we cannot judge; Poole takes it as a pledge to be judged by deeds."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke sets the boast against the calves and Jehu's conduct."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott notes the old faith's staunch adherent and the aged sheikh helped into the chariot; Keil and Delitzsch say Jehu honoured Jehonadab to exalt himself; Jamieson, Fausset and Brown say Jehu saw the advantage of his countenance."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was \"my zeal for the LORD\" sincere?",
+    "sides": [
+     {
+      "position": "Vain glory and hypocrisy",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A pledge to be tested by deeds",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "my zeal for the LORD",
+   "chariot and Jehonadab"
+  ],
+  "pericope_label": "\"Come with me, and see my zeal for the LORD\"",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.03
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the deceit cannot be justified though the intention was good."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the false words cannot be excused and that Jehonadab's agreement was an infirmity; Henry allows irony but judges the speech meant to deceive."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott notes the hidden meaning of Jehu's words and the word for subtilty; Keil and Delitzsch say the deed was right by the law but the motives selfish; Jamieson, Fausset and Brown say the plot accorded with the law but was politically motivated."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says Jehu meant no worship but the calves; Wesley says the words cannot be excused, evil is not to be done that good may come."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is Jehu's deceit excusable?",
+    "sides": [
+     {
+      "position": "No: a falsehood told for a good end",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Spoken as irony or hidden meaning",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What were Jehu's motives?",
+    "sides": [
+     {
+      "position": "Selfish and political, though the deed was lawful",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Ahab served Baal a little",
+   "a great sacrifice to Baal",
+   "subtilty",
+   "lawful deed, mixed motives"
+  ],
+  "range": "17-19",
+  "pericope_label": "Samaria cleared, and the prophets of Baal summoned",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.33
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill explains the solemn assembly, why all came and how the house held them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives three reasons the worshippers came, the third providential; Henry says the Baalites were glad and were deceived to destruction."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott explains sanctifying the assembly and the vestry; Keil and Delitzsch place the wardrobe in the Baal temple; Jamieson, Fausset and Brown picture robes of white byssus in a wardrobe of the temple."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke derives vestry and notes that priests of Baal had robes."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did every worshipper come?",
+    "sides": [
+     {
+      "position": "They thought Jehu sincere",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "They feared for their lives",
+      "holders": [
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "God's providence deceiving their minds",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose wardrobe held the vestments?",
+    "sides": [
+     {
+      "position": "The Baal temple's",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The king's palace",
+      "holders": [
+       "Thenius (as reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone in giving God's providence as a third reason they came."
+   }
+  ],
+  "themes": [
+   "solemn assembly for Baal",
+   "a full house",
+   "vestments for the worshippers"
+  ],
+  "range": "20-22",
+  "pericope_label": "A solemn assembly, a full house, and the vestments",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.41
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill thinks Jehonadab was in the secret and the search a pretence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole suggests the Baalites did not know Jehonadab and took the search as reverence; Henry says the deed was really righteous given the crime."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says the precaution suggests reverence to the Baalites; Keil and Delitzsch say Jehu stationed eighty guards with life for life."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke compares Callimachus and says the pretext was needed."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why the search for servants of the LORD?",
+    "sides": [
+     {
+      "position": "To spare any of the LORD's worshippers",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "To seem reverent toward Baal and avoid suspicion",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "search and look",
+   "eighty men without",
+   "life for the life of him"
+  ],
+  "range": "23-24",
+  "pericope_label": "Searching out the worshippers, and the eighty at the door",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.68
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch take \"he\" as the sacrificing priest and the runners as royal guards; Ellicott prefers the Syriac \"they\" and reads the city as the citadel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the burnt offering was by the chief priest, and reads the city as buildings; Henry sees just revenge in mingling blood with sacrifices."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke takes Jehu as offering the sacrifice and the city as a holy of holies; Wesley reads the city as buildings of the temple."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives four readings of the city and of \"cast them out\"."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who offered the burnt offering?",
+    "sides": [
+     {
+      "position": "The Baal priest",
+      "holders": [
+       "Keil and Delitzsch",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Jehu himself",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the city of the house of Baal\"?",
+    "sides": [
+     {
+      "position": "Buildings or chambers of the temple",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The temple citadel",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A holy of holies",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone in making Jehu himself the offerer."
+   }
+  ],
+  "themes": [
+   "the burnt offering",
+   "slay them",
+   "the city of the house of Baal"
+  ],
+  "pericope_label": "The slaughter, and the citadel of the house of Baal",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.41
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads lesser images and the draught house as a fit end."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch distinguish wooden columns from Baal's stone pillar and give the reform's verdict; Ellicott agrees on the pillars and calls the deed right in law but selfish in motive."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the chief image and notes that other houses fell too; Henry says Baal was destroyed for the present."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the draught house was the greatest degradation."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Jehu's reform sincere?",
+    "sides": [
+     {
+      "position": "Lawful and a fruit of the prophets, yet stopped half-way",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Right in deed, selfish in motive",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the pillars burned",
+   "a draught house",
+   "Baal destroyed out of Israel"
+  ],
+  "range": "26-28",
+  "pericope_label": "The pillars burned, the house made a draught house, and Baal destroyed",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.29
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Wesley",
+   "Adam Clarke",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives reasons for the calves and calls the deed materially good."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say Jehu would not take zeal beyond a point; Ellicott notes policy; Keil and Delitzsch say the sentence refers to the deed, not the motives."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole calls it hypocrisy and an inexcusable folly; Henry sees God's approval of the deed but a heart not right."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says his religion was superficial and \"done well\" only in part; Clarke lists the four descendants."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"Thou hast done well\" cover?",
+    "sides": [
+     {
+      "position": "The deed as such, not the motives",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the sins of Jeroboam",
+   "thou hast done well",
+   "four generations",
+   "the calves"
+  ],
+  "range": "29-30",
+  "pericope_label": "The calves of Bethel and Dan, and four generations",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.28
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says he was not careful of the law or sincere."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the law never suited his disposition or politics."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says he honoured Jehovah but kept Jeroboam's worship; Keil and Delitzsch say the reform stopped half-way and chastisement began."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole lists care, universality and sincerity as lacking; Henry says true conversion is from all sin and the heedless are graceless."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did Hazael cut Israel short?",
+    "sides": [
+     {
+      "position": "Because of Jehu's unfaithfulness",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     },
+     {
+      "position": "As the Lord began to straiten their borders",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "took no heed",
+   "all his heart",
+   "the Lord began to cut Israel short",
+   "Hazael"
+  ],
+  "range": "31-32",
+  "pericope_label": "Jehu not careful to walk in the law, and Israel cut short",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.68
+   }
+  }
+ },
+ "33": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the lands east of the Jordan and the close of Jehu's reign."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott gives the geography and notes the barbarity of Hazael; Keil and Delitzsch place the conquests within Jehu's reign and explain the order of the close."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole adds the cruelties of 8:12; Henry asks who slew all these and answers sin."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke distinguishes God's purpose from his permission."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Gilead and Bashan",
+   "Hazael's conquests",
+   "twenty and eight years"
+  ],
   "range": "33-36",
-  "pericope_label": "Hazael's conquests east of Jordan, and the close of Jehu's reign"
+  "pericope_label": "Hazael's conquests east of Jordan, and the close of Jehu's reign",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.84
+   }
+  }
  }
 }
