@@ -182,8 +182,8 @@ const CHECKS = [
       if (!v.querySelector('details')) bad.push('no list of every reference');
       if (v.compareDocumentPosition(document.querySelector('.bp-synthesis')) & Node.DOCUMENT_POSITION_FOLLOWING) bad.push('the verses come before the article');
       return bad; })()` },
-  { name: 'A long Biblepedia article', url: '/biblepedia/atonement/', ready: `document.querySelectorAll('.bp-synthesis h3').length > 3`,
-    test: `[...([...document.querySelectorAll('.bp-synthesis h3')].some((h) => h.textContent.length > 70) ? ['a heading has swallowed its paragraph'] : []), ...(document.querySelectorAll('.bp-synthesis li').length > 3 ? [] : ['the list is missing'])]` },
+  { name: 'A long Biblepedia article', url: '/biblepedia/atonement/', ready: `document.querySelectorAll('.bp-synthesis :is(h2,h3)').length > 3`,
+    test: `[...([...document.querySelectorAll('.bp-synthesis :is(h2,h3)')].some((h) => h.textContent.length > 70) ? ['a heading has swallowed its paragraph'] : []), ...(document.querySelectorAll('.bp-synthesis li').length > 3 ? [] : ['the list is missing'])]` },
   { name: 'Biblepedia points to the answer', url: '/biblepedia/marriage/', ready: `!!document.querySelector('#bp-asked-body a')`,
     test: `document.querySelector('#bp-asked-body a[href$="/biblepedia/q/divorce/"]') ? [] : ['Marriage does not point to the answer']` },
   // Plan Step 14: the written answers are Questions, a Biblepedia article type.
@@ -1547,7 +1547,7 @@ CHECKS.push({ name: 'Search window: a quoted verse comes first, Enter opens it',
 // (Mockup E): the connections chip says "3 links" and is 28 px tall; adding it moves no line.
 CHECKS.push({ name: 'Reader: connections chips say what they count, at a size to tap', url: '/read/?ref=John+3', phone: true, fresh: true, ready: `document.querySelectorAll('.reader-echo-marker').length > 3`,
   test: `(() => { const bad = [], m = [...document.querySelectorAll('.reader-echo-marker')];
-    const txt = (e) => (e.querySelector('.reader-echo-marker__count') || e).textContent.trim(), odd = m.filter(e => !/^\\d+ links?$/.test(txt(e))); if (odd.length) bad.push(odd.length + ' chips do not say "N links": ' + txt(odd[0]));
+    const txt = (e) => (e.querySelector('.reader-echo-marker__count') || e).textContent.trim(), odd = m.filter(e => !/^\\d+ links?$/.test(txt(e))); if (odd.length) bad.push(odd.length + ' chips do not say "N links": ' + txt(odd[0])); const named = m.filter(e => !(e.getAttribute('aria-label') || '').startsWith(txt(e))); if (named.length) bad.push(named.length + ' chips have a name that does not start with their words (WCAG 2.5.3): ' + named[0].getAttribute('aria-label'));
     const small = m.filter(e => e.getBoundingClientRect().height < 27.5); if (small.length) bad.push(small.length + ' chips under 28 px: ' + Math.round(small[0].getBoundingClientRect().height));
     return bad; })()` });
 // (Mockup F): the exact title match leads the Biblepedia dropdown, above the Questions, and Enter opens it.

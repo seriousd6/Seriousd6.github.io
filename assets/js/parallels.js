@@ -214,7 +214,7 @@ export function placeEchoCounts(resultsEl) {
     marker.className = 'reader-echo-marker';
     marker.type = 'button';
     marker.setAttribute('aria-expanded', 'false');
-    marker.setAttribute('aria-label', 'Connections: ' + n + ' for ' +
+    marker.setAttribute('aria-label', linksText(n) + ' for ' +
       ((verse.getAttribute('data-book') || '') + ' ' + verse.getAttribute('data-ch') + ':' + verse.getAttribute('data-v')).trim());
     marker.innerHTML = '<span class="reader-echo-marker__icon" aria-hidden="true">🔗</span>' +
       '<span class="reader-echo-marker__count" aria-hidden="true">' + linksText(n) + '</span>';
@@ -336,7 +336,7 @@ function _markEchoVerses(allEntries) {
         marker.type = 'button';
         marker.setAttribute('aria-expanded', 'false');
         marker.setAttribute('aria-label',
-          'Connections: ' + items.length + ' for ' + verseRef);
+          linksText(items.length) + ' for ' + verseRef);
         marker.innerHTML =
           '<span class="reader-echo-marker__icon" aria-hidden="true">🔗</span>' +
           '<span class="reader-echo-marker__count" aria-hidden="true">' + linksText(items.length) + '</span>';

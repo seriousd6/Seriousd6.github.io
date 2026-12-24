@@ -253,9 +253,9 @@ function _sectionShell(id, title, defaultCollapsed) {
   var stored = _collapsedMap();
   var isC = Object.prototype.hasOwnProperty.call(stored, id) ? !!stored[id] : !!defaultCollapsed;
   return '<section class="study-section" data-sec="' + id + '">' +
-    '<button type="button" class="study-sec-toggle" aria-expanded="' + (isC ? 'false' : 'true') + '" aria-controls="' + id + '">' +
+    '<h2 class="study-sec-h"><button type="button" class="study-sec-toggle" aria-expanded="' + (isC ? 'false' : 'true') + '" aria-controls="' + id + '">' +
       '<span class="study-sec-chevron" aria-hidden="true">▾</span>' +
-      '<span class="study-sec-title">' + _esc(title) + '</span></button>' +
+      '<span class="study-sec-title">' + _esc(title) + '</span></button></h2>' +
     '<div class="study-sec-body" id="' + id + '"' + (isC ? ' hidden' : '') + '></div></section>';
 }
 function _wireToggles() {
@@ -765,7 +765,7 @@ function _fillMaps(bookId, bookName, ch, key, hostEl) {
         }).join('') + '</div>';
       }
       html += '<div class="study-period">' +
-        (periods.length > 1 ? '<h4 class="study-period__head">Period ' + (idx + 1) + '</h4>' : '') +
+        (periods.length > 1 ? '<h3 class="study-period__head">Period ' + (idx + 1) + '</h3>' : '') +
         '<div class="study-period__annot">' + annot + '</div>' +
         '<div class="study-map" id="sd-map-' + idx + '" role="img" aria-label="Map of regional powers and places"></div>' +
         legend + jLegend + '</div>';
@@ -932,7 +932,7 @@ function _fillConnections(bookId, bookName, ch, key) {
       var grp = document.createElement('div');
       grp.className = 'study-conn__group';
       var lead = topX.slice(0, 5), more = topX.slice(5);
-      grp.innerHTML = '<h4 class="study-conn__head">Cross-references</h4>' +
+      grp.innerHTML = '<h3 class="study-conn__head">Cross-references</h3>' +
         '<ol class="study-xref-top">' + lead.map(function (t) {
           return '<li class="study-xref-top__item"><a class="ref study-conn__ref" data-ref="' + _esc(t) + '">' + _esc(t) + '</a>' +
             '<span class="study-xref-top__from"> (from v.' + _esc(xrefFrom[t]) + ')</span>' +
@@ -972,7 +972,7 @@ function _fillConnections(bookId, bookName, ch, key) {
     if (entries.length) {
       var eg = document.createElement('div');
       eg.className = 'study-conn__group';
-      eg.innerHTML = '<h4 class="study-conn__head">Echoes &amp; allusions</h4>';
+      eg.innerHTML = '<h3 class="study-conn__head">Echoes &amp; allusions</h3>';
       host.appendChild(eg);
       renderEchoCardsGrouped(entries, eg);
     }
@@ -1855,16 +1855,16 @@ function _fillWordDetail(code, lang, host) {
         (lx.pronounce ? '<span class="study-word__pron">' + _esc(lx.pronounce) + '</span>' : '') +
         '<span class="study-word__code">' + _esc(code) + '</span></div>' +
       (gloss ? '<p class="study-word__gloss">' + _esc(gloss) + '</p>' : '') +
-      (def ? '<div class="study-word__block"><h4>Definition</h4><p>' + _esc(def) + '</p></div>' : '') +
+      (def ? '<div class="study-word__block"><h3>Definition</h3><p>' + _esc(def) + '</p></div>' : '') +
       (s.deriv ? '<p class="study-word__deriv">' + _esc(s.deriv) + '</p>' : '') +
       lexSlot(code) +
       '</div>';
 
-    html += '<div class="study-word__block"><h4>In this passage' + (here.length ? ' (' + here.length + ')' : '') + '</h4>' +
+    html += '<div class="study-word__block"><h3>In this passage' + (here.length ? ' (' + here.length + ')' : '') + '</h3>' +
       (here.length ? '<div class="study-word__refs">' + here.map(_refChip).join('') + '</div>'
                    : '<p class="study-empty">No occurrences in this chapter.</p>') + '</div>';
 
-    html += '<div class="study-word__block"><h4>All occurrences (' + (refsData.count || refs.length) + ')</h4>' +
+    html += '<div class="study-word__block"><h3>All occurrences (' + (refsData.count || refs.length) + ')</h3>' +
       '<div class="study-word__refs" id="sd-word-all">' + refs.slice(0, 40).map(_refChip).join('') + '</div>' +
       (refs.length > 40 ? '<button type="button" class="study-word__more" id="sd-word-more">Show all ' + refs.length + '</button>' : '') + '</div>';
 
@@ -1889,7 +1889,7 @@ function _fillWordDetail(code, lang, host) {
 function _bookSec(title, content) {
   return content
     ? '<details class="study-book__sec" open>' +
-        '<summary class="study-book__sechead"><span class="study-book__chev" aria-hidden="true">▾</span><h4>' + _esc(title) + '</h4></summary>' +
+        '<summary class="study-book__sechead"><span class="study-book__chev" aria-hidden="true">▾</span><h3>' + _esc(title) + '</h3></summary>' +
         '<div class="study-book__secbody">' + content + '</div>' +
       '</details>'
     : '';
@@ -1934,7 +1934,7 @@ function _renderBookDetailsBlade(params, body) {
     html += _bookSec('Christ connection', intro.christ_connection ? '<p>' + _esc(intro.christ_connection) + '</p>' : '');
     if (intro.themes_detail && intro.themes_detail.length)
       html += _bookSec('Themes in depth', intro.themes_detail.map(function (t) {
-        return '<div class="study-book__td"><h5>' + _esc(t.title || '') + '</h5><p>' + _esc(t.text || '') + '</p></div>';
+        return '<div class="study-book__td"><h4>' + _esc(t.title || '') + '</h4><p>' + _esc(t.text || '') + '</p></div>';
       }).join(''));
 
     if (!intro.title && !ctx) html += '<p class="study-empty">No details available for this book.</p>';
@@ -2191,7 +2191,7 @@ function _renderBiblepediaBlade(params, body) {
   var lastTier = -1;
   rows.forEach(function (r) {
     if (showHeaders && r.tier !== lastTier) {
-      html += '<h4 class="study-bp-tier">' + _BP_TIER_LABELS[r.tier] + '</h4>';
+      html += '<h3 class="study-bp-tier">' + _BP_TIER_LABELS[r.tier] + '</h3>';
       lastTier = r.tier;
     }
     html += _bpCardHtml(r.a);
@@ -2427,7 +2427,7 @@ function _fillPlaceTimeLists(nav, body) {
     var powersAtT = (periods.length && periods[0].t != null) ? _powersAt(powers, periods[0].t) : [];
 
     var html = '';
-    html += '<div class="study-pt__sec"><h4>Places in this passage</h4>';
+    html += '<div class="study-pt__sec"><h3>Places in this passage</h3>';
     if (detected.length) {
       html += '<div class="study-pt__places">' + detected.map(function (d) {
         var p = d.place;
@@ -2446,7 +2446,7 @@ function _fillPlaceTimeLists(nav, body) {
     }
     html += '</div>';
 
-    html += '<div class="study-pt__sec"><h4>When</h4>';
+    html += '<div class="study-pt__sec"><h3>When</h3>';
     if (periods.length && periods[0].era) {
       html += '<div class="study-pt__periods">' + periods.map(function (pr) {
         var link = _TIMELINE_URL + '?era=' + encodeURIComponent(pr.era);

@@ -234,6 +234,10 @@ function _bpPageFetch(slug) {
 var _bpTagIdxLoading = null;
 // Whether the index in memory carries the w (word data) marks: the light files do; the full index does not.
 var _bpWordsSrc = null, _bpWordsFlag = false;
+function _bpIntroHeadings(html) {   // as src/pages/biblepedia/[slug]/index.astro introHeadings: h3 under h1 → h2 that looks like h3
+  if (!html || /<h2[\s>]/.test(html)) return html;
+  return html.replace(/<h3(\s[^>]*)?>/g, function (m, a) { return '<h2 class="bp-intro-h"' + (a || '') + '>'; }).replace(/<\/h3>/g, '</h2>');
+}
 function _bpIdxFlagsWords() {
   if (_bpWordsSrc !== _bpIdxData) { _bpWordsSrc = _bpIdxData; _bpWordsFlag = !!(_bpIdxData && _bpIdxData.some(function (e) { return e.w; })); }
   return _bpWordsFlag;
@@ -1798,7 +1802,7 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   // Build body HTML: synthesis + link tables + source sections
   var html = '';
   if (bpArticle && bpArticle.intro) {
-    html += '<div class="bp-synthesis">' + bpArticle.intro + '</div>';
+    html += '<div class="bp-synthesis">' + _bpIntroHeadings(bpArticle.intro) + '</div>';
   }
   // Region hero map: the centerpiece of a region article. A mount point goes here (right after the
   // intro, ABOVE the member tables) and is filled async by _renderRegionMap once Leaflet + coords

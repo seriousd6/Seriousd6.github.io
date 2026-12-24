@@ -70,6 +70,13 @@ const readerHref = (ref) => `/read/?ref=${encodeURIComponent(ref)}`;
 // Only about half the articles have original-language word data; the page says which, so the script asks only for files that exist.
 const slug = Astro.params.slug;
 const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug}.json`));
+// An intro's own subheadings are h3 under the page's h1 (1,511 articles, no h2 between): heading order (WCAG 1.3.1,
+// axe heading-order). Drawn as h2 with the h3 look (.bp-intro-h), only when the intro has no h2 of its own.
+// Same rule in biblepedia.js _bpIntroHeadings for an article opened in place.
+function introHeadings(html) {
+  if (!html || /<h2[\s>]/.test(html)) return html;
+  return html.replace(/<h3(\s[^>]*)?>/g, (m, a) => '<h2 class="bp-intro-h"' + (a || '') + '>').replace(/<\/h3>/g, '</h2>');
+}
 ---
 
 <Base entry="biblepedia" title={`${term} — Biblepedia — Kingdom Bible Study`} description={description} footer={false}>
@@ -111,7 +118,7 @@ const hasWords = fs.existsSync(path.resolve('./data/biblepedia/strongs', `${slug
               <ul class="bp-q-list">{qcard.many.map(a => <li><a href={questionUrl(a.slug)}>{a.question}</a></li>)}</ul>
             </div>
           )}
-          <div class="bp-synthesis" set:html={rewriteLinks(article.intro)} />
+          <div class="bp-synthesis" set:html={introHeadings(rewriteLinks(article.intro))} />
           {pageData.verses && <section id="verses" class="bp-verses" set:html={versesHtml(pageData.verses, term, '/read/')} />}
         </div>
         <aside class="bp-article__sidebar">
