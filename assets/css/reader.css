@@ -33,6 +33,13 @@
   .reader-layout--notes-open { grid-template-columns: minmax(0, 1fr) 400px; }
 }
 
+/* UX review mockup D: on a computer the reading column keeps to about 70 characters a line (it ran
+   to 110), its controls above it at the same width; the side panel takes the room beside it.
+   The commentary view keeps the full width: it sets two columns of its own. */
+@media (min-width: 1024px) {
+  .reader-layout:not(.reader-layout--comm-mode) .reader-main { max-width: 46rem; width: 100%; margin-inline: auto; }
+}
+
 /* Chapter sidebar: hidden by default; shown when .reader-layout--with-sidebar is set */
 .reader-sidebar { display: none; }
 
@@ -2543,18 +2550,23 @@ mark.ri-word-hl {
 .ri-popover[hidden] { display: none; }
 .ri-popover__close {
   position: absolute;
-  top: 0.4rem;
-  right: 0.55rem;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px; /* a full 44 px close target (Apple HIG; UX review mockup E) */
+  display: grid;
+  place-items: center;
   background: none;
   border: none;
   cursor: pointer;
-  font-size: 0.9rem;
+  font-size: 1.05rem;
   color: var(--color-muted);
   line-height: 1;
-  padding: 0.15rem 0.3rem;
+  padding: 0;
 }
 .ri-popover__close:hover { color: var(--color-text); }
 .ri-popover__header {
+  padding-right: 2rem; /* clear of the 44 px close button */
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -4022,6 +4034,19 @@ body.bsw-columns-on .reader-result-group__text--para .reader-para {
   font-size: max(0.66em, var(--type-mark));
   font-weight: 700;
 }
+/* UX review mockup E: a 28 px chip that says "3 links", its tap area 44 px tall. It sits on the
+   line, not raised, and stays shorter than the reader's line so adding it moves no line down. */
+.reader-echo-marker {
+  vertical-align: 0.1em;
+  min-height: 1.75rem;
+  padding: 0 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  line-height: 1;
+  white-space: nowrap;
+}
+.reader-echo-marker::after { inset: -8px -4px; }
+.reader-echo-marker__count { font-size: 0.75rem; font-weight: 600; }
 
 /* ══════════════════════════════════════════════════════════════════════════
    Daylight increment 2 — consolidated reader toolbar.
