@@ -2,12 +2,13 @@
  "1": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Charles Ellicott"
   ],
   "range": "1-13",
   "pericope_label": "Joshua gathers Israel at Shechem and rehearses the acts of God",
@@ -15,37 +16,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill treats the summons as a second assembly of the same representatives, cites Abarbinel on why Joshua recalled them, and reads the taking of Abraham as a calling by grace; Calvin makes free adoption the hinge of the address, dismissing the Jewish legends that would give Abraham a piety of his own and reading the hornets as the miracle no man could claim."
+    "summary": "Gill and Calvin read the ancestors' idolatry as showing grace that took Abraham, not merit that sought it, and Gill reads the hornet as insects sent by the Lord."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds in Joshua's renewed strength a sign that no one's work for God is done till life is done, sees Abraham as a brand snatched from the burning and an instance of God justifying the ungodly, and dwells on the mercy that recorded Israel's crying rather than their murmuring at the sea."
+    "prevalence": "several",
+    "summary": "Henry reads a sermon of doctrine and application, grace that justifies the ungodly, and a protected wilderness; Poole answers how Balak could be said to have warred."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke states the Shechem-and-Shiloh difficulty at its sharpest and canvasses the Septuagint reading, Shuckford and Mede before settling it by the ark's portability, and reads Balak's war as prosecuted by curses and by Midian's women; Wesley gives the two purposes of the assembly and reckons how many of the elders had seen Egypt with their own eyes."
+    "summary": "Clarke finds Abraham probably an idolater and reads the place as Shechem with the ark brought there; Wesley says it was to prevent boasting in worthy ancestors."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch lay out the two-part structure of the address and trace its Exodus vocabulary back to the promise at Moses' call, and Ellicott glosses the flood as the river and takes the hornets literally."
+    "summary": "Keil and Delitzsch chose Shechem for its patriarchal memories and read the hornets as a figure for terror; Ellicott reads the hornet literally and the two kings as Sihon and Og."
    }
   ],
   "debates": [
-   "Whether the assembly stood before God at Shechem or at Shiloh, and whether the ark was brought to them"
+   {
+    "question": "Was Abraham an idolater before his call?",
+    "sides": [
+     {
+      "position": "Both Abraham and Nahor were idolaters, and grace alone lifted them",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Not deeply sunk in idolatry, though not wholly free of it, and the matter cannot be settled",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Were the hornets literal or a figure?",
+    "sides": [
+     {
+      "position": "Literal insects, sent when Israel was fighting",
+      "holders": [
+       "Ellicott",
+       "Wesley",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Either a figure for terrors and plagues, or literal",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the rabbinic accounts of Abraham breaking Terah's idols or refusing to worship the Chaldean fire, since the text leaves him under the same guilt as his fathers"
+   {
+    "voice": "John Calvin",
+    "note": "His setting aside of a Jewish tradition that Abraham left his country for refusing the Chaldean fire."
+   }
   ],
   "themes": [
-   "covenant renewal",
-   "free grace",
-   "idolatry",
-   "the exodus",
-   "providence",
-   "shechem"
+   "Shechem and the ark",
+   "the fathers served other gods",
+   "Abraham taken by grace",
+   "the Red Sea",
+   "Balak and Balaam",
+   "the hornet",
+   "a land not laboured for"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -53,8 +99,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -71,20 +117,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
+   "John Calvin",
    "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "14-18",
   "pericope_label": "Choose you this day whom ye will serve, and the people answer",
@@ -92,41 +140,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill roots the fear of the Lord in a sense of his goodness, and Calvin faces the scandal of the offer head-on, arguing that Joshua speaks by the Spirit to expose a zeal that builds without a foundation, and that the people's unprompted answer is what makes the covenant binding."
+    "summary": "Gill reads fear of the Lord's goodness and a choice that only tested the people; Calvin reads a freedom that let them bind themselves by their own consent, guided by the Spirit."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry stages the verse as an election between Jehovah and the rival attractions of antiquity and good fellowship, holds that religion may safely be referred to any free thought, and presses Joshua's resolution for his household as a pattern of leading before requiring."
+    "prevalence": "several",
+    "summary": "Henry reads a choice made reasonably and resolutely, with a household that would follow Joshua; Poole and Wesley read choose as a rhetorical call, not a leave to serve idols."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke catalogues the Chaldean, Egyptian and Canaanite gods still kept among them and quotes Trapp on the multitude's readiness to turn with the stream; Wesley denies that any real liberty was offered, since the law of Moses bound both Joshua and the people, and explains why the older idols were the more dangerous."
+    "summary": "Clarke reads a free service as the only true service, finds hidden idols named, and allows that the people were then sincere."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch ground the offer in the nature of true worship, which cannot be commanded into being, and hear the first commandment behind the people's reply; Ellicott glosses Jehovah as the covenant name, notes that Joshua's line ends with him, and judges the people's answer to have missed Joshua's point."
+    "summary": "Keil and Delitzsch read the people's answer as recalling the first commandment; Ellicott reads an answer that missed Joshua's point; Jamieson, Fausset and Brown suspect private idolatry."
    }
   ],
   "debates": [
-   "Whether the offer of a choice was genuine, a rhetorical probation, or an insinuation that left no liberty at all"
+   {
+    "question": "Were idols still among the people?",
+    "sides": [
+     {
+      "position": "Some practised idolatry in private, as the call to put away the gods shows",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "They could not have been openly idolaters, given Joshua's testimony and their zeal against the eastern tribes",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did Joshua leave the choice open?",
+    "sides": [
+     {
+      "position": "Not at liberty to refuse, but a call that binds them faster by their own choice",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Truly free, so that none could later claim compulsion",
+      "holders": [
+       "Calvin",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reads the people's protest as a failure of understanding, where the other sources take it as sincere"
+   {
+    "voice": "Adam Clarke",
+    "note": "His list of the gods of the Chaldeans, Egyptians and Canaanites, and his remark on image worship."
+   }
   ],
   "themes": [
-   "choice",
-   "idolatry",
-   "covenant",
-   "household religion",
-   "perseverance"
+   "fear and serve him",
+   "put away the gods",
+   "choose this day",
+   "as for me and my house",
+   "the people's answer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -144,19 +235,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "19": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
    "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Charles Ellicott"
   ],
   "range": "19-24",
   "pericope_label": "Ye cannot serve the LORD, and the people bind themselves",
@@ -164,37 +256,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin defends the harshness as an obtestation meant to rouse a sluggish people rather than drive them off, confines the warning about forgiveness to gross apostasy, and reads the strange gods as inclinations rather than images, noting from Judges how soon the promise faded; Gill takes the threat as Joshua's jealousy over a people he knew to be prone."
+    "summary": "Gill reads ye cannot as inability without grace and a warning against trust in works; Calvin reads a harsh word meant to rouse a sluggish people, and idols of the inclination rather than the house."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a moral impossibility or great difficulty, put to make them considerate, and some idols secretly kept."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke canvasses and rejects a textual emendation that would soften the saying, turns the self-witness into the formula of conscience as witness, judge and executioner, and urges that reformation begin at once; Wesley reads the impossibility as moral rather than absolute and thinks images really were still kept."
+    "summary": "Wesley and Clarke read a difficulty, not an impossibility, to be met by the gracious help of God sought at once."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch treat the exchange as a legal transaction in which the people's own testimony would convict them, and prefer to read the strange gods as idols of the heart; Ellicott grounds the whole warning in Israel's habit of serving Jehovah alongside the gods of other nations, and observes that nothing was actually done in obedience to Joshua's command."
+    "summary": "Keil and Delitzsch read the people unable by resolution alone and without grace, and the idols as idols of the heart; Ellicott reads a God who will not be served as one among many."
    }
   ],
   "debates": [
-   "Whether the strange gods to be put away were real images still kept or the inclination of the heart"
+   {
+    "question": "In what sense could they not serve the Lord?",
+    "sides": [
+     {
+      "position": "Not by their own strength and without grace, being unable to serve perfectly",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A moral impossibility or great difficulty, not an absolute one",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Calvin",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Were idols actually in their houses?",
+    "sides": [
+     {
+      "position": "Idols brought from Egypt or taken in Canaan and secretly kept",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Idols of the heart, since none were brought out as at Shechem before",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports an emendation reading 'ye shall not cease to serve' which he judges ingenious but unsupported by any manuscript"
+   {
+    "voice": "John Calvin",
+    "note": "His observation that if their houses were still polluted we see how readily men indulge vices they pursue in others with inexorable severity."
+   }
   ],
   "themes": [
-   "holiness of god",
-   "jealousy",
-   "covenant",
-   "idolatry",
-   "conscience",
-   "apostasy"
+   "ye cannot serve the Lord",
+   "a holy and jealous God",
+   "he will turn and do you hurt",
+   "witnesses against yourselves",
+   "put away the strange gods",
+   "the people's third answer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -212,19 +352,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
    "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Charles Ellicott"
   ],
   "range": "25-28",
   "pericope_label": "The covenant made, written in the book, and the great stone set up",
@@ -232,29 +373,76 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin identifies the statute and ordinance with the law of Moses rather than any new speech, explains the stone as a memorial for what lies forgotten in unopened books, and ends on the melancholy note that so solemn a covenant held for only a few years; Gill reads the dismissal as Joshua's final leave-taking."
+    "summary": "Gill and Calvin read a renewal of the law of Moses, the stone as a memorial before the ark, and a covenant too soon forgotten."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives two readings of the statute and ordinance and reads the stone's hearing as a figure."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke glosses the idiom of cutting a covenant as alluding to sacrifice, places the writing in a blank column of the great law-roll, and grounds the stone's testimony in its permanence; Wesley makes the statute binding on posterity and explains the figure of a stone that hears."
+    "summary": "Clarke reads cutting the covenant with a sacrifice and a writing in the great roll; Wesley reads the writing as taken from the volume in the ark and set in this book."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch treat the day as a renewal of Sinai on the model of Moses in Moab and refuse to identify the sanctuary at Shechem with the ark; Ellicott defines the covenant as one against tolerating idolatry and reads Joshua's writing as the second authorial signature in the Old Testament, evidence that Scripture was conceived as one book from the first."
+    "summary": "Keil and Delitzsch read a renewal of the Sinai covenant, a document placed in the law-book, and the sanctuary as the holy place under Shechem's oak; Ellicott reads a covenant against idolatry and the second signature in Scripture."
    }
   ],
   "debates": [
-   "Whether the sanctuary of the Lord at Shechem means the ark brought there for the ceremony"
+   {
+    "question": "What was the sanctuary by the oak?",
+    "sides": [
+     {
+      "position": "The ark brought to Shechem for the occasion",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The holy place under the oak where Abraham built an altar and Jacob buried idols",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What was the statute and ordinance?",
+    "sides": [
+     {
+      "position": "The law of Moses, renewed",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The covenant itself, set as a binding statute",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "His reading of Joshua's writing as the second signature among the sacred writers, after Moses and before Samuel, in the one book of the law of God."
+   }
+  ],
   "themes": [
-   "covenant renewal",
-   "scripture",
-   "memorial",
-   "witness",
-   "idolatry"
+   "the covenant at Shechem",
+   "statute and ordinance",
+   "written in the book of the law",
+   "the great stone under the oak",
+   "the stone that heard"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -262,7 +450,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -280,19 +468,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "29": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Charles Ellicott"
   ],
   "range": "29-31",
   "pericope_label": "The death and burial of Joshua, and Israel faithful while he lived",
@@ -300,36 +488,55 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin turns the title servant of the Lord against the generation that soon abandoned him, hears in the dating of Israel's fidelity a tacit announcement of its end, and generalises the pattern into a law of church history; Gill explains the burial custom and treats the Greek addition about the circumcision knives as unfounded."
+    "summary": "Gill places the death within the year of the assembly, and Calvin reads Israel's service as bound to Joshua's life and an inconstancy that followed."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry frames the chapter's close as triumphs ending in funerals, weighs Joshua's title against the same title given Moses, and collects the tradition of the quaking hill and Bishop Patrick's note that no days of mourning were kept."
+    "summary": "Henry sees a book that began with triumphs ending in funerals, a servant equal to Moses in faithfulness, and a gospel church kept by Christ, our Joshua."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke dates the death soon after the assembly, reports Augustine's witness to the Greek addition about the stone knives, wonders at the absence of public mourning, and distinguishes the private idolatry that persisted from the public idolatry that did not."
+    "summary": "Clarke reads a death soon after the assembly, a burial with no public mourning recorded, and private idolatry without public idolatry."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch explain why no successor was appointed and record that Joshua's labours held while his generation lived; Ellicott infers from the surviving elders that his death was comparatively early and likens the period to a primitive Church whose brevity matches that of the Roman one."
+    "summary": "Keil and Delitzsch read Joshua's labours as bearing fruit in his lifetime and the elders'; Ellicott sees an early death and a short-lived obedience."
    }
   ],
   "debates": [
-   "Whether Joshua's death at a hundred and ten was a full age or a comparatively early one"
+   {
+    "question": "How long did Joshua live after entering Canaan?",
+    "sides": [
+     {
+      "position": "About seventeen years",
+      "holders": [
+       "Henry (citing Lightfoot)"
+      ]
+     },
+     {
+      "position": "Twenty-seven or twenty-eight, by the Jewish chronologers",
+      "holders": [
+       "Henry (reporting them)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill rejects as unfounded the Greek addition about the circumcision knives which Clarke reports with Augustine's support"
+   {
+    "voice": "Matthew Henry",
+    "note": "His note that no days of mourning are recorded for Joshua, as there were for Moses and Aaron, and what the fathers made of it."
+   }
   ],
   "themes": [
-   "death",
-   "faithfulness",
-   "leadership",
-   "apostasy",
-   "burial"
+   "Joshua dead at a hundred and ten",
+   "buried at Timnath-serah",
+   "the servant of the Lord",
+   "Israel served all his days",
+   "the elders who outlived him"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -337,7 +544,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -355,18 +562,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "32": {
   "voices": [
    "John Gill",
-   "John Calvin",
+   "Keil and Delitzsch",
    "Adam Clarke",
+   "John Calvin",
    "John Wesley",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "32-33",
   "pericope_label": "The bones of Joseph buried at Shechem, and the death of Eleazar",
@@ -374,35 +584,79 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin weighs the choice of burial-place, sets a censure on the people's delay beside the mark of respect, corrects a confused name in Stephen's speech, and closes his commentary on burial as a symbol of the resurrection; Gill reconciles the two attributions of carrying up the bones and preserves the Samaritan Chronicle's account of Eleazar's end."
+    "summary": "Gill places the burial after Ephraim's settlement and reports who wrote the last verses; Calvin reads the burial as owing to Israel's slowness and as a sign of the resurrection."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley recalls Joseph's two-hundred-year-old charge and suggests the whole assembly was convened partly to bury him, making the chapter a funeral sermon and a farewell at once; Clarke dates the burial to the completed conquest, reports the long Septuagint addition, and argues from Caesar, Homer and Virgil that a continuation by another hand impugns nothing."
+    "summary": "Clarke dates the burial to the end of the conquest, reads a grant to Phinehas in respect of his zeal, and says the last six verses were added by another hand; Wesley thinks Shechem was chosen to bury Joseph."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a burial in the field near Shechem and a hill given to Phinehas near the ark at Shiloh."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott names Eleazar and Joshua the Moses and Aaron of their period, notes that nothing personal survives of the counsellor at whose word Joshua went out and came in, explains the grant in Ephraim by the tabernacle at Shiloh, and judges that strict obedience largely died with them."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch place Joseph's burial after the division of the land and Eleazar's death last; Ellicott reads Eleazar as Joshua's counsellor; Jamieson, Fausset and Brown read venerable relics carried through the desert."
    }
   ],
   "debates": [
-   "When the bones of Joseph were actually buried, and whether the notice implies a rebuke of delay"
+   {
+    "question": "Who wrote the closing verses of the book?",
+    "sides": [
+     {
+      "position": "Another hand, perhaps Eleazar, Phinehas or Samuel, as with Moses and the end of Deuteronomy",
+      "holders": [
+       "Clarke",
+       "Gill (reporting the Talmudists)"
+      ]
+     },
+     {
+      "position": "Joshua wrote his own book, and the last verses a different hand",
+      "holders": [
+       "Gill (reporting the Talmudists)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When was Joseph buried?",
+    "sides": [
+     {
+      "position": "After the conquest, when each tribe had its inheritance",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     },
+     {
+      "position": "At the assembly of verse 1, perhaps",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "His thought that the many mentions of burial in Scripture owe to its being a symbol of the future resurrection."
+   }
+  ],
   "themes": [
-   "burial",
-   "resurrection",
-   "promises kept",
-   "priesthood",
-   "authorship of scripture",
-   "decline"
+   "Joseph's bones at Shechem",
+   "the field Jacob bought",
+   "the death of Eleazar",
+   "the hill of Phinehas",
+   "who wrote the end of the book"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -420,8 +674,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.01
    }
   }
  }

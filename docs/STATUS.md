@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-23 (Step 8 second synthesis refresh: Joshua 21–24 live (batch 159, 58 passages); Joshua complete. N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Joshua 19–20 and Judges 1–5 live (batches 158 and 160, 58 passages). N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Joshua 11–18 live (batches 156–157, 76 passages). N - theology's changes are in.)
 > 2026-12-23 (Step 8 second synthesis refresh: Joshua 6–10 live (batch 155, 33 passages). N - theology's changes are in.)

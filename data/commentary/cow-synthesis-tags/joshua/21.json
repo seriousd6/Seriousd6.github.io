@@ -2,41 +2,68 @@
  "1": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "John Calvin",
-   "John Wesley"
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry rests the claim on the precept rather than merit, and turns it into a standing rule that those who preach the gospel should live of it."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sets the moment after the tribal division and the cities of refuge; Calvin judges the delay disgraceful to Israel, who needed reminding of a plain command."
+    "summary": "Gill sets the Levites' claim after the division of the land and the choice of the cities of refuge; Calvin thinks they were neglected until they pleaded."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch explain why the cities of refuge came first and the family branches of Levi; Jamieson, Fausset and Brown see the claim as part of the same division."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the Levites as forward in their claim and the moment as the proper season for it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke lays out the three Levite families and the warrant of Numbers 35; Wesley names the heads then living."
+    "summary": "Wesley and Clarke name the three families, with Aaron's house as a fourth, and the command of Numbers 35."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Were the Levites overlooked until they spoke?",
+    "sides": [
+     {
+      "position": "Probably neglected until they pleaded, the people erring from carelessness",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "They came forward as deputed heads to draw the lots appointed to them, not because they were forgotten",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the Levites' petition",
-   "maintenance of ministers",
-   "the divine precept",
-   "narrative order"
+   "the heads of the Levites",
+   "neglect or forwardness",
+   "order of the cities of refuge",
+   "the three families of Levi"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -54,7 +81,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.21
    }
   }
  },
@@ -62,37 +89,44 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Matthew Henry",
    "John Wesley"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch set out the family structure of Levi that governs the whole distribution."
+    "summary": "Henry builds the Levites' claim on the divine precept, not on merit, and draws a rule for the support of ministers."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill fixes the place at Shiloh, where the tabernacle stood and the lot was being cast."
+    "summary": "Gill places the speech at Shiloh and ties it to the command of Numbers 35:2."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the words as the Levites' deputation to draw lots for the forty-eight cities."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley reads 'the Lord commanded' as binding beyond its occasion."
+    "summary": "Wesley draws the same rule for ministers from the Levites' appeal to the command."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "Shiloh",
-   "the command by Moses",
-   "suburbs for cattle"
+   "the divine command",
+   "maintenance of ministers",
+   "patience in being served last"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -110,7 +144,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.17
+    "expansion": 3.65
    }
   }
  },
@@ -118,33 +152,40 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes Israel raised no objection and gave freely out of inheritances just received."
+    "summary": "Gill says the tribes agreed among themselves how many cities and which, and that Joshua cast the lots among the Levite families."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads cheerful obedience and the lot as divine designation; Wesley argues the Levites held absolute dominion of the suburbs, not merely their use."
+    "summary": "Clarke and Wesley stress cheerful obedience and the scattering of the Levites to teach the law."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry reason that the burden was shared and the gift made as an offering at God's command."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Israel's compliance",
+   "the gift of the cities",
    "the lot",
-   "dispersion for teaching",
-   "dominion of the suburbs"
+   "Levites dispersed as teachers",
+   "suburbs held in full right"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -162,7 +203,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.35
+    "expansion": 0.74
    }
   }
  },
@@ -172,37 +213,44 @@
    "Keil and Delitzsch",
    "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch tabulate the four allotments and quote Calvin on the priests' placing."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill marks the first lot; Calvin denies it was chance and meets the objection that Jerusalem was not given them."
+    "summary": "Gill and Calvin read the first lot as God's ordering, placing the priests near the future temple."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown set out the lots of the Levite families."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the larger share by the rule of Numbers 35:8; Wesley reads the grant as made for future generations."
+    "summary": "Clarke and Wesley give the proportion of the cities and the priests' nearness to Jerusalem."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole joins Wesley on the thirteen cities and the Levites' houses."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the first lot",
-   "the priests near the sanctuary",
-   "proportional giving",
-   "provision for generations"
+   "the first lot to the priests",
+   "thirteen cities near Jerusalem",
+   "why not Jerusalem",
+   "houses and the Jubilee"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -221,7 +269,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.67
+    "expansion": 0.26
    }
   }
  },
@@ -230,37 +278,38 @@
    "John Gill",
    "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch supply the tally of ten towns from Ephraim, Dan and half Manasseh."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill defines 'the rest' by descent through Izhar, Hebron and Uzziel."
+    "summary": "Gill names the Kohathite lines that were not priests and the tribes whose cities they took."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch list the descendants of Moses, Izhar, Hebron and Uzziel and their ten towns."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke argues at length that the Levites held houses and pasture rather than the towns entire, and were never confined to them."
+    "summary": "Clarke, Wesley and Poole explain the number of cities and ask in what sense Levites held them."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Levites who were not priests",
-   "what possession meant",
-   "houses and pasture",
-   "Levites outside their cities"
+   "the rest of the Kohathites",
+   "ten cities",
+   "in what sense the Levites possessed their cities",
+   "where else Levites dwelt"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -279,39 +328,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.54
+    "expansion": 0.63
    }
   }
  },
  "6": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch answer the objection of scale with the size of the towns, the terms of the grant, and the census figure."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes the Gershonite cities lay in the more distant tribes."
+    "summary": "Gill places the Gershonites' thirteen cities in the more distant tribes, matching the number given from the southern three."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown give the tribes and the count."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reasons from the order of birth and the way the lots lay."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke counts the families of Levi and lists the Gershonites' thirteen."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the Gershonites",
-   "distance from the sanctuary",
-   "the census arithmetic"
+   "thirteen cities",
+   "Issachar, Asher, Naphtali, Manasseh in Bashan",
+   "order of the four lots"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -329,38 +392,46 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.63
+    "expansion": 3.08
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch defend the number of towns and raise the harder objection about the priests' thirteen."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies Merari's descendants without further comment."
+    "summary": "Gill names the Merarites, the youngest line, and the tribes beyond the Jordan that gave them their cities."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch answer the objection that so many cities for Levi is too large a number."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry notes that the Merarites, the youngest house, had the last lot and the furthest."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the Merarites",
-   "concentric rings of settlement",
-   "provision for increase"
+   "twelve cities",
+   "the sum of forty-eight",
+   "is the number too large",
+   "the youngest house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -379,38 +450,40 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.98
+    "expansion": 0.72
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch flag the independent and defective parallel list in 1 Chronicles 6."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the dispersion as fulfilling Jacob's word and as a benefit to the tribes."
+    "summary": "Gill ties the scattering of the Levitical cities to Jacob's word over Levi and to the instruction of the tribes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reasons from the dispersal to the Levites' work and watchfulness, and to the tribes' benefit."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "scattering as fulfilment",
-   "Genesis 49:7",
-   "the parallel list in Chronicles"
+   "cities by lot with suburbs",
+   "Levi scattered in Israel",
+   "the work of the dispersed Levites",
+   "ministers watched by all"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -429,11 +502,1570 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.58
+    "expansion": 2.76
    }
   }
  },
  "9": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill introduces the tribe-by-tribe list, joining Simeon to Judah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the priests' towns by tribe; Jamieson, Fausset and Brown see the hand of providence in their place."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole discuss ownership, the Jubilee and the lie of the land."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the list begins",
+   "Judah and Simeon",
+   "ownership of the Levites' cities",
+   "providence and the schism under Rehoboam"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.25
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the first lot as the honour of Aaron's line, drawn for the first tribe, Judah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown set Aaron's house within the Kohathite families."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke note the plural for the singular and count Aaron's house as a fourth family beside the three."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole joins Wesley on the wording; Henry places Moses' line among the Kohathites."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Aaron's line",
+   "priests and Levites",
+   "the first lot",
+   "the Kohathite families"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.41
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gathers the Jewish and patristic explanations of the name Kirjath-arba."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke prefers \"city of the four\", and sets aside a burial tradition."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take Arba as a great man and note Hebron's place in David's history."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown call Arba a warrior of the native race remarkable for strength and stature."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who or what was Arba?",
+    "sides": [
+     {
+      "position": "A great man among the Anakim, father of Anak",
+      "holders": [
+       "Gill (as the translation reads)",
+       "Poole",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The city of the four, named for four powerful men",
+      "holders": [
+       "Clarke",
+       "Gill (among the possibilities)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Kirjath-arba",
+   "Hebron",
+   "the suburbs",
+   "David at Hebron"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.86
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the verse as Caleb keeping the land around Hebron and giving the city up gladly."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke take Caleb's share as an instance of the rule and as a mark of honour."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole joins Wesley on the example Caleb set the other tribes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch say the field of the town stayed with Caleb's family."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Caleb's case peculiar?",
+    "sides": [
+     {
+      "position": "An exclusive privilege with which the Levites' grant did not interfere",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "One eminent instance of what held for every Levitical city",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Caleb's fields",
+   "the rule for all the cities",
+   "moderation",
+   "reconciling Joshua 14 and 21"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.05
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names Hebron as a city of refuge and Libnah as a royal city, and links the cities of refuge to Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch follow Libnah through Judah's history."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley describe the placing of the cities of refuge and their typical meaning."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole reason from the position and the Levites' office as judges."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Hebron a city of refuge",
+   "Libnah",
+   "where the cities of refuge stood",
+   "Levites as judges in refuge cases"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 6.87
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reports Jerome on the two villages and refers to his notes in the earlier allotment."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch place both towns and describe the hill country around them."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Jattir and Eshtemoa",
+   "the hill country of Judah",
+   "Jerome on Jether and Astemech",
+   "the first group of towns"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 19.68
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reports Jewish explanations of the name Debir and Kirjath-sepher."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown explain the names and the later history of Debir."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives the changes of name between this list and 1 Chronicles 6."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes the uncertainty about why the city was so named."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Holon",
+   "Debir and Kirjath-sepher",
+   "the city of the book",
+   "changes of name"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 4.47
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill counts the nine cities and gives the history of Beth-shemesh and Juttah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke explain differences between this list and 1 Chronicles 6 and the name Beth-shemesh."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole explains the missing names by destruction or change of name."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch place Ain, Juttah and Beth-shemesh in their regions."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Ain",
+   "Juttah",
+   "Beth-shemesh",
+   "nine cities from Judah and Simeon",
+   "comparison with 1 Chronicles 6"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.71
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names Gibeon and Geba and the history attached to each."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the references; Jamieson, Fausset and Brown describe Gibeon's government and its servants of the sanctuary."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke recalls Gibeon's battle, the character of its government and Gibeah's crime."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives two readings of Gibeon as one of the royal cities."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Gibeon",
+   "Geba",
+   "the Gibeonites at the sanctuary",
+   "Benjamin's four cities"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 13.18
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill describes Anathoth and Almon from Jerome, Rauwolff, Josephus and the Rabbis."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley note Anathoth as Jeremiah's birthplace and a priests' city."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch note both towns are missing from Benjamin's own list; Jamieson, Fausset and Brown place Jeremiah in the line of Abiathar."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Anathoth and Jeremiah",
+   "Almon and Alemeth",
+   "four cities from Benjamin",
+   "Abiathar's line"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.88
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says thirteen cities are named in the list, the number given at the start."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke explains that the number was provided for the priests' later increase."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reasons from the promise to Aaron's house and the priests' growth."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch give a count of the priests' possible numbers in Joshua's time."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "thirteen cities for the priests",
+   "the increase of Aaron's house",
+   "the twenty-four courses"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.96
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "John Gill",
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill gives the Jewish identification of the rest of the Kohathites; Calvin turns the scattering of Levi into an honour."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch list the ten towns by tribe with their earlier references."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry place the Kohathites' cities beside the priests' tribes."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says \"remained\" means those who were not priests."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the rest of the Kohathites",
+   "Ephraim",
+   "Calvin on the scattering of Levi",
+   "stewards for God"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.93
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "John Gill",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill describes Shechem as a refuge, its names, and Gezer's Canaanites."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry notes Abimelech's kingship at Shechem; Poole distinguishes two Gezers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch trace Gezer from Joshua to the Maccabees."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke links Gezer to Solomon and reads the names of the refuge cities as figures of Christ."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Shechem a city of refuge",
+   "the names of Shechem",
+   "Gezer and its Canaanites",
+   "Abimelech at Shechem"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 5.94
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill identifies Kibzaim with Jokneam of Chronicles and chooses upper Beth-horon."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says it cannot be fixed which Beth-horon is meant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown describe the pass of Beth-horon."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole notes that names changed between the lists."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which Beth-horon was meant?",
+    "sides": [
+     {
+      "position": "The upper",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not stated; it cannot be ascertained",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Kibzaim",
+   "Jokmeam",
+   "upper and lower Beth-horon",
+   "the road from Gibeon"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 5.24
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the identification of Eltekeh, and Gibbethon's later history as a city given to the Levites."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch note that neither has been found and follow the sieges of Gibbethon under the early kings of Israel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole links the Philistine hold on Gibbethon to the Levites' departure to Judah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes Gibbethon as a Philistine city in Dan and the sieges that followed."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Eltekeh",
+   "Gibbethon",
+   "Dan's cities for the Kohathites",
+   "the sieges of Gibbethon"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 16.19
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill notes Aijalon as the valley of the moon standing still, the Amorites there, and Gath-rimmon in Jerome's day."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke places Aijalon and Shaalabbin and recalls the Amorites' hold on them."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give Gath-rimmon's place from the Onomasticon; Jamieson, Fausset and Brown place Ajalon in the valley before Israel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the Ephraimites helped the Danites against the Amorites."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Aijalon",
+   "Gath-rimmon",
+   "the valley where the moon stood still",
+   "the Amorites in Dan"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 13.52
+   }
+  }
+ },
+ "25": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the second Gath-rimmon is a city of the same name as Dan's, and explains the two cities from this half tribe."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says which half tribe is meant; Henry reads the mixing of tribes in the lots as a bond of brotherhood."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown describe Taanach and its neighbour Megiddo."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke places Taanach in Manasseh and notes it was assigned to the Levites."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Taanach",
+   "a second Gath-rimmon",
+   "the half tribe west of the Jordan",
+   "names repeated across tribes"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.12
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill adds up the ten cities and says who received them."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch confirm the total of ten and give the towns by tribe."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley explain why Ephraim, Dan and Manasseh gave fewer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry sees in the good cities given a test of the tribes' generosity."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the sum of ten",
+   "the proportion",
+   "the rule of Numbers 35:8",
+   "the best cities"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 4.72
+   }
+  }
+ },
+ "27": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names Golan as the third city of refuge and reads Beeshterah as Og's city and Astarte's house."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch argue where Beeshterah lay and where it did not."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the meaning of Golan and the place of Gaulonitis."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads Golan's name as joy in Christ."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Gershonites from eastern Manasseh",
+   "Golan a city of refuge",
+   "Beeshterah and Astarte",
+   "the extent of Israel's land in Bashan"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.84
+   }
+  }
+ },
+ "28": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill ties Kishon to the river and Dabareh to Mount Tabor and Deborah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch give Josephus's and the Onomasticon's forms and the modern village."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole confirms Daberath as a city of Issachar."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Issachar's cities for the Gershonites",
+   "Kishon and its river",
+   "Dabareh under Mount Tabor",
+   "Deborah"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 6.31
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill identifies Jarmuth and En-gannim and records a traveller's praise of the plain."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch discuss the sites of Remeth and En-gannim."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole separates this En-gannim from the one in Judah."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Jarmuth and Remeth",
+   "En-gannim, the fountain of gardens",
+   "Jenin",
+   "Nain"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 10.68
+   }
+  }
+ },
+ "30": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill identifies Mishal with Misheal and Mashal, and suggests Abdon may be the Hebron of Asher's list."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch weigh the readings Ebron and Abdon in Asher's list and where Abdon lay."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is Abdon the Ebron of Asher's own list?",
+    "sides": [
+     {
+      "position": "The same town, the letters changed",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Possibly distinct: Abdon may be omitted from that list",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Asher's four cities",
+   "Mishal and Mashal",
+   "Abdon and Ebron",
+   "the north of the land"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 9.17
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill identifies Helkath and gives Jerome's account of Rehob."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch place Helkath and weigh sites for Rehob."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole comments on the border of Asher reaching to Zidon and on providence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes the antiquity of Sidon."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Helkath",
+   "Rehob",
+   "the two Rehobs in Asher",
+   "the border at Sidon"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 12.73
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names Kedesh the fourth city of refuge and the other two Naphtali towns by their other names."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the later history of Kedesh and the forms of Hammoth-dor and Kartan."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Kedesh in Galilee",
+   "Hammoth-dor and Hammath",
+   "Kartan and Kirjathaim",
+   "Galil of the nations",
+   "Tiglath-pileser"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.12
+   }
+  }
+ },
+ "33": {
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
@@ -442,38 +2074,38 @@
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill totals the thirteen Gershonite cities by tribe."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch structure the priestly section and protect Caleb's fields."
+    "summary": "Keil and Delitzsch list the Gershonite towns and say they received thirteen in all."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry argues the Levites held their towns as proprietors, and draws four observations from the shape of the list."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill marks the transition into the roll of names."
+    "summary": "Henry explains what the Levites did in the northern tribes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley explains why Judah and Simeon are named together."
+    "summary": "Wesley says the dispersal was so that the Levites could teach."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "ownership not tenancy",
-   "dispersion",
-   "a share for every tribe",
-   "towns later famous"
+   "the sum of thirteen",
+   "Levites in the northern tribes",
+   "word nigh them",
+   "a candle in every room"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -492,44 +2124,103 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 6.66
    }
   }
  },
- "10": {
+ "34": {
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "John Wesley"
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch explain the doubled grant of Hebron as resumption after the parenthesis about Caleb, and prefer Ashan to Ain."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill supplies the priestly descent through Aaron."
+    "summary": "Gill names Jokneam as a royal city near Carmel and links Kartah to Kattath."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give Jokneam's site at Tell Kaimon and note that Kartah and Dimnah are unknown."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley notes the plural 'families' standing for the singular."
+    "summary": "Clarke places Jokneam at the foot of Carmel."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the first lot",
-   "a repetition explained",
-   "Ain read as Ashan"
+   "the Merarites",
+   "Zebulun's four cities",
+   "Jokneam of Carmel",
+   "Kartah and Kattath"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.03
+   }
+  }
+ },
+ "35": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill compares the names with those in Chronicles and offers Rimmon and Tabor."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch place Nahalal and report Van de Velde's suggestion at Maalul."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes what the next two verses carry in the Hebrew copies."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Dimnah and Rimmon",
+   "Nahalal",
+   "Chislothtabor",
+   "the Chronicles list",
+   "the last four of Zebulun"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -548,11 +2239,94 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.08
+    "expansion": 0.65
    }
   }
  },
- "11": {
+ "36": {
+  "voices": [
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke sets out the manuscript evidence for the two verses and Kennicott's argument from the count."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names Bezer as the fifth city of refuge and Jahazah as Jahaz."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry explain why Bezer is not repeated as a refuge here and give its name's meaning."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch name the four towns of Reuben."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Do all the Hebrew copies carry these two verses?",
+    "sides": [
+     {
+      "position": "Carried by 149 manuscripts Kennicott collated, over forty more De Rossi collated, and the Septuagint and other versions, and needed for the count",
+      "holders": [
+       "Clarke (reporting Kennicott)",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Omitted by the Masora and left out of some of the most correct Hebrew Bibles",
+      "holders": [
+       "Clarke (reporting)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the two verses in some Hebrew copies",
+   "Kennicott's count",
+   "Bezer a city of refuge",
+   "Jahaz"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.61
+   }
+  }
+ },
+ "37": {
   "voices": [
    "John Gill",
    "Adam Clarke",
@@ -560,34 +2334,98 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch take the verse at face value."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports Kimchi's reading of Anak as a general name for the giants, with Arba their chief."
+    "summary": "Gill sets out the versions that carry the four cities and the argument from the number twelve."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke refers the identification back to Joshua 14:15."
+    "summary": "Clarke places Kedemoth and Mephaath and notes they were given to the Levites."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch refer both to the earlier allotment of Reuben."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Kirjath-arba",
-   "Anak as a class",
-   "Hebron at the head of the list"
+   "Kedemoth",
+   "Mephaath",
+   "the wilderness of Kedemoth",
+   "the four cities in other copies and versions"
   ],
-  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.58
+   }
+  }
+ },
+ "38": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names Ramoth in Gilead as the sixth and last city of refuge and traces Mahanaim from Jacob to David's day."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch refer both towns to the allotment of Gad."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry recalls David at Mahanaim and the name Ramoth; Poole places Mahanaim in the portion of Manasseh by Gad's border."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the meaning of Mahanaim and equates Ramath-mizpeh with Ramoth-gilead."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Gad's four cities",
+   "Ramoth in Gilead, the sixth city of refuge",
+   "Mahanaim, the two camps",
+   "David at Mahanaim"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -609,1453 +2447,42 @@
    }
   }
  },
- "12": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Poole"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill defines the fields as what lay beyond the two thousand cubits and applies the rule to every Levitical city."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the fields as Caleb's exclusive privilege; Wesley makes Caleb an eminent instance of a general rule and an example to the tribes."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole gives the same reading as Wesley, almost word for word."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Levitical cities",
-   "Caleb's inheritance",
-   "willing surrender"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.92
-   }
-  }
- },
- "13": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch had marked this verse as the resumption of the interrupted grant."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the recipients as the priestly line within Kohath."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "resumption after the parenthesis",
-   "Hebron as city of refuge",
-   "Libnah"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "K&D's explanation of the resumption sits under verse 10; applied here because their block spans vv.10-13.",
-    "expansion": 6.11
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch carry the identifications forward and record where a town is absent from the tribal allotment."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refers each name to his earlier treatment."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "nine towns from Judah and Simeon",
-   "Anathoth and Almon missing from Benjamin's list",
-   "method of identification"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.9
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch place Holon among the hill-country towns of Joshua 15:51."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sends the reader to his earlier note on the town."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Holon",
-   "the hill country of Judah",
-   "towns surrendered by Judah"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.48
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Matthew Poole"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refers Ain and Juttah back, identifies Beth-shemesh as a border town and perhaps the town of the ark's return, and explains Judah's many cities by the rule of Numbers 35:8."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley notes Ain and Gibeon are absent from 1 Chronicles 6 and offers destruction or renaming."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole gives the same two explanations in fuller words."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Levitical cities",
-   "the parallel list in Chronicles"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.55
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch identify both towns from Benjamin's allotment."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill connects the town to the Gibeonites of Joshua 9."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Gibeon",
-   "the Gibeonites",
-   "Geba"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 6.41
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch close the priestly total and open the Kohathite section with its identifications."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill assembles Jerome, Rauwolff and Josephus on the site and notes its absence from Benjamin's own catalogue."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke agrees on the distance from Jerusalem on Jerome's authority."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Anathoth",
-   "Jeremiah's birthplace",
-   "absence from Benjamin's list",
-   "the Kohathite towns"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.54
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the recipients once more."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke answers the objection of scale by the priests' later increase into the courses of David's day."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "thirteen cities",
-   "provision for increase",
-   "the twenty-four courses"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.06
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Matthew Poole",
-   "Keil and Delitzsch",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill identifies the non-priestly Kohathites; Calvin explains the dispersion of Levi as a punishment turned into the honour of guarding pure worship in every district."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley glosses \"which remained\" as those over and above the priests."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole gives the same gloss."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch list the ten towns from Ephraim, Dan and western Manasseh and their identifications."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Levitical cities",
-   "the dispersion of Levi",
-   "guardians of worship"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.88
-   }
-  }
- },
- "21": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch run the identifications through Ephraim, Dan and Manasseh, and do extended philological work on Beeshterah while refusing the identification with Busra."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill locates Shechem in Mount Ephraim."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Shechem as city of refuge",
-   "the Kohathite towns",
-   "Beeshterah and the house of Astarte"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.91
-   }
-  }
- },
- "22": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch propose Jockmeam of 1 Chronicles 6:68 as a possible equivalent, itself undiscovered."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill suggests Kibzaim may be Jokneam but concedes the name occurs nowhere else."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke notes there were two cities called Beth-horon and which is meant cannot be ascertained."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Kibzaim otherwise unknown",
-   "two Beth-horons",
-   "limits of identification"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 3.78
-   }
-  }
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch place both towns in Dan's allotment at Joshua 19:44."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refers the name to his earlier treatment."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Dan's towns",
-   "Eltekeh and Gibbethon",
-   "names absent from Chronicles"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 9.76
-   }
-  }
- },
- "24": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch identify both towns from Dan's allotment."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refers to his earlier note."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke points back to the valley of Aijalon in Joshua 10:12."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Aijalon",
-   "Gath-rimmon",
-   "a name repeated in the list"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 6.63
-   }
-  }
- },
- "25": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch place Taanach among Manasseh's towns; the repeated Gath-rimmon belongs with the section's other irregularities."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refers the names to his earlier treatment."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Taanach",
-   "Gath-rimmon repeated",
-   "suspicion of a copying error"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 7.56
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "unanimous",
-    "summary": "Gill breaks the ten down as four from Ephraim, four from Dan and two from half Manasseh."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the second subtotal",
-   "four checkpoints",
-   "arithmetic as a control"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 4.62
-   }
-  }
- },
- "27": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch expand Beeshterah as Beth-eshterah, weigh Eusebius and Jerome as too indefinite, and exclude Busra outright."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the Gershonites by descent."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke refers the cities of refuge to his fuller discussion at Joshua 20:7."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Golan as city of refuge",
-   "Beeshterah",
-   "the house of Astarte",
-   "identifications refused"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.19
-   }
-  }
- },
- "28": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch identify the four towns and continue into Asher and Naphtali, judging Hukok for Helkath a copyist's error."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill connects the town and the river and reports its alternative names."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Kishon and the river",
-   "double names across the lists",
-   "Issachar's four towns"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.59
-   }
-  }
- },
- "29": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch explain Kartan as contracted from Kirjathaim and attribute the Katanah identification to Knobel rather than adopting it."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill equates Jarmuth with Ramoth and probably with Remeth."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Jarmuth, Ramoth, Remeth",
-   "Kartan as a contraction",
-   "conjecture attributed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.8
-   }
-  }
- },
- "30": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch place both towns in Asher's allotment."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill gives the variant forms of the first name."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Mishal, Misheal, Mashal",
-   "Asher's towns",
-   "variation in spelling"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 7.86
-   }
-  }
- },
- "31": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch treat that difference as an error, complete the Gershonite total, and reject the identification of Dimnah with Rimmono because the Chronicler's text is corrupt there."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes Helkath appears as Hukok in the parallel list."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Helkath and Hukok",
-   "the Gershonite thirteen",
-   "Dimnah and Rimmono"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.65
-   }
-  }
- },
- "32": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch identify Kedesh and Hammoth-dor and explain Kartan as a contracted form absent from Naphtali's own catalogue."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refers the town to his earlier notes."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Kedesh in Galilee",
-   "the six cities of refuge",
-   "Kartan absent from Naphtali's list"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 7.16
-   }
-  }
- },
- "33": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch confirm the total, open the Merarite section, and refuse Rimmono on the ground that the parallel verse has lost material."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the thirteen were divided according to the number of families."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Gershonite total",
-   "the seam of the chapter",
-   "a corrupt witness cannot identify"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.06
-   }
-  }
- },
- "34": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch identify Jokneam and Nahalal and record Kartah and Dimnah as unknown."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the Merarites as the remaining Levites still unprovided."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Merari last and furthest",
-   "unidentifiable names",
-   "why names are lost"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.63
-   }
-  }
- },
- "35": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch judge the omission a copyist's error occasioned by similar line-endings."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes Dimnah occurs nowhere else unless it be Rimmon."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke states the controversy, gives Kennicott's case from the arithmetic of forty-eight, and enters his own guarded verdict that the manuscript variations make the question very difficult to determine."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the disputed verses",
-   "Kennicott's arithmetic",
-   "the Masora",
-   "De Rossi"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.56
-   }
-  }
- },
- "36": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes Bezer was a city of refuge, the fifth in this account, marked as such in the Greek version."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke refers Jahazah to his earlier note at Joshua 13:18."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Bezer as city of refuge",
-   "the fifth asylum town",
-   "what deletion would cost"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 3.24
-   }
-  }
- },
- "37": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch identify Gad's towns and gloss the repeated Hebrew word for city as distributive."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the wilderness of Kedemoth lay nearby."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Kedemoth",
-   "Gad's four towns",
-   "city by city",
-   "the distributive formula"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.78
-   }
-  }
- },
- "38": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry had noted Mahanaim as David's headquarters in flight from Absalom."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fixes Gad's position beyond Jordan."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Ramoth in Gilead",
-   "Mahanaim",
-   "the six cities of refuge complete"
-  ],
-  "thin": true,
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Henry's Mahanaim/Absalom remark sits under the chapter's verse 9 key, not verse 38; used here as a chapter-level voice.",
-    "expansion": 5.86
-   }
-  }
- },
  "39": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch mark the closing paragraph as the conclusion of the whole division from Joshua 13 onward, joining the book's two halves."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill traces Heshbon from Sihon's royal city to Reuben and then to Gad."
+    "summary": "Gill describes Heshbon as Sihon's city on the border of Reuben and Gad, and Jazer as a city near it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole explains why Heshbon is ascribed now to Reuben, now to Gad."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch give the references for both cities."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Heshbon's history",
-   "a border town",
-   "the conclusion of the division"
+   "Heshbon",
+   "Jazer",
+   "the border of Reuben and Gad",
+   "Isaiah and Jeremiah on Jazer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2073,39 +2500,52 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.17
+    "expansion": 4.68
    }
   }
  },
  "40": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the twelve were distributed by lot according to the families and sufficed them, four each from Zebulun, Reuben and Gad."
+    "summary": "Gill says the Merarites' twelve were distributed by lot, four from each of three tribes."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch read the verses as the close of the list and of the whole division of the land, binding the book together and declaring the promise to the fathers fulfilled."
+    "summary": "Keil and Delitzsch close the list and point to the conclusion that follows in verses 43-45."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the lot for each family as a sign of providence over ministers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives the Merarites' share in his summary of the chapter."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the Levitical cities",
-   "the promise fulfilled",
-   "the land given"
+   "the Merarites' twelve",
+   "a lot for each family",
+   "the close of the list",
+   "providence over ministers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-15",
-   "grade": "B",
+   "generated": "2026-12-23",
+   "grade": "A",
    "checks": [
     "length",
     "refs-linked",
@@ -2132,33 +2572,45 @@
    "John Gill",
    "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sums the four sections; Calvin infers from the figure that many cities of the other tribes went unmentioned, since Levi was the least numerous tribe."
+    "summary": "Gill and Calvin take the number as a sign of God's foreknowledge and of the wide holdings of the other tribes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke answers the objection in six parts and adds that conquest was not suitable to the servants of God; Wesley answers in three and adds that God honoured those many would despise."
+    "summary": "Clarke and Wesley answer why so small a tribe held so many cities."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives the same three answers as Wesley."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown note that the list includes every Levitical city but not every city of the other tribes."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "forty-eight cities",
-   "the objection of scale",
-   "unnamed cities of the other tribes",
-   "honour to ministers"
+   "Moses' prediction",
+   "why so many for one small tribe",
+   "a liberal maintenance for ministers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2176,40 +2628,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.61
+    "expansion": 0.59
    }
   }
  },
  "42": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch had glossed the repeated noun as meaning city by city."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the suburbs at their legal measure and purpose."
+    "summary": "Gill gives the measure of the suburbs and the division into six refuge cities and forty-two others."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown read the repeated remark about suburbs."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole speak of the measure and what lay outside it."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the pasture land could not be sold."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
+   "the suburbs",
    "two thousand cubits",
-   "the distributive formula",
-   "the end of the list"
+   "six refuge cities and forty-two others",
+   "houses and pasture"
   ],
-  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2225,49 +2691,84 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "K&D's gloss on the distributive 'city city' sits under verse 37; applied here as their block spans the summary.",
-    "expansion": 2.84
+    "expansion": 4.48
    }
   }
  },
  "43": {
   "voices": [
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "John Calvin"
+   "John Calvin",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets performance against promise so that each illuminates the other, and draws the parallel to the heavenly Canaan."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill distinguishes the grant by lot from actual occupation and attributes the remainder to Israel's sloth and to God's own design of gradual dispossession; Calvin resolves the difficulty by distinguishing God's steadfast faithfulness from the people's voluntary torpor."
+    "summary": "Gill and Calvin say Israel held the land by lot and lost part through their own sloth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sets the promise and its performance side by side; Poole gives the right and the possession."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke argues tribute proves subjugation and insists the promise was always conditional on obedience."
+    "prevalence": "several",
+    "summary": "Clarke makes the grant conditional on obedience; Wesley gives the same as Poole."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown take verses 43-45 as the close of the account of the division."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "How was all the land given when Canaanites remained?",
+    "sides": [
+     {
+      "position": "The land was given by lot and the right to all, with actual possession of the greater part, and the rest to be taken by degrees",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The promise was conditional on obedience, and tribute proved conquest",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The failure lay in the people's own sluggishness, not in God's faithfulness",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the promise fulfilled",
-   "possession and tribute",
-   "gradual dispossession",
-   "God's faithfulness and Israel's sloth"
+   "the land given",
+   "promise and performance",
+   "the land not yet occupied",
+   "the people's sluggishness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -2286,50 +2787,47 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.22
    }
   }
  },
  "44": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "Keil and Delitzsch",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the rest lasted while Joshua lived, and that Israel was later given into enemy hands for sin."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch trace the wording to Deuteronomy 12:9 and explain the surviving Canaanites as powerless while Israel was faithful."
+    "summary": "Keil and Delitzsch tie the rest to Deuteronomy and to Israel's faithfulness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes the rest in its parts and marks that it lasted until Israel put thorns into their own beds."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill defines the rest by the travels and wars it ended."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley bounds the rest to the days of Joshua."
+    "prevalence": "several",
+    "summary": "Wesley and Poole date the rest to Joshua's days; Henry weighs the victory against the Canaanites who remained."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "rest round about",
-   "rest from travel and war",
-   "a bounded rest"
+   "no enemy stood before them",
+   "the days of Joshua",
+   "the Canaanites who remained"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -2348,52 +2846,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.6
+    "expansion": 1.5
    }
   }
  },
  "45": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "Keil and Delitzsch",
-   "John Wesley"
+   "Matthew Henry",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch state the limit honestly: Israel never held the whole land to the boundaries of Numbers 34, never conquering Tyre and Sidon."
+    "summary": "Gill says not one particular of any good thing failed, and applies it to the promises in Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch tie the promise to the gradual driving out and to Israel's faithfulness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears a testimony subscribed by Israel and repeated by Solomon, and lays any apparent shortfall to Israel's own charge."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the doubled phrasing as covering every particular of every good thing."
+    "prevalence": "several",
+    "summary": "Henry and Wesley compare Joshua's acknowledgment with Solomon's, and say saints take the blame on themselves."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley makes the same testimony the confession of all believers in Christ."
+    "summary": "Clarke says the words are true in the most literal sense and reach to every believer."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "not one word failed",
-   "gradual extermination",
-   "the boundaries never fully held",
-   "testimony and self-blame"
+   "not one good thing failed",
+   "all came to pass",
+   "the promises in Christ",
+   "Solomon's Amen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-21",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2411,7 +2910,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.91
+    "expansion": 1.06
    }
   }
  }
