@@ -75,22 +75,22 @@
 | 44 | Acts | NT | 28 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 28 chapters |
 | 45 | Romans | NT | 16 | ✅ |
 | 46 | 1 Corinthians | NT | 16 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 16 chapters |
-| 47 | 2 Corinthians | NT | 13 | ⬜ |
+| 47 | 2 Corinthians | NT | 13 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 13 chapters |
 | 48 | Galatians | NT | 6 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 6 chapters |
 | 49 | Ephesians | NT | 6 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 6 chapters |
 | 50 | Philippians | NT | 4 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 4 chapters |
-| 51 | Colossians | NT | 4 | ⬜ |
-| 52 | 1 Thessalonians | NT | 5 | ⬜ |
-| 53 | 2 Thessalonians | NT | 3 | ⬜ |
-| 54 | 1 Timothy | NT | 6 | ⬜ |
-| 55 | 2 Timothy | NT | 4 | ⬜ |
-| 56 | Titus | NT | 3 | ⬜ |
+| 51 | Colossians | NT | 4 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 4 chapters |
+| 52 | 1 Thessalonians | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
+| 53 | 2 Thessalonians | NT | 3 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 3 chapters |
+| 54 | 1 Timothy | NT | 6 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 6 chapters |
+| 55 | 2 Timothy | NT | 4 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 4 chapters |
+| 56 | Titus | NT | 3 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 3 chapters |
 | 57 | Philemon | NT | 1 | ✅ |
 | 58 | Hebrews | NT | 13 | ✅ |
 | 59 | James | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
 | 60 | 1 Peter | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
-| 61 | 2 Peter | NT | 3 | ⬜ |
-| 62 | 1 John | NT | 5 | ⬜ |
+| 61 | 2 Peter | NT | 3 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 3 chapters |
+| 62 | 1 John | NT | 5 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 5 chapters |
 | 63 | 2 John | NT | 1 | ⬜ |
 | 64 | 3 John | NT | 1 | ⬜ |
 | 65 | Jude | NT | 1 | ⬜ |
