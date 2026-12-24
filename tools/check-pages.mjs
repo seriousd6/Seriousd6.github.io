@@ -1525,8 +1525,17 @@ CHECKS.push({ name: 'Cross-references to one Testament: only its books at the bo
     if (!refs.includes('1 Peter 2:24')) bad.push('1 Peter 2:24 is not among the links');
     return bad; })()` });
 // UX review 2026-12-24 (via B - Mgr): the shield's lists sit under the article's h2, and a drawing holding links is a group.
+// UX review F5: an article's diagrams are drawn when the reader nears them, not while the page loads;
+// a link to one drawing still opens at it.
+CHECKS.push({ name: 'Biblepedia: diagrams wait until the reader scrolls to them (phone)', phone: true, url: '/biblepedia/trinity/',
+  ready: `!!document.querySelector('.bp-link-table') && document.readyState === 'complete'`,
+  test: `new Promise((ok) => setTimeout(() => ok(document.querySelector('svg.bp-dg') ? ['a diagram was drawn before the reader scrolled to it'] : []), 2500))` });
+CHECKS.push({ name: 'Biblepedia: a #diagram- link opens at its drawing', url: '/biblepedia/passion/#diagram-passion-week',
+  ready: `!!document.getElementById('diagram-passion-week')`,
+  test: `new Promise((ok) => setTimeout(() => { const t = document.getElementById('diagram-passion-week').getBoundingClientRect().top; ok(Math.abs(t) < 120 ? [] : ['the drawing is ' + Math.round(t) + ' px from the top']); }, 800))` });
 CHECKS.push({ name: 'Trinity shield: h3 lists, and its links reachable inside the drawing', url: '/biblepedia/trinity/',
-  ready: `!!document.querySelector('svg.bp-dg--shield')`,
+  // Article diagrams are drawn when the reader comes near them, so the check scrolls to them first.
+  ready: `(document.querySelector('.bp-diagrams')?.nextElementSibling?.scrollIntoView(), !!document.querySelector('svg.bp-dg--shield'))`,
   test: `(() => { const bad = [];
     if (document.querySelector('.bp-shield-lists h4, h4.bp-shield-why')) bad.push('the shield lists still use h4');
     const s = [...document.querySelectorAll('svg.bp-dg')].filter(x => x.querySelector('a, [tabindex], [role="button"]') && x.getAttribute('role') === 'img');

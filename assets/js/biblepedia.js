@@ -1875,9 +1875,22 @@ function _populateArticleBody(container, slug, term, eastonFull, smithFull, isbe
   // Tier 2: verse links and article links in the text, diagrams and pictures.
   var tier2 = _bpNextTier(function () {
     if (!live()) return;
-    import('./biblepedia-diagrams.js').then(function (m) {
-      if (live()) m.renderDiagrams(bodyEl.querySelector('.bp-diagrams'), slug);
-    }).catch(function () { /* offline without the module: the article reads fine without it */ });
+    var dgEl = bodyEl.querySelector('.bp-diagrams');
+    var drawDiagrams = function () {
+      import('./biblepedia-diagrams.js').then(function (m) {
+        if (!live()) return;
+        return Promise.resolve(m.renderDiagrams(dgEl, slug)).then(function () {
+          // A link to one drawing (#diagram-passion-week): go to it once it is drawn.
+          var want = /^#diagram-/.test(location.hash) && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (want) want.scrollIntoView();
+        });
+      }).catch(function () { /* offline without the module: the article reads fine without it */ });
+    };
+    // Drawn when the reader comes near them (they sit under the text): a long article's diagrams were
+    // a large share of its load-time layout (UX review F5, Trinity). The empty mount is display:none,
+    // which an IntersectionObserver never sees, so the block after it marks the place.
+    var dgNext = dgEl && dgEl.nextElementSibling;
+    if (dgNext && !/^#diagram-/.test(location.hash)) _bpWhenNear(dgNext, drawDiagrams); else if (dgEl) drawDiagrams();
     wireRefLinks(bodyEl);
     if (bodyEl.querySelector('#verses')) wireVerses(bodyEl.querySelector('#verses'));
     // Auto-wikify the source dictionary bodies, the synthesis intro and the folded facet sections, so
