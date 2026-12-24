@@ -24,7 +24,7 @@ many perspectives as the text warrants:
 - **Christ** — how the verse/section reveals, anticipates, or is fulfilled in
   Christ. Surface Christ across the whole book, not only the obvious texts.
 - **The Cloud of Witnesses** — the internal catena, attributed by name + school.
-- **External scholarship** — named modern voices, paraphrased (see below).
+- **External scholarship** — named modern voices, paraphrased, ONLY from a source text you have in front of you (see the quality bar). No source in hand, no entry: leave `external` empty.
 
 The two families of voices come from two places:
 1. **Internal — the Cloud of Witnesses.** The catena already on the site:
@@ -138,7 +138,8 @@ always exists). A book is complete when `_book.json` and every chapter file exis
 3. For `_book.json` units: write the overview from the book's inputs.
 4. For chapter units: for every section, write the flowing `exposition`, then the
    verse-by-verse `verses` notes, weaving internal witnesses (attributed by name
-   + school) and adding external scholarship (named, paraphrased, in `external`).
+   + school) and, only where you hold the scholar's own text, external scholarship
+   (named, paraphrased from that text, in `external`).
    Real disagreements surface as disagreements.
 5. **Validate before committing** — must pass clean:
    `python scripts/validate-commentary.py --chapter <book> <ch>` (verse keys
@@ -156,9 +157,14 @@ always exists). A book is complete when `_book.json` and every chapter file exis
 
 - Grounded ONLY in what the witnesses (internal + external) actually say — never
   invent a commentator's view or an external scholar's position.
+- **No outside scholar from memory** (N - theology, 2026-12-24). An `external`
+  entry attributes a reading to a real, named person, so it needs that person's
+  text in hand. "Widely known scholarship" written from general knowledge is
+  unverifiable and is cut; 959 such entries in the live books were swept for
+  this reason. Leave `external` empty when no source is at hand.
 - **Full synthesis** — across a section and its verses, cover the perspectives the
   text warrants: original language, historical context, Christ, the Cloud of
-  Witnesses, and external scholarship. Not every verse needs every lens, but the
+  Witnesses, and external scholarship (only from a text in hand). Not every verse needs every lens, but the
   section as a whole should be multi-perspectival, and Christ should surface across
   the book, not only at the obvious texts. Use the optional section fields
   (`original_language` / `historical_context` / `christ`) for the heavier context
