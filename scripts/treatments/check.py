@@ -90,6 +90,10 @@ def check_text(name, data):
         m = re.search(r'\bFirm(?: (?:in|for|throughout)[^:]{0,40})?: ', text)
         if m:
             problems.append(f'{name}: {where}: "{text[m.start():m.end() + 30].strip()}": writers\' label "Firm" printed (write "The churches agree that …")')
+        # A book name run into another (data-ref="Acts 1 Corinthians 15:3"; 16 links in Acts 5, 7 and 8; 2026-12-24).
+        m = re.search(r'data-ref="((?:[1-3] )?[A-Z][a-z]+ [1-3] [A-Z][^"]*)"', t)
+        if m:
+            problems.append(f'{name}: {where}: data-ref="{m.group(1)}": two book names in one reference')
         if 'Thirty-nine Articles' in text:
             problems.append(f'{name}: {where}: "Thirty-nine Articles": write "Thirty-Nine Articles"')
         # The verse given again in single quotes right after the BSB quotation (155 notes in Matthew 21-23; 2026-12-24).

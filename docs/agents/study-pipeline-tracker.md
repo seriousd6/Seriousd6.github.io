@@ -76,7 +76,7 @@
 | 45 | Romans | NT | 16 | ✅ |
 | 46 | 1 Corinthians | NT | 16 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 16 chapters |
 | 47 | 2 Corinthians | NT | 13 | ⬜ |
-| 48 | Galatians | NT | 6 | ⬜ |
+| 48 | Galatians | NT | 6 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 6 chapters |
 | 49 | Ephesians | NT | 6 | ⬜ |
 | 50 | Philippians | NT | 4 | ⬜ |
 | 51 | Colossians | NT | 4 | ⬜ |
