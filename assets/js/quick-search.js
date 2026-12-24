@@ -10,13 +10,45 @@
  */
 'use strict';
 
-import { escHtml, parseRef } from './core.js';
+import { escHtml, parseRef, loadBooks, bookOrder } from './core.js';
+import { createSearch, decodeVerseId, phraseScore } from './search-index.js';
 import { createSiteSearch, SCOPES, scopeOf } from './site-search.js';
 
 var SHOW = 8;
 var site = createSiteSearch(function (p) {
   return fetch('/assets/' + p).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
 });
+// A quoted verse leads ("love is patient" → 1 Corinthians 13:4), and Enter opens it (UX review mockup A, GOV.UK
+// "best bets"). The verses come from the Search page's own index (search-index.js findAnswers); a verse leads only when
+// it holds the typed words as a phrase. Only for two words or more, and only when the window searches the whole site.
+var verses = createSearch(function (p) {
+  return fetch('/assets/' + p).then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); });
+});
+function wantsVerse(q) { return !parseRef(q) && q.split(/\s+/).filter(Boolean).length >= 2; }
+function bestVerse(q) {
+  return loadBooks().then(function (books) {
+    var names = new Set(books.map(function (b) { return b.name.toLowerCase(); }));
+    var parse = function (ref) {
+      var p = parseRef(ref); if (!p || !p.bookId) return null;
+      return { b: bookOrder[p.bookId], ch: p.ch, v: p.wholeChapter ? 1 : p.v, v2: p.wholeChapter || p.endCh !== p.ch ? 0 : p.endV };
+    };
+    return verses.findAnswers(q, { allowed: null, parse: parse, books: names }).then(function (res) {
+      if (!res || !res.verses.length) return null;
+      var top = res.verses.slice(0, 6).map(function (m) { var d = decodeVerseId(m.id); return { d: d, b: books[d.bookIdx] }; }).filter(function (t) { return t.b; });
+      return Promise.all(top.map(function (t) {
+        return fetch('/assets/search-index/text/' + t.b.id + '/' + t.d.ch + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+      })).then(function (chs) {
+        for (var i = 0; i < top.length; i++) {
+          var text = chs[i] && chs[i][String(top[i].d.v)];
+          if (text && phraseScore(text, res.query, res.words) === 1)
+            return { ref: top[i].b.name + ' ' + top[i].d.ch + ':' + top[i].d.v, text: text, more: res.verses.length - 1 };
+        }
+        return null;
+      });
+    });
+  }).catch(function () { return null; });
+}
+
 var el = null, input = null, list = null, scopeRow = null, rows = [], active = 0, gen = 0, timer = 0, back = null;
 var here = null, wide = false;
 
@@ -103,10 +135,16 @@ function recent() {
   try { return JSON.parse(localStorage.getItem('bsw_search_history') || '[]').slice(0, 5); } catch (e) { return []; }
 }
 
-function paint(q, found) {
+// verse: the verse that leads, if any; pending: the verses are still being looked for, so Enter goes to the Search
+// page (which puts the same verse first) rather than to a result that is about to move down.
+function paint(q, found, verse, pending) {
   rows = [];
   var ref = q && parseRef(q);
   if (ref) rows.push({ kind: 'Bible', title: 'Read ' + ref.display, href: '/read/?ref=' + encodeURIComponent(ref.display) });
+  if (verse) {
+    rows.push({ kind: 'Verse', title: verse.ref, text: '“' + verse.text + '”', href: '/read/?ref=' + encodeURIComponent(verse.ref), best: true });
+    if (verse.more > 0) rows.push({ kind: 'Verses', title: verse.more + ' more verse' + (verse.more === 1 ? '' : 's') + ' with these words', href: searchHref(q, false) });
+  }
   (found || []).slice(0, SHOW).forEach(function (r) { rows.push({ id: r.id, kind: r.kind, title: r.title, work: r.work, href: r.url }); });
   if (q) {
     if (here && !wide) rows.push({ kind: 'More', title: 'All results in ' + SCOPES[here].name + ' for “' + q + '”', href: searchHref(q, true) });
@@ -114,16 +152,17 @@ function paint(q, found) {
   } else {
     recent().forEach(function (h) { rows.push({ kind: 'Recent', title: h, href: searchHref(h, false) }); });
   }
-  list.setAttribute('data-q', q);
+  list.setAttribute('data-q', pending ? '' : q);
   list.innerHTML = (q && found && !found.length ? '<li class="qs__none" role="presentation">Nothing in ' + (here && !wide ? SCOPES[here].name : 'the site’s pages') + ' has those words.</li>' : '') +
     (!q ? '<li class="qs__none" role="presentation">Type a question, a name, a word or a verse.</li>' : '') +
     rows.map(function (r, i) {
-      return '<li role="option" id="qs-o-' + i + '" data-i="' + i + '" class="qs__row' + (r.id == null ? ' qs__row--go' : '') + '">' +
+      return '<li role="option" id="qs-o-' + i + '" data-i="' + i + '" class="qs__row' + (r.best ? ' qs__row--best' : r.id == null && !r.text ? ' qs__row--go' : '') + '">' +
         '<a href="' + escHtml(r.href) + '" tabindex="-1">' +
           '<span class="qs__kind">' + escHtml(r.kind) + '</span>' +
           '<span class="qs__main"><span class="qs__title">' + escHtml(r.title) + '</span>' +
           (r.work ? '<span class="qs__work">' + escHtml(r.work) + '</span>' : '') +
-          (r.id != null ? '<span class="qs__desc" data-desc="' + r.id + '"></span>' : '') +
+          (r.id != null ? '<span class="qs__desc" data-desc="' + r.id + '"></span>' : r.text ? '<span class="qs__desc">' + escHtml(r.text) + '</span>' : '') +
+          (r.best ? '<span class="qs__enter">Enter opens it in the reader</span>' : '') +
         '</span></a></li>';
     }).join('');
   mark(0);
@@ -141,9 +180,16 @@ function run() {
   var q = input.value.trim(), g = ++gen;
   if (q.length < 2) { paint(q, null); return; }
   var kinds = here && !wide ? SCOPES[here].kinds : null;
-  site.search(q, { kinds: kinds, typing: true }).then(function (found) {
-    if (g === gen) paint(q, found || []);
-  }).catch(function () { if (g === gen) paint(q, []); });
+  var vp = !kinds && wantsVerse(q) ? bestVerse(q) : null;
+  site.search(q, { kinds: kinds, typing: true }).catch(function () { return []; }).then(function (found) {
+    if (g !== gen) return;
+    found = found || [];
+    if (!vp) { paint(q, found); return; }
+    // The pages show at once; the verse, when found, comes first a moment later (the rows were drawn as pending).
+    var settled = false;
+    vp.then(function (v) { settled = true; if (g === gen) paint(q, found, v); });
+    Promise.resolve().then(function () { if (!settled && g === gen) paint(q, found, null, true); });
+  });
 }
 
 function close() {
