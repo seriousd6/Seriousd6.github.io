@@ -2,66 +2,95 @@
  "1": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill canvasses the chronologies, reporting Josephus for Eli and the Jewish reckoning for the days of Eglon and Ehud, and notes that the name Elimelech suits an age whose government was a theocracy."
+    "summary": "Gill lists the proposed authors and dates, prefers Samuel on the Talmudists' word, and reads Ruth as a pledge of the conversion of the Gentiles."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the date devotionally, that while the judges ruled Providence took particular cognizance of Bethlehem with an eye to a King descended from two Gentile mothers, and cites bishop Patrick for Gideon on the ground of a famine caused by invasion."
+    "prevalence": "several",
+    "summary": "Poole will not name the judge; Henry doubts the removal to Moab and sees Providence watching for the Messiah; Scofield reads the book as a foreview of the church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke lists the candidate judges without disguising the confusion and defines the book as an appendix containing a perfect history in itself, useful in the Gospels for ascertaining the line by which Christ came; Wesley compresses the whole question into the descent from Rahab."
+    "summary": "Clarke lists the dates and favours the writer of Samuel; Wesley argues the early date from Boaz being born of Rahab."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the phrase as when the judges judged and warns the note of time is by no means definite; Keil and Delitzsch read the five names as genuine Hebrew and judge the Moabitess names to resist the same treatment."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch favour Gideon; Ellicott allows Midianite raids and doubts Elimelech's flight; Jamieson gives the names."
    }
   ],
   "debates": [
    {
-    "question": "When in the period of the judges does the story fall?",
-    "positions": "Gill reports Josephus for Eli and rejects it as too late for Boaz to be the grandfather of Jesse, preferring the Jewish chronology at Eglon and Ehud, with Lightfoot broadly agreeing; Clarke reports that Usher settled on Shamgar and most chronologers followed; Henry and Ellicott reason from the genealogy that it must be early because Boaz was the son of Rahab; Henry adds Patrick for Gideon."
+    "question": "Under which judge does the story fall?",
+    "sides": [
+     {
+      "position": "Ehud or Shamgar (Jewish chronology, Lightfoot, Ussher)",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Gideon (Henry citing Patrick, Keil and Delitzsch; Ellicott allows)",
+      "holders": [
+       "Henry",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Not to be determined",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
    },
    {
-    "question": "Can the Moabitess names be etymologised like the Hebrew ones?",
-    "positions": "Keil and Delitzsch call the sense of turning the back given to Orpah very arbitrary and the derivation of Ruth from a word for a friend quite uncertain; Clarke and Ellicott render the Hebrew names confidently as sickness and wasting, and Ellicott takes them as given for the boys feeble health and pointing to their early death."
+    "question": "Was Elimelech right to go to Moab?",
+    "sides": [
+     {
+      "position": "Not justified, or may well be doubted",
+      "holders": [
+       "Henry",
+       "Ellicott"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "view": "Sees no reasonable ground for supposing the Rahab of the genealogy to be other than the Rahab of Jericho, and uses that identification to date the whole narrative early."
-   },
-   {
-    "voice": "John Wesley",
-    "view": "Turns the meaning of the sons names into a proverb about created comforts: such are the products of our pleasant things, weak and infirm, fading and dying."
+    "voice": "C.I. Scofield",
+    "note": "Reads the book as a foreview of the church as Gentile bride of Christ, in four stages."
    }
   ],
   "themes": [
-   "a famine in the land",
-   "the judges judged",
-   "names that carry the story",
-   "two Gentile mothers",
-   "weak and infirm, fading and dying"
+   "judges",
+   "famine",
+   "Moab",
+   "authorship of Ruth",
+   "Gentiles in the line of Christ"
   ],
   "range": "1-2",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -80,263 +109,18 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.07
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs Josephus against Alshech on whether Elimelech saw his sons married, carries the Targum verdict that they transgressed the decree of the Word of the Lord, and alone looks past the question of guilt to the providence by which the Messiah might spring from one of these women."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke endorses the Targum as proper and thinks there is more here than conjecture; Wesley states the alternatives without choosing, that either they were proselytes when they married or the sons sinned and were punished with short life and want of issue, and ends on the question by whom a woman thus bereaved shall be comforted."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads the marriages as a second step down from the fathers first, declines to say how far those are right who see the deaths as punishment, and treats the two names and the Targum claim that Ruth was a daughter of Eglon as questions of evidence."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Were the marriages to Moabite women lawful?",
-    "positions": "Gill reports Aben Ezra that the women were proselytes before the match and thinks it plainly so of Ruth at least, but sets against it the Targum verdict of transgression, noting that some writers excuse and others condemn; Clarke endorses the Targum; Ellicott calls the marriages a further risk of being drawn into idolatry, as a later and greater king found; Wesley leaves both alternatives standing."
-   },
-   {
-    "question": "Were the three deaths a judgement?",
-    "positions": "Gill and Clarke both carry the Targum that because the sons joined in affinity with a strange people their days were cut off, Clarke adding that it is very likely more than conjecture; Ellicott will not go so far, saying only that they died clearly as quite young men and that it is not for us to say how far such readings are right."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "view": "Alone converts the dispute over the marriages into providence, that however it was, the thing was so permitted and ordered that from one of these women the Messiah might spring."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "view": "Reports the Targum making Ruth the daughter of Eglon king of Moab and ascribes it to an obvious wish to exalt her dignity."
-   }
-  ],
-  "themes": [
-   "three men in three verses",
-   "strange wives",
-   "the Word of the Lord",
-   "left alone of her two sons and her husband",
-   "by whom shall she be comforted"
-  ],
-  "range": "3-5",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.58
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sharpens her motive to the better opportunities of serving the Lord her own country afforded, notes that the text says the field of Moab rather than any city, reads the setting out as an escort only, and collects the older attempts to supply the elliptical blessing."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the verse a portrait of affection for the land she had left, which she could not stay in while the famine lasted and would not stay out of once it ceased, and reads the visitation as mercy: though God contend long he will not contend always."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke collects the Targum additions, that she heard by the mouth of an angel and that the visitation came for the righteousness of Ibzan and the supplications of pious Boaz; Wesley glosses bread as food and explains the mothers house from the custom by which daughters conversed more with their mothers in separate apartments."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads both women as purposing to go the whole way and calls the dismissal wholly unselfish, hearing a twofold blessing made solemn by naming the covenant God twice; Keil and Delitzsch make the grammar carry the distinction, that the word return applies strictly only to Naomi."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How far did the daughters-in-law mean to go?",
-    "positions": "Gill reads it as an escort only, placing the parting at the utmost limits of Moab on the borders of Israel and doubting any intention to enter Canaan; Ellicott reads them as clearly purposing to go with Naomi to the land of Israel, since a parting then could hardly be anything but final; Keil and Delitzsch settle it grammatically, that return strictly applies only to Naomi while the others merely wished to accompany her."
-   },
-   {
-    "question": "Does the blessing need a supplement?",
-    "positions": "Gill records the Targum filling it out as a perfect reward, Aben Ezra as a husband and Josephus as happier marriages than they had made with her sons, but thinks no supplement needed since what follows is the sum of the wish; Ellicott simply hears two blessings, mercy in general and the particular mercy of rest in a new home."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "view": "Thinks it not without probability that Mahlon and Chilion are the two men named elsewhere as having married in Moab."
-   },
-   {
-    "voice": "John Gill",
-    "view": "Reports the supposition, from the text saying field rather than city, that the family were either not permitted to dwell in the towns or chose not to, the better to avoid their neighbours idolatry."
-   },
-   {
-    "voice": "Keil and Delitzsch",
-    "view": "Explains the mothers house rather than the fathers, though Ruths father was living, because a mothers love knows best how to comfort a daughter in her affliction."
-   }
-  ],
-  "themes": [
-   "the LORD had visited his people in giving them bread",
-   "the field of Moab",
-   "the mothers house",
-   "rest in the house of her husband",
-   "they lifted up their voice and wept"
-  ],
-  "range": "6-9",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.1
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the dissuasion as a probe of motive, suspecting their resolution sprang from natural affection only, and notes how far the supposition has to be stretched to be refused at all."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke lays the address out in its steps and admires it as he goes; Wesley grounds it in the ancient custom and express statute Naomi had doubtless acquainted them with, and finds the right posture under the closing clause, that we are to hear the voice of the rod as if it spoke to us alone."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch spell out the levirate logic that there are no younger brothers to carry the obligation; Ellicott watches the effect rather than the argument and judges a different rendering of the last clause much more probable on the versions."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How should the last clause of Naomi speech be rendered?",
-    "positions": "The received text and Wesley take it as grief for their sakes, and Wesley lists what grieves her, including circumstances so mean that Ruth would shortly be gleaning for a living; Ellicott judges it much more probable that it means it is far more bitter for me than for you, citing an exact parallel of construction with the Septuagint, the Peshito Syriac and the Targum supporting it and only the Vulgate rendering loosely."
-   },
-   {
-    "question": "Was Naomi trying to send them back or to test them?",
-    "positions": "Gill takes the whole speech as a probe, to find out whether either was moved by religion at bottom and to prevent a later apostasy that would reproach the true religion; Ellicott reads it as genuine dissuasion whose advice proves insufficient to shake their affectionate resolve, at which point she turns from their prospects to her own loneliness."
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "view": "Reads the speech as a contrast of lots rather than an argument: they are young and may go forth to homes of their own, while she is old, childless and solitary and must wend her weary way back unaided."
-   },
-   {
-    "voice": "John Wesley",
-    "view": "Turns the clause into a rule for the afflicted, that though many share a trouble we are to hear the voice of the rod as if it spoke to us alone, and warns against setting the hand to the plough and looking back."
-   }
-  ],
-  "themes": [
-   "surely we will return with thee unto thy people",
-   "are there yet any more sons in my womb",
-   "too old to have an husband",
-   "the hand of the LORD is gone out against me",
-   "setting the hand to the plough"
-  ],
-  "range": "10-13",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.71
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch",
    "Matthew Henry"
   ],
@@ -344,56 +128,70 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the second weeping as the sound of women who cannot bear the thought of parting, and takes the whole dissuasion as the steadfastness Naomi wanted to make trial of."
+    "summary": "Gill reports that Aben Ezra counts the women proselytes, the Targum condemns the marriages, and Providence ordered it so that the Messiah might spring from one of them."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes Orpah the warning and Ruth the contrary example, of the grace of God inclining the soul to choose the better part."
+    "prevalence": "several",
+    "summary": "Poole and Henry hold the marriages sinful and the deaths a judgment; Henry doubts the women were proselytes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes the Septuagint addition that Orpah returned to her own people and judges both women probably idolaters whose conversion had not yet begun; Wesley reads the kiss as a farewell for ever and hears the appeal to her gods as a warning that forsaking the communion of saints breaks off communion with God."
+    "summary": "Wesley gives proselytes or sin and punishment; Clarke cites the Targum."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott explains Orpah by the hardships of the journey and of its end, and criticises Naomi own theology; Keil and Delitzsch set out the text of the exchange and the oath formula that closes it."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say the law forbade reception into the congregation, not marriage; Jamieson holds it a violation; Ellicott speaks of the risk of idolatry."
    }
   ],
   "debates": [
    {
-    "question": "Were Orpah and Ruth idolaters or already proselytes?",
-    "positions": "Clarke says they were probably both idolaters, that the conjecture of their having been proselytes is unfounded, that Chemosh was the grand idol of the Moabites, and that Ruth conversion probably commenced at this moment; Wesley assumes Naomi had already taught them the true religion and reads her words as intimating that to come she must embrace it."
-   },
-   {
-    "question": "Was Naomi urging Ruth back in earnest?",
-    "positions": "Wesley and Gill both read it as a test of sincerity and constancy; Ellicott reads it as a fresh argument pressed in earnest, Naomi being newly armed by Orpah example."
+    "question": "Were the marriages with Moabite women lawful?",
+    "sides": [
+     {
+      "position": "Not forbidden by the law; only reception into the congregation was",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A violation of the law, and the deaths a judgment",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Lawful if the women were proselytes",
+      "holders": [
+       "Gill",
+       "Wesley"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "view": "Faults Naomi theology rather than Ruth resolve, holding that she views the Moabite idols as realities whose power is confined to the land of Moab and is not sufficiently enlightened to see in the Lord more than the God of Israel."
-   },
-   {
-    "voice": "Matthew Henry",
-    "view": "Uses Orpah in almost the same words as Wesley, that many have a value for Christ yet come short of salvation by him because they will not forsake other things for him."
+    "voice": "Keil and Delitzsch",
+    "note": "Alone in saying the law did not forbid marriage with Moabite women."
    }
   ],
   "themes": [
-   "Orpah kissed her mother in law",
-   "but Ruth clave unto her",
-   "gone back unto her people and unto her gods",
-   "they love him yet leave him",
-   "choose the better part"
+   "Moab",
+   "marriage with Moabites",
+   "Deuteronomy 23:3",
+   "deaths of Elimelech and sons",
+   "Targum"
   ],
-  "range": "14-15",
+  "range": "3-5",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -412,67 +210,402 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.63
+    "expansion": 0.54
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill supposes the news came by report and that Naomi wanted better opportunity to serve the Lord."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read bread as food, and Henry draws the lesson of leaving a bad place when the reason for being there has ceased."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke cites the Targum on the visit; Wesley explains the mother's house."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott notes that all three began the journey and praises Naomi's unselfish love; Keil and Delitzsch and Jamieson comment on the words."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How did Naomi hear that the famine was over?",
+    "sides": [
+     {
+      "position": "By common report",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "From an angel, per the Targum",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Suggests that Naomi might have saved her sons had she returned when her husband died."
+   }
+  ],
+  "themes": [
+   "visited his people",
+   "bread",
+   "mother's house",
+   "blessing",
+   "rest"
+  ],
+  "range": "6-9",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes her questions as a test of whether their resolve was religious, and reports Aben Ezra's objection on the levirate law."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry give reasons for dissuading them and compare Christ's warning."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the sons as the levirate expectation and set out Naomi's points."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch explain the levirate duty and Naomi's silence about marriage in Judah; Ellicott prefers the translation far more bitter for me; Jamieson gives three reasons."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did Naomi dissuade them from going with her?",
+    "sides": [
+     {
+      "position": "To test whether their resolve was religious and not mere affection",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Dissuasion may best persuade; they must not embrace the religion rashly",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does it grieveth me much for your sakes mean?",
+    "sides": [
+     {
+      "position": "She grieves for them",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "It is far more bitter for her than for them",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Both senses given",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Prefers \"far more bitter for me than for you\", citing the Septuagint, Syriac and Targum."
+   }
+  ],
+  "themes": [
+   "levirate custom",
+   "testing the converts",
+   "hand of the Lord",
+   "Naomi's age"
+  ],
+  "range": "10-13",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.23
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads Naomi's words as a trial of Ruth and reports Aben Ezra that Orpah apostatised."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives three purposes for the words; Henry ties Orpah's turning back to leaving the communion of saints."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the words as a test and applies Orpah's love that stopped short; Clarke thinks both were idolaters."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch hold Naomi sincere in her advice; Ellicott says Orpah's hardships and comforts detained her, and Naomi saw the idols as real in Moab."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Did Naomi mean it when she told Ruth to follow Orpah?",
+    "sides": [
+     {
+      "position": "She spoke to test Ruth, not in earnest",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "She was sincere, thinking of Ruth's earthly welfare",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Orpah a proselyte who fell back?",
+    "sides": [
+     {
+      "position": "Yes, from her gods (Aben Ezra, in Gill)",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "No, both were idolaters",
+      "holders": [
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says Naomi regarded the Moabite gods as real beings whose power was limited to Moab."
+   }
+  ],
+  "themes": [
+   "Orpah turns back",
+   "her gods",
+   "Chemosh",
+   "Ruth clings",
+   "testing sincerity"
+  ],
+  "range": "14-15",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.36
    }
   }
  },
  "16": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill lingers on the verb of the first clause, reading it as do not meet me or be against me, and presses the burial clause to the same country, cottage, bed and grave, marking that she has no regard at all to the sepulchres of her fathers."
+    "summary": "Gill takes each clause in turn, and reads the burial wish as hope of rising together."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the renouncing of idols; Henry makes Ruth's vow a pattern of a resolute convert."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls it the most perfect surrender of friendly feelings ever made, sets the Targum catechetical expansion beside it, records that Ruth kept the oath as nurse to Obed in the house of Boaz, and refuses to describe the divining practice attached to the verse; Wesley reads the burial clause as joined souls mingling dust and makes resolution the bolt on a door that would otherwise invite a thief."
+    "summary": "Clarke calls it a perfect surrender with no secular motive and quotes the Targum; Wesley reads the burial wish as hope of rising together."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch identify the closing words as a fixed formula used in swearing and render the verb of verse eighteen as stiffening oneself firmly upon a thing; Ellicott observes that the intensity comes out more strongly now she pleads alone and that taken literally she swears by the name of the God of Israel."
+    "prevalence": "majority",
+    "summary": "Ellicott stresses that Ruth now pleads alone and swears by the name of the God of Israel; Keil and Delitzsch explain the oath formula."
    }
   ],
   "debates": [
    {
-    "question": "What is the force of the closing words of Ruth vow?",
-    "positions": "Keil and Delitzsch treat them as a stock oath formula by which the speaker calls down a severe punishment on himself if he should not keep his word, citing parallels; Ellicott treats them as a solemn oath specific to this moment in which, taken literally, Ruth swears by the name of the God of Israel; Clarke reads them as an imprecation she afterwards made good."
+    "question": "What does Ruth's wish to be buried with Naomi express?",
+    "sides": [
+     {
+      "position": "Hope of rising together",
+      "holders": [
+       "Gill",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Surrender of her own people with no secular motive",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "view": "Reports that the verse is famous among those who strive to divine by the Bible, declines to relate the particulars lest he prolong the practice, and says he saw it done in his youth and was terrified."
-   },
-   {
-    "voice": "Adam Clarke",
-    "view": "Suggests the Targum catechetical dialogue reflects real practice, that some such conversation likely took place between the elders and those who were becoming proselytes."
-   },
-   {
-    "voice": "John Gill",
-    "view": "Reaches for classical parallels of friends buried in one grave, and notes that Ruth surrenders the sepulchres of her fathers, which people in all ages and countries have been fond of being laid in."
+    "note": "Reports the Targum's dialogue in which Naomi lists the duties of the law and Ruth accepts each."
    }
   ],
   "themes": [
-   "whither thou goest I will go",
-   "thy people shall be my people",
-   "the house of burial",
-   "a door ajar which invites a thief",
-   "then she left speaking unto her"
+   "Ruth's vow",
+   "thy God my God",
+   "oath",
+   "resolution",
+   "burial"
   ],
   "range": "16-18",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -491,69 +624,80 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.34
    }
   }
  },
  "19": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has them go straight on and keep together, Ruth walking at her ancient mothers pace and edified by her conversation, and notices the absence of camels, asses and servants as the measure of their mean circumstances."
+    "summary": "Gill distinguishes pity, scorn and gladness in the crowd, and argues from the concourse that Elimelech was a person of rank."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry allows both compassion and contempt in the crowd, calls the upbraiding temper base and sordid, argues from the notice taken of her that she had formerly lived respectably, and carries the change in three images."
+    "prevalence": "several",
+    "summary": "Poole and Henry read the question as astonishment at her change, Henry adding that those who triumph over the fallen are base."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the commotion as respect and infers that Elimelech was of high consideration in the place; Wesley puts the townswomens question in a single line about plenty and honour changed."
+    "summary": "Wesley and Clarke read the stir as her marvellous change and her being well respected."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch settle the speakers from the feminine verbs and locate the amazement in the manner of her return rather than the fact of it; Ellicott measures the journey at not less than fifty miles across two rivers and notes that news of her had not reached Bethlehem."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch place the amazement in her mournful return, Ellicott the length and danger of the journey, Jamieson the contrast with her former prosperity."
    }
   ],
   "debates": [
    {
-    "question": "In what spirit did the city ask, Is this Naomi?",
-    "positions": "Clarke reads the commotion as simple respect for a well known and highly regarded family; Keil and Delitzsch read amazement at her mournful condition as a solitary widow; Ellicott reads neighbourly excitement at a woman they never looked to see again; Henry allows all of these and a fourth, contempt, which he condemns as barbarous while judging that most asked in commiseration."
+    "question": "How did Bethlehem receive Naomi?",
+    "sides": [
+     {
+      "position": "With pity, scorn and gladness mixed",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Chiefly with compassion and astonishment",
+      "holders": [
+       "Henry",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "Matthew Henry",
-    "view": "Reaches for three figures of a reversed condition in one breath: the gold become dim, the rose withered and unlike itself blooming, and those who had seen the magnificence of the first temple weeping at the meanness of the second."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "view": "Notes the asymmetry of news, that word of the end of the famine reached Naomi in Moab while no word of her had reached Bethlehem."
+    "voice": "John Gill",
+    "note": "Names three kinds of reception in the crowd, from pity to scorn."
    }
   ],
   "themes": [
-   "so they two went",
-   "all the city was moved about them",
-   "is this Naomi",
-   "how is the gold become dim",
-   "weary and travel-stained"
+   "Bethlehem",
+   "Is this Naomi?",
+   "return",
+   "journey"
   ],
   "range": "19",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -572,83 +716,104 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.17
    }
   }
  },
  "20": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill cites Josephus for the two names then declines to depend on him, reports and rejects the Jewish charge of covetousness against the family, and reads the closing verse as the writers own note to excite the attention of the reader."
+    "summary": "Gill takes her words as submission to a sovereign God, dates the harvest to the sixteenth of Nisan and rejects the charge of covetousness."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the plainer point about the season, that they came seasonably, and that our times are in Gods hand, both the events and the time of them."
+    "prevalence": "several",
+    "summary": "Poole reads her words as a judgment declared on her sin; Henry commends her patience and the timing of the harvest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke glosses the names, reads Shaddai as the self-sufficient who has taken away the props of her life, supposes Elimelech carried property into Moab on which Naomi subsisted until it was spent, dates the harvest to the beginning of spring after the passover, and argues from the amiable simplicity of the story to its genuineness; Wesley fills out the fulness and reads the last verb judicially."
+    "summary": "Clarke explains Shaddai, reasons about Elimelech's property and argues genuineness from the story's simplicity; Wesley reads the verb judicially."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott treats the renaming as one of the constant plays upon words and names in the Hebrew Bible, denies any connection between Mara and Miriam or Mary, reads Shaddai as the God who gives all things in abundance and therefore takes back, and dates barley harvest to about the end of April; Keil and Delitzsch supply the text of the three verses."
+    "prevalence": "majority",
+    "summary": "Ellicott notes the play on names and dates the harvest to April; Keil and Delitzsch reject he hath humbled me; Jamieson dates it to March."
    }
   ],
   "debates": [
    {
-    "question": "When does the beginning of barley harvest fall?",
-    "positions": "Clarke places it in the beginning of spring, immediately after the passover on the fifteenth of the month, nearly answering to our March, and adds the Targum claim that they arrived on the very day the sheaf was first mown to be waved before the Lord; Ellicott, calling barley the earliest harvest, places it ordinarily about the end of April."
+    "question": "What does the Almighty hath testified against me mean?",
+    "sides": [
+     {
+      "position": "God declared her sin by her punishment",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "She was humbled under a sense of sin and submitted",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "He testified by word and deed; not he hath humbled me",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
    },
    {
     "question": "Was the family culpable for going to Moab?",
-    "positions": "Gill reports Jewish writers, Jarchi among them, blaming Elimelech and Naomi for going abroad at such a time out of a covetous disposition and an unwillingness to relieve the poor, and being punished for it, then rejects the charge as said without any just cause or reason that appears; Clarke offers the neutral explanation that a man fleeing famine would naturally carry his property with him."
+    "sides": [
+     {
+      "position": "Jewish writers blamed their covetousness, which Gill rejects",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Neutral: a man fleeing famine would take his property",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [
    {
-    "voice": "John Gill",
-    "view": "Declines to depend on Josephus for the sense of the two names, on the ground that he is not always correct in his interpretation of Hebrew words."
-   },
-   {
     "voice": "Charles Ellicott",
-    "view": "Pauses on a popular etymology to deny it, that Mara has no connection with Miriam or Mary, which come from a different root."
-   },
-   {
-    "voice": "Adam Clarke",
-    "view": "Argues from manner to genuineness, that the amiable simplicity of the narrative contains sympathetic circumstances no forger could have invented, too much of nature to admit anything of art."
-   },
-   {
-    "voice": "John Gill",
-    "view": "Notes Aben Ezra taking the closing verse of a return at some other time, against his own reading of it as the historians summary."
+    "note": "Notes that Mara has no connection with Miriam or Mary, which come from another root."
    }
   ],
   "themes": [
-   "call me not Naomi call me Mara",
-   "I went out full",
-   "the Almighty hath afflicted me",
-   "the beginning of barley harvest",
-   "the sheaf waved before the Lord"
+   "Mara",
+   "Shaddai",
+   "barley harvest",
+   "submission to God",
+   "testified against me"
   ],
   "range": "20-22",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -667,7 +832,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.32
    }
   }
  }

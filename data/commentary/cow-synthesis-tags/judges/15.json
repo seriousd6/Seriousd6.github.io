@@ -2,59 +2,97 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "1-4",
   "pericope_label": "Samson returns with a kid, is refused his wife, and fires the standing corn",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Identify the kid as a customary present and find the same gift elsewhere in the histories and the parables; divide the question of the father, allowing that his supposition was reasonable after a bridegroom left in anger, but holding that an honourable man must have restored the dowry, the offer of the younger sister being an attempt to find an equivalent for what he had wrongly kept; note the vehemence of the Hebrew idiom; correct the rendering of the animals to jackals, which resemble foxes, are classed with them by the Arabs, herd together at Joppa and Gaza and in Galilee, and may easily be caught, three hundred foxes being another matter; and explain the mechanics, the firebrands being resinous wood loosely trailed between the tails and the pairing meant to impede the beasts so they should not dart away and put the torch out."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the visit as reconciliation, the father's refusal as an excuse, and Samson's act as a judge's in a public cause."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Read the kid as a token of reconciliation, the value inconsiderable but the use customary, and think it generously done by the party who was offended and need not have made the first motion, since in quarrels between near relations the wisest and best are those most forward to forgive; allow the father nothing, since he measured a Nazarite by the common temper of the Philistines and made the worst of jealousies patronize the worst of robberies, it never bearing us out in doing ill to say we thought others designed ill; explain the refusal of the younger sister as a point of law; and read the revenge as public rather than private, the affront being taken as done to the whole nation."
+    "prevalence": "several",
+    "summary": "Henry praises Samson's offer of peace and reads his act as a public man's; Poole says Samson acted as judge and avenger of public wrongs."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Hold that Samson had given real cause to be thought hateful and that the father was perfectly sincere in offering the younger daughter; defend the number of the animals in numbered points, adding the argument from spectacle, since in countries where such beasts were scarcer hundreds of lions and thousands of stags have been exhibited at once; and report fairly the objection that the number is improbable and the use stranger still, animals tied tail to tail pulling contrary ways and so standing still."
+    "summary": "Clarke takes the father as sincere and defends the foxes against Kennicott's reading of handfuls."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Argue for foxes and marshal the evidence — that the country abounded with them, that places took their names from the word, that a traveller reports them swarming in the hedges and ruins, and that being pernicious to vines they would be numerous where the vineyards were — adding that they need not all have been caught by one man or in one day, and that a creature very like a fox went there two hundred in company; and mark the vehemence of the father&#x27;s idiom, affirming confidently and constantly a hatred that left no hope of reconciliation."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown take the animals as jackals and see just indignation; Ellicott says the father should have returned the dowry and calls the verse obscure."
    }
   ],
   "debates": [
-   "Whether the father&#x27;s supposition was reasonable, and whether his conduct was honest.",
-   "Why the offer of the younger sister was refused.",
-   "Whether the creatures caught were foxes or jackals, and whether three hundred could be taken at all.",
-   "Whether the burning of the corn was private revenge or a public act."
+   {
+    "question": "Was the father's reason sincere?",
+    "sides": [
+     {
+      "position": "Sincere, though wrong",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A pretext",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Samson's revenge private or public?",
+    "sides": [
+     {
+      "position": "As judge of Israel in a public cause",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A provoked man's just indignation",
+      "holders": [
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry alone explains the refusal of the younger sister from the law forbidding a wife to her sister.",
-   "Clarke alone defends the father as perfectly sincere, and alone reports the objection that beasts tied tail to tail would stand still.",
-   "Gill alone holds out for foxes against the reading that makes them jackals.",
-   "Ellicott alone explains the pairing of the animals as a device to slow them down and keep the torch alight."
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone reports Kennicott's proposal to read handfuls of corn for foxes and rejects it on the versions."
+   }
   ],
   "themes": [
-   "Revenge",
-   "Marriage",
-   "Deceit",
-   "Nation",
-   "Providence",
-   "Anger"
+   "a kid for his wife",
+   "the chamber refused",
+   "the younger sister",
+   "more blameless than the Philistines",
+   "three hundred jackals",
+   "firebrands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -72,62 +110,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "5": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "5-8",
   "pericope_label": "The corn burnt, the woman burnt, and the slaughter at the rock Etam",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill defends the foxes against the sheaves reading, and reads the burning of the wife as the people's anger and her punishment."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Reconstruct the arson as a night scene watched from a rocky fastness, note that burning an Arab&#x27;s crops is still the deadliest injury and was used elsewhere in the histories to force an interview, and produce the Roman custom of torches tied to foxes at the Cerealia while refusing to draw from it the connection others have drawn; mark the extent of the burning from shocks to standing corn to olive gardens; deny that the Philistines burnt the woman to appease the injured man, since men looking at blackened fields would not perform an act of justice for the enemy who blackened them, and reject the notion that they had the Jewish penalty for adultery in mind, burning a man with his house being the ordinary revenge of those days; call the deed a barbarity that fully justified the war it provoked; refuse both the reading cavalry and infantry and the reference to wrestling, canvassing instead a Greek custom of laying severed extremities under the armpits, or else letting the phrase stand as a proverb for unsparing slaughter; observe that it is nowhere said the man was alone in these raids; and correct the top of the rock to a ravine or cave of the cliff, since men do not go down to a summit and the word is rendered cleft elsewhere."
+    "summary": "Poole reads Samson's revenge as public and the burning as her adultery and mischief; Henry reads it as retribution on her unlawful escape."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Think the burning of the woman and her father was probably done to appease the injured man, whom they saw to have been unjustly treated by both; prefer the grappling for the smiting, since with no weapon he must close and, after the manner of wrestlers, trip up their feet and bruise them to death; and place the rock in Simeon on the borders of Dan, thinking it a fortified place."
+    "summary": "Clarke reads the burning as meant to appease Samson and the blow as wrestling."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Supply the mechanism of the burning, that the beasts are naturally afraid of fire and would run for the first shelter with it at their tails; read the burning of the woman and her father as an attempt to appease a man they feared; and offer three constructions of the smiting — the hands upon hips and thighs for want of a weapon, the legs kicking them about, or a mere proverb for laying on at a great rate — while doubting the version that makes it horse and foot, since there is no sign of a regular army in the field."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott says the burning was to insult Samson, and judges expedients by their time; Jamieson, Fausset and Brown read the retribution on her and Samson's work as a judge's; Keil and Delitzsch take hip and thigh as proverbial."
    }
   ],
   "debates": [
-   "Whether the Philistines burnt the woman and her father to appease Samson or to spite him.",
-   "What the phrase hip and thigh describes.",
-   "Whether Samson acted alone in these raids.",
-   "Where the rock Etam stood, and whether it was a summit or a cleft."
+   {
+    "question": "Why did the people burn Samson's wife and her father?",
+    "sides": [
+     {
+      "position": "To appease Samson",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "To insult Samson and vent anger on those who caused the loss",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "For her adultery and the harm she caused",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone cites the Roman custom of torches tied to foxes, and alone refuses the inference usually drawn from it.",
-   "Ellicott alone proposes a custom of mutilating corpses as the origin of the phrase hip and thigh.",
-   "Ellicott alone corrects the top of the rock to a cleft, arguing it from the narrative&#x27;s own going down and bringing up.",
-   "Keil alone passes the verdict that the burning fully justified the war that followed it.",
-   "Clarke and Gill alone read the burning as an attempt at appeasement rather than revenge."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone holds that the burning was meant to insult Samson, not to appease him."
+   }
   ],
   "themes": [
-   "Revenge",
-   "Fire",
-   "Cruelty",
-   "Refuge",
-   "Judgment",
-   "Deliverance"
+   "the fields burn",
+   "who hath done this",
+   "burnt her and her father",
+   "though ye have done this",
+   "hip and thigh",
+   "the rock Etam"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -145,67 +210,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "9": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "9-12",
   "pericope_label": "The Philistines encamp in Lehi, and three thousand men of Judah bind Samson",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Doubt the etymology the narrative supplies, since the name is used before the incident said to have given it, as another place-name is elsewhere, and since jaw would not be an unnatural name for a range of sharp rocks, tooth being used so already — while reporting honestly that Josephus says the place had no name before; take the site as untraceable, dismiss the early church tradition about it as worthless, and pass on a modern identification with a fortified hill on the road to Beersheba; measure the abject condition of the Lion Tribe by its reproach against the national hero and its baseness in betraying him, since he finds no sympathy and there are no patriots in search of heroes; note that he was not of that tribe, which seems to have been living in contented servitude; report as a reproach that instead of crowding round a deliverer they cast his rescue at him as a fault; correct the going up to a going down into the cave; and suppose him parleying from a point of vantage he could have held for a time."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the visit as the men's fear of Philistine rule, Samson's reply as vindication as a judge, and his yielding as a type of Christ who could have delivered himself."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Be fiercest of all on the betrayal, calling them degenerate branches of a valiant tribe, unworthy to carry the lion of Judah in their standard; offer two motives and prefer the second — a foolish fondness for forfeited precedency, which would rather be oppressed by strangers than rescued by a man of another tribe, the church&#x27;s deliverance having often been obstructed by such jealousies, or else plain awe of the oppressor — and conclude that sin dispirits men, infatuates them, and hides from their eyes the things that belong to their peace; and lift the scene off its own ground, seeing in the army sent against one man who was himself an army the band that came to seize a greater deliverer, whom a tenth would have served since his hour was come, and ten times as many could not have taken had he not yielded."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Register the versions against the text on the direction of the journey, the Hebrew having them go up to the top of the rock while the Greek and Latin have them go down into the cave, which one authority takes for a cave dug in the rock, and note the same tension the other way about two verses later; and observe that three thousand was a large party to take one man, the reason being that they knew his strength."
+    "prevalence": "several",
+    "summary": "Henry sees an army sent against one man, three reasons for Samson's yielding, and a type of Christ led as a lamb; Poole says Samson wished to be free from any temptation to harm his countrymen."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Infer from the number that he was strongly posted and they thought no fewer would reduce him; give the Philistine calculation, that they had no wish for an open rupture with Israel provided the author of their disasters were handed over; and explain the oath, that he could not bear the thought of contending with and slaying his own countrymen, there being no doubt he could have freed himself from their hands as easily as from the enemy&#x27;s."
+    "summary": "Clarke says Samson was strongly posted and could not bear to slay his own countrymen."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say the Hebrew of his oath included the intention to kill; Ellicott notes the name Lehi given by anticipation; Jamieson, Fausset and Brown say the Philistines came to seize Samson."
    }
   ],
   "debates": [
-   "Whether the place was named from the jawbone or already bore the name.",
-   "Whether the men of Judah went up to a summit or down into a cave.",
-   "Why Judah betrayed him — tribal jealousy, or fear of the oppressor.",
-   "Why Samson required an oath before submitting to be bound."
+   {
+    "question": "Why did Samson let himself be bound?",
+    "sides": [
+     {
+      "position": "Meekness, a chance at the Philistines, and a type of Christ",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Reluctance to harm his own countrymen",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone argues that the etymology may run backwards, the play on words being fitted to the incident afterwards.",
-   "Henry alone reads the arrest as a figure of a later and greater one.",
-   "Clarke alone says he could have freed himself from his countrymen as easily as from the Philistines.",
-   "Keil alone reports the early tradition about the site as worthless and offers a modern identification instead."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone suggests the name Lehi may have existed before and Samson adapted the play on words to the event."
+   }
   ],
   "themes": [
-   "Betrayal",
-   "Deliverance",
-   "Servitude",
-   "Courage",
-   "Naming",
-   "Providence"
+   "the Philistines in Lehi",
+   "three thousand of Judah",
+   "the cave of Etam",
+   "as they did unto me",
+   "swear that ye will not fall on me",
+   "bound as a lamb"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -223,61 +305,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "13-16",
   "pericope_label": "Bound with new cords, loosed at Lehi, and the song over the jawbone",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Take the naming of the place as proleptic, the name being first given when the bone was thrown away, and read the loosing as poetry, the cords becoming like threads burnt with fire and the fetters melting from the hands, the description rising into parallelism; press the same words further, since the shout was a cheer and not a war cry, the verb an onomatopoeia, and the bands melted or flowed off rather than merely loosed, whence the colour and rhythm of the narrative seem influenced by a lost poem; ask whether the cave lay down the face of a cliff, citing brigands&#x27; caves reached only by lowering men in chests; gloss the jawbone as moist and not yet brittle, and alone raise the difficulty that a Nazarite was forbidden to touch a carcase; lighten the number, since the verb is smote rather than slew and such expressions are general; infer from the doubled heaps that the thousand fell in several encounters and not one; and rebuild the closing couplet as a pun on the words for heap and ass and for a thousand and an ox, defending the wordplay as arising from deep emotion rather than levity."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Note that the place was afterwards so called from what happened there, and pass on one estimate of its distance from the rock; take the jawbone as lately killed and still moist with the matter of the wound, as the physicians use the word, and therefore tough enough to strike with where an old bone would be dry and brittle, adding that the asses of those countries were perhaps larger than ours."
+    "summary": "Gill reads the bonds, the Spirit and the jawbone as signs of God's power through weak means, and the song as humble."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry finds the Spirit's freedom and Christ's resurrection in the cords and God's power in the foolish things of the world; Poole says the strength was miraculous."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Argue from the economy of the narrative that the word means the putrid state of the animal, so that a dead ass in putrefaction would let the jaw be separated the more easily from its integuments — a circumstance worth recording, whereas a bone freshly parted from a head would not be; and reject the received rendering of the closing song, offering instead that it runs with the jawbone of this ass, an ass of two asses, and with the jawbone of this ass I have slain a thousand men."
+    "summary": "Clarke reads two cords as binding hands and legs, takes the jawbone as of a dead ass, and renders the song as an ass the foal of two asses."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the thousand as a round number and the victory as several encounters; Ellicott reads smote and a poetic couplet; Jamieson, Fausset and Brown call it a miraculous feat."
    }
   ],
   "debates": [
-   "Whether the place was named from this deed or already bore the name.",
-   "What is meant by calling the jawbone new — fresh, moist, or putrid.",
-   "How the closing couplet should be rendered.",
-   "Whether the thousand fell in a single encounter or in several."
+   {
+    "question": "How many did Samson slay at Lehi?",
+    "sides": [
+     {
+      "position": "A thousand, literally",
+      "holders": [
+       "Gill",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A round number, over several encounters",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Smote, to be taken generally",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil alone infers from the doubled heaps that there was more than one encounter.",
-   "Clarke alone argues that a merely fresh jawbone would not be worth an historian&#x27;s notice, and so reads the word as putrid.",
-   "Ellicott alone raises the Nazarite prohibition against touching a carcase.",
-   "Ellicott alone reconstructs the closing song as a pun and defends the wordplay as a mark of feeling rather than of levity."
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone reads the Hebrew word translated new as the putrid state of a dead ass and renders the song as an ass the foal of two asses."
+   }
   ],
   "themes": [
-   "Strength",
-   "Deliverance",
-   "Poetry",
-   "Naming",
-   "Weakness",
-   "Triumph"
+   "bound with two new cords",
+   "shouted against him",
+   "the Spirit came mightily",
+   "cords as flax",
+   "a jawbone of an ass",
+   "heaps upon heaps"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -295,69 +406,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  },
  "17": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "17-20",
   "pericope_label": "Ramath-lehi, the spring of the crier, and twenty years of judging",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Call the thirst the natural consequence of excessive fatigue; argue from the statement that the fountain is in Lehi unto this day that it cannot have been in the jawbone of an ass, which is a most unfortunate rendering; report a textual variant of forty years and dismiss it for want of any manuscript or version, passing on the reckoning that the twenty began in the eighteenth year of the servitude."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Explain the thirst by the harvest heat and the length of the pursuit; call the notion of a fountain in a tooth-socket of the jawbone a childish misinterpretation of the kind that constantly defaces the exegesis of Scripture, since the place is named Lehi and the spring would naturally be called a socket once the cliff had been called a jawbone; place the cleaving simply at the town, as water was given at Horeb and at Kadesh; weigh three derivations of the place-name and prefer the hill of Lehi to the lifting up or the casting away of the jawbone, the last requiring a different form; and confess ignorance why the closing verse stands here and again at the end of the following chapter, the judgeship being probably the vague prerogative of a military hero."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Report the older opinion that the thirst was a rebuke for ascribing the victory to his own strength and reject it, since thirst is no wonder in a man who had been bound, had exerted himself so, had killed a thousand with his own hand and had sung a triumph over it; hesitate over the spring, giving first the socket left by a grinder knocked from its place and remarking that blood would more naturally have issued from it than water, then reporting the version that has God cleave the rock, and ending with the rock on which the bone was cast; and keep the qualification that this man only began to deliver Israel and was no author of a perfect salvation, though a check upon the oppressor and a preservative from idolatry."
+    "summary": "Gill takes the name as casting away or lifting up the jawbone, the thirst as providence and type of Christ's thirst, and the hollow place as a tooth socket or a hollow in Lehi."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the thirst as keeping him from pride and his prayer as pleading God's glory; Poole says the thirst was partly sent so that he ascribed the victory to God."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Take up the opinion the others reject and make it your own, that God would keep him from being proud of his great strength and let him know that he was but a man, the chastisement falling because he had not mentioned God in the memorial of the victory but taken all the praise himself, so that now he is under a sensible conviction that his own arm could not have saved him; add that he had drunk largely of his enemies&#x27; blood, but blood will never quench any man&#x27;s thirst; turn the moment back on the tribe that betrayed him, who might have met their conqueror with bread and wine as Melchizedek met Abram and instead left their deliverer to perish for a draught of water, the greatest slights being often put upon those who do the greatest services; and observe that those who forget to attend God with their praises may be compelled to attend him with their prayers."
+    "summary": "Clarke takes the hollow place as in Lehi and not in the jawbone, and the well as the implorer's."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read Maktesh as a cleft in the rock and God as acting as Creator; Ellicott takes Lehi as the place and the hill of Lehi as the name; Jamieson, Fausset and Brown call the well a record of his piety."
    }
   ],
   "debates": [
-   "Whether the thirst was a natural consequence of the fight or a chastisement for the song.",
-   "Whether the water came from the jawbone or from the ground at Lehi.",
-   "What the name given to the place means.",
-   "How the twenty years of judging are to be reckoned."
+   {
+    "question": "Where did God open the water?",
+    "sides": [
+     {
+      "position": "In a hollow place in the district of Lehi",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Ellicott",
+       "JFB",
+       "Henry"
+      ]
+     },
+     {
+      "position": "In the jawbone's tooth socket, or either",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why was Samson thirsty?",
+    "sides": [
+     {
+      "position": "A natural result of toil and heat",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Sent to humble him, or a type of Christ's thirst",
+      "holders": [
+       "Henry",
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry alone treats the thirst as a rebuke for taking the praise of the victory to himself.",
-   "Ellicott alone calls the jawbone-fountain a childish misinterpretation, and alone explains the name of the spring as a further play on words.",
-   "Clarke alone argues from the words unto this day that the fountain cannot have been in the bone.",
-   "Clarke alone reports the variant reading of forty years and rejects it for want of manuscript support.",
-   "Gill alone leaves the question of the spring undecided, reporting both the socket and the rock."
+   {
+    "voice": "Matthew Poole",
+    "note": "Alone says the servitude years are within the years of the judges, and calls this important for the chronology."
+   }
   ],
   "themes": [
-   "Thirst",
-   "Prayer",
-   "Weakness",
-   "Providence",
-   "Deliverance",
-   "Ingratitude"
+   "Ramath-lehi",
+   "sore athirst",
+   "thou hast given this great deliverance",
+   "a hollow place",
+   "En-hakkore",
+   "twenty years of judging"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -374,8 +525,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  }
