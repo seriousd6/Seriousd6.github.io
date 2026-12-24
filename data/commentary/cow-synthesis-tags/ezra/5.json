@@ -3,6 +3,8 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "John Wesley"
@@ -11,37 +13,56 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch set the work's revival in the second year of Darius Hystaspis, driven by the prophetic admonitions of Haggai and Zechariah; Zechariah is the grandson of Iddo, son of Berechiah."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry supplies the fifteen-year suspension and its lesson: the temple is built by prophecy, not secular force, and God's raising up prophets is a sign of mercy in store."
+    "summary": "Keil and Delitzsch hold that the prophets spoke to the people, not against them; Jamieson, Fausset and Brown set the two prophets against the fifteen years of stoppage described in Haggai."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill fixes the patronymic — grandson of Iddo, his father Berechiah (Zech. 1:1)."
+    "summary": "Gill dates the two prophets in the second year of Darius and gives De Dieu's against them as a reproof of sloth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry weighs upon them against against them and draws three lessons from the sending of the prophets; Poole reads the message as a command to build with a promise of favour."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley agree Zechariah was Iddo's grandson; Wesley reads the prophesying as a command from God to resume building, with a promise of favour and assistance."
+    "summary": "Clarke and Wesley note that Zechariah is Iddo's grandson and read the message as an encouragement to return to the work."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Do the words \"unto them\" mean to the people or against them?",
+    "sides": [
+     {
+      "position": "They prophesied to the people, as in Ezekiel 37:4",
+      "holders": [
+       "Keil and Delitzsch",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "They prophesied against them, reproving their neglect",
+      "holders": [
+       "John Gill (De Dieu)",
+       "Matthew Henry (Bishop Patrick)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the prophets Haggai and Zechariah",
-   "the work resumed",
-   "son (grandson) of Iddo",
-   "building by prophecy not force",
-   "a fifteen-year suspension"
+   "Haggai and Zechariah",
+   "unto them or against them",
+   "fifteen years of stoppage",
+   "the temple built by prophecy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -60,7 +81,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.38
+    "expansion": 0.39
    }
   }
  },
@@ -70,38 +91,45 @@
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil dates the resumption to the sixth month of Darius's second year, building on the foundations of Ezra 3:10; Ellicott warns 'then rose up' implies no prior indifference, only prophetic inspiriting to proceed without Darius's formal leave."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke celebrates the alliance of civil (Zerubbabel), ecclesiastical (Jeshua), and prophetic (Haggai, Zechariah) power; Wesley makes the prophets' help their presence and assurance of success, the fifteen-year stoppage now ended."
+    "summary": "Ellicott and Keil and Delitzsch read the rising as the resumed building proper on the old foundations, sped by the prophets without waiting for formal permission; Jamieson, Fausset and Brown date it in the second year of Darius."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the leaders' rising as an inward work first — spirits stirred and quickened by the prophets' ministry and the Lord's Spirit."
+    "summary": "Gill reads the rising as the quickening of the leaders by the prophets and the Lord's Spirit."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke sees civil, priestly and prophetic leaders joined in one work; Wesley and Poole read the prophets' help as presence and assurance of success."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry commends the magistrates who counted it a happiness to be taught by the prophets."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Zerubbabel and Jeshua rise",
-   "spirits stirred by the prophets",
-   "prince, priest, and prophets",
-   "building on the old foundations",
-   "prophecy without royal permission"
+   "Zerubbabel and Jeshua rise up",
+   "the prophets helping",
+   "the resumed building",
+   "civil, priestly and prophetic leaders together"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -120,54 +148,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.07
+    "expansion": 0.87
    }
   }
  },
  "3": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Adam Clarke"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Ellicott fix Tatnai as satrap/Pecha of Syria and Phoenicia over Judaea's sub-governor Zerubbabel, Shethar-boznai his secretary; Ellicott ties the builders' boldness to the fall of Smerdis and notes the ch. 4 decree was never expressly revoked."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry: no sooner does the Spirit stir the temple's friends than the evil spirit stirs its enemies — yet these adversaries are of a better temper, making some conscience of truth."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke draws Tatnai's character as mild, judicious, and unprejudiced from his very report; Wesley notes the old officials Rehum and Shimshai were dead or removed."
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown place Tatnai in the Persian provincial system, with Judaea under Syria and Phoenicia, and read the question as an inquiry on the spot."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains the new officers as replacements for the old, dead or displaced at the new king's accession."
+    "summary": "Gill takes the wall of the temple walls risen from the foundation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say the former governors were displaced and see in the new officials men of better temper; Henry notes that the alarm rose only when the temple work resumed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke praises Tatnai as a mild, prudent and unprejudiced man; Wesley notes that Rehum and Shimshai were removed."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is meant by this wall?",
+    "sides": [
+     {
+      "position": "The walls of the temple rising from its foundation",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The strength or firmness of the building, as the Vulgate, Syriac and Rabbis render it",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "Tatnai the governor",
-   "opposition revived",
-   "new officials of the province",
-   "'Who commanded you?'",
-   "the unrevoked decree of ch. 4"
+   "Tatnai the satrap",
+   "the officials' question",
+   "this wall",
+   "the resumed work noticed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -186,47 +233,76 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.23
+    "expansion": 0.21
    }
   }
  },
  "4": {
   "voices": [
+   "John Gill",
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Gill"
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil argues 'we said' marks the author as an eye-witness and sharer, the speakers being the Jews; the mismatch of question and answer is mere compression. Ellicott reads it as a statement, not a question, the names sought to fix responsibility."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke would drop the interrogation: 'These are the names of the men who make this building' — the Jews' plain answer to Tatnai."
+    "summary": "Keil and Delitzsch and Ellicott keep the words as they stand and explain the fit of question and answer by the compression of the account; Keil and Delitzsch hear an eyewitness in we said."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill canvasses the options (builders, scribes, Tatnai's party) and lands, with the rest, on the Jews as speakers."
+    "summary": "Gill reads the verse as the builders' reply giving the names of the men at the work."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke would read the verse as the builders' answer: These are the names of the men who make this building."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sets out both readings of we, the officials or the builders; Henry notes that the historian breaks off and refers to the letter."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the verse the officials' further question or the builders' answer?",
+    "sides": [
+     {
+      "position": "The builders' answer, giving the names",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "Charles Ellicott",
+       "Matthew Poole (second reading)"
+      ]
+     },
+     {
+      "position": "A further question from Tatnai and his companions",
+      "holders": [
+       "Matthew Poole (first reading)",
+       "Ben Melech (reported by Gill)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "'we said' — the Jews speak",
-   "the names of the builders",
-   "a compressed report",
-   "responsibility fixed"
+   "who is we",
+   "question or answer",
+   "names of the builders",
+   "an eyewitness account"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -244,104 +320,114 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.85
+    "expansion": 0.7
    }
   }
  },
  "5": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry reads the eye of God two ways — it both baffled the enemies (seven eyes on one stone, Zech. 3:9; 4:10) and quickened the elders to courage; our eye on God, seeing his on us, keeps us to duty."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil sees divine protection in Tatnai's forbearance and corrects a mistranslation of the clause; Ellicott stresses God's influence lay on the Persian officials no less than on the Jews, as the fair letter shows."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the watching eye as favour: God smiled on the work, encouraged by Spirit and prophets, and protected the elders. Clarke concurs — his especial providence worked in their behalf."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: the watchful care of God was upon the elders, who were assured of his favour."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the eye of God upon the elders",
-   "providence protects and quickens",
-   "the work not stopped",
-   "God's influence on the officials"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.74
-   }
-  }
- },
- "6": {
-  "voices": [
-   "Keil and Delitzsch",
    "Charles Ellicott",
-   "John Gill"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Keil marks vv.6-7 as the letter's superscription answering the hostile letter of Ezra 4:9, names the Apharsachites a Persian-devoted garrison, and reads the salutation 'peace in all things'; Ellicott sets the despatch's dispassionateness in striking contrast to the earlier accusation."
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the verse as the historian's note that God's protection let the work go on until the king's answer, with the officials' own moderation part of it."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs whether the Apharsachites were a transplanted nation or a distinct colony under Tatnai's rule, without deciding."
+    "summary": "Gill reads the eye of God as his favour in providence, by his Spirit and through the prophets."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the verse as God's watchful care and special providence over the elders."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says God overruled their hearts and hands; Henry says the same care baffled the enemies and quickened the elders."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the copy of the letter",
-   "a fair despatch unlike Rehum's",
-   "the Apharsachites",
-   "peace in all things"
+   "the eye of their God",
+   "protection of the builders",
+   "the work goes on until the king answers",
+   "the satrap's moderation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.6
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott identify the Apharsachites with the earlier Apharsathchites, a Persian garrison or guard, and Ellicott sets the letter's good faith against the earlier one."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill allows the Apharsachites may be one of the earlier nations or a distinct colony."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads them as a colony with more power under the former officers; Henry commends the officials' fair report."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the letter to Darius",
+   "the Apharsachites",
+   "Tatnai and his companions",
+   "a fair report"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -360,46 +446,40 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.3
+    "expansion": 0.7
    }
   }
  },
  "7": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil reads the salutation 'all peace' as a wish of peace in every respect, the courteous opening of a document that passes at once to a plain statement of facts."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry contrasts the letter's fairness with the earlier venom: the officials told the king truly, set out the Jews' plea, and let the cause be fairly heard — a fairly stated cause keeps its ground."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes only that this was the inscription of the letter, the customary superscription to a sovereign."
+    "summary": "Gill notes the greeting as the inscription of the letter, a wish of all prosperity for the king."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the greeting as peace in every respect, followed by a plain statement of the facts."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the salutation to Darius",
-   "a cause fairly stated",
-   "contrast with the earlier accusation",
-   "the changed climate at court"
+   "the greeting to Darius",
+   "all peace",
+   "the letter begins"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -417,52 +497,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.89
+    "expansion": 3.76
    }
   }
  },
  "8": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry: the officials owned the God of Israel 'the great God' above all gods, and reported truly — a temple reared for worship, not a city fortified for war."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads 'the house of the great God' as a solemn tribute, pictures Tatnai impressed on coming from Damascus, and insists the 'walls' are those within the temple, not the city walls."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott hear in the great God a courteous official tribute made intelligible by the decree of Cyrus; Jamieson, Fausset and Brown give the literal stones of rolling."
    },
    {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the opinions on the stones (marble, rolled for weight) and on the timber (beams or wainscoting)."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Gill hears the Jews' own name for God, notes even the heathen owned one supreme God, and marks Judea reduced from kingdom to province; Wesley adds the Samaritans thus far agreed in owning 'the great God.'"
+    "summary": "Poole and Henry read the great God as the God above all gods, owned even by officials with other gods; Henry notes the report speaks of worship, not fortification."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: 'with great stones' shows a very strong and costly building."
+    "summary": "Clarke sees a very strong and costly building."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the house of the great God",
-   "great and costly stones",
-   "temple not fortress",
-   "a pagan tribute to Israel's God"
+   "stones of rolling",
+   "timber in the walls",
+   "the work prospering"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -481,7 +564,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.21
+    "expansion": 1.06
    }
   }
  },
@@ -493,34 +576,37 @@
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the question to the chief men of the province, as in the earlier verse."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil reads the officials' aim: to learn who authorised the work and the names of the leading men — those who 'act in the capacity of heads,' not merely stand at the head."
+    "summary": "Keil and Delitzsch read the officials as asking both who commanded the building and the names of its leaders."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Matthew Henry voices the inquisitors' pressure — 'By what authority... who gave you that authority? Have you that which will bear you out?'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the questioned as the elders of Judea, its responsible chief men."
+    "summary": "Henry sets out the questions put and the full account the elders gave, and draws the duty of giving a reason for our hope."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the question rehearsed",
-   "the elders of Judea",
-   "by what authority?",
-   "the demand for a warrant"
+   "by what authority",
+   "the names of the leaders",
+   "a reason for the hope"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -538,7 +624,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 22.84
+    "expansion": 0.46
    }
   }
  },
@@ -550,29 +636,29 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Keil reads the second inquiry as a means to an exact report — the names of the leading men written up for the king; Ellicott: the chief promoters' names were required to make them responsible."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the names to be those of the elders who set the workmen about the task and directed it."
+    "summary": "Gill says the names were taken in writing so the king could be told with certainty and the men called to account if need be."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the leaders as acting in the capacity of heads; Ellicott says the names were demanded to make the chief promoters responsible."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the names recorded",
-   "responsibility before the king",
-   "an exact report",
-   "confession from a demand for names"
+   "the names written down",
+   "the chief promoters",
+   "responsibility"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -590,53 +676,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.82
+    "expansion": 2.15
    }
   }
  },
  "11": {
   "voices": [
-   "Adam Clarke",
-   "Matthew Henry",
+   "John Gill",
    "Keil and Delitzsch",
+   "Adam Clarke",
    "Charles Ellicott",
-   "John Gill"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry unfolds the plea: not a local deity but the God on whom all creation depends, so no faction; and a prescription to Solomon's house, raising 'the foundations of many generations' (Isa. 58:12)."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil renders 'We are His, the servants of the God of heaven and earth,' the house raised many years ago by a great king; Ellicott hears national honour, infidelity, and humiliation confessed in a few pathetic, wholly true words."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke is moved by the 'simple, plain, and ingenuous' confession: servants of God who provoked him and were given into their enemies' hands."
+    "summary": "Clarke praises the plain confession that they were servants of the God of heaven and notes that they came into bondage by provoking him."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes only that the answer was returned to the purpose and in the manner following."
+    "summary": "Gill reads the servants of the God of heaven as doing his work and accountable to him, and dates the house of Solomon some five hundred years earlier."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the God they serve is no local deity, so no faction is made, and that the house is no novel invention but the raising of many generations' foundations."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott sees humility and holy resolution in the answer; Keil and Delitzsch give the Aramaic wording."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "servants of the God of heaven and earth",
-   "national honour, infidelity, humiliation",
-   "prescription to Solomon's house",
-   "humility and holy resolution"
+   "a great king of Israel",
+   "the antiquity of the house",
+   "confession"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -654,47 +740,46 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.52
+    "expansion": 1.15
    }
   }
  },
  "12": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Matthew Henry: the captivity punished their sin, not the triumph of the nations' gods; God suspended their religion for a time but never meant a final period to it."
+    "summary": "Gill says the idolatry of the fathers accounts for the fall of the house and the captivity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: they own themselves punished by God's sole hand and remind the Chaldeans' overthrowers that they too are his instruments; Keil confirms the causal 'for this reason' and the force of 'destroyed.'"
+    "summary": "Ellicott reads the confession as showing that God alone punished and that the Chaldean power was only his instrument; Keil and Delitzsch give the sense of the Aramaic."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill: their idolatries provoked God, which alone explains why the servants of the great God and his own house were not preserved but carried captive."
+    "summary": "Henry says the exile was for the fathers' sins and not the victory of the gods of the nations, and only a suspension for a time."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the fathers provoked God",
-   "given into Nebuchadnezzar's hand",
-   "punished by God, not by idols",
-   "empires as God's instruments"
+   "our fathers provoked the God of heaven",
+   "Nebuchadnezzar as instrument",
+   "the fall of the house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -712,7 +797,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.35
+    "expansion": 1.25
    }
   }
  },
@@ -720,38 +805,40 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Keil ties the decree back to Ezra 1:3 and forward to the vessels of Ezra 1:7, noting Sheshbazzar was made pechah — Zerubbabel's own title in Haggai 1:1."
+    "summary": "Gill takes the first year of Cyrus as his first year as king of Babylon."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown and Ellicott say the decree stood until revoked, the laws of the Medes and Persians not changing; Keil and Delitzsch refer it to the first chapter."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Matthew Henry: the decree did not merely permit but charged and commanded the building, so the work is obedience to an imperial order still on the books."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains 'Cyrus king of Babylon' — so styled from the first year he held Babylon, though long king of Persia; the warrant dates from the earliest possible hour."
+    "summary": "Henry says Cyrus gave the order out of reverence for their God as well as compassion."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the decree of Cyrus",
-   "Cyrus king of Babylon",
-   "commanded, not merely permitted",
-   "the warrant in the archives"
+   "the first year of Cyrus",
+   "a decree stands until revoked"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -769,46 +856,49 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.75
+    "expansion": 1.14
    }
   }
  },
  "14": {
   "voices": [
-   "Keil and Delitzsch",
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers to the first chapter for the vessels delivered to Sheshbazzar, made governor of Judah."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil traces the vessels from Nebuchadnezzar's plunder into the temple of Babylon and back out by Cyrus's hand to Sheshbazzar, made governor of Judah."
+    "summary": "Keil and Delitzsch read the verb as the vessels being given to Sheshbazzar, whom Cyrus made governor, as Zerubbabel was also called."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Matthew Henry: Cyrus entrusted the vessels to be restored to their ancient place and use, and the Jews had them to show in confirmation of their claim."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fills in the commission — Cyrus made Sheshbazzar governor and ordered him to carry the vessels, build the temple, and set them in it (Ezra 1:7)."
+    "summary": "Henry says Cyrus entrusted the vessels to one who would restore them, and that the builders had them to show."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the temple vessels restored",
-   "Sheshbazzar made governor",
-   "tangible proof of the decree",
-   "spoil returned as duty"
+   "the temple vessels",
+   "Sheshbazzar the governor",
+   "proof of the decree"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -826,41 +916,35 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.66
+    "expansion": 0.36
    }
   }
  },
  "15": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Ellicott finds a note of historical truth in the three imperatives without copula, the eager rush of a remembered decree; Keil reads the same rapid form and takes 'in its place' to explain why the vessels are lodged in the house to be rebuilt on its old site."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry rests on 'in his place' — the very site as before — commanded in compassion and in veneration of Israel's God, whom Cyrus owned: 'He is the God.'"
+    "summary": "Ellicott and Keil and Delitzsch read the quick run of imperatives as the vivid wording of the decree and the house to be rebuilt in its former place."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the decree quoted",
-   "three imperatives, a note of truth",
-   "built in its place",
-   "a pagan king owns 'He is the God'"
+   "take the vessels",
+   "in his place",
+   "the commands of the decree"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -878,52 +962,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 6.72
+    "expansion": 1.06
    }
   }
  },
  "16": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
    "Keil and Delitzsch",
+   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil says 'from that time until now' does not deny the long stoppage, only leaves its cause unmentioned; Ellicott makes the unfinished, Cyrus-decreed house the very thing that demands the king's investigation."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry admires what the elders omit: no complaint of the former governors' malice — rendering not bitterness for bitterness, giving a reason of their hope with meekness and fear (1 Pet. 3:15)."
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch read since that time as passing over or allowing for the interruption; Keil and Delitzsch place the cause of delay in the earlier chapter."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes Sheshbazzar to be Zerubbabel, who laid (or ordered) the foundation."
+    "summary": "Gill counts about eighteen years from Cyrus to the second of Darius and takes Sheshbazzar as Zerubbabel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke takes Sheshbazzar for the military officer who led the return, though some say Ezra."
+    "summary": "Clarke takes Sheshbazzar as probably the officer who led the people from Babylon, with some thinking Ezra meant."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole allows for interruptions; Henry notes the elders' silence about the former governors' malice."
    }
   ],
   "debates": [
    {
-    "question": "Who is the Sheshbazzar who laid the foundation?",
+    "question": "Who is Sheshbazzar?",
     "sides": [
      {
-      "position": "Zerubbabel, under whose hand or order the foundation was laid",
+      "position": "Zerubbabel",
       "holders": [
        "John Gill"
       ]
      },
      {
-      "position": "the military officer who conducted the people from Babylon (some say Ezra)",
+      "position": "The officer who led the people, or perhaps Ezra",
       "holders": [
        "Adam Clarke"
       ]
@@ -933,15 +1019,15 @@
   ],
   "outliers": [],
   "themes": [
-   "Sheshbazzar lays the foundation",
-   "still building, not finished",
-   "the long interruption unmentioned",
+   "Sheshbazzar laid the foundation",
+   "since that time until now",
+   "the long interruption",
    "no bitterness for bitterness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -960,7 +1046,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.41
+    "expansion": 0.89
    }
   }
  },
@@ -970,43 +1056,38 @@
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil describes the request to search the archives (the 'house of the rolls,' Ezra 6:1) for Cyrus's decree; Ellicott: all turned on the original decree, which no act of the usurper could cancel, and which a preserved copy would supply."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke praises the letter's good sense and candour — no passion or prejudice — and sees God's continued regard for a disobedient people, punished in justice, spared in mercy; Wesley: had Artaxerxes heard the cause so fairly, he would hardly have hindered it, for God's people are persecuted only when belied."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry: God's people could not be baited if not dressed in bears' skins — let the cause of God and truth be fairly heard, and it keeps its ground."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the request for a search as a fair and moderate way to verify the builders' claim from the royal archives."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains the treasure house as the archive where the state's laws, decrees, and proclamations were kept for recourse."
+    "summary": "Gill describes the treasure house as the archive of laws and decrees and the officials' readiness to do the king's will."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke praises the letter's candour and sees God's mercy to a disobedient people in all this; Wesley says a fair statement to the earlier king would have prevented the hindrance."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "search the treasure house",
-   "the decree certain to be found",
-   "candour without prejudice",
-   "God's people belied, not persecuted"
+   "search in the archives",
+   "the officials' moderation",
+   "a decree to be verified",
+   "a cause fairly stated"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1025,7 +1106,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.35
+    "expansion": 0.52
    }
   }
  }
