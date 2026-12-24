@@ -2,76 +2,76 @@
  "1": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Matthew Henry",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "1",
   "pericope_label": "I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Place the verses as the introduction to God's answer, correct the received rendering to what he will say in me, and refer the answer to the prophet's own complaint rather than to objectors."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Make the speaker the whole Church rather than a private man, and read the watchtower as patience arising from hope."
+    "summary": "Gill reads the watchman's posture as prayer and meditation in distress; Calvin makes the tower patience arising from hope, the recess of the mind."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the watch as prudence, constancy and meditation on providence, with an answer ready for doubters."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Give the chapter's argument and take the reproof as a summons to account for the mysteriousness of providence."
+    "summary": "Wesley and Clarke read the watch as waiting on God and the reproof as an account of providence to doubters and quarrellers."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Reads the tower as prudence and the standing as constancy, and equips the prophet to answer the exceptions of others."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown take the watchtower as a figure for inward preparation, and render 'in me'."
    }
   ],
   "debates": [
    {
-    "question": "What is the watchtower?",
-    "positions": [
+    "question": "Is the watchtower literal or figurative?",
+    "sides": [
      {
-      "position": "Patience arising from hope, and more exactly the recess of the mind into which we withdraw from the world; not the prophetic office.",
-      "held_by": [
-       "John Calvin"
+      "position": "Figurative: the spiritual preparation of the soul, the recess of the mind",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Calvin",
+       "Jamieson, Fausset and Brown",
+       "Henry"
       ]
      },
      {
-      "position": "Prudence: the use of every help within reach, getting above the world, studying, consulting experience and continuing in prayer.",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "An ordinary figure drawn from climbing a height for a wide view, not to be pressed into biography.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Also a besieged or strait place, or the Word of God, in part",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin (the Word allowed in part)"
       ]
      }
     ]
    },
    {
-    "question": "To whom is the answer returned?",
-    "positions": [
+    "question": "Does 'what he will say unto me' mean God or the wicked, and is it 'in me'?",
+    "sides": [
      {
-      "position": "To objectors: the prophet is called to give account of providence, to satisfy doubters or silence quarrellers.",
-      "held_by": [
-       "John Wesley",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "To his own complaint, not to any opponent.",
-      "held_by": [
-       "Charles Ellicott",
-       "Keil and Delitzsch"
+      "position": "God speaking inwardly, 'in me'",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Clarke",
+       "Henry",
+       "Calvin",
+       "Gill"
       ]
      }
     ]
@@ -79,21 +79,25 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "claim": "Notes that Balaam the heathen soothsayer did literally betake himself to a solitary height, but holds that a soothsayer's conduct throws no light on the customs of the Jewish prophets."
+    "voice": "John Calvin",
+    "note": "Rejects confining the verse to the prophetic office: the prophet speaks for all the godly or the whole Church."
    },
    {
-    "voice": "John Gill",
-    "claim": "Settles only the question of the speaker, that the words are the prophet's own, and cites the Targum as introducing them that way."
+    "voice": "Matthew Henry",
+    "note": "Draws four applications: doubts about providence, answers to prayer, the reading of the word, and attacks on faith."
    }
   ],
   "themes": [
-   "I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved."
+   "the watchman",
+   "the tower",
+   "speaking in me",
+   "answering the complaint",
+   "waiting on God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -112,59 +116,89 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.08
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Wesley"
   ],
   "range": "2-3",
   "pericope_label": "And the Lord answered me, and said, Write the vision, and make it plain upon tables, that he may run that readeth it. For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Mark the point where the prophecy proper begins, render the running clause of a reader's eye, and object that saying the vision will not tarry contradicts what has just been said."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Take the answer as a pledge to the whole Church, require large letters so a passer-by may read at a glance, and make the delay a trial of patience."
+    "summary": "Calvin reads the vision as admonition to patient faith for the whole Church; Gill reads it of the Messiah, whose coming is to be waited for."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield read the delay as the time to Babylon's fall, or to the Lord's return in glory."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Describe the ancient custom of publishing on tables hung in public, and deny that the clause means a careless reader can catch the sense."
+    "summary": "Clarke reads the vision of the Chaldeans' coming ruin, to be read with attention and prayer; Wesley takes the tables as public notices."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown take 'run' of the reader's act and the tables as well-known public ones."
    }
   ],
   "debates": [
    {
-    "question": "Does the clause mean a reader running by can take in the writing?",
-    "positions": [
+    "question": "What is the vision, and whose coming is awaited?",
+    "sides": [
      {
-      "position": "Yes: the letters were to be large, so that anyone passing quickly might see at a glance, the writing not causing readers to stop.",
-      "held_by": [
-       "John Calvin",
-       "John Wesley"
+      "position": "The Messiah, who is the 'he' of Hebrews 10:37",
+      "holders": [
+       "Gill",
+       "Scofield (the Lord's return in glory)"
       ]
      },
      {
-      "position": "It means the reader may run his eye quickly through the inscription.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "The doctrine of patient waiting, and the fall of Babylon after the Chaldeans' work",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'that he may run that readeth it' mean?",
+    "sides": [
+     {
+      "position": "The reader may run to tell the news, a messenger",
+      "holders": [
+       "Scofield",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "No: that reading is very foolish, since God never intends his words to be understood by the careless; it means the attentive reader may speed away and save his life.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "It is so plain that one running by may read it, or the eye may run through it",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The attentive reader may speed to flee",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -172,23 +206,26 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "claim": "Attacks the popular saying that God's book is so plain that he who runs may read, insisting no trifler understands Scripture, and jokes that if a play-bill were read as many read the Bible its readers would know as much of the one as of the other."
+    "voice": "John Gill",
+    "note": "Renders 'it shall speak' as 'he shall speak' and reads it of Christ the preacher of the gospel."
    },
    {
-    "voice": "Charles Ellicott",
-    "claim": "Calls the rendering it will not tarry unfortunate, since the prophet has just said the vision will tarry, and prefers that it shall not be behindhand on its appointed day."
+    "voice": "C.I. Scofield",
+    "note": "Distinguishes three elements in the vision and links faith alone with a believing remnant in Israel."
    }
   ],
   "themes": [
-   "And the Lord answered me, and said, Write the vision, and make it plain upon tables, that he may run that readeth it.",
-   "For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry."
+   "write the vision",
+   "the appointed time",
+   "though it tarry, wait",
+   "run that readeth",
+   "Hebrews 10:37"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -206,63 +243,83 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.09
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "4",
   "pericope_label": "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Reads the puffed-up soul as self-dependence that ousts God, and warns the student against importing the doctrine of justification by faith into the second clause."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Make the proud man his own executioner for want of tranquillity, and set faith against every other defence men rely on."
+    "summary": "Calvin reads faith as the faith that strips a person of all arrogance, and Paul's use as sound; Gill reads the just as justified by Christ's imputed righteousness, with the proud as the Pharisees."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets the proud who contest providence against the humble just who trust God's promises of deliverance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Keep the historical sense first, the believer escaping the siege, and treat the later apostolic use as an accommodation."
+    "summary": "Wesley and Clarke read the just as the one who believes God's word and so lives, with the New Testament applying it to believers in Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read emunah as firm reliance on God; Ellicott stresses 'live' and renders 'the righteous man shall live by his faith'; Jamieson, Fausset and Brown weigh Maurer, Henderson and Bengel."
    }
   ],
   "debates": [
    {
-    "question": "How is the promise that the just shall live by his faith to be taken?",
-    "positions": [
+    "question": "Is 'his faith' trust in God or faithfulness (integrity)?",
+    "sides": [
      {
-      "position": "Not doctrinally: the renderings righteous-by-faith and justified-by-faith cannot stand, and here the words carry no doctrinal significance, though their ethical weight is undeniable.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "Faith, firm reliance on God's promise, not integrity",
+      "holders": [
+       "Calvin",
+       "Keil and Delitzsch",
+       "Gill",
+       "Poole"
       ]
      },
      {
-      "position": "Historically first: the man who believed the warning escaped and saved his life, the later use being an accommodation.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Constancy in his confidence, if the adjective were joined with the noun",
+      "holders": [
+       "Ellicott (as a possible rendering he cautions about)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the one lifted up, and who the just?",
+    "sides": [
+     {
+      "position": "The Chaldean invader, against the believing nation or the believing Jew",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Jamieson, Fausset and Brown (Maurer, Henderson)",
+       "Poole"
       ]
      },
      {
-      "position": "Faith set against every defence by which men blind themselves, so that he who is stripped of all protections lives by seeking in God alone.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "The humble man persuaded of the truth of the promises, supporting himself by a firm expectation of deliverance.",
-      "held_by": [
-       "John Wesley"
+      "position": "All who trust their own defences or righteousness, such as the Pharisees, against the just by faith",
+      "holders": [
+       "Calvin",
+       "Gill"
       ]
      }
     ]
@@ -271,20 +328,146 @@
   "outliers": [
    {
     "voice": "John Gill",
-    "claim": "Reads the two clauses as two sorts of men differently affected toward the Messiah, identifying the proud with the Scribes and Pharisees whose hearts he compares to bubbles blown up and full of wind."
+    "note": "Joins 'by his faith' to 'the just' by the accent, so that the man just by faith in Christ's righteousness lives."
    },
    {
     "voice": "John Calvin",
-    "claim": "Chooses among readings of the first clause, preferring that where there is elation of mind there is no tranquillity, so that the proud are their own executioners, never finding a quiet haven because some new suspicion always disturbs them."
+    "note": "Defends Paul's use of the verse for gratuitous justification and argues that justification is imputation, not only renewal."
    }
   ],
   "themes": [
-   "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith."
+   "the proud soul",
+   "the just shall live by his faith",
+   "faith or faithfulness",
+   "Romans 1:17",
+   "imputed righteousness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.06
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Gill",
+   "C.I. Scofield"
+  ],
+  "range": "5",
+  "pericope_label": "Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the proud as like the drunken, restless and insatiable, and the verse as confirming that God governs and the just live by faith; Gill reads it of the Roman emperors."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verse of Belshazzar and the Babylonian kings: sensual, proud and covetous, whose sin is their punishment."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the verse of Nebuchadnezzar inebriated with success and never satisfied."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown work from the Hebrew, join wine, pride and insatiable desire to the Chaldeans, and note the Proverbs behind the figures."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the proud, insatiable man?",
+    "sides": [
+     {
+      "position": "The king of Babylon, with his empire",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The enemies of Christ's kingdom, the Roman emperors",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is 'transgresseth by wine' a charge of drunkenness, or a comparison?",
+    "sides": [
+     {
+      "position": "A comparison: the proud are like the drunken",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A charge: wine is treacherous, and the Chaldeans are drunkards",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reads the verse of the Roman emperors, naming Tiberius, Caligula, Claudius and Nero, and sets it as the 'how much more' of the preceding verse."
+   },
+   {
+    "voice": "C.I. Scofield",
+    "note": "Uses the word 'hell' to set out what the Old Testament says of sheol."
+   }
+  ],
+  "themes": [
+   "wine and pride",
+   "insatiable desire",
+   "as hell and death",
+   "vengeance near",
+   "Belshazzar"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -307,72 +490,378 @@
    }
   }
  },
- "5": {
+ "6": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin"
+   "John Gill"
   ],
-  "range": "5",
-  "pericope_label": "Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:",
+  "range": "6-7",
+  "pericope_label": "Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth that which is not his! how long? and to him that ladeth himself with thick clay! Shall they not rise up suddenly that shall bite thee, and awake that shall vex thee, and thou shalt be for booties unto them?",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Settle the force of the opening particle against rival glosses and add the charges of drunkenness and insatiable greed to the arrogance already laid."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the woe as on the usurious rapacity of the Chaldean, with 'pledges' or 'usury' in the Hebrew words and the Medes and Persians as the biters."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Widen the sentence past the king to the whole empire, or else refuse the Chaldean reference altogether in favour of the enemies of Christ."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Names the king, reports rival renderings of an obscure clause, and illustrates the insatiable ambition from classical satire."
+    "summary": "Calvin reads the nations' taunts against the Babylonian king as the first punishment; Gill reads the whole of the Roman emperors and the Christians they spoiled."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Reads the passage as the burden of Babylon and its king, finding the particular accomplishment in the night of the last king's feast."
+    "summary": "Poole reads the oppressed turning the king into a by-word, and the Medes and Persians rising on a drunken Babylon."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke imagines the sayings and reads the sudden rising of Cyrus's troops through the Euphrates' bed."
    }
   ],
   "debates": [
    {
-    "question": "Whom does the charge describe?",
-    "positions": [
+    "question": "What is the 'thick clay' that he ladeth himself with?",
+    "sides": [
      {
-      "position": "Nebuchadnezzar, proud and ambitious and inebriated with his successes.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Babylon's king, or the monarchy, or any proud oppressive power, with the particular accomplishment in Belshazzar.",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "Not the king only but the tyrannical empire with its people, a great company of robbers.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "The Chaldaean, to whom the fundamental thought of the previous verse is now applied.",
-      "held_by": [
+      "position": "A mass of pledges or usury, as of a usurer",
+      "holders": [
        "Keil and Delitzsch",
-       "Charles Ellicott"
+       "Jamieson, Fausset and Brown (Lee, Fuller)",
+       "Ellicott"
       ]
      },
      {
-      "position": "Not the Babylonian monarchs at all: reading it of the Chaldeans goes back to times before the first coming and breaks the thread of the prophecy.",
-      "held_by": [
-       "John Gill"
+      "position": "Gold and silver, the earth's clay",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the one taunted, and who the biters?",
+    "sides": [
+     {
+      "position": "The Chaldean king and empire, overthrown by the Medes and Persians",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Clarke",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The Roman emperors, overthrown by the Christian emperors",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Finds a double meaning in the Hebrew words, with the 'biters' as those who demand back with interest."
+   },
+   {
+    "voice": "John Gill",
+    "note": "Reads the passage of the Roman emperors and the Christians whom they spoiled."
+   }
+  ],
+  "themes": [
+   "the taunting proverb",
+   "woe to him that increaseth",
+   "how long",
+   "thick clay or pledges",
+   "biters who rise suddenly"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.05
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "John Wesley"
+  ],
+  "range": "8-9",
+  "pericope_label": "Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein. Woe to him that coveteth an evil covetousness to his house, that he may set his nest on high, that he may be delivered from the power of evil!",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the plunder as just reward and a reminder of God as judge of the world; Gill reads the Romans' plunder and the martyrs' blood."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the remnant as enough to spoil the spoiler, and the house raised by rapine as no security."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the house as the family to be enriched and the nest as security; Clarke reads Nebuchadnezzar's hopes cut off with Belshazzar."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the violence as that done to Judea and Jerusalem and the nest as the royal citadel."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is 'the remnant of the people'?",
+    "sides": [
+     {
+      "position": "Those spoiled by the Chaldeans, or other nations too, enough to take vengeance",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Those who survived the Roman persecutions",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reads the blood of men as the martyrs' blood under the altar and the violence as Titus's devastation of Judea."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Uses the verse to recall the faithful to God as judge of the world."
+   }
+  ],
+  "themes": [
+   "spoiled in turn",
+   "men's blood",
+   "violence of the land and city",
+   "an evil covetousness to his house",
+   "the nest on high"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "10-11",
+  "pericope_label": "Thou hast consulted shame to thy house by cutting off many people, and hast sinned against thy soul. For the stone shall cry out of the wall, and the beam out of the timber shall answer it.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin reads the shame as God turning the glory of the avaricious against them, and the stones and wood as a chorus of witnesses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the shame as that of Nebuchadnezzar's bloody reign, with the stones and beams crying to God for vengeance."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the stone and beam as crying out for vengeance, and Clarke reads the life as forfeited."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the sin against the soul as self-ruin and the walls as testifying against the builder."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does 'sinned against thy soul' mean?",
+    "sides": [
+     {
+      "position": "The evil prepared for others returns on his own head; punishment rather than guilt",
+      "holders": [
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "His life and posterity forfeited by his crimes",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Involving his soul in guilt",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the versions 'sinned licentiously' and 'thy soul has sinned' and reads the stone and wood as a chorus answering in turn."
+   }
+  ],
+  "themes": [
+   "shame to the house",
+   "sinning against the soul",
+   "the stone cries out",
+   "the beam answers"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "C.I. Scofield"
+  ],
+  "range": "12-13",
+  "pericope_label": "Woe to him that buildeth a town with blood, and stablisheth a city by iniquity! Behold, is it not of the Lord of hosts that the people shall labour in the very fire, and the people shall weary themselves for very vanity?",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin reads plunder as slow murder before God and the verse as God's turn after the triumph of the cruel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Babylon as founded in blood, with the Lord of hosts the avenger by either sense of the labour."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the labour as for nothing and the buildings as burnt, Clarke applying the woe to the slave-trade."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read Babylon's compulsory labour as fruitless, in the words of Jeremiah 51:58."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the labour 'in the very fire'?",
+    "sides": [
+     {
+      "position": "Work the fire consumes, so that it is for nothing",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Either the Chaldeans' work for what the fire will consume or the enemies' service against Babylon",
+      "holders": [
+       "Poole"
       ]
      }
     ]
@@ -381,20 +870,227 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "claim": "Quotes the satirist on Alexander, that one world did not suffice the youth of Pella, and adds the jest that the poet was right since at the last the sarcophagus proved too large for his body."
+    "note": "Applies the woe on building a city with blood to the fortunes and buildings of the slave-trade."
    },
    {
-    "voice": "Charles Ellicott",
-    "claim": "Hears the charge of drunkenness as a settled proverb, that it is a known fact wine is treacherous, and suspects the wisdom aphorism about wine the mocker stands behind it."
+    "voice": "C.I. Scofield",
+    "note": "Says the verse is permitted in God's providence, not his plan, and compares Micah 4:2-4."
    }
   ],
   "themes": [
-   "Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:"
+   "building a city by blood",
+   "plunder as slow murder",
+   "shall not God have his turn",
+   "labour for the fire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.26
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Gill",
+   "C.I. Scofield"
+  ],
+  "range": "14",
+  "pericope_label": "For the earth shall be filled with the knowledge of the glory of the Lord, as the waters cover the sea.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the knowledge of God's glory as his name made known by judgment on Babylon, and Gill reads the glory as Christ's, filling the earth by the gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the earth as filled with knowledge of God's justice and power in Babylon's ruin."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives three applications: Babylon, the days of the Messiah, and the gospel's spread over the globe."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott sets the promise against Babylon's short-lived glory; Jamieson, Fausset and Brown read it as Israel's restoration, a type of final salvation; Scofield fixes it at Christ's manifestation in glory."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the verse about Babylon's fall, the gospel, or the end?",
+    "sides": [
+     {
+      "position": "The fall of Babylon, with the coming of Christ not excluded",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Henry",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Babylon first, then the Messiah and the gospel's spread",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The manifestation of Christ in glory at the kingdom",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "C.I. Scofield",
+    "note": "Distinguishes Isaiah's 'knowledge of the Lord' from Habakkuk's 'knowledge of the glory of the Lord'."
+   },
+   {
+    "voice": "John Calvin",
+    "note": "Calls the application to the preaching of the gospel a strained exposition."
+   }
+  ],
+  "themes": [
+   "the earth filled with the knowledge of the glory",
+   "waters cover the sea",
+   "God known by judgment",
+   "the gospel's spread"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.28
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "range": "15",
+  "pericope_label": "Woe unto him that giveth his neighbour drink, that puttest thy bottle to him, and makest him drunken also, that thou mayest look on their nakedness!",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin reads the drunkenness as a metaphor for the avarice and false alliances by which the Babylonian king drew others into his wars."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read it as the literal sin of making others drunk, Henry applying the woe to every place from palace to ale-house."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reports the view that it applies to Pharaoh-hophra, who enticed Judah's kings to rebel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown read the intoxication as insatiable desire for war, with Babylon falling at a drunken revel."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the drunkenness literal or a figure?",
+    "sides": [
+     {
+      "position": "Metaphor for avarice and the alliances that drew neighbours into war",
+      "holders": [
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Literal drunkenness and its abuse",
+      "holders": [
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Pharaoh-hophra enticing Judah's kings to rebel",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Rejects the literal readings as groundless and compares the princes of his own day who inebriate cities with false promises."
+   }
+  ],
+  "themes": [
+   "giving a neighbour drink",
+   "avarice as intoxication",
+   "Belshazzar's feast",
+   "exposing nakedness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -417,842 +1113,76 @@
    }
   }
  },
- "6": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin"
-  ],
-  "range": "6-7",
-  "pericope_label": "Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth that which is not his! how long? and to him that ladeth himself with thick clay! Shall they not rise up suddenly that shall bite thee, and awake that shall vex thee, and thou shalt be for booties unto them?",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lay out the five strophes of the taunt-song and press a commercial reading of the imagery, rejecting the received thick clay as a false etymology."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Refuse the usury sense on the ground that the answering words are biters and tormentors, and keep the taunt general or carry it forward past the Persians."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Supplies specimens of the proverbs and finds the fulfilment in the entry of the Persians through the diverted riverbed."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the imagery of the taunt commercial or physical?",
-    "positions": [
-     {
-      "position": "Commercial throughout: he accumulates usury, the verb bite means to oppress with usury, and vex alludes to a creditor's forcible seizure.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Physical: the answering words are biters and tormentors, the verb means to bite and carries usury only in one conjugation, and the Septuagint gives biters.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Retains the older rendering of thick clay without arguing for it.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Reports the rendering thy usurers or thy creditors as what some give, without adopting it.",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who are the sudden risers?",
-    "positions": [
-     {
-      "position": "The Persians under Cyrus, entering through the bed of the diverted river.",
-      "held_by": [
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "The Christian emperors who overthrew the heathen ones and repaid the plundered with great gain.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Kept general: the common taunts of the many nations the empire had oppressed.",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Supplies specimen taunts of the kind meant: he who towered so high, behold how low he is fallen; he made himself a god, and behold he herds with the beasts of the field."
-   },
-   {
-    "voice": "Keil and Delitzsch",
-    "claim": "Sets out the architecture of the rest of the chapter as five woes in five strophes of three verses each, on rapacity, dynasty, building, the treatment of nations, and idolatry."
-   }
-  ],
-  "themes": [
-   "Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth that which is not his! how long? and to him that ladeth himself with thick clay!",
-   "Shall they not rise up suddenly that shall bite thee, and awake that shall vex thee, and thou shalt be for booties unto them?"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.15
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "8-9",
-  "pericope_label": "Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein. Woe to him that coveteth an evil covetousness to his house, that he may set his nest on high, that he may be delivered from the power of evil!",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Read the violence as wreaked upon the land, and illustrate the nest set on high from the ancient measurements of Babylon's walls and towers."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Ground the sentence in retributive justice and warn that the riches meant to secure a house will ruin it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Keeps the woe dynastic, the king aggrandising a family that was cut off with his son."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who is the covetous builder?",
-    "positions": [
-     {
-      "position": "The king aggrandising his family and seeking a permanent empire, both cut off with the death of his son.",
-      "held_by": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Babylon stowing plunder in an impregnable treasure-house behind colossal walls.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "The bishops of Rome, enriched by imperial donation and still not satisfied.",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Insists the taunts are not scurrilous jests but serious threatenings, and that in the common multitude who utter them we are to recognise the innumerable heralds of God's vengeance."
-   },
-   {
-    "voice": "John Gill",
-    "claim": "Identifies the remnant that spoils the spoiler with the survivors of the persecutions, who rose under Constantine and stripped the persecutors of power and wealth by just retaliation."
-   }
-  ],
-  "themes": [
-   "Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein.",
-   "Woe to him that coveteth an evil covetousness to his house, that he may set his nest on high, that he may be delivered from the power of evil!"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.31
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "10-11",
-  "pericope_label": "Thou hast consulted shame to thy house by cutting off many people, and hast sinned against thy soul. For the stone shall cry out of the wall, and the beam out of the timber shall answer it.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "State the charge in the terms of the text and make every stone reared by enforced labour an accuser."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Show the builder's glory turned to the disgrace he never intended, and admire the chorus of answering materials as a device against our dullness."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Explains the pairing of stone and beam from the ancient mode of walling and has the materials call out for vengeance."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the crying stone mean?",
-    "positions": [
-     {
-      "position": "An architectural figure: courses of stone alternating with timber, the materials calling for vengeance because bought with spoil and lives.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Every stone in walls reared by the enforced labour of captives accuses the builder, and every spar attests the charge.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "The stone cries to God for vengeance as if it had a voice, and the beam confirms the accusation.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Men within the corrupted body itself who cried out against it in sermons and writings, such as Bernard, Wycliffe and Huss.",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Notices that the materials are made to answer one another as in a chorus, in the way voices in lyric poetry take up the song by turns, and that the word rendered wood occurs nowhere else so that the versions have guessed at it."
-   },
-   {
-    "voice": "Keil and Delitzsch",
-    "claim": "Fixes the means by which the shame was consulted as the cutting off of many people, tying the clause to the dynastic ambition of the previous woe."
-   }
-  ],
-  "themes": [
-   "Thou hast consulted shame to thy house by cutting off many people, and hast sinned against thy soul.",
-   "For the stone shall cry out of the wall, and the beam out of the timber shall answer it."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.31
-   }
-  }
- },
- "12": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "12-13",
-  "pericope_label": "Woe to him that buildeth a town with blood, and stablisheth a city by iniquity! Behold, is it not of the Lord of hosts that the people shall labour in the very fire, and the people shall weary themselves for very vanity?",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Gloss the means of the building as murder, transportation and tyranny, and show that the same preposition in both clauses makes the labour an equivalent in fire and in nothing."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Refuse to separate the blood from the iniquity, since plundering the helpless is killing by degrees, and explain the speaking stones as a remedy for our dullness."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Apply the woe to fortunes raised by the slave trade and read the ruin as a judgment for labour that receives nothing."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Whose blood-built town is meant?",
-    "positions": [
-     {
-      "position": "The church of Rome, mystical Babylon, built by the blood of saints and established by exactions and indulgences.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The fortunes and buildings raised by the slave trade, whose walls seem composed of bones and cemented with blood.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Cities founded by the Chaldaean with the blood and property of subjugated strangers.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Holds that the avaricious who do not kill outright yet suck men's blood and kill by degrees, since it is easier to undergo death at once than to pine away in want, so that wanton plundering is murder in the sight of God."
-   },
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Observes that the same preposition governs both clauses and means an equivalent in, so the sense is to labour only for the fire and weary themselves all for nothing, as another prophet says of Babylon."
-   }
-  ],
-  "themes": [
-   "Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!",
-   "Behold, is it not of the Lord of hosts that the people shall labour in the very fire, and the people shall weary themselves for very vanity?"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.31
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin"
-  ],
-  "range": "14",
-  "pericope_label": "For the earth shall be filled with the knowledge of the glory of the Lord, as the waters cover the sea.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Corrects the preposition to as concerns the knowledge and sets the promise against the short-lived glory of Babylon, whose palaces were raised only for the fire."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Read the promise against the darkness of the exile, when God was hidden and the profane concluded there was no providence, and identify the glory that fills the earth as Christ's."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Offers three ascending applications, to Babylon, to the days of the Messiah, and to the universal spread of the gospel."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the promise that the earth shall be filled refer to?",
-    "positions": [
-     {
-      "position": "Three things at once, in ascending order: the fall of Babylon, the preaching of the Messiah and his disciples, and the gospel over the whole globe.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The glory of Christ, both the essential glory of his person and the glory of his mediatorial office.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "A contrast to Babylon's short-lived glory: what the nations built for the fire perishes, but this glory will not be effaced.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "The judgment on Babylon, so remarkable that God's name would be celebrated through the whole world after a season in which he was hidden.",
-      "held_by": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "States as a principle that the earth cannot perish until every continent, island and inhabitant has been illuminated with the light of the gospel."
-   },
-   {
-    "voice": "John Calvin",
-    "claim": "Describes the sufferers as struck mute by their miseries, unable to bless God from the heart, while the profane concluded from the confusion that events fall out fortuitously and there is no divine providence."
-   }
-  ],
-  "themes": [
-   "For the earth shall be filled with the knowledge of the glory of the Lord, as the waters cover the sea."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.36
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Calvin"
-  ],
-  "range": "15",
-  "pericope_label": "Woe unto him that giveth his neighbour drink, that puttest thy bottle to him, and makest him drunken also, that thou mayest look on their nakedness!",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Take the drink figuratively, one refusing the literal story as groundless and the other applying the figure to methods used against Protestants after the Reformation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Finds a historical culprit outside Babylon in the king who enticed the last kings of Judah into rebellion."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Reads the woe literally against the promoters of drunkenness and finds it verified in the king who forced his lords to pledge him."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the giving of drink literal or figurative?",
-    "positions": [
-     {
-      "position": "Literal: an impeachment of the promoters of drunkenness, verified in the king who began the healths and compelled his company.",
-      "held_by": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "Metaphorical or allegorical throughout, and aimed at the whole empire rather than a king.",
-      "held_by": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "Figurative, of the alluring methods used to make Protestants forsake their religion after the Reformation.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "A historical alliance: the Egyptian king who enticed the last kings of Judah into rebellion and left them exposed.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "claim": "Charges the Jewish interpreters with contriving fables whenever nothing certain occurs to them, and rejects the story of captive kings made drunk for sport on the ground that no history relates it."
-   },
-   {
-    "voice": "Matthew Henry",
-    "claim": "Suggests that the later Persian law forbidding compulsion in drinking may have arisen from the example of the king who forced his thousand lords to pledge him."
-   }
-  ],
-  "themes": [
-   "Woe unto him that giveth his neighbour drink, that puttest thy bottle to him, and makest him drunken also, that thou mayest look on their nakedness!"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.12
-   }
-  }
- },
  "16": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "16-17",
   "pericope_label": "Thou art filled with shame for glory: drink thou also, and let thy foreskin be uncovered: the cup of the Lord’s right hand shall be turned unto thee, and shameful spewing shall be on thy glory. For the violence of Lebanon shall cover thee, and the spoil of beasts, which made them afraid, because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Mark where the last strophe begins, and read the violence of Lebanon as a raid on its cattle and a felling of its cedars for the palaces of Babylon."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin reads the shame as the reproach he brought on others for his glory, the cup as the Lord's repayment, and Lebanon as Judea or the temple."
    },
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Use the ground of the punishment to prove the drink was figurative, and find the shame worst in those who glory in it."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the cup of God's wrath returning on the one who gave the cup of pleasure, and Lebanon as the land or the temple."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Explain the passed cup as exact retaliation and extend the violence to Judea and the city."
+    "summary": "Wesley and Clarke read the cup turned about from the nations to Babylon, and the violence as that done to Judea."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown and Ellicott read the violence to Lebanon as that done to Jerusalem or its cedars, to be repaid on the invader."
    }
   ],
   "debates": [
    {
-    "question": "What is the violence of Lebanon?",
-    "positions": [
+    "question": "What is the 'spoil of beasts'?",
+    "sides": [
      {
-      "position": "Violence done to Lebanon: a raid on the cattle of its slopes and the felling of its cedars for Babylon's palaces, though some read it as a synecdoche for the Holy Land or the Temple.",
-      "held_by": [
-       "Charles Ellicott"
+      "position": "The Babylonians as beasts terrified in a net, or hunted as they hunted",
+      "holders": [
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Violence to men, cattle, Judea and the city, and possibly a threatening against Egypt rather than Chaldea.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The violence done to Judea, with the spoil of beasts as the havoc hunters make in destroying a whole kind.",
-      "held_by": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Violence against the chosen people in particular, of which God is in a peculiar manner the avenger.",
-      "held_by": [
-       "John Calvin"
+      "position": "The beasts of the Lebanon forest, or the ravaging of beasts by hunters",
+      "holders": [
+       "Calvin",
+       "Poole"
       ]
      }
     ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "Explains the cup from ancient table custom, all drinking from one vessel passed hand to hand, so that those who handed the nations the cup of idolatry receive back the cup of God's fury."
    },
    {
-    "voice": "John Gill",
-    "claim": "Finds the worst of the case in the absence of shame, the guilty counting it an honour to have brought others into uncleanness and glutting themselves on the sight instead of taking shame to themselves."
-   }
-  ],
-  "themes": [
-   "Thou art filled with shame for glory: drink thou also, and let thy foreskin be uncovered: the cup of the Lord’s right hand shall be turned unto thee, and shameful spewing shall be on thy glory.",
-   "For the violence of Lebanon shall cover thee, and the spoil of beasts, which made them afraid, because of men’s blood, and for the violence of the land, of the city, and of all that dwell therein."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.2
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin"
-  ],
-  "range": "18",
-  "pericope_label": "What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Takes the teacher of lies to be the idol itself rather than a false prophet, and notes that the Hebrew pair rendered dumb nothings was chosen for its similarity of sound."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Explain why the true God must be named here, since a general belief in divine vengeance was common among the heathen and would leave the doctrine empty."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Directs the verse against idolatry in general and its princes and priests, and asks what any nation's idols ever did to save their worshippers."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is the derision aimed at?",
-    "positions": [
+    "question": "What is 'Lebanon'?",
+    "sides": [
      {
-      "position": "At the vain confidence of the Babylonian king, and the point of naming the God of Israel is that a bare belief in some heavenly justice was already common among the heathen.",
-      "held_by": [
-       "John Calvin"
+      "position": "Judea, Jerusalem or the temple",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Clarke",
+       "Ellicott"
       ]
      },
      {
-      "position": "At idolatry in general and every species of it, together with the princes, priests and people who practise and encourage it.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "At the images whose worship the church of Rome enjoins, still in use after the Reformation.",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "claim": "Identifies the teacher of lies with the idol itself, as pointing out false ways in opposition to God the teacher of truth, rather than with any false prophet."
-   },
-   {
-    "voice": "John Gill",
-    "claim": "Answers the prophet's question like an accountant: the images may profit the graver who is paid and the metal may fetch something if sold, but as deities they cannot hear a prayer or deliver from any distress."
-   }
-  ],
-  "themes": [
-   "What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.38
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "19-20",
-  "pericope_label": "Woe unto him that saith to the wood, Awake; to the dumb stone, Arise, it shall teach! Behold, it is laid over with gold and silver, and there is no breath at all in the midst of it. But the Lord is in his holy temple: let all the earth keep silence before him.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Render the woe plainly and locate the holy temple at Jerusalem, reading the verse as the turn from denunciation to the ode that follows."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Place the temple in heaven or in the church, and argue that the true God must be named after the idols are stripped away."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Contrast the breathless image with the meanest living brute, and take the commanded silence as reverence, submission and waiting."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Where is the holy temple?",
-    "positions": [
-     {
-      "position": "In heaven, the habitation of God's holiness, or else in the church, where he grants his presence to those who worship in spirit and truth.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "At Jerusalem, where the true ruler of the world abides while the false worship prevails.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "In the place of worship where there is no image at all and the oracles given are true and fulfilled in season.",
-      "held_by": [
-       "Adam Clarke"
+      "position": "Also the cedar forests felled for Babylon's palaces",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -1261,21 +1191,230 @@
   "outliers": [
    {
     "voice": "John Calvin",
-    "claim": "Judges superstition more tolerable than gross impiety, since the superstitious at least retain the principle that honour and worship are due to God, while the profane strive so far as they can to reduce him to nothing."
-   },
-   {
-    "voice": "John Gill",
-    "claim": "Charges the address to the wood in both its forms alike, the request that the image deliver and the request that it intercede, since to address a block as one addresses God is detestable either way."
+    "note": "Reads 'foreskin' as the word for the profane and notes a possible change of letters giving 'cast asleep'."
    }
   ],
   "themes": [
-   "Woe unto him that saith to the wood, Awake; to the dumb stone, Arise, it shall teach! Behold, it is laid over with gold and silver, and there is no breath at all in the midst of it.",
-   "But the Lord is in his holy temple: let all the earth keep silence before him."
+   "shame for glory",
+   "the cup of the Lord's right hand",
+   "the foreskin uncovered",
+   "the violence of Lebanon",
+   "the spoil of beasts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Gill"
+  ],
+  "range": "18",
+  "pericope_label": "What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill read the verse as the folly of trusting what the maker himself made, Calvin adding that the God of Israel alone gives the doctrine of judgment its force."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads it as the removal of Babylon's confidence and the brutish self-contradiction of worshipping one's own work."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads it against idolatry in every kind and compares Paul's 'an idol is nothing in the world'."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott takes the teacher of lies to be the idol itself, Jamieson, Fausset and Brown its priests and prophets giving lying oracles."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who or what is the 'teacher of lies'?",
+    "sides": [
+     {
+      "position": "The idol itself",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Its priests and prophets uttering lying oracles",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "An idolatrous priest, as Aben Ezra, or a false deity, as the Targum",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Argues that without the God of Israel the heathen saying that justice sits with Jupiter would be an empty doctrine."
+   }
+  ],
+  "themes": [
+   "graven and molten images",
+   "teacher of lies",
+   "trusting one's own work",
+   "dumb idols"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill"
+  ],
+  "range": "19-20",
+  "pericope_label": "Woe unto him that saith to the wood, Awake; to the dumb stone, Arise, it shall teach! Behold, it is laid over with gold and silver, and there is no breath at all in the midst of it. But the Lord is in his holy temple: let all the earth keep silence before him.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the silent idol as a sufficient teacher and the temple as the sanctuary where the God of Israel made himself known by his word; Gill reads the silence as a time to come."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Wesley read the Lord as Jehovah in heaven and the call to silence as fear, submission and waiting on him."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the temple with no image and the silence as the reverence due a sovereign."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown read the temple as heaven typified by Jerusalem, Ellicott as Jerusalem, and take 'it shall teach' as ironical."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is 'his holy temple'?",
+    "sides": [
+     {
+      "position": "The sanctuary at Jerusalem, where he made himself known by his word",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Heaven, of which the temple is a type",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is 'it shall teach' read?",
+    "sides": [
+     {
+      "position": "The silent idol is itself a sufficient teacher that it is no god",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "An ironical question: shall it teach?",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Argues that of two evils superstition is more tolerable than impiety that obliterates every thought of God."
+   }
+  ],
+  "themes": [
+   "it shall teach",
+   "no breath in the midst of it",
+   "the Lord in his holy temple",
+   "let all the earth keep silence"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",

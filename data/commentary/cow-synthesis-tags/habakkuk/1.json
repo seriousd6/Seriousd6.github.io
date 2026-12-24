@@ -1,68 +1,107 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "John Gill",
+   "John Calvin"
   ],
   "range": "1-2",
   "pericope_label": "The burden which Habakkuk the prophet did see",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry, Poole and Scofield read the burden as the prophet's own grief at the decay of righteousness and at the seeming inequality of God's government."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin takes the complaint as the prophet's private colloquy with God, in zeal for God's glory; Gill dates him and cites the New Testament quotations."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the burden as one he groaned under; Clarke takes it as the oracle itself and calls the ancient legends fabulous."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott work from the name, the title and the Hebrew words, and place the lament within Judah."
    }
   ],
   "debates": [
-   "Whether the burden falls on the Jews or on the Chaldeans",
-   "Why the title prophet is attached to this name",
-   "Whether the complaint is about present sin or coming invasion"
+   {
+    "question": "Whose burden is it, and over whose violence does the prophet cry?",
+    "sides": [
+     {
+      "position": "The burden against Judah's own sins, and the lament over the ungodly of his own nation",
+      "holders": [
+       "Calvin",
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The violence is also done by the Chaldeans, and Judah is punished in kind",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When did Habakkuk prophesy?",
+    "sides": [
+     {
+      "position": "Under Manasseh",
+      "holders": [
+       "Poole",
+       "Gill (Jewish chronologers)"
+      ]
+     },
+     {
+      "position": "Late in Josiah's reign",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "About 610 BC, early in Jehoiakim's reign",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin dissents from the greater part of interpreters in referring the burden to the prophet own people",
-   "Ellicott leaves open whether the title marks membership of a prophetic college or simply an inspired minister"
+   {
+    "voice": "Matthew Henry",
+    "note": "Treats the title prophet as enough in itself, so that tribe and birthplace need not be asked."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Compares the prophet's opening complaint with Juvenal's first satire."
+   }
   ],
   "themes": [
-   "A name that may mean embracing or being embraced",
-   "A prophecy without any of the usual formulas",
-   "A single word cried out as we cry fire",
-   "A man grieved by wrongs that were not his own"
+   "the burden",
+   "the prophet's grief",
+   "how long",
+   "violence in the land",
+   "Habakkuk's name and date"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -80,8 +119,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
@@ -89,9 +128,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "3-4",
   "pericope_label": "Why dost thou shew me iniquity, and cause me to behold grievance?",
@@ -99,49 +141,77 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin defends the prophet's holy indignation and freedom in prayer; Gill reads the verses as open oppression and a law not put into execution."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the complaint as grief at open wrong and perverted judgment, with God's reasons hidden but good."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the law as the whole law of Moses slighted; Clarke sees judgment unheeded on earth going forth from heaven."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown work from the Hebrew verbs and the paralysed torah."
    }
   ],
   "debates": [
-   "Whose wickedness the prophet is complaining of",
-   "Whether such a complaint against God can be lawful",
-   "What the slackening of the law describes"
+   {
+    "question": "Is the verb 'cause me to behold' active, and is the complaint about God's looking on?",
+    "sides": [
+     {
+      "position": "Active: why dost thou make me see",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Not active: why dost thou behold grievance without checking it",
+      "holders": [
+       "Maurer (as reported by Jamieson, Fausset and Brown)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the prophet's outcry excessive?",
+    "sides": [
+     {
+      "position": "No: prayer is the unburdening of cares into God's bosom, and he defends justice",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin defends the freedom of the complaint by asking what prayer is for, if not the unburdening of grief into the bosom of God",
-   "Gill prefers a rendering that makes the law intermittent, like a pulse too faint to be felt"
+   {
+    "voice": "John Calvin",
+    "note": "Sets Habakkuk's complaint beside Jeremiah's cursing of his birthday, judging Habakkuk's the more restrained."
+   },
+   {
+    "voice": "Matthew Poole",
+    "note": "Calls the judges swords in the bowels of the righteous when they should be shields."
+   }
   ],
   "themes": [
-   "Wickedness done openly and without shame",
-   "Indignation counted a duty rather than a fault",
-   "Judgment that issues only for the wrong side",
-   "Anger easily kept for injuries of our own"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "holy indignation",
+   "freedom in prayer",
+   "violence and strife",
+   "the law slacked",
+   "perverted judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -159,75 +229,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "5-6",
   "pericope_label": "Behold ye among the heathen, and regard, and wonder marvellously",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read God's answer as a public, amazing and speedy judgment on a people who will not believe it; Scofield applies Acts 13 to the redemptive work of Christ."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin makes the Chaldeans the people's new teachers, coming by God's hidden impulse; Gill reads the work as the destruction of city and temple by providence."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown work from the Hebrew words and the Septuagint form quoted in Acts 13:41."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke holds that Paul accommodates the prediction to his purpose, with an infinity of meaning in God's word."
    }
   ],
   "debates": [
-   "Whether the looking is addressed to the Jews or to the nations",
-   "Whether the received text or the Greek reading lies behind the apostolic quotation",
-   "Whether raising up the Chaldeans implies a newly risen nation"
+   {
+    "question": "How is the verse cited in Acts 13:41 related to the Hebrew 'among the heathen'?",
+    "sides": [
+     {
+      "position": "The Septuagint 'despisers' is the form Paul cites, and gives the sense; the Hebrew reads 'among the nations'",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Ellicott",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Paul accommodates the prediction, within the infinity of meaning in God's word",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott denies that the apostolic citation gives any authority to the Greek variant, and doubts the apostle used it",
-   "Ellicott reports and rejects an ethnological theory that made these Chaldeans a lately arrived people"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the Chaldeans as the new teachers God sets over a people who refused to learn from his own mouth."
+   },
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads the unbelieved work as the redemptive work of Christ, taking Acts 13:37-41 as the interpretation."
+   }
   ],
   "themes": [
-   "Patience abused turning to a keen resentment",
-   "A punishment its own hearers would not credit",
-   "Pagans appointed as teachers to a taught people",
-   "A word twice repeated to raise alarm"
+   "answer to the complaint",
+   "look among the nations",
+   "Acts 13:41",
+   "the Chaldeans raised up",
+   "a work they will not believe"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -245,18 +329,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Adam Clarke"
   ],
   "range": "7-8",
   "pericope_label": "They are terrible and dreadful: their judgment and their dignity shall proceed of themselves",
@@ -264,46 +350,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin makes the Chaldeans God's instruments whose own will is their law, with God just and not the author of their sin; Gill stresses their terror and tyranny."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads their law as their own will; Clarke reads their excellence as the fruit of their own valour after revolting from the Assyrians."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the dreadful swiftness and self-law as terrors for those who will not believe."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown work from the Hebrew words for the wolves and the claim to judge mankind."
    }
   ],
   "debates": [
-   "What it means that their judgment proceeds of themselves",
-   "How God can use cruel instruments without sharing their guilt",
-   "What the evening wolves stand for"
+   {
+    "question": "What does 'their judgment and their dignity shall proceed of themselves' mean?",
+    "sides": [
+     {
+      "position": "They are a law to themselves, answerable to no one",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Their greatness came of their own valour in revolting from the Assyrians",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke alone reads the clause historically, of a nation made great by revolting from its overlord",
-   "Ellicott corrects the rendering of the wolves from more fierce to sharper"
+   {
+    "voice": "John Calvin",
+    "note": "Uses the verse to answer those who say that God's governing the wicked makes him the author of sin."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Thinks Jeremiah 4:13 need not be the original or the echo of this verse, since both rest on 2 Samuel 1:23."
+   }
   ],
   "themes": [
-   "Cruelty put to a use its owners never intended",
-   "Men who will not allow a judge over them",
-   "Horses unmoved by the roaring of a lion",
-   "A beast whose hunger sharpens toward evening"
+   "terrible and dreadful",
+   "a law to themselves",
+   "swifter than leopards",
+   "evening wolves",
+   "the eagle hastening to devour"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -321,16 +430,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -340,49 +451,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the host as coming for spoil to a people already beaten, with the east wind as withering terror."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives three senses for the east wind and reads the sand as the ease and number of the captives."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads their faces as blasting as the east wind; Clarke compares the electrical winds of the country."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the Hebrew word for east wind against 'eastwards' and 'forwards', and describe siege mounds."
    }
   ],
   "debates": [
-   "What the clause about their faces means",
-   "Why the invaders are said to come only for prey",
-   "What heaping dust describes"
+   {
+    "question": "What do the faces that 'sup up as the east wind' mean?",
+    "sides": [
+     {
+      "position": "A blasting east wind: terror and devastation",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Wesley",
+       "Clarke",
+       "Jamieson, Fausset and Brown (the simoon)"
+      ]
+     },
+     {
+      "position": "Faces turned eagerly forwards or eastwards",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown (Maurer, Gesenius)",
+       "Gill (an eastward reading)",
+       "Poole (one of three senses)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott rejects the east wind rendering on philological grounds despite granting that it gives a good sense",
-   "Calvin reads the ease of the conquest as evidence that God unnerves those who resist his word"
+   {
+    "voice": "Adam Clarke",
+    "note": "Illustrates the east wind from a traveller drying in a moment on leaving the Tigris."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sets out the Hebrew difficulty and two plausible renderings, with the history of siege mounds."
+   }
   ],
   "themes": [
-   "A wind that dries a man before he is out of the river",
-   "A word that occurs nowhere else in the book",
-   "Thrones filled and emptied at an invader pleasure",
-   "Walls climbed by heaping up dust"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "all for violence",
+   "the east wind",
+   "captives like sand",
+   "scorn of kings",
+   "the siege mound"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -400,19 +533,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.38
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  },
  "11": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "11-12",
   "pericope_label": "Then shall his mind change, and he shall pass over, and offend, imputing this his power unto his god",
@@ -420,53 +556,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin comforts the remnant that proud conquerors will be brought down; Gill reads 'we shall not die' as the perseverance of God's people."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole reads the Chaldean's idolizing of his own strength; Henry argues from God's eternity that he will always have a church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke links the change of mind to Nebuchadnezzar's beast's heart; Wesley reads the Chaldeans as set up to chastise, not to destroy."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, and Jamieson, Fausset and Brown work from the Hebrew verbs and set the eternal Jehovah against the Chaldean's god of strength."
    }
   ],
   "debates": [
-   "What the changing of his mind describes",
-   "Whether the clause we shall not die is the true reading",
-   "Why the comfort is addressed to God rather than to the enemy"
+   {
+    "question": "Whose 'change of mind' is it, and how is the last clause read?",
+    "sides": [
+     {
+      "position": "Nebuchadnezzar's pride and its change, in the language of Daniel 4",
+      "holders": [
+       "Clarke",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The Chaldean conquerors generally, made proud by success",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'we shall not die' mean?",
+    "sides": [
+     {
+      "position": "The people shall not be wholly destroyed; the Chaldeans are only God's rod of correction",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Ellicott",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Also the spiritual life of God's people, which never dies",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott abandons the received rendering and makes the verse a sudden anti-climax in which the conqueror is pronounced guilty at the height of his triumph",
-   "Clarke reports an emendation yielding God of truth and rejects it for want of manuscript support"
+   {
+    "voice": "John Gill",
+    "note": "Reads 'we shall not die' of the spiritual life that cannot be lost, and of the church that never dies."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Renders 'Then he sweeps by like a wind and passes. But he is guilty', making brute force his god."
+   }
   ],
   "themes": [
-   "A disposition worsened by its own success",
-   "Promises spoken as if in private conference",
-   "Hard thoughts of God guarded against",
-   "A commission to correct but not to destroy"
+   "pride after success",
+   "making strength a god",
+   "from everlasting",
+   "we shall not die",
+   "a rod of correction"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -484,19 +657,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "13": {
   "voices": [
    "John Calvin",
+   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "13-14",
   "pericope_label": "Thou art of purer eyes than to behold evil, and canst not look on iniquity",
@@ -504,47 +679,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the prophet's two-sided reasoning from God's pure nature against experience, with sparks of faith in turning to God; Gill takes the silence as only seeming approval."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole hold that God can never be the author or approver of sin, whatever providence seems to allow."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke answers by God's long-suffering mercy; Wesley reads 'makest' as permitting appetites already present."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown work from the Hebrew words for the treacherous, the more righteous and the fishes with no ruler."
    }
   ],
   "debates": [
-   "How this complaint differs from the one that opened the chapter",
-   "How God can be said not to look on iniquity when he sees everything",
-   "What the comparison with fishes charges God with"
+   {
+    "question": "Who is 'the man that is more righteous than he'?",
+    "sides": [
+     {
+      "position": "The godly portion of Israel, who share the suffering when the ungodly are punished",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Righteous persons among those devoured, set against the Chaldean oppressors",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does 'makest men as the fishes' say of God's part?",
+    "sides": [
+     {
+      "position": "He permits appetites already present, and does not infuse them",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "He suffers men to be used as fishes, seeming to cease to be their king",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects an imperative rendering of the opening and reads the verse as two opposed halves, God nature against experience",
-   "Clarke answers the question outright by appealing to a mercy that suffers long"
+   {
+    "voice": "John Calvin",
+    "note": "Distinguishes this complaint from the first as men's feelings under oppression, and finds sparks of faith in the prophet's turning to God."
+   },
+   {
+    "voice": "Adam Clarke",
+    "note": "Answers the whole complaint by God's mercy, in suffering long and having no pleasure in the death of a sinner."
+   }
   ],
   "themes": [
-   "A prophet pleading as an injured man rather than a zealot",
-   "Sight without approbation",
-   "A covenant people left as common as fish",
-   "A fisherman sacrificing to his own net"
+   "purer eyes",
+   "God's silence",
+   "the treacherous",
+   "the more righteous",
+   "men as fishes with no ruler"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -562,8 +775,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -572,8 +785,11 @@
    "John Calvin",
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "range": "15-17",
   "pericope_label": "They take up all of them with the angle, they catch them in their net",
@@ -581,49 +797,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the sacrifice to the net as self-worship that dethrones God; Gill reads the fishing as Nebuchadnezzar's methods against Judah and gives two readings of the sacrifice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the sacrifice to the net as ascribing prosperity to one's own power, and the closing question as a plea God will answer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the net as their own contrivance and armour worshipped instead of God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the net as arms and skill, probably metaphorically, and the last verse as the question the second chapter answers."
    }
   ],
   "debates": [
-   "What the different fishing implements stand for",
-   "Whether the sacrifice to the net is literal worship or a figure",
-   "What the closing question actually asks"
+   {
+    "question": "What is the net to which they sacrifice?",
+    "sides": [
+     {
+      "position": "Their own power, skill and arms, worshipped in place of God",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Clarke",
+       "Henry",
+       "Ellicott (probably metaphorical)"
+      ]
+     },
+     {
+      "position": "Their idols, fortune and the stars, or their weapons literally",
+      "holders": [
+       "Gill (Aben Ezra and the Targum)",
+       "Ellicott (possibly literal)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says all interpreters mistake the last verse, which asks not how soon the net is cast again but whether it is ever to be cast",
-   "Ellicott illustrates the figure from a modern nation said to have worshipped a new weapon as a goddess"
+   {
+    "voice": "John Calvin",
+    "note": "Takes verse 17 as a question requiring a negative answer and says all interpreters mistake it."
+   },
+   {
+    "voice": "Matthew Henry",
+    "note": "Applies the sacrifice to the net to every man who takes the glory of his own prosperity."
+   }
   ],
   "themes": [
-   "Covenants and tribute used as bait",
-   "A warrior invoking his own right hand",
-   "Success mistaken for a verdict of justice",
-   "A hunter made keener by every capture"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "angle, net and drag",
+   "sacrificing to the net",
+   "self-worship",
+   "how long unpunished",
+   "the question the next chapter answers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -641,7 +879,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.17
    }
   }

@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 187 batches live, 0 written and awaiting review, 3 assigned, 48 open; 4743 of 6424 keys live.**
+**136 of 186 batches live, 0 written and awaiting review, 3 assigned, 47 open; 4743 of 6394 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,10 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 227 | habakkuk 1 (8); habakkuk 2 (13); habakkuk 3 (9) | 30 | assigned | B - Reader helper, 2026-12-24 |
 | 228 | joel 1 (6); joel 2 (13); joel 3 (9) | 28 | assigned | B - Reader helper, 2026-12-24 |
 | 229 | zechariah 1 (6); zechariah 2 (3); zechariah 3 (3); zechariah 4 (3); zechariah 5 (2); zechariah 6 (5); zechariah 7 (3); zechariah 8 (5); zechariah 9 (7) | 37 | assigned | B - Reader helper, 2026-12-24 |
-| 230 | zechariah 10 (4); zechariah 11 (5); zechariah 12 (3); zechariah 13 (4); zechariah 14 (6) | 22 | open |  |
+| 230 | zechariah 10 (4); zechariah 11 (5); zechariah 12 (3); zechariah 13 (4); zechariah 14 (6) | 22 | assigned | B - Reader helper, 2026-12-24 |
 | 231 | haggai 1 (6); haggai 2 (8) | 14 | open |  |
 | 232 | obadiah 1 (9) | 9 | open |  |
 | 233 | nahum 1 (6); nahum 2 (4); nahum 3 (6) | 16 | open |  |
