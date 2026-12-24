@@ -2,48 +2,152 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill distinguishes the mockers from the aged friends: not men of mean birth but a set of profligate wretches whose derision, coming from juniors and inferiors, is the sharpest aggravation of a good man's affliction."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke sets the verse against ch. 29:8 — the youth who once revered him now scorn him, reckoning him beneath the 'dogs of my flock,' an expression of sovereign contempt; Wesley marks that nature itself taught the young to reverence their elders."
+    "summary": "Gill says the mockers are not the friends but a set of abandoned men whose derision, coming from juniors and inferiors, aggravates a good man's affliction."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott renders 'whose fathers I disdained to set' as a plain past fact; Keil and Delitzsch frame the reversal — the man once an object of reverential fear to the city's youth is now the sport of its vagabonds."
+    "summary": "Keil and Delitzsch hear in the opening \"and now\" the turn into lament and read the dogs as a menial service; Barnes and Jamieson, Fausset and Brown rule out the friends and note how keenly the East felt indignity from the young."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry opens the complaint of the meanness of the persons who affront him, and guards that Job 'speaks of what he might have done, not of what he did,' too mindful of human dignity actually to set men with his dogs."
+    "prevalence": "several",
+    "summary": "Henry says Job speaks of what he might have done and points to an honour from God that cannot be lost; Poole says custom and nature taught the young to reverence their elders."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke calls the phrase an expression of sovereign contempt; Wesley says nature taught the young to reverence their elders."
    }
   ],
   "debates": [
    {
-    "question": "Did Job actually disdain the fathers of these men, or only speak of what he might have done?",
+    "question": "How is \"to set with the dogs of my flock\" to be read?",
     "sides": [
      {
-      "position": "A suppressed wish — what Job might have done, not what he did",
+      "position": "To compare them with the guard dogs, to seat them at meat with the dogs, or to set them over the dogs",
       "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "To range them beside the dogs as helpers of the shepherds, since oversight of the dogs is no menial post",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Not entrusted even with the care of the dogs, let alone shepherding",
+      "holders": [
+       "Adam Clarke",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the turn from chapter 29",
+   "derision by juniors",
+   "the dogs of the flock",
+   "honour that can be lost"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Gregory the Great",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the fathers' strength was no profit because they folded their hands in sloth, and he sets out three readings of \"old age was perished\"."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the fathers were never good for anything, young or old, and reports Mr. Good's Arabic rendering."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Ellicott read the clause of those without vigour; Keil and Delitzsch read the word as vigour and the persons as the youths themselves."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives three senses of the lost old age and Henry reads the young as unfit for labour and the old as unfit to advise."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the strength of hands as works without charity, which is of no avail, and sets charity above miracles."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whose strength is meant, the fathers' or the youths'?",
+    "sides": [
+     {
+      "position": "The fathers', with the sons described from verse 3",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "Charles Ellicott",
        "Matthew Henry"
       ]
      },
      {
-      "position": "A plain past fact — Job actually disdained to set their fathers with his dogs",
+      "position": "The youths' own, since the old are not spoken of here",
       "holders": [
-       "Ellicott",
        "Keil and Delitzsch"
       ]
      }
@@ -52,15 +156,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the reversal of ch. 29",
-   "derision by inferiors",
-   "the dogs of the flock",
-   "the first 'but now'"
+   "strength of hands",
+   "old age perished",
+   "the fathers or the sons",
+   "charity above miracles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -79,124 +183,70 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
-   }
-  }
- },
- "2": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch note the long opening line as a deep, long-breathed start to the lament and the particle 'but now' as the turning-point; Ellicott fixes the fathers as the subject here, the children in what follows, and likens the tribe to Herodotus' Troglodytes."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the worthless strength of men so slothful they kept it only to fold their hands, unfit for any profitable business."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke glosses 'their old age also has perished' — the strength unesteemed in youth, the age without honour — and records Good's proposal that the words are Arabic."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry gathers both generations as the unprofitable burdens of the earth: the young unfit for labour, the old 'twice children,' their old age perished."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Records Mr. Good's proposal that the verse's principal words are really Arabic and should be joined to the next verse: 'with whom crabbed looks are perpetual, from hunger and flinty famine.'"
-   }
-  ],
-  "themes": [
-   "the worthless fathers",
-   "strength that profits nothing",
-   "old age without honour",
-   "the Troglodyte outcasts"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.66
+    "expansion": 0.24
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the difficult word of a people reduced by famine to the utmost extremity, destitute as a rock or hard flint from which nothing can be got."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render them 'benumbed from want and hunger, who gnaw the steppe,' the desert their cheerless pasture."
+    "summary": "Gill reads the men as reduced by famine, fleeing out of fear or shame, or gnawing the dry wilderness for what it would yield."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes 'fleeing into the wilderness' as the extreme of want; Wesley reads 'solitary' of men who from guilt shunned all company and fled to desolate places."
+    "summary": "Clarke says the desert is the only place left to seek food; Wesley says they shunned company out of a sense of guilt."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch prefer \"gnawers of the wilderness\" to \"fleeing\" and read \"solitary\" as dried up."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says they shunned company for fear or shame; Henry says that in want they were forced to the desert for shelter and food."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: extremely poor, too proud to beg and too idle to dig, brought to their straits by sloth, so that none relieved them and they fled to the deserts for shelter and food."
+    "summary": "Gregory reads the gnawing in solitude as an attempt to master Scripture by one's own power, apart from the Church."
    }
   ],
   "debates": [
    {
-    "question": "What is the sense of the word rendered 'solitary'?",
+    "question": "Do they flee into the wilderness or gnaw it?",
     "sides": [
      {
-      "position": "Reduced to a barren solitude, benumbed with famine like the flint",
+      "position": "They fled there for food, out of shame or fear",
       "holders": [
-       "Gill",
-       "Keil and Delitzsch"
+       "John Gill",
+       "Adam Clarke",
+       "John Wesley",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "Deliberately shunning the eyes of men and fleeing from justice",
+      "position": "They gnawed the dry ground of the wilderness",
       "holders": [
-       "Wesley"
+       "Albert Barnes",
+       "Jamieson",
+       "Fausset and Brown",
+       "Keil and Delitzsch",
+       "John Gill"
       ]
      }
     ]
@@ -205,78 +255,14 @@
   "outliers": [],
   "themes": [
    "want and famine",
-   "flight into the wilderness",
-   "sloth ripened into famine",
-   "the wretched stock of the mockers"
+   "solitary or hard as a rock",
+   "fled or gnawed the wilderness",
+   "gnawing Scripture alone"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Expansion against this verse’s own catena key is large because the commentary it rests on is filed under catena key(s) 2 and 3; every claim was checked against the whole-chapter catena and nothing is added. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 3.06
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill rehearses the long dispute over the 'mallows' — not the common mallow but a salt herb, Broughton's 'salt herbs,' the sea-purslain the poor ate."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch fix it as the tall shrubby orach whose buds the poor gather, citing the Talmudic tale of King Jannai serving these same mallows in memory of the fathers."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke derives the word from 'salt' and labours the harder puzzle of the broom or juniper root, doubting whether its roots were eaten or its wood burned to bake bread, and settling it by Olaus Magnus; Wesley keeps 'bitter herbs' and owns the Hebrews at a loss over plant-names."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Cites the Gothic archbishop Olaus Magnus that among his own people the very roots of the juniper were eaten for bread in famine, to settle the doubt whether the juniper's roots were food or only its wood fuel (cf. the 'coals of juniper,' Ps. 120:4)."
-   }
-  ],
-  "themes": [
-   "mallows and juniper roots",
-   "the botany of famine-fare",
-   "salt herbs of the waste",
-   "the poor man's food"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -295,7 +281,104 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.45
+    "expansion": 0.27
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill traces the mallows to salt herbs and the juniper roots to food or fuel, citing the Talmud and travellers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke weighs saltwort against nettles and juniper food against fuel; Wesley says the bitter herbs show their extreme necessity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch read the plants as saltwort and a broom shrub of the desert, food of the poor."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole notes that even the Hebrews were at a loss for the names of plants; Henry draws a lesson on what hunger brings men to."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the herbs, barks and juniper roots as the outward, lesser things of Scripture and the avarice from which sins spring."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the juniper root food or fuel?",
+    "sides": [
+     {
+      "position": "Food, eaten by the very poor",
+      "holders": [
+       "Albert Barnes",
+       "Jamieson",
+       "Fausset and Brown",
+       "John Gill",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Fuel, the root being the best charcoal",
+      "holders": [
+       "Albert Barnes",
+       "Keil and Delitzsch",
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "mallows or salt herbs",
+   "juniper or broom",
+   "food or fuel",
+   "hunger's shifts"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
@@ -303,114 +386,52 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: driven from all civil society as unfit, not for any good but for their crimes, like felons or transported men."
+    "summary": "Gill says they were driven out of society for crimes, with the cry raised after them as after a thief."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke pictures men no one would employ, chased from the city with the hue and cry raised, and notes Good's alternative that they 'slunk away like a thief.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry paints them the scum of the country — thieving, lurking, mischievous — rid from the land while the mob cried 'Away with such fellows,' yet justly reckoned thieves who steal by refusing honest labour."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the last clause mean the outcasts were cried after, or that they slunk away?",
-    "sides": [
-     {
-      "position": "They were cried after, as a thief is",
-      "holders": [
-       "Gill",
-       "Henry"
-      ]
-     },
-     {
-      "position": "They slunk away, like a thief",
-      "holders": [
-       "Good (as reported by Clarke)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "driven forth from among men",
-   "cried after as a thief",
-   "the revenge of the rejected",
-   "idleness reckoned theft"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Expansion against this verse’s own catena key is large because the commentary it rests on is filed under catena key(s) 1 (Henry’s block for the whole chapter); every claim was checked against the whole-chapter catena and nothing is added. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 4.23
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill glosses the 'cliffs of the valleys' as the hollow places scooped by floods, into which these men crept for want of a roof."
+    "summary": "Clarke says no one would employ them, and Mr. Good reads that they slunk away like a thief."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch identify the men as the same degraded rabble of the previous strophe, now viewed by their coarse manner of life, who make sport of Job when their marauding brings them onto his domain (cf. Job 24:4)."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Barnes and Jamieson, Fausset and Brown read the verse as the cry raised against vagabonds who come into the villages."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the cry as a warning; Henry says that those who will not work are driven out and that a workhouse would mend what a wilderness only punishes."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Clarke reads it of a people obliged to shelter in the most dangerous, out-of-the-way, and unfrequented places."
+    "summary": "Gregory reads the outcry as the shouting of false teachers over the sayings they think support them."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "caves and clefts of the rock",
-   "the lodging of beasts",
-   "a people viewed by its baseness",
-   "Job once their pitier"
+   "driven out",
+   "the hue and cry",
+   "warning against thieves",
+   "idleness and the workhouse"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -429,7 +450,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.59
+    "expansion": 0.38
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the dwellings as the hollows left by floods and the caves of the earth, taken out of fear and shame."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says they took shelter in the most out-of-the-way and unfrequented places."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch read \"cliffs\" as the horror or gloom of the valleys, with caves in the earth and rock."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says they were avoided by all for their beggary and dishonesty; Henry says they live in terror under the cry of their own conscience."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the torrents, caves and gravel as the dried-up teaching, the secret preaching and the unsteadiness of false teachers."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "cliffs of the valleys",
+   "caves of the earth",
+   "wadies and torrents",
+   "hidden doctrines"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.49
    }
   }
  },
@@ -437,59 +530,54 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott recalls Herodotus that such cave-dwellers' speech was like the screeching of bats, and insists the whole description is present tense — these are the very men now mocking Job; Keil and Delitzsch tell how naked and drenched they shift for themselves in every season."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the braying as the wild ass's cry in want and the nettles as thorn hedges where they sheltered, hid or lay in wait."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke has them cry among the bushes for food like the wild ass, records the manuscript variant 'they groaned' for 'they brayed,' and huddled under the brambles like beasts; Wesley: they brayed for hunger and hid under thorns from justice."
+    "summary": "Clarke says they cried out seeking food as the wild ass does and huddled together in the brush; Wesley says they hid among thorns so as not to be found."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill hears men likened to wild asses, groaning through cold or want, since the wild ass 'brays not but when in want.'"
-   }
-  ],
-  "debates": [
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott read the verse of the desert group whose cry is want and whose bivouac is disorderly."
+   },
    {
-    "question": "Do the outcasts 'bray' like beasts or 'groan' like broken men?",
-    "sides": [
-     {
-      "position": "'They brayed' (yinhaku)",
-      "holders": [
-       "Gill",
-       "Wesley",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "'They groaned' (yinaku), on two manuscripts",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the plant names are uncertain and the nettles are most likely thorns; Henry says they smart among the nettles where they hoped for shelter."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the brambles as the stings of sins and cares in which worldly men find a pleasure they mistake for delight."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "braying among the bushes",
-   "the cry of hunger",
-   "the present-tense mockers",
-   "huddled under the nettles"
+   "brayed like wild asses",
+   "nettles, thorns and briers",
+   "poured out in disorder",
+   "delight under brambles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -508,7 +596,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.08
+    "expansion": 0.23
    }
   }
  },
@@ -517,48 +605,60 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
    "Keil and Delitzsch",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs 'fools' not as idiots but as men of slender capacity, 'Nabal-like,' and leans to the stronger biblical sense of the wicked, shrewd enough for evil though dull to good."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the close 'they are scourged out of the land'; Keil and Delitzsch keep the older 'viler than the earth.'"
+    "summary": "Gill says \"fools\" means men of slender capacities or, more likely, wicked men, and that \"base\" means men without a name, driven out of the land."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads 'children of nabal, children without a name,' and prefers 'driven out of the land' to 'viler than the earth.'"
+    "summary": "Clarke says \"children of nabal\", nameless and of no consideration; \"viler than the earth\" is rather \"driven out of the land\"."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch read the last clause as driven or scourged out of the land."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole offers children by birth and imitation or a Hebraism and \"viler than the earth which we tread and spit upon\"; Henry says they mocked Job in revenge and in triumph."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry ends the catalogue on a nameless baseness — a kind without fame, banished as viler than the earth — and draws the thanksgiving that we are not such men."
+    "summary": "Gregory reads children of fools as children by imitation of the teachers of error, and distinguishes noble fools in Christ from base ones."
    }
   ],
   "debates": [
    {
-    "question": "Does the last clause mean 'viler than the earth' or 'driven/scourged out of the land'?",
+    "question": "Is the last clause \"viler than the earth\" or \"driven out of the land\"?",
     "sides": [
      {
-      "position": "Viler than the earth itself",
+      "position": "Viler than the earth",
       "holders": [
-       "Gill",
-       "Keil and Delitzsch",
-       "Henry"
+       "John Gill",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "Scourged or driven out of the land, outcasts",
+      "position": "Driven or scourged out of the land",
       "holders": [
-       "Clarke",
-       "Ellicott"
+       "Adam Clarke",
+       "Charles Ellicott",
+       "Jamieson",
+       "Fausset and Brown",
+       "Albert Barnes",
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -567,15 +667,16 @@
   "outliers": [],
   "themes": [
    "children of fools",
-   "nameless and baseborn",
-   "viler than the earth",
-   "the depth of the mockers' descent"
+   "men without a name",
+   "viler than the earth or driven out",
+   "children by imitation",
+   "fools noble and base"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -593,7 +694,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.83
+    "expansion": 0.1
    }
   }
  },
@@ -601,38 +702,54 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Charles Ellicott",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill hears Job made the very subject of their song, as the Psalmist was 'the song of the drunkards,' a byword handed round in the mouths of the base."
+    "summary": "Gill says Job is the subject of their ballads and a byword used for a hypocrite, and sees Christ the antitype in the song of the drunkards."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: 'I am the subject of their mirth, and serve as a proverb or by-word; they use me with every species of indignity.'"
+    "summary": "Clarke says Job is the subject of their mirth and a proverb, treated with every indignity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch mark this as the second of the three 'but now' clauses that shape the elegy; Ellicott points to the margin as warrant for a Messianic reading of Job's complaints."
+    "summary": "Barnes, Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read songs of derision and hold that the complaint may be read of the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says they now rejoice because Job once punished such vagrants; Henry condemns a spirit that jests at neighbours' calamities."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the song and byword of the Church derided by the lost when faith is a reproach."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the second 'but now'",
-   "become their song and byword",
-   "the ruin of a good name",
-   "the Messianic foreshadowing"
+   "their song",
+   "a byword",
+   "ballads and low jesting",
+   "the derision of Christ",
+   "the Church derided"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -651,50 +768,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Corrected a misattribution: the prose had Gill comparing Job to “the Psalmist” as “the song of the drunkards,” where the catena reads “as Christ the antitype of Job was the song of the drunkard.” Gill’s point is typological, and the substitution erased it; the later sentence in the same verse had it right, so the verse contradicted itself.",
-    "expansion": 2.18
+    "expansion": 0.25
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: they abhorred him not for evil but for the good his integrity reproved, and for his meanness and disease — a type of Christ, whom the rulers abhorred, preferring a robber to him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch give the stark order — they abhor him, flee far, and withhold not their spittle from his face."
+    "summary": "Gill says they abhorred Job for the good in him and for his afflictions, and finds Christ the antitype in being abhorred and spat upon."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke exclaims at a society that permits such indignities to the aged and afflicted; Wesley reads the 'spitting' figuratively, since they kept far off — every kind of reproach flung to his face, a type of Christ."
+    "summary": "Wesley says the spitting was figurative, reproaches to his face, and sees a type of Christ; Clarke asks what society must be when such indignities were permitted."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown, Barnes and Keil and Delitzsch read the spitting as spitting in his presence or at his face and recall Isaiah 50:6."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the spitting was reproach to his face; Henry says the best of saints have been so treated, and the Master himself."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the wicked flee from the Church by their practices and spit in her face by giving the lie to the just."
    }
   ],
   "debates": [
    {
-    "question": "Is the 'spitting' literal spittle or figurative reproach?",
+    "question": "Is the spitting literal?",
     "sides": [
      {
-      "position": "Actual spittle, a gesture of loathing",
+      "position": "Literal, in his face",
       "holders": [
-       "Gill",
-       "Keil and Delitzsch"
+       "John Gill",
+       "Keil and Delitzsch",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "Figurative — reproachful words flung in his face, since they kept far off",
+      "position": "In his presence, as insult",
       "holders": [
-       "Wesley"
+       "Jamieson",
+       "Fausset and Brown",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "Figurative, reproachful words to his face",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "Gregory the Great"
       ]
      }
     ]
@@ -704,13 +846,14 @@
   "themes": [
    "abhorred and shunned",
    "spitting in the face",
-   "abhorred for his goodness",
-   "the type of Christ"
+   "spitting in the presence",
+   "the type of Christ",
+   "the Church spat upon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -729,7 +872,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.95
+    "expansion": 0.59
    }
   }
  },
@@ -738,41 +881,61 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill spreads out the senses of 'my cord' (the Keri) — the loosened nerves, the untwisted estate, or best the cord of his magistracy — while noting the written text reads 'his cord.'"
+    "prevalence": "single",
+    "summary": "Gill reads the cord as Job's authority or the string of his bow, loosed by God, which emboldened them."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes 'his cord' as God's bowstring, the archer loosing his arrow (cf. the Vulgate/LXX 'opened his quiver'), and the mockers casting off restraint like headstrong horses; Wesley: God slackened the string of his bow and loosed the bridle of their humanity."
+    "summary": "Clarke takes the Chetib as the archer's cord and the arrow let fly; Wesley and Ellicott read God as the one who slackened the bow."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch weigh Keri and Chetib and agree the bridle is the cast-off restraint of those who once respected him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says God afflicted him and they saw their chance; Henry says God lifts restraints on malice and the hand of God is to be acknowledged."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott judges the written text better: 'God hath loosed the cord of his bow, and they have cast off all restraint before me.'"
+    "summary": "Gregory reads the quiver as God's hidden counsel and the bridle as the silence a preacher keeps before the hardened."
    }
   ],
   "debates": [
    {
-    "question": "Whose cord is loosed — Job's or God's?",
+    "question": "Who is the subject of \"loosed my cord\"?",
     "sides": [
      {
-      "position": "Job's own cord — his life, authority, or estate",
+      "position": "God, who loosed Job's cord, whether bow-string or life-cord",
       "holders": [
-       "Gill"
+       "John Gill",
+       "John Wesley",
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "God's bowstring, loosed to shoot Job and to loose the rabble upon him",
+      "position": "The rabble, who loosed their own reins",
       "holders": [
-       "Clarke",
-       "Ellicott",
-       "Wesley"
+       "Albert Barnes",
+       "Jamieson",
+       "Fausset and Brown"
       ]
      }
     ]
@@ -780,15 +943,16 @@
   ],
   "outliers": [],
   "themes": [
-   "'he hath loosed my cord'",
-   "the Keri and Ketib",
-   "the archer's bowstring",
-   "restraint cast off"
+   "the loosed cord",
+   "the bow unstrung",
+   "cast off the bridle",
+   "God who afflicted",
+   "the quiver opened"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -807,7 +971,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.96
+    "expansion": 0.33
    }
   }
  },
@@ -815,40 +979,80 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill dwells on the word for the youths — young birds scarce out of the shell — who rose in hostility and took his right hand as though his betters, and rejects the reading 'the flower.'"
+    "summary": "Gill reads the youth as a brood just sprung up, on the right hand as accusers, who hindered him from standing to answer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders the term 'younglings' and reads them tripping his heels and rolling on him like wave on wave; Wesley makes the right hand the accuser's place in court and the 'ways of destruction' the siege-banks cast up against him."
+    "summary": "Clarke gives buds or younglings and the waves that wash the sand from under the feet; Wesley says the right hand was the accusers' place."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: 'the youth' are the young brood, the rabble; Keil and Delitzsch join the verse to the sustained assault of the rabble pressing his right and thrusting his feet away."
+    "summary": "Barnes, Jamieson, Fausset and Brown, Ellicott and Keil and Delitzsch read a low brood on the accuser's side, pressing him from his place as a besieging army."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole offers the accuser's place or bold contempt, and ways read actively as their designs against him; Henry says they tripped and kicked him and laid their ruin on him."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the right hand as the side of those who seem believers, and the feet as the Church's outer members."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Whose destruction are the \"ways of their destruction\"?",
+    "sides": [
+     {
+      "position": "Their own, laid on Job as the cause of their ruin",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "His, the ways by which they sought to destroy him",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley",
+       "Jamieson",
+       "Fausset and Brown",
+       "Albert Barnes"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the rising youth",
-   "the accuser's right hand",
-   "the siege-works of the rabble",
-   "the inversion of ch. 29:8"
+   "the right hand",
+   "a brood of youths",
+   "pushed feet",
+   "the siege ways",
+   "calamities from believers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -866,7 +1070,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.1
+    "expansion": 0.3
    }
   }
  },
@@ -874,42 +1078,63 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads 'mar my path' inwardly, of men hindering Job's religion and reproaching his holy walk."
+    "summary": "Gill reads the path as his holy walk or his religious duties, and \"no helper\" as none of note to join them, or none to take Job's part."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps the siege: they destroy the way-marks as besiegers break the roads, and (with Good) 'have no adviser'; Wesley makes them stop all Job's ways of escape and swell his calamity with their censures, 'even they' who are themselves miserable."
+    "summary": "Clarke reads the path as way-marks destroyed and \"no helper\" as no adviser; Wesley says they stop his ways out of misery and increase it by invective."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch render 'they tear down my path' and 'minister to my overthrow, they who themselves are helpless'; Ellicott takes 'no helper' to mean they gain no advantage by their malice."
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott read \"no helper\" of those so contemptible that no one would help them, who yet add to his ruin."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the path as his ways of relief and his upright walk, and \"no helper\" as their malice persisting unassisted; Henry says it is a great sin to forward the calamity of any."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the paths undone in the souls of the weak, and says that God sometimes leaves for a time those he loves for ever."
    }
   ],
   "debates": [
    {
-    "question": "What does 'they have no helper' mean?",
+    "question": "Who is \"no helper\" said of?",
     "sides": [
      {
-      "position": "The tormentors are themselves helpless, having no adviser",
+      "position": "The mockers, who are themselves helpless or need no help",
       "holders": [
-       "Wesley",
-       "Keil and Delitzsch"
+       "Keil and Delitzsch",
+       "Jamieson",
+       "Fausset and Brown",
+       "Albert Barnes",
+       "Matthew Poole",
+       "John Gill",
+       "Charles Ellicott"
       ]
      },
      {
-      "position": "They gain no help or advantage by their malice",
+      "position": "Job, for whom there is no one to help against them",
       "holders": [
-       "Ellicott"
+       "John Gill",
+       "Gregory the Great"
       ]
      }
     ]
@@ -917,15 +1142,16 @@
   ],
   "outliers": [],
   "themes": [
-   "marring the path",
-   "the way-marks torn up",
-   "malice that gains nothing",
-   "misery adding to misery"
+   "they mar my path",
+   "set forward my calamity",
+   "no helper",
+   "the siege continued",
+   "help seemingly absent"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -944,49 +1170,68 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.88
+    "expansion": 0.24
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill draws out the double image — a breach in the sea-banks and a breach in a besieged wall — through which Job's enemies pour and bear down all before them, wallowing in the ruin."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch tie the 'breach' to Job's earlier 'breach upon breach' (Job 16:14), the wall already broken by God's decrees; Ellicott offers 'as through a wide breach they come; in the midst of the crash they roll themselves upon me.'"
+    "summary": "Gill reads the verse as waters rushing through a breach, or soldiers pouring through a breach in a besieged city's wall, in order to crush him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads the siege in sequence — sap, breach, storm, flight, pursuit — the assailants rolling in as an irresistible torrent."
+    "summary": "Clarke reads the storming of a besieged city: sap, breach, storm and the irresistible torrent."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott read the Hebrew as \"as through a wide breach\", the image of a siege, with the crash of falling walls."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives the breach in the bank of a river or the wall of a city; Henry says they were numerous, unanimous and violent and took pleasure in it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the wall as the Redeemer or as discipline, and its breach as faith or discipline undone in the heart."
    }
   ],
   "debates": [
    {
-    "question": "How is the difficult word ('in the desolation') to be rendered?",
+    "question": "Is the image of waters or of a besieging army?",
     "sides": [
      {
-      "position": "'In the desolation' they roll themselves upon me",
+      "position": "A river or the sea breaking through a bank",
       "holders": [
-       "Gill"
+       "Matthew Poole",
+       "John Gill"
       ]
      },
      {
-      "position": "'Under the crash' of the falling wall, or 'instead of a tempest'",
+      "position": "An army breaking through a wall",
       "holders": [
+       "Albert Barnes",
+       "Jamieson",
+       "Fausset and Brown",
        "Keil and Delitzsch",
-       "Ellicott"
+       "Adam Clarke"
       ]
      }
     ]
@@ -994,15 +1239,458 @@
   ],
   "outliers": [],
   "themes": [
-   "the flood through the breach",
-   "the stormed city",
-   "a ruin God first made",
-   "savage delight in ruin"
+   "a wide breach",
+   "waters or besiegers",
+   "rolled in desolation",
+   "the broken wall"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.42
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Gill",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the terrors are afflictions from God's hand, not a guilty conscience, and takes \"soul\" as his principal or princely one."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says defence is gone and the terrors pursue like a whirlwind his nobility and his property; Wesley says if he outran them they pursued him as swiftly as wind."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Ellicott and Keil and Delitzsch read \"soul\" as his nobility or dignity and \"welfare\" as prosperity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says terrors from God joined the mockers' forces; Henry says terror of soul was the sorest part, whether he looked forward, back or within."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the passage of the temporal goods of the wicked, which the wind takes away."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the \"soul\" that the terrors pursue?",
+    "sides": [
+     {
+      "position": "His soul, the principal part of man",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "His dignity, nobility or generous spirit",
+      "holders": [
+       "Albert Barnes",
+       "Jamieson",
+       "Fausset and Brown",
+       "Adam Clarke",
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "terrors turned upon me",
+   "my soul or my dignity",
+   "pursued like the wind",
+   "my welfare as a cloud"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the soul poured out as prayer, tears or failing spirits, and says afflictions seize good men for appointed days."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the soul as dissolved in sorrow like a flood of tears and the days of suffering as the Servant's word; Barnes and Jamieson, Fausset and Brown cite Psalm 42."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the soul's strength as melted and faint; Henry says trouble arrests a man as a bailiff arrests a debtor and that Job's spirit was poured out like spilt water."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the soul withering now so that it may be green hereafter, and the days of affliction as followed by the days of joy."
+   }
+  ],
+  "debates": [
+   {
+    "question": "How is the soul poured out?",
+    "sides": [
+     {
+      "position": "In prayer to God",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "In floods of tears and the dissolving of spirit",
+      "holders": [
+       "John Gill",
+       "Keil and Delitzsch",
+       "Albert Barnes",
+       "Matthew Poole",
+       "Matthew Henry",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the third \"and now\"",
+   "a soul poured out",
+   "days of affliction",
+   "withered now, green hereafter"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.29
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives the pain in the bones and joints at night and several senses of the sinews: nerves, pulse or gnawing worms and enemies."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch read the night as piercing his bones and the sinews as \"gnawers\", pains or worms."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the wound reaches heart, bone and marrow and moves from the torments of mind to those of body; Henry says it was a sword in his bones that left him no sleep."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the bones as the strong members of the Church, pierced in the night of persecution when some who held others to the faith fall."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What are the \"sinews\"?",
+    "sides": [
+     {
+      "position": "Sinews, nerves or veins",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "\"Gnawers\": gnawing pains, enemies, teeth or worms",
+      "holders": [
+       "Albert Barnes",
+       "Jamieson",
+       "Fausset and Brown",
+       "Keil and Delitzsch",
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "bones pierced by night",
+   "sinews or gnawers",
+   "pain at night",
+   "the strong in the Church"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.48
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the garment as discoloured by the discharge of his sores, or as changed with great difficulty, and the collar as the disease encompassing him."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads a hide formed by the incrustation of his sores that clings like the collar of a coat."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Ellicott and Keil and Delitzsch weigh \"of my disease\" against \"of God\" and read the garment as skin, mourning dress or affliction itself."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the garment as stuck to his sores; Henry says his clothes were filthy rags and the stiff collar may be a swollen throat."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the garment as the body, or as the faithful who are the Church's clothing, bound at the neck by persecution so that the voice of preaching is stifled."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whose is the \"great force\"?",
+    "sides": [
+     {
+      "position": "The disease",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "God's omnipotence",
+      "holders": [
+       "Jamieson",
+       "Fausset and Brown",
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "a changed garment",
+   "the collar of the coat",
+   "the disease or God as the force",
+   "the garment of the Church"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.34
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the mire as the mire of affliction, not of sin, which Job ascribes to God, and the dust and ashes as his forlorn condition."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Jamieson, Fausset and Brown, Barnes and Keil and Delitzsch read God as the subject and note the phrase \"dust and ashes\" used by Abraham and by Job."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the verse as a quagmire of filth and a body more like a carcass than a living man; Henry says it cut Job to the heart that God seemed to trample on him."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the Church of the Elect as likened to mire in the judgment of the lost, and as dust and ashes because they see only her bodily afflictions."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "cast into the mire",
+   "dust and ashes",
+   "God as the one who does it",
+   "mire of affliction",
+   "the Church trodden under"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1025,58 +1713,66 @@
    }
   }
  },
- "15": {
+ "20": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch mark the third and last 'but now' and render the terrors as pursuing 'my nobility like the wind'; Ellicott leaves the subject of the verb open — either the terrors chase Job's honour, or the line reads 'Thou chasest,' with God himself the pursuer."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill is careful the terrors are not those of a guilty conscience, a condemning law, death, or judgment — Job's conscience was clear — but the terrors of God's afflicting hand now turned against him."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry calls the terror of the soul the sorest part of the calamity: pursued as by the wind (cf. Job 6:4), the 'princess' soul hunted, and welfare passing 'as a cloud.'"
+    "summary": "Gill reads the cry as prayer, the standing as a prayer posture or perseverance, and the last clause as God's silence or his gaze at Job's misery."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps the besieged city behind the figure — 'defence is no longer useful; they have beat down my walls' — and glosses nedibathi as 'my nobility, my excellence,' what the terrors hunt being Job's reputation and property together; Wesley repeats Henry's sequence of the pursuing terrors."
+    "summary": "Clarke reads God as seeing Job's state without being moved; Wesley says the standing is importunate prayer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown, Ellicott and Keil and Delitzsch weigh the negative supplied in the second clause against the stern gaze of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the standing as prayer or perseverance and the regard as pleasure at his calamity or none at all; Henry says prayers that are not speedily answered are not to be thought strange."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the delay as God's way of increasing the merits and the longing of his saints."
    }
   ],
   "debates": [
    {
-    "question": "Who or what pursues, and what is pursued?",
+    "question": "Is the second clause \"thou regardest me not\" or \"thou lookest at me\"?",
     "sides": [
      {
-      "position": "The terrors pursue Job's soul, his princely and noblest part",
+      "position": "Not regarded, the negative carried over from the first clause",
       "holders": [
-       "Matthew Henry",
-       "John Wesley"
+       "John Gill",
+       "Matthew Poole",
+       "Albert Barnes",
+       "Charles Ellicott"
       ]
      },
      {
-      "position": "The terrors pursue his nobility — his dignity, reputation and estate",
+      "position": "God looks fixedly and stonily at him",
       "holders": [
+       "Keil and Delitzsch",
+       "Jamieson",
+       "Fausset and Brown",
        "Adam Clarke",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "The line may instead read 'Thou chasest,' making God himself the pursuer",
-      "holders": [
        "Charles Ellicott"
       ]
      }
@@ -1085,15 +1781,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the third 'but now'",
-   "terrors pursuing the soul",
-   "prosperity gone as a cloud",
-   "the inward turn of the lament"
+   "crying and no answer",
+   "standing to pray",
+   "regarded or unregarded",
+   "the delay of prayer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1112,412 +1808,84 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Rewritten: Clarke, Ellicott and Wesley all have substantive blocks in the catena for this verse and the prose used none of them. Clarke’s besieged-city figure and his gloss of nedibathi, and Ellicott’s alternative subject (“Thou chasest,” God as pursuer) are now carried, and Wesley is credited where he repeats Henry. The K&D rendering “my nobility like the wind” is grounded in catena key 10, five verses away.",
-    "expansion": 0.17
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the poured-out soul in a rising order — in prayer, in tears, then the very spirits sunk and the soul pouring itself out unto death like a vessel full of holes."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render 'my soul is poured out within me' of a soul that, yielding to sadness, sinks to its very bottom and flows together in grief."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the 'days of affliction' as arresting him like a bailiff, and the soul 'not only weak as water, but lost as water spilt upon the ground' (cf. Ps. 22:14), yet an affliction reckoned by days that heaven has numbered (2 Cor. 4:17)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the soul poured out",
-   "affliction that seizes and holds",
-   "the low point of the complaint",
-   "misery bounded by days"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Expansion against this verse’s own catena key is large because the commentary it rests on is filed under catena key(s) 15 and 16; every claim was checked against the whole-chapter catena and nothing is added. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 3.59
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads a disease piercing to the bones and marrow in the night, the hour meant for rest, and notes Broughton's 'the night pierced my bones from me.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render 'the night rendeth my bones from me, and my gnawers sleep not' — gnawing pains, not resting sinews, that never lie still."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: a sword in his bones, nerves convulsed, sinews taking no rest, so that sleep departed from his eyes."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the second clause 'my sinews take no rest' or 'my gnawers sleep not,' and who pierces?",
-    "sides": [
-     {
-      "position": "'My sinews take no rest' — the disease pierces the bones",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "'My gnawers sleep not' — gnawing pains that never sleep; the night rends the bones",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "bones pierced in the night",
-   "gnawers that never sleep",
-   "sleep departed",
-   "the ache of the frame"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.18
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill offers the plainer senses — the garment's colour changed by the running sores, the frequent shifting of raiment, or a garment clinging so close it is changed only with great force."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the 'garment' as the skin, wrapped in an elephantine hide, or the disease seizing him 'as a strong armed man,' throttling him and treading him in the mud."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch take 'garment' strictly, distorted 'by divine omnipotence' and binding like the shirt-collar; Ellicott catalogues both the disfigured skin and the clinging garment, 'by His great power.'"
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is 'changed' — the literal garment or the diseased skin worn as a garment?",
-    "sides": [
-     {
-      "position": "The literal garment, disfigured or clinging close",
-      "holders": [
-       "Keil and Delitzsch",
-       "Gill"
-      ]
-     },
-     {
-      "position": "The skin or hide itself, incrusted by the disease",
-      "holders": [
-       "Clarke",
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is 'the great force' the violence of the disease or the omnipotence of God?",
-    "sides": [
-     {
-      "position": "The force of the disease",
-      "holders": [
-       "Gill",
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Divine omnipotence",
-      "holders": [
-       "Keil and Delitzsch",
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the garment changed",
-   "skin worn as a garment",
-   "the throttling collar",
-   "disease or the divine hand"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.76
-   }
-  }
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the mire not of sin but of affliction, a man made abject as if flung into a kennel and rolled in it, cast down by a hand he still owns to be God's; he weighs and sets aside the Jewish reading 'it taught me in the mire.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks the turn 'more directly to God' and the rare phrase 'dust and ashes,' used but three times in Scripture — twice by Job (here and Job 42:6) and once by Abraham (Gen. 18:27); Keil and Delitzsch read God the caster-down."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "cast into the mire",
-   "the turn toward God",
-   "'dust and ashes'",
-   "the phrase of Abraham and of Job's repentance"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.7
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill feels the sharpness of a God who will not hear, or hearing will not answer in the way desired, and reads crying as the vehement language of prayer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke gathers the whole desolation — persecuted, diseased, forsaken — and reads a God who sees yet does nothing, 'thine eye doth not affect thy heart'; Wesley takes the standing of persevering, importunate prayer."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes the Authorized Version supplies the negative (cf. Ps. 9:18) but records the reading 'thou lookest at me' with mute indifference; Keil and Delitzsch prefer 'thou lookest fixedly at me.'"
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does the second clause mean 'thou regardest me not,' or 'thou lookest at me' with cold indifference?",
-    "sides": [
-     {
-      "position": "The negative is supplied: 'thou regardest me not'",
-      "holders": [
-       "Gill",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "'Thou lookest fixedly at me' — God stares with mute indifference",
-      "holders": [
-       "Keil and Delitzsch",
-       "Ellicott",
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the unanswering heaven",
-   "crying that gets no answer",
-   "a God who sees and will not stir",
-   "importunate prayer"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.73
+    "expansion": 0.28
    }
   }
  },
  "21": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill owns this 'one of the unbecoming expressions' Job let fall, and answers even as he reports it — God's love to his people is never changed, though his dealings may wear the look of severity."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render a God who 'changes himself to a cruel being' and 'with the strength of thy hand makest war upon me' — the hand once of blessing now of enmity."
+    "summary": "Gill calls it an unbecoming expression, since the love of God to his people never changes, though some dispensations look severe."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke keeps it to seeming — 'thou appearest to treat me with cruelty... instead of helping, thou opposest me'; Wesley: as if God 'hadst changed thy very nature, which is kind, and merciful, and gracious.'"
+    "summary": "Clarke reads that God appears to treat him with cruelty; Wesley reads as if God had changed his kind and merciful nature."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes says the word is harsh and Job's language in his sufferings cannot be a model; Keil and Delitzsch say God changes into a cruel being in Job's experience."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says Job feels God changed from kind to inexorable; Henry says this is one of the worst words Job spoke and that he was unjust and ungrateful."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says God is called cruel as he is called jealous or repentant, from human qualities, and that the cruelty is in Job's feeling, not in God."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is \"cruel\" a fault in Job's word?",
+    "sides": [
+     {
+      "position": "Yes, an unbecoming or unjust expression",
+      "holders": [
+       "John Gill",
+       "Matthew Henry",
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "A word said of how God appeared, in Job's feeling and not in God",
+      "holders": [
+       "Gregory the Great",
+       "Adam Clarke",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "'thou art become cruel to me'",
-   "the strong hand turned to war",
-   "an unbecoming charge against God",
-   "the anguish of accusing faith"
+   "become cruel",
+   "God's strong hand",
+   "an unbecoming word",
+   "cruel without cruelty",
+   "the surgeon's hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1536,53 +1904,69 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.7
+    "expansion": 0.24
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "22": {
   "voices": [
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads Job lifted on the wind of affliction and tossed like chaff, though he allows the sense that God raised him high only to cast him lower."
+    "summary": "Gill reads Job as lifted up and tossed as chaff, or lifted in prosperity to be cast down, and his substance dissolved like a flood."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: stripped of substance, like chaff caught up and dissipated by the wind; Wesley: exposed to every storm, tossed like stubble, his substance and body well-nigh consumed."
+    "summary": "Clarke reads Job as stripped of all and like chaff in the wind; Wesley says God exposes him to storms like stubble tossed in the air."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Ellicott weigh chaff and desert sand-pillars and read the last verb as dissolving with fear or a person's wealth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says Job is not allowed to rest and is wasted by the vehemence of the winds; Henry says Job thought God insulted over him."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Ellicott sets out the choice — a present terror ('thou dissolvest me in thy blast') or a contrast with former honour ('thou usedst to raise me... and now dissolvest my substance,' cf. Ps. 102:10)."
+    "summary": "Gregory reads the wind as prosperity which lifts only to dash down, and says no ill fortune throws down the man whom no good fortune corrupts."
    }
   ],
   "debates": [
    {
-    "question": "Does the verse describe present affliction only, or a contrast with former exaltation?",
+    "question": "Is the lifting up to ruin or from prosperity?",
     "sides": [
      {
-      "position": "Wholly of present affliction — caught up like chaff to be dissolved",
+      "position": "Lifted by affliction as chaff in a storm",
       "holders": [
-       "Gill",
-       "Clarke",
-       "Wesley"
+       "Albert Barnes",
+       "John Wesley",
+       "Adam Clarke",
+       "Matthew Poole",
+       "John Gill"
       ]
      },
      {
-      "position": "A contrast — God once raised him high, now dissolves his substance",
+      "position": "Lifted in prosperity only to be dashed down",
       "holders": [
-       "Ellicott"
+       "John Gill",
+       "Charles Ellicott",
+       "Gregory the Great"
       ]
      }
     ]
@@ -1590,16 +1974,17 @@
   ],
   "outliers": [],
   "themes": [
-   "lifted up to the wind",
-   "chaff on the storm",
+   "lifted to the wind",
+   "riding the storm",
    "substance dissolved",
-   "weightless before Omnipotence"
+   "the pillars of sand",
+   "prosperity as a wind"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1617,45 +2002,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.29
+    "expansion": 0.26
    }
   }
  },
  "23": {
   "voices": [
    "John Gill",
+   "Adam Clarke",
    "John Wesley",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes it of Job's persuasion that this providence will not leave off till it has brought him to the dust, though every man knows death is appointed by the decree of God."
+    "summary": "Gill says Job concluded it from God's dealing, not from any common knowledge that all die, and sets out the grave as man's long home until the resurrection."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley dwells on the grave as 'the house appointed for all living' — a narrow dark house, yet home and mother's lap, where rich and poor rest; Clarke reads it as the rendezvous of the race and quotes Blair's poem 'The Grave.'"
+    "summary": "Clarke says this must be the issue of his affliction and the place of general assembly of all; Wesley calls the grave a narrow, dark, cold house in which we rest and are safe."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes calls this despair, one of Job's alternate hopes and fears; Jamieson, Fausset and Brown say it shows 19:25 is not a hope of temporal recovery; Keil and Delitzsch read death and the house as the rendezvous of all who live."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says nothing will satisfy God but his death; Henry says the grave is our long home and that God brings us to it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the house of the living as the abode of the dead into which even the righteous went before Christ's coming, and the verse also of weak members of the Church."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Breaks into a long quotation of Blair's poem 'The Grave,' which personifies death as an insatiable 'great man-eater whose every day is carnival,' still gaping for more."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "brought to death",
-   "the house appointed for all living",
-   "the grave as home and rest",
-   "the settled certainty of the end"
+   "bring me to death",
+   "the house appointed",
+   "the grave",
+   "the abode of the dead before Christ",
+   "alternate hope and despair"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1674,79 +2076,98 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Corrected an ungrounded attribution: the prose credited the quoted poem to Blair. The catena quotes it signed only “The Grave.” and never names an author, so the credit came from outside the sources — true in fact, but not in evidence. Now cited as the poem signed “The Grave.” Also cut a sentence that expounded Wesley a second time in near-identical terms.",
-    "expansion": 0.85
+    "expansion": 0.38
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads God's not stretching out his hand to keep Job back from the grave nor fetch him out of it — able, as with the raisings of old, but not so interposing here."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch take it of the falling man's instinct — 'doth not one stretch out the hand in falling, and cry for help in his ruin?'; Ellicott confesses the verse 'hopelessly uncertain,' offering rendering upon rendering."
+    "summary": "Gill reads the verse as God not stretching out his hand to keep the grave shut or to open it, or as Job's comfort that the grave ends all pain."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley hear consolation — 'his displeasure shall not proceed beyond the grave'; in the sepulchre is freedom and rest, and though most 'cry in his destruction,' Job fears nothing, 'since I know that my redeemer liveth.'"
+    "summary": "Clarke reads it as a consolation; Wesley says God's wrath will not follow him beyond death and he has nothing to fear, since his redeemer lives."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read a man falling stretches out his hand and cries; Barnes and Jamieson, Fausset and Brown read rest in the grave for the one who has prayed; Ellicott gives the obscure verse in two renderings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sets out three readings, a consolation, a confirmation of despair, or Job's own prayers for others; Henry reads comfort, his soul safe and his body quiet."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads Job as speaking for others, God not putting forth his hand to destroy but to reform those who sin."
    }
   ],
   "debates": [
    {
-    "question": "What does this obscure verse mean?",
+    "question": "What does Job say God will not do?",
     "sides": [
      {
-      "position": "God will not reach into the grave to save Job or to keep him there",
+      "position": "Not afflict him beyond the grave: a consolation",
       "holders": [
-       "Gill"
+       "John Gill",
+       "Adam Clarke",
+       "John Wesley",
+       "Jamieson",
+       "Fausset and Brown",
+       "Albert Barnes",
+       "Matthew Henry",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "Even a falling man stretches out his hand and cries for help in his ruin",
+      "position": "Not rescue him from the grave: despair",
       "holders": [
-       "Keil and Delitzsch"
+       "Matthew Poole",
+       "John Gill"
       ]
      },
      {
-      "position": "Beyond the grave God's wrath cannot reach; death is freedom and rest",
+      "position": "That a man in ruin naturally stretches out his hand and cries",
       "holders": [
-       "Clarke",
-       "Wesley"
+       "Keil and Delitzsch",
+       "Jamieson",
+       "Fausset and Brown"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Declares the verse 'very obscure' and finally 'hopelessly uncertain,' cataloguing several renderings and leaving each reader to make the best sense he can."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "a hopelessly obscure verse",
-   "the hand stretched out in falling",
-   "wrath that stops at the grave",
-   "death as freedom"
+   "no hand to the grave",
+   "the cry in his destruction",
+   "rest in the grave",
+   "a falling man's cry",
+   "prayer for others"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1764,352 +2185,68 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.67
+    "expansion": 0.13
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads a man of tender, sympathizing heart who wept with them that wept — a temper Godlike and Christlike, touched with the feeling of others' infirmities."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch draw out the connective plea — the fellow-feeling Job showed will surely be allowed him in his own misfortune — and gloss 'him that was in trouble' as the hard of lot; Ellicott: Job has not withheld the sympathy for which he now asks in vain."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke records Good's bolder 'should I not weep for the ruthless day?' but keeps the older sense; Wesley hears Job's conscience acquit him — 'I did mourn over others in their miseries.'"
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does Job weep 'for him that was in trouble,' or (with Good) 'for the ruthless day' of his own calamity?",
-    "sides": [
-     {
-      "position": "For the sufferer — pleading his past compassion",
-      "holders": [
-       "Gill",
-       "Keil and Delitzsch",
-       "Ellicott",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "For the ruthless day — a lament over his own calamity",
-      "holders": [
-       "Good (as reported by Clarke)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "Job's past compassion",
-   "sympathy asked in vain",
-   "weeping for the poor",
-   "the plea of a merciful man"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.74
-   }
-  }
- },
- "26": {
-  "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill draws out the reasonableness of Job's hope — grounded in the covenant kindness of a God who is good and lays up goodness for them that fear him — and the depth of its defeat."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch render the sharp antithesis, 'when I looked for good, then evil came; I waited for light, and darkness came'; Ellicott marks the change from the man of ch. 3:25 who braced for the worst to one who hoped for the best and was deceived."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley keeps it personal — 'yet trouble came upon myself, when I expected it not.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "looking for good, meeting evil",
-   "waiting for light, meeting dark",
-   "hope betrayed",
-   "the change from ch. 3:25"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.83
-   }
-  }
- },
- "27": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs the boiling of the inward parts both ways — a literal fever burning within, or the seething of a mind under great distress — and lets both stand."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke hears the commotion every humane person feels at the sight of misery, tying the verse back to Job's own compassion; Wesley: affliction 'came upon me suddenly and unexpectedly, when I promised myself peace.'"
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott would render it present — 'my bowels boil, and rest not; days of affliction have overtaken me unawares.'"
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: the sense of calamity preying continually on his spirits, the days of affliction 'preventing' him without previous warning."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "bowels that boil and rest not",
-   "grief without truce",
-   "affliction unforeseen",
-   "the inward tumult"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Expansion against this verse’s own catena key is large because the commentary it rests on is filed under catena key(s) 15 (Henry) and 27; every claim was checked against the whole-chapter catena and nothing is added. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 3.1
-   }
-  }
- },
- "28": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill offers 'out of the sun' in mourning black, or 'I go black, but not by the sun' — his skin darkened by disease, not sunburn, like a dweller in Kedar's tents."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke widens the dispute: the word may mean 'without a protector,' or (from a root for heat) 'without fury,' the Vulgate's and Calmet's 'deep sadness, but no angry spirit'; Wesley settles on the same second sense, that Job's countenance became black, though not by the sun, but by the force of his disease."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott prefers 'without the sun' and notes Job cried 'not merely in secret but in the face of all men'; Keil and Delitzsch take the word strictly of the mourner's dirty-black dress, not the leper's skin."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry catches the public shame: in the congregation Job could not stand up calmly but 'stood up and cried aloud,' like one half distracted."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does 'without the sun' mean?",
-    "sides": [
-     {
-      "position": "He went mourning deprived of the sun's light and comfort, in mourner's black",
-      "holders": [
-       "Gill",
-       "Ellicott",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "'Blackened, but not by the sun' — his skin darkened by disease",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "'Without a protector,' or 'without fury/anger'",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "mourning without the sun",
-   "a face blackened by grief",
-   "crying in the congregation",
-   "the tangled word chammah"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "John Wesley has a block for this verse giving exactly the second of Gill’s two constructions (black, but not by the sun, by force of the disease). He was uncredited in prose and absent from voices; both are fixed.",
-    "expansion": 1.18
-   }
-  }
- },
- "29": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill gathers the senses of the kinship — dwelling among the venomous, likeness in solitude, or mournful notes like their unpitied cry — and notes the versions' 'ostriches.'"
+    "summary": "Gill reads the weeping as sympathy for outward and inward trouble, a Godlike frame of soul shown also in giving."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke fixes the resemblance in the cry — the jackals or hyenas and the 'daughters of howling,' remarkable for their mournful voice; Wesley: 'a brother by imitation of their cries.'"
+    "summary": "Clarke and Wesley read Job as clearing his conscience of any harshness toward others."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott gives 'jackals and ostriches' for the moderns; Keil and Delitzsch so render, and mark this the first plain mention of Job's leprosy."
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch read the verse as Job's appeal to his past kindness."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says his sympathy was real, not feigned; Henry takes it as a quieting thought to himself."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry holds both strands — brother to these creatures in choosing solitude (Isa. 34:13) and in his hideous, inarticulate cries."
+    "summary": "Gregory ranks compassion of the heart above the gift of the hand and finds its model in Christ."
    }
   ],
   "debates": [
    {
-    "question": "Are the creatures 'dragons and owls' or 'jackals and ostriches'?",
+    "question": "Is the verse a complaint against God or a comfort to Job?",
     "sides": [
      {
-      "position": "Dragons and owls",
+      "position": "A comfort and quieting thought for himself",
       "holders": [
-       "Gill"
+       "Matthew Henry"
       ]
      },
      {
-      "position": "Jackals and ostriches (the moderns)",
+      "position": "A plea that his suffering is undeserved",
       "holders": [
-       "Clarke",
-       "Ellicott",
-       "Keil and Delitzsch"
+       "Albert Barnes",
+       "John Wesley",
+       "Matthew Poole",
+       "Jamieson",
+       "Fausset and Brown"
       ]
      }
     ]
@@ -2117,137 +2254,16 @@
   ],
   "outliers": [],
   "themes": [
-   "brother to dragons and owls",
-   "the mournful cry of the waste",
-   "driven from human fellowship",
-   "the creatures for kin"
+   "weeping with the troubled",
+   "a plea from a life of pity",
+   "hard of day",
+   "feeling and giving",
+   "the model of Christ's compassion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.95
-   }
-  }
- },
- "30": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the blackened skin of melancholy or, more likely, of the burning ulcers and black scabs that covered him as famine blackens its victims."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke takes the black skin of exposure to the parching sun and 'the bones burned with heat' as the raging fever preying on his vitals."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch render a skin that, become black, 'peels off from me,' and bones consumed and set in a glow — the first plain mention of the leprosy."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry gathers it into one grim image: skin black, sores scabbed, bones burnt with a constant fever drying the marrow — 'see how frail our bodies are.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "skin black and peeling",
-   "bones burned with heat",
-   "the fever within",
-   "decaying above ground"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Expansion against this verse’s own catena key is large because the commentary it rests on is filed under catena key(s) 15 (Henry) and 30; every claim was checked against the whole-chapter catena and nothing is added. Graded B so the stretch signal is not silently dismissed.",
-    "expansion": 3.94
-   }
-  }
- },
- "31": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill recalls Job's harp used as David's, in worship or innocent recreation, now wholly laid aside, so that nothing is heard but the voice of mourning."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch hear the poet let the whole monologue die away in prolonged elegiac strains, the cheerful music (Job 21:12) turned to sobbing; Ellicott renders the stringed and wind instruments (cf. Gen. 4:21) turned to mourning."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: Job's only music now is his plaintive cries, and the chapter, for all its sorrow, is tempered with a calmness not seen before the confession of ch. 19:25, after which Job 'mourned not without hope.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the harp turned to mourning",
-   "stringed and wind silenced",
-   "the elegy dying away",
-   "a chastened, hoping sorrow"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -2267,6 +2283,543 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.31
+   }
+  }
+ },
+ "26": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the good and the light as outward prosperity and the light of God's countenance, both looked for in vain."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the verse as trouble coming when Job did not expect it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch read it as Job's disappointed hope on account of his piety and charity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads it as pity repaid with cruelty; Henry counts hard thoughts of God as Job's besetting sin at this time."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory says the faithful look for good and receive evil from those they thought to be their friends."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "looking for good and finding evil",
+   "waiting for light",
+   "pity repaid with cruelty",
+   "the instability of earthly hope",
+   "wounds from those we trusted"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.63
+   }
+  }
+ },
+ "27": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the boiling of heart, lungs and liver of a literal fever, or of figurative distress, and the days of affliction as rushing on him."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the bowels as the commotion felt at the sight of misery; Wesley reads affliction coming suddenly and unexpectedly."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch read the boiling as Job's present deep distress, the days as having met him unawares."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives two readings, the compassion of the bowels toward others or the grievousness of his own troubles."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the bowels as the members she carried in love who now afflict the Church, and the days as the wickedness she bears even in peace."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Whose trouble do the bowels boil for?",
+    "sides": [
+     {
+      "position": "His own pain and distress",
+      "holders": [
+       "John Gill",
+       "Albert Barnes",
+       "Keil and Delitzsch",
+       "Jamieson",
+       "Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Compassion for the misery of others",
+      "holders": [
+       "Matthew Poole",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "boiling bowels",
+   "affliction that arrives early",
+   "the seat of feeling",
+   "sympathy or suffering",
+   "the Church bearing the wicked within her"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.63
+   }
+  }
+ },
+ "28": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives several readings, mourning without the sun's comfort, or darkened in skin by disease, and a cry in worship or in public."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke weighs readings from the root, without a protector or without anger; Wesley reads black not by the sun but by disease."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch weigh sackcloth, blackened skin and a darkened sun, and read the congregation as the public."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads black not by the sun but by disease and sorrow, and the standing as a cry before others."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads mourning in the midst of honours, and crying out in the crowd without rage, as the Church's zeal joined with love."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is meant by \"without the sun\"?",
+    "sides": [
+     {
+      "position": "Darkened skin, black not by the sun",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "Jamieson",
+       "Fausset and Brown",
+       "Albert Barnes",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Mourning dress, the sun having gone dark",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Without anger, from the root of heat",
+      "holders": [
+       "Adam Clarke",
+       "Gregory the Great"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "mourning without the sun",
+   "black but not by the sun",
+   "the cry in the congregation",
+   "without anger",
+   "prosperity and inward mourning"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch read dragons and owls as jackals and ostriches, joined to Job by their mournful cries."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley say Job is like them in his mournful cry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the verse as imitation of the howls of dragons and the cries of owls or ostriches."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads dragons as the life of the evil-minded and ostriches as pretenders, among whom Job was good."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which animals are named?",
+    "sides": [
+     {
+      "position": "Jackals and ostriches",
+      "holders": [
+       "Albert Barnes",
+       "Charles Ellicott",
+       "Jamieson",
+       "Fausset and Brown",
+       "Keil and Delitzsch",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Dragons, as sea-monster or crocodile",
+      "holders": [
+       "Jamieson",
+       "Fausset and Brown",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "brother to dragons",
+   "jackals and ostriches",
+   "the cry in the desert",
+   "a good man among bad",
+   "the wing without flight"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.33
+   }
+  }
+ },
+ "30": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the blackness as grief or the burning ulcers and scabs, and the heat in the bones as a burning fever."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the blackness as from exposure to the sun and the bones as burned by a raging fever."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Keil and Delitzsch read the verse as the effect of the disease, the skin black and falling away."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads dark scabs or grief, and the fever drying his moisture."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads the skin as the weak and the bones as the strong in the Church."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What blackened the skin?",
+    "sides": [
+     {
+      "position": "The disease",
+      "holders": [
+       "Albert Barnes",
+       "John Gill",
+       "Matthew Poole",
+       "Jamieson",
+       "Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Exposure to the open air and the sun",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "black skin",
+   "bones burned with heat",
+   "the disease of leprosy or elephantiasis",
+   "grief that darkens",
+   "the skin and bones of the Church"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.56
+   }
+  }
+ },
+ "31": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Gregory the Great",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the instruments as Job's religious and recreational music, laid aside for the voice of mourning."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the instruments as mute or giving mournful ditties, and Job's lament as calm after his hope in a living Redeemer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes, Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch read the verse as joy turned to sorrow, the pipe and the harp of gladness now giving notes of grief."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives two readings; Henry says God pities his people who suffer as a father pities his children."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Gregory reads harp as right practice and organ as holy preaching, and the strings as bodily discipline kept in measure."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the harp and the pipe",
+   "joy turned to weeping",
+   "the end of the lament",
+   "calm after Job 19:25",
+   "the Church's harp and organ"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
    }
   }
  }

@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 204 batches live, 0 written and awaiting review, 3 assigned, 65 open; 4743 of 6991 keys live.**
+**136 of 201 batches live, 0 written and awaiting review, 3 assigned, 62 open; 4743 of 6882 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,12 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 210 | job 30 (31) | 31 | assigned | B - Reader helper, 2026-12-24 |
-| 211 | job 31 (10); job 32 (22); job 33 (6) | 38 | assigned | B - Reader helper, 2026-12-24 |
-| 212 | job 34 (37); job 35 (3) | 40 | assigned | B - Reader helper, 2026-12-24 |
-| 213 | job 36 (33) | 33 | open |  |
-| 214 | job 37 (24); job 38 (16) | 40 | open |  |
-| 215 | job 39 (30); job 40 (4) | 34 | open |  |
+| 213 | job 36 (33) | 33 | assigned | B - Reader helper, 2026-12-24 |
+| 214 | job 37 (24); job 38 (16) | 40 | assigned | B - Reader helper, 2026-12-24 |
+| 215 | job 39 (30); job 40 (4) | 34 | assigned | B - Reader helper, 2026-12-24 |
 | 216 | job 41 (34); job 42 (4) | 38 | open |  |
 | 217 | ecclesiastes 1 (7); ecclesiastes 2 (5); ecclesiastes 3 (4); ecclesiastes 4 (4); ecclesiastes 5 (5); ecclesiastes 6 (4); ecclesiastes 7 (7); ecclesiastes 8 (4) | 40 | open |  |
 | 218 | ecclesiastes 9 (7); ecclesiastes 10 (4); ecclesiastes 11 (3); ecclesiastes 12 (4) | 18 | open |  |
