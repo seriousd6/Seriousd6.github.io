@@ -2,7 +2,8 @@
 # Refresh the NOMAD box's Bible site to origin/master. B - Mgr's job; see docs/agents/box-refresh.md.
 # Run it from the MAIN clone (bash scripts/box/refresh-box.sh), never from kbs-box: it resets kbs-box under itself.
 #   1. waits until no refresh holds the box's lock (a WSL timeout counts as held);
-#   2. sets the kbs-box worktree exactly to origin/master (fetch, reset --hard, clean -fd; never -x);
+#   2. waits for GitHub's Validate on the newest master, then sets the kbs-box worktree exactly to that commit
+#      (fetch, reset --hard, clean -fd; never -x); a failed Validate stops here and copies nothing;
 #   3. runs kbs-box's own scripts/box/refresh-bible-site.sh, from a copy in a temporary folder so a later reset of
 #      kbs-box cannot change it mid-run (build, copy, swap, restart, private versions, page check);
 #   4. runs box-check.sh on the box and shows the offline list's date.
@@ -18,8 +19,26 @@ while true; do
   sleep 60
 done
 echo "lock free $(date +%H:%M)"
-cd "$SITE" && git fetch -q origin && git reset -q --hard origin/master && git clean -q -fd && git log -1 --oneline \
-  || { echo "kbs-box could not be set to origin/master"; exit 1; }
+# Take the newest master only once GitHub's Validate has passed on that very commit (David, 2026-12-23): a commit
+# that landed after the one a session sent is otherwise copied before its own tests finish. A run cancelled by a
+# newer push is followed to the newer master. A failed run copies nothing: the box keeps what it has (never rolled
+# back to an older commit) and the output names the commit to tell its owner.
+cd "$SITE" || { echo "no kbs-box"; exit 1; }
+T=""
+for i in $(seq 1 90); do                                     # up to about 45 minutes
+  git fetch -q origin; N=$(git rev-parse origin/master)
+  s=$(gh run list --commit $N --workflow Validate --json status,conclusion -q '.[0]|"\(.status) \(.conclusion)"' 2>/dev/null)
+  case "$s" in
+    "completed success") T=$N; break;;
+    "completed cancelled"|"") sleep 30;;                    # superseded (the next look finds the newer master), or not listed yet
+    completed*) echo "Validate on the newest master $(git log -1 --format='%h %s' $N) is '${s#completed }': not refreshing; tell the commit's owner."; exit 1;;
+    *) sleep 30;;                                            # queued or in progress
+  esac
+done
+[ -n "$T" ] || { echo "Validate on master did not finish in 45 minutes: not refreshing; queue again later."; exit 1; }
+echo "Validate success on the newest master $(git rev-parse --short $T)"
+git reset -q --hard $T && git clean -q -fd && git log -1 --oneline \
+  || { echo "kbs-box could not be set to $T"; exit 1; }
 RUN=$(mktemp -d)/refresh-bible-site.sh && cp "$SITE/scripts/box/refresh-bible-site.sh" "$RUN" \
   || { echo "could not copy the refresh script"; exit 1; }
 bash "$RUN" "$SITE" > "$LOG" 2>&1; rc=$?; rm -rf "$(dirname "$RUN")"
