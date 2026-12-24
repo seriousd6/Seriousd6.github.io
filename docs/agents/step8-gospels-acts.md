@@ -99,13 +99,22 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
 - Where the churches differ, set out the Catholic, Orthodox and Protestant positions fairly. The main
   text never takes a side. Most voices are Protestant, so the Fathers' and the older churches' readings
   need fair room where the voices give them.
-- When a voice attacks another church ("popish", "Romish", "the Papists"), attribute it to that voice
-  and add that church's own position in one plain sentence. Do not add a verdict on the voice.
+- When a voice attacks another church ("popish", "Romish", "the Papists"), cut the jab; never answer it
+  (N - theology, 2026-12-23). If a reply was added only to answer a jab, cut both. A seat sets out the
+  churches' views; it does not stage "X answers Y". A voice's argued reading stays, in its own words,
+  without naming a church.
+- Never cut a voice's own reading to avoid a pointer or because it "could be misread". A cut needs an
+  editorial reason: a digression, a duplicate, length, or a paraphrase of someone else (N - theology,
+  2026-12-24).
 - Groups that approve what Scripture calls sin are never shown as a Christian option.
 - Never present a voice's private speculation as the church's teaching. Never suggest a Gospel is in
   error or that Jesus was mistaken; give the voices' harmonies.
 
 **Standard sentences.** Use these (adapted to the passage) where the topic comes up:
+
+"Firm:" in the entries below is a label for writers, marking what every church holds. Never print it.
+In reader text write "The churches agree that …" (N - theology, 2026-12-24; 35 printed labels were
+cleaned from the Gospels and Acts, and 11 from the synthesis).
 
 - *Jewish people.* Woes, trials and the Passion are the acts of particular leaders and crowds; the
   churches confess with Paul that God has not cast away his people (Romans 11:1). Catholic teaching
