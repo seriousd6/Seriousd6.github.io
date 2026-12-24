@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 250 batches live, 0 written and awaiting review, 3 assigned, 111 open; 4743 of 8537 keys live.**
+**136 of 249 batches live, 0 written and awaiting review, 3 assigned, 110 open; 4743 of 8506 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,10 +158,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 163 | judges 17 (4); judges 18 (6); judges 19 (7); judges 20 (9); judges 21 (5) | 31 | assigned | B - Reader helper, 2026-12-23 |
 | 165 | 1samuel 1 (8); 1samuel 2 (8); 1samuel 3 (5); 1samuel 4 (9); 1samuel 5 (2); 1samuel 6 (5) | 37 | assigned | B - Reader helper, 2026-12-23 |
 | 166 | 1samuel 7 (5); 1samuel 8 (7); 1samuel 9 (21); 1samuel 10 (5) | 38 | assigned | B - Reader helper, 2026-12-23 |
-| 167 | 1samuel 11 (5); 1samuel 12 (22); 1samuel 13 (4); 1samuel 14 (5); 1samuel 15 (4); 1samuel 16 (4) | 44 | open |  |
+| 167 | 1samuel 11 (5); 1samuel 12 (22); 1samuel 13 (4); 1samuel 14 (5); 1samuel 15 (4); 1samuel 16 (4) | 44 | assigned | B - Reader helper, 2026-12-23 |
 | 168 | 1samuel 17 (58) | 58 | open |  |
 | 169 | 1samuel 18 (7); 1samuel 19 (8); 1samuel 20 (24) | 39 | open |  |
 | 170 | 1samuel 21 (4); 1samuel 22 (5); 1samuel 23 (4); 1samuel 24 (4); 1samuel 25 (7); 1samuel 26 (6); 1samuel 27 (3) | 33 | open |  |
