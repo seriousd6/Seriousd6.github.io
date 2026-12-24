@@ -68,11 +68,11 @@
 | 37 | Haggai | OT | 2 | ⬜ |
 | 38 | Zechariah | OT | 14 | ⬜ |
 | 39 | Malachi | OT | 4 | ⬜ |
-| 40 | Matthew | NT | 28 | 🟡 chapters 1–24 live 2026-12-23 (N - Bible Study, Sonnet helpers; N - theology read them); 25–28 being written |
+| 40 | Matthew | NT | 28 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 28 chapters |
 | 41 | Mark | NT | 16 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 16 chapters |
 | 42 | Luke | NT | 24 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 24 chapters |
 | 43 | John | NT | 21 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 21 chapters |
-| 44 | Acts | NT | 28 | 🟡 chapters 1–20 live 2026-12-23 (N - Bible Study, Sonnet helpers; N - theology read them); 21–28 being written |
+| 44 | Acts | NT | 28 | 🟡 chapters 1–24 live 2026-12-24 (N - Bible Study, Sonnet helpers; N - theology read them); 25–28 being written |
 | 45 | Romans | NT | 16 | ✅ |
 | 46 | 1 Corinthians | NT | 16 | ⬜ |
 | 47 | 2 Corinthians | NT | 13 | ⬜ |
