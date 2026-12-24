@@ -1,62 +1,96 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Charles Ellicott"
   ],
   "range": "1-3",
   "pericope_label": "The child ministering, the word of the Lord scarce, and the lamp not yet gone out",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Remark how little the writer says about the childhood of a man second only to Moses, and read the brevity as evidence that the boy was kept from the party of Eli&#x27;s sons; and take the opening verses as a single period whose circumstantial clauses light up the situation, so that the dimness of Eli&#x27;s eyes is told not for its own sake but to explain why a boy hearing his name in the night would suppose the blind old man was calling him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Take precious to mean scarce, since rare things are prized and common ones despised, and infer from the remark that the writer himself lived when prophecy was frequent; explain that there was then no accredited public prophet to be resorted to in emergency, while allowing that God might still reveal himself privately; note that this is premised to explain why Samuel did not understand the first call; and place the scene before sunrise, when the lamps were put out."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Make the child a rebuke to Eli&#x27;s sons, whose wickedness was aggravated by being shamed by a boy, and draw the lesson that faithfulness in a little led to trust with much more, so that the young should be humble and diligent, since those are fittest to rule who have learnt to obey."
+    "prevalence": "several",
+    "summary": "Henry draws lessons from Samuel&rsquo;s faithfulness and the rarity of prophecy; Poole says Eli&rsquo;s blindness shows God&rsquo;s contempt and explains Samuel&rsquo;s speed; Scofield renders the verse."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Fill out the boy&#x27;s duties from tradition — the doors, the lamps, the singing — and his age from Josephus; note that some lamps went out by morning while the western one never did; and report the reading that makes the lamp the lamp of prophecy, not yet extinct in Eli when it rose in Samuel, as one sun sets only after another has arisen."
+    "summary": "Gill describes Samuel&rsquo;s tasks, the scarcity of visions and the Jewish saying of the suns."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley explains precious as rare and open vision as no public prophet; Clarke places the ark&rsquo;s apartments."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB and Keil and Delitzsch discuss the scarcity of prophecy and what might withhold it; Ellicott contrasts the boy&rsquo;s pure childhood with the priests."
    }
   ],
   "debates": [
-   "What the child&#x27;s ministry consisted of, and how old he was.",
-   "Whether precious means valued or merely scarce, and what the remark reveals about when the book was written.",
-   "Why the dimness of Eli&#x27;s eyes and the burning of the lamp are mentioned at all.",
-   "Whether the lamp is the candlestick in the sanctuary or a figure for the gift of prophecy."
+   {
+    "question": "Why was prophecy scarce?",
+    "sides": [
+     {
+      "position": "Because the priestly impiety provoked God to withdraw it",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "Because the people&rsquo;s unbelief might restrain God&rsquo;s promise of prophets",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the lamp of God mean?",
+    "sides": [
+     {
+      "position": "The lamps of the candlestick, before morning",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The lamp of prophecy, then also in Eli",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone comments on the disproportion between the man&#x27;s importance and the brevity of the record of his childhood.",
-   "Clarke alone turns the scarcity of prophecy into evidence about the age in which the historian lived.",
-   "Keil alone treats the whole opening as one grammatical period and the intervening details as circumstantial.",
-   "Wesley alone explains that the notice is placed here to account for the boy&#x27;s failure to recognise the voice.",
-   "Gill alone reports the figure of one sun rising before another sets, applied to Moses and Joshua as well as to Eli and Samuel."
+   {
+    "voice": "John Gill",
+    "note": "Quotes the Jewish saying that before the sun of Eli set the sun of Samuel arose."
+   }
   ],
   "themes": [
-   "Prophecy",
-   "Childhood",
-   "Ministry",
-   "Providence",
-   "Revelation",
-   "Succession"
+   "the child ministers",
+   "the word was precious",
+   "no open vision",
+   "Eli's dim eyes",
+   "the lamp of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -74,8 +108,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -84,8 +118,11 @@
    "John Gill",
    "Adam Clarke",
    "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "4-10",
   "pericope_label": "The Lord calls Samuel three times, and Eli perceives who is calling",
@@ -93,48 +130,84 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Place the voice in the most holy place between the cherubim, and supply the boy&#x27;s motive for running, that he thought the old man needed help and hurried the more out of affection for his age; deny that he was ignorant of God, and locate his want, after Maimonides, in never having heard that God spoke to men in a familiar voice, so that he could not tell that voice from Eli&#x27;s; and offer three accounts of the Lord standing, preferring the one that makes it a voice sounding nearer."
+    "summary": "Gill gives three readings of the Lord&rsquo;s standing and describes the voice from the most holy place."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads Samuel&rsquo;s ignorance as serving God&rsquo;s design and describes the nearer voice; Henry says God visits the diligent."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Suppose the voice came from the holy place near which both were lying; distinguish knowing and worshipping the God of Israel from knowing him as one who gives special revelations, and argue that the boy&#x27;s ignorance served God&#x27;s purpose, since his simplicity assured Eli the call was genuine; identify the words Eli taught him as the usual prophetic form; and explain the Lord standing as a voice heard approaching until its tone ceased to change."
+    "summary": "Wesley says Samuel&rsquo;s ignorance gave Eli better assurance; Clarke reads the Lord standing as a voice approaching."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Remark how naturally the story is told, the supernatural interwoven with the common life of the sanctuary until the reader forgets its strangeness, and reconstruct the unrecorded conversation by which Eli worked out that the voice came from the direction of the ark; and take the words that the Lord came and stood as proving the revelation objectively real and not a dream."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch hold the revelation objectively real; Ellicott marks the naturalness of the narrative; JFB marks Eli&rsquo;s submission."
    }
   ],
   "debates": [
-   "Where the voice came from, and how near it was.",
-   "What Samuel lacked that kept him from recognising it, given that he already knew and served God.",
-   "How Eli arrived at the conclusion that the Lord was calling the child.",
-   "Whether the Lord standing describes a real presence or the boy&#x27;s impression of an approaching voice."
+   {
+    "question": "What did the Lord&rsquo;s coming and standing mean?",
+    "sides": [
+     {
+      "position": "A visible shape or bright splendour",
+      "holders": [
+       "Gill (Kimchi, and a second reading)"
+      ]
+     },
+     {
+      "position": "The voice seeming to come near, and an objectively real revelation",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did Samuel not yet know?",
+    "sides": [
+     {
+      "position": "The extraordinary or prophetical way of God&rsquo;s speaking",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "That it was God and not Eli who spoke",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil alone uses the words about standing to argue that the revelation was objectively real rather than a dream.",
-   "Clarke alone explains the standing acoustically, as a voice that stopped seeming to approach.",
-   "Ellicott alone invents the dialogue between the old priest and the boy that the narrative leaves out.",
-   "Wesley alone makes the boy&#x27;s ignorance evidence for Eli of the truth of the call.",
-   "Gill alone reports the opinion that a corporeal form was seen, and sets it aside for a nearer voice."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Remarks on how the supernatural is woven into the common life of the sanctuary."
+   }
   ],
   "themes": [
-   "Revelation",
-   "Calling",
-   "Prophecy",
-   "Childhood",
-   "Discernment",
-   "Sanctuary"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Samuel called three times",
+   "did not yet know the Lord",
+   "speak, Lord",
+   "the Lord came and stood",
+   "Eli perceives"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -151,69 +224,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.41
+    "checked_by": "self",
+    "expansion": 0.26
    }
   }
  },
  "11": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "range": "11-14",
   "pericope_label": "The message against the house of Eli: the tingling ears and the oath that no sacrifice can purge",
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Note what the message is not — no telling of the boy&#x27;s own future, since God came to employ him rather than gratify curiosity — and account for its brevity by the memory of a child, which must not be overcharged even with divine things; observe that threatenings disregarded come the surer and fall the heavier, and that the errand might serve Samuel later, when his own sons proved less good than they should have been."
+    "summary": "Gill reads the thing as the taking of the ark and the slaying of Eli&rsquo;s sons, and the oath as a sin never expiated."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Identify the coming calamity as the capture of the ark, unparalleled in the annals of the nation because it seemed to say God had forsaken them, and note that the singular phrase about tingling ears recurs only of the destruction of Jerusalem; settle the Hebrew, that judging a crime means punishing it and that for ever means the punishment is never lifted; measure Eli&#x27;s sin by the unbelief his sons&#x27; example spread through the people; and find in the oath a limit to the efficacy of sacrifice, past which Eli must have looked to another deliverance."
+    "summary": "Poole says God ascribes to himself what the Philistines did; Henry says the message is brief and sad and Eli frowned not on his sons."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Argue from the boy&#x27;s age that he saw nothing and only heard; read the tingling as an aftersound that keeps resounding once heard; divide over the clause about beginning and ending, one making it exclude delay and the other allowing twenty or thirty years of space for repentance before an execution that will not stop; judge Eli guilty of a cold reproof where punishment was owed, and lay down that those who could restrain sin and do not share the guilt; and restrict the unpurgeable iniquity to temporal death."
+    "summary": "Wesley says the delay allowed time for repentance and that those who do not restrain sin share the guilt; Clarke reads the oath as temporal death only."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Hold that the earlier prophecy by the man of God preceded this message, against the sense of some, and that the oath either had been sworn before or is sworn now to confirm the threat."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott measures the sin by its mischief and reads the loss of the ark as the great calamity; Keil and Delitzsch read the judgment as complete."
    }
   ],
   "debates": [
-   "Why the message says nothing about Samuel himself, and why it is so short.",
-   "What calamity is meant by the words about tingling ears.",
-   "Whether the words about beginning and making an end exclude all delay or only any reprieve once begun.",
-   "How far the declaration that no sacrifice can purge the iniquity extends."
+   {
+    "question": "What does not purged with sacrifice mean?",
+    "sides": [
+     {
+      "position": "Their temporal death only; no offering could prevent a violent death",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The punishment infallibly executed in spite of their sacrifices",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A limit to the efficacy of sacrifice at a certain point in sin; deliverance looked for elsewhere",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry alone explains the brevity of the revelation by the memory of the child who had to carry it.",
-   "Clarke alone argues from Samuel&#x27;s youth that nothing was seen, only heard.",
-   "Clarke and Wesley draw opposite conclusions from the same clause about beginning and ending.",
-   "Ellicott alone reads Eli&#x27;s later resignation as evidence that he looked beyond the sacrifices to another victim.",
-   "Wesley alone turns Eli&#x27;s failure into a general rule about the guilt of those who could restrain sin and do not."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Sees in Eli&rsquo;s submission a hope of deliverance by the blood of another Victim."
+   }
   ],
   "themes": [
-   "Judgment",
-   "Prophecy",
-   "Parenthood",
-   "Sacrifice",
-   "Responsibility",
-   "Ark"
+   "a thing in Israel",
+   "tingling ears",
+   "when I begin I will make an end",
+   "he restrained them not",
+   "not purged with sacrifice"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -231,18 +323,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "15": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley"
   ],
   "range": "15-18",
   "pericope_label": "Samuel fears to tell, Eli adjures him, and the old man submits",
@@ -250,44 +343,68 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Observe that the text says Samuel lay till morning and not that he slept, since so strange an honour and so dreadful a message would keep a child waking; explain Eli&#x27;s impatience by his having slighted the man of God who came before and questioned his authority; and draw the rule that the whole counsel of God is to be declared and nothing concealed, whether it please men or not."
+    "summary": "Gill reads Samuel&rsquo;s telling as the faithful prophet&rsquo;s duty and Eli&rsquo;s answer as submission without murmuring."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Take the opening of doors as evidence that the tabernacle at Shiloh had been enclosed in permanent buildings; quote the prophet&#x27;s cross of having unwelcome truth to tell those he loves; hold that Eli&#x27;s reply proves him, for all his weakness and indulgence towards his sons, thoroughly devoted to the Lord in his heart, while judging that reformation had become impossible and he was by then a puppet of his sons; and credit Samuel with the courage to deliver a solemn word against a man he loved."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives Samuel&rsquo;s reasons for waiting and reads Eli&rsquo;s answer as accepting the sovereign Lord&rsquo;s chastisement."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Note that God had given no command to deliver the message, so the boy kept silence until adjured, from reverence and from fear of distressing the old man — and lest haste be taken for arrogance or secret satisfaction in his calamity; read the adjuration as an imprecation of the same curses and greater; find in the answer godly submission and a deep sense of unworthiness, while cautioning that the sentence reached only to temporal death; and derive the word whit from the Anglo-Saxon."
+    "summary": "Wesley and Clarke give the adjuration and the submission and self-judgment in Eli&rsquo;s reply."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say the message confirmed what the prophet had said and shows Eli&rsquo;s devotion; Ellicott quotes the prophet&rsquo;s cross."
    }
   ],
   "debates": [
-   "Whether Samuel slept that night, and what the wording implies.",
-   "What the mention of doors proves about the sanctuary at Shiloh.",
-   "Why Samuel kept silence until he was adjured.",
-   "What Eli&#x27;s submission shows about him, and how far the sentence against him reached."
+   {
+    "question": "Why did Samuel fear to tell Eli?",
+    "sides": [
+     {
+      "position": "Reverence and fear of seeming to gloat at Eli&rsquo;s fall",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "He had no commandment to deliver the message",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "It was the prophet&rsquo;s first cross, unwelcome truth to those he loved",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill alone rests an inference on the text saying that Samuel lay rather than that he slept.",
-   "Clarke alone points out that Samuel had received no command to deliver the message.",
-   "Wesley alone suggests the boy feared being thought to take satisfaction in the calamity he announced.",
-   "Ellicott reproduces Keil&#x27;s verdict on Eli in nearly identical words, without acknowledgment.",
-   "Clarke alone enters a caution that the judgment on Eli reached no further than temporal death."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads Samuel&rsquo;s fear as the prophet&rsquo;s cross, with Jeremiah as a parallel."
+   }
   ],
   "themes": [
-   "Prophecy",
-   "Submission",
-   "Courage",
-   "Judgment",
-   "Sanctuary",
-   "Providence"
+   "opening the doors",
+   "Samuel feared",
+   "Eli's adjuration",
+   "every whit",
+   "It is the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -305,70 +422,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "19": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "19-21",
   "pericope_label": "Samuel grows, none of his words falls to the ground, and all Israel knows him",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Hear each brief notice about the boy as a contrast with somebody else, here with Eli, since the Lord was with both but only the young prophet let no word fall; collect the idiom of a word not falling from three other passages; render the word for established as found trustworthy and refer it to the verse calling Moses faithful in all God&#x27;s house; and observe that the people were thereby prepared to acknowledge a God-sent chieftain, forming religiously a unit in spite of their disruption."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Take the growth of grace, wisdom and reputation together with that of stature; gloss the two towns as the northern and southern limits of the land; and place the renewed appearing at Shiloh immediately before the battle with the Philistines that follows."
+    "summary": "Gill sees the Targum&rsquo;s Word as the Messiah and gives readings of the fallen words; he reads the Lord appearing by the Word, Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Trace all increase in wisdom and grace to the presence of God, which is all in all to growth; suppose early instances of fulfilled prediction that satisfied the people about his mission; and take the renewal of the visions as showing that God repeats his visits to those who receive them aright."
+    "prevalence": "several",
+    "summary": "Poole explains the fallen word as the spilt liquor; Henry says God repeats his visits and honours those who honour him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Find in the words about falling a metaphor from precious liquors, useless once spilt; render the word for established as faithful; note that the last verse says God added to appear, meaning he continued to reveal himself; and close the chapter with an argument about religious education — that Eli neither taught nor restrained his children, that neglect joined to want of affectionate restraint is the ruin of millions, and that the parents who plead they cannot give their children grace are making God the author of their children&#x27;s viciousness."
+    "summary": "Wesley explains the fallen word as a prediction made good; Clarke reads established as faithful and draws the lesson of Eli&rsquo;s neglect."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the prophetic word fulfilled and recognised from Dan to Beersheba; Ellicott contrasts Samuel with Eli."
    }
   ],
   "debates": [
-   "In what senses Samuel grew, and to what his growth is owing.",
-   "Whether the brief notices of his progress are told for their own sake or as a contrast with Eli and his house.",
-   "Whether the word rendered established means confirmed in office or found faithful.",
-   "What responsibility parents bear for the character of their children."
+   {
+    "question": "What does let none of his words fall mean?",
+    "sides": [
+     {
+      "position": "His predictions all fulfilled",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Perhaps his common words too, spoken in truth and justice",
+      "holders": [
+       "Gill (Kimchi and Abarbinel)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How did the Lord appear again?",
+    "sides": [
+     {
+      "position": "By the Word of the Lord, Christ the Angel of the presence, or a word of command",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "By the spirit and word of prophecy",
+      "holders": [
+       "Clarke",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott alone reads each notice of Samuel&#x27;s progress as deliberately set against another life.",
-   "Wesley alone explains the words about falling by the image of spilt liquor.",
-   "Keil alone links the word for established to the verse in which Moses is called faithful.",
-   "Ellicott alone quotes the judgment that a divided people were nevertheless religiously one.",
-   "Clarke alone leaves the narrative for a sustained argument on education, and answers the plea that parents cannot give their children grace by charging it with making God the author of their vice."
+   {
+    "voice": "John Gill",
+    "note": "Reads the Targum&rsquo;s the Word of the Lord as the Messiah and the Lord&rsquo;s appearing as by Christ."
+   }
   ],
   "themes": [
-   "Prophecy",
-   "Growth",
-   "Faithfulness",
-   "Education",
-   "Parenthood",
-   "Providence"
+   "Samuel grew",
+   "none of his words fell",
+   "from Dan to Beersheba",
+   "established a prophet",
+   "the Lord appeared again"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-23",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -385,8 +536,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  }

@@ -3,31 +3,33 @@
   "voices": [
    "John Gill",
    "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill accepts the month-after reading on the authority of the versions and Josephus, places Jabesh in Manasseh beyond Jordan, and holds that the messengers came to Gibeah knowing the chosen king lived there."
+    "summary": "Gill follows the versions and Josephus on the date, notes Jewish writers' allegories of the right eye, and reads the elders' offer as a mean and abject spirit."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry lays the capitulation to apostasy, itemises the three objects of the mutilation, reads the seven days' respite as Nahash's bravado overruled by providence, and says the people would sooner shed tears for their brethren than blood."
+    "prevalence": "several",
+    "summary": "Henry reads the offer to surrender as the loss of an Israelite's virtue and valour, and counts three aims in the mutilation. Poole reads \"then\" loosely as about that time and gives the seven days to Nahash's self-confidence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke rejects the month-after addition as of little authority, quotes Theodoret on the shield and the right eye, and argues the message was addressed to the people and not to Saul; Wesley leaves the date open and notices that one eye is left for base service."
+    "summary": "Wesley leaves the date open between the invasion and Nahash's preparation, and notes that one eye is left for base service. Clarke quotes Theodoret on the shield and the right eye, and thinks the Jabeshites did not know of Saul's appointment."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott makes the invasion revenge for Jephthah's defeat, tells the old tie between Jabesh and Benjamin in full, and has the respite asked in hope of Saul himself; Keil and Delitzsch reject the emendation behind the Greek and settle who does the thrusting out."
+    "summary": "Ellicott makes the siege revenge for Jephthah and tells the old tie between Jabesh and Benjamin. JFB reads the message to the people as a sign of dissatisfaction with Saul and the offer as despair of help from the west. Keil and Delitzsch settle that Nahash is the subject of the thrusting out and take the missing central government to explain the messengers."
    }
   ],
   "debates": [
@@ -35,72 +37,38 @@
     "question": "When did Nahash invade?",
     "sides": [
      {
-      "position": "A month after Saul was chosen, with the Greek and Latin versions and Josephus",
+      "position": "A month after Saul was chosen, with the Septuagint, Vulgate and Josephus",
       "holders": [
        "John Gill"
       ]
      },
      {
-      "position": "The addition is of very little authority and should be set aside",
+      "position": "About that time, the threat having prompted the demand for a king",
       "holders": [
-       "Adam Clarke"
+       "Matthew Poole",
+       "John Wesley"
       ]
-     },
+     }
+    ]
+   },
+   {
+    "question": "Why was the appeal made to the people and not to Saul?",
+    "sides": [
      {
-      "position": "Before the election, as a later chapter shows; the emendation behind the Greek is unsupported by every other version",
+      "position": "The Jabeshites knew nothing of Saul's appointment",
       "holders": [
+       "Adam Clarke",
        "Keil and Delitzsch"
       ]
      },
      {
-      "position": "Open between the two, the invasion or only its preparation having prompted the demand for a king",
+      "position": "General dissatisfaction with Saul's appointment",
       "holders": [
-       "John Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why did Jabesh offer to capitulate?",
-    "sides": [
-     {
-      "position": "They were in no condition to risk a war",
-      "holders": [
-       "Adam Clarke"
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Isolation and distance from the centre of the nation",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "They saw no likelihood of relief from their brethren",
-      "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Apostasy: having lost the virtue of Israelites they lost the valour of them",
-      "holders": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Did the besieged know Israel had a king?",
-    "sides": [
-     {
-      "position": "No: the embassy was to all Israel and the message was addressed to the people, not to Saul",
-      "holders": [
-       "Keil and Delitzsch",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Yes: they sent to Gibeah directly, and asked the respite in hope of Saul",
+      "position": "They knew the chosen king lived at Gibeah",
       "holders": [
        "John Gill",
        "Charles Ellicott"
@@ -111,20 +79,23 @@
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "note": "Alone in weighing what the condition leaves as well as what it takes, that one eye remains so the men may still serve in any mean and base office."
+    "voice": "John Gill",
+    "note": "Alone in reporting Jewish allegorical readings of the right eye (the book of the law, the sanhedrin, the slingers and archers) before holding the words literal."
    }
   ],
   "themes": [
-   "Nahash the Ammonite encamped against Jabeshgilead",
+   "Nahash the Ammonite besieged Jabesh-gilead",
+   "make a covenant with us",
    "that I may thrust out all your right eyes",
-   "give us seven days' respite",
-   "all the people lifted up their voices, and wept"
+   "seven days' respite",
+   "the people lifted up their voices and wept"
   ],
+  "range": "1-4",
+  "pericope_label": "Nahash the Ammonite: on this condition, that I thrust out all your right eyes",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-22",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -143,115 +114,58 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.13
    }
-  },
-  "range": "1-4",
-  "pericope_label": "Nahash the Ammonite: on this condition, that I thrust out all your right eyes"
+  }
  },
  "5": {
   "voices": [
    "John Gill",
    "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains the king still at the herd by his want of inauguration, state and revenue, and reads the Spirit as pity, wisdom and fortitude together, citing the Targum."
+    "summary": "Gill takes Saul's return from the field as the habit of an uninaugurated king, and the Spirit as pity, wisdom and courage."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the ploughing humility, itemises the anger, finds the threat against the oxen mild by comparison with an earlier summons, and calls the joining of Samuel's name modesty."
+    "prevalence": "several",
+    "summary": "Henry finds humility, concern for his neighbours, zeal and authority in Saul. Poole sets Saul's plain life beside the esteem for it in older times and reads the Spirit as sudden courage, zeal and resolution."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke dismantles the moral drawn from kings taken from the plough, reduces the kindled anger to excited courage, and compares the Highland bloody cross; Wesley gives the reason behind the method and takes the fear as sent by God."
+    "summary": "Wesley reads the pieces as a sight that moves hearts more than hearing, and the fear as sent by God. Clarke reads the Spirit as courage excited and not more, and compares the sending of the pieces to the Highland war-token."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott makes the ploughing policy while the kingship was kept in the background, has the Spirit endue him as it had the judges, and quotes Ewald on the Norwegian war-arrow; Keil and Delitzsch refer the anger to the shame meant for Israel and refuse the panic-terror reading."
+    "summary": "Ellicott explains the plough by a kingship as yet vague and by jealousies, and reads the Spirit as wisdom, valour and power. JFB sees a form of summons suited to a farming people, and reads the small muster of Judah as disaffection. Keil and Delitzsch read the name of Samuel as Saul's acknowledgment of the prophet and the fear as one inspired by Jehovah."
    }
   ],
   "debates": [
    {
-    "question": "Why was the elected king still following the herd?",
+    "question": "What was the Spirit's coming on Saul?",
     "sides": [
      {
-      "position": "Necessity: not yet inaugurated, with no state, revenue or business while Samuel still acted",
+      "position": "Extraordinary wisdom, valour and power, or pity, wisdom and fortitude",
       "holders": [
+       "Charles Ellicott",
        "John Gill"
       ]
      },
      {
-      "position": "Policy: the kingship was kept in the background until something should bring it forward",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Humility: he did not think it beneath him to know the state of his own flocks",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "A providential interval, while he waited for a call",
+      "position": "No more than courage greatly excited",
       "holders": [
        "Adam Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What does the kindled anger amount to?",
-    "sides": [
-     {
-      "position": "No more than courage greatly excited and confidence of success",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Anger at the shame the Ammonites meant to fix on all Israel",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Anger at four things: the Ammonites, the men of Jabesh, their delay, and the weeping",
-      "holders": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why does Samuel's name stand beside Saul's in the summons?",
-    "sides": [
-     {
-      "position": "Saul as king still recognised the authority Samuel held as prophet",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Samuel was present, and his name added weight",
-      "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Modesty: Saul would not execute the king's office without regard to the prophet's",
-      "holders": [
-       "Matthew Henry"
       ]
      }
     ]
@@ -259,20 +173,23 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Alone in dismantling the moral the others draw from a king at the plough, since in ancient times agriculture was the only employment and every dignity had to be filled from that class."
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone in reading the small muster of Judah as a sign that disaffection to Saul was strongest in that tribe."
    }
   ],
   "themes": [
    "Saul came after the herd out of the field",
    "the Spirit of God came upon Saul",
-   "he took a yoke of oxen, and hewed them in pieces",
-   "the fear of the Lord fell on the people"
+   "a yoke of oxen hewed in pieces",
+   "whosoever cometh not after Saul and after Samuel",
+   "the fear of the LORD fell on the people"
   ],
+  "range": "5-7",
+  "pericope_label": "The Spirit of God came upon Saul: he hewed the oxen in pieces",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-22",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -291,78 +208,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.14
    }
-  },
-  "range": "5-7",
-  "pericope_label": "The Spirit of God came upon Saul: he hewed the oxen in pieces",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "8": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill records the reading that makes Bezek not a place but a counting-token, a stone or a fragment or a branch brought by each man."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke doubts the whole tradition of the numbers and suspects the Hebrew itself of exaggeration, times the night march across Jordan, and reads the completeness of the rout from the closing detail; Wesley makes the separate numbering of Judah a credit to that tribe."
+    "summary": "Gill gives the place and the alternate reading \"with a stone\", and says the men of Jabesh left Nahash to take their words as surrender."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott locates Bezek in the plain of Jezreel, allows copyists' errors in numbers while rejecting the charge that the verse is a reviser's insertion, and fixes the hours of the morning watch; Keil and Delitzsch defend the figures as a general levy and read the separate mention of Judah as an early trace of secession."
+    "summary": "Keil and Delitzsch place Bezek and read the numbers as a general levy, and call the Jabeshites' answer an untruth meant to deceive. Ellicott places Bezek in the plain of Jezreel and gives the length of the watches and the distance. JFB sets Bezek near Shechem and counts the muster the fruit of Saul's wisdom and promptitude."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke compares the numbers in the Septuagint and Josephus and notes that the Jabeshites concealed what they knew. Wesley says Judah is numbered apart to show how readily the tribe of the promised kingdom submitted to a king of another tribe."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole denies that the answer was a lie and gives the numbers the land's crowded population, with Judah numbered apart to its honour."
    }
   ],
   "debates": [
    {
-    "question": "Are the numbers at Bezek to be trusted?",
+    "question": "Was the answer of the men of Jabesh an untruth?",
     "sides": [
      {
-      "position": "Yes: this was a general levy of the whole people, not a regular army",
+      "position": "An untruth meant to make the Ammonites secure",
       "holders": [
        "Keil and Delitzsch"
       ]
      },
      {
-      "position": "No: the versions disagree wildly and even the Hebrew looks exaggerated by some ancient scribe",
+      "position": "No lie, only part of their intention concealed, as in a usual stratagem",
       "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The verse is authentic, though numbers in these books suffer from copyists",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why is Judah numbered apart?",
-    "sides": [
-     {
-      "position": "An early trace of the separation that ended in secession, the southern tribe standing apart until it had a king of its own",
-      "holders": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "To Judah's honour: the tribe promised the kingdom submitted readily to a king of another tribe",
-      "holders": [
-       "John Wesley"
+       "Matthew Poole",
+       "John Gill"
       ]
      }
     ]
@@ -371,19 +267,22 @@
   "outliers": [
    {
     "voice": "John Gill",
-    "note": "Alone in preserving the reading that takes the word for Bezek as a common noun, so that the king's servants counted not men but stones, potsherds or branches brought by each."
+    "note": "Alone in offering the reading that Saul numbered the people with a stone, and in reckoning a hundred and ten thousand in each company."
    }
   ],
   "themes": [
    "he numbered them in Bezek",
-   "three hundred thousand, and the men of Judah thirty thousand",
-   "to morrow, by that time the sun be hot",
-   "they came into the midst of the host in the morning watch"
+   "three hundred thousand and thirty thousand",
+   "to-morrow, by that time the sun be hot",
+   "to-morrow we will come out unto you",
+   "three companies in the morning watch"
   ],
+  "range": "8-11",
+  "pericope_label": "They came out as one man: Israel three hundred thousand, Judah thirty thousand",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-22",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -402,68 +301,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.27
    }
-  },
-  "range": "8-11",
-  "pericope_label": "They came out as one man: Israel three hundred thousand, Judah thirty thousand"
+  }
  },
  "12": {
   "voices": [
-   "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reasons out how a man of Samuel's years kept up with the march, and alone glances forward to the fact that Saul's clemency did not last."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the people's question as the answer to the worthless men of 10:27 and Saul's reply as magnanimity and piety. Ellicott notes that the people turn to Samuel, and calls Saul's answer wise as well as generous. JFB reads Saul's clemency as principle or policy, and Samuel's counsel as turning the people's feeling aright."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry explains why the motion went to Samuel rather than to Saul, observes that victory did more to confirm the title than either lot or anointing, and gives two reasons for the pardon."
+    "prevalence": "several",
+    "summary": "Henry sets the people's jealousy for Saul beside Saul's clemency, and reads the people's boldness as the fruit of his success. Poole reads the demand for execution as the aim of the question and Saul's refusal as clemency and policy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke sets the king's answer against the soldiers' proposal and generalises about what victory does to a common soldier."
+    "summary": "Clarke blames the soldiers' wish to shed more blood, and praises Saul."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott measures the seer's standing by the people turning to him in the first flush of the victory and calls the pardon wise as well as generous; Keil and Delitzsch settle the form of the question and find magnanimity and genuine piety in the answer."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill asks how Samuel could keep pace with the march, and says the temper of Saul did not always continue."
    }
   ],
   "debates": [
    {
-    "question": "What kind of act was Saul's refusal to execute his opponents?",
+    "question": "Why did Saul spare his opponents?",
     "sides": [
      {
-      "position": "Magnanimity and genuine piety together",
+      "position": "Magnanimity and piety, because the LORD had wrought salvation that day",
       "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Generous and politically wise, since vengeance would have begun lasting feuds",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Lenity and policy at the opening of a reign, and a temper that did not continue with him",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Fitting to a day of triumph, and better than killing, since an enemy reclaimed is the greater gain",
-      "holders": [
+       "Keil and Delitzsch",
        "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Clemency joined with policy",
+      "holders": [
+       "Matthew Poole",
+       "John Gill",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -472,19 +362,21 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "Alone in generalising from the demand to the character of soldiers, that the common soldier is scarcely ever inspired by a victory to magnanimity: having shed blood he wishes to shed more."
+    "note": "Alone in turning the people's demand into a remark on the common soldier's wish to shed more blood after victory."
    }
   ],
   "themes": [
-   "who is he that said, Shall Saul reign over us?",
+   "who is he that said, Shall Saul reign over us",
    "bring the men, that we may put them to death",
    "there shall not a man be put to death this day",
-   "to day the Lord hath wrought salvation in Israel"
+   "the LORD hath wrought salvation in Israel"
   ],
+  "range": "12-13",
+  "pericope_label": "Who is he that said, Shall Saul reign over us? There shall not a man be put to death",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-22",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -503,37 +395,40 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.33
    }
-  },
-  "range": "12-13",
-  "pericope_label": "Who is he that said, Shall Saul reign over us? There shall not a man be put to death",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "14": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has Samuel fall in with the pardon and propose Gilgal partly to turn the people off their demand and partly to take them in a good temper."
+    "summary": "Gill takes Gilgal as the place of earlier meetings and reports the Septuagint and Josephus on an anointing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the renewal as a solemn confirmation sealed by peace-offerings, with no new anointing. Ellicott rejects a fresh anointing and reads a national confirmation before the LORD at the royal tribe's sanctuary. JFB reads the people's feeling as guided by Samuel's counsel to a general assembly."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke holds a second anointing likely and reports that Josephus says so plainly, appends a correspondent's letter comparing the hewn oxen with the Highland fiery cross, and ends on the kingdom soon lost through imprudence; Wesley reads the timing as Samuel's prudence and fidelity."
+    "summary": "Clarke thinks Saul was probably anointed a second time, the first unction having been private. Wesley and Poole read the renewal as confirming the choice at the season fit for it, with Samuel's prudence."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott refuses a fresh anointing against the Greek version, takes the convention for a national confirmation of the election at Mizpeh, reads the phrase before the Lord of the ark or the high priest, and marks the generosity of a seer presenting the man who superseded him."
+    "summary": "Poole says the people recognised the king whom the LORD had made, and sacrificed peace-offerings."
    }
   ],
   "debates": [
@@ -541,37 +436,16 @@
     "question": "Was Saul anointed a second time at Gilgal?",
     "sides": [
      {
-      "position": "Likely, the first unction having been private and the appointment not generally known; Josephus says so",
+      "position": "Probably yes, with Josephus and the Septuagint",
       "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "No: the Greek version's reading is not to be followed, the convention being a solemn confirmation only",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why was the assembly called at this moment?",
-    "sides": [
-     {
-      "position": "To divert the people from their demand for the offenders' lives while their temper was good",
-      "holders": [
+       "Adam Clarke",
        "John Gill"
       ]
      },
      {
-      "position": "Because the confirmation had been suspended while they were disaffected, and their hearts were now set on him",
+      "position": "No: a solemn national confirmation of the election at Mizpeh",
       "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Because the election at Mizpeh had met with murmurings that wanted repairing",
-      "holders": [
+       "Keil and Delitzsch",
        "Charles Ellicott"
       ]
      }
@@ -580,21 +454,23 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Alone in appending to the chapter's last verse a long letter from a correspondent on the hewn oxen, comparing the Highland fiery cross and the Scandinavian penalty of death and burning with Israel's milder forfeiture of the beasts."
+    "voice": "Charles Ellicott",
+    "note": "Alone in giving Bishop Wordsworth's reading that the people would no longer let Saul lead a private life and made him take the royal state."
    }
   ],
   "themes": [
-   "come, and let us go to Gilgal, and renew the kingdom there",
-   "there they made Saul king before the Lord",
-   "sacrifices of peace offerings",
-   "Saul and all the men of Israel rejoiced greatly"
+   "come, and let us go to Gilgal",
+   "renew the kingdom there",
+   "there they made Saul king before the LORD",
+   "sacrifices of peace offerings"
   ],
+  "range": "14-15",
+  "pericope_label": "Come, let us go to Gilgal and renew the kingdom there",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-22",
-   "grade": "A",
+   "generated": "2026-12-23",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -612,10 +488,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.24
    }
-  },
-  "range": "14-15",
-  "pericope_label": "Come, let us go to Gilgal and renew the kingdom there"
+  }
  }
 }
