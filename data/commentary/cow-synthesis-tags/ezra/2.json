@@ -2,47 +2,92 @@
  "1": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "John Wesley"
+   "C.I. Scofield"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill reads the province as Judea, or Babylon, and takes the city to be the one dwelt in before or assigned by lot."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch make the title govern the whole list of returnees under Zerubbabel and Joshua, the same register Nehemiah later incorporated; Ellicott traces 'children of the captivity' becoming 'children of the province,' every man to his city so far as it was known."
+    "summary": "Matthew Poole takes the name emphatically, of a kingdom fallen to a province, and the cities as those now allotted. Matthew Henry sees sin debasing a nation, the heavenly country behind it, and the register as a reward of faith. C.I. Scofield sets this first return in order with those under Ezra and Nehemiah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reads the province as Judea over against Babylon (behold the goodness and severity of God); Wesley hears the word 'province' spoken emphatically, to mark the sad fall from an independent kingdom to a servile dependency."
+    "summary": "Adam Clarke prefers Judea because the province is set against Babylon in the verse. John Wesley reads the name as a reminder of the change their sins had made."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the written account an honour and recompence to the faithful, sees how sin debases a nation righteousness would exalt, and reads the servitude as a reminder of the better country (Heb. 11:16)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs Jarchi (province = Judea, a kingdom reduced) against Aben Ezra (province = Babylon where the exiles dwelt)."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch take the province as the Persian district of Judaea and the cities as those of each man&rsquo;s forefathers. Jamieson, Fausset and Brown add that the old cities were desolate or held by others. Charles Ellicott notes how the captivity had become a generic name and the city was known so far as it could be."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Which province is meant?",
+    "sides": [
+     {
+      "position": "Judea, once a kingdom, now a Persian province",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Babylon, where they had been born or dwelt",
+      "holders": [
+       "Gill (reporting Aben Ezra)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To which city did each return?",
+    "sides": [
+     {
+      "position": "The city of his ancestors",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The city rebuilt and now allotted to him",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "children of the province",
-   "a kingdom made a province",
-   "the roll of the return",
-   "sin debases a nation",
-   "the better country"
+   "every one unto his city",
+   "the register kept",
+   "three returns"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -61,7 +106,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.19
    }
   }
  },
@@ -71,46 +116,62 @@
    "Matthew Henry",
    "Keil and Delitzsch",
    "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "John Wesley"
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies Jeshua as Joshua the high priest, reports Lightfoot's bold identifications of Nehemiah, Mordecai, and Seraiah (Ezra), but judges with others that they are different men of the same names."
+    "summary": "John Gill names Jeshua the high priest, and weighs Lightfoot&rsquo;s identification of Nehemiah, Mordecai and Seraiah."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes Zerubbabel and Jeshua the Moses and Aaron of the return, and thinks Nehemiah and Mordecai probably the same famous men, come now and afterward returned to court."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil sets the text beside its Nehemiah twin, noting the variance of names and numbers; Ellicott counts twelve leaders for the twelve tribes, one (Nahamani) wanting and three in altered forms."
+    "summary": "Matthew Henry calls Zerubbabel and Jeshua their Moses and Aaron, and thinks Nehemiah and Mordecai probably the famous men. Matthew Poole explains the differences from Nehemiah by several names and changes between the lists. C.I. Scofield notes the name Zorobabel in Matthew."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke marks three copies (Ezra, Nehemiah, Esdras) correcting one another, the total agreeing at 42,360 though the particulars fall short, with Alting's reconciliation; Wesley ascribes the divergence to multiple names and to changes over the years."
+    "summary": "John Wesley explains the differences from Nehemiah by several names and changes between the lists. Adam Clarke compares the three copies of the register and reckons the surplus of each against the other."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the descent of Zerubbabel and Jeshua and read the twelve leaders as the successors of the twelve tribes. Charles Ellicott sees the twelve tribes in twelve names. Jamieson, Fausset and Brown think the names were taken from the Persian archives."
    }
   ],
   "debates": [
    {
-    "question": "Are the Nehemiah, Mordecai, and Seraiah named here the famous men of those names?",
+    "question": "Are the Nehemiah and Mordecai of this list the famous men?",
     "sides": [
      {
-      "position": "probably the same famous men, who came now and returned to court afterward (Lightfoot identifying Seraiah with Ezra)",
+      "position": "Yes, and they went back to court afterwards",
       "holders": [
-       "Matthew Henry",
-       "Dr. Lightfoot (as reported by Gill)"
+       "Henry",
+       "Gill (reporting Lightfoot)"
       ]
      },
      {
-      "position": "rather different men of the same names, since the famous Nehemiah and Mordecai belong to a later time",
+      "position": "No, different men of the same names",
       "holders": [
-       "John Gill"
+       "Henry (some think)",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What do the twelve names stand for?",
+    "sides": [
+     {
+      "position": "The twelve tribes, the new community as their successor",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      }
     ]
@@ -118,15 +179,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the leaders of the return",
    "Zerubbabel and Jeshua",
-   "identity of Nehemiah and Mordecai",
-   "three copies of the catalogue"
+   "the ten leaders",
+   "twelve for the tribes",
+   "the list compared with Nehemiah 7"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -145,7 +206,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.55
+    "expansion": 0.66
    }
   }
  },
@@ -153,39 +214,48 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke lays down the governing rule — 'children' before a man's name means his descendants, before a place its inhabitants; Wesley fixes 'children of Parosh' as his posterity, and so for the rest."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill describes the whole list as families set out by ancestor or town and by number, otherwise unknown."
+    "summary": "John Gill says the register lists families and towns with their numbers, and no more is known of them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole reads &ldquo;children&rdquo; as posterity throughout. Matthew Henry notes that names come from ancestors or from places, as with surnames."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke explains &ldquo;children&rdquo; as descendants before a man&rsquo;s name and inhabitants before a place. John Wesley reads &ldquo;children&rdquo; as posterity throughout."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott opens his family-by-family comparison of the three authorities; Parosh's 2,172 agrees in all, the divergences coming only further on."
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown read &ldquo;children&rdquo; as descendants. Keil and Delitzsch set the lists side by side and sort houses from towns. Charles Ellicott sees family and local names, with the readings differing in a few."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the children of Parosh",
-   "descendants or inhabitants",
-   "a document in three hands",
-   "numbers that agree"
+   "houses and towns",
+   "children as posterity",
+   "the two lists compared"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -201,49 +271,52 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Gill, Clarke, Wesley and Ellicott on the Parosh family and the three-way comparison of the lists are reported accurately, but a majority of the entry is my own narration of a name-and-number register -- the opening of the enumeration, the significance of a family heading the roll -- rather than any witness's claim. Faithful but stretched.",
-    "expansion": 1.2
+    "expansion": 0.2
    }
   }
  },
  "4": {
   "voices": [
    "Keil and Delitzsch",
-   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil lists Shephatiah at 372, unchanged in Nehemiah 7:9; Ellicott reckons it among the numbers on which the three authorities do not part, an agreement that fixes the shape of the document."
+    "summary": "Matthew Poole reads the children as the posterity of the man or of the family he headed. Matthew Henry notes that families take names from ancestors or from places."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke holds the catalogue sure in its grand total, its three hands correcting one another, each family a real company though the particulars fall short."
+    "prevalence": "several",
+    "summary": "John Wesley reads the children as the posterity of the man or of the family he headed. Adam Clarke reads the children as descendants of the man named."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry finds in the very keeping of such numbers a token of honour, written for the credit of the returning and the benefit of their posterity."
+    "summary": "Keil and Delitzsch show the number alike in both lists and read a house entered by its name, only part of it returning at first."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the children of Shephatiah",
-   "an untroubled number",
-   "the reliability of the roll",
-   "kept for posterity"
+   "houses entered by name",
+   "part returned with Ezra"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -260,48 +333,71 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Only Keil and Delitzsch have a block under this verse's own catena key; the Henry, Clarke and Ellicott material is drawn correctly from their chapter-span blocks. The reflective framing around the Shephatiah number, however, is mine, not theirs.",
-    "expansion": 2.03
+    "expansion": 22.0
    }
   }
  },
  "5": {
   "voices": [
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Keil and Delitzsch",
-   "Adam Clarke"
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Wesley explains the gap between 775 and 652 as those who set out from Babylon against those who reached Jerusalem, some dying or hindered on the road; Clarke keeps the surplus-reconciliation of the three copies."
+    "summary": "Matthew Poole explains Arah&rsquo;s numbers by the dead, the sick and those who changed their minds. Matthew Henry adds that some drew back after giving names while others who declined went later."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "John Wesley explains Arah&rsquo;s numbers by the dead, the sick and those who changed their minds."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil records Arah at 775 against Nehemiah's 652, one of the larger differences, and takes such variations as the ordinary marks of hand-copied documents."
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown distinguish those enrolled from those who came. Keil and Delitzsch table the other families and note that Bani and Binnui are the same name. Charles Ellicott sets the figures beside the first book of Esdras."
    }
   ],
-  "debates": [],
-  "outliers": [
+  "debates": [
    {
-    "voice": "John Wesley",
-    "note": "Explains the difference between Ezra's 775 and Nehemiah's 652 as the difference between those who marched out of Babylon and those who arrived at Jerusalem, some having died or been hindered on the way — a solution he offers once for all such cases."
+    "question": "Why do Ezra and Nehemiah give Arah different numbers?",
+    "sides": [
+     {
+      "position": "Some who enrolled died, fell sick or were hindered before the journey",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Some withdrew after giving their names, and others joined afterwards",
+      "holders": [
+       "Henry",
+       "Poole"
+      ]
+     }
+    ]
    }
   ],
+  "outliers": [],
   "themes": [
    "the children of Arah",
-   "775 against 652",
-   "those who set out and those who arrived",
-   "patience with an ancient text"
+   "enrolled and arrived",
+   "Pahath-moab",
+   "Bani and Binnui"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -318,10 +414,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Two defects corrected here rather than recorded. A four-part thesis had been put in Keil and Delitzsch's mouth (parallel columns, documents copied and recopied by hand, a twofold way of taking a census, declining to decide between discrepancy and slip) of which NOTHING appears anywhere in the chapter catena; it is now replaced by what they do say -- they tabulate the two texts side by side, call particular differences errors of transcription, and say of the rest only that the variations relate to differences of form. And Clarke's reconciliation by surplus is Mr. Alting's, which Clarke reports; it is now credited to Alting. Graded B because much of the remaining frame is still my narration.",
-    "expansion": 5.66
+    "expansion": 1.22
    }
   }
  },
@@ -329,57 +424,37 @@
   "voices": [
    "Matthew Henry",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notes Adonikam ('a high lord') numbered 666, just the number of the beast (Rev. 13:18), and reports Hugh Broughton's thought that the Apocalypse's figure has reference to this man."
+    "prevalence": "several",
+    "summary": "Matthew Henry reports the coincidence of 666 with the number in Revelation and Broughton&rsquo;s view of it. Matthew Poole says this Ater is not the king."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil sets 666 here against Nehemiah's 667; Ellicott finds both Nehemiah and Esdras correcting 666 into 667, so the famous number may be a copyist's slip."
+    "summary": "Keil and Delitzsch table the families with Nehemiah and show Jorah and Harif as one man. Charles Ellicott sees heads of families become places in Nehemiah."
    }
   ],
-  "debates": [
-   {
-    "question": "Is the 666 of Adonikam the firm reading, or a copyist's slip for 667?",
-    "sides": [
-     {
-      "position": "666 stands, and strikingly matches the number of the beast (Broughton referring the Apocalypse's figure to this man)",
-      "holders": [
-       "Matthew Henry",
-       "Hugh Broughton (as reported by Henry)"
-      ]
-     },
-     {
-      "position": "667 is the true figure — two of the three witnesses correct 666, likely a scribal error",
-      "holders": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "Passes on Hugh Broughton's conjecture that the number of the beast in Revelation 13:18 refers to this Adonikam whose house numbered 666 — offered as a curiosity, not doctrine."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
    "the children of Adonikam",
-   "666, the number of the beast",
-   "666 or 667",
-   "a striking coincidence weighed"
+   "Bigvai and Adin",
+   "Jorah and Harif",
+   "Gibbar and Gibeon"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -398,7 +473,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.76
+    "expansion": 2.88
    }
   }
  },
@@ -406,32 +481,59 @@
   "voices": [
    "Adam Clarke",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Clarke reads the children of Bethlehem as the town's inhabitants; Wesley wonders that Bethlehem, so little among the thousands of Judah, should yet be the place whence the Messiah must arise, and extends the note to Netophah and Anathoth."
+    "summary": "Matthew Poole calls them the remainders of the inhabitants and gives the full name Kirjath-jearim. Matthew Henry reads Bethlehem&rsquo;s smallness as a sign and Anathoth&rsquo;s smallness as a curse."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the 123, small though it was David's city, as the setting of the wonder — there must the Messiah be born (Micah 5:2), God choosing the small and despised."
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke calls the children of Bethlehem the inhabitants. John Wesley calls them the remainders of the inhabitants and finds the Messiah in little Bethlehem."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown are pleased at the return of so many Anathoth men. Keil and Delitzsch trace the town names in the older books and sort towns from persons. Charles Ellicott notes that one name has no counterpart in Nehemiah."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Why was Anathoth&rsquo;s number small?",
+    "sides": [
+     {
+      "position": "The curse on the men who persecuted Jeremiah",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "Many Anathoth men returned, brought to a better mind in the captivity",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the children of Bethlehem",
-   "little among the thousands of Judah",
-   "the city of the Messiah",
-   "God chooses the small"
+   "Bethlehem, little among the thousands",
+   "Anathoth and Jeremiah",
+   "the other Elam",
+   "towns and persons in the list"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -450,45 +552,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 6.55
+    "expansion": 1.41
    }
   }
  },
  "33": {
   "voices": [
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke identifies Lod, Hadid, and Ono as cities of Benjamin (cf. 1 Chron. 8:12), their 'children' being inhabitants, not descendants of three men."
+    "summary": "Adam Clarke says Lod, Hadid and Ono were Benjamite cities."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott marks the 725 here and in Esdras against Nehemiah's 721, the smaller figure the odd one out."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill keeps the character of the whole roll, families named by ancestor or town, of most of whom nothing more is known."
+    "summary": "Keil and Delitzsch place the three towns, weigh the sites of Senaah and note that the men of three towns built the wall."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Where was Senaah?",
+    "sides": [
+     {
+      "position": "Magdal-Senna, Jerome&rsquo;s boundary of Judah north of Jericho",
+      "holders": [
+       "Keil and Delitzsch (reporting older expositors)"
+      ]
+     },
+     {
+      "position": "Mejdel, eighteen miles north of Jericho",
+      "holders": [
+       "Keil and Delitzsch (reporting Robinson)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "Lod, Hadid, and Ono",
-   "towns of Benjamin",
-   "inhabitants not descendants",
-   "725 against 721"
+   "Lod, Hadid and Ono",
+   "Jericho",
+   "Senaah",
+   "a greater multitude later"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -507,52 +625,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 19.39
+    "expansion": 4.9
    }
   }
  },
  "36": {
   "voices": [
+   "Matthew Henry",
    "John Gill",
    "Adam Clarke",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds the priests about a tenth of the whole — God's part, a blessed decimation — three of David's courses represented (1 Chron. 24:7), the fourth Pashur, strangely fruitful if of Jeremiah's persecutor."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott gives the priests by houses, three of the twenty-four courses represented, Pashur not among them, and reads 'of the house of Jeshua' of the serving high priest's race."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill counts four priestly families/courses totalling 4,289, all that returned from Babylon."
+    "summary": "John Gill counts four families of 4,289, which Jewish tradition makes the heads of four courses."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry counts the priests as about a tenth of the whole company, the tenth being God&rsquo;s part."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke marks that the preceding census took Judah and Benjamin, and now the sacred tribe is told apart."
+    "summary": "Adam Clarke says the list before takes in the census of Judah and Benjamin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say the four courses afterwards became twenty-four again. Keil and Delitzsch weigh whether Jeshua is the high priest or another priestly house. Charles Ellicott finds the phrase peculiar and notes how few of David&rsquo;s courses are represented."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who is Jeshua in &ldquo;of the house of Jeshua&rdquo;?",
+    "sides": [
+     {
+      "position": "Jeshua the high priest, Jedaiah a family of his house",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A priestly house of that name, with Jedaiah the second order",
+      "holders": [
+       "Keil and Delitzsch (as the other possibility)"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the priests",
-   "children of Jedaiah",
+   "four families",
    "a tenth for God",
-   "three of the twenty-four courses"
+   "the courses of David",
+   "of the house of Jeshua"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -570,7 +710,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.25
    }
   }
  },
@@ -582,29 +722,32 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil records Immer at 1,052, firm across the witnesses (unlike the lay numbers), the four priestly houses agreeing at 4,289; Ellicott notes the priests' numbers large and steady, the sacred tribe least able to afford a slip."
-   },
-   {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes the priestly tenth a blessed decimation, yet mourns that only four of the twenty-four courses returned, the priesthood come home shrunken but sufficient."
+    "summary": "Matthew Henry wonders at so good a seed from the Pashur who abused Jeremiah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch place Immer among David&rsquo;s orders and Pashur as a race that took the place of an older one. Charles Ellicott notes that Pashur is a priestly race not among the twenty-four courses."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the children of Immer",
-   "steady priestly numbers",
-   "the tenth that is God's",
-   "a diminished but sufficient priesthood"
+   "Pashur",
+   "the twenty-four courses"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -620,48 +763,47 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Keil and Delitzsch alone have a block under this key; Henry and Ellicott come correctly from their span blocks. The connective narration of the priestly courses between them is my own.",
-    "expansion": 2.02
+    "expansion": 13.5
    }
   }
  },
  "39": {
   "voices": [
    "John Wesley",
-   "Charles Ellicott",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole makes Harim the head of one of David&rsquo;s courses, few of which returned."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley names Harim head of one of David's twenty-four courses (1 Chron. 24:8), of which only four or five returned, and distinguishes this priestly Harim from the lay Harim named earlier."
+    "summary": "John Wesley makes Harim the head of one of David&rsquo;s courses, few of which returned."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott marks only three or four courses represented, their numbers (Harim's 1,017 among them) large beside the other classes."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the whole priestly muster the tenth that is God's, a blessed decimation, mourning the courses that failed to come up."
+    "summary": "Keil and Delitzsch cite the priests in Ezra 10 to show that only four divisions served until Ezra."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the children of Harim",
-   "head of a priestly course",
-   "two Harims distinguished",
-   "the four families sealed at 4,289"
+   "head of the eighth course",
+   "four divisions until Ezra"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -680,46 +822,46 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 8.07
+    "expansion": 1.16
    }
   }
  },
  "40": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill marks the Levites, singers, and porters together but 341, where in David's day they were 38,000."
+    "summary": "John Gill sets 341 Levites beside David&rsquo;s 38,000."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry wonders at so few Levites (not 350 in all); once more forward than the priests, now they lagged — the wind blows where it lists."
+    "summary": "Matthew Henry notes the few Levites and that zeal shifts from one family to another."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott traces the Levites proper to two families under Hodaviah, only Asaph of the three choirs returning; Keil corrects the readings 'Kadmiel' and 'of Hodaviah' and attaches the clause to Kadmiel."
+    "summary": "Keil and Delitzsch divide the Levites into three classes and explain the sons of Hodaviah as Kadmiel&rsquo;s house. Charles Ellicott traces the two Levitical families to one, Hodaviah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the Levites",
-   "children of Jeshua and Kadmiel",
-   "so few of the ministering tribe",
-   "a remnant to serve"
+   "Jeshua and Kadmiel",
+   "the sons of Hodaviah",
+   "341 against 38,000"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -738,7 +880,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.21
+    "expansion": 0.46
    }
   }
  },
@@ -750,28 +892,30 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil notes only Asaph's choir returned, 128 here against Nehemiah's 148 (Bakbukiah elsewhere standing for Heman's order); Ellicott too finds only the sons of Asaph of the three great singing-houses."
-   },
-   {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry folds the singers into his wonder at the whole ministering remnant, singers and porters and Levites failing to make 350."
+    "summary": "Matthew Henry is surprised at the small number of singers and porters together."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say only the sons of Asaph returned, with Heman&rsquo;s order seen later in Nehemiah. Charles Ellicott notes that of Asaph, Heman and Jeduthun only Asaph is represented."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the singers",
-   "the sons of Asaph",
-   "128 or 148",
-   "one choir for three"
+   "the sons of Asaph"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -790,40 +934,37 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.12
+    "expansion": 17.29
    }
   }
  },
  "42": {
   "voices": [
-   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil names six porter families, three (Shallum, Talmon, Akkub) having kept Jerusalem's gates before the captivity (1 Chron. 9:17), the number 139 against Nehemiah's 138; Ellicott says the same of the six families, three in the old Jerusalem."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry counts the doorkeepers with the same reverence as the priests, the meanest office of the house being still an honour."
+    "prevalence": "unanimous",
+    "summary": "Charles Ellicott counts six porter families, three known in the old Jerusalem. Keil and Delitzsch give six orders, three already at Jerusalem before the captivity, and table the Levitical totals."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the porters",
-   "six doorkeeper families",
-   "keepers of the gates restored",
-   "honour in the meanest office"
+   "six families",
+   "Shallum, Talmon and Akkub"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -842,7 +983,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.84
+    "expansion": 3.84
    }
   }
  },
@@ -850,43 +991,64 @@
   "voices": [
    "John Gill",
    "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the Nethinim ('the given ones') for the Gibeonites given by Joshua and by David to serve the Levites."
+    "summary": "John Gill reports Aben Ezra and Jarchi on the Gibeonites but takes them as given by David."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole takes the Nethinim as devoted to inferior service. Matthew Henry holds them to be Gibeonites and calls service in God&rsquo;s house an honour."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley calls them persons devoted to the inferior services of the priests and Levites, commonly supposed the Gibeonites (Josh. 9:27)."
+    "summary": "John Wesley takes the Nethinim as Gibeonites given first by Joshua and then by David."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil calls them temple-bondsmen, 35 families with 10 of Solomon's servants totalling 392, and lists the textual variants against Nehemiah."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds it an honour to belong to God's house though in the meanest office there."
+    "summary": "Keil and Delitzsch count thirty-five families and take Ziha for an individual."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who were the Nethinim?",
+    "sides": [
+     {
+      "position": "The Gibeonites, given by Joshua and again by David",
+      "holders": [
+       "Wesley",
+       "Henry",
+       "Gill (reporting Aben Ezra and Jarchi)"
+      ]
+     },
+     {
+      "position": "Those given by David to help the Levites",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the Nethinim",
-   "the given ones",
-   "the Gibeonites of old",
-   "honour in the lowest office"
+   "given to the Levites",
+   "Ziha"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -905,46 +1067,36 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.81
+    "expansion": 1.02
    }
   }
  },
  "44": {
   "voices": [
-   "Keil and Delitzsch",
-   "John Gill",
-   "John Wesley"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil treats the long file together — 35 Nethinim families, 392 in all, only 8 or 9 to a household — and notes the parallel roll now diverging, the variations touching only the form of the words."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill keeps them the descendants of the Gibeonites devoted to the meaner services, of whom nothing survives but their names."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley had fixed their office as the inferior services of priests and Levites, the light in which even this bare column is read."
+    "summary": "Keil and Delitzsch reckon eight or nine to a family and take the names as individuals."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the roll of the Nethinim",
-   "little families of the given ones",
-   "textual variants of form",
-   "names kept for their service"
+   "Keros, Siaha and Padon",
+   "eight or nine to a family"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -960,48 +1112,38 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Keil and Delitzsch alone have a block under this key; the Gill and Wesley material is span-sourced and accurate. The reflection on the obscurity of the Nethinim names is mine.",
-    "expansion": 2.09
+    "expansion": 4.89
    }
   }
  },
  "49": {
   "voices": [
-   "Keil and Delitzsch",
-   "John Gill",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil counts these among the 35 Nethinim households (392 in all, 8 or 9 to a clan), the parallel roll now agreeing and now diverging, the differences the marks of a long-copied text."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill keeps them the descendants of the Gibeonites given to the sanctuary, only bare names now surviving."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry's word — an honour to belong to God's house though in the meanest office — redeems the dryness of the roll."
+    "summary": "Keil and Delitzsch read the Mehunim and Nephisim as peoples taken in war and most of the families as Gibeonites."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "more Nethinim families",
-   "Uzza, Paseah, Besai",
-   "God forgets none of his servants",
-   "the honour of humble service"
+   "Uzza, Paseah and Besai",
+   "the Mehunim and Nephisim",
+   "descendants of the Gibeonites"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1020,41 +1162,82 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 9.84
+    "expansion": 3.75
    }
   }
  },
  "55": {
   "voices": [
-   "Adam Clarke",
+   "John Gill",
    "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill takes them as remains of the Canaanites made bondservants, or as Solomon&rsquo;s household servants."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole adds proselytes devoted to the temple, or household servants proud of the name. Matthew Henry leaves open whether they were Jews or Gentiles."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes Solomon's servants for those appointed to the meaner services; Wesley says they lived in Solomon's household and gloried afterward in the name of servants to so great a prince."
+    "summary": "John Wesley reads them as household servants proud of the name. Adam Clarke calls them the Nethinim and others at the meaner services."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott makes them the remnant of the Canaanites (1 Kings 9:21), inferior to the Nethinim yet faithful to their inherited service and valued when the Levites were few; Keil counts ten such houses among the 392."
+    "summary": "Charles Ellicott finds them a servile class of the Canaanite residue, inferior to the Nethinim yet important after the exile. Keil and Delitzsch hold they were prisoners of war of another nation, not the Canaanite bondservants. Jamieson, Fausset and Brown read them as temple-building strangers or palace servants."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Who were Solomon&rsquo;s servants?",
+    "sides": [
+     {
+      "position": "The remnant of the Canaanites made bondservants",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Prisoners of war of another nation, not the Canaanite bondservants",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Strangers and proselytes who built the temple, or household servants of Solomon",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Wesley",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the children of Solomon's servants",
-   "the remnant of the Canaanites",
-   "faithful to an inherited service",
-   "the servants of the servants remembered"
+   "Solomon&rsquo;s servants",
+   "the Nethinim reckoned together",
+   "Pochereth-hazzebaim"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1073,103 +1256,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.23
+    "expansion": 1.28
    }
   }
  },
  "59": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the company that could not prove itself Israelite yet went up out of affection a rebuke to the true-born who had lost their relish for the waters of Judah (Isa. 48:1)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill fixes Tel-melah and Tel-harsa as towns in the land of Babylon whence the doubtful company came."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil sets the families who could not show their Israelite descent before the priests whose genealogy likewise could not be found."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "those from Tel-melah and Tel-harsa",
-   "an unproven pedigree",
-   "faith outrunning genealogy",
-   "a rebuke to the Israelite in name only"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Gill alone has a block under this key; Henry and Keil and Delitzsch are span-sourced. The framing of the unprovable genealogies as a human predicament, rather than a textual note, is my reading.",
-    "expansion": 20.35
-   }
-  }
- },
- "60": {
-  "voices": [
-   "John Gill",
    "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill marks that though their nearer parents were known, these houses could carry the genealogy no further, nor show the father's house or tribe."
+    "summary": "John Gill says they professed the Jewish religion but had lost their genealogical tables, or were foundlings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole takes the first two as places of residence and the rest as places or heads. Matthew Henry sees affection for God&rsquo;s house in those who could not prove pedigree and shame for the true-born."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil records the 652 and ranks the three houses with those who could not prove their membership of Israel, the parallel differing a little."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry keeps up the reflection — presuming themselves of Jacob's seed, unable to produce pedigrees, yet going up out of affection to the house and people of God."
+    "summary": "Keil and Delitzsch take the names as places and say the families were allowed to go up with citizenship withheld."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Why could they not show their descent?",
+    "sides": [
+     {
+      "position": "They had lost their tables, or their parents were proselytes or unknown",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "They could show no tables though long following the Jewish religion",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "children of Delaiah, Tobiah, Nekoda",
-   "a broken genealogy",
-   "presuming themselves God's people",
-   "neither certified nor rejected"
+   "Tel-melah and Tel-harsa",
+   "could not show their father&rsquo;s house",
+   "citizenship withheld"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1188,46 +1331,39 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.76
+    "expansion": 0.64
    }
   }
  },
- "61": {
+ "60": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil names Habaiah, Hakkoz, and Barzillai, unable to find their registers (Hakkoz a course-name but insufficient alone), and tells how a priest took the name of Barzillai the Gileadite for the inheritance; Ellicott corrects 'after her name,' she being probably an heiress (2 Sam. 17:27)."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes simply that these priests could not make out their pedigree, unlike those named before."
+    "summary": "John Gill says their parents were known but they could not carry the genealogy further."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry makes them a warning — preferring an honourable alliance to the priesthood, they sold their birthright for gentility and were justly degraded; Christ is ashamed of those ashamed of him."
+    "summary": "Keil and Delitzsch say they could not show the houses belonged to Israel and give Bertheau&rsquo;s conjecture on Nekoda."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "priests who could not prove their line",
-   "the sons of Barzillai",
-   "a name and inheritance preferred to the priesthood",
-   "a heritage forfeited by neglect"
+   "Delaiah, Tobiah and Nekoda",
+   "six hundred fifty and two",
+   "Nekoda among the Nethinim"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1244,10 +1380,90 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Gill and Ellicott have blocks here; Henry and Keil and Delitzsch are span-sourced and reported accurately. The closing reflection on the priesthood losing its register is mine rather than theirs.",
-    "expansion": 2.16
+    "expansion": 2.38
+   }
+  }
+ },
+ "61": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill says the man took his wife&rsquo;s name because the priesthood was despised in Babylon."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole says he preferred a noble alliance to the priesthood and so lost it. Matthew Henry sees one who preferred honour to his office and draws a warning for ministers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say he preferred a noble name to Levi&rsquo;s house and so forfeited the priesthood. Charles Ellicott reads &ldquo;after her name&rdquo; as the name of an heiress. Keil and Delitzsch hold that he took the name of an heiress for her inheritance and kept his claim."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the priest take Barzillai&rsquo;s name?",
+    "sides": [
+     {
+      "position": "Worldly ambition, to be allied to a noble house and not to the priesthood",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "position": "To take the inheritance of an heiress, without giving up the priestly claim",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Habaiah, Koz and Barzillai",
+   "called after her name",
+   "the priesthood despised in Babylon"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.62
    }
   }
  },
@@ -1255,38 +1471,45 @@
   "voices": [
    "John Gill",
    "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders it the record of the enregistered, 'polluted' meaning Levitically disqualified; Keil carries it to the governor's ban from the most holy things until the matter be resolved."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains the public registers of the priests, their descent and marriages kept that the fit might be known from the unfit."
+    "summary": "John Gill says the public registers of the priests failed them and they were put from the altar."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole explains the care of genealogies by interest and by the providence that kept the Messiah&rsquo;s line. Matthew Henry draws warnings from those who lost their birthright for honour."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley enlarges on the exactness of the Jewish genealogies — for offices, inheritances, and marriages, and by God's providence that the Messiah's tribe and family might be certainly known."
+    "summary": "John Wesley explains the care of genealogies by interest and by the providence that kept the Messiah&rsquo;s line."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott reads &ldquo;the record of the Enregistered&rdquo; and says polluted means disqualified. Keil and Delitzsch read the book of the Enregistered and say they were excluded as unclean."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "sought their register, not found",
-   "put from the priesthood as polluted",
-   "the exactness of the genealogies",
-   "the record that would vindicate Christ"
+   "sought their register",
+   "put from the priesthood",
+   "care for genealogies",
+   "the Messiah&rsquo;s line"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1305,59 +1528,80 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.2
+    "expansion": 1.1
    }
   }
  },
  "63": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the Tirshatha (Pechah, 'the feared') Zerubbabel, and notes the Urim and Thummim never again inquired of; Keil too names Zerubbabel the secular governor deferring the matter."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill gives the readings of Tirshatha and says Jewish tradition counts Urim and Thummim among five things wanting, the Messiah being the true High Priest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole says the Urim and Thummim were lost with the temple."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke supposes the Tirshatha Nehemiah or the commandant, the Urim lost in the captivity; Wesley makes him Zerubbabel and reads the want of the oracle as teaching the people to expect the Messiah, the great Oracle."
+    "summary": "John Wesley says the loss of the oracle taught them to expect the Messiah. Adam Clarke says there was a high priest but the Urim and Thummim were lost in the captivity."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs Jarchi (Tirshatha = Nehemiah) against Aben Ezra (a title of honour = Zerubbabel the prince), preferring the latter."
-   },
-   {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Henry (with Wesley): the lost Urim taught Israel to look past it to the Messiah, the great Oracle it typified; and the completed canon was better than Urim, the shadows vanishing as the substance drew near."
+    "summary": "Keil and Delitzsch identify the governor and argue that the Urim and Thummim needed the Lord&rsquo;s presence at the ark, which had not returned. Charles Ellicott reads Tirshatha as &ldquo;The Feared&rdquo; and says the oracle never returned. Jamieson, Fausset and Brown derive Tirshatha from the Persian for severe."
    }
   ],
   "debates": [
    {
-    "question": "Who is the Tirshatha of this verse — Nehemiah or Zerubbabel?",
+    "question": "Who was the Tirshatha?",
     "sides": [
      {
-      "position": "Nehemiah, or the commandant of the day, the word being an official title",
+      "position": "Zerubbabel, called governor of Judah",
       "holders": [
-       "Jarchi (as reported by Gill)",
-       "Adam Clarke"
+       "Gill",
+       "Keil and Delitzsch",
+       "Wesley",
+       "Poole",
+       "Ellicott"
       ]
      },
      {
-      "position": "Zerubbabel, the prince and governor of the return",
+      "position": "Nehemiah, so named by Jarchi",
       "holders": [
-       "Aben Ezra (as reported by Gill)",
-       "Charles Ellicott",
+       "Gill reporting Jarchi"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why could the oracle not be used?",
+    "sides": [
+     {
+      "position": "The ark and the Lord&rsquo;s renewed presence were lacking",
+      "holders": [
        "Keil and Delitzsch",
-       "John Wesley"
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The Urim and Thummim were lost with the temple",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke"
       ]
      }
     ]
@@ -1366,15 +1610,15 @@
   "outliers": [],
   "themes": [
    "the Tirshatha",
-   "Nehemiah or Zerubbabel",
-   "Urim and Thummim lost",
-   "waiting for the great Oracle"
+   "most holy things",
+   "Urim and Thummim",
+   "the great oracle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1392,7 +1636,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.95
+    "expansion": 0.3
    }
   }
  },
@@ -1400,50 +1644,52 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil sets the three totals side by side — the grand total 42,360 in all, but the particulars 29,818 (Ezra), 31,089 (Nehemiah), and another in Esdras — owing the differences to clerical errors; Ellicott too thinks errors crept into the documents, noting Esdras's remark that children under twelve were not reckoned."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill reports Jewish chronology that the extra twelve thousand were of the other tribes."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry supposes the twelve thousand unaccounted of the other tribes, and marvels that the returning host was more than double those carried captive, a little one become a thousand."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reckons the particulars at 29,829, the missing twelve thousand being of the other tribes."
+    "prevalence": "several",
+    "summary": "Matthew Poole says the extra were of other tribes or Israelites who could not prove their pedigree. Matthew Henry sees the people multiplied in captivity and by the old promise."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley allows the 12,542 added into the total were either of the other tribes or of unprovable pedigree."
+    "summary": "John Wesley says the extra were of other tribes or Israelites who could not prove their pedigree."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch set out the three texts, give the older expositors&rsquo; reading, and take the total as the sum of the lists. Jamieson, Fausset and Brown report Alting&rsquo;s arithmetic putting those of the other tribes at 10,777. Charles Ellicott reports that 1 Esdras counts children under twelve unreckoned."
    }
   ],
   "debates": [
    {
-    "question": "Why do the itemised sums fall short of the grand total of 42,360 (and differ between Ezra and Nehemiah)?",
+    "question": "Who make up the difference between the lists and the total?",
     "sides": [
      {
-      "position": "the total is right and includes the unnamed thousands of the other ten tribes, whom the lists (confined to Judah and Benjamin) left out",
+      "position": "Israelites of the other tribes, besides Judah and Benjamin",
       "holders": [
-       "John Gill",
-       "Matthew Henry",
-       "John Wesley",
-       "the older expositors"
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Henry"
       ]
      },
      {
-      "position": "the total is fixed and true, but the itemised sums have suffered clerical and transcription errors in copying",
+      "position": "The total is the joint sum of the separate lists, with no tribal distinction",
       "holders": [
-       "Keil and Delitzsch",
-       "Charles Ellicott"
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -1451,15 +1697,15 @@
   ],
   "outliers": [],
   "themes": [
-   "the whole congregation, 42,360",
-   "the missing twelve thousand",
-   "the other ten tribes or copyists' errors",
-   "a little one become a thousand"
+   "the whole congregation",
+   "forty-two thousand three hundred and threescore",
+   "the other tribes",
+   "affliction and increase"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1478,7 +1724,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.21
    }
   }
  },
@@ -1487,48 +1733,65 @@
    "John Gill",
    "Keil and Delitzsch",
    "Charles Ellicott",
-   "Matthew Henry",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil records the 7,337 servants and the 200 singers, rejecting Michaelis's 'oxen and cows' emendation; Ellicott reports the Rabbis' explanation, notes singers were hired for lamentation too and may have supplied the lack of Levites (Nehemiah's 245)."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the few servants as a mark of the returning people's poverty."
+    "summary": "John Gill reads the singers as kept for pleasure or for feasts and funerals, and the few servants as a sign of poverty."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the 200 as meant to excite the people's grief, for they should come home weeping (Jer. 50:4)."
+    "prevalence": "several",
+    "summary": "Matthew Poole reads them as temple singers trained against the rebuilding. Matthew Henry reads them as mourners, in line with Jeremiah 50:4."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley: women as well as men were employed in this singing service of the temple."
-   }
-  ],
-  "debates": [],
-  "outliers": [
+    "summary": "John Wesley reads them as temple singers."
+   },
    {
-    "voice": "Keil and Delitzsch",
-    "note": "Report, only to reject, Michaelis's conjecture that '200 singing men and women' was originally 'oxen and cows,' the objection being that the word for cows is nothing like that for singing-women."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say they sang for hire, distinct from the Levitical singers, and keep the number 200. Charles Ellicott cites the Rabbis for a joyful return and adds lamentation and the lack of Levites."
    }
   ],
+  "debates": [
+   {
+    "question": "What were the singing men and women for?",
+    "sides": [
+     {
+      "position": "Temple service",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Hired for pleasure, feasts, funerals and lamentation",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
   "themes": [
-   "servants and maids few",
-   "two hundred singing men and women",
-   "joy or lamentation",
-   "a rejected emendation"
+   "servants and maids",
+   "singing men and singing women",
+   "two hundred"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1547,45 +1810,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.36
+    "expansion": 1.34
    }
   }
  },
  "66": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke"
+   "Adam Clarke",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the few horses and mules as a mark of poverty, most walking home on foot, and notes the Latin variant of 636 horses."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil notes the beasts stand at identical figures in Nehemiah, though Esdras differs, naming the camels first."
+    "summary": "John Gill reckons most of the people went on foot."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke turns the tally to praise — a people once stripped in captivity now returning abounding in substantial riches."
+    "summary": "Adam Clarke sees abounding riches after stripping, and notes Esdras reads 7,036 horses."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch note that Nehemiah has the same numbers."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "How well provided were they?",
+    "sides": [
+     {
+      "position": "Mostly on foot, the beasts carrying baggage",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Abounding in riches after the stripping of captivity",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "horses and mules",
-   "most on foot",
-   "poor yet not destitute",
-   "numbers steady across the witnesses"
+   "camels",
+   "stripped, now rich"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1604,40 +1885,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.5
+    "expansion": 0.83
    }
   }
  },
  "67": {
   "voices": [
-   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Adam Clarke"
+   "Keil and Delitzsch",
+   "John Gill",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil notes the camels and asses at the same figures as in Nehemiah; Ellicott observes the ass throughout Hebrew history the chief and most numerous beast of burden."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill reasons that most went on foot."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Clarke keeps the note that a people once stripped now returned abounding in substantial riches, their camels and asses in hundreds and thousands."
+    "summary": "Matthew Henry says their retinue was small because they were little better than servants."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott calls the asses the chief and most numerous beasts of burden. Keil and Delitzsch say the numbers match Nehemiah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "camels and asses",
-   "the ass the beast of burden",
-   "sent home not empty",
-   "an inventory kept exactly"
+   "six thousand seven hundred and twenty asses",
+   "beasts of burden"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1656,7 +1942,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.84
+    "expansion": 5.56
    }
   }
  },
@@ -1664,104 +1950,40 @@
   "voices": [
    "John Gill",
    "Charles Ellicott",
+   "Matthew Poole",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil agree the chief fathers came to the bare site of the house not yet built and brought free-will offerings to set it up in its place, after their ability."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes they came to the place where the temple had stood, amid its ruins."
+    "summary": "John Gill says they offered at the ruined site to rebuild the house on the same spot."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry likens them to Abraham coming to the place of the altar when the altar was gone (Gen. 13:4), offering freely though newly come off the march and beginning the world anew."
+    "prevalence": "several",
+    "summary": "Matthew Poole reads the house of the Lord as the ruins or the place. Matthew Henry sees devotion to the place of the altar and acceptable gifts after their ability."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott says they came to the site not yet built. Keil and Delitzsch read the offering as a free-will gift to set up the temple. Jamieson, Fausset and Brown say the sight of the ruins stirred their piety."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the chief fathers offered freely",
-   "the site of the ruined house",
-   "the place of the altar",
-   "first love of the returning people"
+   "the chief of the fathers",
+   "freewill offering",
+   "the place of the house",
+   "after their ability"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Gill and Ellicott have one line each under this key; the Keil and Delitzsch free-will-offering material comes from key 66 and the Henry material (Abraham at the place of the altar, Gen. 13:4, the charges of religion) from key 64, both verified. The portrait of 'first love in the returning people' that frames them is my own.",
-    "expansion": 7.11
-   }
-  }
- },
- "69": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reckons the darics and manehs near £120,000 and sees God's mercy in the captivity; Wesley cites Cumberland, the silver about £37,000."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil gives the darics above £68,000 and the silver above £30,000 but calls Nehemiah's account more exact; Ellicott judges Nehemiah more correct and this text's 61,000 a corruption of 41,000, the rest round numbers."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains the drams as Persian gold darics, the whole 45,000 to 61,000 pounds."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the gift, given by drams not by talents as in David's day (1 Chron. 29:7), as acceptable to God as those talents, like the widow's two mites."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the freewill offering reckoned",
-   "darics and manehs",
-   "a corruption of the figures",
-   "the widow's two mites"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1780,7 +2002,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.98
+    "expansion": 0.43
+   }
+  }
+ },
+ "69": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill values the daric by Brerewood and Cumberland and says the garments served the temple."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole gives the weight of a dram of gold. Matthew Henry compares the gifts to the widow&rsquo;s mites."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke values the gifts at about 120,000 pounds and sees mercy in judgment. John Wesley cites Cumberland for the value."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott values them at nearly 90,000 pounds and says Nehemiah is smaller and probably more exact. Jamieson, Fausset and Brown say a gift of garments fits the customs of the East. Keil and Delitzsch add the three gifts of Nehemiah 7:70-72 and read 41,000 darics."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "sixty-one thousand darics",
+   "five thousand minas of silver",
+   "one hundred priests&rsquo; garments",
+   "mercy in judgment"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.57
    }
   }
  },
@@ -1789,44 +2078,45 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Wesley",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke has each house return to the city of its family; Wesley marks that they dwelt in peace and perfect unity, a blessed presage of their settlement."
-   },
-   {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott hears in 'all Israel in their cities' a note of triumph — no partial affair but a national revival, though Judah and Benjamin furnished the most."
+    "summary": "John Gill says they went to the cities assigned out of the tribes."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry finds them content in their ruined cities, room enough and no strife, and reads the homecoming as a shadow of the gospel return to the holy city of God."
+    "summary": "Matthew Henry sees thankfulness for liberty and property and harmony."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the cities were those assigned them, where they or their forefathers had dwelt before the captivity."
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke says they went to their families&rsquo; cities. John Wesley sees peace and harmony as a presage."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott sees a national revival and a note of triumph. Keil and Delitzsch defend the order and the closing words."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "dwelt in their cities",
-   "all Israel restored",
-   "a national revival",
-   "the homecoming a shadow of the gospel"
+   "all Israel",
+   "harmony"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1844,7 +2134,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 1.06
    }
   }
  }

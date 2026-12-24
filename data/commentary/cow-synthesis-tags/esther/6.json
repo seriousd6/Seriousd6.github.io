@@ -1,53 +1,66 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
    "Matthew Henry",
-   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
    "Charles Ellicott",
-   "John Wesley"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil traces the unexpected turn from sleeplessness to the reading of the chronicles; Ellicott states the book's theme, 'God Himself is here, though His name be absent,' and notes on Rawlinson that Persian kings were mostly unable to read."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley: how vain are man's contrivances against the omnipotent God who holds kings' hearts; Clarke reports the Targum's dream and notes Persian chronicles were poetry, apt to soothe a restless mind."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: as Satan moved Haman to plot Mordecai's death, God moves the king to plot his honour; 'his sleep fled away' — he who ruled 127 provinces could not command one hour's sleep."
+    "prevalence": "several",
+    "summary": "Henry sees God withholding sleep and choosing the chronicles over music, so that Mordecai's honour and Haman's disappointment ripen the deliverance."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill rules out anxiety, jealousy, and fear as the cause of the wakefulness, ascribing it wholly to overruling providence — a thing Jarchi called a miracle."
+    "summary": "Gill calls the sleeplessness after a banquet a miracle, owing to the overruling providence of God and not to anxious thoughts."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says no contrivance of man can stand against God, who changes kings' minds by trivial accidents."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott finds God's providence plain here, and Keil and Delitzsch and Jamieson, Fausset and Brown explain the record-keeping of Eastern courts."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What caused the king's sleeplessness?",
+    "sides": [
+     {
+      "position": "The overruling providence of God, and not any anxiety",
+      "holders": "Gill, Henry, Wesley, Ellicott"
+     },
+     {
+      "position": "Perhaps a reproach for neglecting Esther, though God ordered it",
+      "holders": "Henry"
+     }
+    ]
+   }
+  ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Foregrounds the Targum's tradition that the king was warned in a dream that Haman meant to slay him and seize his throne."
+    "voice": "Matthew Henry",
+    "note": "Alone in setting the king beside David, who would have meditated on God."
    }
   ],
   "themes": [
-   "the sleepless night",
-   "providence, not chance",
-   "the book of records",
-   "God's name absent yet present",
-   "the king who could not command sleep"
+   "on that night could not the king sleep",
+   "the book of records of the chronicles",
+   "providence in a sleepless night",
+   "not music but the chronicles"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -66,47 +79,67 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.16
    }
   }
  },
  "2": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Gill",
    "Matthew Henry",
-   "Charles Ellicott"
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil identifies the recorded plot of Bigthana and Teresh against the king (cf. Esther 2:21-23); Ellicott points back to that earlier scene where the service was first rendered."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: providence directed the reader to the very place; he relays bishop Patrick's tradition of the leaves flying back, and grounds it in the God without whom not a sparrow falls."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott refer the entry to the conspiracy of the second chapter."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill preserves the later Targum's tradition of Shimshai the scribe, unwilling to read of Mordecai, whose leaves rolled back of themselves."
+    "summary": "Gill sees a peculiar hand of providence in the reader's coming on that entry."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the reader's coming on the entry as providence's direction, with Patrick's tradition of the leaves flying back."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "How did the reader come upon Mordecai's entry?",
+    "sides": [
+     {
+      "position": "By Providence's direction",
+      "holders": "Gill, Henry"
+     },
+     {
+      "position": "By Jewish tradition, the leaves rolling or flying back to the same place",
+      "holders": "Gill, Henry"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone in naming the scribe Shimshai, said by one Targum to be Haman's son."
+   }
+  ],
   "themes": [
-   "the forgotten service found written",
+   "it was found written",
    "Bigthana and Teresh",
-   "the flying-leaves tradition",
-   "providence in the reading"
+   "Mordecai had told",
+   "a peculiar hand of providence"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -124,7 +157,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.5
+    "expansion": 1.49
    }
   }
  },
@@ -132,45 +165,66 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil fixes the terms — what greatness has been shown 'for this' — with the servants' answer that nothing was done; Ellicott adds the Persian 'royal benefactors' list and the benefactor's near-legal claim to reward."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: the king plainly found nothing in the record; Wesley offers three reasons the debt went unpaid — the king's forgetfulness, the courtiers' envy, or Mordecai's being a Jew."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the enquiry a mirror on gratitude — better honour than nothing, better late than never (Pharaoh's butler, Gen. 41:9) — yet notes how humility hinders preferment (Prov. 29:23) and good service goes unrewarded (Eccl. 9:14-16)."
+    "prevalence": "several",
+    "summary": "Henry draws lessons of gratitude and of the humble who stand fast; Poole gives the reasons Mordecai went unrewarded."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read honour and greatness as promotion, and Ellicott explains the list of royal benefactors."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the king judged the deed worthy of reward but could not recall that any favour had been shown."
+    "summary": "Gill says the king had forgotten whether any favour had been shown."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke note that no recompense was found and give the forgetfulness or the courtiers' envy as reasons."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why had Mordecai gone unrewarded?",
+    "sides": [
+     {
+      "position": "The king's forgetfulness or the courtiers' envy",
+      "holders": "Wesley, Poole"
+     },
+     {
+      "position": "Persian custom of enrolling benefactors, rewarded later",
+      "holders": "Ellicott"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone in giving the rules better honour than nothing and better late than never."
+   }
+  ],
   "themes": [
+   "what honour and dignity",
+   "there is nothing done for him",
+   "royal benefactors",
    "the law of gratitude",
-   "a debt long unpaid",
-   "humility overlooked",
-   "Mordecai doomed yet deserving"
+   "the humble stand fast"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -189,53 +243,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.15
+    "expansion": 1.2
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil explains 'who is in the court?' as the king seeking a minister to consult, per Persian custom, the question showing it was morning; Ellicott sets the two men in symmetry — the king pondering honour within, Haman primed to ask for a hanging without."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley: Haman came early because malice would not let him sleep, waiting in the outer court since entry to the inner without license was death (Esther 4:11); Clarke fits the scene to the Targum's dream."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws the irony: Haman impatient to hang Mordecai with the gallows already built, the king as impatient to honour him, and it is fit the king should speak first."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown set the king's question and Haman's early arrival in the customs of the Persian court."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the king as simply in haste to confer some honour on Mordecai."
+    "summary": "Gill says the king was in haste to honour Mordecai and Haman eager for a grant."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read Haman's early coming as impatient malice and the king's question as impatient gratitude."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says malice kept Haman from sleep; Clarke says pride and revenge were on the tenters."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why did Haman come so early?",
+    "sides": [
+     {
+      "position": "His malice would not suffer him to sleep",
+      "holders": "Wesley, Poole"
+     },
+     {
+      "position": "To transact business before the heat, officially",
+      "holders": "Jamieson, Fausset and Brown"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone in setting the king pondering a reward against Haman primed with a request for a hanging."
+   }
+  ],
   "themes": [
-   "who is in the court?",
-   "the two crossed errands",
-   "Haman's ready gallows",
-   "providence timing the meeting"
+   "who is in the court",
+   "Haman in the outward court",
+   "early morning",
+   "the king's impatience to honour",
+   "the gallows made ready"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -254,7 +330,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.24
    }
   }
  },
@@ -266,34 +342,34 @@
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Henry finds unwitting design in 'Let him come in' — the man who hates Mordecai is summoned to devise his honour, the king ignorant of the quarrel, the two purposes wholly crossed."
+    "summary": "Gill says Haman stood in the outward court and that God arranged his being on the spot."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil records the plain exchange: the attendants say Haman stands in the court, and the king commands that he come in."
+    "summary": "Keil and Delitzsch report the command that Haman come in."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill notes Haman waited in the outer court, none entering the inner unbidden."
+    "summary": "Henry says the king took Haman as the fittest to direct his favour, knowing nothing of the quarrel."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
+   "Haman standeth in the court",
    "let him come in",
-   "the enemy summoned to honour his foe",
-   "access granted to the proud",
-   "providence's quiet mastery"
+   "the outward and inner court"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -311,7 +387,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.76
+    "expansion": 1.32
    }
   }
  },
@@ -319,45 +395,65 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil renders 'to say within oneself' and catches the surpassing pride in Haman's self-comparison; Ellicott gives the literal 'the man in whose honour the king delighteth.'"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley: the king names no one for an impartial answer and knew nothing of the quarrel, while Haman thought himself meant with 'great reason,' given the king's recent favour; Clarke: the king gave him no time, posing a question that seemed to promise all his heart could wish."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry commends kings who delight to reward, then exposes Haman's double self-deception — too high an opinion of his own merits and of his interest with the king."
+    "prevalence": "several",
+    "summary": "Henry reads the king's question as a good property in rulers to reward, and Haman's thought as the pride that deceives; Poole says the king named none for an impartial answer."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Haman was prevented from opening his errand by the king's question."
+    "summary": "Gill says the king named no man so Haman would answer freely, and Haman might think himself the man from the king's and queen's honour."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown explain the question as the Persian custom of asking the next in rank, and Haman's vote for the greatest honour."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the king named none for an impartial answer and that Haman had reason to presume."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why did the king name no man?",
+    "sides": [
+     {
+      "position": "To have the more impartial answer",
+      "holders": "Gill, Wesley, Poole"
+     },
+     {
+      "position": "As the Persian custom of asking the courtier next in rank",
+      "holders": "Jamieson, Fausset and Brown"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone in drawing two ways Haman's pride deceived him, in merit and in interest."
+   }
+  ],
   "themes": [
-   "what shall be done to the man",
-   "Haman's self-flattery",
-   "pride deceives the heart",
-   "kings who delight to reward"
+   "what shall be done",
+   "the man whom the king delighteth to honour",
+   "Haman thought in his heart",
+   "to myself",
+   "the deceit of pride"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -376,7 +472,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.23
+    "expansion": 0.34
    }
   }
  },
@@ -388,118 +484,32 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil unfolds Haman's answer to its full length — the royal apparel, the king's horse, the crown, a noble prince as attendant, the proclamation — noting he votes at once for the highest possible mark of honour."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill hears the whole man in his promptness: Haman answered 'at once,' forward to suggest the honours he hoped for himself."
+    "summary": "Gill says Haman answered promptly, eager to name the honours he hoped for."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the sentence as listing every item of the honour before giving its predicate."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads Haman as carving out honour for himself liberally and presumptuously, notes the one limit kept (all the pomp of the king but not the sceptre), likens the proclamation to 'Bow the knee' before Joseph, and finds two miscalculations behind it — too good an opinion of his merits and of his interest with the king."
+    "summary": "Henry says he carved honour for himself liberally and presumptuously."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Haman's prompt answer",
-   "robe, horse, and crown",
-   "a subject arrayed as the king",
-   "honour self-drafted"
+   "Haman answered the king",
+   "for the man whom the king delighteth to honour"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "expansion": 1.93,
-    "note": "Every claim traces to a witness in this chapter and the quoted wording was checked against the source text, but only 6 of 17 substantive sentences name the voice they rest on (0.35, below the 0.45 rule applied across this run): each entry ends with a paragraph of synthesis that does not re-attribute. Faithful but stretched in its attribution, not its content."
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the demand as pride and folly, the royal robe death for another to wear; Wesley identifies the purple robe interwoven with gold (Justin, Curtius)."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott presses Haman's inordinate vanity, illustrates the request from Herodotus (Xerxes and Artabanus) and the horse from Joseph (Gen. 41:43) and Solomon (1 Kings 1:33), and reads the crown as literally set on the horse's head."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: it was a capital crime among the Persians to wear the king's apparel (Trebazus, Artabanus), making Haman's proposal daring."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Haman prescribes honours too great for any subject, that he might appear in all the king's pomp, wanting only the sceptre."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does 'the crown royal set upon his head' mean a crown on the horse's head, or a royal crown for the honoured man?",
-    "sides": [
-     {
-      "position": "On the horse's head, as the Hebrew most literally reads, though no such Persian custom is attested and Mordecai is nowhere said to wear a crown",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "A royal crown for the man — why name the ordinary trappings of the steed?",
-      "holders": [
-       "Clarke",
-       "Henry",
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the king's own apparel",
-   "death to wear the royal robe",
-   "Haman's inordinate vanity",
-   "the disputed crown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -518,52 +528,146 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.65
+    "expansion": 3.97
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "Keil and Delitzsch",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown and Ellicott read the apparel, horse and crown as the highest honours a subject could receive and Haman's vanity as unguarded."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill describes the capital offence of wearing the king's apparel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole takes the crown as on the horse's head, by three reasons; Henry reads the demand as the king's own pomp short of the sceptre."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley gives the outer garment of purple and gold; Clarke notes that pride and folly go together."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Where was the crown royal set?",
+    "sides": [
+     {
+      "position": "On the horse's head",
+      "holders": "Poole, Jamieson, Fausset and Brown (one reading), Clarke (one reading)"
+     },
+     {
+      "position": "On the head of the man honoured, as the king's crown",
+      "holders": "Henry"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone in telling the story of Trebazus and the king's old gown."
+   }
+  ],
+  "themes": [
+   "the royal apparel",
+   "the horse the king rideth upon",
+   "the crown royal",
+   "Haman's presumption",
+   "pride and folly"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.32
    }
   }
  },
  "9": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Adam Clarke"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears in the proclamation the cry before Joseph, 'Bow the knee' (Gen. 41:43), and lifts it to the honour every Christian owes the saints, the excellent ones (Ps. 16:3)."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke cries 'Alas, poor Haman!' — the fable of the dog and the shadow fulfilled, grasping at the shadow and losing the substance."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott refers 'noble' and 'the street of the city' to their earlier uses (Esther 1:3; 4:6), the public square now the stage of Mordecai's triumph."
+    "summary": "Jamieson, Fausset and Brown set the procession in Persian court ceremony."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill passes briefly over the appointing of one of the king's most noble princes."
+    "summary": "Gill compares the proclamation to that before Joseph and notes that it was a nobleman, not a herald."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the procession as Haman's presumptuous carving of honour for himself and applies it to honouring the saints; Poole compares Joseph."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke pities Haman, who gaped at the shadow and lost the substance."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone in turning the proclamation to the honour due to those whom the King of kings delights to honour."
+   }
+  ],
   "themes": [
-   "the procession prescribed",
-   "the dog and the shadow",
-   "honour whom the king honours",
-   "the herald's proclamation"
+   "the king's most noble princes",
+   "array the man",
+   "through the street of the city",
+   "proclaim before him",
+   "the dog and the shadow"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -579,54 +683,60 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "expansion": 6.32,
-    "note": "Every claim traces to a witness in this chapter and the quoted wording was checked against the source text, but only 3 of 11 substantive sentences name the voice they rest on (0.27, below the 0.45 rule applied across this run): each entry ends with a paragraph of synthesis that does not re-attribute. Faithful but stretched in its attribution, not its content."
+    "expansion": 1.37
    }
   }
  },
  "10": {
   "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "John Gill",
-   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry pictures the thunderclap: had the king said 'Thou art the man,' Haman would have begged for Mordecai's hanging; instead he must honour his enemy — the king's heart unsearchable (Prov. 25:3) yet not unchangeable."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: 'O mortifying reverse of human fortune!' — the Targum has Haman beg to be killed rather than degraded; there is neither counsel nor wisdom against the Lord, and he who digs a pit falls into it."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott marks the pointed 'the Jew,' Mordecai's nationality preparing Esther's later petition with the king's fresh goodwill toward the proscribed race."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott read the order as compelling Haman to honour the man he hated and note how the king knew of Mordecai."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill fills in the errand from the Targum — the wardrobe robe and the chief horse, named Shiphregaz, as kings named favourite horses (Alexander's Bucephalus)."
+    "summary": "Gill describes the treasury, the stable and the Targum's name for the horse."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke sees in the reversal that there is no counsel against the Lord and that the digger of a pit falls into it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the order confounded Haman and shows the king's heart is not unchangeable."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone in giving the Targum's name for the king's horse."
+   }
+  ],
   "themes": [
+   "make haste",
    "do even so to Mordecai the Jew",
-   "the mortifying reverse",
-   "he who digs a pit",
-   "the king's heart in God's hand"
+   "let nothing fail",
+   "the reversal of Haman",
+   "no counsel against the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -645,46 +755,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.21
+    "expansion": 0.6
    }
   }
  },
  "11": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the crown as included in the pomp and Haman as bringing Mordecai through the most public street."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil states the mortification at its root — obliged to honour the very man he came to have executed; Ellicott calls it a grim study to analyse Haman's mingled self-reproach, hatred, and knowledge that he was ruined."
+    "prevalence": "single",
+    "summary": "Ellicott analyses Haman's feelings at the display."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry weighs which put the greater force on himself, proud Haman or humble Mordecai, who valued the counterfeit respect no more than the concealed malice, yet welcomed the honour as a token of the king's favour."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill records the bare act, adding that the crown too was doubtless included though unnamed, since nothing was to fail of what was spoken."
+    "prevalence": "several",
+    "summary": "Henry says it is hard to tell whether Haman or Mordecai put the greater force on himself."
    }
   ],
   "debates": [],
-  "outliers": [],
-  "themes": [
-   "Mordecai arrayed and led",
-   "Haman's forced honour",
-   "which bore the greater force",
-   "ruin already legible"
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone in asking which of the two put the greater force upon himself."
+   }
   ],
+  "themes": [
+   "Haman arrays Mordecai",
+   "through the street of the city",
+   "thus shall it be done",
+   "Haman's feelings"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -703,53 +822,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.03
+    "expansion": 1.05
    }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
    "Matthew Henry",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Mordecai unpuffed returns to his duty, while Haman's heart breaks over a stooping that would not break a humble man's sleep."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sees Mordecai resume his humble station and Haman run home ashamed, the covered head a sign of shame and grief; Wesley: Mordecai neither overwhelmed by threats nor puffed by honour, Haman covered in shame at honouring his adversary by his own hands."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: to the Eastern mind, used to seeing vizier and poor man change places, the resumption is unremarkable, the covered head a token of mourning; Keil grounds the gesture in Scripture (Jer. 14:4; 2 Sam. 15:30)."
+    "summary": "Henry reads Mordecai's return to duty as unpuffed by honour and Haman's mourning as the breaking of a proud heart; Poole says Mordecai came to attend the issue."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Mordecai returned to his post and office, not to sackcloth, judging the tide now turning in his favour."
+    "summary": "Gill takes Mordecai as holding office, not sackcloth, and Haman's covered head as shame, as Demosthenes' was."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott read the covered head as mourning and Mordecai's return as an Eastern commonplace."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read Mordecai's return to his place as humility and Haman's covering as shame."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Why did Mordecai return to the gate?",
+    "sides": [
+     {
+      "position": "To his former place and duty, unpuffed by honour",
+      "holders": "Henry, Wesley, Poole, Clarke"
+     },
+     {
+      "position": "In sackcloth and fasting",
+      "holders": "Jarchi and the former Targum, which Gill rejects"
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone in setting Demosthenes' covered head beside Haman's."
+   }
+  ],
   "themes": [
-   "Mordecai returns to the gate unmoved",
-   "Haman home mourning",
-   "the covered head",
-   "honour that does not puff up"
+   "Mordecai came again to the gate",
+   "Haman hasted to his house",
+   "mourning, and his head covered",
+   "a proud heart broken",
+   "a humble man's sleep"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -768,58 +908,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.43
+    "expansion": 0.24
    }
   }
  },
  "13": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil reports the household's omen — if Mordecai be of the seed of the Jews, Haman shall surely fall — and the chamberlains' arrival; Ellicott hears the bitter turn in 'told' (cf. Esther 5:11) and contrasts Zeresh with the wives of the Marian martyrs."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley names the 'wise men' as magicians called after the Persian manner; Clarke notes the Septuagint's added 'for the living God is with him,' unlikely from such heathens."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes the wise men as Haman's magicians and gives grounds for their foreboding."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry calls the wife and friends miserable comforters, foretelling ruin they will not help him repent of, grounded on Mordecai's covenant seed and Haman's begun fall — the contest of Michael and the dragon (Rev. 12:7) no drawn battle."
+    "prevalence": "several",
+    "summary": "Poole gives three grounds, policy, experience or inspiration; Henry calls the household miserable comforters who foretold disappointment and fall."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the friends as magi predicting overthrow; Ellicott contrasts Haman's tale with a clean conscience's comfort."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Gill: Haman related the whole mortifying affair to his household."
+    "summary": "Wesley calls them magicians whom he consulted after the Persian manner."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "On what did the wise men ground their forecast?",
+    "sides": [
+     {
+      "position": "The signs of Mordecai's coming favour, and God's former acts for the oppressed",
+      "holders": "Poole, Gill"
+     },
+     {
+      "position": "Instinct or inspiration from God or the devil",
+      "holders": "Poole"
+     }
+    ]
+   }
+  ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Flags the Septuagint's addition to the warning — 'for the living God is with him' — as a sentiment scarcely to be expected from heathen lips."
+    "voice": "Matthew Poole",
+    "note": "Alone in allowing inspiration from God or the devil as a ground of their forecast."
    }
   ],
   "themes": [
-   "the household's doom",
-   "if Mordecai be of the seed of the Jews",
-   "miserable comforters",
-   "the beginning of the fall"
+   "Haman told Zeresh",
+   "the wise men",
+   "before whom thou hast begun to fall",
+   "thou shalt surely fall",
+   "miserable comforters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -838,46 +993,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.46
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "John Wesley"
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Haman was backward and had no stomach to go."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke draws the book's grand design — he who lays a snare falls into it, measure for measure (Matt. 7:2) — over the dreadful banquet Haman had no appetite for; Wesley marks him now slow to go for dejection."
+    "summary": "Wesley and Clarke read his slackness as dejection and the banquet as the snare he laid for another."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown report the courtiers' hurried summons as the Persian custom of announcing the hour."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the timing as providence's hinge: the summons Haman thought would revive him only made him easier to run down, God timing the church's deliverance to manifest his glory."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sets the plain timing — while they were yet talking, the chamberlains came."
+    "prevalence": "several",
+    "summary": "Poole adds fear of a worse reception; Henry sees the wisdom of God in timing the deliverance of his church."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone in drawing from the verse that those who lay a snare for another fall into it, with the saying of our Lord."
+   }
+  ],
   "themes": [
-   "the summons to the banquet",
-   "the snare that traps its setter",
-   "measure for measure",
-   "God timing the deliverance"
+   "the king's chamberlains",
+   "hasted to bring Haman",
+   "the banquet that Esther had prepared",
+   "the wisdom of God in timing",
+   "he who digs a pit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -896,7 +1065,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.86
+    "expansion": 0.7
    }
   }
  }
