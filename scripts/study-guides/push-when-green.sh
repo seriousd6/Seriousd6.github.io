@@ -5,7 +5,7 @@
 #   current branch onto origin/master, runs the validators and the build, runs the full page check
 #   (tools/check-pages.mjs, about ten minutes), and pushes HEAD to master only if all of it is green. If master moved
 #   while the page check ran, it rebases again, reruns the validators and the build (not the page check), and
-#   pushes; up to four tries.
+#   pushes; up to twelve tries (other sessions push often, and four ran out twice on 2026-12-23).
 # USE: commit first (the tree must be clean), then from the repo root:
 #      sh scripts/study-guides/push-when-green.sh [LOGDIR]
 #   Run it in the background; it prints one line per step and ends with "PUSHED <commit>" or a FAILED line.
@@ -50,7 +50,7 @@ rebase; checks
 node tools/check-pages.mjs > "$LOG/check-pages.log" 2>&1; rc=$?
 tail -1 "$LOG/check-pages.log"
 [ $rc -eq 0 ] || { echo "CHECK-PAGES FAILED rc=$rc (see $LOG/check-pages.log)"; grep -i "fail" "$LOG/check-pages.log" | head -20; exit 1; }
-for i in 1 2 3 4; do
+for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
   if git push -q origin HEAD:master 2>/dev/null; then git fetch -q origin; echo "PUSHED $(git log --oneline -1 origin/master)"; exit 0; fi
   git fetch -q origin
   echo "master moved: $(git diff --name-only HEAD...origin/master | tr '\n' ' ')"
