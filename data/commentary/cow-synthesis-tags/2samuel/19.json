@@ -3,30 +3,32 @@
   "voices": [
    "John Gill",
    "Matthew Henry",
-   "John Wesley",
    "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill tracks the sequence of the report and has the king refuse even to see his generals."
+    "summary": "Gill traces the report to Joab, the army's furtive entry and the king covering his face, and calls days of crying out for Absalom very unbecoming."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry brings two counts against the mourning, that David proclaimed it and that he prolonged it."
+    "prevalence": "several",
+    "summary": "Henry counts two faults, that David proclaimed his grief and prolonged it until the army came up. Poole agrees on the fear and takes the covered face as a mourner's wish to see and be seen by no one."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the covered face and repeated name for the customary forms of grief, and Wesley reads the soldiers' stealth as fear of an evil eye."
+    "summary": "Clarke says the people mourned over their own success and takes the lament as the customary form of grief. Wesley reads the stealthy entry as fear of David's evil eye."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch make the sorrow the root of the chapter's later errors and note the seam between the first verse and the fifth."
+    "prevalence": "several",
+    "summary": "JFB sets the silent entry against the music and welcome due a victorious army. Keil and Delitzsch treat verses 2-4 as a parenthesis between verse 1 and verse 5."
    }
   ],
   "debates": [
@@ -34,21 +36,18 @@
     "question": "How is the king's mourning to be judged?",
     "sides": [
      {
-      "position": "Passionate and sinful sorrow, the root of what follows in the chapter",
+      "position": "A fault, both proclaimed and prolonged",
       "holders": [
-       "Keil and Delitzsch"
+       "Henry",
+       "Gill"
       ]
      },
      {
-      "position": "Unwise and unworthy, both in being proclaimed and in being prolonged",
+      "position": "A customary form of lamentation",
       "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "A customary form of lamentation, whatever its effect on the people",
-      "holders": [
-       "Adam Clarke"
+       "Clarke",
+       "JFB",
+       "Poole"
       ]
      }
     ]
@@ -57,19 +56,22 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "Alone in treating the lament as a conventional form, with a parallel from Virgil."
+    "note": "Alone cites Calmet and Virgil on the repeated name of the dead in lamentation."
    }
   ],
   "themes": [
-   "mourning for Absalom",
-   "a victory turned to shame",
-   "the army's entry",
-   "princes watched by their people"
+   "O my son Absalom",
+   "victory turned into mourning",
+   "the army's stealth",
+   "covered face",
+   "princes and public notice"
   ],
+  "range": "1-4",
+  "pericope_label": "The king wept for Absalom; the victory was turned into mourning",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -88,57 +90,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.21
    }
-  },
-  "range": "1-4",
-  "pericope_label": "The king wept for Absalom; the victory was turned into mourning"
+  }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill allows the words were advice rather than command and explains the liberty by a general's standing."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch hold Joab bound to expostulate but too heartless and lordly in doing it. Ellicott sees Joab, red-handed with Absalom's blood, reproving as a superior yet counselling as a loyal statesman, and denies he planned revolt. JFB calls the remonstrance right but harsh and finds it left a settled hatred in David."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the speech insolent and sensible at once, by a good soldier who was a bad man, and Wesley glosses the shaming as disappointed hopes of reward."
+    "summary": "Clarke calls the rebuke necessary and firm but insolent, and Joab a dangerous subject. Wesley agrees the charge was not exactly true but the sharpness needed."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill calls the charge of loving enemies exaggerated and Joab presumptuous in speech."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch hold Joab bound to expostulate, and Ellicott finds his whole character in the scene."
+    "summary": "Poole reads the oath as hyperbole in passion yet a word in season. Henry says even a king may be reproved, but not with rudeness, and that David took it well."
    }
   ],
   "debates": [
    {
-    "question": "Was Joab's reproof defensible?",
+    "question": "Was Joab's oath a threat of revolt?",
     "sides": [
      {
-      "position": "He was bound to make it, in the king's own interest",
+      "position": "A threat to lead the army away",
       "holders": [
-       "Keil and Delitzsch"
+       "Henry",
+       "Gill"
       ]
      },
      {
-      "position": "Necessary and sensible, but far past the reverence a subject owes",
+      "position": "An assertion of danger, with no design of revolt",
       "holders": [
-       "Adam Clarke"
+       "Ellicott"
       ]
      },
      {
-      "position": "Advice rather than command, excused by a general's standing in those times",
+      "position": "Possibly assertory, promissory or minatory",
       "holders": [
-       "John Gill"
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the rebuke right?",
+    "sides": [
+     {
+      "position": "Right and necessary in substance, harsh in manner",
+      "holders": [
+       "JFB",
+       "Clarke",
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Henry"
       ]
      }
     ]
@@ -146,20 +170,23 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Alone in denying that the oath threatened a revolt, reading it as language meant only to startle."
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone reads the threat as leaving a settled hatred behind it in David, seen in his charge to Solomon."
    }
   ],
   "themes": [
-   "Joab's reproof",
+   "Joab's rebuke",
    "shamed faces",
    "the oath",
+   "insolence of office",
    "the king in the gate"
   ],
+  "range": "5-8",
+  "pericope_label": "Thou hast shamed the faces of all thy servants; the king sat in the gate",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -178,66 +205,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.25
    }
-  },
-  "range": "5-8",
-  "pericope_label": "Thou hast shamed the faces of all thy servants; the king sat in the gate",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "9": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
    "Matthew Henry",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has every tribe but Judah reproving its neighbours for the rebellion and for the delay."
+    "summary": "Gill has the tribes blaming one another and reciting David's benefits, and reads Absalom's death as proof the matter was not of God."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say the stir came from the consciousness of injustice done the king. Ellicott sees the infatuation pass and the people's memory of David revive, without leadership. JFB distinguishes three parties and finds David right not to hasten back as a conqueror."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry explains why the king waited to be fetched, and suspects the strife was over whose fault the delay was."
+    "prevalence": "several",
+    "summary": "Henry says David would return as a prince by consent, not as a conqueror. Poole traces the returning allegiance to God's turning of hearts and has priests anoint Absalom."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley has them quarrelling over who were authors and who abettors, with David's merits revived in their memories."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch trace the movement to a consciousness of having wronged the king, and Ellicott to a collapse of infatuation without leadership."
+    "summary": "Wesley agrees that God, reconciled to David, revived his merits in their minds."
    }
   ],
   "debates": [
    {
-    "question": "What was the strife among the tribes about?",
+    "question": "Who anointed Absalom?",
     "sides": [
      {
-      "position": "Whose fault it was that nobody had yet fetched the king",
+      "position": "Priests persuaded or constrained to do it",
       "holders": [
-       "Matthew Henry"
+       "Poole"
       ]
      },
      {
-      "position": "Mutual reproach for the rebellion, from the sense of having wronged him",
+      "position": "A prophet, or only a figure of speech for appointing",
       "holders": [
-       "Keil and Delitzsch",
-       "John Wesley"
+       "Ellicott"
       ]
      },
      {
-      "position": "A general wish to return to allegiance, wanting organisation",
+      "position": "Really or in effect, by Absalom's party",
       "holders": [
-       "Charles Ellicott"
+       "Gill"
       ]
      }
     ]
@@ -246,19 +269,22 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "note": "Alone in pressing that the anointing of Absalom is mentioned nowhere else and may be only a form of speech."
+    "note": "Notes that no other passage mentions the anointing of Absalom."
    }
   ],
   "themes": [
-   "why speak ye not",
-   "the tribes at strife",
-   "Absalom anointed",
-   "a king fetched, not returning"
+   "strife among the tribes",
+   "bringing the king back",
+   "the anointing of Absalom",
+   "God turns hearts",
+   "David returns by consent"
   ],
+  "range": "9-10",
+  "pericope_label": "All the people were at strife; why speak ye not of bringing the king back?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -277,332 +303,78 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.22
    }
-  },
-  "range": "9-10",
-  "pericope_label": "All the people were at strife; why speak ye not of bringing the king back?"
+  }
  },
  "11": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the kinship as a promise of gentle dealing, and prefers David to Amasa as the one who bowed Judah's heart."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke judges the whole policy well calculated, and Wesley sees only a king escaping Joab's bondage."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the appointment rash and unjust, and Keil and Delitzsch divide the message into a wise half and an unjust one."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was the offer of the command to Amasa justified?",
-    "sides": [
-     {
-      "position": "Bold, but rash and unjust: a traitor should have been punished, not rewarded",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Wise to approach his own tribe, unjust to bind himself by oath to the rebels' general",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "A fair chance to chastise Joab and be rid of his overbearing influence",
-      "holders": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone in commending the policy outright, as the way to draw out a doubtful tribe's confidence."
-   }
-  ],
-  "themes": [
-   "ye are my bones and my flesh",
-   "the elders of Judah",
-   "Amasa for Joab",
-   "the heart of one man"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.52
-   }
-  },
-  "range": "11-14",
-  "pericope_label": "Ye are my brethren, my bones and my flesh; thou shalt be captain of the host"
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill measures the march, explains the boat, and reports Abarbinel on how the household crossed."
+    "summary": "Gill reads David's message to Judah as gentle persuasion and the oath to Amasa as a way to be rid of Joab."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry weighs the solemnity of the crossing and sets out the three things done to recommend the submission."
+    "prevalence": "several",
+    "summary": "Poole explains Judah's backwardness by their despair of pardon and takes the king's house as Jerusalem. Henry reads the unanimous vote as God's providence working by the priests and Amasa."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes the first mention of a ferry boat, and Wesley the motives of both men who came to meet the king."
+    "summary": "Wesley says David gladly chastised Joab and freed himself from his bondage. Clarke says David showed confidence in the suspect tribe to win theirs."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch fix the geography and argue that the prostration came before the king crossed."
+    "prevalence": "majority",
+    "summary": "Ellicott calls the offer to Amasa bold, rash and unjust. Keil and Delitzsch call the oath to Amasa unwise and unjust, a seed of Joab's fresh crimes. JFB calls it a dextrous stroke of policy meant sincerely."
    }
   ],
   "debates": [
    {
-    "question": "What was the ferry boat?",
+    "question": "Was David right to promise Amasa Joab's command?",
     "sides": [
      {
-      "position": "A boat sent on purpose for the king's family",
+      "position": "A dextrous and sincere stroke of policy",
       "holders": [
-       "Matthew Henry"
+       "JFB",
+       "Wesley"
       ]
      },
      {
-      "position": "Perhaps a bridge of boats, or men carrying the household over on their shoulders",
+      "position": "Rash and unjust, bound to stir Joab",
       "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The first mention of such a thing; perhaps a bridge or a raft",
-      "holders": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "note": "Alone in reporting Abarbinel's suggestion that men carried the household over on their shoulders."
-   }
-  ],
-  "themes": [
-   "the crossing at Jordan",
-   "Shimei hastens down",
-   "Ziba and his sons",
-   "a public submission"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.28
-   }
-  },
-  "range": "15-18",
-  "pericope_label": "Shimei the son of Gera hasted to meet king David; Ziba and his fifteen sons"
- },
- "19": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads non-imputation as pardon in effect, and limits the pardon to death by the king's own hand."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke allows that only later conduct could prove the confession, and Wesley expands the king's reply into its political reasoning."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott explains the house of Joseph, defends the phrase against an argument from date, and follows the oath to its end under Solomon."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was the sworn pardon wise?",
-    "sides": [
-     {
-      "position": "Fair as a pardon, but rash as an oath, since it tied the king's hands against later disloyalty",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "A just discharge on a real confession, which the king could hardly refuse",
-      "holders": [
-       "John Gill",
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "note": "Alone in setting out at length the policy of appeasing the people that lay behind the pardon."
-   }
-  ],
-  "themes": [
-   "impute not iniquity",
-   "the house of Joseph",
-   "sons of Zeruiah",
-   "a sworn pardon"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.53
-   }
-  },
-  "range": "19-23",
-  "pericope_label": "Let not my lord impute iniquity unto me; shall there any man be put to death this day?",
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "24": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs the versions on the man's descent and leaves open where he came from."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the return a day of account and states the complaint as two injuries from one servant."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley read the neglected body as proof of loyalty and a refutation of the slander."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch defend the received text at two points, and Ellicott settles the geography and the word for beard."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Where did Mephibosheth come from, and who met whom?",
-    "sides": [
-     {
-      "position": "He came down to the Jordan, and it was Jerusalem's people who came out to the king",
-      "holders": [
-       "Charles Ellicott",
+       "Ellicott",
        "Keil and Delitzsch"
       ]
+     }
+    ]
+   },
+   {
+    "question": "Who bowed Judah's heart?",
+    "sides": [
+     {
+      "position": "David, by his kind message",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Poole (preferred)"
+      ]
      },
      {
-      "position": "He came from his estate, or had stayed near Jerusalem because he could not travel",
+      "position": "Amasa, by his influence",
       "holders": [
-       "John Gill",
-       "John Wesley"
+       "JFB"
       ]
      }
     ]
@@ -611,19 +383,22 @@
   "outliers": [
    {
     "voice": "Keil and Delitzsch",
-    "note": "Alone in working through and rejecting three proposed emendations of the verse."
+    "note": "Defends the Hebrew order of verse 11 against the Septuagint's placing of the clause."
    }
   ],
   "themes": [
-   "neither dressed his feet",
-   "signs of mourning",
-   "wherefore wentest not thou",
-   "the stolen ass"
+   "elders of Judah",
+   "my bone and my flesh",
+   "Amasa and Joab",
+   "the oath of David",
+   "Judah as one man"
   ],
+  "range": "11-14",
+  "pericope_label": "Ye are my brethren, my bones and my flesh; thou shalt be captain of the host",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -642,58 +417,271 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.22
    }
-  },
-  "range": "24-26",
-  "pericope_label": "Mephibosheth had neither dressed his feet nor trimmed his beard"
+  }
  },
- "27": {
+ "15": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs two senses of the phrase about dead men and reads the renunciation as contentment."
+    "summary": "Gill has Judah escort David at the Jordan and Shimei take the first chance to beg pardon."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch tell of the escort and of Shimei hastening down from Bahurim. Ellicott finds Shimei useful but a disloyal time-server. JFB makes Ziba slip away first to court the king."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sets Ziba and Shimei side by side as two who had abused David. Poole has Shimei and Ziba cross over before the king to show their eagerness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defends the ruling as a restoration of the original arrangement, and Wesley describes the same settlement."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch date the discovery of the slander to the enforcement of the grant, and Ellicott calls the ruling weak and unjust."
+    "summary": "Wesley reads Ziba's haste as an attempt to sweeten David. Clarke finds Shimei a powerful chieftain."
    }
   ],
   "debates": [
    {
-    "question": "How should the division of the estate be judged?",
+    "question": "What was Shimei's coming worth?",
     "sides": [
      {
-      "position": "A restoration of the original arrangement, with a defensible payment for real service",
+      "position": "Great value to David, but a time-server's act",
       "holders": [
-       "Adam Clarke"
+       "Ellicott"
       ]
      },
      {
-      "position": "A halfway compromise, both weak and unjust",
+      "position": "A prompt submission to a king he had wronged",
       "holders": [
-       "Charles Ellicott"
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone gives the distances from Mahanaim and Gilgal from a traveller's account and Abarbinel's reading of the ferry."
+   }
+  ],
+  "themes": [
+   "the crossing of Jordan",
+   "Ziba and Shimei",
+   "the ferry boat",
+   "a thousand men of Benjamin",
+   "early submission"
+  ],
+  "range": "15-18",
+  "pericope_label": "Shimei the son of Gera hasted to meet king David; Ziba and his fifteen sons",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the plea as seeking forgiveness and forgetting, and gives David's reasons for mercy as policy and joy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole sets out three meanings of Joseph and judges David's oath as covering this fault only. Henry honours the public submission and says the forgiven must forgive."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley gives David's reasons: a restored kingdom, God's mercy to him, and the public joy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say Shimei sought only impunity and David's clemency was weakness. Ellicott calls the oath rash and Shimei disloyal still. JFB calls the pardon magnanimous."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was David's pardon of Shimei wise?",
+    "sides": [
+     {
+      "position": "Magnanimous and politic",
+      "holders": [
+       "JFB",
+       "Gill",
+       "Henry",
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "A settlement the owner was content to let stand",
+      "position": "Weakness, with a rash oath",
       "holders": [
-       "John Gill",
-       "John Wesley"
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the house of Joseph mean here?",
+    "sides": [
+     {
+      "position": "All tribes but Judah",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The ten tribes, or all Israel, as other possibilities",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Reports Kimchi and Jewish interpreters on why Shimei named Joseph."
+   }
+  ],
+  "themes": [
+   "impute not iniquity",
+   "Shimei's plea",
+   "Abishai's demand",
+   "sons of Zeruiah as adversaries",
+   "the oath"
+  ],
+  "range": "19-23",
+  "pericope_label": "Let not my lord impute iniquity unto me; shall there any man be put to death this day?",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the neglect of feet, beard and clothes as mourning and has Ziba ride off with the animals meant for his master."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the signs as deep mourning and keep the Hebrew verb, saddling by a servant. JFB explains the beard and finds David's reception cavalier. Ellicott gives two readings of where they met and finds David's question already doubting Ziba."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the signs as proof of the falsehood of Ziba's report and has Mephibosheth stay in Jerusalem. Henry says public calamity calls for mourning and a wicked servant can ruin a good master."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley agrees the signs refute Ziba. Clarke says Mephibosheth had proved his attachment and refuted his servant."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Where did Mephibosheth meet the king?",
+    "sides": [
+     {
+      "position": "At the Jordan, among the deputation from Jerusalem",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "At Jerusalem, where he had stayed",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Gill"
       ]
      }
     ]
@@ -702,19 +690,22 @@
   "outliers": [
    {
     "voice": "Charles Ellicott",
-    "note": "Alone in listing the long mourning, the servant's silence and the lameness as settling the facts."
+    "note": "Alone observes that the word for beard here means the moustache."
    }
   ],
   "themes": [
-   "the king as an angel of God",
-   "men of death",
-   "divide the land",
-   "let him take all"
+   "unwashed feet and beard",
+   "a sincere mourner",
+   "where is Mephibosheth",
+   "my servant deceived me",
+   "Ziba's asses"
   ],
+  "range": "24-26",
+  "pericope_label": "Mephibosheth had neither dressed his feet nor trimmed his beard",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -733,62 +724,87 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.49
+    "expansion": 0.22
    }
-  },
-  "range": "27-30",
-  "pericope_label": "My servant deceived me; thou shalt eat bread at my table continually"
+  }
  },
- "31": {
+ "27": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill fixes the age against the common term of life and notices that the two men meant different destinations."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry praises the use of a large estate and sets out the refusal as unfitness for a court's business and its pleasures."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke argues from the help given at Mahanaim that the congratulations cannot be suspected."
+    "summary": "Gill calls Ziba's charge a mere calumny and reads the verdict as a restoration of the first order, mercy to Ziba for fear and clemency."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch say David retracted his decree only in part and that an injustice was done. Ellicott calls the division a weak, unjust compromise, Mephibosheth's story being true. JFB finds the award a hardship either way."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch render the question about remaining years, and Ellicott shows that the king's offer repays the service in its own word."
+    "summary": "Poole calls the sentence rash and harsh yet warns that the whole case is not set down. Henry reads it as the old settlement with Ziba unpunished, and Mephibosheth's reply as a good man's contentment."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the division as the first order restored. Clarke reads it as the old arrangement restored, with Ziba treated too generously."
    }
   ],
   "debates": [
    {
-    "question": "Why did David press the invitation to Jerusalem?",
+    "question": "What did David's words 'divide the land' mean?",
     "sides": [
      {
-      "position": "For his company and his counsel, and to repay kindness as a favour rather than a debt",
+      "position": "The first arrangement restored, Ziba tilling for Mephibosheth",
       "holders": [
-       "Matthew Henry"
+       "Henry",
+       "Wesley",
+       "Gill",
+       "Clarke",
+       "Poole (one of two readings)"
       ]
      },
      {
-      "position": "To compensate such a man and to keep such a friend at hand",
+      "position": "A compromise, a hasty decree retracted only in part",
       "holders": [
-       "Adam Clarke"
+       "Keil and Delitzsch",
+       "Ellicott"
       ]
      },
      {
-      "position": "To return the sustenance of Mahanaim in kind, multiplied manifold",
+      "position": "Hardship either way",
       "holders": [
-       "Charles Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was Ziba rightly left unpunished?",
+    "sides": [
+     {
+      "position": "David feared or favoured him",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A weak, unjust halfway course",
+      "holders": [
+       "Ellicott",
        "Keil and Delitzsch"
       ]
      }
@@ -797,20 +813,23 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Alone in noting that the verb for provisioning at Mahanaim is the verb used for feeding him at Jerusalem."
+    "voice": "Matthew Poole",
+    "note": "Pleads that the whole transaction is not set down and so cannot be judged."
    }
   ],
   "themes": [
-   "Barzillai of Rogelim",
-   "a very great man",
-   "come over with me",
-   "how long have I to live"
+   "slandered by Ziba",
+   "an angel of God",
+   "men of death",
+   "thou and Ziba divide the land",
+   "let him take all"
   ],
+  "range": "27-30",
+  "pericope_label": "My servant deceived me; thou shalt eat bread at my table continually",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -829,51 +848,155 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.26
    }
-  },
+  }
+ },
+ "31": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill portrays Barzillai as old, wealthy, liberal, wise and gracious, and reads David's offer as a seat at his own table in Jerusalem."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch set out Barzillai's reply and his offer to cross the Jordan only a little way. JFB honours Barzillai's rank, age and devotion. Ellicott notes the same Hebrew word for Barzillai's providing and David's feeding."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole has Barzillai plead that his time is short and not worth changing his home. Henry draws lessons on gratitude and on age, and on the saints' amazement at their reward."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke finds David's offer noble and Barzillai's attachment beyond suspicion."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did David invite Barzillai?",
+    "sides": [
+     {
+      "position": "To repay his kindness, as a favour not a debt",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Also to have such a friend at hand",
+      "holders": [
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Points to the shared Hebrew word for providing and feeding."
+   }
+  ],
+  "themes": [
+   "Barzillai the Gileadite",
+   "feed thee with me",
+   "gratitude of a king",
+   "old age and a journey",
+   "the reward of service"
+  ],
   "range": "31-34",
-  "pericope_label": "Barzillai the Gileadite came down from Rogelim; come thou over with me"
+  "pericope_label": "Barzillai the Gileadite came down from Rogelim; come thou over with me",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-23",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.25
+   }
+  }
  },
  "35": {
   "voices": [
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill treats the age as approximate and the request as exactly bounded."
+    "summary": "Gill gives two senses of Barzillai's discerning good and evil and reads the kiss and blessing as a parting of friends."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke finds both old age and an Eastern court's entertainments in the verse, and Wesley compresses the refusal to its reason."
+    "summary": "Wesley reads Barzillai's senses as grown dull and himself as a burden. Clarke finds an affecting picture of old age and Eastern court music, and calls the blessing probably prophetical."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole agrees and has him cross only a little way before turning back. Henry draws lessons on old age, thinking of death and gratitude."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil and Delitzsch identify Chimham from the later charge to Solomon and limit the escort to the river."
+    "prevalence": "majority",
+    "summary": "JFB sees an Eastern attachment to family tombs and a probable grant to Chimham at Bethlehem. Ellicott identifies Chimham as Barzillai's son and links him to Jeremiah 41:17. Keil and Delitzsch say Barzillai only escorted the king over."
    }
   ],
   "debates": [
    {
-    "question": "Who gave the blessing at the parting?",
+    "question": "What does Barzillai mean by discerning good and evil?",
     "sides": [
      {
-      "position": "The king blessed Barzillai, a prayer for his prosperity and perhaps prophetic",
+      "position": "His mind could not judge in council",
       "holders": [
-       "Adam Clarke"
+       "Gill (first sense)"
       ]
      },
      {
-      "position": "Barzillai blessed the king, and then turned home",
+      "position": "His senses could not tell good food from bad",
       "holders": [
-       "Keil and Delitzsch"
+       "Gill (second sense)",
+       "Wesley",
+       "Poole"
       ]
      }
     ]
@@ -882,19 +1005,22 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "Alone in reading the verse as evidence for the musical establishment of David's court."
+    "note": "Alone calls the king's blessing probably a prophetical benediction."
    }
   ],
   "themes": [
    "fourscore years old",
    "singing men and singing women",
+   "die in mine own city",
    "Chimham",
-   "the kiss at Jordan"
+   "the kiss and the blessing"
   ],
+  "range": "35-39",
+  "pericope_label": "I am this day fourscore years old; let thy servant turn back again",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -913,63 +1039,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.59
+    "expansion": 0.35
    }
-  },
-  "range": "35-39",
-  "pericope_label": "I am this day fourscore years old; let thy servant turn back again"
+  }
  },
  "40": {
   "voices": [
    "John Gill",
-   "Matthew Henry",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill gives the distance to Gilgal and makes the deputation a large one of principal men."
+    "summary": "Gill has half of Israel conduct the king and the men of Israel complain that Judah stole him away privately."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch identify the Israelites as Shimei's thousand and neighbours, and the complaint as secrecy. JFB says David did not wait for all the tribes and that the preference given Judah began a long dissension. Ellicott explains why only half of Israel came and traces the tribal jealousy from Judges to Solomon's death."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the grievance as a ceremony missed and the quarrel as the fruit of pride and jealousy."
+    "prevalence": "several",
+    "summary": "Poole says the Israelites came slowly, as guilty as Judah, and without Judah's gracious message. Henry says the quarrel sprang from pride and jealousy and from the least seeming slight."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley takes the half of Israel for a measure of guilt and of the encouragement they had not been given."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch settle the text and the numbers, and Ellicott traces the jealousy through the whole history."
+    "summary": "Wesley agrees and makes this the occasion of the next chapter's sedition."
    }
   ],
   "debates": [
    {
-    "question": "Why was only half of Israel present at the crossing?",
+    "question": "Why did only part of Israel escort the king?",
     "sides": [
      {
-      "position": "They had no notice or no time; only neighbours and the eastern tribes could come",
+      "position": "Late arrival, without organisation",
       "holders": [
-       "Charles Ellicott",
-       "Keil and Delitzsch"
+       "Ellicott",
+       "Henry"
       ]
      },
      {
-      "position": "They came slowly because they were as guilty as Judah and had no gracious message",
+      "position": "David did not wait, and gave Judah the preference",
       "holders": [
-       "John Wesley"
+       "JFB"
       ]
      },
      {
-      "position": "They arrived too late for the ceremony and took the lateness for a slight",
+      "position": "Guilty and slow, uninvited by a gracious message",
       "holders": [
-       "Matthew Henry"
+       "Poole",
+       "Wesley"
       ]
      }
     ]
@@ -977,20 +1104,23 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Alone in tracing the quarrel to a standing jealousy that outlasted David and divided the nation later."
+    "voice": "John Gill",
+    "note": "Notes Josephus's six miles and Kimchi on 'half' meaning a part."
    }
   ],
   "themes": [
-   "Gilgal",
    "half the people of Israel",
-   "stolen thee away",
-   "tribal jealousy"
+   "stolen away",
+   "tribal jealousy",
+   "pride and slight",
+   "seeds of division"
   ],
+  "range": "40-41",
+  "pericope_label": "Why have our brethren the men of Judah stolen thee away?",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1009,57 +1139,69 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.41
+    "expansion": 0.34
    }
-  },
-  "range": "40-41",
-  "pericope_label": "Why have our brethren the men of Judah stolen thee away?"
+  }
  },
  "42": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies the speakers on both sides of the exchange."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the fiercer words as the weightier ones, and Wesley as a failure of temper the king dared not check."
+    "summary": "Gill reads Judah's plea as duty at their own charge and the fiercer words as those that followed, ending in a new rebellion."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch explain the arithmetic of ten tribes against one, and Ellicott rejects an addition made by the Greek."
+    "summary": "Keil and Delitzsch compare the Benjamites' gain from Saul and read the closing words as a summary leading to Sheba's revolt. Ellicott hears a taunt to the Benjamites and a testimony to David's fairness between the tribes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole takes the ten parts as eleven strictly, and Judah's reply as insolent, so that David durst not interpose. Henry says Scripture blames Judah's fierceness and God is displeased with fierce speech even when we are right."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley agrees with Poole on the ten parts and the fiercer words. Clarke reads fiercer as weightier and draws a lesson on loyalty between prince and people."
    }
   ],
   "debates": [
    {
-    "question": "What does the closing note about fiercer words mean?",
+    "question": "What are the fiercer words of Judah?",
     "sides": [
      {
-      "position": "The fiercer words carried more weight, having more reason behind them",
+      "position": "Words that followed and are unrecorded, read as siding with Judah",
       "holders": [
-       "Adam Clarke"
+       "Gill"
       ]
      },
      {
-      "position": "A failure of temper, so hot that the king did not dare interpose",
+      "position": "Insolent replies that kept David from interposing",
       "holders": [
-       "John Wesley"
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "Only that the answer annoyed the other side",
+      "position": "Blamed as passion, though right was on their side",
       "holders": [
-       "Keil and Delitzsch"
+       "Henry"
+      ]
+     },
+     {
+      "position": "Weightier, having more reason on their side",
+      "holders": [
+       "Clarke"
       ]
      }
     ]
@@ -1067,20 +1209,23 @@
   ],
   "outliers": [
    {
-    "voice": "John Wesley",
-    "note": "Alone in explaining why the claim says ten tribes when there were strictly eleven."
+    "voice": "Adam Clarke",
+    "note": "Alone reads fiercer as stronger in argument and adds a long lesson on loyalty between prince and people."
    }
   ],
   "themes": [
-   "near of kin to us",
-   "have we eaten of the king's cost",
    "ten parts in the king",
-   "fiercer words"
+   "near of kin",
+   "fiercer words",
+   "a soft answer",
+   "the road to the divided kingdom"
   ],
+  "range": "42-43",
+  "pericope_label": "We have ten parts in the king; the words of the men of Judah were fiercer",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-11-15",
+   "generated": "2026-12-23",
    "grade": "A",
    "checks": [
     "length",
@@ -1099,10 +1244,8 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.32
    }
-  },
-  "range": "42-43",
-  "pericope_label": "We have ten parts in the king; the words of the men of Judah were fiercer"
+  }
  }
 }
