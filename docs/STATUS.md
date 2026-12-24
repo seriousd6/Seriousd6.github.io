@@ -11,6 +11,7 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Malachi live (batch 226, 18 passages); Malachi complete. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Amos live (batches 224, 225, 59 passages); Amos complete. N - theology's changes are in.)
 > 2026-12-24 (Step 8 second synthesis refresh: Hosea 6–14 live (batches 222, 223, 65 passages); Hosea complete. N - theology's changes are in; the Hebrews 9:28 atonement pointer now uses the standard wording.)
 > 2026-12-24 (Step 8 second synthesis refresh: Hosea 1–5 live (batch 221, 40 passages). N - theology's review is in; readings of Israel's future conversion are kept, attributed, and remarks on the Jews' present state are cut as digression.)
