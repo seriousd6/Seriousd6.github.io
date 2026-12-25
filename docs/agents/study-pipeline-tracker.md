@@ -57,17 +57,17 @@
 | 26 | Ezekiel | OT | 48 | ⬜ |
 | 27 | Daniel | OT | 12 | ⬜ |
 | 28 | Hosea | OT | 14 | ⬜ |
-| 29 | Joel | OT | 3 | ⬜ |
+| 29 | Joel | OT | 3 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 3 chapters |
 | 30 | Amos | OT | 9 | ⬜ |
 | 31 | Obadiah | OT | 1 | ⬜ |
 | 32 | Jonah | OT | 4 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 4 chapters |
 | 33 | Micah | OT | 7 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 7 chapters |
 | 34 | Nahum | OT | 3 | ⬜ |
-| 35 | Habakkuk | OT | 3 | ⬜ |
+| 35 | Habakkuk | OT | 3 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 3 chapters |
 | 36 | Zephaniah | OT | 3 | ⬜ |
 | 37 | Haggai | OT | 2 | ⬜ |
 | 38 | Zechariah | OT | 14 | ⬜ |
-| 39 | Malachi | OT | 4 | ⬜ |
+| 39 | Malachi | OT | 4 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 4 chapters |
 | 40 | Matthew | NT | 28 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 28 chapters |
 | 41 | Mark | NT | 16 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 16 chapters |
 | 42 | Luke | NT | 24 | ✅ 2026-12-23 N - Bible Study, Sonnet helpers; N - theology read all 24 chapters |
