@@ -1,41 +1,43 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "Charles Ellicott",
-   "John Wesley"
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown, Ellicott on this passage: the dedicated things of David, the account of the temple closed, dedicated things not alienated."
+   },
+   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry turns the inventory into a lesson in fidelity: the temple sanctifies the gold, dedicated things must not be alienated, and the unchanged ark shows God's presence the same in small assemblies as great — the ark a type of Christ."
+    "prevalence": "several",
+    "summary": "Poole, Henry on this passage: the dedicated things of David, the account of the temple closed, dedicated things not alienated."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke surveys the chapter's movement from the consecrated treasures to the glory-cloud; Wesley notes the gold was the remainder of David's vast stores."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott shows the verse an almost literal duplicate of 1 Kings 7:51, renders the 'hallowed vessels' of David, and marks the opening of the great dedication section."
+    "summary": "Wesley, Clarke on this passage: the dedicated things of David, the account of the temple closed, dedicated things not alienated."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the dedicated things brought in",
-   "the temple sanctifies the gold",
-   "the ark as type of Christ",
-   "receiving the presence of God"
+   "the dedicated things of David",
+   "the account of the temple closed",
+   "dedicated things not alienated"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -53,86 +55,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.48
+    "expansion": 0.37
    }
   }
  },
  "2": {
   "voices": [
    "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "unanimous",
-    "summary": "Keil and Ellicott read the transfer of the ark from Zion, the city of David, to the temple, note the accidental loss of the month-name Ethanim, fix the feast in the seventh month, and render 'the chiefs of the clans.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the transfer of the ark",
-   "the seventh-month feast",
-   "the omitted month Ethanim",
-   "Zion the starting-point"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.58
-   }
-  }
- },
- "3": {
-  "voices": [
-   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Henry",
    "Adam Clarke"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott, Jamieson, Fausset and Brown on this passage: the ark brought from Zion, the heads of the clans and the elders, the ark brought in with great solemnity."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Keil harmonises the accounts: the 'Levites' who bore the ark were Levites who were also priests, while the ordinary Levites carried the dismantled tabernacle; 'the priests the Levites' is corrected to 'the priests and the Levites.'"
+    "summary": "Gill on this passage: the ark brought from Zion, the heads of the clans and the elders, the ark brought in with great solemnity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the ark brought from Zion, the heads of the clans and the elders, the ark brought in with great solemnity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke fixes the occasion as the feast of Tabernacles in the seventh month, the autumn festival of ingathering."
+    "summary": "Clarke on this passage: the ark brought from Zion, the heads of the clans and the elders, the ark brought in with great solemnity."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "priests and Levites",
-   "the feast of Tabernacles",
-   "the ordered division of labour",
-   "graded holiness"
+   "the ark brought from Zion",
+   "the heads of the clans and the elders",
+   "the ark brought in with great solemnity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -150,86 +119,113 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.95
+    "expansion": 0.53
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Adam Clarke",
+   "C.I. Scofield",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Scofield, Henry on this passage: the feast in the seventh month, the joy of the dedication."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott on this passage: the feast in the seventh month, the joy of the dedication."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke on this passage: the feast in the seventh month, the joy of the dedication."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the feast in the seventh month",
+   "the joy of the dedication"
+  ],
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 5.46
    }
   }
  },
  "4": {
   "voices": [
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott resolves the Levites/priests variant by the breadth of the tribal name Levi, which embraces the Aaronites; v.7 shows the priests were intended."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Levites or priests",
-   "the breadth of the tribal name",
-   "Scripture interpreted by Scripture",
-   "the bearers of the ark"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 6.64
-   }
-  }
- },
- "5": {
-  "voices": [
-   "Keil and Delitzsch",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Ellicott expound the graded procession — priests bearing the ark and vessels, Levites the tabernacle-relic — and correct 'the priests the Levites' to 'the priests and the Levites' from 1 Kings 8:4."
+    "summary": "Ellicott, Keil and Delitzsch on this passage: Levites and priests bear the ark, the elders and the solemn assembly."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley, Clarke on this passage: Levites and priests bear the ark, the elders and the solemn assembly."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Wesley reads the ark as a type of Christ and the token of God's presence, and notes the old vessels reverently preserved."
+    "summary": "Henry on this passage: Levites and priests bear the ark, the elders and the solemn assembly."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the ark and the tabernacle brought up",
-   "the old vessels preserved",
-   "the ark as type of Christ",
-   "nothing dedicated discarded"
+   "Levites and priests bear the ark",
+   "the elders and the solemn assembly"
   ],
+  "excluded_voices": [
+   "John Gill",
+   "Keil and Delitzsch"
+  ],
+  "excluded_note": "Keil and Delitzsch excluded in part: their block here is one note on verses 4-9; the key uses only its verse-4 reading (Levites who were also priests) and the tabernacle carried in by Levites, paraphrased and attributed; the rest is copyist conjecture on verses 5, 8 and 9.",
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -247,34 +243,103 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.93
+    "expansion": 1.18
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch on this passage: priests and Levites bring up the ark and the tabernacle, the ark a type of Christ, the old vessels laid up."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley on this passage: priests and Levites bring up the ark and the tabernacle, the ark a type of Christ, the old vessels laid up."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: priests and Levites bring up the ark and the tabernacle, the ark a type of Christ, the old vessels laid up."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "priests and Levites bring up the ark and the tabernacle",
+   "the ark a type of Christ",
+   "the old vessels laid up"
+  ],
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.35
    }
   }
  },
  "6": {
   "voices": [
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott marks that the verb 'assembled' here means to meet at an appointed place (as God meets Israel at the ark, Exodus 25:22), and reads a continuous 'were sacrificing' of the countless victims, king and congregation together before the ark."
+    "summary": "Ellicott on this passage: the king and the congregation sacrifice before the ark, sacrifice and praise."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the king and the congregation sacrifice before the ark, sacrifice and praise."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "a meeting by appointment",
-   "sacrifice without number",
-   "before the ark",
-   "the propriety of the day"
+   "the king and the congregation sacrifice before the ark",
+   "sacrifice and praise"
   ],
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -292,33 +357,41 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.55
+    "expansion": 1.68
    }
   }
  },
  "8": {
   "voices": [
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott reads 'the cherubim were spreading forth wings,' notes that Kings' 'for' makes the clause explain v.7, and that 'covered' differs from the technical overshadowing term (Exodus 25:20; 1 Chron. 28:18) by a single transposed letter — the great cherubim arching over the ark that bore its own golden pair."
+    "summary": "Ellicott on this passage: the cherubim spread their wings over the ark, the ark the same in the new house."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the cherubim spread their wings over the ark, the ark the same in the new house."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the cherubim's outspread wings",
-   "the ark overshadowed",
-   "two sets of cherubim",
-   "the shrine prepared for glory"
+   "the cherubim spread their wings over the ark",
+   "the ark the same in the new house"
   ],
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -337,7 +410,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.04
+    "expansion": 2.06
    }
   }
  },
@@ -345,52 +418,40 @@
   "voices": [
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: the staves were drawn out as no longer needed; Wesley fixes 'unto this day' to the day the history was first written, before ark and staves were lost in Babylon."
+    "summary": "Clarke, Wesley on this passage: the staves of the ark, there it is unto this day, the day the history was written."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders the long staves visible before the oracle, prefers the reading that the staves (not the ark) 'were there,' and sees the unaltered 'unto this day' as the mark of a source copied with literal fidelity."
-   }
-  ],
-  "debates": [
+    "prevalence": "several",
+    "summary": "Ellicott, Jamieson, Fausset and Brown on this passage: the staves of the ark, there it is unto this day, the day the history was written."
+   },
    {
-    "question": "Does 'and there it is unto this day' speak of the ark, or of the staves?",
-    "sides": [
-     {
-      "position": "the ark remained there (the Vulgate and the received Hebrew)",
-      "holders": [
-       "the Vulgate (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "the staves were there, agreeing with 1 Kings 8:8",
-      "holders": [
-       "Ellicott",
-       "the Septuagint (as reported by Ellicott)"
-      ]
-     }
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry on this passage: the staves of the ark, there it is unto this day, the day the history was written."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the staves drawn out",
-   "the ark or the staves",
-   "'unto this day'",
-   "the compiler's vantage"
+   "the staves of the ark",
+   "there it is unto this day",
+   "the day the history was written"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -408,156 +469,43 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.71
+    "expansion": 1.15
    }
   }
  },
  "10": {
   "voices": [
    "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reports the Chaldee paraphrase: nothing in the ark but the second tables Moses placed there after the first were broken over the calf at Horeb — a monument of mercy after apostasy."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes the Chronicler's 'put' for 'placed' (cf. Exodus 40:20) and reads the two tables as the covenant itself (cf. 2 Chron. 6:11; 1 Kings 8:21)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "nothing in the ark but the tables",
-   "the covenant at Horeb",
-   "the law at the centre",
-   "the broken and renewed tables"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.72
-   }
-  }
- },
- "11": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Ellicott expound the Chronicler's own parenthesis on the Levitical ministry: all the priestly courses, not merely the week's, sanctified themselves for so great a festival."
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch on this passage: nothing in the ark but the two tables, the covenant at Horeb."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley distinguishes ordinary service by course from extraordinary solemnities when all came together; Clarke sets the priests' exit after the ark was housed."
-   },
-   {
-    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the priests' withdrawal as the way of giving possession — room made for God — and marks that the cloud came at praise, not sacrifice."
+    "summary": "Clarke on this passage: nothing in the ark but the two tables, the covenant at Horeb."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the priests come out",
-   "all the courses sanctified",
-   "making room for God",
-   "praise above sacrifice"
+   "nothing in the ark but the two tables",
+   "the covenant at Horeb"
   ],
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.35
-   }
-  }
- },
- "12": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Ellicott catalogue the singers of Asaph, Heman, and Jeduthun in white linen with cymbals, lutes, and lyres, and the 120 trumpeting priests (five to each course), Ellicott noting the Chronicler's characteristic style."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke doubts the combined instruments and 120 trumpets could yield any harmony or melody."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Judges that cymbals, psalteries, and harps joined to 120 trumpets could have produced no harmony and no melody, the noise being too great — a dissent on the music's effect the other witnesses do not share."
-   }
-  ],
-  "themes": [
-   "the Levite singers",
-   "Asaph, Heman, and Jeduthun",
-   "the hundred and twenty trumpeters",
-   "ordered magnificence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -579,55 +527,12 @@
    }
   }
  },
- "13": {
+ "11": {
   "voices": [
    "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "unanimous",
-    "summary": "Keil and Ellicott stress the emphatic unison — trumpeters and singers 'as one, with one sound' — singing 'for he is good, his mercy endureth for ever,' at which the cloud filled the house, the bright token of Jehovah's presence."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the singers and trumpeters as one",
-   "'his mercy endureth for ever'",
-   "the cloud fills the house",
-   "praise draws down the glory"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.88
-   }
-  }
- },
- "14": {
-  "voices": [
-   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
    "Matthew Henry"
@@ -636,31 +541,30 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil ties the verse to 1 Kings 8:11; Ellicott glosses 'stand to minister' as drawing near to serve, comparing 2 Chron. 7:2 where the same glory bars the priests, and notes 'house of God' for 'house of the LORD.'"
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke breaks into wonder at the proof of the divine presence that stopped the priests' ministry."
+    "summary": "Keil and Delitzsch, Jamieson, Fausset and Brown, Ellicott on this passage: the priests come out of the holy place, all the priests sanctified, the courses not observed, room for God."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the glory-cloud as God taking possession and accepting the house (as the tabernacle in Exodus 40:34), veiled for human weakness (Job 26:9), and the priests' withdrawal as a foretoken that the Levitical priesthood must cease when Messiah comes (Malachi 3:1)."
+    "prevalence": "several",
+    "summary": "Poole, Henry on this passage: the priests come out of the holy place, all the priests sanctified, the courses not observed, room for God."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley, Clarke on this passage: the priests come out of the holy place, all the priests sanctified, the courses not observed, room for God."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the priests cannot stand",
-   "the glory-cloud as acceptance",
-   "the parallel with the tabernacle",
-   "the Levitical priesthood to cease"
+   "the priests come out of the holy place",
+   "all the priests sanctified, the courses not observed",
+   "room for God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-05",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -679,7 +583,172 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.3
+    "expansion": 0.31
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Jamieson, Fausset and Brown on this passage: the Levitical singers and the 120 priests with trumpets, the stations of choir and trumpeters."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke on this passage: the Levitical singers and the 120 priests with trumpets, the stations of choir and trumpeters."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Levitical singers and the 120 priests with trumpets",
+   "the stations of choir and trumpeters"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.78
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott, Jamieson, Fausset and Brown on this passage: trumpeters and singers as one man, the house filled with the cloud of the house of the Lord, God takes possession."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Scofield, Henry on this passage: trumpeters and singers as one man, the house filled with the cloud of the house of the Lord, God takes possession."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "trumpeters and singers as one man",
+   "the house filled with the cloud of the house of the Lord",
+   "God takes possession"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.11
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke, Wesley on this passage: the priests could not stand to minister, the glory of the Lord in the house, the cloud and the end of the Levitical priesthood."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: the priests could not stand to minister, the glory of the Lord in the house, the cloud and the end of the Levitical priesthood."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the priests could not stand to minister, the glory of the Lord in the house, the cloud and the end of the Levitical priesthood."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the priests could not stand to minister",
+   "the glory of the Lord in the house",
+   "the cloud and the end of the Levitical priesthood"
+  ],
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.53
    }
   }
  }
