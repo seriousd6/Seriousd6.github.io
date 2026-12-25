@@ -7,7 +7,10 @@
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "range": "1-2",
   "pericope_label": "How doth the city sit solitary, that was full of people! she weepeth sore in the night, and her tears are on her cheeks",
@@ -15,55 +18,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the opening cry as astonishment at a fall thought impossible, and Gill defends Jeremiah as author."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole draw the lesson of sin bringing solitude and slavery, and Poole defends Jeremiah as author."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the widowhood as God forsaking her; Clarke notes the one dissenting view on authorship."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work from the Hebrew form and the authorship question."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield sees the sorrow of Jehovah for the people he chastens."
    }
   ],
   "debates": [
-   "Who wrote the book",
-   "What occasion the book was composed for",
-   "Whether the doubled verb means bitter weeping or unceasing weeping"
+   {
+    "question": "Who wrote the book",
+    "sides": [
+     {
+      "position": "Jeremiah",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A pupil of Jeremiah, as Ewald held, reported and answered by Keil and Delitzsch",
+      "holders": [
+       "Keil and Delitzsch (reporting Ewald)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whom the book mourns",
+    "sides": [
+     {
+      "position": "Jerusalem and the nation, not Josiah",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Language of the elegy on Josiah embodied in the wider lament",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke records one dissenting opinion, that the five chapters were written by Daniel and his three companions and by Jeconiah, and remarks that none has ever been converted to it",
-   "Keil and Delitzsch hold that the doubled verb expresses intensity rather than continuance, so that she weeps bitterly, against Calvin who takes it of a weeping without intermission",
-   "Ellicott would join the clauses of the first verse into one sentence, she is become a widow that was great among the nations"
+   {
+    "voice": "Adam Clarke",
+    "note": "Records one dissenting opinion, that the five chapters were written by Daniel and his three companions and Jeconiah, and remarks that none has ever been converted to it."
+   }
   ],
   "themes": [
    "A book named from the word it opens with",
-   "A city thought exempt from change because God had chosen it",
-   "Places of concourse left unfrequented",
-   "Tears that do not stop when night comes"
+   "A city thought exempt from change",
+   "Tears that do not stop at night",
+   "The nations that had been her friends"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -81,19 +114,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "3-5",
   "pericope_label": "Judah is gone into captivity because of affliction: the ways of Zion do mourn, because none come to the solemn feasts",
@@ -101,43 +136,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the captivity and the enemies&rsquo; headship as the fulfilment of the curses of Deuteronomy 28."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the servitude as that of bondservants and the straits as those of the flight of Zedekiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry link the captivity to the broken release of servants and to the fulfilment of the threat."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the Hebrew sense of the preposition and the image of the passes."
    }
   ],
   "debates": [
-   "Whether the going into captivity is forcible deportation or voluntary flight",
-   "What the ways of Zion are",
-   "Whether the servitude named is what they suffered or what they inflicted"
+   {
+    "question": "What the captivity of verse 3 is",
+    "sides": [
+     {
+      "position": "The exile because of oppression of brethren",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "First a voluntary scattering, then the exile",
+      "holders": [
+       "Calvin",
+       "Ellicott (as the Authorised Version suggests)"
+      ]
+     },
+     {
+      "position": "Judah leaving her land under the Babylonian yoke",
+      "holders": [
+       "Jamieson, Fausset and Brown (reporting Maurer)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that interpreters apply the first verse improperly to the captivity, since the prophet speaks first of a voluntary scattering into Moab and Egypt and only afterwards of exile",
-   "Calvin guards the lament over the ceasing feasts by noting that the worship of God was not tied to ceremonies, since Daniel prayed in exile and was heard no less than if he had sacrificed in the Temple",
-   "Clarke calls the mourning ways a fine prosopopoeia and sets beside it the laments of Moschus for Bion and of Virgil for Daphnis, where woods and rivers are made to weep"
+   {
+    "voice": "Adam Clarke",
+    "note": "Asks whether the straits point to Zedekiah fleeing between the two walls."
+   }
   ],
   "themes": [
-   "Roads overgrown with grass because no one keeps the feast",
-   "A head and a tail exchanged as the law had threatened",
-   "Fugitives in every country round about",
-   "Priests and virgins named together because the feasts have stopped"
+   "Captivity and the broken release of servants",
+   "Roads and gates empty of pilgrims",
+   "Worship ceased as the heavier grief",
+   "The adversary become the head"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -145,7 +200,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -163,18 +218,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "6-8",
   "pericope_label": "And from the daughter of Zion all her beauty is departed: Jerusalem hath grievously sinned, therefore she is removed",
@@ -182,47 +238,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Gill and Calvin read the fall as God&rsquo;s righteous judgment on sin and on ingratitude."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the coined word for sabbaths and the figure of impurity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole holds every order of men sinned and God is righteous in the stripping."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke weighs the readings of the word for sabbaths in the versions and manuscripts."
    }
   ],
   "debates": [
-   "What the word rendered miseries comes from",
-   "Whether the days of affliction or the pleasant things are what is remembered",
-   "What the mocking at her sabbaths means"
+   {
+    "question": "What &ldquo;removed&rdquo; means in verse 8",
+    "sides": [
+     {
+      "position": "Carried out of her land",
+      "holders": [
+       "Gill (first reading)",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Separated as a woman defiled",
+      "holders": [
+       "Gill (preferred)",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "The reading of &ldquo;her sabbaths&rdquo; in verse 7",
+    "sides": [
+     {
+      "position": "Sabbaths, as the Hebrew and the Vulgate read",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Habitation, good things or breach, as the Septuagint, Chaldee and Syriac read",
+      "holders": [
+       "Clarke (reporting the versions)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets the lament beside the heathen one in Virgil, where the fall of Troy is blamed on a cruel Jupiter, and observes that the unbelieving vomit blasphemies against God while the Prophet adds that God is a righteous avenger",
-   "Clarke reports that the old versions read the word for sabbaths as her habitation, her good things and her breach, and defends the sabbath against the mockery of the heathen satirists",
-   "Keil and Delitzsch refuse to make the days of affliction a second object of the verb, since a copula would then be needed which one expositor supplies arbitrarily"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Takes the harts as a reference to the flight of Zedekiah."
+   }
   ],
   "themes": [
-   "Princes running like starved deer",
-   "Ingratitude as an abyss that absorbs every blessing",
-   "A word coined to mean both an enforced sabbath and an empty one",
-   "A city shunned as ceremonially unclean"
+   "Beauty departed",
+   "Ingratitude in prosperity",
+   "The sabbaths of the land",
+   "Sin like a defilement"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -240,19 +330,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "9-11",
   "pericope_label": "Her filthiness is in her skirts, she remembereth not her last end: the adversary hath spread out his hand upon all her pleasant things",
@@ -260,43 +351,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill and Calvin read the filth on her skirts as her open sin and Calvin reads the plundering as grief for the worship."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown mark the change of speaker and the profanation of the sanctuary."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the pleasant things as the sanctuary&rsquo;s treasures and her jewels given for bread."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the prophet turning to God."
    }
   ],
   "debates": [
-   "Whether the filthiness in the skirts is the sin or the punishment",
-   "Whether the pleasant things are the vessels of the sanctuary only",
-   "Whether the famine described belongs to the siege or to what followed it"
+   {
+    "question": "Who is the enemy of verse 10",
+    "sides": [
+     {
+      "position": "Chaldeans who plundered the temple",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Moabites and Ammonites, as Jarchi held",
+      "holders": [
+       "Gill (reporting Jarchi)",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that interpreters are mistaken who take the filthiness of the skirts for the sins of the people, since the reference is to their punishment, which could not be hidden as shame commonly hides its evils",
-   "Keil and Delitzsch refuse to restrict the pleasant things to the treasures of the sanctuary, holding that neither the sense of the word nor the structure of the clauses allows it",
-   "Ellicott holds that the prayer closing the verse is spoken not by the prophet but by Zion, anticipating the dramatic personation that begins later in the poem"
+   {
+    "voice": "John Calvin",
+    "note": "Judges that the interpreters who think the verse speaks of the people&rsquo;s sins are mistaken, and reads the skirts as the fringes of a garment."
+   }
   ],
   "themes": [
-   "Uncleanness that cannot be kept out of sight",
-   "A warning about the end taken from the song of Moses",
-   "A sanctuary called the sanctuary of the people",
-   "Jewels handed over for a meal"
+   "Uncleanness shown on the skirts",
+   "Forgetting the end",
+   "Desecration of the sanctuary",
+   "Famine and jewels given for bread"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -304,7 +408,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -322,20 +426,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "12-13",
   "pericope_label": "Is it nothing to you, all ye that pass by? behold, and see if there be any sorrow like unto my sorrow",
@@ -343,55 +449,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill and Calvin weigh the readings of the opening words and Calvin keeps the sense of bones as inmost strength."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown work on the Hebrew and the figures."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole see God as the author of the affliction and Henry applies the cry to the cross."
    }
   ],
   "debates": [
-   "How the first two words of the twelfth verse are to be construed",
-   "Whether the bones are the fortified places of the city or the inmost parts of a person",
-   "Whether the turning back is a defeat in battle or a failure to escape"
+   {
+    "question": "How to read the opening words",
+    "sides": [
+     {
+      "position": "A question to the passers-by",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "An adjuration, a prayer or a call",
+      "holders": [
+       "Gill (reporting the Targum and others)",
+       "Calvin (reporting)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose voice speaks",
+    "sides": [
+     {
+      "position": "Jerusalem",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Jerusalem, and Christ prefigured",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the reading that makes the bones the fortified places, saying it weakens the meaning, and takes them in their proper sense of the inmost parts, where strength is denoted",
-   "Keil and Delitzsch reject the proposal that the prophet says he is not crying to the passers-by, since they could not regard a call addressed to God as applying to them",
-   "Henry turns the claim that no sorrow is like this one against the reader, since if all troubles were thrown into a common stock and equally divided each would ask for his own again"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Reads the words as suited to Christ more than to Jerusalem, and sets them beside the passers-by at the cross."
+   }
   ],
   "themes": [
-   "A cry addressed to strangers on the road",
-   "Fire that goes past skin and flesh into the bone",
-   "A net that tightens the more it is struggled against",
-   "Suffering met with indifference"
+   "Is it nothing to you",
+   "A sorrow from the hand of God",
+   "Fire, net and turning back",
+   "The cross seen in the lament"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -409,19 +538,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "14": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "range": "14-16",
   "pericope_label": "The yoke of my transgressions is bound by his hand: the Lord hath trodden under foot all my mighty men in the midst of me",
@@ -429,43 +560,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the yoke and the army as the hand of God in just judgment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole draw the lesson that every yoke is made from our own sins and that the Comforter is God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the cords as a complication of judgments and see the penitent soul in the yoke."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the image of the yoke and the festival word for assembly."
    }
   ],
   "debates": [
-   "Whether the word rendered assembly means a congregation or a fixed time",
-   "What the treading under foot means",
-   "Whether the yoke or God is the subject of the clause about failing strength"
+   {
+    "question": "Whose hand binds the yoke",
+    "sides": [
+     {
+      "position": "The rein is wound in God&rsquo;s hand",
+      "holders": [
+       "Calvin",
+       "Jamieson, Fausset and Brown (first reading)"
+      ]
+     },
+     {
+      "position": "The yoke is fixed on her by his hand",
+      "holders": [
+       "Jamieson, Fausset and Brown (English Version)",
+       "Gill",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott notes that here and in thirteen other places in the book the divine name used is Adonai rather than the more usual Jehovah, as though the covenant name were less appropriate in the lips of one under condemnation",
-   "Calvin at first prefers to take the word as the fixed time appointed by God, but grants that to call a fixed time against a person is no suitable expression, so that the received rendering is no doubt right",
-   "Keil and Delitzsch take the verb of the fifteenth verse for one meaning to tear away forcibly, and reject the sense that would make the warriors weights raised in a balance"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes the use of Adonai in this and thirteen other places instead of Jehovah."
+   }
   ],
   "themes": [
-   "A yoke whose reins are held in the hand that tied it",
-   "A festival proclaimed against a city rather than for it",
-   "Warriors killed in the middle of their own city",
-   "Judgments twisted together like cords"
+   "The yoke of transgressions",
+   "The hand of God behind the army",
+   "The wine-press",
+   "Comfort far away"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -473,7 +618,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -491,19 +636,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "John Calvin",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "17-19",
   "pericope_label": "Zion spreadeth forth her hands, and there is none to comfort her: the Lord is righteous, for I have rebelled against his commandment",
@@ -511,48 +659,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the hands and the righteous Lord as confession of just judgment."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the gestures as despair and the identity of Zion and Jacob."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the uncleanness as shunning by the law and the lovers as deceivers."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown note the pause, the confession and the dignity of the elders."
    }
   ],
   "debates": [
-   "What the spreading of the hands means",
-   "Whether the calling to the lovers belongs wholly to the past",
-   "Whether anything has dropped from the end of the last verse"
+   {
+    "question": "The spread hands of Zion",
+    "sides": [
+     {
+      "position": "A sign of sorrow and appeal",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Despair",
+      "holders": [
+       "Henry"
+      ]
+     },
+     {
+      "position": "Labour pangs",
+      "holders": [
+       "Gill (Targum)",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "The lovers of verse 19",
+    "sides": [
+     {
+      "position": "Her idols",
+      "holders": [
+       "Gill (first reading)"
+      ]
+     },
+     {
+      "position": "Allies such as Egypt",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin calls extremely puerile the notion that the clause means Jerusalem had broken bread with her hands, and refuses the rendering that she clapped them as a harsh mode of speaking",
-   "Ellicott prefers the suggestive silence of the Hebrew to the words and found not, which two old versions supply at the end of the verse by conjecture",
-   "Ellicott observes that with this beginning of conversion the name Jehovah reappears, where the book had been using the other divine name"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Treat the verse as the writer breaking in on the lament, dividing it in two."
+   }
   ],
   "themes": [
-   "A pause in the lament where the weeper is choked with tears",
-   "Neighbours who are the bitterest foes",
-   "Prophetic teaching called the mouth of God",
-   "Priests and elders dead of hunger"
+   "Hands stretched out and no comforter",
+   "The Lord is righteous",
+   "Provoking his mouth",
+   "Lovers who deceived"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -570,19 +757,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "20": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "20-22",
   "pericope_label": "Behold, O Lord, for I am in distress: they are glad that thou hast done it; thou wilt bring the day that thou hast called",
@@ -590,43 +778,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill and Calvin make the prayer a turn from men to God and the imprecation a zeal for his glory."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the distress and the prayer for righteous retribution."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the imprecation as a foretelling of Babylon&rsquo;s fall."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets the imprecation beside the Saviour&rsquo;s precept to pray for enemies."
    }
   ],
   "debates": [
-   "What the word rendered troubled means",
-   "Whether the day to be brought is the punishment of Judah or of her enemies",
-   "Whether the closing words are a wish or a prediction"
+   {
+    "question": "How the imprecation of verse 22 is to be read",
+    "sides": [
+     {
+      "position": "A lawful prayer against God&rsquo;s enemies, for his glory",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Declarative of the evils to come",
+      "holders": [
+       "Clarke",
+       "Ellicott (rests on righteousness requiring punishment)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke holds that imprecations in the sacred writings are generally declarative of the evils they name, since no prophet of God ever wished desolation on those he was sent to prophesy against",
-   "Keil and Delitzsch decline to derive the word for troubled from the root meaning to be red and refer it instead to one meaning to ferment or rise into froth",
-   "Ellicott takes the small word before death as giving the emphasis of the undefined, since what makes each home tremble is not death simply but its many shapes"
+   {
+    "voice": "John Calvin",
+    "note": "States the conditions under which the faithful may use such a prayer."
+   }
   ],
   "themes": [
-   "A sufferer turning from strangers to lovers and at last to God",
-   "Sorrows unburdened into the bosom of God",
-   "Death appearing in sundry shapes",
-   "A day proclaimed before it is brought"
+   "Turning from men to God",
+   "Enemies glad at her fall",
+   "The day God proclaimed",
+   "The prayer against the enemies"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -634,7 +837,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -652,8 +855,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

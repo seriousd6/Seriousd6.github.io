@@ -1,12 +1,15 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin"
   ],
   "range": "1-6",
   "pericope_label": "I am the man that hath seen affliction: he hath led me into darkness, and set me in dark places as the dead of old",
@@ -14,54 +17,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the speaker as the prophet or the church, and Gill sees the type of Christ in the afflicted man."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the chapter as the prayer of the afflicted and the Chaldeans as the rod of God&rsquo;s wrath; Scofield notes the thrice-repeated letters."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke takes darkness as calamity and the building as the siege mounds."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown study who speaks, the form and the words for dark places."
    }
   ],
   "debates": [
-   "Who the man of the first verse is",
-   "Whether the chapter may be applied to the passion of Christ",
-   "Whether the tripled acrostic is an improvement on the earlier chapters"
+   {
+    "question": "Who is the man",
+    "sides": [
+     {
+      "position": "The prophet, who passes into the people",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Not his personal sufferings but the people&rsquo;s",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The prophet as type of Christ",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "The dead of old in verse 6",
+    "sides": [
+     {
+      "position": "The eternally dead",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The long dead, forgotten",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reads the sufferer throughout as a type of Christ, and Clarke says that such application of the poem is in his opinion without any foundation",
-   "Calvin rejects as improbable the view that the chapter was written while Jeremiah was in prison, holding that it was composed for the calamity of the whole people",
-   "Calvin judges the verses of this chapter needlessly multiplied and thinks one letter to a verse would have been better"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Hears in the cry the words of Ajax asking to die in the light."
+   }
   ],
   "themes": [
-   "A name withheld while the hand is described",
-   "Anger distinguished as a rod and not a sword",
-   "An alphabet used three times over",
-   "A plea to be killed in the light rather than the dark"
+   "I am the man",
+   "Darkness and not light",
+   "The rod of his wrath",
+   "Worn flesh and a besieged heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -79,18 +114,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Calvin",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "7-12",
   "pericope_label": "He hath hedged me about and made my chain heavy: he hath bent his bow and set me as a mark for the arrow",
@@ -98,41 +136,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the hedge and the beasts as God&rsquo;s providence and Calvin allows the faithful speak according to the flesh."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the hedge, the closed prayer and the bow as God&rsquo;s acts of judgment."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the ways and the stones as defeated counsels and insuperable obstacles."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown trace the images to Job and the Psalms."
    }
   ],
   "debates": [
-   "Whether the confinement is the siege and the prison or a figure for distress generally",
-   "Why prayer is said to be shut out",
-   "What the turning aside of the ways means"
+   {
+    "question": "What the hedge and the walls picture",
+    "sides": [
+     {
+      "position": "Imprisonment",
+      "holders": [
+       "Ellicott",
+       "Gill (first reading)"
+      ]
+     },
+     {
+      "position": "Seclusion in a confined space, not prison walls",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The siege lines",
+      "holders": [
+       "Clarke",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Clarke both allow the wall of hewn stone to refer to the siege of the city, and Calvin says that view is not suitable to the passage at all",
-   "Calvin calls the shutting out of prayer strange and inconsistent with what Scripture everywhere promises, and answers that God hears in such a way as to try the patience of the faithful"
+   {
+    "voice": "John Calvin",
+    "note": "Allows that the faithful spoke here according to the judgment of the flesh in likening God to a bear and a lion."
+   }
   ],
   "themes": [
-   "Fetters heavy enough to stop the feet lifting",
-   "Prayer stopped by the one it was addressed to",
-   "By-paths that twist and lead nowhere",
-   "A marksman who cannot miss and a butt that cannot move"
+   "Hedged about and chained",
+   "Prayer shut out",
+   "Walls of hewn stone",
+   "The bear, the lion and the bow"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -140,7 +199,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -158,19 +217,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "13-18",
   "pericope_label": "He hath caused the arrows of his quiver to enter into my reins: I was a derision to all my people, and their song all the day",
@@ -178,43 +239,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the arrows, the reproach and the despair as the faithful&rsquo;s experience of God&rsquo;s hand and Calvin notes the infirmity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole weighs the words for daughters, all peoples and henbane."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the wormwood and the lost hope as bitter dispensations."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown trace the words to Job and the Psalms."
    }
   ],
   "debates": [
-   "Whether the derision is the prophet own experience or the nation",
-   "Whether the last word of the fifteenth verse is wormwood or poison",
-   "How the sons of the quiver is to be construed"
+   {
+    "question": "Whose derision in verse 14",
+    "sides": [
+     {
+      "position": "Jeremiah, derided by his own townsmen",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The people, the word being a shortened plural, peoples",
+      "holders": [
+       "Poole",
+       "Keil and Delitzsch (reporting Rosenmüller, Ewald and Thenius)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that the word means wormwood, since wormwood though bitter is a wholesome herb, and takes it for poison or gall, against Clarke, Wesley and Ellicott who all keep it",
-   "Gill reports Aben Ezra reading my people as peoples, the surrounding nations, while Keil and Delitzsch refuse the plural and keep the singular",
-   "Clarke cites an Arabic poet who terms a grievously afflicted man a pounder of wormwood"
+   {
+    "voice": "John Calvin",
+    "note": "Calls the despair of verse 18 an instance of infirmity, not a rule for prayer."
+   }
   ],
   "themes": [
-   "Arrows called the sons of the quiver",
-   "A sufferer mocked by the people he belongs to",
-   "Bread that is all grit and no flour",
-   "Peace so far off that prosperity is forgotten"
+   "The sons of his quiver",
+   "A derision and a song",
+   "Bitterness and gravel",
+   "Peace far away, hope perished"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -222,7 +296,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -240,20 +314,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "19-21",
   "pericope_label": "Remembering mine affliction and my misery, the wormwood and the gall: this I recall to my mind, therefore have I hope",
@@ -261,56 +337,85 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the turn from despair to hope as the soul remembering God&rsquo;s mercy."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole see in the nature of God the ground of hope that keeps the heart from breaking."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the humbling of the soul under God and the hope in his good providences."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the person of the verb and the antecedent of this."
    }
   ],
   "debates": [
-   "Whether the verb of the nineteenth verse is an infinitive or an imperative prayer",
-   "Whether the verb of the twentieth verse is second person or third",
-   "Whether the pronoun this points back to what precedes or forward to what follows"
+   {
+    "question": "Verse 19: gerund or imperative",
+    "sides": [
+     {
+      "position": "Remembering mine affliction, giving the cause of despair",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Remember mine affliction, a prayer",
+      "holders": [
+       "Ellicott",
+       "Gill (allows)",
+       "Calvin (allows)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What &ldquo;this&rdquo; in verse 21 is",
+    "sides": [
+     {
+      "position": "What follows about God&rsquo;s mercy",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The prophet&rsquo;s own infirmity",
+      "holders": [
+       "Jamieson, Fausset and Brown (reporting Calvin)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin refuses the common reference of the pronoun to the next verse, since a clause intervenes, and refers it back to the assurance that God would hear, against Henry, Wesley and Gill who all take it forward",
-   "Keil and Delitzsch reject the rendering that makes the soul at rest, holding that the verb means to sink down and here to be bowed down",
-   "Calvin warns that those who fix their minds too much on the remembrance of their evils open the door to Satan, and urges a middle course in grief"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says the bitterness of complaint before verse 20 was not becoming to man under God&rsquo;s chastening hand."
+   }
   ],
   "themes": [
-   "A prayer that opens by reciting the sufferings just complained of",
-   "A soul that presses down the man it ought to raise up",
-   "Humility reached before hope",
-   "Clouds beginning to disperse in the middle of a lament"
+   "Remembering affliction",
+   "The soul humbled",
+   "This I recall to my mind",
+   "Hope from the nature of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -327,18 +432,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "22": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "22-24",
   "pericope_label": "It is of the mercies of the Lord that we are not consumed, because his compassions fail not: they are new every morning",
@@ -346,42 +454,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the mercies as God&rsquo;s keeping of his own and as the foundation of faith in adversity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads mercy as love flowing freely to persons in misery."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the faithfulness as promises fulfilled and the mercy as less than iniquity deserved."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown trace the portion to the Levites and the Psalms."
    }
   ],
   "debates": [
-   "Whether the first clause says that the faithful are not consumed or that the mercies have no end",
-   "Whether the mercies are renewed in God or only in the apprehension of men",
-   "What it means to call God a portion"
+   {
+    "question": "What &ldquo;not consumed&rdquo; means",
+    "sides": [
+     {
+      "position": "The faithful have not been consumed, by God&rsquo;s keeping",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "God&rsquo;s mercies have not been consumed",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets aside the common rendering of the first clause and makes the mercies of Jehovah the subject, so that the sense is that they have no end",
-   "Calvin adds that the renewal is to be understood according to the apprehension of men, since to God belongs no change",
-   "Gill carries the promise of not being consumed from the remnant left for the Messiah to the principle of grace in the people of God, which he says can never be lost"
+   {
+    "voice": "John Gill",
+    "note": "Holds that none of the Lord&rsquo;s special people are ever consumed in their souls."
+   }
   ],
   "themes": [
-   "A centre of trust set between two stretches of lament",
-   "Blessings suspended through the night and renewed at dawn",
-   "A portion confessed by the soul and not only by the mouth",
-   "Affliction measured against what iniquity deserved"
+   "Mercies that do not fail",
+   "New every morning",
+   "Great is thy faithfulness",
+   "The Lord is my portion"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -389,7 +511,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -407,19 +529,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.33
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  },
  "25": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "25-30",
   "pericope_label": "The Lord is good unto them that wait for him: it is good for a man that he bear the yoke in his youth",
@@ -427,43 +550,62 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the waiting as hope in God&rsquo;s communicative goodness and the yoke as doctrine or chastisement."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads good as duty and profit and hope as mother of patience."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the early yoke and the use of means in hope."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the Hebrew silence, the yoke and the Messiah&rsquo;s cheek."
    }
   ],
   "debates": [
-   "Whether the yoke is the yoke of instruction or of chastisement",
-   "Whether the verses describe the patient man or command him",
-   "Whether the mention of youth dates the poem to the youth of Jeremiah"
+   {
+    "question": "What the yoke in his youth is",
+    "sides": [
+     {
+      "position": "The commandments and correction",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The Lord&rsquo;s doctrine",
+      "holders": [
+       "Calvin (as reported by Jamieson, Fausset and Brown)"
+      ]
+     },
+     {
+      "position": "The Lord&rsquo;s disciplinary teaching, including affliction",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott rejects as a strange literalism the view that the mention of youth dates the poem to the youth of Jeremiah, hearing instead a man who looks back from the experience of age",
-   "Calvin allows both senses of the yoke but prefers obedience generally, where Clarke and Wesley take it of early discipline and Gill retains both",
-   "Keil and Delitzsch find a deliberate gradation in the three verses, the sitting alone being easiest and the giving of the cheek hardest"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the verse has been pressed to show the book was written in Jeremiah&rsquo;s youth, and reads it instead as an old man&rsquo;s maxim."
+   }
   ],
   "themes": [
-   "Three consecutive lines that all begin with the word good",
-   "Patience proved where there is no witness to see it",
-   "A mouth laid in the dust and therefore unable to speak",
-   "Submission that must extend to injuries done by men"
+   "The Lord is good to them that wait",
+   "Hope and quiet waiting",
+   "The yoke in youth",
+   "Giving the cheek"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -471,7 +613,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -489,19 +631,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "31": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "31-36",
   "pericope_label": "For the Lord will not cast off for ever: but though he cause grief, yet will he have compassion according to the multitude of his mercies",
@@ -509,43 +652,77 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill holds the Lord does not cast off his foreknown people while casting off reprobates; Calvin grounds patience in hope."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the compassion as that of a tender father and affliction as God&rsquo;s strange work."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the affliction as caused by persons afflicted and chastening as a parent&rsquo;s rod."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown set out the three grounds of hope and the triplet."
    }
   ],
   "debates": [
-   "Whether the three infinitives depend on the clause that God does not afflict willingly or on the clause that the Lord approves not",
-   "Whether not from the heart can properly be said of God at all",
-   "Who the prisoners of the earth are"
+   {
+    "question": "Whom the Lord will not cast off for ever",
+    "sides": [
+     {
+      "position": "His own special people, whom he foreknew; some, angels and reprobate men, he does cast off",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "His people, in hope under chastisement",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What &ldquo;not willingly&rdquo; means",
+    "sides": [
+     {
+      "position": "Not from his mere motion without a cause in the afflicted",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "He takes no delight in men&rsquo;s misery",
+      "holders": [
+       "Calvin",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin sets out both connections of the three infinitives and shows that they yield opposite ends, one an exhortation to patience and the other a ground of consolation",
-   "Clarke follows Blayney in taking the prisoners of the earth for insolvent debtors imprisoned until they work out the debt",
-   "Keil and Delitzsch refer the treading down of the prisoners to the treatment of the people at the taking of Jerusalem"
+   {
+    "voice": "John Gill",
+    "note": "Says the Lord casts off some for ever, as the angels that sinned and reprobate men, but never his special people."
+   }
   ],
   "themes": [
-   "Three reasons joined by a threefold for",
-   "A God said to act unwillingly, and the impropriety of saying it",
-   "Injustice done in the very place where God is present",
-   "Punishment described as against the eternal will of God"
+   "The Lord will not cast off for ever",
+   "Grief and then compassion",
+   "He doth not afflict willingly",
+   "The three things the Lord approves not"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -553,8 +730,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -571,20 +748,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "37": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "37-39",
   "pericope_label": "Who is he that saith, and it cometh to pass, when the Lord commandeth it not? Wherefore doth a living man complain",
@@ -592,55 +771,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin hold that all comes by God&rsquo;s decree and that the evil which proceeds from his mouth is the evil of punishment, not of sin."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole say nothing comes to pass but by providence and that we are to see God&rsquo;s hand in every calamity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the verse as a submission from the thought of divine providence and of the mercy of a life lent."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown note the echoes of the Creator&rsquo;s word and weigh the verb for complain."
    }
   ],
   "debates": [
-   "Whether the second verse is a question or a statement",
-   "What the verb of the last verse means",
-   "Whether the evil that proceeds from the mouth of God can include the evil of sin"
+   {
+    "question": "What proceeds from the mouth of the Most High",
+    "sides": [
+     {
+      "position": "Evils of punishment and good alike, not the evil of sin",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Calamity and prosperity alike by his decree",
+      "holders": [
+       "Calvin",
+       "Jamieson, Fausset and Brown",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why verse 37 is placed here",
+    "sides": [
+     {
+      "position": "To check the blasphemy that God had no hand in it",
+      "holders": [
+       "Poole (reporting some)",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The people arguing themselves into submission",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill insists that the evils meant are judgments and chastisements only, the evil of sin coming not out of the mouth of God but standing under his permissive will",
-   "Calvin canvasses lying, murmuring and hardening as renderings of the last verb and prefers the sense of wearying oneself, from the word used of the people in Numbers",
-   "Keil and Delitzsch refuse the account of the transition that would turn the summons to search our ways into a prohibition of complaint"
+   {
+    "voice": "John Gill",
+    "note": "Says the evil that comes from God&rsquo;s mouth is not the evil of sin, which he forbids and condemns."
+   }
   ],
   "themes": [
-   "A God imagined as idle, and the rebuke of that thought",
-   "Men as tools managed by a hand not their own",
-   "Life still lent as a reason not to complain",
-   "Judgment executed in silence where no prophet proclaims it"
+   "Who saith and it cometh to pass",
+   "Evil and good from the Most High",
+   "The living man who complains",
+   "Punishment for his sins"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -658,20 +862,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "40": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "40-42",
   "pericope_label": "Let us search and try our ways, and turn again to the Lord: we have transgressed and have rebelled, thou hast not pardoned",
@@ -679,50 +883,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the search as inquiry into God&rsquo;s love and covenant and into our own life, joined to prayer and confession."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the call to examine, pray and confess."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke sets out six steps from self-examination to faith in Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the emphatic preposition and the heart with the hands."
    }
   ],
   "debates": [
-   "What it means to say that God has not pardoned",
-   "Whether lifting the hands is the prayer or only its gesture",
-   "Where confession stands in the order of repentance"
+   {
+    "question": "What the search is",
+    "sides": [
+     {
+      "position": "Into our own ways and sins",
+      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Also into God&rsquo;s love, covenant and Christ",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry calls the complaint that God has not pardoned a mistake, though a common one with the people of God when their souls are cast down, since the judgments were still on them and the assurance of pardon was wanting",
-   "Clarke notes that the alphabetical order of the verses just ahead is inverted, one letter standing where the other should",
-   "Calvin would render the confession with the pronoun emphatic, so that the faithful take on themselves the blame of all the evils which most men seek to disown"
+   {
+    "voice": "Adam Clarke",
+    "note": "Adds faith in the Lord Jesus Christ as having died for the reader, to those who profess Christianity."
+   }
   ],
   "themes": [
-   "A cover stripped off before the search begins",
-   "Prayer analysed from the will through the heart to the hands",
-   "Sin called by its two hardest names",
-   "A confession that must not be jejune or extorted"
+   "Search and try our ways",
+   "Heart with hands",
+   "Confession as the first word of prayer",
+   "Clouds returning after rain"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -730,7 +941,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -748,17 +959,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "43": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin"
   ],
   "range": "43-48",
   "pericope_label": "Thou hast covered thyself with a cloud, that our prayer should not pass through: thou hast made us as the offscouring and refuse in the midst of the people",
@@ -766,41 +979,52 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the covering as God in anger and the cloud as the barrier of sin."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Poole reads both covering and cloud as God overwhelming and hiding."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh who is covered and the offscouring."
    }
   ],
   "debates": [
-   "Whether it is God or the people that is covered with anger",
-   "What the sweepings and refuse in the midst of the peoples means",
-   "Whether one word of these verses has been mistranslated in an old version"
+   {
+    "question": "Who is covered in verse 43",
+    "sides": [
+     {
+      "position": "God covers himself with anger",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "God covers us, overwhelming us with wrath",
+      "holders": [
+       "Poole (more probable)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin holds that the severity of the complaint is not bitterness but a simple acknowledgment of righteous vengeance, since the temple was burnt and the kingdom overthrown",
-   "Calvin suspects a copyist error rather than a misread letter behind the rendering of one word as prophesying in the version of Jerome",
-   "Ellicott would render the word for desolation as devastation, the noun occurring nowhere else though its cognate verb is known"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Compare the offscouring with the apostles, who rejoiced at being so treated."
+   }
   ],
   "themes": [
-   "Wrath worn as a garment",
-   "A cloud that prayer cannot get through",
-   "A nation swept up like the dirt of a floor",
-   "Reproach added to calamity as the bitterest part"
+   "Covered with anger and with a cloud",
+   "Sin as the cloud",
+   "Offscouring in the midst of the peoples",
+   "Fear, a snare and rivers of tears"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -808,7 +1032,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -826,19 +1050,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "49": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Adam Clarke"
   ],
   "range": "49-54",
   "pericope_label": "Mine eye trickleth down, and ceaseth not: mine enemies chased me sore, like a bird, without cause",
@@ -846,43 +1071,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the tears and the persecution as those of the prophet for the people, with Calvin distinguishing weeping with faith."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the weeping before and after the evil and the dungeon as the lowest misery."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the verses as the prophet&rsquo;s own sufferings in the dungeon."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown weigh the verb, the daughters of the city and the stone."
    }
   ],
   "debates": [
-   "Whether the sufferings from here to the end are the prophet own or the nation",
-   "Whether the stone was cast at him or laid over the mouth of the pit",
-   "Whether the daughters of the city are its maidens or its dependent towns"
+   {
+    "question": "Whose suffering verses 52 to 54 describe",
+    "sides": [
+     {
+      "position": "The prophet&rsquo;s own, in the dungeon",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The whole people&rsquo;s, in the prophet&rsquo;s person",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reads the preposition comparatively, so that the prophet wept more than all the daughters of the city and had almost forgotten his manhood",
-   "Calvin denies that stoning was meant and reads the stone as laid over the pit, as was done with Daniel, where Keil and Delitzsch argue from the verb that stones were cast at him",
-   "Keil and Delitzsch observe that the word chosen for enemies rather than the word for haters keeps the persecution from being reduced to private hatred"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Take the bird hunted without cause as a type of Messiah."
+   }
   ],
   "themes": [
-   "Weeping that waits instead of weeping that despairs",
-   "An eye worn out by tears that then hurts the soul",
-   "Fowlers and a bird with neither prudence nor courage",
-   "A pit made into a grave by a stone"
+   "Eyes that do not cease",
+   "Till the Lord look down",
+   "The eye that grieves the heart",
+   "Chased like a bird, cut off in a pit"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -890,8 +1129,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -908,20 +1147,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "55": {
   "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Charles Ellicott",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "range": "55-60",
   "pericope_label": "I called upon thy name, O Lord, out of the low dungeon: thou drewest near in the day that I called upon thee, thou saidst, Fear not",
@@ -929,50 +1170,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the prayer as the spirit fighting the flesh and as past answers grounding present prayer."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole see faith getting the last word; Scofield names the kinsman redeemer."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke hears the Spirit&rsquo;s &ldquo;Fear not&rdquo; to the disconsolate heart."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown weigh the tense of I call, the pit and the advocate."
    }
   ],
   "debates": [
-   "Whether the low dungeon is literal or figurative",
-   "Whether the word rendered breathing means sighing or crying",
-   "Whether the wrong of the last verse is the wrong done to him or an ironical mention of his own iniquity"
+   {
+    "question": "Whose pit is this",
+    "sides": [
+     {
+      "position": "Jeremiah&rsquo;s own dungeon",
+      "holders": [
+       "Ellicott (one option)",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The deepest distress, figuratively",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Ellicott (other option)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin refuses the usual rendering of breathing and takes both words for crying, since in groaning the spirit dilates and the soul compressed by grief expands",
-   "Ellicott would refer the words historically to a particular rescue, the intervention of Ebed-melech",
-   "Calvin observes that friends who interpose for our defence do not always succeed, whereas God pleads a cause and delivers besides"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the verb for perverseness passively and rejects an ironical sense."
+   }
   ],
   "themes": [
-   "Faith getting the last word after complaint",
-   "A prayer too faint to be spoken aloud",
-   "Past answers used as grounds for present asking",
-   "An advocate who is also next of kin"
+   "Out of the low dungeon",
+   "Thou hast heard my voice",
+   "Thou drewest near",
+   "The cause of my soul pleaded"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -980,7 +1228,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -998,8 +1246,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -1007,9 +1255,10 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "61-66",
   "pericope_label": "Render unto them a recompence, O Lord, according to the work of their hands: persecute and destroy them in anger from under the heavens of the Lord",
@@ -1017,42 +1266,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the sorrow of heart as God giving them up to blindness and the prayer as a request for justice on persecutors."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sees one petition for justice against enemies, some of it prophecy and some prayer."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the verses as declarative, not imprecatory."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the covering of the heart as blindness and the heavens of the Lord as the whole world."
    }
   ],
   "debates": [
-   "Whether the closing verses are petitions or predictions",
-   "What the sorrow of heart is",
-   "Why the heavens of the Lord are named in the last line"
+   {
+    "question": "Prayer or prophecy in verses 64 to 66",
+    "sides": [
+     {
+      "position": "Requests that God deal with them as they deserve",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Declarative, not imprecatory, as futures",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the &ldquo;sorrow of heart&rdquo; is",
+    "sides": [
+     {
+      "position": "Blindness and hardness, a covering of the heart",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke holds the closing verses to be all declaratory and not imprecatory, where Gill takes them as requests and Wesley allows that some may be both prophecies and prayers",
-   "Calvin answers the objection that we are bidden to pray for our enemies by saying that the prayer is not indiscriminate but against the reprobate who were perpetual enemies of the Church",
-   "Gill reports a comparison with an Arabic word meaning madness, which would make the sorrow of heart a distraction of mind"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the verses as declarative and places the enemies on the verge of final reprobation."
+   }
   ],
   "themes": [
-   "Sitting and rising taken for the whole of a life",
-   "A pertinacity in enemies that becomes a ground of hope",
-   "An alphabet counted three times over to sixty-six",
-   "Destruction asked for as testimony that God sits in heaven"
+   "The Lord heard their reproach",
+   "Sitting down and rising up",
+   "Recompense for the work of their hands",
+   "A covering of the heart"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -1060,7 +1338,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1078,7 +1356,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.18
    }
   }

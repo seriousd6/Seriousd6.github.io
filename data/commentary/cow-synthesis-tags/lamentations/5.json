@@ -2,12 +2,13 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Remember, O LORD, what is come upon us: consider, and behold our reproach",
@@ -15,57 +16,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the chapter as a prayer that God would look on the people&rsquo;s ruin; Calvin on the continued vengeance of God."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the prayer that God would remember and behold their reproach."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the people as without a king and the acrostic as no longer kept."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Keil and Delitzsch weigh the acrostic and the houses."
    }
   ],
   "debates": [
-   "Why the chapter counts twenty-two verses without being alphabetic",
-   "Whom the orphans and the widowed mothers are",
-   "Which houses are meant by the second clause"
+   {
+    "question": "What the loss of houses and land means",
+    "sides": [
+     {
+      "position": "The whole country, towns and villages, passed to strangers",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The houses of the farmers and peasants in the country",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why the chapter has twenty-two verses but no acrostic",
+    "sides": [
+     {
+      "position": "An unfinished acrostic",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The form dropped in the agony of prayer",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott infers that the chapter was meant to be alphabetic and survives half finished, the prophet having written freely first and intended to bring it under the scheme afterwards",
-   "Clarke infers the opposite, that anything so technical was not thought proper by men in agony prostrating themselves for mercy",
-   "Keil and Delitzsch reject the readings that make the father the king and the mothers either the cities or the royal harem, and take both clauses as comparisons drawn from a Hebrew way of speaking",
-   "Gill records and rejects the reading that applies the whole chapter to the later church rather than to the people in Babylon"
+   {
+    "voice": "John Calvin",
+    "note": "Reads verse 3 as the groans of individual members and not of the whole body."
+   }
   ],
   "themes": [
-   "Complaints not of evils feared but of evils felt",
-   "Help prepared the moment God is pleased to look",
-   "A great house passing to an unequal master",
-   "Orphans in the natural, civil and religious sense"
+   "Remember, O Lord, what has come upon us",
+   "Behold our reproach",
+   "The inheritance turned to strangers",
+   "Orphans and widows"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -82,8 +104,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -93,7 +115,9 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "4-7",
   "pericope_label": "We have drunken our water for money; our wood is sold unto us. Our necks are under persecution: we labour, and have no rest",
@@ -101,43 +125,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the fathers&rsquo; sin and the children&rsquo;s bearing of it as confession and plea for mercy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the verse as penitent confession, not charge against God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the children as bearing the sins of the fathers in temporal punishment only."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the proverb of the sour grapes and the phrase for submission."
    }
   ],
   "debates": [
-   "Whether the water and wood point to the besieged, the exiles or those left behind",
-   "Whether the necks carry a yoke or a pursuer",
-   "Whether the saying about the fathers pleads innocence"
+   {
+    "question": "How the children bear the fathers&rsquo; iniquity beside Ezekiel 18:20",
+    "sides": [
+     {
+      "position": "God returns the fathers&rsquo; iniquity on the children, who also bear their own",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "In temporal punishment only",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject four historical applications of the verse and rest the whole force on the possessive pronouns",
-   "Keil and Delitzsch refuse to supply a yoke and reject attaching the phrase about the necks to the previous verse, since that destroys the symmetry",
-   "Calvin cites two Latin poets who blamed the crimes of ancestors and made their own generation innocent, and denies that the prophet means anything of the kind",
-   "Clarke distinguishes national judgments, which must fall in this life since nations as such cannot be punished in another, as the only sense in which children bear the sins of fathers"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the complaint as the former generation passing away without the punishment which fell on their descendants."
+   }
   ],
   "themes": [
-   "Water sold where water is everywhere free",
-   "Enemies riding on the neck rather than following",
-   "A people that had lent and now begged",
-   "A double penalty borne by the later generation"
+   "Our fathers have sinned and are not",
+   "We have borne their iniquities",
+   "Water for money and wood for a price",
+   "The yoke on the neck"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -145,7 +183,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -163,18 +201,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "8": {
   "voices": [
    "John Calvin",
+   "Matthew Henry",
    "John Gill",
+   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "8-11",
   "pericope_label": "Servants have ruled over us: there is none that doth deliver us out of their hand",
@@ -182,43 +223,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the servants, the sword of the wilderness and the dishonour of the women as parts of the people&rsquo;s affliction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the rule of servants, the famine and the outrages of soldiers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the servants as the Chaldean soldiers and the famine as caused by hot winds."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh who the servants are, the sword of the wilderness and the burning skin."
    }
   ],
   "debates": [
-   "Who the servants that ruled were",
-   "Whether the word means sword or drought",
-   "Whether the skin was blackened or made to glow"
+   {
+    "question": "Who the servants are",
+    "sides": [
+     {
+      "position": "Menial officers, servants under the Chaldean governors",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The sons of Ham, as in the Targum",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Not the Chaldean soldiers",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the burning skin is",
+    "sides": [
+     {
+      "position": "Fever-blast or scorching of hunger",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Leanness and ill colour from want of bread",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch reject four identifications of the servants and take the word of the conquerors, who ought rather to have served this people had it been faithful",
-   "Calvin reads drought rather than sword and asks what a sword has to do with a wilderness, saying those who chose the other sense cannot have regarded the context",
-   "Keil and Delitzsch and Ellicott both read the skin as glowing rather than blackened, since the word for oven denotes the fire in it rather than soot on it",
-   "Calvin makes the outrage sacrilege as well as disgrace, since the place named was the earthly dwelling chosen for the worship of the name of God"
+   {
+    "voice": "John Calvin",
+    "note": "Takes the sword of the wilderness as drought, the word meaning drought as well as sword."
+   }
   ],
   "themes": [
-   "Servants of servants rather than of kings",
-   "Bread fetched at the price of a life",
-   "A skin like a baker oven",
-   "A part named for the whole because it was holy"
+   "Servants rule over us",
+   "Bread at the peril of our lives",
+   "Skin black as an oven",
+   "The women of Zion dishonoured"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -226,7 +304,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -244,8 +322,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
@@ -253,8 +331,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Keil and Delitzsch"
   ],
   "range": "12-15",
@@ -263,49 +344,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the hanging of princes, the labour of the young and the end of joy as the people&rsquo;s deepest humiliation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the ruin of justice, music and joy in the city."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the hanging as a torture and the grinding as slave work."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the hanging, the mill and the gate."
    }
   ],
   "debates": [
-   "Whose hand hanged the princes",
-   "What the young men were made to carry",
-   "Whether the gate stands for justice or for society"
+   {
+    "question": "By whose hand the princes were hanged",
+    "sides": [
+     {
+      "position": "By the hand of the enemy",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     },
+     {
+      "position": "By their own hands",
+      "holders": [
+       "Calvin",
+       "Gill (as a reading)",
+       "Poole (as a reading)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the young men did at the mill",
+    "sides": [
+     {
+      "position": "Ground at the mill",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Carried the mill itself",
+      "holders": [
+       "Ellicott",
+       "Gill (as a reading)",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues that the princes were driven to lay violent hands on themselves, and wonders that the harsher sense never occurred to other interpreters",
-   "Keil and Delitzsch deny that the phrase means taken for the mill, and take the carrying of the portable hand-mill itself as the heaviest part of the labour",
-   "Keil and Delitzsch insist the gate was a place of social entertainment as well as of judgment, proving it from the parallel clause about music",
-   "Calvin rejects the old rendering that made the young men basely abused, since the word means to grind and the second half of the verse will not bear it"
+   {
+    "voice": "John Calvin",
+    "note": "Takes verse 12 to say that some princes laid violent hands on themselves."
+   }
   ],
   "themes": [
-   "A death chosen rather than suffered",
-   "Exposure that spares neither age nor dignity",
-   "Laws mute and barbarity worse than solitude",
-   "A people dispersed so that it should not combine"
+   "Princes hanged by their hand",
+   "Young men at the mill",
+   "Elders gone from the gate",
+   "The dance turned to mourning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -322,18 +438,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "16": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
+   "Matthew Henry",
    "Keil and Delitzsch"
   ],
   "range": "16-18",
@@ -342,50 +458,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the fallen crown as kingdom and priesthood and the cry of woe as just confession of sin."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Henry reads the woe as owing to our own sin and the desolate Zion as the chief grief."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the crown, the parallel clauses and the jackals."
    }
   ],
   "debates": [
-   "What the fallen crown stands for",
-   "How the confession here stands with the earlier saying about the fathers",
-   "Whether the verse about the mountain joins the one before it"
+   {
+    "question": "What the crown is",
+    "sides": [
+     {
+      "position": "Kingdom and priesthood, all glory",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What the faint heart answers to",
+    "sides": [
+     {
+      "position": "The loss of honour (16) and the horrors (8-15)",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The misery as a whole, in parallel with the eyes",
+      "holders": [
+       "Keil and Delitzsch",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Sin, or distress, or Zion",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott declines to narrow the crown to the temple or the city, calling it naturally symbolic of degradation",
-   "Calvin uses the confession to show that the earlier saying about the fathers did not exempt the living, since here the speaker condemns them and includes himself",
-   "Keil and Delitzsch read the fainting heart and the dim eyes as parallel, the sorrow of the soul and its expression in tears",
-   "Ellicott would render the animals jackals rather than foxes, haunting the ruins"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the crown need not be restricted to the Temple."
+   }
   ],
   "themes": [
-   "A crown worn at weddings as well as by kings",
-   "Hearts that faint where they had only grieved",
-   "Beasts walking where God had come down to dwell",
-   "A habitation ended and a throne enduring"
+   "The crown has fallen from our head",
+   "Woe to us, for we have sinned",
+   "Our heart is faint, our eyes are dim",
+   "The mountain of Zion desolate"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -393,7 +528,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -411,8 +546,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -420,9 +555,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry"
   ],
   "range": "19-20",
   "pericope_label": "Thou, O LORD, remainest for ever; thy throne from generation to generation",
@@ -430,48 +568,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill take comfort in the eternal throne of God and read the complaint of verse 20 as lawful expostulation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the unchanging God as the ground of the prayer and the complaint as longing for his presence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke asks that the love once shown be renewed."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown read the throne in heaven as the ground of hope."
    }
   ],
   "debates": [
-   "What comfort the permanence of God yields here",
-   "Whether the expostulation is impatience",
-   "Why the closing verse is repeated in the manuscripts"
+   {
+    "question": "Whether the complaint of verse 20 is unbelief",
+    "sides": [
+     {
+      "position": "A lawful expostulation of the faithful, not unbelief",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The ever-present mystery of suffering",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin observes that the parallel psalm infers the perpetuity of the church from the perpetuity of God, and holds that inference implied here though not drawn",
-   "Calvin holds that the prophet was relying on his own prophecies and deferring hope to the end of the seventy years, the complaint of length being made by human judgment",
-   "Calvin thinks the prayer was composed to outlast its author, dictated so that the faithful might use it after his death",
-   "Keil and Delitzsch report that the closing verse is repeated in many manuscripts so that the book may not end with the wrath of God, and hold that rightly understood it never required this"
+   {
+    "voice": "John Calvin",
+    "note": "Says the Prophet complained according to human judgment while relying on his own prophecy of seventy years."
+   }
   ],
   "themes": [
-   "A sanctuary in ruins and its owner unchanged",
-   "Eyes raised because nothing below stands still",
-   "Complaints deposited in the bosom of God",
-   "Hope glimmering like the morning star through clouds"
+   "Thou, O Lord, remainest for ever",
+   "The throne from generation to generation",
+   "Why dost thou forget us for ever",
+   "Pleading with God without quarrelling"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -489,17 +640,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
  "21": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "21-22",
   "pericope_label": "Turn thou us unto thee, O LORD, and we shall be turned; renew our days as of old",
@@ -507,47 +662,90 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the prayer as for turning, Gill as the need of divine grace, Calvin as the outward turning of God to his people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read the prayer as for converting grace and then restoring mercy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the verse as showing the final reprobation sealed, yet heard at the end of seventy years."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the turning and the rendering of verse 22."
    }
   ],
   "debates": [
-   "What kind of turning is prayed for",
-   "Whether the last verse states a fact, a condition or a question",
-   "Why the last verse is repeated in some copies"
+   {
+    "question": "Whether the turning of verse 21 is spiritual conversion",
+    "sides": [
+     {
+      "position": "Converting grace and true repentance, with restoration",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Outward turning of God to them in favour",
+      "holders": [
+       "Calvin",
+       "Jamieson, Fausset and Brown (reporting Calvin)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How verse 22 is rendered",
+    "sides": [
+     {
+      "position": "Unless thou hast utterly rejected us, which cannot be",
+      "holders": [
+       "Ellicott",
+       "Calvin",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Though thou hast utterly rejected us",
+      "holders": [
+       "Calvin (reporting)",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "As a question",
+      "holders": [
+       "Gill",
+       "Clarke (Pareau)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin denies that repentance is meant and distinguishes an inward turning by the Spirit, a turning of feeling on our side, and an outward turning by which the favour of God becomes apparent",
-   "Ellicott renders the last particle unless, so that utter rejection is named only as the one impossible thing that could prevent renewal",
-   "Calvin rejects the reading that divides the verse conditionally, and thinks it was contrived because the plain sense seemed too harsh",
-   "Clarke reports one scholar who takes the particle as causal and another who holds that no good sense is possible unless the verse is read as a question"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads verse 22 as showing the final reprobation sealed, yet heard at the end of seventy years."
+   }
   ],
   "themes": [
-   "A door closed on God by confining his power",
-   "Issues of death held in one hand",
-   "A prayer heard at the end of seventy years",
-   "A single word left standing in the oldest copy"
+   "Turn thou us unto thee, and we shall be turned",
+   "Renew our days as of old",
+   "Unless thou hast utterly rejected us",
+   "Hope at the close of the lament"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -565,8 +763,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  }

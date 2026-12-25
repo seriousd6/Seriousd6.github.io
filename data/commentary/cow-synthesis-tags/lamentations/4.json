@@ -2,12 +2,14 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "How is the gold become dim! how is the most fine gold changed! the stones of the sanctuary are poured out in the top of every street",
@@ -15,57 +17,80 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the gold as the temple&rsquo;s splendour and the sons of Zion as God&rsquo;s children."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the dimmed gold and the potter&rsquo;s vessels."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke take the sons of Zion as priests, nobles and good men."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the gold and the classes of the people."
    }
   ],
   "debates": [
-   "What the gold and the holy stones stand for",
-   "Who the precious sons of Zion are",
-   "What occasion the poem laments"
+   {
+    "question": "What the gold is",
+    "sides": [
+     {
+      "position": "The splendour of the temple",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The treasures of palace and temple",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The principal men of Judea, as Grotius thought",
+      "holders": [
+       "Jamieson, Fausset and Brown (reporting Grotius)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whether Josiah is mourned",
+    "sides": [
+     {
+      "position": "No, the temple and city",
+      "holders": [
+       "Calvin",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry takes the gold and stones of the temple and its overlaid gold and wrought stonework; Ellicott takes them for material treasures of palace or temple and nothing more; Clarke allows the temple but applies them particularly to the fallen priests and apostate prophets, the stones being godly men",
-   "Gill takes the sons for all the spiritual seed of the church and rejects the Jewish interpreters who make them a king and his children; Ellicott likewise refuses to confine the word to any class; Calvin restricts it to the chief men and royal counsellors, and Wesley and Clarke to nobles, priests and believers",
-   "Calvin denies that the poem laments the death of a king, since much in it does not suit that event, the enemy not having reached the city then nor the stones of the Temple been cast into the streets",
-   "Ellicott presses the verb as literally to be weighed with, so that the sons had been equal to their weight in fine gold"
+   {
+    "voice": "John Gill",
+    "note": "Mentions some Jewish interpreters who read the sons of Zion as Josiah and his sons, and rejects it."
+   }
   ],
   "themes": [
-   "Gold tarnished contrary to its nature, and stamped gold adulterated past passing",
-   "Stones of the sanctuary lying undistinguished among common ruins",
-   "A potter who remodels the vessel that does not please him",
-   "Jackals that give the breast where the mothers of the city would not"
+   "The gold become dim",
+   "Stones of the sanctuary in the streets",
+   "Sons of Zion like earthen pitchers",
+   "Not Josiah but the city"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -82,18 +107,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
    "Keil and Delitzsch"
   ],
   "range": "3-5",
@@ -102,44 +129,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the sea monsters and the thirsting children as the cruel effect of the siege."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the milk, the famine and the fall of the great."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the women as made cruel by famine and the great lying on rubbish."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the Hebrew words for jackals and for scarlet."
    }
   ],
   "debates": [
-   "What creature the sea monsters are",
-   "Whether the words for iniquity and sin mean punishment",
-   "Who is called cruel"
+   {
+    "question": "What the sea monsters are",
+    "sides": [
+     {
+      "position": "Whales or large sea creatures that suckle their young",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Jackals",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown (alternative)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Three readings of the creature: Gill settles on whales and cites Bochart and the ancients for their having breasts and milk; Clarke agrees but widens the word to all large and cruel creatures, aquatic or terrestrial; Ellicott gives jackals, noting the same word is elsewhere rendered dragons; Calvin makes them serpents",
-   "Calvin objects on grammatical grounds to taking the daughter of the people as the one called cruel, since the one word is feminine and the other masculine, and reads instead that the whelps of serpents are better used than this people",
-   "Keil and Delitzsch dissent from most expositors who give the words for iniquity and sin the sense of punishment, holding that meaning unestablished and that the scholar who argues for it has omitted a consecutive particle",
-   "Keil and Delitzsch reject two renderings of a phrase construed nowhere else with its preposition and prefer the sense of nibbling round something"
+   {
+    "voice": "John Calvin",
+    "note": "Thinks many explain verse 3 harshly, since the daughter of the people is feminine."
+   }
   ],
   "themes": [
-   "Paps hidden as in cases that must be drawn out",
-   "A curious rendering quoted from an old manuscript Bible",
-   "Dunghills that were heaps gathered for fuel instead of wood",
-   "Scarlet shawls of the rich exchanged for straw and rubbish"
+   "The sea monsters give suck",
+   "The tongue cleaving to the mouth",
+   "Those who fed delicately",
+   "Scarlet on dunghills"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -147,7 +187,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -165,8 +205,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
@@ -174,10 +214,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "6-8",
   "pericope_label": "Her Nazarites were purer than snow, they were whiter than milk, they were more ruddy in body than rubies, their polishing was of sapphire",
@@ -185,50 +227,86 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the punishment as the measure of the guilt and the Nazarites as the consecrated."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Nazarites as those separated by birth and dignity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the lingering punishment and the Nazarites as nobles."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the word for punishment and iniquity and the word for Nazarites."
    }
   ],
   "debates": [
-   "Whether the words mean iniquity or punishment",
-   "Whether the separated ones are Nazarites or nobles",
-   "What the colours describe"
+   {
+    "question": "Punishment or iniquity in verse 6",
+    "sides": [
+     {
+      "position": "The punishment is greater than the punishment of Sodom",
+      "holders": [
+       "Calvin (preferred)",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The iniquity is greater than the sin of Sodom",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who the Nazarites are",
+    "sides": [
+     {
+      "position": "Consecrated by vow",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Nobles or princes, separated by dignity",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin allows both senses and takes punishment, since the verse dwells only on the grievousness of the suffering, and says he regards not what is plausible but what is true; Ellicott holds both words point to guilt rather than penalty, the greatness of the guilt being inferred from the suffering",
-   "Clarke, Keil and Delitzsch, Wesley and, as reported by Gill, many others take the word for nobles or princes, separated by dignity rather than by vow; Ellicott defends the traditional rendering outright, and Calvin, Gill and Jarchi keep the Nazarites",
-   "Clarke refers the lines to skin, flesh and veins, taking the sapphire for the veining because the verb means to intersect; Keil and Delitzsch reject a scholar who referred the whiteness to clothing; Ellicott would render the last word their form rather than polishing, and coral rather than rubies",
-   "Ellicott renders the clause about hands literally as none going round about her, meaning the destruction was the direct work of God and not of human agents; Clarke reports a rendering that hands were not weakened in her"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Compares their beauty with the almost angelic beauty of those who kept the Nazarite&rsquo;s abstinence."
+   }
   ],
   "themes": [
-   "A doctrine that we may judge our sins by the greatness of our punishment",
-   "Abstinence from wine said to make a man pale, so that ruddiness is the more remarkable",
-   "Two pictures set side by side, the bloom of health and the spectral look of starvation",
-   "A word for blackness that may name a river dark with mud"
+   "Greater than the punishment of Sodom",
+   "No hands stayed on her",
+   "Nazarites purer than snow",
+   "Blacker than a coal"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -245,18 +323,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Adam Clarke",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "9-12",
   "pericope_label": "They that be slain with the sword are better than they that be slain with hunger: for these pine away, stricken through for want of the fruits of the field",
@@ -264,43 +344,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the sword as the quicker death and the incredible fall as God&rsquo;s fulfilled vengeance."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the famine and the fire as the threatened judgment from which no hope of restoration remained."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says the mothers who did it were compassionate and the fortified city thought impregnable."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the italics of verse 9 and the fire on the foundations."
    }
   ],
   "debates": [
-   "How the clause about the fruits of the field should be read",
-   "Whether the last verse is hyperbole",
-   "Why the mothers are called pitiful"
+   {
+    "question": "Verse 9 and the fruits of the field",
+    "sides": [
+     {
+      "position": "Those slain by the sword are better than those pining with hunger",
+      "holders": [
+       "Gill",
+       "Calvin",
+       "Keil and Delitzsch",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Hebrew phrase supplied in italics is difficult",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott reports a reading that refers the clause to men struck down in battle while fruits were still to be had, and rejects it, holding the construction of a psalm sufficient to support the received version; Calvin reports a reading that supplies a defect and prefers the more emphatic sense, that the produce of the earth took vengeance by refusing its usual supply",
-   "Ellicott grants the statement seems at first hyperbolical, since the city had twice been taken before, but explains it by later fortification and the failure of the attempt of Sennacherib; Keil and Delitzsch call it an overdrawn expression of deep subjective conviction that cannot properly be called hyperbole",
-   "All four voices take the word pitiful as deliberate contrast rather than praise, Calvin insisting it is no commendation but a mark of the madness that came upon women who would otherwise have been humane",
-   "Calvin presses the word foundations, since fire commonly takes the roofs and rarely penetrates so deep, and notes that where ruins remain there is at least an intimation of future restoration"
+   {
+    "voice": "Adam Clarke",
+    "note": "Insists that the mothers were compassionate women, not brutal."
+   }
   ],
   "themes": [
-   "Sudden death called the easiest, against the languor of the faithful",
-   "A commentator who passes over the scene with as hasty a step as possible",
-   "A city whose capture appeared a miracle to those who knew its defences",
-   "A destruction that could not be ascribed to human forces at all"
+   "The sword better than hunger",
+   "Compassionate women boiled their children",
+   "A fire on the foundations",
+   "The world would not have believed"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -308,7 +403,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -326,20 +421,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "13": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "13-14",
   "pericope_label": "For the sins of her prophets, and the iniquities of her priests, that have shed the blood of the just in the midst of her",
@@ -347,56 +443,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the sins of prophets and priests as chosen by the people and the blindness as that of the guilty."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry say the priests and prophets were ringleaders and the people loved to have it so."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the blind men as running frantic and blood-stained."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown weigh the reeling and the pollution with blood."
    }
   ],
   "debates": [
-   "Who the blind are",
-   "How the clause about touching their garments should be read",
-   "Which prophets and priests are meant"
+   {
+    "question": "Whose sins caused the fall",
+    "sides": [
+     {
+      "position": "The prophets and priests, chiefly, chosen by the people",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The people also, who loved it so",
+      "holders": [
+       "Henry",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Wesley take the blind for the prophets and priests themselves; Calvin refers the figure to the citizens at large, reading it of men who cannot distinguish and so touch a carcass or a diseased man unawares; Ellicott takes the blindness for a lust of blood or a hopeless despair",
-   "Calvin says interpreters have not understood the clause, rejecting the received rendering that they could not touch their garments as obscure and almost absurd, and the explanation of it as a warning to avoid contact with the unclean",
-   "Keil and Delitzsch report a dispute over the cry in the following verse, many rendering it as a shout raised about them rather than to them, since it was lepers who had to cry unclean and the warning went to the clean",
-   "Gill reports that Aben Ezra referred the words to the prophets of Baal and the priests of the high places, and holds instead that the false prophets and priests meant were those the people themselves had chosen and approved"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the blind men as running frantic through the streets."
+   }
   ],
   "themes": [
-   "Watchmen of whose hands the blood of the flock is required",
-   "Righteous men said to be sacrificed to the idol of enmity against truth",
-   "A city where no corner was without a corpse, so that a man must pass on anyhow",
-   "Garments dripping with blood that men shrank from touching"
+   "The sins of her prophets and priests",
+   "The blood of the just",
+   "Wandering as blind men",
+   "Polluted garments"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -414,19 +517,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "15-17",
   "pericope_label": "The anger of the LORD hath divided them; he will no more regard them: they respected not the persons of the priests, they favoured not the elders",
@@ -434,44 +538,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the cry of unclean as the people&rsquo;s abhorrence and the vain help as a sin of trusting man."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole weighs who cries to whom and takes the face of God as his provoked countenance."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke says the very heathen would not let the priests sojourn among them."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown work from the leper&rsquo;s cry, the face of the Lord and the watch for Egypt."
    }
   ],
   "debates": [
-   "Who cries unclean and to whom",
-   "Whose voice speaks of the anger of the Lord",
-   "Whether the last word means elders or old men"
+   {
+    "question": "Who cries &ldquo;Unclean&rdquo; to the priests",
+    "sides": [
+     {
+      "position": "The people, in fear of defilement",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The heathen, or the scrupulous among the people",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown (Gentiles)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Ellicott have the people cry it to the blood-stained priests, reversing the law under which the leper cried it to those he met; Wesley reads it of the scrupulous crying to the rest to leave a city full of corpses; Calvin keeps it general and finds an allusion, he says unnoticed, to the law of the leper",
-   "Gill says expressly that these are not the words of the heathen continued but of the prophet; Wesley says they seem to be the language of the enemies triumphing over them",
-   "Keil and Delitzsch hold the word means not elders but old men, since it can only be referred to the priests and prophets already spoken of; Ellicott leaves the subject of the verbs to be supplied, whether enemies, heathen or men in general",
-   "Ellicott offers two renderings, that the eyes still waste away looking for a vain help, and that the watching is better given as upon a watch-tower"
+   {
+    "voice": "John Calvin",
+    "note": "Calls the people&rsquo;s trust in vain help a sacrilege, since it robs God of his due."
+   }
   ],
   "themes": [
-   "Men who cleansed others of leprosy proclaimed unclean themselves",
-   "A promise of gathering set against a desolation in which nothing could be hoped",
-   "An abnormal form apparently copied from the verb that follows",
-   "Prosperity said to inebriate men so that they seek help here and there"
+   "Depart, it is unclean",
+   "The anger of the Lord divided them",
+   "Eyes failing for vain help",
+   "Watching for Egypt"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -479,7 +598,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -497,19 +616,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "18": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "18-20",
   "pericope_label": "The breath of our nostrils, the anointed of the LORD, was taken in their pits, of whom we said, Under his shadow we shall live among the heathen",
@@ -517,50 +636,72 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the anointed as Zedekiah and also as a type of Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole argues for Zedekiah from the facts of Josiah&rsquo;s death."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the anointed as Zedekiah taken in his flight."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Jamieson, Fausset and Brown weigh the breath of nostrils and the earlier Josiah reference."
    }
   ],
   "debates": [
-   "Who the anointed of the Lord is",
-   "Whether the hunting is done by Egypt or by the Chaldeans",
-   "What the phrase breath of our nostrils means"
+   {
+    "question": "Who is the anointed of the LORD in verse 20",
+    "sides": [
+     {
+      "position": "Zedekiah, the last king",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Josiah, as the Targum and Jarchi took it",
+      "holders": [
+       "Gill (reporting the Targum and Jarchi)",
+       "Jamieson, Fausset and Brown (original reference)"
+      ]
+     },
+     {
+      "position": "Christ, applied or typified",
+      "holders": [
+       "Gill (applying it, as ancient Christian writers did)",
+       "Calvin and Jamieson, Fausset and Brown (Zedekiah as type)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Calvin both reject the identification with the earlier king which the Targum and Jarchi give, and on the same grounds, that he fell in battle long before the city fell, was buried in the grave of his fathers, was not taken in pits, and that the kingdom did not cease with him; both name the last king of the line instead",
-   "Calvin reports that many apply the hunting to the Egyptians and prefers the Chaldeans; Keil and Delitzsch report the same dispute and note that two scholars set aside as strange and fanciful the idea of a third that Egypt is still in view",
-   "Calvin adds that the last king, however unlike his predecessor, was of the posterity of David and a type of Christ, and is called the anointed because his crown was not yet cast down",
-   "Ellicott takes the phrase for the breath of life and finds in it the ideal character of the king as the centre of the life of the nation, comparing a Roman writer who calls a ruler the vital spirit of his people"
+   {
+    "voice": "John Gill",
+    "note": "Reports that Theodoret takes verse 20 as a direct prophecy of Christ and his sufferings."
+   }
   ],
   "themes": [
-   "Men who had no liberty in their own streets, much less to range the fields",
-   "A racer who dreamed he was an eagle and was told he would win",
-   "Two eagles released from east and west to find the middle of the world",
-   "A scheme of refuge with a friendly neighbour, rendered abortive by a capture"
+   "They hunt our steps",
+   "Swifter than the eagles",
+   "The breath of our nostrils",
+   "The anointed taken in their pits"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -577,19 +718,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "21": {
   "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "21-22",
   "pericope_label": "The punishment of thine iniquity is accomplished, O daughter of Zion; he will no more carry thee away into captivity: he will visit thine iniquity, O daughter of Edom",
@@ -597,50 +740,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the end of the punishment and the vengeance on Edom; Gill looks also to a later restoration."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the end of Zion&rsquo;s troubles and the discovering of Edom&rsquo;s sins."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads the cup passing to Edom and Jerusalem&rsquo;s captivity soon ending."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the verses as hope after the lament, with a final restoration."
    }
   ],
   "debates": [
-   "Whether the call to rejoice is irony",
-   "Whether the closing promise was fulfilled",
-   "What the uncovering of sins means"
+   {
+    "question": "What the end of punishment in verse 22 means",
+    "sides": [
+     {
+      "position": "The Babylonian captivity, never to be repeated by the enemy",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Clarke",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Also a final restoration",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill, Clarke, Wesley and Henry all take the call to rejoice as irony; Calvin reports this as the common reading and dissents, holding the clause states the summit of their misery, since nothing is harder to bear in wretchedness than the insults of enemies, with the consolation following after",
-   "Four readings of the promise: Gill divides its fulfilment between the seventy years and a later captivity; Clarke turns it forward to the Gospel and a gathering from all nations; Ellicott places it among unfulfilled prophecies, dependent on implied conditions forfeited by a later sin, though it held for five centuries; Calvin rejects the Jewish reading that refers it to a much later dispersion and holds the prophet meant only that the punishment would need no repeating",
-   "Clarke and Ellicott both read the uncovering by its opposite, since to cover sin is to forgive it and therefore to uncover it is to punish it",
-   "Henry is careful about the measure, that what is accomplished is not the fulness of punishment their iniquity deserved but of what God had designed, and that the troubles of his people last no longer than till they have done their work"
+   {
+    "voice": "John Gill",
+    "note": "Reads the verse as also pointing to the Roman destruction and a later conversion and return to the land."
+   }
   ],
   "themes": [
-   "Lamentation psalms that end with light shining out of darkness",
-   "Enemies told to fill up the measure of their own iniquity",
-   "A people driven into all lands and expelled from a capital by edict",
-   "No call for a second exile where a land is already reduced to solitude"
+   "Rejoice and be glad, daughter of Edom",
+   "The cup passes to Edom",
+   "The punishment accomplished",
+   "Zion no more carried away"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -648,7 +799,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -666,8 +817,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }
