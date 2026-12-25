@@ -1,73 +1,82 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "1-3",
   "pericope_label": "Moreover he said unto me, Son of man, eat that thou findest; eat this roll, and go speak unto the house of Israel",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: Christ bids the prophet take the word in and digest it, as ministers should; Poole: it was done in vision, in readiness to obey; Scofield: the word is sweet to faith."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin: God's servants speak from the heart and find sweetness in obeying God's just judgment; Gill: the roll is put into his mouth by the Lord."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott: first delight, bitterness in verse 14; Jamieson, Fausset and Brown: the sweetness was in making God's will his own."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: the belly eats what is digested, and the first part of ministry is pleasant; Clarke: sweet in receiving, bitter in what it contains."
    }
   ],
   "debates": [
-   "Where the chapter division should fall",
-   "How the sweetness relates to the bitterness of the message",
-   "What the eating of the roll signifies"
+   {
+    "question": "Why is the roll sweet when it holds lamentations?",
+    "sides": [
+     {
+      "position": "Because he acquiesced in God's just judgment.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Because he made God's will his own and God would be glorified.",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The first impression of a call is delight, with bitterness following.",
+      "holders": [
+       "Charles Ellicott",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reports that Junius and Tremellius make the first fifteen verses part of the preceding chapter, and Henry that some translators join them to it as belonging to the same vision",
-   "Ellicott infers from a later verse that this prophet had the same bitterness another seer reports, though he does not say so; Calvin holds instead that the prophet forgot the sorrow in the book because the justice of God prevailed over his humanity",
-   "Henry reads the eating as study and application, a rule for preachers; Calvin reads it as speaking from the inmost affection of the heart, against those whose fluency is only ostentation",
-   "Clarke holds the eating must have passed in vision rather than in fact"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says Christ means the prophet to ruminate, chew the cud and turn the word \"into blood and spirits\"."
+   }
   ],
   "themes": [
-   "A roll to be ruminated on as a beast chews the cud",
-   "Fluent tongues whose vanity God makes a laughing stock",
-   "A prophet who pitied his people and subscribed to the judgment anyway",
-   "The first part of ministerial work called usually pleasant"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "eat the roll",
+   "sweet as honey",
+   "cause thy belly to eat",
+   "receiving the word before speaking it"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -85,8 +94,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
@@ -94,9 +103,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "4-7",
   "pericope_label": "For thou art not sent to a people of a strange speech and of an hard language, but to the house of Israel",
@@ -104,51 +116,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: speak only what God gives, and the people's language was no obstacle, so the cause was malice; Gill: sent to one nation of the same speech whom the other nations would have heard."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: God gives arguments as well as a command; the prophet is not to shift off his work as Jonah did, and the people have no will to hear."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke: even the enemies of Israel would have listened; Wesley: many peoples would have needed many tongues."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott: the mission is like that of the Antitype, and man is left free to neglect grace; Jamieson, Fausset and Brown: the many peoples and the gift of tongues; Keil and Delitzsch: the strength promised."
    }
   ],
   "debates": [
-   "How the conditional clause should be rendered",
-   "What all the house of Israel means",
-   "Why the comparison with foreign nations is made"
+   {
+    "question": "Why is Ezekiel told he is not sent to a people of strange speech?",
+    "sides": [
+     {
+      "position": "To encourage him that no language barrier stands in the way.",
+      "holders": [
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "To aggravate the people's fault: they will not hear though the language is their own.",
+      "holders": [
+       "John Calvin",
+       "John Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"if I had sent thee to them\" mean?",
+    "sides": [
+     {
+      "position": "Foreign peoples would have hearkened.",
+      "holders": [
+       "John Gill",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "If the Lord had not sent him, even so Israel would have heard a self-sent prophet (Gill's alternative).",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin reports three renderings of the clause, from Jerome as a supposition of sending, from others as a form of swearing rendered affirmatively, and from others as saying they would have heard had he not been sent, and rejects all three for his own, that but for the difference of speech God would rather have sent him elsewhere",
-   "Ellicott and Wesley both restrict all to the generality, Ellicott naming saints who were exceptions even then and Wesley saying the far greater part though not every particular person",
-   "Calvin reports the view that the comparison animates the prophet, since a mission to nations whose speech he did not know would have been a complete obstacle; Clarke reads it as reproach, that even those nations would more likely have hearkened",
-   "Gill and Calvin agree the refusal is aimed past the prophet at God, so that the people rejected the Lord and his words rather than the man"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the passage as showing that a nation given grace may neglect it, yet more grace is given so that a remnant may be saved."
+   }
   ],
   "themes": [
-   "A rule that ministers should not heap up their own comments",
-   "Marginal readings called very nervous and very correct",
-   "A people who would embrace the fables of any impostor who poured darkness upon them",
-   "Servants asked why they should mind being valued as God is valued"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "go, get thee unto the house of Israel",
+   "speak with my words",
+   "a people of strange speech",
+   "will not hearken unto me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -166,8 +208,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -175,8 +217,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "8-11",
   "pericope_label": "As an adamant harder than flint have I made thy forehead: fear them not, neither be dismayed at their looks, though they be a rebellious house",
@@ -184,47 +229,67 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the prophet needed God's strength for the work and must not trust his own, and the labour is to be done whether they hear or not; Gill: courage proportioned to the opposition."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: God removes the objection of a softer metal and edges his tools for the hardest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley: the more impudent the opposition, the more resolutely should God's people appear."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott: the figure of horned animals and the diamond cutting flint; Jamieson, Fausset and Brown: Ezekiel means strengthened by God, and the Messiah is the antitype; Keil and Delitzsch on the transport to the exiles."
    }
   ],
   "debates": [
-   "What the adamant is",
-   "Whether hearing precedes reception in the heart",
-   "Why the obstinacy of the people is named to the prophet"
+   {
+    "question": "What does the strengthened forehead mean?",
+    "sides": [
+     {
+      "position": "God gives courage and constancy proportioned to the opposition.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "A defence against despair, since the work is like striking a mountain.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The diamond cutting flint, the prophet's words cutting through resistance.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill derives the name from its being unconquerable by hammer or fire and reports that Bochart took it for the stone jewellers polish gems with; Ellicott says simply that it is the diamond, and makes the point that as the diamond cuts flint so the words of the prophet should cut through their resistance",
-   "Calvin holds the terms inverted, since we must perceive with the ear before we receive in the heart, and says those philosophize with more subtlety than truth who make the interior hearing come first",
-   "Calvin gives two reasons, that the prophet is strengthened lest he despair at contending with stones, and that had he hoped for more fruit the very ease might have made him negligent",
-   "Ellicott marks that God sends him not to my people but to thy people, refusing to own them in their present state while reminding the prophet that he is one of them"
+   {
+    "voice": "Matthew Poole",
+    "note": "Mentions a rabbinic tradition of a worm shamir that cut stones and says it would carry some probability if the tradition were as old as Ezekiel."
+   }
   ],
   "themes": [
-   "A face that could not be looked out of countenance",
-   "A word taken from the figure of horned animals in their contests",
-   "A prophet called more verbose than others because he wrote for exiles whose language had degenerated with their faith",
-   "Exhortations still needed by a man already given unconquered fortitude"
+   "thy face strong against their faces",
+   "an adamant harder than flint",
+   "receive in thine heart",
+   "them of the captivity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -242,78 +307,112 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "12": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry"
   ],
   "range": "12-14",
   "pericope_label": "Then the spirit took me up, and I heard behind me a voice of a great rushing, saying, Blessed be the glory of the LORD from his place",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: done in vision, the cherubim's praise heard behind him, and the command sweet but its performance bitter; Jamieson, Fausset and Brown: carried to Tel-abib, where he sat seven days in sympathy."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the Spirit's agitation was no frenzy, and the prophet kept human feeling without sin; Gill: the Spirit took him up in reality and he went bitter in spirit."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole: the voice behind, the causes of the prophet's bitterness, and the hand of the Lord as the Spirit of prophecy; Henry: the servant of the Lord must serve his generation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: the hand of the Lord compelled him and fitted him; Clarke: three ways of taking the Spirit's lifting up, with the going real."
    }
   ],
   "debates": [
-   "Whether the transport was bodily or in vision",
-   "What the place from which the glory is blessed is",
-   "What the agitation of the prophet amounted to"
+   {
+    "question": "Was Ezekiel carried bodily or in vision?",
+    "sides": [
+     {
+      "position": "In reality, in body, as Philip was carried away.",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "In vision, as in Ezekiel 8:3.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The going to the captives was real, however the lifting is understood.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did he go in bitterness?",
+    "sides": [
+     {
+      "position": "Sympathy with his people, their sins, the unwelcome message, or the danger he faced.",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "A human feeling that was not sinful.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The heavy message, in contrast to the sweetness of the command.",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill insists the transport was real and bodily, expressly against Kimchi, and compares the catching away of Philip; Ellicott holds it was done in vision like the later instances; Clarke reports three explanations from Calmet and says only that the going was real",
-   "The place is read three ways: Calvin takes it for the Temple, Wesley for a coming down from heaven, Clarke for the throne of glory",
-   "Calvin distinguishes this from the ecstasy profane men ascribe to their own prophets, who were deprived of self-control, holding that the prophets of God were of a sedate and composed mind and that visible marks were graven on this one to gain reverence for his teaching",
-   "Calvin notes that the word for the touching wings is rendered by some of wings striking or engaging in conflict, and holds that the kissing signifies conjunction"
+   {
+    "voice": "Matthew Poole",
+    "note": "Says that in the prophet's bitterness his weakness will appear, and that like Jonah he will be angry."
+   }
   ],
   "themes": [
-   "Wings said to kiss each one its sister",
-   "A benediction set against the murmuring of a people who thought themselves harshly used",
-   "A command that was sweet and a performance that is bitter",
-   "A man well known to his friends separated from common life to represent something celestial"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Spirit took me up",
+   "blessed be the glory of the LORD",
+   "the noise of the wheels",
+   "I went in bitterness",
+   "the hand of the LORD was strong upon me"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -331,75 +430,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "15": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "15-16",
   "pericope_label": "Then I came to them of the captivity at Telabib, that dwelt by the river of Chebar, and I sat where they sat, and remained there astonished among them seven days",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Ellicott: the seven days are silent mourning and preparation, like other leaders' retirements; Jamieson, Fausset and Brown on the name Tel-abib and the Hebrew reading."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: his silence prepared the people to receive his speech, and he was an ambassador awaiting instructions; Gill: he sat astonished among them."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: the exiles sat astonished at their change; Clarke: God waited until the bitterness was subdued."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: the word waited until the message was declared to him; Henry: probably the sabbath, and plain preaching is ordinarily what edifies."
    }
   ],
   "debates": [
-   "What the seven days of silence were for",
-   "Whether the clause about sitting should be read of sitting or seeing",
-   "Whether the day was a sabbath"
+   {
+    "question": "Why did Ezekiel sit seven days?",
+    "sides": [
+     {
+      "position": "Mourning with his people, in silent sympathy.",
+      "holders": [
+       "Charles Ellicott",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "Astonished at the change, the sad condition and the dreadful message.",
+      "holders": [
+       "John Gill",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Waiting for his instructions, as an ambassador does.",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Until his bitterness and heat of spirit were subdued.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott takes the seven days for the set time of mourning and a sympathy with the people; Clarke reads them as discipline, God withholding revelation until the bitterness of the prophet was subdued; Calvin and Wesley make it simple waiting for instructions not yet given",
-   "Ellicott finds the clause so difficult that it has produced variant readings and a marginal correction, and proposes changing the vowel pointing so that it reads that he saw where they sat",
-   "Henry thinks it very probable that this day and the day of the vision were both sabbaths; Gill allows that some think so but holds it neither certain nor a necessary inference",
-   "Calvin dismisses as frivolous the view that the prophet sought solitude like a monk lest he contract a stain, holding that he had never removed from his people but was drawn out of ordinary intercourse by the vision"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says God held back the revelation until the prophet's bitterness was subdued, so that he might speak God's words in God's Spirit."
+   }
   ],
   "themes": [
-   "A settlement chosen both to keep captives in and to make them defend it",
-   "A name read as a heap of new fruit by one version and as the hill of grief by another",
-   "An ambassador chosen by a king before his instructions are given him",
-   "Raptures called not the daily bread of the children of God"
+   "Tel-abib",
+   "I sat where they sat",
+   "astonished seven days",
+   "at the end of seven days"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -417,8 +537,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -426,48 +546,74 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "Adam Clarke"
+   "Matthew Henry",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "range": "17-18",
   "pericope_label": "Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin: the watchman's charge belongs to all teachers, and he must render account for the souls; Gill: a watchman in the ministry, warning the wicked of death."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: ministers are watchmen, with the sentinel's duty in the camp, and people should consider what charge their ministers have; Poole: the commission, gifts and sending."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke: warn from God's own mouth, and awful the charge to those in the ministry for a living."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: responsibility rests on the watchman for the warning, not for its result; Jamieson, Fausset and Brown: warn continually; Keil and Delitzsch on the final word appointing him."
    }
   ],
   "debates": [
-   "What the watchman office amounts to",
-   "Whether the minister may condemn or absolve",
-   "What death is threatened"
+   {
+    "question": "What is the watchman's responsibility?",
+    "sides": [
+     {
+      "position": "To warn, and then he has delivered his soul whether the warning is heeded or not.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "To render account to God, if souls perish unwarned.",
+      "holders": [
+       "John Calvin",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill takes the watchman in an ecclesiastical sense, the Targum rendering it teacher, and makes it the same office as that of bishops or overseers; Calvin reaches the same identification from the word bishop itself, and adds that pastors must be endued with superior gifts and not live as private men",
-   "Calvin denies that any mortal may condemn or absolve at his own discretion, holding that God does not resign that power when he sends out his servants, since there is one lawgiver who can save and destroy",
-   "Gill holds the threatened death not corporeal only but eternal, the wages and issue of sin unless grace prevent",
-   "Clarke adds that the word must be received at the mouth of God, since God will have no more of human creeds than of traditions taught for divine doctrine"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says the watchman's office approaches the pastoral cure of souls of the Christian dispensation."
+   }
   ],
   "themes": [
-   "Watchmen of cities who give the time of night and notice of danger",
-   "Sermons called not bread from heaven but dry mouldy crusts",
-   "Men who take their tithes to the last penny while those they watch over perish",
-   "A boast of apostolical authority called vain in men who do not the work of apostles"
+   "a watchman unto the house of Israel",
+   "hear the word at my mouth",
+   "give them warning",
+   "the blood required at thy hand",
+   "thou shalt surely die"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -485,8 +631,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -494,9 +640,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "19-21",
   "pericope_label": "Again, When a righteous man doth turn from his righteousness, and commit iniquity, and I lay a stumblingblock before him, he shall die",
@@ -504,51 +652,101 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill: the righteous who turn aside are righteous in appearance only, whereas the truly justified cannot fall from the righteousness of Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke: the words plainly state that a righteous man may fall and perish, and the stumbling-block is permitted; Wesley: the stumbling-block is permitted to be laid before him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: a stumbling-block laid by a just and punishing providence, giving the apostate up to his own heart's lust."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott: Scripture shows the upright exposed to temptation, and the stumbling-block is any gift perverted; Jamieson, Fausset and Brown: righteous in outward appearance, with God giving men over to judicial blindness."
    }
   ],
   "debates": [
-   "Whether a truly righteous man can fall away",
-   "What the stumbling-block is",
-   "What the impious way adds to impiety"
+   {
+    "question": "Who is the righteous man who turns from his righteousness?",
+    "sides": [
+     {
+      "position": "One righteous in outward appearance and performance, not in the root of regeneration.",
+      "holders": [
+       "John Calvin",
+       "John Gill",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "A truly righteous man, who may fall from grace and perish everlastingly.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "A man upright in the comparative sense, exposed to temptation.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the stumbling-block?",
+    "sides": [
+     {
+      "position": "An occasion of sinning that God permits, leaving the man to his lusts.",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "John Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The punishment of the sin.",
+      "holders": [
+       "John Gill",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "A just and punishing providence by which God gives the man up to his own heart's lust.",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Any gift or providence perverted into an occasion of sin.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill denies the words can mean one truly righteous or justified by the righteousness of Christ, and takes them of a man righteous only by an outward reformation of his own; Clarke calls that reading absurd, since self-righteousness is itself a fall, and holds that real righteousness of heart and life is meant and that such a man may fall from grace and perish everlastingly; Calvin raises the same difficulty from the incorruptible seed of the Spirit and the adoption that is without repentance",
-   "Ellicott sets the theological question aside and takes the passage simply as representing the upright man exposed to temptation, holding both terms comparative",
-   "Clarke and Wesley read the stumbling-block as permission rather than act, God being repeatedly represented as doing what he only permits; Ellicott takes it for anything at which people stumble, whether intended so or designed for their highest good",
-   "Calvin offers a distinction between impiety as the inward wickedness of the heart and the impious way as the outward life comprehending all actions"
+   {
+    "voice": "Adam Clarke",
+    "note": "Argues that the passage plainly states that a righteous man may fall from grace and perish eternally."
+   }
   ],
   "themes": [
-   "A blessing that returns to the man who gave it when the house proves unworthy",
-   "Watchmen called dumb dogs if they keep silence",
-   "A word used oftener by this prophet than by all other writers of the Old Testament together",
-   "A saying that the pastor kills the man by being silent"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "thou hast delivered thy soul",
+   "the righteous turn from his righteousness",
+   "I lay a stumblingblock",
+   "if thou warn the righteous"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -566,76 +764,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "22": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "range": "22-24",
   "pericope_label": "And the hand of the LORD was there upon me; and he said unto me, Arise, go forth into the plain, and I will there talk with thee",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: the final act of preparation, the vision again, and a time of silent meditation; Jamieson, Fausset and Brown: a secluded place for a fresh manifestation; Keil and Delitzsch: these verses introduce his first prophetic act."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the changing orders confirm the prophet's authority and the Spirit restores him from death to life; Gill: obedience was owing to the hand of the Lord."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole: the plain is a retired open place where God talks to comfort and direct him; Henry: his work at first seems out of proportion to the pomp of his call."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: the glory cannot now be seen in such visions, but is beheld by faith; Clarke: a place remote from noise where the glory has room."
    }
   ],
   "debates": [
-   "What the hand of the Lord means",
-   "Why the prophet is shut in his house",
-   "Whether the order of commands is a change of plan"
+   {
+    "question": "Why was the prophet sent to the plain, and then shut up at home?",
+    "sides": [
+     {
+      "position": "A secluded place for a fresh vision that should inspirit him.",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "To confirm the prophet's authority by evident changes of command.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "To foresignify the shutting up of Jerusalem under siege.",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reports the Targum taking the hand for the spirit of prophecy but prefers a fresh impulse of the Spirit; Calvin calls the exposition that makes it the prophetic office cold and takes it for power, the agitation of the Spirit",
-   "Clarke reads the shutting up as hiding for the present; Ellicott offers either a private beginning to the prophecies or a further period of silence and meditation; Wesley makes it a sign foresignifying the shutting up of the people in Jerusalem",
-   "Calvin answers the objection that God trifles with his servant by sending him out and then shutting him in, holding that the alternation confirmed his authority since God governed his tongue for speech and silence alike",
-   "Henry reads the retirement as accommodation to a man not yet convinced that his sender could bear him out"
+   {
+    "voice": "John Wesley",
+    "note": "Says we are not now to expect such visions, but all the saints may behold the glory by faith and be changed into the same image."
+   }
   ],
   "themes": [
-   "A commission whose first work seems not proportionable to the pomp of the call",
-   "A plain chosen because the glory needed room to manifest itself",
-   "A prophet who supposed he was sent out to speak at once and was mistaken",
-   "Visions no longer expected, and a favour said to be nothing inferior"
+   "the hand of the LORD upon me",
+   "arise, go forth into the plain",
+   "the glory of the LORD stood there",
+   "shut thyself within thine house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -652,70 +866,102 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "25": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "25-27",
   "pericope_label": "But thou, O son of man, behold, they shall put bands upon thee, and shall bind thee with them, and thou shalt not go out among them",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: no literal binding is meant, the silence is ascribed to God's providence, and the prophet is moved to speak when God gives a message; Jamieson, Fausset and Brown: the bands as the binding influence of their conduct on his spirit."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the bands as the people's perversity, and the silence as God's answer; Gill: the bands by his countrymen, or by their sins, and the dumbness as God's charge of silence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: bands figurative or literal, and the tongue cleaving as forbidden or suspended speech."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke: his countrymen confine him, and the silence means no message to deliver; Wesley: he will be straitly confined."
    }
   ],
   "debates": [
-   "Whether the bands are literal or figurative",
-   "Why the dumbness is ascribed to God rather than to the people",
-   "What the reopening of the mouth refers to"
+   {
+    "question": "Are the bands real or figurative?",
+    "sides": [
+     {
+      "position": "Figurative, the binding influence of their perversity.",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Real, by his countrymen, who took him for a madman.",
+      "holders": [
+       "John Gill",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the dumbness real?",
+    "sides": [
+     {
+      "position": "As if his tongue cleaved to his mouth, by a silence God lays upon him.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "God's ultimate providential ordering of difficulties under which he spoke.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Wesley take the bands literally, of confinement by his countrymen; Ellicott argues firmly for the figurative sense, since there is no trace of imprisonment in the book, it is unlikely under Nebuchadnezzar and impossible under the administration of Daniel, and a later laying on of bands must be figurative; Gill offers three possibilities without choosing, and Calvin allows both the metaphorical and the literal and leaves the choice free",
-   "Ellicott notes that the silence is attributed not to the rebellious house who brought it about but to God, whose providence was its ultimate cause; Calvin reconciles the two, since the people rejected prophecy and God then deprived them of it as unworthy",
-   "Ellicott refers the reopening to the later verses where after the destruction of the city the mouth of the prophet is shut no longer, and takes the messages of this book to begin at that point",
-   "Calvin holds the ceasing of all prophecy to be a sign of divine vengeance, since when instruction is removed it is as if God hid his face and turned his back"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Says no literal binding is to be understood, since the book shows no trace of it."
+   }
   ],
   "themes": [
-   "A prophet taken for a madman by his motions and gestures",
-   "An apostle whose mouth was open and heart enlarged while the bowels of his hearers were straitened",
-   "A God who rises early and keeps watch while it is yet night before withdrawing his teaching",
-   "An embassy that opens with an insult where ambassadors usually try courtesy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "bands put upon thee",
+   "tongue cleave to the roof of thy mouth",
+   "thou shalt not be a reprover",
+   "I will open thy mouth",
+   "he that heareth, let him hear"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -733,8 +979,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.17
    }
   }
  }

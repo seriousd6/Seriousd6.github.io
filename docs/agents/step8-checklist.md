@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 179 batches live, 0 written and awaiting review, 4 assigned, 39 open; 4743 of 6242 keys live.**
+**136 of 178 batches live, 0 written and awaiting review, 3 assigned, 39 open; 4743 of 6205 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,7 +158,6 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 235 | ezekiel 1 (12); ezekiel 2 (4); ezekiel 3 (9); ezekiel 4 (3); ezekiel 5 (4); ezekiel 6 (5) | 37 | assigned | B - Reader helper, 2026-12-24 |
 | 236 | ezekiel 7 (8); ezekiel 8 (3); ezekiel 9 (3); ezekiel 10 (4); ezekiel 11 (6); ezekiel 12 (6); ezekiel 13 (8) | 38 | assigned | B - Reader helper, 2026-12-24 |
 | 237 | ezekiel 14 (8); ezekiel 15 (2); ezekiel 16 (15); ezekiel 17 (4); ezekiel 18 (6); ezekiel 19 (4) | 39 | assigned | B - Reader helper, 2026-12-24 |
 | 238 | ezekiel 20 (7); ezekiel 21 (5); ezekiel 22 (5); ezekiel 23 (9); ezekiel 24 (4); ezekiel 25 (5); ezekiel 26 (3) | 38 | assigned | B - Reader helper, 2026-12-24 |

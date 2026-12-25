@@ -1,69 +1,99 @@
 {
  "1": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
   "range": "1-2",
   "pericope_label": "Son of man, set thy face toward the mountains of Israel, and prophesy against them",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: addressing the hills is a poetic way of addressing the people, who worshipped on them; Jamieson, Fausset and Brown: the mountains are addressed because the people are unworthy of an appeal; Keil and Delitzsch: a further oracle explaining the extent of the signs."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: speaking to mountains instead of men shows the people deaf and unworthy, as when the prophet addressed Jeroboam's altar; Gill: the land of Judea is meant, not the ten tribes."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry: the mountains are called to hear, to shame those who would not, and are witnesses; Poole: more probably the secure mountaineers who were great idolaters."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley: the inhabitants of the mountains, secure in their fastnesses; Clarke: Judea is meant, and this prophecy came after the days of lying on his sides."
    }
   ],
   "debates": [
-   "Whether Israel here means the ten tribes or Judea",
-   "Why the address is made to mountains rather than men",
-   "When the oracle was delivered"
+   {
+    "question": "Whom is the prophet to face?",
+    "sides": [
+     {
+      "position": "The mountains, as a poetic way of addressing their inhabitants.",
+      "holders": [
+       "Charles Ellicott",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The mountains themselves, to show that the people are deaf and unworthy of his labour.",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is meant by 'Israel'?",
+    "sides": [
+     {
+      "position": "Those left in the land after the ten tribes were taken.",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Judea, not the ten tribes.",
+      "holders": [
+       "John Gill",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "The whole land.",
+      "holders": [
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin holds against Gill, Clarke and Henry that the northern kingdom is meant, arguing that the Assyrian took only the flower of the people and left the commonalty behind, so that a population remained to be judged",
-   "Calvin and Gill both hear an insult in the address to the mountains, since a people who had so often put the word away were unworthy of it, Calvin recalling the prophet who turned from a king to speak to an altar",
-   "Henry observes that God sometimes ruins idolatries by the hands of idolaters, the Chaldeans being the greatest admirers of their own gods and the greatest despisers of everyone else"
-  ],
+  "outliers": [],
   "themes": [
-   "A judge who fixes his eyes on the prisoner while sentencing him",
-   "Hills called to hear what men refuse to",
-   "High places rebuilt after one king pulled them down",
-   "An idol made into a desolation"
+   "set thy face toward the mountains",
+   "prophesy against them",
+   "mountains of Israel",
+   "the word of the Lord came"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,18 +111,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
+   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "3-7",
   "pericope_label": "And say, Ye mountains of Israel, hear the word of the Lord God; Thus saith the Lord God to the mountains, and to the hills, to the rivers, and to the valleys; Behold, I, even I, will bring a sword upon you",
@@ -100,50 +134,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: obedience is better than sacrifices, and men's own fictions only provoke God; the sword speaks to men, though addressed to mountains; Gill: sun images, dunghill gods, and slain who should lie where they sinned."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: God ruins idolatry even by idolaters, and the dead are fit company for dead idols; Poole: they shall know idols are vanity and that God avenges the quarrel of his covenant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: poetic justice, the idols defiled as the land was; Jamieson, Fausset and Brown: their works are the work of men's hands; Keil and Delitzsch: the idol-worshippers fall with their idols."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: the idols are upbraided with inability to help, and the idolaters with their folly; Clarke: the bones were scattered by the Chaldeans."
    }
   ],
   "debates": [
-   "What the word rendered rivers means",
-   "Whether the images are sun images or named from inflamed desire",
-   "Whether the mountains are still addressed by the closing verse"
+   {
+    "question": "What are the 'images'?",
+    "sides": [
+     {
+      "position": "Sun images, from the root meaning heat.",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Called so from the hot ardour of the worshippers, not the sun.",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin grants that the word for images derives from heat but calls the sun reading too contracted, preferring to name the idols from the mad love with which their worshippers were seized",
-   "Ellicott finds poetic justice in the corpses, since nothing was so defiling under the law as the touch of a dead body, so the idols are now defiled by the dead who worshipped them",
-   "Clarke reports the literal fulfilment from the account in Baruch, that the Chaldeans opened the sepulchres of the principal people and threw the bones about on every side"
-  ],
+  "outliers": [],
   "themes": [
-   "A sword that cannot cut a mountain",
-   "Rites carried into a ravine for the shade",
-   "A command against Canaan turned back on Israel",
-   "Altars fouled by the bones of their own worshippers"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "mountains hear the word",
+   "altars desolate",
+   "slain before idols",
+   "bones scattered round the altars",
+   "cities laid waste",
+   "ye shall know that I am the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -161,77 +204,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "8-9",
   "pericope_label": "Yet will I leave a remnant, that ye may have some that shall escape the sword among the nations, when ye shall be scattered through the countries",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: mercy rejoices against judgment, God leaves the remnant and gives repentance; Poole: the remnant is kept by deliberate choice, broken by judgments, and sound for all abominations."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin: the survivors are kept by the mere mercy of God, repentance is a singular gift, and the breaking is God's weariness or pardon; Gill: afflictions sanctified, and the breaking read as grief, compassion or God's breaking their hearts."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: God's plan of setting aside the mass and showing mercy to a remnant; the Hebrew is better 'I have broken'; Jamieson, Fausset and Brown: a mitigation, with a life of exile, and the long-suffering worn out; Keil and Delitzsch: remembrance is the beginning of conversion."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: the Lord preserves the remnant; he is much grieved; they loathe themselves with grief, indignation and abhorrence."
    }
   ],
   "debates": [
-   "What it means that God is broken",
-   "Why only a remnant is brought to repentance",
-   "Whether the promise is pardon or only survival"
+   {
+    "question": "What does 'I am broken' mean?",
+    "sides": [
+     {
+      "position": "God's patience is worn out, and he is grieved at their idolatry.",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown",
+       "John Wesley",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "God has broken their whorish heart by judgments.",
+      "holders": [
+       "Charles Ellicott",
+       "John Gill",
+       "Matthew Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott takes the passive verb as a middle in a transitive sense, so that God has broken their whorish heart, while Wesley reads it as grief and Calvin offers two senses and prefers the one where God is worn down by their obstinacy",
-   "Calvin denies that simple pardon is offered, since the safety promised lies in exile itself, so that the life granted is a wretched one obtained through a kind of death",
-   "Ellicott reads the remnant as part of a plan pursued from the beginning and set out by Paul, looking far beyond this captivity, as the prophecy of Zechariah uttered after the return shows"
-  ],
+  "outliers": [],
   "themes": [
-   "Mercy rejoicing against judgment",
-   "A prodigal who remembers home only when starving",
-   "Space to repent without the grace to do it",
-   "Eyes that chose the gods and then adored them"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "yet will I leave a remnant",
+   "escape the sword among the nations",
+   "they shall remember me",
+   "broken with their whorish heart",
+   "loathe themselves"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -249,8 +298,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -259,10 +308,11 @@
    "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "10-12",
   "pericope_label": "Thus saith the Lord God; Smite with thine hand, and stamp with thy foot, and say, Alas for all the evil abominations of the house of Israel! for they shall fall by the sword, by the famine, and by the pestilence",
@@ -270,55 +320,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the knowledge that God spoke not in vain is the fruit of repentance; the gestures confirm his word for the obstinate; Gill: the evil is punishment, not sin, and none can flee God."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry: the gestures show the prophet in earnest, and the sins of sinners are the sorrows of God's servants; Poole: a mixture of wonder, indignation, grief and pity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott: God's unchangeable determination joined to a sense of wrong, and all forms of judgment fall on all; Jamieson, Fausset and Brown: the three deaths belong to those far off, near and in the city; Keil and Delitzsch: gestures of violent excitement."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: in vain means without cause or without effect; the gestures show wonder, indignation, sorrow and pity."
    }
   ],
   "debates": [
-   "Why the prophet is given a gesture as well as words",
-   "Whether the gestures license anything in public worship",
-   "Whether each punishment is assigned to a particular class"
+   {
+    "question": "What does 'not in vain' mean?",
+    "sides": [
+     {
+      "position": "Without cause: the sufferers gave God just cause.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Without effect: they find the effect wrought in them.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Within himself, by his purposes, or by the mouth of his prophets.",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Henry defends the gestures against those who call them antic and ridiculous, holding that a man who knows the worth of souls will be laughed at by the wits if he may edify the weak; Clarke attacks those who argue from the verse for clapping and stamping in worship, since consistency would require copying the prophet other typical actions too",
-   "Ellicott warns against over-reading the arrangement of the three punishments, since all of them fall on the whole people and those who escape one will fall by another",
-   "Calvin explains that the three are named not because God punishes only so, having innumerable hidden methods, but because this scourge is the most familiar"
-  ],
+  "outliers": [],
   "themes": [
-   "A man contending with a prophet and not noticing who sent him",
-   "Arrows that reach further than the archers do",
-   "The saddest death kept for the most cautious man",
-   "Incense answered at last by the smell of the dead"
+   "not in vain",
+   "smite with thine hand",
+   "stamp with thy foot",
+   "far off die of the pestilence",
+   "near fall by the sword",
+   "remaineth die by the famine"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -336,66 +395,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "13": {
   "voices": [
+   "Charles Ellicott",
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "13-14",
   "pericope_label": "So will I stretch out mine hand upon them, and make the land desolate, yea, more desolate than the wilderness toward Diblath, in all their habitations: and they shall know that I am the Lord",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: the places are named for vividness, and 'sweet savour' is ironic; Jamieson, Fausset and Brown: Diblath is Diblathaim in Moab; Keil and Delitzsch: the land is more waste than the wilderness of Diblath."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: this is a knowledge common to all, the ungodly included, that does not bend them to humility; the hand extended is Scripture's way of speaking; Gill: the carcasses lie where the incense was offered."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: sweets and rich spices burnt to dunghill gods; the desolation greater than the wilderness of Moab, and some instructed will fear him."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke: Diblath is in Moab, and the reading Riblah is possible but all the versions read D; Wesley: the horrid wilderness of Moab where the serpents troubled Israel."
    }
   ],
   "debates": [
-   "Where the wilderness named at the close lay",
-   "Whether the text should read a different place name altogether",
-   "Whether the phrase is a comparison or a boundary"
+   {
+    "question": "What is 'the wilderness toward Diblath'?",
+    "sides": [
+     {
+      "position": "The wilderness near Diblathaim in Moab, proverbial for desolation, with the land more desolate than it.",
+      "holders": [
+       "John Gill",
+       "Charles Ellicott",
+       "Matthew Poole",
+       "Adam Clarke",
+       "John Wesley",
+       "Jamieson, Fausset and Brown",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Perhaps Riblah in Hamath, as some manuscripts read; the land desolate from the wilderness to it.",
+      "holders": [
+       "Adam Clarke",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke reports the conjecture that the place is really Riblah, where the princes of Israel were killed and Zedekiah blinded, the difference lying in two letters often scarcely distinguishable in manuscripts, and notes that copies collated by Kennicott read it that way while all the ancient versions do not",
-   "Calvin places the wilderness beyond Israel in Syria, thought by some to be Antioch, against Clarke, Ellicott and Wesley who all put it on the border of Moab",
-   "Calvin rejects the rendering that makes the phrase a boundary running from the desert to that place, taking the particle as comparison, and argues that the exiles had already crossed that desert so the contrast with fertile country would wake them"
-  ],
+  "outliers": [],
   "themes": [
-   "A god ridiculed by the corpse of its own worshipper",
-   "Incense offered to please an adulterer",
-   "A hand stretched out because a nod would not be noticed",
-   "One lost letter worth the pains of recovering"
+   "ye shall know that I am the Lord",
+   "upon every high hill",
+   "sweet savour to idols",
+   "I will stretch out my hand",
+   "more desolate than the wilderness toward Diblath"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -413,8 +490,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  }

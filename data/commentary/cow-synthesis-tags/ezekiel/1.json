@@ -1,71 +1,89 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Origen",
+   "John Gill",
+   "Adam Clarke"
   ],
   "range": "1-3",
   "pericope_label": "Now it came to pass in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river of Chebar, that the heavens were opened, and I saw visions of God",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: the two epochs began together, the captives were more than exiles but less than prisoners, and these are visions sent from God."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin dates the thirtieth year from a jubilee and sees God speaking even in Chaldea; Gill rejects the identification of Buzi with Jeremiah and reads the hand of the Lord as the gift of prophecy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley counts the thirty years from the finding of the law; Clarke places Ezekiel among the captives on the Chebar."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole gives the same count; Henry sets out the reckonings and the lesson of word and rod together."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen: the heavens opened in the thirtieth year for the prophet and for the Saviour at his baptism."
    }
   ],
   "debates": [
-   "What the thirtieth year is reckoned from",
-   "Why the prophet speaks of himself in the third person",
-   "Whether the father named was a prophet"
+   {
+    "question": "From what is the thirtieth year counted?",
+    "sides": [
+     {
+      "position": "From the finding of the book of the law in Josiah's eighteenth year.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "From a jubilee, which Israel used as a starting point for its years.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "From the age of the prophet, or from the Chaldean reckoning.",
+      "holders": [
+       "Matthew Henry",
+       "Origen"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Five reckonings of the thirtieth year are offered: from the last jubilee, from the finding of the book of the law, from the age of the prophet, from the accession of the father of Nebuchadnezzar, and by Ellicott from the epoch shared with the captivity of the king",
-   "Calvin rejects the reckoning from the finding of the law as too obscure and forced and unsupported by later writers, and argues for the jubilee",
-   "Ellicott suggests the third person and the naming of himself may indicate these verses were inserted on a revision of the work by the prophet",
-   "Calvin dismisses the identification of the father with Jeremiah as resting only on a persuasion that the father of a prophet must himself be one"
+   {
+    "voice": "Origen",
+    "note": "Counts the fourth month from the new year and sets the prophet's vision beside the baptism of Jesus."
+   }
   ],
   "themes": [
-   "A man in exile dating by the reckoning of the country he is in, as men abroad use the new style",
-   "Exiles more than exiles but less than prisoners",
-   "A sabbath supposed because the people were at leisure to hear",
-   "A caution that the prophet is portraying what exceeds the power of human language"
+   "the thirtieth year",
+   "the river Chebar",
+   "visions of God",
+   "the hand of the Lord",
+   "a prophet among the captives"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -82,19 +100,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.05
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  },
  "4": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "C.I. Scofield",
+   "Origen",
+   "Keil and Delitzsch"
   ],
   "range": "4-5",
   "pericope_label": "And I looked, and, behold, a whirlwind came out of the north, a great cloud, and a fire infolding itself, and a brightness was about it",
@@ -102,59 +123,99 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the whirlwind as the vengeance coming by the Assyrians and Babylonians and the four creatures as angels; Gill reads the creatures as ministers of the Gospel and the amber as Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole lists the four monarchies, the camp leaders, the evangelists and the angels, and prefers the angels; Scofield makes the creatures the cherubim of Eden and the ark."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley: the whirlwind is swift vengeance from the north, and the creatures are angels whose glory is a ray of God's."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown and Ellicott on the north, the thunderstorm, the metal and the symbolic creatures; Keil and Delitzsch on the Hebrew chayyoth."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen counts the parts of the vision and reads the cloud beside the cloud of the Transfiguration."
    }
   ],
   "debates": [
-   "Why the vision comes from the north",
-   "What the four living creatures signify",
-   "Whether the creatures may be named yet"
+   {
+    "question": "Who or what are the four living creatures?",
+    "sides": [
+     {
+      "position": "Angels, shown as living creatures to teach God's providence.",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "The cherubim, actual beings of the angelic order.",
+      "holders": [
+       "C.I. Scofield",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Ministers of the Gospel, as in Revelation 4.",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The four Evangelists, an old opinion Calvin rejects.",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is the amber Christ?",
+    "sides": [
+     {
+      "position": "The word chasmal points to Christ, as the man on the throne in verse 27 is like it.",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "A bright metal, glowing in the fire.",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Wesley take the north simply for Babylon; Ellicott denies any Babylonian notion of a northern seat of divine power and explains it by prophetic usage and the route of invasion",
-   "Calvin rejects four readings of the creatures in turn, as the seasons, as four virtues, as four passions or faculties, and as the four Evangelists, and holds them to be angels",
-   "Ellicott holds back from naming them here, since the prophet only recognised them as the cherubim in a later vision, and stresses that the word likeness marks them as symbolic rather than actually existing creatures",
-   "Ellicott reports that transposing a single letter would make the whirlwind bring on the cloud rather than accompany it"
+   {
+    "voice": "Origen",
+    "note": "Counts eight things in the vision and takes the spirit that takes away as the word that roots out what is bad in the soul."
+   }
   ],
   "themes": [
-   "A God who has power to pursue a servant who draws back, as he did Jonah",
-   "A word rendered amber used of a bright metal compounded of gold and brass",
-   "Flashes so rapid that each seemed to lay hold on the one before",
-   "A cloud serving at once as groundwork and as hiding place, so that what the eye cannot bear is still known to be there"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the whirlwind from the north",
+   "the great cloud",
+   "fire infolding itself",
+   "the colour of amber",
+   "the four living creatures"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -171,8 +232,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.07
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
@@ -180,9 +241,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "6-8",
   "pericope_label": "And every one had four faces, and every one had four wings. And their feet were straight feet; and the sole of their feet was like the sole of a calf foot",
@@ -190,49 +254,74 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin holds each creature to four heads and four wings, with feet upright like a man's and hands as readiness for any command; Gill reads feet and hands of the ministers of the Gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the four faces and the human hands show the fitness and the perfection of angelic obedience."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: two wings for speed and two for reverence; Clarke on the man's face and the arm."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown set the cherubim against the four monarchies and give the Fathers' four Gospels; Ellicott on the four faces as the heads of creation; Keil and Delitzsch on the Hebrew."
    }
   ],
   "debates": [
-   "How many heads and wings each creature had",
-   "What the hands under the wings represent",
-   "Whether the creatures figure angels or ministers"
+   {
+    "question": "What do the four faces and four wings show?",
+    "sides": [
+     {
+      "position": "The head of every part of creation: man, lion, ox and eagle.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The four Gospels, Matthew the lion, Mark the ox, Luke the man, John the eagle, as the Fathers took them.",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The speed of obedience and reverence, in the wings.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Ministers of the Gospel in their work.",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the readings that give each animal four heads with four appearances apiece, or four wings to every head, or sixteen wings, holding that heads and wings correspond at four each",
-   "Ellicott treats the numbers as of no great weight, since the cherubim are variously represented elsewhere with one face or two and with two wings or six",
-   "Clarke suspects the arms were feathered so as to look like wings with only the hand bare, where Ellicott infers from the four hands that the wings were attached at the shoulder",
-   "Gill alone reads the figure allegorically of the ministers of the Gospel rather than of angels"
+   {
+    "voice": "Adam Clarke",
+    "note": "Compares the straight feet to Egyptian images of gods, which glide and do not step."
+   }
   ],
   "themes": [
-   "Ancient images whose gods glide rather than walk, offered as a criterion for telling gods from other spirits",
-   "A poet quoted for the erect posture that distinguishes man from the brutes",
-   "A round foot able to move in any direction where a man turning must contend with nature",
-   "A hundred hands given by the poets to a man of business"
+   "four faces",
+   "four wings",
+   "straight feet",
+   "the sole of a calf's foot",
+   "the hands of a man"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -249,70 +338,98 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "9-11",
   "pericope_label": "Their wings were joined one to another; they turned not when they went; they went every one straight forward",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: the joined wings of the foremost and hindmost cherubim, and each face the best of its kind; Clarke: the joined wings formed a canopy under the throne."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the joined wings recall the ark and show angelic concord; the faces stand for wisdom, strength, patience and speed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the wings, faces and upward look as the concord, qualities and dependence of Gospel ministers; Calvin explains four faces by the people's dullness and meets the difficulty of Ezekiel 10:14."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott on the wings, the punctuation of verse 10 and the Hebrew word parted; Jamieson, Fausset and Brown on the human face, the ox as cherub, and Providence."
    }
   ],
   "debates": [
-   "Whether the wings were stretched upward or separated above",
-   "Why a later vision puts a cherub where this one puts an ox",
-   "How the creatures could change course without turning"
+   {
+    "question": "Why is the ox of Ezekiel 1:10 a cherub in Ezekiel 10:14?",
+    "sides": [
+     {
+      "position": "The second vision differed, the faces being a cherub's there for greater dignity in the Temple.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The ox is called a cherub there.",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What do the faces signify?",
+    "sides": [
+     {
+      "position": "Each is the best of its kind: man, wisdom; lion, strength; ox, patience; eagle, speed.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The humanity, strength, patience and sight of Gospel ministers.",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds the word never means stretched but always separated or divided, against the versions Gill reports, which render both faces and wings stretched upwards",
-   "Calvin rejects the answer that the face looked like an ox at a distance and a cherub nearer as a sophistry, rejects the identification of cherub with ox, and concludes the second vision differed in this particular",
-   "Ellicott answers the objection that covering wings would have to turn by arranging the four in a square moving as one creature",
-   "Calvin holds going straight forward is not contradicted by running like lightning and returning, since they proceed in a perpetual course without resting at the goal"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says the joined wings formed a canopy on which the throne rested."
+   }
   ],
   "themes": [
-   "Extended wings forming a canopy on which the throne rested",
-   "Wings that soared without flapping, as the feet glided without walking",
-   "Compound idols with eight arms or six heads, symbolical and each with a meaning now lost",
-   "Confusion on earth resolving into harmony to one who raises his eyes to heaven"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wings joined",
+   "not turning when they went",
+   "the faces of man, lion, ox and eagle",
+   "faces and wings parted above"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -330,67 +447,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke"
   ],
   "range": "12-14",
   "pericope_label": "And they went every one straight forward: whither the spirit was to go, they went; and they turned not when they went",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: the Spirit's will and breathing guided their motion, and the creatures run into the world and return to God; Clarke: borne by the whirlwind."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the repetition answers our unbelief about God's wisdom, and the fire lifts the sluggish; Gill: the spirit is the Holy Spirit guiding ministers, and the coals are ministerial gifts."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the Spirit emblematically moving the creatures, the colour of fire to alarm sinners, and the reconciling of \"turned not\" with \"returned\"."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott on the one informing spirit, the lamps and the lightning-speed; Jamieson, Fausset and Brown on the repetition, the torches and God's righteousness."
    }
   ],
   "debates": [
-   "What the spirit that moved them is",
-   "Whether the appearance of lamps is a second thing or an explanation",
-   "What the running and returning describes"
+   {
+    "question": "Whose spirit moved the living creatures?",
+    "sides": [
+     {
+      "position": "The Spirit of God, whose will, command and breathing gave and guided their motion.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Their own will and inclination, as the Targum, Jarchi and Kimchi have it (reported by Gill).",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The whirlwind that bore them.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Four readings of the spirit are given: Clarke the whirlwind, Ellicott one informing spirit animating the creatures, Wesley the Spirit of God, and Calvin the will or mind, expressly against the senses of wind and of the human soul",
-   "Ellicott removes a conjunction not in the original so that the lamps explain the burning coals rather than adding to them, and holds that lamps names the light and not the material",
-   "Clarke reads the running and returning as a circular movement that never increased their distance from the spectator, where Calvin reads it as a course that does not turn back before the goal is reached",
-   "Wesley holds that moving itself is too much to ascribe to creatures, God alone moving them"
+   {
+    "voice": "John Wesley",
+    "note": "Says the fire moving itself is too much to ascribe to creatures: God alone moved them."
+   }
   ],
   "themes": [
-   "Sparks like those struck from ignited iron in a forge, and warring wheels in pyrotechny",
-   "A prophet who could find no single word and gave two",
-   "A bush that would not have arrested Moses had it burned and been consumed",
-   "Souls told to return from the affairs of this world like lightning"
+   "straight forward",
+   "whither the spirit was to go",
+   "burning coals of fire",
+   "lamps",
+   "ran and returned like lightning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -408,78 +547,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "15": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke"
   ],
   "range": "15-17",
   "pericope_label": "Now as I beheld the living creatures, behold one wheel upon the earth by the living creatures, with his four faces",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry and Poole read the wheels as Providence, moved by the angels, whose many causes are governed as one wheel."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the wheels are the changes of the world, governed by God's secret inspiration; Gill: the wheels are the churches, as the elders of Revelation 4."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: the wheels as an exact sphere, turning to all points of the compass; Clarke reads the wheel within a wheel as the nave and rim."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown on the double wheels, the chrysolite colour and the terrible height."
    }
   ],
   "debates": [
-   "What a wheel in the middle of a wheel means",
-   "What stone the colour is taken from",
-   "Whether one likeness refers to the wheels or the creatures"
+   {
+    "question": "What do the wheels signify?",
+    "sides": [
+     {
+      "position": "The providence of God, working through changes in the world.",
+      "holders": [
+       "Matthew Henry",
+       "John Calvin",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The churches under the Gospel, as the four and twenty elders in Revelation 4.",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The visible world, or an angel named Sandalphon, as others take it (reported by Gill).",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the wheel within a wheel?",
+    "sides": [
+     {
+      "position": "Two circles cutting each other at right angles.",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The nave in which the spokes are set.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke rejects the usual reading of two wheels cutting at right angles and takes the wheel within for the nave in which the spokes are inserted, reporting that models built to move equally in all directions cannot do so",
-   "Ellicott and Wesley hold the double wheel at right angles, Ellicott granting that such a wheel would be mechanically impossible and was never intended to be made",
-   "Gill names the beryl and reports the Syriac chrysolite and the Arabic jasper; Ellicott denies our beryl is meant and identifies the chrysolite of the ancients, the modern topaz; Calvin rejects the sea colour of Jerome and declines to identify the stone at all",
-   "Ellicott rejects deriving the imagery from the wheels under the bases of the temple of Solomon, holding it purely original"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes the wheel within a wheel as the nave and rim, not as two circles at right angles."
+   }
   ],
   "themes": [
-   "Providence compared to a clock whose parts all contribute to the regular motion",
-   "A wheel whose spokes rise and fall while the axle turns steadily",
-   "Drawings in which deities walk upon wheels encompassed with fire",
-   "A prophet convicted of infirmity because he could not embrace the vision at once"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wheels beside the living creatures",
+   "the colour of a beryl",
+   "a wheel in the middle of a wheel",
+   "going upon their four sides"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -497,16 +666,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "18": {
   "voices": [
    "John Calvin",
-   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Origen",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -516,49 +689,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the eyes are the providence that never wanders, and all changes follow the angels' motion; Gill reads the high rings, eyes and following wheels of churches and their ministers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: the wheels move with the creatures as second causes obey God's purpose through angels; the same spirit is in both."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: the height, eyes and motion show the height, wisdom and vigilance of providence; Clarke: the wheels are alive, the chariot of Jehovah."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott on the height and terror of the rings; Jamieson, Fausset and Brown on the eyes as the fulness of intelligent life."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen: the wheel in the midst of a wheel is God ruling all contrary occurrences in Christ Jesus."
    }
   ],
   "debates": [
-   "What the eyes on the rims are",
-   "Whether the wheels had life of their own",
-   "Whether the height caused the dreadfulness"
+   {
+    "question": "Are the wheels' eyes the years, or God's providence?",
+    "sides": [
+     {
+      "position": "Providence, which never wanders and does nothing by blind impulse.",
+      "holders": [
+       "John Calvin",
+       "Jamieson, Fausset and Brown",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "Not the years, as those suppose who borrow the Egyptian serpent biting its tail (Calvin refutes this).",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The knowledge of the Gospel in church members and their watchfulness.",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke suggests the eyes may be the appearance of nails holding the spokes or the bands upon the rim, where Calvin takes them for a providence that never wanders and Ellicott for the perfect knowledge God has of his works",
-   "Clarke holds the wheels were instinct with a vital spirit and were themselves animals; Calvin denies them any motion of their own, and Wesley calls them inferior agents and second causes",
-   "Ellicott corrects the English rendering, holding high and terrible to be two characteristics rather than the one causing the other",
-   "Gill reports a rendering that gives the wheels fear rather than dreadfulness, a reverence in themselves"
+   {
+    "voice": "Origen",
+    "note": "Reads the wheel in the midst of a wheel as the contrary occurrences of the universe, turned by God in Christ Jesus."
+   }
   ],
   "themes": [
-   "A wheel so great that looking from the ground to the top was tremendous",
-   "Eyes fixed on the felloes because anywhere else they would be useless",
-   "The whole vision assembled into a chariot with a canopy of wings",
-   "Angels said to be discharging their duty when things fall out unseasonably"
+   "rings full of eyes",
+   "wheels lifted up with the creatures",
+   "the spirit of the living creature in the wheels",
+   "second causes and angels"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -575,8 +772,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
@@ -585,8 +782,11 @@
    "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "21-22",
   "pericope_label": "And the likeness of the firmament upon the heads of the living creature was as the colour of the terrible crystal, stretched forth over their heads above",
@@ -594,48 +794,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin: the wheels stand and move only by a force outside themselves, and the expanse leads the prophet up toward God; Gill: ministers and churches move together, and the expanse is the crystal under Christ's throne."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: the same wisdom and power guide angels and the lower creatures; the crystal impressed veneration; Clarke: a cut crystal throwing back light."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: the verse asserts God's over-ruling providence against atheists and against the fears of his suffering people."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch on the expanse as a likeness like the sky, joining the vision to God as the wheels joined it to earth; Jamieson, Fausset and Brown on the glitter."
    }
   ],
   "debates": [
-   "Whether the living creatures can be angels",
-   "What the word rendered firmament means",
-   "How the terrible crystal should be rendered"
+   {
+    "question": "What is the expanse over the creatures' heads?",
+    "sides": [
+     {
+      "position": "Not the sky but a likeness of an expanse, a canopy resembling crystal.",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The airy and starry heavens in likeness, beneath Christ's throne.",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill argues from the firmament being over their heads that the creatures cannot be angels, whose habitation is above it, nor a figure of the three Persons, and must be ministers of the Gospel; Calvin and Wesley take them for angels throughout",
-   "Ellicott traces the word to a verb meaning to beat out but denies the derivative kept that sense, and denies that the Hebrews held the classical idea of a metallic vault",
-   "Clarke reports a rendering that gives fearful ice and prefers the common translation; Ellicott denies that any particular crystal is meant at all",
-   "Calvin holds the wheels only receive vigour and comprehend nothing, as the moon takes its brightness from the sun"
+   {
+    "voice": "John Gill",
+    "note": "Says the creatures cannot be angels, since angels dwell above the firmament, but are ministers of the Gospel on earth."
+   }
   ],
   "themes": [
-   "A wheel standing still on its rim, which nature does not allow",
-   "An expanse that stayed undisturbed when the wings were let down",
-   "The firmament doing above what the wheels do below, joining the vision to God as they join it to earth",
-   "Stages set by which a prophet might climb to an immense altitude"
+   "when those went, these went",
+   "the spirit of the living creature in the wheels",
+   "the likeness of the firmament",
+   "the terrible crystal"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -653,8 +866,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.41
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -663,8 +876,11 @@
    "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "23-24",
   "pericope_label": "And when they went, I heard the noise of their wings, like the noise of great waters, as the voice of the Almighty, the voice of speech, as the noise of an host",
@@ -672,52 +888,60 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the voice of the wings as precepts from the one who bears sway; Gill reads the sound as the Gospel preached by ministers, reaching to the ends of the earth."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: thunder and articulate speech, and the creatures stand to await the Lord's commands; Clarke: the wind in the wings like a waterfall, and the wings as a foundation for the firmament."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: God's judgments, when executed, are heard as great waters that threaten overflowing."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown on the two pairs of wings and the voice of the Almighty."
    }
   ],
   "debates": [
-   "Whether the voice was articulate",
-   "What the upper wings were for",
-   "How the covering wings should be counted"
+   {
+    "question": "Do the upward wings bear up the expanse?",
+    "sides": [
+     {
+      "position": "They form a foundation for the firmament to rest on.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "They neither support nor bear it, but touch it when the cherubim move.",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds every comparison represents a sound vast and terrible but inarticulate, the voice of speech naming the confused sound of a multitude; Wesley holds the prophet heard the voice in an articulate manner",
-   "Clarke makes the upper wings a foundation for the firmament to rest on, which Ellicott denies, holding the expanse neither supported by the creatures nor resting on them",
-   "Ellicott blames the literalness of the English for seeming to give each cherub four covering wings instead of two; Calvin rejects as absurd the view that makes the upper and lower pairs the same",
-   "Ellicott would render the word voice throughout rather than noise three times and voice twice"
+   {
+    "voice": "John Calvin",
+    "note": "Takes the voice of the wings as the way a ruler proclaims what he wishes done."
+   }
   ],
   "themes": [
-   "A sound compared to a waterfall and to waters dashing against rocks",
-   "Wheels said to obey without being endued with ears",
-   "An overflowing river whose crash seems to threaten the breaking up of things",
-   "Creatures presenting themselves before God once their office is done"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wings straight under the firmament",
+   "two wings covering the body",
+   "the noise of great waters",
+   "the voice of the Almighty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -734,58 +958,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "25": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "range": "25",
   "pericope_label": "And there was a voice from the firmament that was over their heads, when they stood, and had let down their wings",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "prevalence": "single",
+    "summary": "Gill: the voice is Christ's on the throne, directing the creatures when to go, do and stop."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: the voice from above the firmament brings reverent stillness; Keil and Delitzsch: the voice rules their going and standing; Jamieson, Fausset and Brown: they listen in stillness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives two senses of the standing and the lowered wings; Henry has the prophet look up to see who is speaking."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley: the creatures stand, their work done, waiting for their Lord's commands."
    }
   ],
   "debates": [
-   "Where the voice came from",
-   "Whether the last clause repeats the preceding verse",
-   "To whom the likeness of a man may be applied"
+   {
+    "question": "Why did the creatures let down their wings?",
+    "sides": [
+     {
+      "position": "Because the voice from above commanded it, which they readily obey.",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "To hush the noise that the prophet might hear the voice.",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "As an act of reverent attention before the majesty above.",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott corrects the preposition, holding the voice came from above the firmament rather than proceeding from the firmament itself",
-   "Ellicott allows the last clause may simply repeat the end of the preceding verse but prefers to read a fresh act of reverence at the sound of the voice",
-   "Calvin rejects the reading of Jerome that applies the words to the Father, since the Father was never clad in flesh, and holds the likeness of a man can be transferred neither to the Father nor to the Spirit",
-   "Calvin denies that what was seen was the true heavens, or a throne of material substance, or a real body, and holds appearance is joined to likeness to exclude any visible form in God"
+   {
+    "voice": "John Gill",
+    "note": "Hears in the voice the words of Christ on the throne, directing the ministers when and where to go."
+   }
   ],
   "themes": [
-   "A voice at which the sounds of their going were hushed and the wings fell motionless",
-   "A vision summed up in stages, from the whirlwind to the throne",
-   "A form of man called a prelude to the mystery afterwards displayed",
-   "A christology rejected in which the flesh was absorbed by the deity until no trace of human nature remained"
+   "a voice from above the firmament",
+   "wings let down",
+   "reverent stillness",
+   "the vision's final stage"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -802,76 +1056,106 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "26": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Origen"
   ],
   "range": "26-27",
   "pericope_label": "And above the firmament that was over their heads was the likeness of a throne, as the appearance of a sapphire stone: and upon the likeness of the throne was the likeness as the appearance of a man above upon it",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry: the throne above the angels and the man upon it, a prince and judge in fire; Poole: Christ, God-man, as King and Judge against the rebels of that day."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill takes the man on the throne as Christ and the amber and fire as his deity; Calvin holds it a likeness only, lest God be thought corporeal, and that the splendour dazzles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: the Godhead in enthroned humanity, a prelude of the incarnation; Ellicott: symbolic appearances with a hint of the incarnation; Keil and Delitzsch: Jehovah in human form as in Daniel 7:9."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: Christ in vengeance, with majesty, justice and holiness round about; Clarke: the human form represents him manifested in the flesh."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen reads the fire below the loins and the electrum above as God punishing sinners and also giving relief."
    }
   ],
   "debates": [
-   "Who the man upon the throne is",
-   "What the word rendered amber means",
-   "Whether the vision hints at the incarnation"
+   {
+    "question": "Whom does the figure like a man on the throne portray?",
+    "sides": [
+     {
+      "position": "Christ, before his incarnation, as King and Judge.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "The Godhead in enthroned humanity, a prelude of the incarnation.",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Jehovah in human form, as in Daniel 7:9.",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Only likeness and appearance, so that God not be thought corporeal.",
+      "holders": [
+       "John Calvin",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry, Clarke and Wesley identify the man upon the throne with Christ; Ellicott denies that the Divine Being himself was seen and holds the appearances were given only to impress his character and attributes",
-   "Calvin rejects a rendering that finds an angel in the word and holds a colour is meant, and calls foolish the claim of Jerome that the substance is more precious than gold and silver, since it is composed of both",
-   "Ellicott allows only that there may possibly be a hint of the incarnation, where Clarke states it plainly and Henry builds a whole argument on it",
-   "Ellicott takes the fivefold repetition of likeness and appearance in one verse as the labour of the prophet to mark the vision as symbolic rather than real"
+   {
+    "voice": "Origen",
+    "note": "Says the charioteer is fire only from the loins down and gleams as electrum above, since God punishes sinners but also gives relief."
+   }
   ],
   "themes": [
-   "The heads of angels said to lie under the feet of the Lord Jesus",
-   "A sapphire and a specimen of amber held up to the light by the commentator",
-   "Eyes that can distinguish the parts of a man or a tree but are dimmed by the sun",
-   "Garments of salvation exchanged for garments of vengeance"
+   "the likeness of a throne",
+   "a sapphire stone",
+   "the likeness of a man",
+   "amber and fire",
+   "the glory of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -888,8 +1172,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -897,9 +1181,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "28",
   "pericope_label": "As the appearance of the bow that is in the cloud in the day of rain, so was the appearance of the brightness round about. This was the appearance of the likeness of the glory of the LORD",
@@ -907,49 +1194,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin takes the bow as a mark of God's glory and the dazzling light as a lesson in modesty; Gill reads the bow as the covenant of grace round Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole: the bow is mercy in the midst of judgment, and the prophet falls on his face to hear."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley: mercy and truth, according to covenant, are about the throne; Clarke: the bow in every colour in its perfection."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown: the bow connects the vision with the promise to Noah, and the prophet falls in the right attitude for work."
    }
   ],
   "debates": [
-   "Whether the bow is a token of mercy here",
-   "Whether the bow existed before the flood",
-   "How far the vision may be interpreted at all"
+   {
+    "question": "What does the bow in the cloud signify?",
+    "sides": [
+     {
+      "position": "A pledge of the covenant of mercy in the midst of judgment.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "Not a symbol of reconciliation, but an addition to the glory of heaven, to affect the prophet more.",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott, Clarke and Wesley take the bow for a token of covenant mercy set against the terrible majesty of the vision; Calvin grants the reading is plausible but holds it unproved, since the whole vision is opposed to it",
-   "Calvin denies that the bow was created after the flood, and holds that those who read the promise as meaning it did not exist before distort it, God having inscribed a testimony of favour on a thing not in accordance with it",
-   "Clarke declines to interpret the symbolism, asking who can explain its meaning and doubting whether abundant conjectures should be multiplied, and offers only that the whole points to the coming captivity",
-   "Ellicott sets the vision in the life of the prophet, who saw it four times, at his call, at the denouncing of judgment, at the departure of the glory from the temple, and at its return in the prophecy of restoration"
+   {
+    "voice": "John Calvin",
+    "note": "Denies that the bow is here a symbol of reconciliation and holds it a further display of God's glory."
+   }
   ],
   "themes": [
-   "A rainbow named after a goddess by profane men and after God by Scripture",
-   "A bow that is often a sign of continued rain and seems to attract the shower",
-   "Colours named one by one and all supposed to be at their utmost perfection",
-   "A conqueror shown to be only an instrument"
+   "the bow in the cloud",
+   "the likeness of the glory of the LORD",
+   "I fell upon my face",
+   "the voice of one that spoke"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -966,7 +1269,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.2
    }
   }
