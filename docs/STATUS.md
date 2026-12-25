@@ -11,6 +11,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Numbers 22-25 live (batch 250, 36 passages). N - theology's changes are in.)
+
 > 2026-12-24 (Step 8 second synthesis refresh: Numbers 16-21 live (batch 249, 39 passages). N - theology's changes are in.)
 
 > 2026-12-24 (Step 8 second synthesis refresh: Numbers 11-15 live (batch 248, 33 passages). N - theology's changes are in.)
