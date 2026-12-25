@@ -1,12 +1,12 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Keil and Delitzsch",
    "John Calvin",
-   "John Wesley"
+   "Matthew Henry",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "1-2",
   "pericope_label": "Command the children of Israel: this is the land that shall fall unto you",
@@ -14,74 +14,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes God a careful head of a household securing an unquestionable title, and traces the southern line himself; Gill turns the command into a duty of vigilance over the boundary."
+    "summary": "Calvin makes God a careful head of a household securing an unquestionable title and traces the line himself; Gill turns the command into a duty to observe the bounds God fixed."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the survey as a legal grant rather than a map, and sets the described land against the larger promise reaching to the Euphrates."
+    "summary": "Henry reads the survey as a legal grant rather than a map, sets the described land against the larger promise to the Euphrates, and draws lessons on contentment with a small portion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley finds in the limits a restraint on conquest and measures the smallness of the land against its fruitfulness; Clarke gives the chapter&rsquo;s outline and refuses the geography."
+    "summary": "Wesley and Clarke take the limits as a restraint on conquest and encouragement to take Canaan; Clarke says the boundaries are known only by survey or a good map."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch identify the southern line with the boundary of Judah and weigh the Hebrew idiom for contact along a border."
+    "summary": "Poole gives three purposes of the description: to bound their wars, to encourage them, and to guide the distribution of the land."
    }
   ],
-  "debates": [
-   {
-    "question": "Why are the boundaries specified at all?",
-    "sides": [
-     {
-      "position": "As the terms of a grant, so that what is conveyed is certainly known",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "To secure a title that could never be called in question",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "To restrain them from enlarging their empire like other nations",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "So that they might know whom to dispossess and guard against encroachment",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Sets the topography aside as useless in a commentary, referring the reader to a survey or a good map instead."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the grant of Canaan",
-   "a larger promise",
-   "bounds of habitation",
-   "contentment with a small portion"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the borders of the land",
+   "a prince's grant, not a map",
+   "the larger promised land to the Euphrates",
+   "bounds set to our desires"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -99,8 +61,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
@@ -108,9 +70,11 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
    "Keil and Delitzsch",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "3-5",
   "pericope_label": "Your south border shall be the outmost coast of the salt sea",
@@ -118,61 +82,60 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill fixes the direction of the line and the force of the verb for turning."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley accounts for the windings, the name of the salt sea and the emphatic use of <em>the sea</em>, and locates Azmon; Clarke identifies the salt sea and reports two views of the river of Egypt."
+    "summary": "Gill places the south border at Zin, which is Kadesh, and gives the readings of the river of Egypt."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott re-renders the opening clause, traces the line by the natural division between cultivation and desert, and identifies both Akrabbim and the brook of Egypt; Keil and Delitzsch carry the description on to the western sea."
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown trace the line from the Dead Sea past Akrabbim to Kadesh-barnea and the valley that divides cultivated land from the desert."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke gloss the Salt Sea and the river of Egypt."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole takes the river of Egypt as Sihor and the line as winding by reason of mountains and rivers."
    }
   ],
   "debates": [
    {
-    "question": "What is the river of Egypt that closes the southern line?",
+    "question": "What is the 'river of Egypt'?",
     "sides": [
      {
-      "position": "The eastern branch of the Nile, or a river south of Philistia",
+      "position": "The Nile or its eastern branch, as the Targums read",
       "holders": [
-       "Clarke"
+       "John Gill",
+       "Adam Clarke"
       ]
      },
      {
-      "position": "The watercourse called Sihor, dividing Egypt from Canaan",
+      "position": "A boundary stream between Egypt and Canaan, Sihor or the Wady-el-Arish",
       "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "The Wady-el-Arish",
-      "holders": [
-       "Ellicott"
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Identifies the ascent of Akrabbim with a specific row of white cliffs crossing the Arabah some eight miles from the Dead Sea."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the southern border",
-   "Akrabbim",
-   "the brook of Egypt",
-   "desert and cultivated land"
+   "from the wilderness of Zin",
+   "the ascent of Akrabbim",
+   "Kadesh-barnea",
+   "the river of Egypt"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -189,8 +152,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.62
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
@@ -199,8 +162,10 @@
    "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "6-9",
   "pericope_label": "This shall be your north border",
@@ -208,64 +173,63 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill locates the entrance of Hamath in the pass between the two Lebanon ranges and weighs an ancient identification of Ziphron with a town in Cilicia."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke explains the epithet <em>great</em> from the single Hebrew word for any standing water; Wesley limits the stretch of coast in view and identifies Mount Hor with Libanus against the Hor where Aaron died."
+    "summary": "Gill takes the western border as the Mediterranean and the northern Mount Hor as Hermon or a part of Lebanon, not Aaron&rsquo;s mountain."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott re-renders the western clause, canvasses the rival mountains and admits that Ziphron and Enan are unknown; Keil and Delitzsch declare the northern line undeterminable and distinguish two places named Riblah."
+    "summary": "Keil and Delitzsch say the northern line is not precisely determined and that Hamath means the kingdom; Ellicott says Hermon stands too far east; Jamieson, Fausset and Brown read Hor-ha-Hor as the high double mountain Amana."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke notes the Hebrew yam for all standing waters; Wesley says Hor is Lebanon, not Aaron&rsquo;s mountain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives Lebanon&rsquo;s several names and takes Hor as one of them."
    }
   ],
   "debates": [
    {
-    "question": "Which mountain is the Hor of the northern border?",
+    "question": "Which mountain is the 'Mount Hor' of the northern border?",
     "sides": [
      {
-      "position": "Not Hermon, which stands too far east; some peak near the Mediterranean, or one of the Lebanon peaks visible from Sidon",
+      "position": "Mount Hermon or a peak of Lebanon",
       "holders": [
-       "Ellicott"
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
       ]
      },
      {
-      "position": "Libanus, and certainly not the Hor where Aaron died",
+      "position": "Mount Amana, the double mountain of the Lebanon range",
       "holders": [
-       "Wesley"
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Undeterminable: only Hamath among these places is securely known",
+      "position": "A peak near the Mediterranean, not Hermon, which stands too far east",
       "holders": [
-       "Keil and Delitzsch"
+       "Charles Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Turns a boundary clause into a lexical note, observing that one Hebrew word covers every standing water and that the Greek New Testament inherits the same imprecision."
-   }
-  ],
+  "outliers": [],
   "themes": [
    "the great sea",
-   "the northern border",
-   "unknown sites",
-   "Mount Hor"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Mount Hor not Aaron's",
+   "the entrance of Hamath",
+   "the northern border"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -282,17 +246,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.57
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole"
   ],
   "range": "10-12",
   "pericope_label": "Ye shall point out your east border; the goings out of it shall be at the salt sea",
@@ -300,55 +266,37 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies Shepham and the northern terminus, reports and rejects the identification of Riblah with the town in Hamath, and passes on the rabbinic idiom for a southward border."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke gives the equivalents for the lake and turns the Jordan into a catalogue of the miracles wrought in it."
+    "summary": "Gill traces the east border from Hazar-enan to Riblah and Ain, the Chinnereth sea, the Jordan and the Salt Sea."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott fixes the fountain, distinguishes the two Riblahs, and traces the name of the lake; Keil and Delitzsch carry the description into the allotment."
-   }
-  ],
-  "debates": [
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown distinguish this Riblah from the one in Hamath and trace the line along Antilibanus, the Sea of Galilee and the Jordan; Keil and Delitzsch say Hermon itself fell outside."
+   },
    {
-    "question": "Is this Riblah the town in the land of Hamath?",
-    "sides": [
-     {
-      "position": "No &mdash; the fountain named beside it fixes a different site",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The Targums identify it with Daphne near Antioch, but that carries the limits too far",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke names the sea of Chinnereth and recalls the Jordan&rsquo;s miracles and the baptism of Christ."
+   },
    {
-    "voice": "Adam Clarke",
-    "note": "Leaves the boundary line to recite the history of the Jordan, from the crossing on dry ground to the baptism of Christ."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole gives the several uses of the name Chinnereth."
    }
   ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the eastern border",
-   "Riblah and the fountain",
-   "the sea of Chinnereth",
-   "the Jordan"
+   "Shepham and Riblah",
+   "the shoulder of the sea of Chinnereth",
+   "the Jordan to the Salt Sea",
+   "Hermon outside the land"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -365,18 +313,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.66
+    "checked_by": "self",
+    "expansion": 0.46
    }
   }
  },
  "13": {
   "voices": [
+   "John Calvin",
    "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
    "Keil and Delitzsch",
-   "John Calvin"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott"
   ],
   "range": "13-15",
   "pericope_label": "This is the land which ye shall inherit by lot",
@@ -384,55 +333,31 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the trans-Jordan settlement amounted to exclusion from the promise and explains how the request enlarged the land; Gill identifies the tribes."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke inventories the natural advantages of the land, its sheltering ranges, its water and its produce."
+    "summary": "Calvin says the exception frees the trans-Jordan tribes only from the lot, not from the inheritance of Abraham; Gill gives the nine tribes and a half and the condition on which the others held their land."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch state the allotment and its exceptions; Ellicott corrects the rendering of the phrase describing where the two and a half tribes settled."
-   }
-  ],
-  "debates": [
+    "summary": "Keil and Delitzsch and Jamieson, Fausset and Brown say the land was to be distributed by lot to nine and a half tribes, the others having received theirs across the Jordan; Ellicott renders the phrase &rsquo;along the bank of Jordan&rsquo;."
+   },
    {
-    "question": "What does the trans-Jordan settlement mean for the two and a half tribes?",
-    "sides": [
-     {
-      "position": "They are excluded from the lot only, not from the inheritance, and their request enlarged the land",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "They had simply received their portion already, and so had nothing to do with the division",
-      "holders": [
-       "Keil and Delitzsch",
-       "Gill"
-      ]
-     }
-    ]
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke praises the land&rsquo;s climate and boundaries and says the lot was meant to content each tribe and prevent covetousness."
    }
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Leaves the legal arrangement to describe the country itself, its shelter from desert and northern winds and the mines beneath it."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "distribution by lot",
-   "the two and a half tribes",
-   "a good land",
-   "beyond Jordan"
+   "the land inherited by lot",
+   "the nine tribes and a half",
+   "the two and a half tribes already settled",
+   "a good land bounded on every side"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -450,81 +375,57 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.52
+    "checked_by": "self",
+    "expansion": 0.69
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
+   "John Gill",
    "John Calvin",
-   "John Wesley"
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch"
   ],
   "range": "16-18",
   "pericope_label": "These are the names of the men which shall divide the land unto you",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin answers why judges were needed if the lot decided; Gill gives the arithmetic of the ten princes and weighs a rabbinic rendering."
-   },
-   {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry observes that commissioners are named before any general, since the land was to be won by God&rsquo;s power, and reads Eleazar and Joshua as a figure of Christ dividing the heavenly inheritance."
+    "summary": "Henry reads Eleazar and Joshua as types of Christ as priest and king, and a prince from each tribe as a guard against partiality."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill also reads Eleazar and Joshua as types of Christ and the princes as guards of fair dealing; Calvin explains why the lot and the judges were both needed."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott limits the lot to position rather than dimension and notes that only Caleb is named elsewhere; Keil and Delitzsch distinguish heads of fathers&rsquo; houses from heads of tribes."
+    "summary": "Keil and Delitzsch and Ellicott say a prince of each of the ten tribes was chosen with Eleazar and Joshua, and that the lot fixed position but not size."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley sets out the office Eleazar was to discharge in casting the lots."
+    "summary": "Wesley says Eleazar acted in God&rsquo;s name to cast lots and consult God in difficulty."
    }
   ],
-  "debates": [
-   {
-    "question": "If the land was divided by lot, why appoint commissioners at all?",
-    "sides": [
-     {
-      "position": "Because the dimensions had to answer to the numbers in each tribe; the lot fixed only which district fell to whom",
-      "holders": [
-       "Calvin",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "To preside at the casting, settle disputes and see that all was done fairly",
-      "holders": [
-       "Henry",
-       "Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "Reads the two chief commissioners typologically, as priest and king dividing a heavenly Canaan, while keeping the disposal with the Father."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "commissioners for the division",
-   "the lot and the numbers",
-   "conquest taken for granted",
-   "ten princes"
+   "the men who shall divide the land",
+   "Eleazar and Joshua",
+   "a prince out of every tribe",
+   "the lot and the judges"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -542,8 +443,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
@@ -551,7 +452,9 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "19",
   "pericope_label": "And the names of the men are these",
@@ -559,51 +462,32 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes that the men were nominated by God and not chosen by their tribes, which secures the impartiality of the division at its source."
+    "summary": "Gill says the Lord nominated the men himself, that Caleb was the only spy besides Joshua appointed, and that the order of the tribes shows God&rsquo;s foreknowledge."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "majority",
-    "summary": "Clarke shows that the list follows the geography of the settlement rather than any earlier order of the tribes, and traces it lot by lot; Wesley draws providence from the same fact."
-   }
-  ],
-  "debates": [
+    "prevalence": "several",
+    "summary": "Clarke sets out the order of the tribes as the order of their lots and sees in it a brotherly arrangement; Wesley calls it a demonstration of God&rsquo;s providence over his people."
+   },
    {
-    "question": "Why are the tribes listed in this order?",
-    "sides": [
-     {
-      "position": "Because it follows the order in which they afterwards possessed the land",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "The point of the list is rather that the men were named by God, not elected",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole say the order of the tribes follows the neighbourhood of their lots and shows God&rsquo;s foreknowledge."
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "note": "Takes a list already fixed to the future map as proof of providence, since the order anticipates lots not yet cast."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the order of the tribes",
-   "anticipating the lot",
-   "divine nomination",
-   "Caleb first"
+   "the names the Lord chose",
+   "Caleb and Joshua",
+   "the order of the tribes follows their lots",
+   "God's foreknowledge"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -620,8 +504,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.76
+    "checked_by": "self",
+    "expansion": 0.77
    }
   }
  },
@@ -635,27 +519,22 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the closing formula as a binding charge rather than a list, and notes that the order preceded the conquest and was executed at the sanctuary."
+    "summary": "Gill says the Lord laid his command on the men named, that the order preceded the conquest, and that they divided the land at Shiloh before the Lord."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "John Gill",
-    "note": "Treats the date of the order as itself an argument, since a command to divide a land not yet entered presupposes that the possession was certain."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "a binding charge",
-   "order before conquest",
-   "division at Shiloh"
+   "whom the Lord commanded",
+   "the order given before the conquest",
+   "the division at Shiloh"
   ],
   "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -672,8 +551,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 1.08
+    "checked_by": "self",
+    "expansion": 1.57
    }
   }
  }

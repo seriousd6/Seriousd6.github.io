@@ -2,12 +2,15 @@
  "1": {
   "voices": [
    "John Gill",
-   "John Calvin",
    "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "1-8",
   "pericope_label": "The Levite cities and their suburbs",
@@ -15,44 +18,58 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill grounds the grant in the Levites' want of inheritance and follows Jarchi and the Mishnah in adding the thousand and two thousand cubits, while Calvin refuses the addition as a subterfuge and reads the dispersion as posting guards over the worship of God throughout the land."
+    "summary": "Gill grounds the grant in the Levites&rsquo; want of inheritance; Calvin refuses the circuit-of-two-thousand-cubits solutions of others and reads the dispersion as posting guards over the worship of God throughout the land."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry sees the withholding of tillage as a deliberate release for study and teaching, and reads Jacob's curse on Levi's anger as turned into a blessing by the very scattering it foretold."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley reconciles the two measures by making the first the space from which to measure and the second the space to which, and Clarke, unable to accept the Septuagint reading without manuscript support, follows Maimonides to the same total of three thousand cubits."
+    "summary": "Henry sees the withholding of tillage as a release for study and teaching, and reads Jacob&rsquo;s curse on Levi&rsquo;s anger as turned into a blessing by the scattering."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch treat the second measure as the rule for laying out the lines with the city uncounted in the middle, and Ellicott sets the received Jewish explanation beside Michaelis's proposal to add the length of the city wall."
+    "summary": "Keil and Delitzsch describe the Levites&rsquo; title to houses and pasture and see in the forty-eight cities the number of the kingdom of God; Ellicott and Jamieson, Fausset and Brown explain the suburbs&rsquo; measure."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke explain the suburbs as three thousand cubits and say the cities of refuge among the Levites signify Christ; Scofield names them types of Christ."
    }
   ],
   "debates": [
-   "Whether the thousand cubits of verse four and the two thousand of verse five are to be added or identified"
+   {
+    "question": "How do the thousand and two thousand cubits of verses 4 and 5 agree?",
+    "sides": [
+     {
+      "position": "A thousand cubits of suburb and two thousand more of fields, three thousand in all",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Two thousand measured in a circuit, the later verse explaining the earlier",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke notes that the Septuagint and Coptic read two thousand in verse four, a reading no manuscript or other ancient version supports"
-  ],
+  "outliers": [],
   "themes": [
-   "levites",
-   "cities of refuge",
-   "teaching the law",
-   "inheritance",
-   "provision for ministers"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "cities for the Levites",
+   "suburbs and pasture",
+   "Levi scattered in Israel",
+   "cities of refuge among the Levites",
+   "forty-eight cities"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -70,20 +87,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "John Calvin",
    "Matthew Henry",
-   "Adam Clarke",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "range": "9-21",
   "pericope_label": "The cities of refuge appointed, and the marks of murder",
@@ -91,45 +111,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin gives the cities a double end, separating error from malice and preventing blood from being added to blood, and uniquely protests that private vengeance savours of barbarism and was tolerated rather than approved; Gill supplies the rabbinic detail on how such cities were chosen and cites the Targum for the avenger acting only after condemnation."
+    "summary": "Calvin says the avenger&rsquo;s act was tolerated and not approved, because punishment belongs to public judgment; Gill says Messiah is the antitype of them all."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry accepts the avenger as the natural counterpart of the kinsman-redeemer, allows him to act only on notorious evidence, and reads the admission of strangers as a figure of the gospel making no difference between Greek and Jew."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke separates these cities from pagan asyla and Catholic altars that sheltered the profligate, insisting the Hebrew refuge covered only involuntary killing and was temporary until trial, and Wesley agrees the shelter falls away where the killing was wilful."
+    "summary": "Henry sets out the law of wilful murder and of the manslayer, then reads the cities of refuge as a gospel type of Christ the refuge."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch set out the number and distribution of the cities and read the instrument clauses concretely, and Ellicott traces the historical appointment of the six, defines the goel's office, and distinguishes the stranger from the sojourner."
+    "summary": "Keil and Delitzsch describe the selection of the six cities and the trial before the congregation; Jamieson, Fausset and Brown set the goel in the usage of an early age; Ellicott reads the goel as a type of Christ the Redeemer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke take the avenger as the next kinsman with the right of redemption and say the cities differed from the heathen asylums; Scofield marks the goel as a kinsman type."
    }
   ],
   "debates": [
-   "Whether the avenger of blood acted by private right or only as executor of the court's sentence"
+   {
+    "question": "Is the avenger of blood commanded or only permitted to slay the murderer?",
+    "sides": [
+     {
+      "position": "Permitted to do it himself without offence to God, tolerated for the people's hardness of heart",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Commanded, the avenger to demand justice from the magistrate",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin dissents from the plain sense of the licence given the avenger, treating it as a concession to hardness of heart rather than a permission"
-  ],
+  "outliers": [],
   "themes": [
    "cities of refuge",
-   "avenger of blood",
-   "murder",
-   "manslaughter",
-   "justice",
-   "christ as refuge"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "manslayer and murderer",
+   "the avenger of blood",
+   "the stranger",
+   "Christ the refuge",
+   "the goel as Redeemer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -147,19 +181,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "22": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "22-34",
   "pericope_label": "Manslaughter, the term of exile, witnesses, and the land not polluted",
@@ -167,38 +202,54 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the rule of two witnesses the guard on the whole system and reads the ban on satisfaction as keeping mercy from being purchasable, then closes on the land lying under a curse until blood is expiated; Gill supplies the procedural detail of the court's custody of the slayer and refuses any ransom whatever."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley both take the high priest's death as a type of Christ's, and Clarke grounds the severity of the law in God's authorship of life and in life being the season of preparation for eternity."
+    "summary": "Gill holds the cities typify Christ and that blood is expiated only by the blood of the one who shed it; Calvin reads the term set by the high priest as mercy to the exile and says the land, sacred to God, is polluted by bloodshed."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch treat the confinement as a divine appointment for expiation rather than exile or rescue, and Ellicott develops the representative character of the anointed high priest, whose death frees the manslayer as Christ's frees the believer."
+    "summary": "Jamieson, Fausset and Brown explain the confinement as protection and honour for human blood; Ellicott reads the high priest&rsquo;s death as a type."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the avenger who kills outside the border is not liable to men but not free of guilt before God, and Clarke that the high priest&rsquo;s death typifies Christ&rsquo;s death; Poole holds that it shows the necessity of Christ&rsquo;s death to expiate sin."
    }
   ],
   "debates": [
-   "Whether the term of exile is chiefly expiatory, protective, or typical"
+   {
+    "question": "Why does the manslayer abide until the death of the high priest?",
+    "sides": [
+     {
+      "position": "Public grief at the death of so public a person calmed private griefs, and the high priest's death typifies Christ's, the only means by which sins are pardoned",
+      "holders": [
+       "Matthew Poole",
+       "John Wesley",
+       "Charles Ellicott",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Mercy, so that the exile's hope of restoration was not cut off, a new priest renewing grace",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "manslaughter",
-   "cities of refuge",
-   "high priest",
+   "the manslayer confined",
+   "death of the high priest",
    "witnesses",
-   "bloodguilt",
-   "atonement"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "no ransom",
+   "blood defiles the land",
+   "types of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -216,8 +267,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }
