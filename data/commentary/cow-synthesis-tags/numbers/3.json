@@ -1,55 +1,121 @@
 {
  "1": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
    "John Calvin",
    "Matthew Henry",
-   "Adam Clarke",
    "John Wesley",
+   "Matthew Poole",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
   "range": "1-4",
   "pericope_label": "The generations of Aaron and Moses, and the sons who died",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says Aaron is named first because his office passed to his sons, and reads the generations as history or as the Levitical families; Keil and Delitzsch read the generations as the Levitical families named after Aaron and Moses as spiritual fathers of the tribe; JFB say Aaron comes first because the chapter is about the priests and the family was then unbroken"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the order of the two names for plain seniority and notes how obscure Moses' line is left, unnamed and swallowed up among the Amramites. Calvin observes that Moses only touches here on what he had already told at length, that of four sons two survived, Nadab and Abihu having paid the penalty of their negligence."
+    "summary": "Calvin says Moses summarises the priests before numbering the Levites and notes that Nadab and Abihu paid the penalty for negligence; Gill reports Jewish teaching that the sons of Aaron are Moses' disciples and says Nadab and Abihu left no heirs"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the recital of the two deaths as a preamble deliberately placed at the head of the law of the priesthood, a warning to all succeeding priests that the holy anointing oil was an honour to the obedient but no shelter to the disobedient, and takes their childlessness for part of the punishment. In the phrase that the survivors ministered in the sight of Aaron he hears that they kept under their father's eye, whereas the two who died had probably got out of it."
+    "prevalence": "several",
+    "summary": "Henry reads the death of the elder sons as a warning to all priests and sets Eleazar and Ithamar under their father's eye; Poole agrees with Wesley and meets the objection that Moses' family is not named"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke is willing to doubt the text, reporting that some have thought the name of Moses was not originally in the heading and that others resolve the difficulty by rendering the word as acts or history rather than generations; he then turns the silence about Moses' family into an argument for the divine origin of the religion, since a man's invention would have gratified some passion and this one gratified none. Wesley explains the obscurity by the priesthood being given solely to Aaron's posterity, and fixes the chronology, that at Sinai the two sons were still alive though dead when the account was taken."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott gives the structural reason for Aaron's precedence — his office was perpetuated in his descendants while Moses' ministry was restricted to his own person — and allows the alternative that both were heads of the whole tribe. Keil and Delitzsch read the heading as fixing the Levites' position relative to the priests before a name is counted, and take the note of time as no idle repetition."
+    "prevalence": "single",
+    "summary": "Wesley says Moses' family is hidden among the Amramites because they were common Levites"
    }
   ],
-  "debates": [
-   "Why Aaron is named before Moses. Gill makes it seniority; Wesley makes it the priesthood being Aaron's alone; Ellicott makes it the perpetuation of the office in Aaron's descendants.",
-   "Whether the heading is sound. Clarke reports the suggestion that Moses' name did not stand there originally, and the alternative of reading the word as history rather than descent."
-  ],
-  "outliers": [
-   "Clarke turns Moses' failure to provide for his own family into an evidential argument, that a religion of human contrivance would have served lust, ambition or avarice, and this one served none though he had it constantly in his power."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "generations and history",
-   "the priesthood confirmed",
-   "strange fire remembered",
-   "Moses provides nothing for his own"
+   "the generations of Aaron and Moses",
+   "Nadab and Abihu",
+   "Eleazar and Ithamar",
+   "the anointed priests"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "range": "5-10",
+  "pericope_label": "The Levites given to Aaron, and the charge they keep",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the Levites as chosen by God's free calling and the high priesthood as directing the people to the one Mediator; Gill says the Levites served at the door and in the court, wholly and freely given to the priests"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB read \"bring near\" as a sacrificial word; Ellicott notes the emphatic repetition of \"given\" and the Levites' zeal at the golden calf; Keil and Delitzsch distinguish the Levites from the later temple slaves"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the tribe as an offering given up to the sanctuary; Wesley and Poole say the Levites did in the people's stead what the people could not"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole agrees with Wesley and defines the stranger as anyone not of Aaron's family; Henry compares the Levites' service to deacons and bishops and sees in it a great trust"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Levites given to Aaron",
+   "the Levites' service",
+   "the stranger put to death",
+   "a gift to the priests"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -68,54 +134,128 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.18
    }
   }
  },
- "5": {
+ "11": {
   "voices": [
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "John Wesley",
+   "Matthew Poole",
    "John Calvin",
    "Adam Clarke",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
-  "range": "5-10",
-  "pericope_label": "The Levites given to Aaron, and the charge they keep",
+  "range": "11-13",
+  "pericope_label": "The Levites taken instead of the firstborn",
   "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the Levites replace the firstborn the nation owed God; JFB say God chose the Levites for three reasons; Ellicott says the whole nation was the Lord's firstborn son"
+   },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin finds two heads here, that the Levites are set apart for the sanctuary and that they act only by the authority of Aaron's house, and presses that the choice was gratuitous lest anyone think himself worthy of it. He then extends the second head well past the text, taking the exalting of one priest as a figure of the one Mediator and turning on those who wrest it into a warrant for setting bishops over presbyters and so for the primacy of Rome; ministers stand under Christ's hand to usurp no dominion. Gill puts the Levites' duty defensively, as securing the sanctuary from being polluted or plundered."
+    "summary": "Gill says God's sovereign exchange was a gain to Israel and denies that the firstborn had been priests; Calvin says God claimed the Levites by right of the redemption of the firstborn"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes that the verb of presenting is properly a sacrificial word, so that the tribe was given up entirely and was no longer its own but the Lord's property, and describes the Levites as doing the common and laborious offices, taking down, putting up and carrying. Wesley spells out the substitution the charge involves — services due from all the people, which the people could not perform in their own persons, done by particular men in their stead, formerly the firstborn and now these — and defines the intruder as widely as the law does, any man not of Aaron's family though he be a Levite."
+    "summary": "Wesley and Poole say the firstborn lost the administration of holy things, and give reasons for Levi; Clarke finds the smallness of the tribe the better reason and cites Ainsworth on Christ and his firstborn"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott sets out two senses for the charge and prefers the wider, since the same word is used in the next breath of the congregation. Keil and Delitzsch prefer the servant's posture for the verb, the ordinary expression for standing before a master to receive commands, and keep the duty concrete as the oversight of the furniture, to keep it safe and clean. Both stop at the doubled word given, reading it as emphatic of complete surrender, and both separate these given ones from the later temple servants of foreign descent assigned to the Levites for the lowest duties."
+    "summary": "Poole agrees with Wesley and adds that God may appoint whom he pleases; Henry says the exchange spared the Israelites and notes that for us God spared not his own Son"
    }
   ],
-  "debates": [
-   "What the Levites were to keep. Ellicott weighs the directions received from Aaron against the charge laid on Aaron and the congregation together, and prefers the second; Wesley and Gill take it the same way, Gill construing it as guard duty over the sanctuary."
-  ],
-  "outliers": [
-   "Calvin uses the subordination of the Levites to the priests as an occasion for a polemic against the papacy, arguing that the figure proves the opposite of what it is made to prove — that all ministers stand equally under Christ, who alone succeeds Aaron."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the tribe presented as an offering",
-   "keeping the charge",
-   "given, given are they",
-   "the stranger put to death"
+   "the Levites instead of the firstborn",
+   "the firstborn sanctified",
+   "the smallest tribe",
+   "God's claim by redemption"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.26
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Matthew Henry",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "range": "14-20",
+  "pericope_label": "Numbered from a month old, and the three sons of Levi",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says infants and the infirm were numbered so that none should think himself disowned; Poole agrees with Wesley and cites Luke 2:22"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says God works under the semblance of weakness and set the sons of Moses in the common station; Gill says the Levites were numbered by their fathers' houses and Moses obeyed though it was his own tribe"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says a month old was needed to match the firstborn, and gives a reason Moses alone numbered; Wesley and Poole give the later ages of service"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott agrees that a month old was the age for the firstborn's redemption; Keil and Delitzsch list the sons of Levi as founders of the families; JFB say the Levites were counted for service, not war, and give the posts of the three houses"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "numbered from a month old",
+   "Gershon, Kohath and Merari",
+   "Moses obeys",
+   "Levi from a small beginning"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -138,302 +278,52 @@
    }
   }
  },
- "11": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "range": "11-13",
-  "pericope_label": "The Levites taken instead of the firstborn",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin puts God's title in terms of purchase, since those whose lives were gratuitously spared in the slaughter of Egypt were bought for himself; having the option of claiming the firstborn of every tribe he was equally free to take a twelfth part from one, which cuts off all handle for complaint. Gill states the sovereignty barely, as an act done of God's own will and pleasure which none should contradict."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reviews the reasons given for choosing this tribe and finds them inconclusive, preferring the plain consideration that Levi was the smallest tribe and quite enough for the service, a more numerous one being inconvenient; following Ainsworth he carries the type forward to a congregation of the firstborn whose names are written in heaven. Wesley gathers three reasons without choosing — God's respect to Moses and Aaron, a recompence of the tribe's zeal, and its smallness — and explains why the office was concentrated in one tribe rather than left with some men in each, since scattered custodians might have occasioned idolatry, confusion and division."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch trace the chain from the slaying of Egypt's firstborn through the sanctifying of Israel's to this substitution, and note what is gained beyond the exchange itself, a more orderly service from one tribe undividedly devoted to it. Ellicott raises a difficulty in the older command, that its terms do not make clear whether sanctifying the firstborn applied to those then living, which he thinks far the more probable, or was simply prospective."
-   }
-  ],
-  "debates": [
-   "Why the tribe of Levi. Clarke rejects the zeal at the golden calf as sufficient and settles on the tribe's smallness; Wesley holds three reasons together, including that zeal; Calvin declines the question and rests the choice on sovereignty alone.",
-   "Why the firstborn lost the office. Wesley offers forfeiture at the calf or preoccupation with the coming inheritances, without deciding."
-  ],
-  "outliers": [],
-  "themes": [
-   "purchase by preservation",
-   "the smallest tribe",
-   "one tribe rather than many hands",
-   "Israel as the Lord’s firstborn"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.41
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "range": "14-20",
-  "pericope_label": "Numbered from a month old, and the three sons of Levi",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin makes the counting of infants an act of fairness rather than of piety: had God taken only those past twenty it could not have been known how many firstborn there were and the compensation would have been uncertain, so the indulgence should have made the people readier to pay for the shortfall. On the three names he reflects that twelve men grew in so short a time into so many thousands, which shows how powerfully God works under the semblance of weakness, and refers Kohath's promotion to the same gratuitous good pleasure that called Moses. Gill notes only that the tribe was left out of the general muster and counted apart, for a different purpose."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry states the contrast with the other tribes — twenty years old and able to go to war against a month old and upward — and makes the surplus his point, since little more than a third of these were ever fit for the service and God would have them all numbered as retainers of his family, that none should think himself disowned for not being in a capacity to serve. He adds the descent rule, reckoning after the house of the fathers and not the mothers, and looks ahead to the three hundred by which the family figures overshoot the total, supposing those struck off were firstborn Levites already sanctified and so unable to enter the exchange."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues the month-old rule from arithmetic, since numbered from twenty they would not have come near the firstborn of the twelve tribes, and since those were of all ages their substitutes had to be. He also notices who did the counting and finds a delicacy in it: Moses numbered the Levites alone though he and Aaron together numbered the twelve tribes, because the redemption money was to be paid to Aaron and it was not decent that the man who profited by a surplus should take the number himself. Wesley gives the reason from the other end, that a month was when the firstborn were offered, and notes the different ages at which Levites are numbered for other purposes."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott notes that the same age governs the firstborn themselves and was afterwards fixed as the age of redemption."
-   }
-  ],
-  "debates": [
-   "Why the Levites were numbered from a month old. Clarke argues from the need to match firstborn of all ages; Calvin from the need to know the shortfall exactly; Wesley and Ellicott from the age at which the firstborn were offered and later redeemed; Henry from a principle about who belongs to God's household."
-  ],
-  "outliers": [
-   "Clarke's observation that Moses numbered this tribe alone, so that the party who stood to gain by an excess did not take the count, is a point of procedural propriety none of the others raise."
-  ],
-  "themes": [
-   "a month old and upward",
-   "infants counted",
-   "the house of the fathers",
-   "Moses seeks nothing for his own line"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.24
-   }
-  }
- },
  "21": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley",
+   "Charles Ellicott",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "21-26",
   "pericope_label": "Gershon: families, number, station, chief and charge",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill names the two families from the first son of Levi and glosses the chief as the man having authority over them and the direction of what they were to do."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke stops at the number and doubts it, suggesting the figure may originally have read two hundred rather than five hundred, two Hebrew letters being easily confounded — a conjecture he will need again when the totals fail to agree. Wesley divides the charge by simple exclusion, the tabernacle here meaning not the boards, which belonged to Merari, but the ten curtains; the tent meaning the curtains of goats' hair; the coverings the skins above them; and the cords those by which the whole was fastened to the pins and stretched out."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch give the tally and place the house under Eliasaph on the western side. Ellicott lays out the whole encampment at once, priests east, Kohathites south, Gershonites west, Merarites north, and then works closely on the vocabulary: the tent and the tabernacle are not the same thing, the second being the wooden building with its curtains and the first the covering over it; the hanging at the entrance was of blue and purple and scarlet and fine twined linen; the word rendered door means an opening rather than a door, though at Shiloh the sanctuary later had doors. On the cords he corrects the natural reading, since the court's cords belonged to the Merarites."
-   }
-  ],
-  "debates": [
-   "Whether the Gershonite total is sound. Clarke proposes a scribal confusion of two Hebrew letters giving seven thousand two hundred for seven thousand five hundred, which would resolve the chapter's arithmetic."
-  ],
-  "outliers": [],
-  "themes": [
-   "the five-slot register",
-   "tent against tabernacle",
-   "the fabric of the sanctuary",
-   "a suspected numeral"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.51
-   }
-  }
- },
- "27": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "range": "27-32",
-  "pericope_label": "Kohath: the favoured house, and Eleazar over all",
-  "schools": [
+    "summary": "Ellicott distinguishes the tent from the tabernacle and places the clans around the tent of meeting; Keil and Delitzsch list the Gershonites' charge and refer it to Numbers 4"
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs the numbers before accepting the compliment: eight thousand six hundred was the largest of the three houses, but with twice as many families as either of the others the increase was not so large in proportion. He reads the encampment forward into what happens later in the book, since this house pitched between the tabernacle and the camp of Reuben, which is how Korah the Kohathite came to be intimately acquainted with Dathan and Abiram the Reubenites; and he finds a second motive in the chief named here, Elizaphan being of the youngest of the four families, so that some have thought Korah's dissatisfaction began at seeing a younger house preferred."
+    "summary": "Gill describes the two families, their place and charge"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley lists the privileges of the house together — Moses and Aaron and all the priests out of it, the chief place, the care of the most holy things, and twenty-three cities in Canaan, almost as many as both their brethren received — and then repeats the point the chapter keeps making, that the posterity of Moses were not distinguished from other Levites at all. He fixes Eleazar's rank as next under the high priest, performing his work in his absence, and identifies the hanging in their charge as the one covering the most holy place."
+    "summary": "Wesley and Poole say the tabernacle here is the ten curtains"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott draws the consequence of the descent of Moses and Aaron from Kohath, that this house received the most honourable portion of the service and that Eleazar was set over the whole body of the Levites, and supplies the philology of the southern station, the Hebrew name for the south being taken from the word for the right hand. Keil and Delitzsch list the charge as the ark, the table, the candlestick, the altars and the vessels, and describe Eleazar's office by the word used for it, a superiority over the chiefs of the three families."
+    "summary": "Poole agrees with Wesley on curtains and coverings; Henry says each class knew its own business"
    }
   ],
   "debates": [],
-  "outliers": [
-   "Gill alone uses the camp plan as historical explanation, deriving the alliance of Korah with Dathan and Abiram from the fact that the Kohathites pitched next to Reuben."
-  ],
-  "themes": [
-   "the house of Moses and Aaron",
-   "the right hand of the camp",
-   "the furniture of the sanctuary",
-   "the seeds of Korah’s quarrel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.47
-   }
-  }
- },
- "33": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "range": "33-37",
-  "pericope_label": "Merari: the frame of the sanctuary",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill names the two families from Merari's sons and explains why this house alone needed help: the boards were the walls of the holy and the most holy place, and because they and what went with them made a heavy carriage the Merarites were allowed waggons, and more of them than the Gershonites, while the Kohathites had none. One phrase he will not take as it stands, holding that the chief of the house of the father of the families should rather be rendered the chief of the house, the father to the families — the common father of them all — so that the title states an office rather than tracing a descent."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Keil and Delitzsch set the tally under Zuriel on the northern side and describe the duty as a cycle rather than a custody: to take the boards, bars, pillars and sockets in charge when the dwelling was taken down, to carry them on the march, and to fix them again when it was set up. Ellicott adds a cross-reference to the description of the court and its pillars given in Exodus."
-   }
-  ],
-  "debates": [
-   "How the chief's title should be rendered. Gill prefers to read it as naming the man father to the families rather than son of a father of them, which turns a genealogical note into a statement of office."
-  ],
   "outliers": [],
   "themes": [
-   "the boards and the sockets",
-   "waggons for a heavy carriage",
-   "taking down and setting up",
-   "the third of three registers"
+   "the Gershonites",
+   "the curtains and coverings",
+   "west of the tabernacle",
+   "Eliasaph"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -455,48 +345,182 @@
    }
   }
  },
+ "27": {
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "range": "27-32",
+  "pericope_label": "Kohath: the favoured house, and Eleazar over all",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says Kohath's house held the highest privileges and that Moses sought none for his own sons"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole agrees with Wesley on the Kohathites' privileges and on Eleazar; Henry says Moses' sons were not honoured above other Levites"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill places the Kohathites on the right side, names their chief, and links them to Korah"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch list the holy things in their charge; Ellicott says the Kohathites' honour came from Moses and Aaron's descent and that Eleazar had oversight of all; JFB read Eleazar as chief of the three chiefs"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Kohathites",
+   "the ark and holy things",
+   "Eleazar the chief",
+   "Moses seeks no honour for his sons"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "33": {
+  "voices": [
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "range": "33-37",
+  "pericope_label": "Merari: the frame of the sanctuary",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the Merarites' goods were for another use than the Gershonites'; Henry reads their charge as the heavy carriage"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch list the framework and pillars the Merarites kept; Ellicott refers the court pillars to Exodus 27; JFB place the Merarites on the north and give the Levites' duties"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names the families, the chief and the wagons given to Merari"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Merarites",
+   "the boards and pillars",
+   "Zuriel the chief",
+   "north of the tabernacle"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.01
+   }
+  }
+ },
  "38": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Keil and Delitzsch"
   ],
   "range": "38-39",
   "pericope_label": "The priests on the east, and a total that will not add up",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB say the east was the post of honour for Moses and the priests; Ellicott says the total of 22,000 is right by Numbers 3:46 and defends Aaron's name; Keil and Delitzsch defend both the total and Aaron's name"
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes simply that the entrance was on the east, so that Moses and Aaron and Aaron's sons lay across the way in."
+    "summary": "Gill notes the point on Aaron and says the three hundred were firstborn Levites"
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke's conjecture at the Gershonite figure, that two easily confounded Hebrew letters have turned two hundred into five hundred, is a solution of the same shape as Keil and Delitzsch's but applied at the other end of the list. Wesley offers two readings of the priests' charge and declines to choose, since they may have kept it in the people's stead or for the people's benefit and preservation."
+    "prevalence": "single",
+    "summary": "Wesley says small sums are neglected in great numbers or the odd three hundred were firstborn"
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch state the discrepancy without softening it — the three houses come to twenty-two thousand three hundred and the muster is recorded as twenty-two thousand — and show that the smaller figure must be the true one, since the whole later transaction depends on the firstborn exceeding the Levites by exactly two hundred and seventy-three. They consider the rabbinic reconciliation and reject it as forced and unsatisfactory, on the ground that an account this circumstantial would not have omitted such a fact, and propose instead a copyist's error in the Kohathite number. Ellicott examines the word for sanctuary and finds it of wider compass than either the word for the wooden dwelling or the word for the tent, taking in the court as well."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole repeats Wesley and meets the objection that the particulars give 22,300"
    }
   ],
-  "debates": [
-   "How twenty-two thousand three hundred becomes twenty-two thousand. Keil and Delitzsch weigh the traditional answer, that three hundred Levite firstborn were already sanctified and could not be exchanged, reject it as forced, and posit a copyist's error in the Kohathite figure; Clarke posits the same kind of error in the Gershonite figure instead. Both agree the recorded total is the sound number."
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the fourth side of the square",
-   "a discrepancy of three hundred",
-   "scribal conjecture",
-   "the smallest tribe"
+   "Moses, Aaron and his sons on the east",
+   "keeping the charge of the sanctuary",
+   "22,000 Levites",
+   "three hundred firstborn Levites"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -514,58 +538,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.35
+    "expansion": 0.26
    }
   }
  },
  "40": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
    "Keil and Delitzsch",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "40-43",
   "pericope_label": "The firstborn numbered, and twenty-two thousand two hundred and seventy-three",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports the rabbinic answer he finds in Jarchi and Abarbinel and in the Talmud, that the surplus was settled by lot — twenty-two thousand slips written for a Levite and two hundred and seventy-three written for five shekels, mixed and drawn — and mentions that some supposed the money was paid from a public stock instead, which was a ready way of doing it though whether reasonable is less clear, since the firstborn were the property of particular persons."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the figures and the exchange; JFB say the firstborn counted were males remaining in the household or born since the Exodus; Ellicott answers the objection that the firstborn were few and denies a transfer of priesthood from the firstborn"
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the firstborn were those born since the Exodus, married in faith, and that the church is the church of the firstborn; Poole agrees with Wesley"
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Henry reports a stricter version of the counting rule from bishop Patrick, that none were numbered but those born since the coming out of Egypt, and then follows it somewhere unexpected: if all of them were born in that single year, there must have been an abundance of marriages in the last and bitterest year of the servitude, by people who were not discouraged by the present distress but married in faith. That the two numbers come out so near each other he takes for a mark of providence rather than coincidence."
+    "summary": "Gill says the numbered firstborn were probably those born since Egypt"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke works out the redemption in his own currency and then attacks the rabbinic lot outright, calling it a most stupid and silly tale that no intelligent people could have resorted to, and holding it much more likely the charge was met from a general fund. Wesley supposes instead that the exchange began with the eldest of the firstborn and worked downward, so that the two hundred and seventy-three redeemed with money were the youngest."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch set out the mechanics, twenty-two thousand exchanged for the Levites and the cattle set against the firstlings without being matched head for head. Ellicott treats the figure as a serious difficulty rather than a comfort, since against six hundred thousand males of twenty and upward it yields roughly one firstborn to forty-four, which has been urged as a ground for rejecting the narrative; he answers first that a writer producing so many complicated calculations would hardly insert one so improbable, and then offers two solutions, restricting the firstborn to those under twenty not already counted, or extending the term to the firstborn of every household including the children of concubines and slaves."
+    "summary": "Wesley and Poole say the cattle were presented as an acknowledgment; Clarke reads the redemption by Peter and Hebrews and says Christ tasted death for every man"
    }
   ],
-  "debates": [
-   "How the two hundred and seventy-three were identified. Gill reports the rabbinic lot without endorsing it; Clarke calls that tale silly and prefers a general fund; Henry and Wesley suppose the exchange ran from the eldest downward, leaving the youngest to be redeemed.",
-   "Whether the number of firstborn is credible. Ellicott states the objection at its strongest and answers it two ways; the other witnesses take the figure as given."
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the count of the firstborn",
-   "marriages in the years of bondage",
-   "the lot and its critics",
-   "one firstborn to forty-four"
+   "the firstborn numbered",
+   "22,273",
+   "the Levites' cattle",
+   "redemption by the blood of Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -584,16 +607,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.2
    }
   }
  },
  "44": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "John Gill",
    "John Wesley",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "44-51",
   "pericope_label": "Five shekels a head, and the money given to Aaron",
@@ -601,34 +627,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin states the principle before the sum: since the complete portion of God was not found in the tribe, it had to be supplied from elsewhere, and he supplies what the reader needs to know what was paid, that the shekel of the sanctuary was the double shekel worth two of the ordinary kind. Gill converts the price into his own currency and notes it became the settled rate afterwards; he is candid that the text does not say of whom the money was exacted, children of a month old being unable to pay and their parents paying for them, and he ends on the man who handled it, observing that Moses converted none of it to his own use."
+    "summary": "Calvin says the shortfall of the Levites was supplied by five shekels a head; Gill says the money went to Aaron and his sons and was reckoned at 1,365 shekels"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley guards the clause about the cattle from a misreading: they were not taken from the Levites nor sacrificed, any more than the Levites themselves were, but presented before the Lord by way of acknowledgment, the beasts remaining with the men for their support in God's work."
+    "summary": "Wesley says the youngest 273 were probably those redeemed"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the money was likely paid out of a common stock unless lots were cast; Henry says the church of the firstborn is ransomed with the precious blood of the Son of God"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott points to where the standard shekel is first defined and observes that the law of redeeming the firstborn at five shekels came into operation from this moment; he is equally frank that the manner of determining the families is unrecorded, and offers the two guesses open to him, the most recently born or the lot. On the cattle he notices there appears to have been no numbering at all, and that the whole of the Levites' herd was given for all the firstlings of all the other tribes. He then denies what the arrangement is usually taken to prove, holding that a priesthood of the firstborn transferred to the Levites is altogether without foundation, since the patriarchal priesthood belonged to the head of every family, was exercised before the command to sanctify the firstborn was given, and was thenceforth confined to Aaron's family not as substitutes for the firstborn but in the place of the whole nation."
+    "prevalence": "several",
+    "summary": "Ellicott says the Scripture does not say how the 273 were chosen; Keil and Delitzsch say the money was compensation to the priests for persons who belonged to the Lord"
    }
   ],
   "debates": [],
-  "outliers": [
-   "Ellicott's three-part denial that the Levites inherited a priesthood of the firstborn cuts against the reading the rest of the chapter's expositors assume, and is the sharpest dissent in the chapter."
-  ],
+  "outliers": [],
   "themes": [
-   "the shekel of the sanctuary",
-   "redemption money",
-   "cattle for cattle",
-   "what the substitution did not transfer"
+   "five shekels a head",
+   "1,365 shekels to Aaron",
+   "the surplus of the firstborn",
+   "redemption money"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -646,7 +675,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.23
    }
   }
  }
