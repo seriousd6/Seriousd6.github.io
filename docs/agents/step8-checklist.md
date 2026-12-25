@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 156 batches live, 0 written and awaiting review, 3 assigned, 17 open; 4743 of 5404 keys live.**
+**136 of 154 batches live, 0 written and awaiting review, 4 assigned, 14 open; 4743 of 5336 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -159,11 +159,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
 | 258 | 1chronicles 6 (59) | 59 | assigned | B - Reader helper, 2026-12-24 |
-| 259 | 1chronicles 7 (40) | 40 | assigned | B - Reader helper, 2026-12-24 |
-| 260 | 1chronicles 8 (4); 1chronicles 9 (16); 1chronicles 10 (3); 1chronicles 11 (5) | 28 | assigned | B - Reader helper, 2026-12-24 |
-| 261 | 1chronicles 12 (18); 1chronicles 13 (2); 1chronicles 14 (3); 1chronicles 15 (5); 1chronicles 16 (5); 1chronicles 17 (4); 1chronicles 18 (3) | 40 | open |  |
-| 262 | 1chronicles 19 (3); 1chronicles 20 (3); 1chronicles 21 (7); 1chronicles 22 (3); 1chronicles 23 (3) | 19 | open |  |
-| 263 | 1chronicles 24 (30) | 30 | open |  |
+| 261 | 1chronicles 12 (18); 1chronicles 13 (2); 1chronicles 14 (3); 1chronicles 15 (5); 1chronicles 16 (5); 1chronicles 17 (4); 1chronicles 18 (3) | 40 | assigned | B - Reader helper, 2026-12-24 |
+| 262 | 1chronicles 19 (3); 1chronicles 20 (3); 1chronicles 21 (7); 1chronicles 22 (3); 1chronicles 23 (3) | 19 | assigned | B - Reader helper, 2026-12-24 |
+| 263 | 1chronicles 24 (30) | 30 | assigned | B - Reader helper, 2026-12-24 |
 | 264 | 1chronicles 25 (21) | 21 | open |  |
 | 265 | 1chronicles 26 (32) | 32 | open |  |
 | 266 | 1chronicles 27 (34) | 34 | open |  |
