@@ -1,35 +1,51 @@
 {
  "1": {
   "voices": [
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "1-2",
   "pericope_label": "Hezekiah began to reign when he was five and twenty years old, and he reigned nine and twenty years in Jerusalem. And his mother’s name was Abijah, the daughter of Zechariah. And he did that which was right in the sight of the Lord, according to all that David his father had done.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Delitzsch describes the position Hezekiah inherited and the two undertakings that followed — abolishing idolatry and restoring the lawful worship, then throwing off Assyrian subjection — and turns that into a point about the two histories, the older account spending its length on the revolt while this book gives the space to the cleansing; he also sets out why the date in the first month of the first year is disputed, since the Levites began on the first day and finished on the sixteenth while the king's summons came before any of it. Ellicott notes that the verse about doing right stands word for word with its counterpart."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Hezekiah applied at once to work reform."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Clarke refers his reader to his own note on the parallel rather than repeating himself."
+    "summary": "Ellicott sets out the forms of the king&rsquo;s name and his mother&rsquo;s."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown note the mother&rsquo;s name given in full."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Hezekiah began to reign when he was five and twenty years old, and he reigned nine and twenty years in Jerusalem. And his mother’s name was Abijah, the daughter of Zechariah.",
-   "And he did that which was right in the sight of the Lord, according to all that David his father had done."
+   "Hezekiah began to reign",
+   "Abijah the daughter of Zechariah",
+   "right in the sight of the LORD",
+   "as David his father"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "excluded_note": "Used in part: Matthew Henry (one sentence on Hezekiah's coming to the crown; the rest of his block is a summary of the whole chapter) and Keil and Delitzsch (one sentence on the age and spirit of the reign and the start of the account of the temple worship; the rest of their block is a summary of verses 3-36). Gill's introduction and Clarke's headings summarise the whole chapter, and their notes on verse 2 only refer to 2 Kings.",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -47,42 +63,84 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.52
+    "expansion": 0.22
    }
   }
  },
  "3": {
   "voices": [
+   "John Wesley",
    "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "Matthew Poole"
   ],
   "range": "3-5",
   "pericope_label": "He in the first year of his reign, in the first month, opened the doors of the house of the Lord, and repaired them. And he brought in the priests and the Levites, and gathered them together into the east street, And said unto them, Hear me, ye Levites, sanctify now yourselves, and sanctify the house of the Lord God of your fathers, and carry forth the filthiness out of the holy place.",
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says that those who begin with God begin at the right end of their work."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Ellicott fixes the month as Nisan, the first of the sacred year and not of the reign, reads the repairing as overlaying the doors with bronze or gold-leaf, and renders the verb of summoning as caused to come; Delitzsch places the gathering in the open space east of the temple rather than the inner court, insists on the order that the ministers sanctify themselves before the house, identifies the uncleanness as the abominations of idolatry, and grounds the whole summons in the devastation Ahaz had worked and the wrath that followed it."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch explain the date as the first month of the sacred year, Hezekiah having come to the throne late in the year before."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill supplies the day from the later verse and describes the self-sanctifying concretely, as washing of bodies and garments so that no pollution should attend the service; he identifies the men summoned simply as those who officiated in the temple."
+    "summary": "Gill takes the filthiness to be the altar Ahaz had set in the priests&rsquo; court."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the filthiness as idols and things connected with their worship."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What was the &ldquo;filthiness&rdquo; carried out of the holy place?",
+    "sides": [
+     {
+      "position": "The altar Ahaz had set up in place of God&rsquo;s altar, and idols",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Idols and things connected with their worship",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Impurity of every kind, polluted in the forsaken temple",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "He in the first year of his reign, in the first month, opened the doors of the house of the Lord, and repaired them.",
-   "And he brought in the priests and the Levites, and gathered them together into the east street,",
-   "And said unto them, Hear me, ye Levites, sanctify now yourselves, and sanctify the house of the Lord God of your fathers, and carry forth the filthiness out of the holy place."
+   "first year, first month",
+   "opened the doors",
+   "the east street",
+   "sanctify yourselves",
+   "carry forth the filthiness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -100,53 +158,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.54
+    "expansion": 0.33
    }
   }
  },
  "6": {
   "voices": [
+   "John Wesley",
+   "Matthew Henry",
    "John Gill",
    "Charles Ellicott",
-   "John Wesley",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "6-8",
   "pericope_label": "For our fathers have trespassed, and done that which was evil in the eyes of the Lord our God, and have forsaken him, and have turned away their faces from the habitation of the Lord, and turned their backs. Also they have shut up the doors of the porch, and put out the lamps, and have not burned incense nor offered burnt offerings in the holy place unto the God of Israel. Wherefore the wrath of the Lord was upon Judah and Jerusalem, and he hath delivered them to trouble, to astonishment, and to hissing, as ye see with your eyes.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sharpens the verb to dealt unfaithfully, explains the phrase about giving the neck as equivalent to turning it away, takes the description to be of Ahaz and his own generation, and itemises what was stopped — the porch that was the only entrance to the inner chambers, the lamps of the great golden stand, the incense of the golden altar — while explaining that the sanctuary here means the whole precinct and that the offerings on Ahaz's Syrian altar are counted as nothing because irregular; Delitzsch reads as ye see with your eyes as pointing to the defeats under Ahaz and the Syrian oppression."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the fathers as the immediate ancestors, calls their idolatry a trespass than which nothing is more provoking to God, says the shut porch left no entering the temple, and lists what the wrath looked like — Syrians, Israelites, Edomites and Philistines allowed to come up and distress them."
-   },
-   {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley takes Hezekiah&rsquo;s &ldquo;our fathers&rdquo; as filial tenderness, and the calamities as a call to enquire into neglected ordinances."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Wesley catches what the king does not say: he says they, not my father, because it became him as a son to be as tender as he could of his father's name."
+    "summary": "Poole offers a figurative and a literal reading of &ldquo;turned their backs&rdquo;."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott hears the language of Deuteronomy and Jeremiah in the king&rsquo;s speech."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the lamps and incense as the word and prayer, and neglect of worship as the cause of the calamities."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "claim": "That the king's use of 'they' rather than 'my father' throughout the indictment is deliberate filial restraint — an unsparing charge about the deeds kept silent about the man."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "For our fathers have trespassed, and done that which was evil in the eyes of the Lord our God, and have forsaken him, and have turned away their faces from the habitation of the Lord, and turned their backs.",
-   "Also they have shut up the doors of the porch, and put out the lamps, and have not burned incense nor offered burnt offerings in the holy place unto the God of Israel.",
-   "Wherefore the wrath of the Lord was upon Judah and Jerusalem, and he hath delivered them to trouble, to astonishment, and to hissing, as ye see with your eyes."
+   "our fathers have trespassed",
+   "turned their backs",
+   "the doors of the porch shut",
+   "lamps put out",
+   "an astonishment and a hissing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -164,48 +228,118 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.48
+    "expansion": 0.43
    }
   }
  },
  "9": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "9-11",
   "pericope_label": "For, lo, our fathers have fallen by the sword, and our sons and our daughters and our wives are in captivity for this. Now it is in mine heart to make a covenant with the Lord God of Israel, that his fierce wrath may turn away from us. My sons, be not now negligent: for the Lord hath chosen you to stand before him, to serve him, and that ye should minister unto him, and burn incense.",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch explains that making a covenant here means renewing the existing one by restoring the lapsed worship, which is why the summons to the Levites follows at once, calls the address kindly language deliberately chosen, and notes that the verb forbidding negligence occurs nowhere else in this form and means letting a thing slip through carelessness rather than refusing it; Ellicott observes that the preposition is for rather than with and that the verb rendered turn away is literally return."
-   },
-   {
-    "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies the fathers fallen by the sword as those killed by the kings of Syria and Israel, supplies the precedent for renewing a covenant from Asa and Jehoiada, and hears in the address my sons a father speaking to his people in the most tender and affectionate manner."
+    "summary": "Jamieson, Fausset and Brown read the king&rsquo;s early resolve as proof of sincere piety and of his belief that righteousness exalts a nation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reaches back past Asa and Jehoiada to the covenant under which the whole people were constantly held and of which circumcision was the sign, stating its spirit in seven words: I will be your God, ye shall be my people."
+    "summary": "Clarke takes the covenant to be the one of which circumcision was the sign, to be renewed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the renewed covenant as a promise to serve and worship as Asa and Jehoiada had done."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Poole read &ldquo;my sons&rdquo; as the language of a nursing father."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "For, lo, our fathers have fallen by the sword, and our sons and our daughters and our wives are in captivity for this.",
-   "Now it is in mine heart to make a covenant with the Lord God of Israel, that his fierce wrath may turn away from us.",
-   "My sons, be not now negligent: for the Lord hath chosen you to stand before him, to serve him, and that ye should minister unto him, and burn incense."
+   "our fathers have fallen by the sword",
+   "a covenant with the LORD God of Israel",
+   "fierce wrath turn away",
+   "my sons, be not negligent"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
+   "generated": "2026-12-25",
    "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.6
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Keil and Delitzsch",
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "range": "12-15",
+  "pericope_label": "Then the Levites arose, Mahath the son of Amasai, and Joel the son of Azariah, of the sons of the Kohathites: and of the sons of Merari, Kish the son of Abdi, and Azariah the son of Jehalelel: and of the Gershonites; Joah the son of Zimmah, and Eden the son of Joah: And of the sons of Elizaphan; Shimri, and Jeiel: and of the sons of Asaph; Zechariah, and Mattaniah: And of the sons of Heman; Jehiel, and Shimei: and of the sons of Jeduthun; Shemaiah, and Uzziel. And they gathered their brethren, and sanctified themselves, and came, according to the commandment of the king, by the words of the Lord, to cleanse the house of the Lord.",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch set out the fourteen names by family and take the king&rsquo;s command as founded on the law of Moses."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the Levites as coming in obedience both to the king and to the LORD."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads &ldquo;by the words of the LORD&rdquo; as a mandate based on the written Law."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Levites arose",
+   "fourteen chiefs",
+   "gathered their brethren",
+   "by the words of the LORD"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -227,201 +361,53 @@
    }
   }
  },
- "12": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "range": "12-15",
-  "pericope_label": "Then the Levites arose, Mahath the son of Amasai, and Joel the son of Azariah, of the sons of the Kohathites: and of the sons of Merari, Kish the son of Abdi, and Azariah the son of Jehalelel: and of the Gershonites; Joah the son of Zimmah, and Eden the son of Joah: And of the sons of Elizaphan; Shimri, and Jeiel: and of the sons of Asaph; Zechariah, and Mattaniah: And of the sons of Heman; Jehiel, and Shimei: and of the sons of Jeduthun; Shemaiah, and Uzziel. And they gathered their brethren, and sanctified themselves, and came, according to the commandment of the king, by the words of the Lord, to cleanse the house of the Lord.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott describes the same arrangement as seven pairs drawn from the three great Levitical houses and the remaining musical guilds, and points out that as heads of houses these men had the authority to summon their brethren, the families concerned being those resident in Jerusalem; Delitzsch attaches the words about the words of the Lord to the king's commandment rather than to the cleansing, so that the royal order is itself grounded in the written law, and gives the sequence — brethren gathered, all sanctified, then the work begun."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill walks the list of fourteen by family — two Kohathites, two Merarites, two Gershonites, two of Elizaphan's house, and two from each of the three musical families founded under David."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley alone asks what cleansing a long-shut building involved, and answers domestically before theologically: the dust, cobwebs and rust it had contracted while closed, and then, far more, the idols and idolatrous altars."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Then the Levites arose, Mahath the son of Amasai, and Joel the son of Azariah, of the sons of the Kohathites: and of the sons of Merari, Kish the son of Abdi, and Azariah the son of Jehalelel: and of the Gershonites; Joah the son of Zimmah, and Eden the son of Joah:",
-   "And of the sons of Elizaphan; Shimri, and Jeiel: and of the sons of Asaph; Zechariah, and Mattaniah:",
-   "And of the sons of Heman; Jehiel, and Shimei: and of the sons of Jeduthun; Shemaiah, and Uzziel.",
-   "And they gathered their brethren, and sanctified themselves, and came, according to the commandment of the king, by the words of the Lord, to cleanse the house of the Lord."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.55
-   }
-  }
- },
  "16": {
   "voices": [
+   "Matthew Poole",
+   "Adam Clarke",
    "John Gill",
    "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "16-19",
   "pericope_label": "And the priests went into the inner part of the house of the Lord, to cleanse it, and brought out all the uncleanness that they found in the temple of the Lord into the court of the house of the Lord. And the Levites took it, to carry it out abroad into the brook Kidron. Now they began on the first day of the first month to sanctify, and on the eighth day of the month came they to the porch of the Lord: so they sanctified the house of the Lord in eight days; and in the sixteenth day of the first month they made an end. Then they went in to Hezekiah the king, and said, We have cleansed all the house of the Lord, and the altar of burnt offering, with all the vessels thereof, and the shewbread table, with all the vessels thereof. Moreover all the vessels, which king Ahaz in his reign did cast away in his transgression, have we prepared and sanctified, and, behold, they are before the altar of the Lord.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch describes the relay by which priests carried uncleanness to the court and Levites beyond the city, gives the timetable from the first day to the sixteenth, and glosses the disputed verb as thrown away, that is, made worthy of rejection; Ellicott keeps the harder sense, matching the word to the term used elsewhere for casting off, names the pieces concerned, and notes that what the Levites say they have done to them is ordering aright, in a verb form occurring only here."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the inner part for the holy place, which none but priests might enter, and raises on his own account the question how far in they went, allowing that in case of necessity others might enter the most holy place and supposing they may have done so here; on the vessels he refuses the literal sense of casting away, since gold and silver were too valuable to discard, and follows Kimchi and the Targum in reading it as removal to idolatrous use or as defilement."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke sets out the division of labour most clearly — courts first and eight days spent on them, then the interior, with the priests carrying rubbish to the porch because the Levites had no right to enter, and eight days more, sixteen in all — and reports a Targum saying the polluted vessels were collected and hidden and others prepared to replace them."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What did Ahaz actually do to the vessels?",
-    "positions": [
-     {
-      "position": "Not literally discarded them, being gold and silver; he removed them to idolatrous use, or defiled them.",
-      "held_by": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Cast them off, in the strong sense the verb carries elsewhere.",
-      "held_by": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "Threw them away in the sense of making them worthy of rejection.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Polluted them, after which they were collected and hidden and replacements prepared.",
-      "held_by": [
-       "Adam Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "And the priests went into the inner part of the house of the Lord, to cleanse it, and brought out all the uncleanness that they found in the temple of the Lord into the court of the house of the Lord. And the Levites took it, to carry it out abroad into the brook Kidron.",
-   "Now they began on the first day of the first month to sanctify, and on the eighth day of the month came they to the porch of the Lord: so they sanctified the house of the Lord in eight days; and in the sixteenth day of the first month they made an end.",
-   "Then they went in to Hezekiah the king, and said, We have cleansed all the house of the Lord, and the altar of burnt offering, with all the vessels thereof, and the shewbread table, with all the vessels thereof.",
-   "Moreover all the vessels, which king Ahaz in his reign did cast away in his transgression, have we prepared and sanctified, and, behold, they are before the altar of the Lord."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.26
-   }
-  }
- },
- "20": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "Adam Clarke"
-  ],
-  "range": "20-24",
-  "pericope_label": "Then Hezekiah the king rose early, and gathered the rulers of the city, and went up to the house of the Lord. And they brought seven bullocks, and seven rams, and seven lambs, and seven he goats, for a sin offering for the kingdom, and for the sanctuary, and for Judah. And he commanded the priests the sons of Aaron to offer them on the altar of the Lord. So they killed the bullocks, and the priests received the blood, and sprinkled it on the altar: likewise, when they had killed the rams, they sprinkled the blood upon the altar: they killed also the lambs, and they sprinkled the blood upon the altar. And they brought forth the he goats for the sin offering before the king and the congregation; and they laid their hands upon them: And the priests killed them, and they made reconciliation with their blood upon the altar, to make an atonement for all Israel: for the king commanded that the burnt offering and the sin offering should be made for all Israel.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott explains that only the rulers of the city were summoned because there was no time for a general call into the country, follows the ritual closely — blood caught in bowls and thrown toward the altar, the verb reserved for sacrificial slaughter, the three symmetrical clauses — and reads that repetition as the writer's anxiety to show the legitimate rite observed at every step; on the closing clause he takes all Israel to include the northern kingdom."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the king's early rising as taking the first opportunity to worship and setting an example, and accounts for seven of each victim where the law required one by the multitude of transgressions and the length of time sacrifice had been neglected, distributing the purpose as the verse does between king, sanctuary and land."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the laying on of hands as confession, the offerers having forfeited their own lives and now presenting these animals to die in their place, a life taken for a life."
-   },
-   {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry says the king lost no time, and insists that lamenting and forsaking the sins of the last reign was not enough without a sin offering, drawing the conclusion that repentance and reformation obtain pardon only in and through Christ."
+    "summary": "Poole reads the sixteen days as showing both the extent of the defilement and the priests&rsquo; diligence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Jamieson, Fausset and Brown set out the order of cleansing, the priests bringing out and the Levites carrying away."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch say the nature of the uncleanness cannot be certain, and that the doors were shut only in Ahaz&rsquo;s last year."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley sees God finding a time to sanctify what has been profaned."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Then Hezekiah the king rose early, and gathered the rulers of the city, and went up to the house of the Lord.",
-   "And they brought seven bullocks, and seven rams, and seven lambs, and seven he goats, for a sin offering for the kingdom, and for the sanctuary, and for Judah. And he commanded the priests the sons of Aaron to offer them on the altar of the Lord.",
-   "So they killed the bullocks, and the priests received the blood, and sprinkled it on the altar: likewise, when they had killed the rams, they sprinkled the blood upon the altar: they killed also the lambs, and they sprinkled the blood upon the altar.",
-   "And they brought forth the he goats for the sin offering before the king and the congregation; and they laid their hands upon them:",
-   "And the priests killed them, and they made reconciliation with their blood upon the altar, to make an atonement for all Israel: for the king commanded that the burnt offering and the sin offering should be made for all Israel."
+   "the inner part of the house",
+   "the brook Kidron",
+   "sixteen days",
+   "vessels Ahaz cast away"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -439,52 +425,126 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.37
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Matthew Henry",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "20-24",
+  "pericope_label": "Then Hezekiah the king rose early, and gathered the rulers of the city, and went up to the house of the Lord. And they brought seven bullocks, and seven rams, and seven lambs, and seven he goats, for a sin offering for the kingdom, and for the sanctuary, and for Judah. And he commanded the priests the sons of Aaron to offer them on the altar of the Lord. So they killed the bullocks, and the priests received the blood, and sprinkled it on the altar: likewise, when they had killed the rams, they sprinkled the blood upon the altar: they killed also the lambs, and they sprinkled the blood upon the altar. And they brought forth the he goats for the sin offering before the king and the congregation; and they laid their hands upon them: And the priests killed them, and they made reconciliation with their blood upon the altar, to make an atonement for all Israel: for the king commanded that the burnt offering and the sin offering should be made for all Israel.",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Wesley say repentance and reformation obtain pardon only through Christ, the sin-offering made for us."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the sacrifices as typical of the Messiah and the laying on of hands as transferring sins to the victim."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the laying on of hands as confession and a vicarious offering, and the sevens as answering sins of every kind."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the extraordinary sacrifice as answering the defilement of the royal house, sanctuary and people."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Hezekiah rose early",
+   "seven bullocks, rams, lambs and he goats",
+   "laid their hands",
+   "atonement for all Israel"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
  "25": {
   "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "25-27",
   "pericope_label": "And he set the Levites in the house of the Lord with cymbals, with psalteries, and with harps, according to the commandment of David, and of Gad the king’s seer, and Nathan the prophet: for so was the commandment of the Lord by his prophets. And the Levites stood with the instruments of David, and the priests with the trumpets. And Hezekiah commanded to offer the burnt offering upon the altar. And when the burnt offering began, the song of the Lord began also with the trumpets, and with the instruments ordained by David king of Israel.",
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott takes the music as David&rsquo;s arrangement, divine because it came through the prophets who represented the LORD."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Delitzsch identifies the instruments as those David introduced into the public service, and explains the repeated clause about commanding the burnt offering as a connective, introducing the synchronism by which the song of the Lord began at the moment the sacrifice did."
+    "summary": "Keil and Delitzsch read &ldquo;his prophets&rdquo; as the LORD&rsquo;s, so that David arranged the music at divine suggestion."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes that the three principal instruments of worship had fallen into disuse under Ahaz, describes the burnt offering as wholly devoted to God in acknowledgement of his sovereignty and goodness, and identifies the instruments as David's in invention and direction."
+    "summary": "Gill says this music was not commanded by Moses but directed by David under divine influence and approved by the prophets."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke stops longest here, observing that Moses appointed no instruments for worship and that the horns of the tabernacle served the function bells serve for us, that the instruments are David's innovation, and that the prophet Amos reproved those who devised music after David's manner — and then registers without resolving it that this chapter claims divine commandment for the arrangement."
+    "summary": "Clarke says Moses appointed no instruments in the first tabernacle, where the trumpets served, like bells, to give notice to the congregation."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "claim": "That the musical instruments of the temple were a Davidic innovation unknown to Moses, and that a prophet reproved music devised after David’s manner — a tension Clarke sets beside this chapter’s claim of divine commandment without resolving it."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "And he set the Levites in the house of the Lord with cymbals, with psalteries, and with harps, according to the commandment of David, and of Gad the king’s seer, and Nathan the prophet: for so was the commandment of the Lord by his prophets.",
-   "And the Levites stood with the instruments of David, and the priests with the trumpets.",
-   "And Hezekiah commanded to offer the burnt offering upon the altar. And when the burnt offering began, the song of the Lord began also with the trumpets, and with the instruments ordained by David king of Israel."
+   "cymbals, psalteries and harps",
+   "the commandment of David, Gad and Nathan",
+   "the commandment of the LORD by his prophets",
+   "instruments of David",
+   "trumpets of the priests"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -508,37 +568,160 @@
  },
  "28": {
   "voices": [
+   "Keil and Delitzsch",
    "John Gill",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "28-31",
   "pericope_label": "And all the congregation worshipped, and the singers sang, and the trumpeters sounded: and all this continued until the burnt offering was finished. And when they had made an end of offering, the king and all that were present with him bowed themselves, and worshipped. Moreover Hezekiah the king and the princes commanded the Levites to sing praise unto the Lord with the words of David, and of Asaph the seer. And they sang praises with gladness, and they bowed their heads and worshipped. Then Hezekiah answered and said, Now ye have consecrated yourselves unto the Lord, come near and bring sacrifices and thank offerings into the house of the Lord. And the congregation brought in sacrifices and thank offerings; and as many as were of a free heart burnt offerings.",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Ellicott says these verses throw particular light on how the worship was conducted, renders the verbs as continuous, and explains the idiom by which the Hebrew says the song rather than the singers and uses a masculine participle of the feminine clarions because the instrument stands for its players, as an orchestra is said to have violins; Delitzsch records the kneeling at the close of the sacrificial act and explains the king's idiom of filling the hand to the Lord as being consecrated afresh to his service, which is the ground of the invitation that follows."
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the king&rsquo;s word to the whole congregation, who had by their share in the sacrifices consecrated themselves anew and renewed the covenant."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott takes the king&rsquo;s word as addressed to the whole assembly."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill describes the congregation bowing their heads as a token of divine adoration, notes that both offerings were meant when the offering is said to have ended, and identifies the psalms sung as compositions of David and of Asaph, passing on Jarchi's identification of the particular one."
+    "summary": "Gill reads the thank offerings and the free burnt offerings as proofs of the people&rsquo;s liberality and sincere thankfulness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown read the king&rsquo;s word as addressed to the priests."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "To whom was &ldquo;Now ye have consecrated yourselves&rdquo; said?",
+    "sides": [
+     {
+      "position": "To the whole assembled congregation, priests and Levites included",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "To the priests, consecrated anew by the expiation offerings",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "And all the congregation worshipped, and the singers sang, and the trumpeters sounded: and all this continued until the burnt offering was finished.",
-   "And when they had made an end of offering, the king and all that were present with him bowed themselves, and worshipped.",
-   "Moreover Hezekiah the king and the princes commanded the Levites to sing praise unto the Lord with the words of David, and of Asaph the seer. And they sang praises with gladness, and they bowed their heads and worshipped.",
-   "Then Hezekiah answered and said, Now ye have consecrated yourselves unto the Lord, come near and bring sacrifices and thank offerings into the house of the Lord. And the congregation brought in sacrifices and thank offerings; and as many as were of a free heart burnt offerings."
+   "all the congregation worshipped",
+   "the singers sang and the trumpeters sounded",
+   "with the words of David and of Asaph",
+   "consecrated yourselves unto the LORD",
+   "free heart burnt offerings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.34
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "range": "32-36",
+  "pericope_label": "And the number of the burnt offerings, which the congregation brought, was threescore and ten bullocks, an hundred rams, and two hundred lambs: all these were for a burnt offering to the Lord. And the consecrated things were six hundred oxen and three thousand sheep. But the priests were too few, so that they could not flay all the burnt offerings: wherefore their brethren the Levites did help them, till the work was ended, and until the other priests had sanctified themselves: for the Levites were more upright in heart to sanctify themselves than the priests. And also the burnt offerings were in abundance, with the fat of the peace offerings, and the drink offerings for every burnt offering. So the service of the house of the Lord was set in order. And Hezekiah rejoiced, and all the people, that God had prepared the people: for the thing was done suddenly.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the Levites as more ready and cheerful than the priests, and the sudden change in the people as the divine influence on their hearts."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the Levites as having endeavoured more honestly and the joy as over what God had prepared for the people."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott holds the priests more deeply involved in the corruption of the last reign and gives both readings of the joy."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says the priests were backward and the Levites ready, and that the king&rsquo;s example was under God the grand spring of the movement."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did Hezekiah and the people rejoice over?",
+    "sides": [
+     {
+      "position": "That God had prepared the people&rsquo;s hearts, an evident work of God by his Spirit",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "That which God had prepared for the people, the restored temple worship",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "seventy bullocks, a hundred rams",
+   "the priests were too few",
+   "the Levites more upright in heart",
+   "God had prepared the people"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -557,85 +740,6 @@
     "grade": "A",
     "checked_by": "self",
     "expansion": 0.28
-   }
-  }
- },
- "32": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke"
-  ],
-  "range": "32-36",
-  "pericope_label": "And the number of the burnt offerings, which the congregation brought, was threescore and ten bullocks, an hundred rams, and two hundred lambs: all these were for a burnt offering to the Lord. And the consecrated things were six hundred oxen and three thousand sheep. But the priests were too few, so that they could not flay all the burnt offerings: wherefore their brethren the Levites did help them, till the work was ended, and until the other priests had sanctified themselves: for the Levites were more upright in heart to sanctify themselves than the priests. And also the burnt offerings were in abundance, with the fat of the peace offerings, and the drink offerings for every burnt offering. So the service of the house of the Lord was set in order. And Hezekiah rejoiced, and all the people, that God had prepared the people: for the thing was done suddenly.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Delitzsch calls the spontaneous contribution very large, reports without softening the text's own reason for the Levites helping, that they were more upright in heart to sanctify themselves than the priests, and reads the closing joy as being over what God had prepared for the people rather than over God having made the people ready, explicitly rejecting that alternative; Ellicott adds a second reason for the Levites' help, that the available priests were fully occupied with the service of the altar itself."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sorts the totals by who ate what, the burnt offerings leaving the offerers no portion and the consecrated things being peace offerings of which the owners had a share, then sets the numbers in proportion — much smaller than under David and Solomon, because the nation was poorer and because this was the oblation of two tribes rather than of all Israel — and enlarges on how much work each offering carried."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke ends where the chapter does, with king and people rejoicing together at what God had brought about."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is the rejoicing over?",
-    "positions": [
-     {
-      "position": "Over what God had prepared FOR the people — the purified house and the restored worship.",
-      "held_by": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "More simply, delight at seeing things go so well, which boded good for what was coming.",
-      "held_by": [
-       "John Gill"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "And the number of the burnt offerings, which the congregation brought, was threescore and ten bullocks, an hundred rams, and two hundred lambs: all these were for a burnt offering to the Lord.",
-   "And the consecrated things were six hundred oxen and three thousand sheep.",
-   "But the priests were too few, so that they could not flay all the burnt offerings: wherefore their brethren the Levites did help them, till the work was ended, and until the other priests had sanctified themselves: for the Levites were more upright in heart to sanctify themselves than the priests.",
-   "And also the burnt offerings were in abundance, with the fat of the peace offerings, and the drink offerings for every burnt offering. So the service of the house of the Lord was set in order.",
-   "And Hezekiah rejoiced, and all the people, that God had prepared the people: for the thing was done suddenly."
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-14",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
    }
   }
  }
