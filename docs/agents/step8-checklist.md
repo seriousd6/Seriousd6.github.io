@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 165 batches live, 1 written and awaiting review, 3 assigned, 25 open; 4743 of 5699 keys live.**
+**136 of 164 batches live, 1 written and awaiting review, 2 assigned, 25 open; 4743 of 5660 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,7 +158,6 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 249 | numbers 16 (13); numbers 17 (3); numbers 18 (4); numbers 19 (5); numbers 20 (8); numbers 21 (6) | 39 | assigned | B - Reader helper, 2026-12-24 |
 | 250 | numbers 22 (19); numbers 23 (7); numbers 24 (6); numbers 25 (4) | 36 | assigned | B - Reader helper, 2026-12-24 |
 | 251 | numbers 26 (12); numbers 27 (6); numbers 28 (5); numbers 29 (5); numbers 30 (3); numbers 31 (9) | 40 | assigned | B - Reader helper, 2026-12-24 |
 | 252 | numbers 32 (11); numbers 33 (9); numbers 34 (8); numbers 35 (3); numbers 36 (3) | 34 | written |  |

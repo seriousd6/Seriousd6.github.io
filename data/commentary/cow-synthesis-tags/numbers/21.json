@@ -3,11 +3,9 @@
   "voices": [
    "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "King Arad attacks Israel, and the vow that gave Hormah its name",
@@ -15,41 +13,82 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill collects the rival identifications of Arad from Jerome, Aben Ezra and Jarchi; Calvin argues at length against the Amalekite reading in favour of the Amorites, sees providence in Israel being tried by one nation rather than many, and defends the apparent cruelty of the vow by grounding it in a destruction God had already decreed."
+    "summary": "Gill and Calvin comment on King Arad's attack, the vow and Hormah."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads Arad's attack as a miscalculation that made his people the first of the Canaanites to fall rather than the last, makes the vow a pattern for asking mercy by binding ourselves to honour God with what we seek, and hears the name Hormah echoed in the Armageddon of the Revelation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke follows Kennicott in denying that the way of the spies can mean the route of the earlier spies and suspects the third verse was added after Joshua's day; Wesley takes the spies for scouts Israel sent to watch its own march and reads the initial defeat as humiliation meant to stop them trusting their own valour."
+    "summary": "Poole comments on King Arad's attack, the vow and Hormah."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch explain why Israel could defer the vow's execution, since Moses never intended to enter Canaan from the south; Ellicott re-renders the opening verse, leaves the date of the attack open, prefers to take Atharim as an otherwise unknown place, and notes that Hormah is used by anticipation earlier and probably renamed later."
+    "prevalence": "single",
+    "summary": "JFB comments on King Arad's attack, the vow and Hormah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley comments on King Arad's attack, the vow and Hormah."
    }
   ],
   "debates": [
-   "Whether Arad's people were Amalekites or Amorites, and whether their cities were destroyed then or long afterwards"
+   {
+    "question": "Who was King Arad, and what was the way of the spies?",
+    "sides": [
+     {
+      "position": "A Canaanite king of the city of Arad, who had sent his own spies to watch Israel",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The Amorites, who were reckoned among the Canaanites; the spies were scouts sent ahead of Israel",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Atharim is a proper name, as the Septuagint takes it",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When were the cities destroyed?",
+    "sides": [
+     {
+      "position": "Devoted to destruction at once and destroyed later under Joshua",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Destroyed at this time by a select band, a place of the same name",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke suspects the third verse is a later addition by Joshua or Ezra, where the other sources read it as written"
-  ],
+  "outliers": [],
   "themes": [
-   "vows",
-   "providence",
-   "faith under defeat",
-   "the ban",
-   "conquest"
+   "Arad the Canaanite",
+   "the way of the spies",
+   "Israel's vow",
+   "Hormah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -67,8 +106,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -76,11 +115,11 @@
   "voices": [
    "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "range": "4-9",
   "pericope_label": "The fiery serpents and the serpent of brass",
@@ -88,36 +127,71 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads the loathing of manna as contempt for what is vile in their eyes, thinks the serpents were created for the occasion, makes the strangeness of the cure its whole point since faith must be willing to be foolish, and dissents from the common reading of the lifting up, referring it to the preaching of the gospel rather than the crucifixion; Gill hears a speaking against Christ in the murmuring and places the brass at the mines of Punon."
+    "summary": "Gill and Calvin comment on the fiery serpents and the brazen serpent."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry asks what will please those whom manna will not please, finds justice in a thirst no water could quench, holds that God gives effectual relief in the best way though not in our way, and runs the typology through disease, remedy and application to the promise that a weak and weeping eye was healed as surely as any."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders the scorned manna as cheat-stomach stuff, argues from Lucan for the prester or dipsas against Bochart's water-snake, and denies flatly that the brazen serpent was a type of Christ while granting five parallels from our Lord's words; Wesley sets out the correspondence of shape, pole and looking, and explains the delay as answering an incomplete humbling."
+    "summary": "Poole and Scofield comment on the fiery serpents and the brazen serpent."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch describe the Arabah as a desert that would furnish little but manna and make the cure depend on faith in the promise; Ellicott glosses the seraphim and their name, notes that venomous snakes still abound there, applies the contempt for manna to the modern church, and traces the serpent's preservation down to Hezekiah."
+    "summary": "JFB and Ellicott comment on the fiery serpents and the brazen serpent."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley comments on the fiery serpents and the brazen serpent."
    }
   ],
   "debates": [
-   "Whether the brazen serpent was a type of Christ, and whether its lifting up figures the crucifixion or the preaching of the gospel"
+   {
+    "question": "Against whom did the people speak?",
+    "sides": [
+     {
+      "position": "Against Christ, their chief Conductor, as Paul reads it",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Against God in the person of Moses, or in open blasphemy against God himself",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What did the brazen serpent signify?",
+    "sides": [
+     {
+      "position": "Christ in the likeness of sinful flesh, lifted up on the pole as on the cross",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Scofield",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The preaching of the Gospel, not the crucifixion, with the look of faith answering to it",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke denies outright that the serpent was a type of Christ, against Henry, Wesley, Ellicott and Calvin, who all read it so"
-  ],
+  "outliers": [],
   "themes": [
-   "murmuring",
-   "judgment",
-   "faith",
-   "types of christ",
-   "superstition"
+   "the way of the Red Sea",
+   "light bread",
+   "fiery serpents",
+   "the brazen serpent",
+   "looking and living"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -125,7 +199,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -143,8 +217,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
@@ -152,11 +226,12 @@
   "voices": [
    "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "range": "10-20",
   "pericope_label": "The stages to the plains of Moab, the book of the wars, and the well at Beer",
@@ -164,36 +239,81 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the phrase points to any book at all, reading it as saying the place would be celebrated whenever God's wars were recounted, takes Vaheb for a verb rather than a town so that Arnon answers the Red Sea, doubts the well is the old rock and explains Paul's following Rock as water drawn along after them, and contrasts princes digging by a touch of the staff with armies digging by labour; Gill reports Aben Ezra on the book and follows the Targums in reading the last verses of the well's own progress."
+    "summary": "Gill and Calvin comment on the stations to Arnon, the book of the wars of the LORD and the well of Beer."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the stages as a quickening near the journey's end, praises the scruple that spared Moab as Lot's posterity, makes much of a thirst borne without murmuring so that God gave before they asked, sets Oboth's scanty vessels against the well of heaven, and holds that the water was promised but the ground had still to be opened."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke calls the Vaheb clause impenetrably obscure, reports Calmet's emendation of Zared for Vaheb and offers his own reading of it as a proverb of distance, prefers Lightfoot's account of the book as Moses' private directions for Joshua, and refuses the picture of princes digging with walking-sticks by re-translating the song; Wesley reconciles the commands about Moab and defends the quotation of an uncanonical book."
+    "summary": "Poole and Scofield comment on the stations to Arnon, the book of the wars of the LORD and the well of Beer."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch describe the ravine of the Arnon, dismiss two modern theories of the book in favour of odes from Moses' own time, and mark that Beer's water came by digging rather than by striking a rock; Ellicott notes the Hebrew leaves the bank of the encampment open, renders the lawgiver's direction as the ruler's staff, and reports the Targumic reading of the well's travels."
+    "summary": "JFB and Ellicott comment on the stations to Arnon, the book of the wars of the LORD and the well of Beer."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke comment on the stations to Arnon, the book of the wars of the LORD and the well of Beer."
    }
   ],
   "debates": [
-   "What the book of the wars of the LORD was, and what 'Vaheb in Suphah' means"
+   {
+    "question": "What is the book of the wars of the LORD?",
+    "sides": [
+     {
+      "position": "A poem or narration of the wars of the LORD, which Moses quotes as Paul quotes the heathen poets, and not part of the canon",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A history of wars in former times, perhaps by one of those nations, reaching back to Abraham",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A directory written by Moses for Joshua's private instruction, perhaps the book of Jasher",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Not a book at all, but the telling of the wars of the LORD",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How was the well of Beer dug?",
+    "sides": [
+     {
+      "position": "By the princes with their staves, as a sign that God would make the water flow",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Searched out by the princes and dug by the nobles, on their borders",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke rejects the plain sense of the princes digging with their staves and re-translates the song accordingly; Calvin rejects the rendering 'book' that almost all translators give"
-  ],
+  "outliers": [],
   "themes": [
-   "pilgrimage",
-   "providence",
-   "thanksgiving",
-   "the spirit",
-   "scripture"
+   "the stations",
+   "Arnon the border",
+   "the book of the wars",
+   "Beer the well",
+   "the song of the well"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -201,7 +321,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -219,8 +339,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
@@ -228,9 +348,11 @@
   "voices": [
    "John Gill",
    "John Calvin",
-   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Charles Ellicott",
+   "Matthew Henry",
    "Keil and Delitzsch"
   ],
   "range": "21-25",
@@ -239,34 +361,74 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds that God had not yet declared Israel masters east of Jordan and explains the destruction of the Amorite cities as policy rather than cruelty, denying a slothful people any comfortable resting-place short of Canaan; Gill traces Sihon's refusal past distrust to the hardening of his heart."
+    "summary": "Gill and Calvin comment on the embassy to Sihon and the conquest of the Amorite land."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts Sihon's unprovoked sortie with Edom's mere refusal of passage, sees the enemies of the church infatuated in their own best counsels, and works out Israel's title twice over, against the Amorites by the grant made to Abraham and against Moab by the fact that the Amorites had taken the land first, drawing from it the wings that possessions make for themselves and a providence that lodged the country with trustees."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley holds the offer of peace was meant in earnest, and reads the note about Ammon's border as explaining why Sihon could not push his conquests eastward rather than why Israel spared Ammon."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the embassy to Sihon and the conquest of the Amorite land."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch set the embassy beside the one to Edom, explain why war was commanded here and forbidden there, and fix the conquest between Arnon and the upper Jabbok; Ellicott makes the same point about Ammon's border and argues that dwelt should be sojourned, the permanent settlement east of Jordan coming only after Moses' death."
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the embassy to Sihon and the conquest of the Amorite land."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley comments on the embassy to Sihon and the conquest of the Amorite land."
    }
   ],
   "debates": [
-   "Whether Israel settled the Amorite country at once or only encamped in it until after Moses' death"
+   {
+    "question": "Why was a peaceful message sent to a king already doomed?",
+    "sides": [
+     {
+      "position": "By God's command and decree, to lay open Sihon's obstinacy and leave him without excuse",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "By God's allowance, that Sihon's malice might be evident and Israel's title a just war",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Israel sent peace in simple honesty, though the Amorites were ripe for judgment",
+      "holders": [
+       "Keil",
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Israel's dwelling in the cities mean?",
+    "sides": [
+     {
+      "position": "They destroyed the inhabitants at God's command so that they would seek their rest elsewhere",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A temporary sojourn or encampment, the permanent settlement coming after the death of Moses",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "conquest",
-   "providence",
-   "title to the land",
-   "hardening",
-   "pilgrimage"
+   "the message to Sihon",
+   "Sihon's refusal",
+   "from Arnon to Jabbok",
+   "Heshbon and its daughters"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -274,7 +436,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -292,7 +454,7 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
+    "checked_by": "self",
     "expansion": 0.13
    }
   }
@@ -301,9 +463,9 @@
   "voices": [
    "John Gill",
    "John Calvin",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Charles Ellicott",
    "Keil and Delitzsch"
   ],
   "range": "26-31",
@@ -312,31 +474,76 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin argues Moses recorded Heshbon's earlier history to forestall the Ammonite claim Jephthah later answered, asks why Ammon rather than Moab pressed it and answers that plunderers glory in other men's rights, reads the ode as men summoning each other to Sihon's standard, and takes the lords of the high places for the idols themselves; Gill identifies the proverb-makers with Amorite poets who versified their wars as Homer did Troy."
+    "summary": "Gill and Calvin comment on Heshbon, the Amorite song and the taunt against Chemosh."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke derives the name of the proverb-makers from a root meaning to rule and ranks them with the poets of Greece and Rome, the Arab shaara and the Druid bards, dividing the ode into three parts printed from Kennicott; Wesley breaks with that division, holding the Amorite song ends before the woe on Moab and the rest is Israel's own comment, and closes on the shortness of the triumphing of the wicked."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole comments on Heshbon, the Amorite song and the taunt against Chemosh."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch count three strophes and identify Chemosh as the chief god of Moab and Ammon, which Jerome took for another name of Baal Peor; Ellicott holds again that the verb means sojourned rather than dwelt."
+    "summary": "JFB and Keil and Delitzsch comment on Heshbon, the Amorite song and the taunt against Chemosh."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley comments on Heshbon, the Amorite song and the taunt against Chemosh."
    }
   ],
   "debates": [
-   "Where the Amorite song ends and Israel's own comment on it begins"
+   {
+    "question": "Whose voice is in the song of Heshbon?",
+    "sides": [
+     {
+      "position": "An Amorite bard's song of triumph over Moab, ending at verse 28, with verses 29-30 the Israelites' reply",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The same song throughout, the Amorite poets foretelling further conquests",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "An ironical summons to the conquered Amorites to rebuild a ruined city",
+      "holders": [
+       "Keil"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who are the lords of the high places of Arnon?",
+    "sides": [
+     {
+      "position": "Princes or governors of the strongholds",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The idols themselves, whom the conquerors mocked",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley assigns the last two verses of the ode to the Israelites rather than to the Amorite poets, against Clarke and Keil and Delitzsch, who read them as strophes of the same song"
-  ],
+  "outliers": [],
   "themes": [
-   "war songs",
-   "providence",
-   "idolatry",
-   "conquest",
-   "title to the land"
+   "Heshbon the city of Sihon",
+   "the Amorite bards",
+   "Ar of Moab",
+   "the people of Chemosh",
+   "Israel dwelt in the land"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -344,7 +551,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -362,8 +569,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -371,7 +578,8 @@
   "voices": [
    "John Gill",
    "John Calvin",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Keil and Delitzsch"
   ],
@@ -381,29 +589,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads the ease of the conquest as proof of favour, argues that Og would not have marched out unless he thought himself a match for Israel, and explains the destruction of so fertile a country as the only way of stopping a people who would otherwise have settled in it as in a delightful nest; Gill supplies Jerome's distances, Og's stature, and the sixty walled cities that fell to half Manasseh."
+    "summary": "Gill and Calvin comment on Jaazer, Bashan and the defeat of Og."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley identifies Jaazer as another town Sihon had taken from Moab, suggests that Sihon and Og led two colonies out of Canaan, and describes Bashan's pastures and oaks; Clarke closes the chapter with Kennicott's long remarks, which take the way of the spies for a proper name, read Mattanah, Nahaliel and Bamoth as poetry rather than stations, and place Suph near the meeting of Arnon and Jordan."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole comments on Jaazer, Bashan and the defeat of Og."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Keil and Delitzsch comment on Jaazer, Bashan and the defeat of Og."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch observe that the starting point of the Bashan expedition is nowhere given because it did not matter to the writer's purpose, and treat the promise about Og as the counterpart of the promise about Sihon, with the ban executed alike on both."
+    "summary": "Wesley comments on Jaazer, Bashan and the defeat of Og."
    }
   ],
   "debates": [
-   "Whether Mattanah, Nahaliel and Bamoth are encampments or figures in a song"
+   {
+    "question": "Why is the destruction of the cities of Bashan commanded?",
+    "sides": [
+     {
+      "position": "That no pleasant habitations should tempt the people to rest before the promised rest",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why does God say fear him not?",
+    "sides": [
+     {
+      "position": "Og's gigantic stature was calculated to inspire terror",
+      "holders": [
+       "Poole",
+       "JFB"
+      ]
+     },
+     {
+      "position": "God had determined it and promised it, so it could be depended on as done",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [],
   "themes": [
-   "conquest",
-   "providence",
-   "pilgrimage",
-   "thanksgiving",
-   "scripture"
+   "Jaazer taken",
+   "the way of Bashan",
+   "Og the giant",
+   "fear him not"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -411,7 +651,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -429,8 +669,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

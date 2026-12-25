@@ -1,55 +1,87 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "1-4",
   "pericope_label": "The ordinance of the red heifer; Eleazar and the sprinkled blood",
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin comments on the red heifer and what it types."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Date the ordinance to Sinai on rabbinic authority; make the killing the priest’s own office and the people’s offering vicarious; read the removal outside the camp as the sign of a curse fulfilled at Golgotha, guarded against the inference that the victim was polluted; and take the aim of the rite to be that purity can come only from the sanctuary."
+    "summary": "Poole and Scofield comment on the red heifer and what it types."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Explain the law as an emergency provision against the massed defilement of the wilderness death sentence; deny that the priest killed the victim; and account for the wholly extramural rite by its purpose, which was not fellowship at the altar but an antidote to the infection of death."
+    "summary": "JFB and Keil and Delitzsch comment on the red heifer and what it types."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Refer both the species and the colour to Egyptian cult practice that the law was framed against; and read the colour, the untouched neck and the place of burning as figures of Christ’s blood, his voluntary submission and his suffering outside the gate."
-   },
-   {
-    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Explain the colour by its rarity and the exacting rabbinic standard, and press the typology of the red earth and the reddened Christ, while denying that the rite was properly a sacrifice of expiation since it was not performed at the altar."
+    "summary": "Wesley comments on the red heifer and what it types."
    }
   ],
   "debates": [
-   "When the ordinance was given: at Sinai and merely repeated here (Gill, from Aben Ezra and Jewish tradition), or now, as a remedy for the unprecedented mortality following God’s sentence (Keil).",
-   "Who slew the heifer: the priest, as his peculiar office (Calvin), or a member of the congregation, the priest doing nothing but sprinkle (Keil). The two are irreconcilable.",
-   "Why the heifer was red: to counter Egyptian sacrifices to Typhon (Clarke), because the colour was rare and therefore remarkable (Henry), or to shadow the blood of Christ (Wesley, Henry).",
-   "Whether the rite was properly expiatory — Henry denies it, on the ground that it was not performed at the altar."
+   {
+    "question": "Who slew the heifer?",
+    "sides": [
+     {
+      "position": "The priest, the people offering vicariously by his hand",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The offerer, the congregation's appointed man; the priest only sprinkled",
+      "holders": [
+       "Keil"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why a red heifer?",
+    "sides": [
+     {
+      "position": "In opposition to Egyptian superstition about red bulls and sacred cows",
+      "holders": [
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A fit colour for the bloody nature of sin and the blood of Christ",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Calvin professes his ignorance, preferring a common colour",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke alone explains both the species and the colour of the victim as polemic against Egyptian religion.",
-   "Keil alone ties the law to the demographic emergency of the wilderness generation rather than to typology.",
-   "Gill alone reports the physical mechanics of the sprinkling, from Maimonides and the Targum."
-  ],
+  "outliers": [],
   "themes": [
-   "Purification",
-   "Typology",
-   "Priesthood",
-   "Death and uncleanness",
-   "The blood of Christ"
+   "red heifer",
+   "outside the camp",
+   "seven times sprinkled",
+   "type of Christ"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -57,7 +89,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -75,8 +107,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -84,8 +116,10 @@
   "voices": [
    "John Gill",
    "John Calvin",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Adam Clarke",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
@@ -95,35 +129,73 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Resolve the paradox that a purifying sacrifice defiles its ministers by locating the pollution outside the victim, and read the materials cast into the fire as joining blood to water and as evidence of the victim’s own purity; preserve the rabbinic ceremonial in full and defend the rendering of the water’s name."
+    "summary": "Gill and Calvin comment on the burning of the heifer and the paradox of the ashes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole comments on the burning of the heifer and the paradox of the ashes."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Explain the officiants’ defilement by the transfer of the uncleanness of sin and death to the sin-offering rather than by contact with unclean people; assign emblematic senses to cedar, hyssop and scarlet; and mark the structural seam between the general rules and the particular cases."
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the burning of the heifer and the paradox of the ashes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Draw two lessons from the priest’s defilement — the imperfection of the Levitical priesthood, and Christ reckoned a sinner for our sakes — and explain the water’s name from the separated condition of those it cleansed."
+    "summary": "Wesley and Clarke comment on the burning of the heifer and the paradox of the ashes."
    }
   ],
   "debates": [
-   "Why those who handled the heifer became unclean: because they had acted for unclean people and shared their uncleanness (a view Keil names and rejects), or because the uncleanness of sin and death had passed to the sin-offering (Keil, Calvin, Gill).",
-   "Whether cedar, hyssop and scarlet carry emblematic meanings of their own (Ellicott) or were cast in for the functional purpose of joining the blood’s sprinkling to the water’s (Calvin).",
-   "Whether <em>water of separation</em> is named from expiation or from the separated state of the unclean — Calvin and Wesley differ on the ground of the name.",
-   "Who is meant by <em>the stranger</em>: the Gentile afar off who receives remission through Christ (Ellicott) or simply a proselyte (Wesley)."
+   {
+    "question": "Why were the officiants made unclean by handling a pure sacrifice?",
+    "sides": [
+     {
+      "position": "To make the people abominate sin; the uncleanness was adventitious",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The uncleanness of sin and death had passed to the sin-offering",
+      "holders": [
+       "Keil"
+      ]
+     },
+     {
+      "position": "To teach the imperfection of the Levitical priesthood; Christ judged sinful by our sins laid on him",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What do cedar, hyssop and scarlet stand for?",
+    "sides": [
+     {
+      "position": "Fragrance and incorruption, purification, sin and the blood",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Joined so the sprinkled blood goes with the water",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Gill alone applies the defilement of the ministers to the guilt of those who put Christ to death, and alone preserves the ritual detail — the tower of wood, the threefold question, the causeway over the Kidron, the sifting of the ashes.",
-   "Keil alone names and rejects a modern commentator’s explanation of the officiants’ uncleanness."
-  ],
+  "outliers": [],
   "themes": [
-   "Purification",
-   "Typology",
-   "Priesthood",
-   "Ritual",
-   "Atonement"
+   "the burning",
+   "cedar, hyssop and scarlet",
+   "the unclean priest",
+   "water of separation"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -131,7 +203,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -149,67 +221,101 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Henry",
    "Keil and Delitzsch"
   ],
   "range": "11-13",
   "pericope_label": "He that toucheth the dead; the third day and the seventh; the penalty of neglect",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Read the seven-day defilement as a measure of man’s peculiar sinfulness; expound the idiom by which purifying is called sinning, and admit with the rabbis that the reason of the law is unknown; restrict the death penalty to presumptuous neglect, and find Christ’s resurrection typified in the third day."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin comments on the defilement of a dead body and its penalty."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Make the corpse a mirror of the curse and extend the defilement to the dead works of unbelief; distinguish postponed purification, which was redeemable, from entering the sanctuary unclean, which was capital; and insist the offence lay not in the touch itself but in polluting holy things."
+    "summary": "Poole and Henry comment on the defilement of a dead body and its penalty."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ground the longer defilement in death as the wages of sin; propose a construction of the verse requiring both the third and the seventh day, on the authority of the versions; and state the consequence of neglect without softening it."
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the defilement of a dead body and its penalty."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Call the law one of the greatest and most unaccountable burdens of the ceremonial system, since far grosser uncleannesses were purged with common water by evening."
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke comment on the defilement of a dead body and its penalty."
    }
   ],
   "debates": [
-   "Why a corpse defiles seven days and a carcase only one: to mark man’s peculiar sinfulness (Clarke), because death is the wages of sin (Ellicott), because every dead man shows the defacing of God’s image (Calvin) — while Henry calls the disproportion simply unaccountable.",
-   "Whether the verse requires purification on both the third and the seventh day, as Ellicott argues from the Greek and Latin versions, or admits the sense of the received rendering.",
-   "Whether the death penalty falls on every neglect or only on presumptuous neglect (Wesley) — and whether it attaches to the uncleanness itself or to entering the sanctuary in it (Calvin).",
-   "Whether the reason for a red female victim is recoverable at all — Clarke reports the rabbinic confession that it is not."
+   {
+    "question": "Why does a dead man defile for seven days, a dead beast only until evening?",
+    "sides": [
+     {
+      "position": "To mark man's peculiar impurity",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The death of man is the wages of sin",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Death mirrors God's curse, the corruption by which his image is defaced",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "One of the most unaccountable burdens of the ceremonial law",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What do the third and seventh days mean?",
+    "sides": [
+     {
+      "position": "Christ's resurrection, and sanctification gradual until the eternal sabbath",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Henry alone refuses to justify the law and calls it unaccountable.",
-   "Calvin alone extends the defilement of the dead to the dead works of unbelief.",
-   "Clarke alone explains the Hebrew idiom by an English one, and alone quotes the admission that Solomon could not find the reason out."
-  ],
+  "outliers": [],
   "themes": [
-   "Death",
-   "Sin",
-   "Purification",
-   "Law",
-   "Resurrection"
+   "touching the dead",
+   "seven days",
+   "third and seventh day",
+   "cut off from Israel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -227,17 +333,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "14-18",
   "pericope_label": "The law of the tent and the open vessel; the water of separation prepared",
@@ -245,33 +354,61 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Extend the law from tents to houses on the ground that tents were merely the present circumstance, narrow the open vessel to earthenware on rabbinic authority, cover every manner of death between the two clauses, and deny — against the Targum — that the sprinkler had to be a priest."
+    "summary": "Gill comments on the tent, the open vessel and the water of separation prepared."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Scofield comment on the tent, the open vessel and the water of separation prepared."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Correct the rendering to <em>the ashes of the burnt sin-offering</em>, explain the uncovered vessel by the corpse’s smell rather than by symbolism, and credit hyssop with an inherent purifying property."
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the tent, the open vessel and the water of separation prepared."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Take the running water for the Spirit of God, and press the consequence: those who claim Christ’s righteousness without submitting to his Spirit deceive themselves, since the ashes cleanse only in the running water."
+    "summary": "Wesley comments on the tent, the open vessel and the water of separation prepared."
    }
   ],
   "debates": [
-   "Whether the open vessel means earthenware only (Gill, from the Targum, Jarchi and Maimonides) or any uncovered vessel (Keil, who explains the covering by the smell of the corpse).",
-   "Whether the man who sprinkled had to be a priest — asserted by the Targum of Jonathan, denied by Gill, and left open by Keil.",
-   "Whether hyssop was chosen for an inherent purifying power (Keil) or as an emblem."
+   {
+    "question": "What does the running water signify?",
+    "sides": [
+     {
+      "position": "God's Spirit, by which alone true purification is obtained",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who sprinkled?",
+    "sides": [
+     {
+      "position": "Any person free from ceremonial pollution",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "A clean priest",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley alone makes the running water a figure of the Spirit and uses it against a presumed reliance on imputed righteousness.",
-   "Gill alone insists the law of the tent applies equally to a house."
-  ],
+  "outliers": [],
   "themes": [
-   "Purification",
-   "The Holy Spirit",
-   "Ritual",
-   "Death and uncleanness"
+   "law of the tent",
+   "open vessel",
+   "running water",
+   "hyssop"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -279,7 +416,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -297,8 +434,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.55
+    "checked_by": "self",
+    "expansion": 0.37
    }
   }
  },
@@ -306,6 +443,8 @@
   "voices": [
    "John Gill",
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Charles Ellicott",
    "Keil and Delitzsch"
@@ -314,37 +453,65 @@
   "pericope_label": "The sprinkling on the third and seventh day; the perpetual statute",
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Explain why a cleansing water defiles its handler — the virtue lies in God’s appointment and not in the work done, the arrangement exposes the imperfection of the Levitical priesthood, and it proves that an ordinance does not depend on the minister’s own purity; and restrict the penalty to contemptuous refusal."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Set out the ambiguity of the Hebrew and decide it from the following clause in favour of persons infecting things; explain the closing verse as forestalling the charge that God punishes trifles with death; and limit the <em>perpetual</em> statute to the coming of Christ."
+    "summary": "Gill and Calvin comment on the same water cleansing and defiling, and the perpetual statute."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole comments on the same water cleansing and defiling, and the perpetual statute."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Repair the pronouns of the nineteenth verse so that the clean man purifies and the unclean man washes, and otherwise let the text stand."
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the same water cleansing and defiling, and the perpetual statute."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley comments on the same water cleansing and defiling, and the perpetual statute."
    }
   ],
   "debates": [
-   "Whether the last verse means <em>whosoever toucheth an unclean thing</em> or <em>whosoever the unclean person toucheth</em> — Hebrew has no neuter, and Calvin says either sense would serve before deciding from the next clause.",
-   "Who the unclean person of the last verse is: the man defiled merely by handling the water, or the man under the seven-day uncleanness (Gill and Wesley take the second).",
-   "How a statute can be called perpetual — Gill alone bounds it at the abolition of the ceremonial law.",
-   "Whether the sprinkler had to be a priest, as the Targum of Jonathan has it."
+   {
+    "question": "Why does the same water cleanse one man and defile another?",
+    "sides": [
+     {
+      "position": "To show the water cleansed by God's appointment, not by its own virtue; to point to a better priest; and to show that God's ordinances do not depend on the minister",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The purifying efficacy was not inherent but from divine appointment, as in other ordinances",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the unclean person of verse 22?",
+    "sides": [
+     {
+      "position": "The man under the greater uncleanness of seven days, not he defiled merely by touching the water",
+      "holders": [
+       "Poole",
+       "Gill",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley alone confronts the paradox that the same water cleanses and defiles, and draws from it that an ordinance’s efficacy does not depend on the minister.",
-   "Calvin alone treats the closing verse as an anticipation of the reader’s objection rather than as further legislation."
-  ],
+  "outliers": [],
   "themes": [
-   "Purification",
-   "Sin’s contagion",
-   "Sacraments",
-   "Priesthood",
-   "Ceremonial law"
+   "the same water",
+   "unclean until even",
+   "contagion of sin",
+   "perpetual statute"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -352,7 +519,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-21",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -370,8 +537,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  }

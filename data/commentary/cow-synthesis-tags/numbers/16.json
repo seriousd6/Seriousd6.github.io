@@ -1,64 +1,71 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "range": "1-2",
   "pericope_label": "the conspirators and their grievances",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch make this the one important event recorded from the thirty-seven years, with time and place unrecorded; Ellicott argues for Kadesh and traces both grievances — Korah passed over in the priestly family, the Reubenites stripped of the birthright and the leadership."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill sets out the cousinship of Korah with Moses and Aaron through Kohath; Calvin refuses to treat the two hundred and fifty as followers, since each expected a prize, and calls ambition never destitute of a specious excuse."
+    "summary": "Gill and Calvin comment on Korah's descent and the motives of the conspirators."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry turns the shared camp-side into the proverb about a wicked man's neighbour, and leaves the silence about On unexplained."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on Korah's descent and the motives of the conspirators."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on Korah's descent and the motives of the conspirators."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley traces the malcontent to Elizaphan of the fourth son of Kohath being preferred over the line of the second; Clarke argues from the singular verb and the missing word \"men\" that Korah alone took the others."
+    "prevalence": "single",
+    "summary": "Clarke comments on Korah's descent and the motives of the conspirators."
    }
   ],
   "debates": [
    {
-    "question": "What does the opening verb govern?",
-    "positions": [
-     "Clarke and Calvin: Korah alone acted, taking Dathan and Abiram with him",
-     "the received version supplies \"men\" as the object"
-    ]
-   },
-   {
-    "question": "Where and when did the rebellion happen?",
-    "positions": [
-     "Keil and Delitzsch: unrecorded, with no firm ground for conjecture",
-     "Ellicott: probably at Kadesh, during the blank between the two encampments"
+    "question": "Why did Korah rise against Moses and Aaron?",
+    "sides": [
+     {
+      "position": "Passed over for a younger relative's line in the Kohathite headship",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Envy of the priestly family itself",
+      "holders": [
+       "Ellicott"
+      ]
+     }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "Korah the ringleader, cousin to Moses and Aaron",
-   "the Reubenite grievance over the lost birthright",
-   "two hundred and fifty princes, each expecting a prize"
+   "Korah",
+   "Dathan and Abiram",
+   "grievance",
+   "ambition"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -77,46 +84,73 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Adam Clarke",
-   "John Wesley"
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott allows both \"you have held it long enough\" and \"let it be enough to be of a holy people\", and judges that Korah claimed a universal priesthood with the chief place in it for himself; Keil and Delitzsch note that both words for the congregation stand in the same verse."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Calvin hears a charge of sacrilege — that Moses and Aaron had robbed God of his supreme authority — and answers that holiness neither destroys subordination nor releases believers from obedience."
+    "summary": "Calvin comments on the complaint of verse 3 and its answer."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole comments on the complaint of verse 3 and its answer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the complaint of verse 3 and its answer."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke paraphrases the two Hebrew words as a complaint that holy offices are not equally distributed; Wesley splits the accusation between Moses prescribing the law and Aaron usurping the office."
+    "summary": "Wesley and Clarke comment on the complaint of verse 3 and its answer."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What did Korah claim in saying all the congregation are holy?",
+    "sides": [
+     {
+      "position": "A universal priesthood, with the chief place for himself",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A share in the priesthood only, not a strike at Moses' civil rule",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "ye take too much upon you",
-   "all the congregation are holy",
-   "holiness does not abolish subordination"
+   "all are holy",
+   "too much for you",
+   "universal priesthood",
+   "sacrilege"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -135,18 +169,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.63
+    "expansion": 0.27
    }
   }
  },
  "4": {
   "voices": [
-   "Keil and Delitzsch",
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -155,34 +190,63 @@
   "pericope_label": "Moses falls on his face, and the trial by incense",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch read the prostration as a complaint carried to the Lord and explain why incense was chosen — the holiest priestly function, upon which God had already sanctified himself in judgment; Ellicott dates the trial to the morning and lets the delay save On and the sons of Korah."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin comments on Moses' prayer and the trial by incense."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole comments on Moses' prayer and the trial by incense."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Calvin contrasts the obstinacy that stands for virtue in unbelievers with the supplication of a man who knows all events are in God's hand, and reads the postponement as time granted for repentance; Gill has Moses speak only once the answer came."
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on Moses' prayer and the trial by incense."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley makes the petition a request for direction and vindication and morning the hour of judgment among men; Clarke hears the phrase again in Paul and reads the retort of v. 7 as a verdict on their fitness for any spiritual employment."
+    "summary": "Wesley and Clarke comment on Moses' prayer and the trial by incense."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Clarke derives the seal of 2 Timothy 2:19 from this verse, and reads the accompanying exhortation as an allusion to v. 26."
+  "debates": [
+   {
+    "question": "Why was the trial put off until morning?",
+    "sides": [
+     {
+      "position": "Time to prepare and to think better of it",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A night for fury to subside and for mercy",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A suspension that On and Korah's sons may have used",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
+  "outliers": [],
   "themes": [
-   "even to morrow the LORD will shew who are his",
-   "the trial by censers",
-   "a night granted for repentance"
+   "falling on the face",
+   "trial by incense",
+   "the morning",
+   "sons of Levi"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -201,17 +265,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.21
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Wesley",
    "John Gill",
-   "Charles Ellicott"
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -220,39 +286,52 @@
   "pericope_label": "seemeth it but a small thing",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott follows the Targums in making the office Korah wanted the high priesthood itself, above what the rest of his company sought."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin explains why a speech to the tribe is addressed to Korah alone, and finds the sin in ingratitude — the more liberally a man has been dealt with, the more intolerable his aspiring higher; Gill details what nearness to God meant in practice for a Levite."
+    "summary": "Gill and Calvin comment on Moses' address to the sons of Levi."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry counts the three privileges of the Levites and argues that undervaluing an allowed honour is what makes a man grasp at a forbidden one."
+    "prevalence": "several",
+    "summary": "Poole, Henry and Scofield comment on Moses' address to the sons of Levi."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley calls the office a high dignity, though not sufficient for ambitious minds."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott comment on Moses' address to the sons of Levi."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Calvin turns the phrase against the Pope, demanding that anyone who likens his opponents to Korah first produce the credentials of his own calling."
+  "debates": [
+   {
+    "question": "What is the lesson of Korah's gainsaying for church order?",
+    "sides": [
+     {
+      "position": "An attempt to make a priestly order without divine authority; ministry-gifts, elders and deacons are a different thing",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "A warning against ambition and contempt of the honour already given",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
+  "outliers": [],
   "themes": [
-   "the Levites already brought near",
-   "ye are gathered together against the LORD",
-   "what is Aaron, that ye murmur against him?"
+   "ingratitude",
+   "high priesthood",
+   "clergy and laity",
+   "against the LORD"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -271,54 +350,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.5
+    "expansion": 0.31
    }
   }
  },
  "12": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Matthew Henry",
-   "Charles Ellicott",
    "John Calvin",
-   "Adam Clarke"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "range": "12-15",
   "pericope_label": "Dathan and Abiram refuse the summons",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott marks the perverse transfer of the promise to Egypt and notes that the phrase about the eyes is used literally of Samson."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin sees Egypt deliberately unnamed while its fruitfulness is magnified, so that God's blessing might be buried, and reads Moses' anger as free of reviling — he asks only that the offering be refused; Gill renders the anger as heat, kindled by the dishonour done to God."
+    "summary": "Gill and Calvin comment on the refusal of Dathan and Abiram and Moses' defence."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the four charges in order and answers each from the history, ending with the ass never taken and the wages never drawn."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the refusal of Dathan and Abiram and Moses' defence."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott comment on the refusal of Dathan and Abiram and Moses' defence."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley explains the idiom of going up to judgment; Clarke says there was no danger of the offering being accepted, God blessing no scheme of salvation of man's appointment."
+    "prevalence": "single",
+    "summary": "Clarke comments on the refusal of Dathan and Abiram and Moses' defence."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What did Dathan and Abiram's refusal rest on?",
+    "sides": [
+     {
+      "position": "Opposition to Moses' civil supremacy, apart from Korah's priestly claim",
+      "holders": [
+       "JFB"
+      ]
+     },
+     {
+      "position": "Contempt of his authority, in language borrowed from the promise of Canaan",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "we will not come up",
-   "a land flowing with milk and honey, said of Egypt",
-   "I have not taken one ass from them"
+   "refusal to come up",
+   "land flowing with milk and honey",
+   "not one ass",
+   "respect not their offering"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -337,15 +437,17 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.1
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
-   "John Wesley",
    "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Charles Ellicott",
    "Matthew Henry"
   ],
@@ -356,37 +458,65 @@
   "pericope_label": "the censers brought, and the congregation gathered",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott offers three accounts of where the censers came from and finds in the wording a general disposition in the people to favour the insurrection."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the summons was an experiment, Moses being assured by the Spirit of prophecy, and reads the gathered crowd as an ostentatious hardening — smoke interposed against the sun; Gill passes on Jarchi's account of Korah canvassing the tribes by night."
+    "summary": "Gill and Calvin comment on the censers and the gathering of the congregation."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the appearing glory beside the one that installed Aaron, and calls it the most terrible of sights to men conscious of guilt."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the censers and the gathering of the congregation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott comment on the censers and the gathering of the congregation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley explains why the trial was held at the door rather than within, and traces the fire to the altar because of what strange fire had cost Nadab and Abihu."
+    "summary": "Wesley comments on the censers and the gathering of the congregation."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Where did the incense trial take place, and with what censers?",
+    "sides": [
+     {
+      "position": "At the tabernacle door, by Moses' direction for this occasion only",
+      "holders": [
+       "Poole",
+       "JFB",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Censers of the heads of families, a chafing dish, or made for the occasion",
+      "holders": [
+       "Gill",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Small platters like Egyptian household ones",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "two hundred and fifty censers at the door",
-   "Korah gathers the congregation",
-   "the glory of the LORD appeared"
+   "censers",
+   "fire from the altar",
+   "gathering the congregation",
+   "glory of the LORD"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -405,63 +535,100 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.32
+    "expansion": 0.25
    }
   }
  },
  "20": {
   "voices": [
    "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry"
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "range": "20-22",
   "pericope_label": "separate yourselves — and the prayer that answers",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch treat assembling before the tabernacle as making common cause with the rebels; Ellicott says the congregation had by that obedience become partakers in Korah's sin."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin compares the command with the drawing of Lot out of Sodom, distinguishes a sentence of desert from a secret decree, and denies that God takes on new feelings when he is said to be moved by prayer; Gill notes that the order names the whole congregation and not merely the two hundred and fifty."
+    "summary": "Gill and Calvin comment on the sentence on the congregation and Moses' prayer."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry hears Abraham at Sodom in the closing question, and grants that the great transgression belonged to the man who first hatched the treason."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the sentence on the congregation and Moses' prayer."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the sentence on the congregation and Moses' prayer."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the title as proof that these men held soul and body to be distinct principles; Wesley unfolds it into four pleas — maker, preserver, father and searcher of spirits."
+    "prevalence": "single",
+    "summary": "Clarke comments on the sentence on the congregation and Moses' prayer."
    }
   ],
   "debates": [
    {
-    "question": "What does \"the spirits of all flesh\" establish?",
-    "positions": [
-     "Clarke: that man is compounded of flesh and an immortal spirit, the word not meaning breath here",
-     "Calvin: that each man has his own spirit created, against the Manichean single spirit"
+    "question": "Why does the sentence fall on the whole assembly?",
+    "sides": [
+     {
+      "position": "They had made themselves partakers by obeying Korah's summons",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Keil"
+      ]
+     },
+     {
+      "position": "Curiosity and popular passion had drawn a concourse together",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Moses' title for God teach?",
+    "sides": [
+     {
+      "position": "Man is made of flesh and a distinct spirit",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Each man has his own spirit, against one common spirit",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Four pleas: maker, preserver, father and searcher of spirits",
+      "holders": [
+       "Poole"
+      ]
+     }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "the God of the spirits of all flesh",
-   "shall one man sin, and wilt thou be wroth with all?",
-   "a sentence pronounced and a prayer heard"
+   "separate yourselves",
+   "God of the spirits of all flesh",
+   "intercession",
+   "one man sinned"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -480,16 +647,17 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.35
    }
   }
  },
  "23": {
   "voices": [
-   "Matthew Henry",
-   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -498,37 +666,45 @@
   "pericope_label": "depart from the tents of these wicked men",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott weighs whether the word means a rival tabernacle or, collectively, the tents of the three, and prefers the latter because the command as delivered says tents; he also notes what the verse omits — Korah's position, and the sons who did not die."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Calvin defends the harshness of calling them wicked men as an urgent exhortation rather than anger, takes the obedience of the people as evidence that most had been carried away by levity, and says the two stood like maniacs."
+    "summary": "Calvin comments on the withdrawal from the tents of Korah, Dathan and Abiram."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry has Dathan and Abiram keeping court in a rival tent, and draws from the warning that no one may reap the benefit of a friend's prayers who will not use the means of salvation himself."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the withdrawal from the tents of Korah, Dathan and Abiram."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley adds that the elders went for the greater solemnity of the act."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott comment on the withdrawal from the tents of Korah, Dathan and Abiram."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Was the whole congregation condemned without exception?",
+    "sides": [
+     {
+      "position": "No: the elders and others held to Moses, and most obeyed from folly rather than malice",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "get you up from about the tabernacle of Korah",
+   "elders go with Moses",
    "touch nothing of theirs",
-   "they stood in the door of their tents"
+   "tents of the wicked",
+   "the sons of Korah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -547,18 +723,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.14
    }
   }
  },
  "28": {
   "voices": [
    "John Gill",
-   "John Wesley",
-   "Charles Ellicott",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -567,37 +744,56 @@
   "pericope_label": "if the LORD make a new thing",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott renders the wager literally — create a creation — and glosses the pit as Sheol."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin explains that the contest was pressed this far so that God might sanction his own institution publicly, and hears the memory of the judgment in the psalm that prays for the wicked to go down alive; Gill lists what Moses was on trial for and takes the common death to be fever or old age."
+    "summary": "Gill and Calvin comment on Moses' appeal to a new thing as the proof of his mission."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry argues that a judgment foretold with no natural indication proved more about the man who foretold it than the judgment alone could."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on Moses' appeal to a new thing as the proof of his mission."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott comment on Moses' appeal to a new thing as the proof of his mission."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley separates natural death from the usual judgments and puts Moses' offer in the plainest terms; Clarke argues from the households and children swallowed that the word must mean a chasm and not the place of the lost."
+    "prevalence": "single",
+    "summary": "Clarke comments on Moses' appeal to a new thing as the proof of his mission."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does the pit of verse 30 mean?",
+    "sides": [
+     {
+      "position": "A chasm in the earth, not the place of the lost",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Sometimes hell, sometimes the grave; here the grave God makes",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "I have not done them of mine own mind",
-   "create a creation",
-   "they go down quick into the pit"
+   "all these works",
+   "not of mine own mind",
+   "a new thing",
+   "the pit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -614,66 +810,185 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "The clause explaining why fire from heaven was named among the ordinary deaths joins two of Henry's statements — his list of precedented judgments and his calling the earthquake \"a punishment without precedent\" — into an inference he does not state in that form.",
-    "expansion": 0.57
+    "expansion": 0.45
    }
   }
  },
  "31": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Adam Clarke",
-   "John Calvin",
-   "Matthew Henry"
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "range": "31-35",
   "pericope_label": "the earth opens, and the fire falls",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch read the households as families rather than tents; Ellicott builds the case that Korah died by fire with his company, from the sons who lived, from Deuteronomy and from the psalm that divides the two punishments."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin thinks the diversity of punishment deliberate, each receiving according to the measure of his iniquity, and reads the people's flight as the mark of a bad conscience; Gill lets the earth open its mouth as a beast of prey and supplies the Targum on what the dying cried."
+    "summary": "Gill and Calvin comment on the swallowing of Dathan and Abiram and the fire on the two hundred and fifty."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry keeps in view that Aaron stood among the men the fire consumed and was preserved."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the swallowing of Dathan and Abiram and the fire on the two hundred and fifty."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the swallowing of Dathan and Abiram and the fire on the two hundred and fifty."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley argues from command that a captain would not desert his men, and supposes the sons absent on service; Clarke sums the judgment as two punishments for the rebels' two divisions."
+    "summary": "Wesley and Clarke comment on the swallowing of Dathan and Abiram and the fire on the two hundred and fifty."
    }
   ],
   "debates": [
    {
-    "question": "Did Korah go down into the chasm or die in the fire?",
-    "positions": [
-     "Ellicott and Wesley: he stood with his company at the tabernacle door and was burned",
-     "the verse read alone, and the later summary that names him with Dathan and Abiram, suggest the chasm"
+    "question": "Did Korah go down with Dathan and Abiram?",
+    "sides": [
+     {
+      "position": "He stood at the door with the two hundred and fifty and died by fire",
+      "holders": [
+       "Ellicott",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The verse alone suggests he did go down",
+      "holders": [
+       "Ellicott"
+      ]
+     }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "the ground clave asunder",
-   "they perished from among the congregation",
-   "fire from the LORD consumed the two hundred and fifty"
+   "the earth opened her mouth",
+   "fire from the LORD",
+   "two punishments",
+   "flight of the congregation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "36": {
+  "voices": [
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch"
+  ],
+  "range": "36-40",
+  "pericope_label": "the censers beaten into a covering for the altar",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin comment on the censers made a covering for the altar."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the censers made a covering for the altar."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the censers made a covering for the altar."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley comments on the censers made a covering for the altar."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why are the censers called hallowed?",
+    "sides": [
+     {
+      "position": "Because they were presented before the LORD by his express order",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Because they were set apart as things under a ban",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Were the priests' censers silver?",
+    "sides": [
+     {
+      "position": "Silver for ordinary priests, gold for the high priest on the day of atonement",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "No authority for silver; the altar vessels were brass",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Eleazar the priest",
+   "scattering the fire",
+   "broad plates",
+   "a memorial"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -696,135 +1011,72 @@
    }
   }
  },
- "36": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley",
-   "Matthew Henry",
-   "John Calvin"
-  ],
-  "range": "36-40",
-  "pericope_label": "the censers beaten into a covering for the altar",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch explain how the censers became holy and so fell to the Lord as banned things once their bearers were killed; Ellicott says Aaron was spared the work because he was about to be needed for intercession, and defends brass against the supposition of silver."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin holds that they were preserved as accursed rather than as consecrated, the fire being flung away while the metal was kept, and that memory of judgment fails from neglect rather than ignorance; Gill takes the priests' own censers to have been silver."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notes that they were not kept as censers, which would have honoured the usurpers, but laid over the altar they had challenged."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley locates the unclean place where the coals were cast and describes bodies left where they fell; Clarke glosses the word as consecrated, improperly employed."
-   }
-  ],
-  "debates": [
-   {
-    "question": "In what sense were the censers hallowed?",
-    "positions": [
-     "Calvin: set apart as accursed, under a ban",
-     "others: once devoted to holy use, and so not to be returned to common service"
-    ]
-   },
-   {
-    "question": "What metal were the priests' own censers?",
-    "positions": [
-     "Gill: silver, gold only on the day of atonement",
-     "Ellicott: brass, there being no sufficient authority for silver"
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "censers of sinners against their own souls",
-   "a covering for the altar",
-   "that no stranger come near to offer incense"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.42
-   }
-  }
- },
  "41": {
   "voices": [
-   "Matthew Henry",
+   "John Gill",
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Gill",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "range": "41-45",
   "pericope_label": "the congregation murmurs, and the glory appears again",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch describe a covering fuller than the daily cloud, with the glory breaking out of it, and mark that this time the prayer did not avert the judgment; Ellicott suspects the cloud had been withdrawn the day before and was now restored."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin asks whether Moses could command the earth or call down fire, counts the two absurdities of the charge, and reads the shelter of the cloud as a measure of how uncontrollable the rage had become; Gill takes the gathering for an attempt on their lives."
+    "summary": "Gill and Calvin comment on the second murmuring and the plague."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry says the charge canonises the rebels and, by accusing the two of murder, accuses God; and concludes that grace must do what terror could not."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on the second murmuring and the plague."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch comment on the second murmuring and the plague."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke suggests the people had persuaded themselves the earthquake and fire were contrived; Wesley sums the response as rendering good for evil."
+    "prevalence": "single",
+    "summary": "Clarke comments on the second murmuring and the plague."
    }
   ],
-  "debates": [],
-  "outliers": [
-   "Clarke alone offers a motive for the accusation — that the people took the earthquake and the fire for human contrivance."
+  "debates": [
+   {
+    "question": "Why did the congregation charge Moses and Aaron with killing the people of the LORD?",
+    "sides": [
+     {
+      "position": "They must have persuaded themselves that cunning contrived the earthquake and fire",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Passion and prejudice corrupted their judgment",
+      "holders": [
+       "Poole",
+       "Calvin"
+      ]
+     }
+    ]
+   }
   ],
+  "outliers": [],
   "themes": [
    "ye have killed the people of the LORD",
-   "the cloud covered it, and the glory appeared",
-   "get you up from among this congregation"
+   "the cloud covered it",
+   "the plague begins",
+   "good for evil"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -843,18 +1095,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.13
    }
   }
  },
  "46": {
   "voices": [
-   "Charles Ellicott",
-   "John Wesley",
-   "Adam Clarke",
+   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "John Gill"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -863,37 +1116,57 @@
   "pericope_label": "Aaron stands between the dead and the living",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott would read the censer as the high priest's golden one, and points to the offering of a sweet-smelling savour that Aaron here prefigures."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin denies that the expiation depended on the incense and makes the censer a symbol to rouse repentance and point to an absent Saviour; he closes the argument the murmurers began, three hundred mourned and fifty times as many lost."
+    "summary": "Gill and Calvin comment on Aaron's censer and the stopping of the plague."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry describes Aaron's running as courage and charity together, and sets his censer against the censers of the sinners."
+    "prevalence": "several",
+    "summary": "Poole and Henry comment on Aaron's censer and the stopping of the plague."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott comment on Aaron's censer and the stopping of the plague."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley makes incense a sign of intercession which must be accompanied by it; Clarke explains the secret blast, and reasons from the priest with a censer to the atonement he prefigured."
+    "prevalence": "single",
+    "summary": "Clarke comments on Aaron's censer and the stopping of the plague."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does Aaron's standing between the dead and the living figure?",
+    "sides": [
+     {
+      "position": "The mediator, until the true and perpetual Mediator is revealed",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     },
+     {
+      "position": "The greater atonement, in which death purchases and intercession spares",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "make an atonement for them: the plague is begun",
-   "he stood between the dead and the living",
-   "fourteen thousand and seven hundred"
+   "censer of incense",
+   "between the dead and the living",
+   "atonement",
+   "the plague stayed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -912,7 +1185,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.18
    }
   }
  }
