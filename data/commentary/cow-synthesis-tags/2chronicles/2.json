@@ -3,45 +3,50 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "Adam Clarke",
    "John Wesley",
-   "Charles Ellicott"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry reads Solomon's wisdom as given for action: he builds first a house for God's name, then a palace for the kingdom's good — 'we are not born for ourselves, but for God and our country.'"
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley divide the two houses — a temple for Jehovah's worship and a royal palace for Solomon and his successors."
+    "summary": "Henry reads Solomon's first act as wisdom turned to action, temple before palace, both for the public good; Poole sends the reader to 1 Kings 5."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the resolve to build for the name of the LORD as a purpose of worship, to which David had directed and encouraged his son."
+    "summary": "Gill reads the house for the name of the Lord as for God's worship and glory at David's urging, and the house for the kingdom as a palace for Solomon and his successors."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke read the house for his kingdom as a royal palace."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott parses 'determined' as literally 'said' — here purposed or resolved (cf. 1 Kings 5:5) — and 'house for his kingdom' as a palace whose building Chronicles never relates."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown take the word as purposed and outline the preparations that follow, with the temple as the grand subject."
    }
   ],
-  "debates": [],
+  "debates": [
+   "Does the Hebrew behind 'determined' mean commanded or purposed? Ellicott and Keil and Delitzsch: Purposed."
+  ],
   "outliers": [],
   "themes": [
-   "a house for God's name",
-   "a palace for the kingdom",
+   "a house for the name of the Lord",
+   "a house for his kingdom",
    "wisdom turned to action",
-   "the public good"
+   "the preparations"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -59,40 +64,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.35
+    "expansion": 0.31
    }
   }
  },
  "2": {
   "voices": [
-   "Keil and Delitzsch",
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Keil and Delitzsch frame the whole chapter — the numbering of workmen, the treaty with Hiram, the repeated levy — and note the Chronicler omits Hiram's congratulatory embassy; Ellicott marks the verse as the hinge into the treaty with Huram."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill flags the difference in the overseers' number from the parallel and defers its solution to the fuller notice."
+    "summary": "Gill gives the seventy thousand men Solomon told out."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch place the numbering at the head of the preparations and read verses 17-18 as repeating and completing it; Ellicott marks the treaty with Huram from verse 3."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the land and the temple could feed and employ the whole company."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the levy of workmen",
-   "preparations for the temple",
-   "the treaty with Tyre",
-   "a deferred number"
+   "numbering the workmen",
+   "a hundred and fifty thousand labourers"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -111,98 +121,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.01
+    "expansion": 2.59
    }
   }
  },
  "3": {
   "voices": [
+   "Charles Ellicott",
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott sets the embassy against 1 Kings 5:2-11 (Huram had first congratulated Solomon), notes the spellings Hiram/Hirom and the later Tyrian king of that name under Tiglath-pileser II, and the supplied 'even so deal with me.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes Huram is the same as Hiram and that a letter of congratulation had already passed from Tyre, unrecorded here."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke treats the differing spellings Chiram/Churam as one name, only a yod and vau interchanged."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Huram the same as Hiram",
-   "a friendship reaching back to David",
-   "the spelling of the name",
-   "independent use of the sources"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.4
-   }
-  }
- },
- "4": {
-  "voices": [
    "Keil and Delitzsch",
-   "Charles Ellicott",
-   "John Gill"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Keil and Delitzsch and Ellicott unfold the temple's appointed worship — incense (Exod. 30:7), continual shewbread, burnt offerings of sabbaths, new moons, and set feasts (Num. 28) — and read 'this is an ordinance for ever' as the standing 'statute for ever' of the law."
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown set Solomon's message beside Kings and read the opening plea as an unfinished clause to be completed by the request."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reads the opening as Solomon's fixed and determined resolve to build."
+    "summary": "Gill identifies Huram with Hiram and reads the first request as a plea founded on Huram's kindness to David."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says Chiram and Churam differ only by an interchange of yod and vau."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the verses between as a parenthesis; Henry draws a lesson on cultivating a father's friends."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the temple's appointed worship",
-   "incense, shewbread, burnt offerings",
-   "the appointed feasts",
-   "an ordinance for ever"
+   "the message to Huram",
+   "as thou didst deal with David",
+   "the spelling of the name",
+   "the architect and the timber"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -220,47 +187,115 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.98
+    "expansion": 0.32
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Matthew Henry",
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the verse as Solomon's design for the temple, worship for God's glory, set out for Huram's instruction; Poole explains dedication and the continual shewbread."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill lists the incense, the shewbread and the daily and feast-day offerings and reads the ordinance for ever as lasting until the Messiah comes."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch set each item against its law in Exodus, Leviticus and Numbers and read the temple as consecrated by the prescribed worship."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   "Reads 'an ordinance for ever' as lasting until the Messiah comes, with Jarchi and Kimchi on why the house must be strong."
+  ],
+  "themes": [
+   "the temple's purpose",
+   "incense, shewbread and burnt offerings",
+   "an ordinance for ever",
+   "dedicated to God's service"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.3
    }
   }
  },
  "5": {
   "voices": [
+   "Matthew Henry",
    "John Gill",
-   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch ground the house's greatness in God's greatness above all gods, yet insist the heaven of heavens cannot contain him (cf. Solomon's prayer, 1 Kings 8:27); Ellicott adds that by modern notions the temple was in fact a small building."
+    "summary": "Henry reads Solomon's plea as bringing Huram to high thoughts of God, with the house great in proportion to our esteem and not to God; Poole says the buildings around it were large and numerous."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the temple was not so very large but magnificent in structure and decoration."
+    "summary": "Gill reads the greatness as magnificence of structure and decoration."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley: the temple strictly so called was small, but its attendant buildings were large and numerous."
+    "summary": "Wesley says the temple proper was small but the buildings round it large and numerous."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch cite Exodus 18:11 and Deuteronomy 10:17 for God above all gods."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "great is our God above all gods",
-   "the greatness of the house",
-   "the heaven cannot contain him",
-   "esteem, not size"
+   "a great house",
+   "the buildings around the temple"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -278,48 +313,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.21
+    "expansion": 1.42
    }
   }
  },
  "6": {
   "voices": [
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke expands the thought with the Targum (the three heavens cannot contain him) and Wesley with the warning not to comprehend the infinite God within the house; both make the temple's end the offering of sacrifice, not God's containment."
+    "summary": "Wesley and Clarke read the verse as a disclaimer: the house is for sacrifice and worship, not to contain the infinite God; Clarke gives the Targum on the three heavens."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott renders 'who could keep strength?' and hears Solomon's prayer echoed (1 Kings 8:27) — the house is not for God's residence but his service; Keil and Delitzsch take 'to burn incense' as a part for the whole worship."
+    "summary": "Poole and Henry say Solomon guards Huram against thinking God dwells in temples made with hands, and Henry draws a lesson on humility before the work."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: who is able to build a house suitable to God's majesty, since he dwells not in temples made with hands?"
+    "summary": "Gill says Solomon would have Hiram know no house could circumscribe the infinite Being."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch read the verse with Solomon's prayer in 1 Kings 8:27."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the heaven of heavens cannot contain him",
-   "who am I to build?",
-   "a house for worship not habitation",
-   "incense as the whole service"
+   "heaven cannot contain him",
+   "a house for worship and not a dwelling",
+   "Who am I",
+   "guarding against misapprehension of God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -337,224 +379,53 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.87
+    "expansion": 1.25
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott unfolds the craftsman's versatility — gold, silver, purple (Aramaic form), crimson (Persian, cf. 'carmine'), blue, and carving in wood or stone — to labour with the men David had provided."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill grounds the request for a metalworker in the many temple vessels of gold, silver, brass, and iron."
+    "summary": "Henry says Solomon asked for the best workman, since temple-work must be the best in its kind."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: Solomon asks for a man of great ingenuity, able to plan and direct, set over the other artists."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a skilled master-craftsman",
-   "work in metal and dye",
-   "carving and design",
-   "a director over the artists"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.54
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
+    "summary": "Clarke reads the cunning man as a planner and director over other artists."
+   },
    {
     "school": "grammatical-historical",
     "prevalence": "majority",
-    "summary": "Ellicott takes 'algum' as sandal wood and flags a difficulty — it is sought 'out of Lebanon' though it came from Ophir (2 Chron. 9:10) — suspecting an inaccuracy or an ideal sketch; Keil and Delitzsch read the syntax of the shared labour and Solomon's promised provisions."
+    "summary": "Jamieson, Fausset and Brown, Keil and Delitzsch and Ellicott read the request as for a master of works skilled in metal, cloth, stone and wood, comparing Bezaleel."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies algum with almug (letters transposed), ruling out coral and Brazil-wood, and takes the word as Arabic."
+    "summary": "Gill says the metals and the dyed cloths were for the vessels and veils of the temple."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "cedar, fir, and algum",
-   "sandal wood from Lebanon?",
-   "shared Tyrian and Israelite labour",
-   "the historian's precision"
+   "a man cunning to work",
+   "a master of works like Bezaleel",
+   "gold, silver, brass and iron",
+   "purple, crimson and blue"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.64
-   }
-  }
- },
- "9": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Ellicott reads 'let them prepare' (the Chronicler's favoured infinitive) and 'wonderful great' as the LXX's 'great and glorious'; Keil and Delitzsch make the abundance of timber the ground of the request and pass on to the wages and Hiram's reply."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill grounds the abundance of timber in the raftering, ceiling, wainscoting, and flooring of so vast a house."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "timber in abundance",
-   "the house wonderful great",
-   "the reach of the building",
-   "greatness repeated"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.21
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott recasts the verse to harmonize with 1 Kings 5:11 (provisions for Hiram's household), argues 'beaten wheat' is a misreading for 'food,' and glosses the kor and bath (cf. Luke 16:6-7)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill weighs 'beaten wheat' as fine flour or food, paid so because wheat was scarce among the Tyrians."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Were the great stores of grain, wine, and oil the wages of the Tyrian woodcutters, or the yearly provision of Hiram's royal household?",
-    "sides": [
-     {
-      "position": "the wages of the hewers named in the verse",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "provision for Hiram's royal household, harmonizing with 1 Kings 5:11",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "two distinct agreements, one for the household and one for the workmen",
-      "holders": [
-       "others (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "wages of grain, wine, and oil",
-   "beaten wheat or food",
-   "household or workmen",
-   "the kor and the bath"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -577,47 +448,227 @@
    }
   }
  },
- "11": {
+ "8": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill identifies the algum with the almug and reads Solomon's servants as helping and learning from Hiram's."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch identify the cedar, cypress and sandal wood and say the algum came from Ophir."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the house must be stately and magnificent, with no cost spared."
+   }
+  ],
+  "debates": [
+   "Where did the algum trees come from? Ellicott and Jamieson, Fausset and Brown and Keil and Delitzsch: Ophir, through Huram; Gill: The same as the almug trees brought from Ophir and Arabia."
+  ],
+  "outliers": [],
+  "themes": [
+   "cedar, fir and algum",
+   "Lebanon's timber",
+   "sandal wood from Ophir"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.99
+   }
+  }
+ },
+ "9": {
   "voices": [
    "John Gill",
    "Matthew Henry",
-   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the timber as needed for rafters, ceiling, wainscot and floor, and the house as wonderful great in structure and ornament."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the infinitive as 'let them prepare' and gives the versions' renderings of 'wonderful great'; Keil and Delitzsch read 'wonderfully' as an adverb."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the house must be very stately and magnificent."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "timber in abundance",
+   "a wonderful great house"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.06
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Matthew Henry draws from Huram's 'because the LORD loved his people' the lesson that a good government is a token of God's favour and that princes are preferred for the public good, not their own."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke turns 'answered in writing' into a reflection on literacy — these 'barbarous' courts could write, while a later British king could not sign his name."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads 'said in a letter' as implying Solomon's message was oral, and notes that in the parallel Huram blesses Jehovah before writing."
+    "summary": "Henry draws the lesson that employers owe their workmen good provision as well as pay."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: in his letter Huram granted Solomon all that he desired."
+    "summary": "Gill reads beaten wheat as food for the household and explains the measures."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the wages here beside Kings, Ellicott and Jamieson, Fausset and Brown each setting out how the two accounts fit."
    }
   ],
-  "debates": [],
+  "debates": [
+   "How do the wages here fit with 1 Kings 5:11? Ellicott: The grain is for Hiram's household, on account of the hewers; Jamieson, Fausset and Brown: The wine and oil in Kings were for Huram's court, and these supplies for the workmen on Lebanon."
+  ],
   "outliers": [],
   "themes": [
-   "Huram's written reply",
-   "government as God's favour",
-   "princes for the public good",
-   "letters between kings"
+   "wheat, barley, wine and oil",
+   "wages for the hewers",
+   "the kor and the bath"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.87
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Matthew Henry",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads Huram's congratulation as a blessing of good government, a token of God's favour to his people, and a lesson for princes."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill notes the letter agreeing to Solomon's request and the same words spoken by the queen of Sheba."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott set the letter beside the account in Kings; Jamieson, Fausset and Brown caution that Huram's piety may be less than it sounds."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke notes that kings of early nations kept up written correspondence."
+   }
+  ],
+  "debates": [
+   "How much true religion does Huram's letter show? Jamieson, Fausset and Brown: Perhaps knowledge of the true religion from his intercourse with David, though the presumption may be delusive."
+  ],
+  "outliers": [],
+  "themes": [
+   "Huram's letter",
+   "because the Lord hath loved his people",
+   "good government as God's favour"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -636,7 +687,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.42
+    "expansion": 0.21
    }
   }
  },
@@ -644,58 +695,47 @@
   "voices": [
    "John Gill",
    "John Wesley",
+   "Matthew Henry",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes the fuller ascription to the Maker of heaven and earth is peculiar to Chronicles (1 Kings 5:7 is briefer) and may be the Chronicler's monotheistic shaping, though a Phoenician might know the title (cf. Gen. 14:19); Keil and Delitzsch simply follow the letter's course."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads Huram as having good notions of God as Maker of all things and the wise son as one to build the Lord's house."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley judges Huram a proselyte who worshipped Jehovah as the Maker of heaven and earth and fountain of being."
+    "summary": "Wesley reads Huram as a proselyte who worshipped Jehovah as maker of heaven and earth."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill: Huram had some good notions of God as the Former and Maker of all things."
+    "summary": "Henry reads the verse as Huram blessing God for a successor to David and a sign of neighbouring nations willing to learn true religion."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott allows that the Phoenician may have known Jehovah as Maker of heaven and earth; Keil and Delitzsch say the Chronicle heightens the praise."
    }
   ],
   "debates": [
-   {
-    "question": "Does Huram's blessing of 'the LORD... that made heaven and earth' express his own conversion, or the Chronicler's shaping of his words?",
-    "sides": [
-     {
-      "position": "the genuine confession of a proselyte who worshipped Jehovah",
-      "holders": [
-       "Wesley",
-       "Gill"
-      ]
-     },
-     {
-      "position": "the Chronicler shaped his source in a monotheistic direction, though the title may have been known to the Phoenician",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
+   "How far did Huram worship the God of Israel? Wesley and Henry: He was a proselyte who worshipped Jehovah as maker of heaven and earth; Gill: He had good notions of the divine Being as Maker of all; Ellicott: He may have known Jehovah under the title Maker of heaven and earth."
   ],
   "outliers": [],
   "themes": [
-   "blessed be the Maker of heaven and earth",
-   "Huram a proselyte?",
-   "the Chronicler's shaping",
-   "a wise son for David"
+   "blessed be the Lord God of Israel",
+   "maker of heaven and earth",
+   "a wise son for David",
+   "Huram's religion"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -713,7 +753,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.89
+    "expansion": 1.16
    }
   }
  },
@@ -721,56 +761,49 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott reads 'Huram my father' as a title of honour (master, preceptor), the craftsman being called Solomon's 'father' at 2 Chron. 4:16 (cf. Gen. 45:8; Judg. 17:10)."
+    "summary": "Gill reads 'Huram my father's' as either a workman of Huram's father or Huram Abi, the opinion of several learned men."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke supplies the craftsman's name as Hiram, or Hiram Abi, from 1 Kings 7:13-14."
+    "prevalence": "several",
+    "summary": "Clarke and Wesley read father as master and great artist, and give Hiram Abi as his name."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill dwells on the man's fitness — endued with understanding for the very tasks Solomon required."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads Huram Abi as a name or the father's chief workman; Henry calls the title a nickname of respect."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott read Abi as a title meaning minister, master or preceptor."
    }
   ],
   "debates": [
-   {
-    "question": "Is 'Huram-abi' the craftsman's proper name or an honorific title?",
-    "sides": [
-     {
-      "position": "a proper name, Hiram Abi",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "'abi' means 'my father,' a title of a master or preceptor, the man named simply Huram",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
+   "What does 'Huram my father' mean? Gill and Clarke and Poole: A name, Huram Abi; Ellicott and Clarke and Wesley and Henry and Keil and Delitzsch: A title of respect for a master or great artist."
   ],
   "outliers": [],
   "themes": [
-   "the cunning man sent",
-   "Huram-abi: name or title",
-   "endued with understanding",
-   "master of the work"
+   "a cunning man sent",
+   "Huram Abi",
+   "father as master",
+   "the artificer"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -788,58 +821,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.07
+    "expansion": 1.61
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott lays out the Dan/Naphtali discrepancy, offering both Bertheau's harmony (a Danite widowed in Naphtali, then wed to a Tyrian) and a possible textual corruption; he assigns 'skilful' to Huram, not his father, and notes Chronicles enlarges the artist's gifts beyond the 'worker in brass' of Kings."
+    "prevalence": "majority",
+    "summary": "Ellicott, following Bertheau, reconciles Dan and Naphtali; Keil and Delitzsch say the description raises Huram to the level of Bezaleel."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill flags the seeming disagreement with 1 Kings 7:14 and defers to his reconciliation there."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads 'my lord' as respect or tribute; Henry reads Huram's mixed parentage as a sign of Jew and Gentile united in the gospel temple."
    }
   ],
   "debates": [
-   {
-    "question": "How is the mother 'of the daughters of Dan' (Chronicles) reconciled with 'of the tribe of Naphtali' (1 Kings 7:14)?",
-    "sides": [
-     {
-      "position": "a Danite by birth who married into Naphtali, was widowed, then wed a Tyrian — so both tribes claim her",
-      "holders": [
-       "Bertheau (as reported by Ellicott)",
-       "Gill"
-      ]
-     },
-     {
-      "position": "'daughters of Dan' is a textual corruption of 'Naphtali'",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
+   "What does 'my lord' show about Huram's relation to Solomon? Poole: Singular respect, or that he was tributary or his country supplied by theirs; Ellicott: A touch of Oriental politeness, Huram being independent."
   ],
-  "outliers": [],
+  "outliers": [
+   "Reads Huram's Israelite mother and Tyrian father as an omen of Jew and Gentile united in the gospel temple."
+  ],
   "themes": [
-   "Dan or Naphtali",
-   "half Israelite, half Tyrian",
-   "the artist's enlarged gifts",
-   "Jew and Gentile in one craftsman"
+   "the mother of the tribe of Dan",
+   "Huram's skills",
+   "like Bezaleel",
+   "Jew and Gentile together"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -858,40 +878,47 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.12
+    "expansion": 0.98
    }
   }
  },
  "15": {
   "voices": [
+   "Charles Ellicott",
    "John Gill",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads Huram's plain acceptance of the exchange, taking 'his servants' as himself and his court, the correlative of 'lord.'"
+    "prevalence": "several",
+    "summary": "Ellicott reads 'his servants' as Huram and his court; Keil and Delitzsch read Kings and the Chronicle as treating different parts of the exchange."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill weighs 'my lord' — whether it marks Huram as tributary to Solomon or is only a respectful form of speech, and leans to the latter."
+    "summary": "Gill reads the supplies as the reward Hiram accepted for his servants' work."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Huram signified his dependence on Solomon for the workmen's maintenance."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the bargain accepted",
-   "'my lord' — vassalage or courtesy",
-   "lord and servants",
-   "the exchange of provisions"
+   "Huram accepts the exchange",
+   "wheat, barley, oil and wine",
+   "my lord"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -909,7 +936,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.26
+    "expansion": 1.64
    }
   }
  },
@@ -917,38 +944,44 @@
   "voices": [
    "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott parses the emphatic 'we,' the rare words for 'need' and 'floats' (rafts, cf. 1 Kings 5:9), and Joppa as the harbour nearest Jerusalem, concluding the Chronicler knew and expanded the older text, though neither preserves the original documents."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes the wood is both cedar and fir, as Solomon had asked."
+    "summary": "Gill reads the timber as cedar and fir floated to Joppa and carried forty miles to Jerusalem."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke points to his fuller notes at 1 Kings 5:9 and the parallel places."
+    "summary": "Clarke sends the reader to 1 Kings 5:9 for the floats."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch compare the promise with Kings, noting the floats, Joppa and the different parts of the exchange."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Huram engaged to deliver the timber at Joppa and relied on Solomon for the workmen's maintenance."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "timber floated to Joppa",
+   "timber in floats to Joppa",
    "carried up to Jerusalem",
-   "the Chronicler expands Kings",
-   "records extant at Tyre"
+   "the Chronicle and Kings on the exchange"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -966,46 +999,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.43
+    "expansion": 1.35
    }
   }
  },
  "17": {
   "voices": [
+   "John Wesley",
+   "Matthew Poole",
    "John Gill",
    "Charles Ellicott",
-   "John Wesley"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Ellicott takes 'the strangers' as the indigenous Canaanites (cf. Gen. 23:4), liable to forced labour already under David (1 Chron. 22:2; 2 Sam. 20:24), and sums the total 153,600 as the figures of the next verse."
+    "summary": "Wesley says David's numbering of the strangers gave Solomon a true account, and Solomon numbered them again after deaths."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the same; Henry reads the strangers as proselytes who had no land, well paid under the law."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill identifies the strangers as the Canaanite remnant, now proselytes of the gate rather than idolaters."
+    "summary": "Gill, with Kimchi, reads the strangers as the remains of the old peoples who had become proselytes of the gate."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley explains the fresh count: David had numbered them, but death required Solomon to number them again."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch read the strangers as the indigenous Canaanite population numbered by David and again by Solomon."
    }
   ],
-  "debates": [],
+  "debates": [
+   "Who were the strangers in the land? Gill (with Kimchi): The remains of the Amorites, Hittites, Perizzites and Jebusites, become proselytes of the gate; Ellicott and Keil and Delitzsch: The Canaanite descendants not exterminated; Henry: Strangers who were proselytes without land."
+  ],
   "outliers": [],
   "themes": [
-   "the census of resident aliens",
-   "Canaanites turned proselytes",
-   "David's earlier numbering",
-   "the total 153,600"
+   "the strangers numbered",
+   "David's earlier census",
+   "not oppressing the stranger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1023,47 +1065,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.55
+    "expansion": 0.67
    }
   }
  },
  "18": {
   "voices": [
    "John Gill",
-   "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott checks the numbers — 70,000 and 80,000 agree with 1 Kings 5:15, but 3,600 overseers against 3,300 (three and six confused, the Chronicler right) — and notes the omitted levy of 30,000 Israelites; Keil and Delitzsch give the plain distribution."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill repeats the count and reads the levy of the nations as an emblem of the Gentiles building the spiritual temple, the church."
+    "summary": "Gill gives the three companies of strangers and reads them as an emblem of the Gentiles building the spiritual temple."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley: Solomon would not put the free-born Israelites to this drudgery, but the landless proselyte strangers."
+    "summary": "Wesley says Solomon employed strangers, not free-born Israelites, in the drudgery."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch give the numbers and explain how the overseers here fit with the count in Kings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the land fed the workmen and Lebanon gave room for all to work at once."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   "How do the three thousand six hundred overseers fit with the three thousand three hundred in Kings? Keil and Delitzsch: The Chronicle counts higher and lower overseers together, Kings only the lower; Ellicott: Adding the Israelite levy gives companies of fifty to each overseer."
+  ],
+  "outliers": [
+   "Reads the strangers at work on the temple as an emblem of the Gentiles in the church (Zechariah 6:15)."
+  ],
   "themes": [
-   "70,000, 80,000, 3,600",
-   "3,600 or 3,300 overseers",
-   "the omitted Israelite levy",
-   "the Gentiles and the spiritual temple"
+   "bearers of burdens",
+   "hewers in the mountains",
+   "overseers",
+   "the Gentiles building the temple"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1081,7 +1133,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.32
+    "expansion": 1.77
    }
   }
  }
