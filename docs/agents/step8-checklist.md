@@ -23,21 +23,21 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
 | 1 | matthew 1 (17); matthew 2 (5); matthew 3 (5); matthew 4 (11) | 38 | live | 18cfee7e9 |
-| 2 | matthew 5 (3); matthew 6 (10); matthew 7 (2) | 15 | live | bedb5a0e1, de4539392 |
+| 2 | matthew 5 (3); matthew 6 (10); matthew 7 (2) | 15 | live | be2cba48c, bedb5a0e1, de4539392 |
 | 3 | matthew 8 (34) | 34 | live | bedb5a0e1 |
 | 4 | matthew 9 (11) | 11 | live | bedb5a0e1 |
 | 5 | matthew 10 (39) | 39 | live | bedb5a0e1 |
 | 6 | matthew 11 (24) | 24 | live | de4539392 |
-| 7 | matthew 12 (27); matthew 13 (7) | 34 | live | de4539392 |
+| 7 | matthew 12 (27); matthew 13 (7) | 34 | live | be2cba48c, de4539392 |
 | 8 | matthew 14 (22); matthew 15 (12) | 34 | live | 780b990af |
-| 9 | matthew 16 (22); matthew 17 (4); matthew 18 (6) | 32 | live | 44d2afa1b |
+| 9 | matthew 16 (22); matthew 17 (4); matthew 18 (6) | 32 | live | 44d2afa1b, be2cba48c |
 | 10 | matthew 19 (4); matthew 20 (33) | 37 | live | 76180541d |
 | 11 | matthew 21 (36) | 36 | live | 81ecf0a52 |
 | 12 | matthew 21 (10); matthew 22 (28) | 38 | live | 81ecf0a52 |
 | 13 | matthew 23 (10); matthew 24 (15); matthew 25 (6) | 31 | live | b173d8e5c |
 | 14 | matthew 26 (36) | 36 | live | a5071bc22 |
 | 15 | matthew 26 (36) | 36 | live | a5071bc22 |
-| 16 | matthew 27 (14); matthew 28 (16) | 30 | live | bc14a7504 |
+| 16 | matthew 27 (14); matthew 28 (16) | 30 | live | bc14a7504, be2cba48c |
 | 17 | mark 1 (26); mark 2 (8) | 34 | live | 18cfee7e9 |
 | 18 | mark 3 (35) | 35 | live | 18cfee7e9 |
 | 19 | mark 4 (6); mark 5 (18); mark 6 (14) | 38 | live | bedb5a0e1 |
