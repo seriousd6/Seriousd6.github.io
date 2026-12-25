@@ -1,39 +1,43 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Adam Clarke"
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry reads the queen as a pattern for all who seek Christ (Matt. 12:42): those who honour God he honours, and true wisdom is worth any pains, the pearl of great price."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott traces the chronicler's abridgment of Kings — the omitted 'name of Jehovah,' the 'hard questions' as riddles (cf. Judg. 14:12), the favourite phrase 'gold in abundance.'"
+    "summary": "Delitzsch, Jamieson, Fausset and Brown, Ellicott on this passage: the visit a proof of Solomon's wisdom, the viaduct to the house of the Lord, those who honour God he will honour, the queen as an example in seeking Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry on this passage: the visit a proof of Solomon's wisdom, the viaduct to the house of the Lord, those who honour God he will honour, the queen as an example in seeking Christ."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke outlines the chapter and refers the visit to 1 Kings 10, noting the Targum's 'queen of Zemargad.'"
+    "prevalence": "single",
+    "summary": "Clarke on this passage: the visit a proof of Solomon's wisdom, the viaduct to the house of the Lord, those who honour God he will honour, the queen as an example in seeking Christ."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the queen of Sheba",
-   "the worth of wisdom",
-   "honouring God",
-   "the chronicler abridging Kings"
+   "the visit a proof of Solomon's wisdom",
+   "the viaduct to the house of the Lord",
+   "those who honour God he will honour",
+   "the queen as an example in seeking Christ"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -52,40 +56,41 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.43
+    "expansion": 0.28
    }
   }
  },
  "2": {
   "voices": [
-   "Matthew Henry",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry reads Solomon's answering of every question as the freeness of a God-given gift: freely he received, freely he gave (Matt. 10:8) — wisdom ministered, not hoarded."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill on this passage: the chapter agrees with Kings, the books of Nathan, Ahijah and Iddo, wisdom freely given."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch reproduce the queen's overwhelmed testimony, letting the heaped detail of wisdom, house, table, and ascent testify to the greatness of the gift."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the chapter agrees with Kings, the books of Nathan, Ahijah and Iddo, wisdom freely given."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "nothing hidden from Solomon",
-   "wisdom ministered freely",
-   "the queen overwhelmed",
-   "the gift of 2 Chronicles 1"
+   "the chapter agrees with Kings",
+   "the books of Nathan, Ahijah and Iddo",
+   "wisdom freely given"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -103,59 +108,41 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.19
+    "expansion": 1.63
    }
   }
  },
  "4": {
   "voices": [
-   "Matthew Henry",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry reads the catalogue as the beauty of good order — the propriety of court and worship, the king's ascent to God's house (cf. Ps. 42:4) — as what overwhelmed the queen."
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: his ascent or his burnt offering, good order in a great household, the ascent to the house of the Lord."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott judges 'his ascent' a likely transcription error for the 'burnt offering' of Kings (so LXX, Syr., Vulg.), the Hebrew word elsewhere meaning 'upper chamber.'"
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: his ascent or his burnt offering, good order in a great household, the ascent to the house of the Lord."
    }
   ],
-  "debates": [
-   {
-    "question": "Is 'his ascent by which he went up' the true reading, or a slip for 'his burnt offering'?",
-    "sides": [
-     {
-      "position": "a transcription error for the 'burnt offering' of Kings, supported by the versions",
-      "holders": [
-       "Ellicott",
-       "LXX/Syriac/Vulgate"
-      ]
-     },
-     {
-      "position": "the received text, the king's stately ascent to the house of the LORD",
-      "holders": [
-       "Henry"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "good order in worship",
-   "the ascent to the house of the LORD",
-   "textual variant",
-   "the queen overwhelmed"
+   "his ascent or his burnt offering",
+   "good order in a great household",
+   "the ascent to the house of the Lord"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -173,257 +160,40 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.73
+    "expansion": 2.07
    }
   }
  },
  "5": {
   "voices": [
    "Charles Ellicott",
-   "Matthew Henry",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott glosses 'thine acts' as literally 'thy words' (so LXX), embracing Solomon's sayings and deeds alike; Keil and Delitzsch carry the queen's mounting testimony."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry hears the vindication of the wisdom-seeker: she staked a costly journey on a report and found it true, well repaid for her pains."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a true report",
-   "words and deeds",
-   "the wisdom-seeker vindicated",
-   "honest testimony"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 24.22
-   }
-  }
- },
- "6": {
-  "voices": [
-   "Charles Ellicott",
-   "Matthew Henry",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes the chronicler's explanatory addition 'the greatness of thy wisdom' and the literal 'thou hast added to the report,' narrowing the queen's wonder to Solomon's wisdom."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads 'the half was not told' as the highest praise — the reality outran the rumour, as the wisdom of God always exceeds its fame."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the half was not told",
-   "hearing and seeing",
-   "the greatness of wisdom",
-   "reality exceeding fame"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 5.77
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Matthew Henry",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry reads the beatitude as the blessing of constant converse with the wise — Solomon's servants so honoured that their descendants were content to be 'children of Solomon's servants' (Ezra 2:55; Neh. 7:57)."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes the chronicler's added conjunctions ('and happy... and hear') weaken the abrupt rhetorical force the beatitude has in Kings."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "happy are thy servants",
-   "converse with the wise",
-   "the children of Solomon's servants",
-   "the rhetoric of the beatitude"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 16.88
-   }
-  }
- },
- "8": {
-  "voices": [
-   "Charles Ellicott",
-   "John Wesley",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott presses 'his throne' as Jehovah's throne (cf. 1 Chron. 28:5), Solomon the LORD's vicegerent; the added clauses are the chronicler's settled theology, not tampering."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: 'for the LORD' means in God's name and stead, Solomon sitting in God's own throne over God's peculiar people."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: acts as words, the worth of true wisdom, the pearl of great price."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry: we should bless God for others' gifts; the queen traces king and kingdom to the divine favour — 'because thy God delighted in thee' and 'loved Israel.'"
+    "prevalence": "single",
+    "summary": "Henry on this passage: acts as words, the worth of true wisdom, the pearl of great price."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the throne of the LORD",
-   "the king as God's vicegerent",
-   "God's love for Israel",
-   "blessing God for others' gifts"
+   "acts as words",
+   "the worth of true wisdom",
+   "the pearl of great price"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.95
-   }
-  }
- },
- "9": {
-  "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott glosses 'spices' (balsam/balm) and 'great abundance,' and reads 'neither was there any such spice' as 'there had not been such spicery in Jerusalem,' a deviation from Kings owing to a defective manuscript."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke reckons the 120 talents of gold at nearly 900,000 pounds — a kingdom's tribute laid before Solomon as homage."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the exchange of gifts as the generosity of the wise: valuing wisdom above money, queen and king confirm friendship by mutual presents."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the queen's gift of gold and spices",
-   "homage not payment",
-   "the generosity of the wise",
-   "the chronicler's text"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -446,58 +216,7 @@
    }
   }
  },
- "10": {
-  "voices": [
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott recasts the Ophir trade as the Tyrian-Israelite partnership (cf. 2 Chron. 8:18) and canvasses the identity of the 'algum' — red sandalwood, coral-hued wood, or (Thenius) Indian teak."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the curious imports as prosperity's pull toward things rare but useless, warning that wealth and true enjoyment keep no such alliance as wisdom and happiness do."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "gold of Ophir",
-   "the algum trees",
-   "the Tyrian partnership",
-   "prosperity and curious things"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.85
-   }
-  }
- },
- "11": {
+ "6": {
   "voices": [
    "Charles Ellicott"
   ],
@@ -505,21 +224,74 @@
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott weighs 'terraces' (raised paths/stairways, interpreting a rare word of Kings; LXX 'ascents,' Vulg. 'steps') and hears in 'the land of Judah' the post-exilic writer for whom the fallen north has passed from view."
+    "summary": "Ellicott on this passage: the half was not told, an explanatory addition, the report exceeded."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "algum built into the temple",
-   "harps for the singers",
-   "'the land of Judah'",
-   "the chronicler's post-exilic vantage"
+   "the half was not told",
+   "an explanatory addition",
+   "the report exceeded"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.71
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: the conjunctions, happy are his servants, the children of Solomon's servants."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the conjunctions, happy are his servants, the children of Solomon's servants."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the conjunctions",
+   "happy are his servants",
+   "the children of Solomon's servants"
+  ],
+  "excluded_voices": [],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -538,123 +310,98 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.84
+    "expansion": 4.77
    }
   }
  },
- "12": {
+ "8": {
   "voices": [
-   "Adam Clarke",
    "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley take 'beside that which she had brought' of Solomon's royal bounty far exceeding her gifts (cf. 1 Kings 10:13) — not a returning of her own presents."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Ellicott weighs equal return-presents or a parenthetic note that giving was not all on one side, and reports Bertheau's emendation 'what the king had brought for her'; the versions differ."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the exchange as generosity meeting generosity, the seal of a friendship contracted in the love of wisdom."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What is meant by 'beside that which she had brought unto the king'?",
-    "sides": [
-     {
-      "position": "return-gifts of Solomon's bounty far exceeding hers (as Kings makes plain)",
-      "holders": [
-       "Clarke",
-       "Wesley",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "a slight emendation to 'what the king had brought for her'",
-      "holders": [
-       "Bertheau (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the royal exchange of gifts",
-   "Solomon's bounty",
-   "a textual crux",
-   "the queen's return"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.31
-   }
-  }
- },
- "13": {
-  "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Ellicott notes the verse coincides word for word with 1 Kings 10:14."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: the Lord's throne, king for the Lord, the king as the Lord's deputy, rejoicing in others' gifts."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke reckons the 666 talents of yearly gold at nearly five million pounds, a revenue no contemporary throne could match."
+    "prevalence": "single",
+    "summary": "Wesley on this passage: the Lord's throne, king for the Lord, the king as the Lord's deputy, rejoicing in others' gifts."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry reads the golden revenue as the promised riches of 2 Chron. 1:12 fulfilled, a type of Messiah's glory (yet outshone by the lilies, Matt. 6:29), and hears mercy in the chronicler's silence about Solomon's fall (Ezek. 33:16)."
+    "summary": "Poole, Henry on this passage: the Lord's throne, king for the Lord, the king as the Lord's deputy, rejoicing in others' gifts."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "666 talents of gold",
-   "the promise of riches fulfilled",
-   "type of Messiah's kingdom",
-   "the silence over Solomon's sin"
+   "the Lord's throne",
+   "king for the Lord",
+   "the king as the Lord's deputy",
+   "rejoicing in others' gifts"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.52
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: spices, balsam and balm, the queen's generosity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: spices, balsam and balm, the queen's generosity."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "spices, balsam and balm",
+   "the queen's generosity"
+  ],
+  "excluded_voices": [],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -673,67 +420,35 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 1.6
    }
   }
  },
- "14": {
+ "10": {
   "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds the 'chapmen and merchants' phrase corrupt (Thenius: 'tributes of the subjects,' backed by Syr./LXX), reads 'kings of Arabia' for 'kings of the mixed tribes,' and 'brought' as habitual tribute; Keil carries the text into the golden catalogue."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke adds the Targum's 'kings of Sistevantha' for the kings of Arabia."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the neighbours' gifts as freewill homage, a type of the wise men bringing gold to the infant Christ (Matt. 2:11)."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: the servants of Huram and of Solomon, the algum trees, red and white sandalwood."
    }
   ],
-  "debates": [
-   {
-    "question": "What lies behind the corrupt phrase 'that which chapmen and merchants brought'?",
-    "sides": [
-     {
-      "position": "'men of the travellers,' i.e. traders' traffic",
-      "holders": [
-       "received text",
-       "Ellicott (cautiously)"
-      ]
-     },
-     {
-      "position": "'tributes of the subjects/cities,' vassal tribute",
-      "holders": [
-       "Thenius (as reported by Ellicott)",
-       "Syriac/LXX"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "tribute of the nations",
-   "a corrupt phrase",
-   "kings of Arabia",
-   "type of the wise men's gold"
+   "the servants of Huram and of Solomon",
+   "the algum trees",
+   "red and white sandalwood"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -755,41 +470,143 @@
    }
   }
  },
- "15": {
+ "11": {
   "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry"
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott (verse identical with 1 Kings 10:16) reads 'beaten gold' as gold-leaf and 'went to' as 'he plated' the large oblong targets (cf. Amos 8:10)."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke reckons each target a fifth of a talent, the 200 together some 300,000 pounds — gold shields for show, not war."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the golden targets as Solomon's public splendour, dazzling to the eye yet only a faint type of the Messiah's kingdom, whose throne is above every throne."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: terraces as raised paths, the singers, none such seen in Judah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "golden targets",
-   "beaten gold as gold-leaf",
-   "splendour for show",
-   "type of Messiah's glory"
+   "terraces as raised paths",
+   "the singers",
+   "none such seen in Judah"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.31
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke, Wesley on this passage: no return of her own gifts, gifts equal in value, her heart's desire, mutual presents."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry on this passage: no return of her own gifts, gifts equal in value, her heart's desire, mutual presents."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: no return of her own gifts, gifts equal in value, her heart's desire, mutual presents."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "no return of her own gifts",
+   "gifts equal in value",
+   "her heart's desire",
+   "mutual presents"
+  ],
+  "excluded_voices": [],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.0
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: Solomon in his throne and in his grave, wealth and peace, the yearly gold, Scripture's silence on his fall."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Delitzsch, Jamieson, Fausset and Brown on this passage: Solomon in his throne and in his grave, wealth and peace, the yearly gold, Scripture's silence on his fall."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Solomon in his throne and in his grave",
+   "wealth and peace",
+   "the yearly gold",
+   "Scripture's silence on his fall"
+  ],
+  "excluded_voices": [],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -808,58 +625,151 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.62
+    "expansion": 0.27
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke on this passage: the kings of Arabia and the governors, the readings of the versions, freewill offerings, a type of Christ."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Delitzsch on this passage: the kings of Arabia and the governors, the readings of the versions, freewill offerings, a type of Christ."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the kings of Arabia and the governors, the readings of the versions, freewill offerings, a type of Christ."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the kings of Arabia and the governors",
+   "the readings of the versions",
+   "freewill offerings",
+   "a type of Christ"
+  ],
+  "excluded_voices": [],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.5
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "Matthew Henry",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: Solomon's splendour in public, beaten gold, plated targets."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: Solomon's splendour in public, beaten gold, plated targets."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Solomon's splendour in public",
+   "beaten gold",
+   "plated targets"
+  ],
+  "excluded_voices": [],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.09
    }
   }
  },
  "16": {
   "voices": [
-   "Charles Ellicott",
-   "Matthew Henry"
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott distinguishes the smaller round shield from the great target (cf. Ps. 35:2) and weighs the discrepancy of 'three hundred shekels' against the older 'three manehs' — a transcription error or a wrongly supplied 'shekels' for 'drachms.'"
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the shields carried before him, the round shield, plated with gold."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the golden shields and targets as Solomon's parade of glory, stored in the cedar-pillared house of the forest of Lebanon, yet only the artificial lustre of an earthly throne."
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: the shields carried before him, the round shield, plated with gold."
    }
   ],
-  "debates": [
-   {
-    "question": "How much gold went to each shield — 'three hundred shekels' or 'three manehs'?",
-    "sides": [
-     {
-      "position": "'three hundred shekels' is a transcription slip, or 'shekels' should read 'drachms'",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "'three minas,' as the older text and the Syriac/Arabic have it",
-      "holders": [
-       "Kings",
-       "Syriac/Arabic"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "golden shields",
-   "shekels or manehs",
-   "the house of the forest of Lebanon",
-   "splendour as shadow"
+   "the shields carried before him",
+   "the round shield",
+   "plated with gold"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -878,50 +788,40 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.07
+    "expansion": 1.05
    }
   }
  },
  "17": {
   "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry"
+   "Matthew Henry",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes 'pure' is the common word replacing a rare term of Kings — the chronicler modernizing as he copies — the throne ivory sheathed in gold."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke reproduces at the chapter's end a Persian legend of the throne (a genie's work, golden lions, singing mechanical birds), relayed as a specimen of eastern exaggeration, not history."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the unequalled throne as a type of the Messiah's kingdom, a faint representation of the throne that is above every throne."
+    "prevalence": "single",
+    "summary": "Henry on this passage: the stately throne, pure gold, a faint representation of Christ's throne."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: the stately throne, pure gold, a faint representation of Christ's throne."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Reproduces a legendary Persian account of Solomon's throne — genie-built, with golden lions and singing mechanical birds — as a curiosity of eastern lore rather than commentary on the text."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the ivory throne overlaid with gold",
-   "a chronicler's modernized word",
-   "eastern legend of the throne",
-   "type of the Messiah's throne"
+   "the stately throne",
+   "pure gold",
+   "a faint representation of Christ's throne"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -940,7 +840,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 10.39
+    "expansion": 2.51
    }
   }
  },
@@ -952,27 +852,28 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott suspects the 'footstool of gold' a corruption of the older 'rounded top behind' (Syriac agrees; LXX omits the footstool), the Hebrew here awkward; the rest as 1 Kings 10:19."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: the footstool in Oriental thrones, the six steps, the natural beauty of the lilies."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the six-stepped, lion-flanked throne as Solomon's unequalled state and a type of the Messiah's kingdom, the lions the emblem of Judah and David's house."
+    "prevalence": "single",
+    "summary": "Henry on this passage: the footstool in Oriental thrones, the six steps, the natural beauty of the lilies."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the steps and lions of the throne",
-   "footstool or rounded top",
-   "the lion of Judah",
-   "type of the greater King"
+   "the footstool in Oriental thrones",
+   "the six steps",
+   "the natural beauty of the lilies"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -991,7 +892,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.93
+    "expansion": 1.15
    }
   }
  },
@@ -1003,27 +904,27 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott defends the supplied 'none were of silver' (agreeing with 1 Kings 10:21): silver so common in Solomon's reign that it counted for nothing, the royal plate all of gold."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: silver not accounted of, gold and silver without mines."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads silver 'nothing accounted of' as the vanity of wealth — wisdom and happiness are united, but not wealth and true enjoyment; only the Saviour gives rest."
+    "prevalence": "single",
+    "summary": "Henry on this passage: silver not accounted of, gold and silver without mines."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "all vessels of gold",
-   "silver despised",
-   "the abundance that satisfies nothing",
-   "rest only in the Saviour"
+   "silver not accounted of",
+   "gold and silver without mines"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1042,64 +943,50 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 12.39
+    "expansion": 3.4
    }
   }
  },
  "21": {
   "voices": [
-   "Charles Ellicott",
    "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott weighs whether 'ships went to Tarshish' is an erroneous paraphrase of the older 'Tarshish fleet' (ships for long voyages, Isa. 2:16) or a real Mediterranean fleet trading westward, distinct from the Red Sea venture."
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke on this passage: Tarshish ships, a fleet in two seas, the imports, wealth and true wisdom."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke records the Targum's 'went to Africa,' a sign of ancient uncertainty over Tarshish's location."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown, Delitzsch on this passage: Tarshish ships, a fleet in two seas, the imports, wealth and true wisdom."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the triennial voyages as a wise prince's enterprise, yet the apes and peacocks among curious things prosperity taught Solomon to love."
+    "prevalence": "single",
+    "summary": "Henry on this passage: Tarshish ships, a fleet in two seas, the imports, wealth and true wisdom."
    }
   ],
-  "debates": [
-   {
-    "question": "Does 'the king's ships went to Tarshish' misread the older 'Tarshish fleet'?",
-    "sides": [
-     {
-      "position": "an erroneous paraphrase, turning a class of ship into a destination",
-      "holders": [
-       "the general assumption (as reported by Ellicott)"
-      ]
-     },
-     {
-      "position": "possibly a real westward Mediterranean fleet, distinct from the Ophir venture",
-      "holders": [
-       "Ellicott (cautiously)"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the navy to Tarshish",
-   "'Tarshish fleet' or destination",
-   "gold, ivory, apes, and peacocks",
-   "wealth and curious things"
+   "Tarshish ships",
+   "a fleet in two seas",
+   "the imports",
+   "wealth and true wisdom"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1117,40 +1004,35 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.15
+    "expansion": 1.41
    }
   }
  },
  "22": {
   "voices": [
    "Charles Ellicott",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott glosses 'passed all' as 'was great above all' (cf. 1 Kings 10:23) — the chronicler's crowning estimate, riches and wisdom named together."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads Solomon's supremacy as the promise fulfilled and a type of Christ, in whom are hid all treasures of wisdom, though the princes of this world neglect him (1 Cor. 2:8)."
+    "prevalence": "unanimous",
+    "summary": "Ellicott, Delitzsch on this passage: great above all, the closing summary of his glory."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "great above all kings",
-   "riches and wisdom joined",
-   "the promise fulfilled",
-   "type of a greater than Solomon"
+   "great above all",
+   "the closing summary of his glory"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1168,7 +1050,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 26.38
+    "expansion": 1.02
    }
   }
  },
@@ -1176,39 +1058,39 @@
   "voices": [
    "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads 'all the kings of the earth' as defining the vaguer 'all the earth' of Kings; Keil gathers the closing verses into one summary estimate drawn from the older records."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: all the kings of the earth, renowned for wisdom, contempt of Christ and his gospel."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley trims 'all the kings of the earth' to all in those parts of the world within reach of Solomon's fame."
+    "prevalence": "single",
+    "summary": "Wesley on this passage: all the kings of the earth, renowned for wisdom, contempt of Christ and his gospel."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry: the wisdom was God's gift 'put in his heart'; the kings' seeking it shames the world's contempt of Christ, in whom are hid all treasures of wisdom, yet whom the princes will not seek (1 Cor. 2:14)."
+    "prevalence": "single",
+    "summary": "Henry on this passage: all the kings of the earth, renowned for wisdom, contempt of Christ and his gospel."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the kings seeking Solomon",
-   "wisdom God put in his heart",
-   "'all the kings' qualified",
-   "a rebuke to those who neglect Christ"
+   "all the kings of the earth",
+   "renowned for wisdom",
+   "contempt of Christ and his gospel"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1226,41 +1108,35 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.72
+    "expansion": 3.8
    }
   }
  },
  "24": {
   "voices": [
-   "Charles Ellicott",
-   "Matthew Henry",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads 'they brought' as habitual, 'harness' as weapons and armour, and 'a rate year by year' as the fixed annual due of vassal kings; Keil sets it in the summary of Solomon's greatness."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry reads the yearly tribute as the homage of the nations and a type of Christ, to whom the wise men brought gifts (Matt. 2:11) and to whom believers bring themselves (Rom. 12:1)."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: a yearly present, weapons and armour, vassal kings."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "yearly tribute of the kings",
-   "'harness' as armour",
-   "type of the wise men's gifts",
-   "the ingathering of the nations"
+   "a yearly present",
+   "weapons and armour",
+   "vassal kings"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1278,66 +1154,43 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 8.53
+    "expansion": 2.41
    }
   }
  },
  "25": {
   "voices": [
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes 'four thousand stalls' as correct against the 'forty thousand' of 1 Kings 4:26, and notes the chronicler avoids repeating the fuller account of 2 Chron. 1:14; Keil traces the verse to an earlier source, not the Kings horse-trade passage."
+    "prevalence": "majority",
+    "summary": "Delitzsch, Ellicott, Jamieson, Fausset and Brown on this passage: the stalls and the horsemen, the account given already in chapter 1, stalls holding ten horses, greater stalls."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Clarke refers to the discrepant numbers at 1 Kings 4:26 and records the Targum's 'four hundred.'"
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole on this passage: the stalls and the horsemen, the account given already in chapter 1, stalls holding ten horses, greater stalls."
    }
   ],
-  "debates": [
-   {
-    "question": "How many stalls for horses did Solomon have?",
-    "sides": [
-     {
-      "position": "four thousand (our text), the true reading",
-      "holders": [
-       "Ellicott",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "forty thousand, as 1 Kings 4:26 has it (Ellicott: an error)",
-      "holders": [
-       "Kings"
-      ]
-     },
-     {
-      "position": "four hundred, the Targum's figure",
-      "holders": [
-       "Targum (as reported by Clarke)"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "stalls, chariots, and horsemen",
-   "four thousand or forty thousand",
-   "the chronicler avoiding repetition",
-   "the forbidden multiplying of horses"
+   "the stalls and the horsemen",
+   "the account given already in chapter 1",
+   "stalls holding ten horses",
+   "greater stalls"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1355,35 +1208,41 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.64
+    "expansion": 1.06
    }
   }
  },
  "26": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott ties the verse to 1 Kings 4:21 and reads it as defining 'the earth' by its bounds — Euphrates to Philistia to Egypt; Keil sets it among the reign's drawn-together notices, citing the parallel under the Hebrew numbering (1 Kings 5:1)."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: rule from the river to Egypt, the Euphrates, the promise yet to be fulfilled."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Scofield on this passage: rule from the river to Egypt, the Euphrates, the promise yet to be fulfilled."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "dominion from the river to Egypt",
-   "the widest reach of Israel",
-   "differing versification of the parallel",
-   "the summit before the descent"
+   "rule from the river to Egypt",
+   "the Euphrates",
+   "the promise yet to be fulfilled"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1401,40 +1260,34 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.07
+    "expansion": 2.67
    }
   }
  },
  "27": {
   "voices": [
-   "Charles Ellicott",
-   "Matthew Henry"
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes the verse is identical with 1 Kings 10:27 and sets beside it the royal prohibitions of Deut. 17:16ff., so the boasted abundance stands under the law's warning against multiplying silver and gold."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry contrasts earthly and heavenly treasure: abundance cheapens gold but the increase of grace raises its price — better to get wisdom than gold."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: silver as stones, the law of the king."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "silver as common as stones",
-   "the Deuteronomic prohibition",
-   "gold cheapened, grace prized",
-   "wisdom above gold"
+   "silver as stones",
+   "the law of the king"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1452,34 +1305,35 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 16.71
+    "expansion": 3.97
    }
   }
  },
  "28": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads 'they brought' as habitual and the verse as summarizing 1 Kings 10:28, adding 'out of all lands'; Keil notes the whole horse-trade is here rounded off into one general statement — the mention of Egypt echoing the prohibition Ellicott flagged at the previous verse."
+    "prevalence": "unanimous",
+    "summary": "Ellicott, Jamieson, Fausset and Brown on this passage: horses out of all lands, the height of worldly glory, the disastrous influence of his reign."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "horses out of Egypt and all lands",
-   "the summarizing chronicler",
-   "the shadow of the forbidden trade",
-   "silence over the coming decline"
+   "horses out of all lands",
+   "the height of worldly glory",
+   "the disastrous influence of his reign"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1498,104 +1352,49 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.28
+    "expansion": 1.0
    }
   }
  },
  "29": {
   "voices": [
-   "Charles Ellicott",
    "Adam Clarke",
+   "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "minority",
-    "summary": "Ellicott glosses 'the rest of the acts' as 'the words'/history, ties Ahijah to 1 Kings 11:29, and notes 'Solomon' was originally identical with Shalman, an Assyrian divine name borne by a king of Moab."
-   },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: the books of Nathan, Ahijah, and Iddo are all lost; Wesley: these prophets were also historians who wrote the annals from which the sacred books were drawn."
+    "summary": "Clarke, Wesley on this passage: the books of Nathan, Ahijah and Iddo, prophets who were historians, the throne of Solomon."
    },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry hears vanity and mercy — Solomon leaving all to a fool (Eccl. 2:19), and the Holy Ghost's silence over the king's fall as a sign of sin repented, pardoned, and remembered no more."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Observes that the name 'Solomon,' though 'peace' to the Hebrew ear, was originally identical with Shalman, an Assyrian divine name, borne by a Salamanu king of Moab under Tiglath-pileser."
-   }
-  ],
-  "themes": [
-   "the prophetic sources",
-   "the lost annals",
-   "the silence over Solomon's fall",
-   "leaving all to a fool"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.26
-   }
-  }
- },
- "30": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott ties the verse to 1 Kings 11:42 and weighs 'over all Israel' as the undivided nation, soon to be rent under Rehoboam; Keil reads it as the plain notice of the reign's length."
+    "summary": "Ellicott, Delitzsch on this passage: the books of Nathan, Ahijah and Iddo, prophets who were historians, the throne of Solomon."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Henry recalls the forty years as a reign of profound peace, unlike the war-famed princes — the favour of God under a king whose name meant peace."
+    "prevalence": "several",
+    "summary": "Poole, Scofield on this passage: the books of Nathan, Ahijah and Iddo, prophets who were historians, the throne of Solomon."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "forty years' reign",
-   "'over all Israel' undivided",
-   "a reign of profound peace",
-   "the division foreshadowed"
+   "the books of Nathan, Ahijah and Iddo",
+   "prophets who were historians",
+   "the throne of Solomon"
   ],
+  "excluded_voices": [],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1613,41 +1412,99 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.89
+    "expansion": 0.25
+   }
+  }
+ },
+ "30": {
+  "voices": [
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: the length of his reign, over all Israel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Delitzsch, Ellicott on this passage: the length of his reign, over all Israel."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the length of his reign",
+   "over all Israel"
+  ],
+  "excluded_voices": [],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.38
    }
   }
  },
  "31": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads 'slept' as literally 'lay down' and notes our 'he was buried' for the older 'they buried him,' the texts otherwise identical; Keil takes it as the plain notice of death, burial, and succession."
+    "prevalence": "single",
+    "summary": "Ellicott on this passage: slept and was buried, the throne and the grave, vanity and vexation of spirit."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: Solomon in his throne and in his grave — the throne could not secure him from the grave; he leaves all to one he knew would be a fool, vanity and vexation of spirit."
+    "prevalence": "single",
+    "summary": "Wesley on this passage: slept and was buried, the throne and the grave, vanity and vexation of spirit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry on this passage: slept and was buried, the throne and the grave, vanity and vexation of spirit."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Solomon slept with his fathers",
-   "the throne no shield from the grave",
-   "the crown passed to Rehoboam",
-   "vanity and the division to come"
+   "slept and was buried",
+   "the throne and the grave",
+   "vanity and vexation of spirit"
   ],
+  "excluded_voices": [],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-27",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1665,7 +1522,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 1.34
    }
   }
  }
