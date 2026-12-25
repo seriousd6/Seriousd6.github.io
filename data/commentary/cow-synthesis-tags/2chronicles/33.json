@@ -1,40 +1,47 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Adam Clarke"
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Matthew Henry reads Manasseh's accession as the same record as 2 Kings 21 and the tragedy of a godly father's son who unravelled Hezekiah's reformation; parents may give good things but not grace."
+    "prevalence": "several",
+    "summary": "Henry calls the account of his wickedness a repeat of Kings; Poole says the verses are taken out of Kings"
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes the account is nearly word for word with 2 Kings 21 and refers the reader there."
+    "summary": "Gill says the passage follows Kings almost word for word"
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Clarke surveys the whole reign and presses the riddle: a boy with a pious education, how could its principles be so soon eradicated?"
+    "summary": "Keil and Delitzsch say the idolatry was increased beyond all his predecessors"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "a godly father's ungodly son",
-   "identity with 2 Kings 21",
-   "the peril of inherited privilege",
-   "reformation undone"
+   "Manasseh at twelve years old",
+   "fifty and five years in Jerusalem"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Adam Clarke"
+  ],
+  "excluded_note": "Used in part: Henry (his opening sentences; the rest of his block, which covers verses 1 to 10, is used on the keys it comments on), Keil and Delitzsch (their opening statement; the rest of the block is a list of small differences from Kings, used on the verses it concerns), Gill (one sentence; his introduction summarises the whole chapter), and Clarke (his note on the king&rsquo;s youth is used on the next key).",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -52,45 +59,43 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.47
+    "expansion": 0.11
    }
   }
  },
  "2": {
   "voices": [
-   "Keil and Delitzsch",
-   "John Gill",
-   "Matthew Henry"
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch set the verdict at the head of the catalogue of sins and mark the damning measure — the abominations of the heathen God cast out before Israel, a moral undoing of the conquest."
+    "summary": "Henry says he copied the abominations of the heathen against his father&rsquo;s example"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke asks how a pious education was so soon undone"
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill glosses the 'evil' as idolatry, the same in substance as 2 Kings 21."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the verse as the unravelling of Hezekiah's reformation and a warning that corruptions in worship are diseases the church readily relapses into."
+    "summary": "Gill refers the reader to Kings"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the evaluation formula",
-   "worse than the dispossessed heathen",
-   "reformation reversed",
-   "the church's proneness to relapse"
+   "evil like the abominations of the heathen"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -109,7 +114,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.91
+    "expansion": 17.14
    }
   }
  },
@@ -122,34 +127,34 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads 'the Baals' and 'Asheras' as rhetorical plurals (Kings has singulars, and adds 'as Ahab made'); Keil sets the whole apostasy in ordered sequence."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke identifies the Baalim as sun and moon, the groves as Asheroth/Astarte, and the host of heaven as the planets and stars."
+    "summary": "Clarke reads Baalim as the sun and moon and the groves as Astarte"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the plurals as images and as rhetorical; Keil and Delitzsch read the plurals as generalized and intensified"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the rebuilding of Hezekiah's ruined high places as the deliberate unravelling of his father's reformation."
+    "summary": "Henry says he unravelled his father&rsquo;s reformation"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "high places rebuilt",
-   "Baalim, Asheroth, host of heaven",
-   "aping Ahab",
-   "reform overthrown"
+   "altars for Baalim",
+   "the host of heaven"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -167,299 +172,11 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.9
+    "expansion": 1.23
    }
   }
  },
  "4": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Gill",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks that Manasseh built temple altars as Ahaz had done (2 Kings 16:10) and that the chronicler heightens Kings' 'I will set my name' to 'shall my name be for ever'; Keil lets the enormity stand."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads it as one more stroke of the idolatry recorded in 2 Kings 21."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry names the act a profaning of the house of God with idolatry."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "altars in the temple",
-   "the Ahaz precedent",
-   "God's name there for ever",
-   "profaning the sanctuary"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 8.62
-   }
-  }
- },
- "5": {
-  "voices": [
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil marks that altars for the host of heaven were built in both courts of the temple — priests' court and great court alike — so that no part of the sacred precinct was left undefiled."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke identifies the host of heaven as the planets and stars and refers the astral cult to the fuller notes on 2 Kings 21."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads it as the profaning of God's chosen temple and the debauching of his chosen people."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "host of heaven in both courts",
-   "astral worship of the empires",
-   "the creature adored before the Creator",
-   "temple and people debauched"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 17.09
-   }
-  }
- },
- "6": {
-  "voices": [
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott unfolds each forbidden art — augury ('observing clouds'), divination ('observing serpents'), muttered spells, necromancy — traces them to Babylon (cf. Lev. 19:26), and sets Manasseh's turn to darkness against the Assyrian terror described by Robertson Smith."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry compresses it: Manasseh dedicated his children to Moloch and made the devil's lying oracles his guides and counsellors."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "children passed through the fire",
-   "augury, divination, necromancy",
-   "despairing of Jehovah like Saul",
-   "heathenism darkened under Assyria"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.99
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads the 'carven image of the idol' (semel) as the Asherah of Kings, the words echoing the law's prohibition in Deuteronomy 4:16, set in the Temple proper claimed by God 'for ever'; Keil marks it the summit of the defilement."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke, with the Targum, takes the image to be a likeness of Manasseh himself, set up that he might procure divine honours."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What was the 'carved image' Manasseh set in the house of God?",
-    "sides": [
-     {
-      "position": "a likeness of Manasseh himself, seeking divine honours",
-      "holders": [
-       "Clarke",
-       "the Targum"
-      ]
-     },
-     {
-      "position": "the image of Asherah, the idol he had made",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "a graven image in the holy place",
-   "self-deification or Asherah",
-   "the second commandment trampled",
-   "the house claimed 'for ever'"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 3.46
-   }
-  }
- },
- "8": {
-  "voices": [
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads the promise as frankly conditional ('if only' they take heed), notes the chronicler's changes from Kings, and stresses that 'by the hand of Moses' marks the Lawgiver's authority as God's own, only derived through Moses."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the verse as the covenant Manasseh held in contempt — Zion chosen as God's rest for ever and Israel as his covenant-people."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the conditional promise of the land",
-   "the law by the hand of Moses",
-   "Zion chosen for God's rest",
-   "covenant privilege despised"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 3.6
-   }
-  }
- },
- "9": {
   "voices": [
    "Charles Ellicott",
    "Matthew Henry",
@@ -469,94 +186,30 @@
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott renders 'led Judah astray, to do evil more than the nations,' and reports Thenius's conjecture that the clause once followed directly on the setting of the graven image."
+    "summary": "Ellicott says the Hebrew runs as Kings and heightens its phrase"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry presses the logic of relapse — worse than the heathen because privileged above them; the unclean spirit returns with seven more wicked than himself."
+    "summary": "Henry says he profaned the house of God"
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the seduction of Judah as the summary of the apostasy recorded in 2 Kings 21."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Reports Thenius's source-critical view that 'and Manasseh led astray' once stood immediately after 'he set the graven image,' the intervening words being an editor's addition in Kings."
-   }
-  ],
-  "themes": [
-   "the nation seduced",
-   "worse than the destroyed heathen",
-   "the unclean spirit's return",
-   "a king who makes a people to sin"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 6.36
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott supplies the prophetic sentence from 2 Kings 21:10-15 and the shedding of innocent blood that filled Jerusalem, reading a bloody suppression of the reform party; Keil draws the causal line from the refused word to the Assyrian invasion."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes God spoke by his servants the prophets."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry weighs the grace of God's speaking against the obstinacy of the deaf ear — his goodness waiting, their badness hating to be reformed."
+    "summary": "Gill refers the reader to Kings"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the warning of the prophets",
-   "innocent blood shed",
-   "grace refused",
-   "the deaf ear that summons judgment"
+   "altars in the house of the LORD",
+   "In Jerusalem shall my name be for ever"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -575,95 +228,398 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.77
+    "expansion": 2.7
    }
   }
  },
- "11": {
+ "5": {
   "voices": [
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke refers the reader to his notes on Kings"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says he profaned the house of God"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers the reader to Kings"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "altars for all the host of heaven",
+   "the two courts of the house of the LORD"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 4.31
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott names Babylon as the source of the soothsaying and lists the practices; Keil and Delitzsch say the plural sons, the Vale of Hinnom and sorcery are the Chronicle&rsquo;s additions"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says he gave his children to Moloch and took the devil&rsquo;s oracles for counsellors"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers the reader to Kings"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "children through the fire",
+   "augury, witchcraft and wizards",
+   "the valley of the son of Hinnom"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Used in part: Ellicott (the list of practices, the Babylonian source and the despair of help from Jehovah; the long quotation from a modern writer on the Assyrian age is left out as a digression).",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.81
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the idol as the Asherah of Kings and the house as the Temple proper; Keil and Delitzsch trace the word for the statue to Deuteronomy 4:16 and perhaps Ezekiel 8:3"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers the reader to Kings"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the carven image in the house of God",
+   "the idol and the Asherah"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.38
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads by the hand of Moses as the derived authority of the Lawgiver; Keil and Delitzsch say the Chronicle heaps up words for the law"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says Manasseh despised God&rsquo;s choice of Zion and of Israel"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers the reader to Kings"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the land the LORD appointed for their fathers",
+   "the law, the statutes and the ordinances by the hand of Moses"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.63
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says he made them err and do worse than the heathen"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott gives the Hebrew literally as led astray to do evil more than the nations"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers the reader to Kings"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Judah led astray",
+   "worse than the nations the LORD destroyed"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.24
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Charles Ellicott",
    "John Gill",
    "Keil and Delitzsch",
-   "John Wesley",
-   "Charles Ellicott",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Ellicott render 'among the thorns' as 'with hooks' (cf. Job 41:2; 2 Kings 19:28), the captured king figured as a ringed beast; Ellicott weighs Esarhaddon against Assurbanipal, cites the tribute inscriptions, and allows a place-name 'Hohim.'"
+    "summary": "Ellicott reads the reaction against Hezekiah&rsquo;s reforms as a bloody struggle; Keil and Delitzsch say the Chronicle turns here from Kings to the captivity and return"
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill names Esarhaddon and dates the captivity to Manasseh's twenty-second year."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley explains 'king of Assyria' of the Babylonian who had annexed Assyria, and traces the invasion to the treasures the ambassadors had seen."
+    "summary": "Gill says the prophets spoke in reproofs and exhortations that were not heeded"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads 'among the thorns' figuratively — Manasseh perplexed and 'in the briers,' bound with iron who was held with the cords of his own iniquity."
+    "summary": "Henry says God&rsquo;s speaking by the prophets aggravated the sin"
    }
   ],
-  "debates": [
-   {
-    "question": "What is meant by 'took Manasseh among the thorns'?",
-    "sides": [
-     {
-      "position": "with hooks, as a beast ringed through the nose",
-      "holders": [
-       "Keil and Delitzsch",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "figuratively, perplexed and ensnared 'in the briers'",
-      "holders": [
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "possibly a place-name, 'at Hohim'",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Which Assyrian king carried Manasseh away?",
-    "sides": [
-     {
-      "position": "Esarhaddon",
-      "holders": [
-       "Gill",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Esarhaddon or rather Assurbanipal, to both of whom he paid tribute",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the Assyrian captivity",
-   "hooks and fetters",
-   "king of Assyria at Babylon",
-   "God's hand in the invader"
+   "the LORD spoke by the prophets",
+   "they would not hearken",
+   "innocent blood"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Keil and Delitzsch"
+  ],
+  "excluded_note": "Used in part: Keil and Delitzsch (their account of where the Chronicle turns from Kings; the rest of the block is a survey of the chapter used on the verses it concerns).",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.16
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the hooks as a ring in the nose of an unmanageable beast; Ellicott cites the Assyrian lists that name Manasseh as tributary; Jamieson, Fausset and Brown name Esar-haddon and his general Tartan"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the thorns as a thicket and an emblem of affliction"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole gives the thicket reading and the motive of the invasion; Henry takes the affliction as the occasion of repentance"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says why the king of Babylon is called king of Assyria"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "taken with hooks",
+   "bound with double chains of brass",
+   "carried to Babylon",
+   "affliction as the occasion of repentance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -688,180 +644,313 @@
  },
  "12": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "John Wesley"
+   "John Gill",
+   "John Wesley",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil marks the humbling as the reverse of Ahaz's response to the same affliction (2 Chron. 28:22) and notes the genuine prayer is lost; Ellicott glosses 'besought' as 'stroked the face' (Exod. 32:11) and hears pathos in 'the God of his fathers' whom he had forsaken."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke relays the Chaldee legend of the brazen mule and the failed appeal to his idols; Wesley draws the lesson that sinners must humble themselves before the God they have offended."
+    "summary": "Jamieson, Fausset and Brown say exile gave him leisure for reflection and God overruled the Assyrian motive; Ellicott reads besought as stroked the face and the God of his fathers as the God he had forsaken; Keil and Delitzsch say his own prayer has not come down and the Greek Prayer of Manasseh is a later production"
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill sets the scene in prison and fetters and preserves the tradition of the pierced brazen instrument."
-   }
-  ],
-  "debates": [],
-  "outliers": [
+    "summary": "Gill says he confessed his sins with great sorrow"
+   },
    {
-    "voice": "Adam Clarke",
-    "note": "Relays the Chaldee tradition of a brazen mule bored with holes and heated with fire, in which Manasseh vainly sought his idols before repenting."
-   }
-  ],
-  "themes": [
-   "repentance in affliction",
-   "humbling before the God of his fathers",
-   "the reverse of Ahaz",
-   "idols found helpless"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.78
-   }
-  }
- },
- "13": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil notes the restoration to the kingdom; Ellicott sets it beside the parallel restoration of the Egyptian king Necho by Assurbanipal and compares 'the LORD he was God' with 1 Kings 18:39."
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says sinners and sufferers should humble themselves before God"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads God's readiness to welcome the returning sinner — afflictions last only till their work is done — and makes Manasseh a pattern of long-suffering (1 Tim. 1:16)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the prayer as a cry for mercy and forgiveness, granted."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke relays the Targum's legend of the shut gates of heaven and the window under the throne, calling it childish yet holding that the rabbins hid deep meanings in it."
-   }
-  ],
-  "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Relays the Targum legend of angels shutting the gates of prayer and God opening a window under his throne, the prison bursting and the Spirit from the cherubim restoring the king."
-   }
-  ],
-  "themes": [
-   "prayer heard and the kingdom restored",
-   "the parallel of Necho restored",
-   "no sinner beyond pardon",
-   "Manasseh knew the LORD was God"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.79
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott traces the wall's exact course — completing Hezekiah's outer wall (2 Chron. 32:5), by the fish gate, round Ophel — and finds its circumstantial detail almost compels a real historical source; Keil weighs whether it is identical with Hezekiah's wall."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes it for a wall broken by the Assyrian army, identified with Vitringa as the old wall by the pool of Siloah."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads it as a weak place or breach the Assyrians had made, now rebuilt."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the wall a parable — by sin he had unwalled the city; returning to God in duty, God returned to him in mercy and he rebuilt it."
+    "summary": "Henry says affliction gave him time to reflect and prayer is the relief of penitents"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "rebuilding the wall",
-   "the fruit of repentance",
-   "a real historical source",
-   "sin unwalls, repentance repairs"
+   "humbled greatly before the God of his fathers",
+   "prayer in affliction",
+   "leisure for reflection in exile"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.76
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says his own experience convinced him that Jehovah alone is God; Henry says affliction brought him to know God and that God welcomes returning sinners"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott says the Assyrian king restored him as a vassal"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says God forgave him and moved the Assyrian king to release him"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "intreated of him and brought again to Jerusalem",
+   "then Manasseh knew that the LORD he was God",
+   "a pattern of long-suffering"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.97
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says Manasseh completed Hezekiah&rsquo;s wall and raised the Ophel fortifications; Keil and Delitzsch say he secured the capital and strengthened the Ophel wall that Jotham built"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says he repaired Hezekiah&rsquo;s wall to secure the water supply; Henry says sin had unwalled the city and mercy rewalled it"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says he rebuilt a weak or broken place"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the Assyrian army had perhaps broken it down"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the outer wall of the city of David",
+   "Gihon, the fish gate and the Ophel",
+   "captains of war in the fenced cities"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.43
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "Adam Clarke",
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says he did everything in his power to destroy idolatry and restore pure worship"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says casting out the idols showed the sincerity of his repentance"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says the reform was hardly complete, for some altars remained for Josiah; Keil and Delitzsch read the Chronicle as saying he cast out but did not break the images, and judge his conversion partial"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry hopes he loathed the idols as much as he had loved them"
+   }
+  ],
+  "debates": [
+   {
+    "question": "How far did Manasseh's reform and conversion go?",
+    "sides": [
+     {
+      "position": "A thorough repentance, shown in the fruits he brought forth",
+      "holders": [
+       "Adam Clarke",
+       "John Gill",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "A restoration of the worship of the LORD in the temple, but only a partial conversion",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "strange gods and the idol taken away",
+   "altars cast out of the city",
+   "how far Manasseh's reform went"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.17
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "Matthew Poole",
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says he commanded Judah to serve the LORD to repair the injuries he had done to God; Henry says true repentance seeks to recover those it has led astray"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the altar had fallen to ruin and the sacrifices were for deliverance and forgiveness"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott says the Hebrew means rebuilt"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the altar of the LORD repaired",
+   "peace offerings and thank offerings",
+   "Judah commanded to serve the LORD God of Israel"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Used in part: Ellicott (that the Hebrew means rebuilt and which reading the versions support; the rest of his block, a conclusion about the altar and the ark drawn from a modern writer, is left out).",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -883,195 +972,47 @@
    }
   }
  },
- "15": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil specifies the clearing of the idols from the two courts and the casting of the altars out of the city; Ellicott fixes the terms (elohe nekar, the Asherah) but notes the reform was incomplete, some altars remaining for Josiah (2 Kings 23:12)."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the purge as proof of a real conversion — Manasseh did all he could to destroy his idolatry and restore true worship, bringing forth fruits meet for repentance."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes the removal of the strange gods and the idol from the house of the LORD."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the inward turn — the king now loathes the idols he once loved, and casts them out of the city."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the idols cast out",
-   "fruits meet for repentance",
-   "an incomplete reform left for Josiah",
-   "loathing what he once loved"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.08
-   }
-  }
- },
- "16": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Ellicott weigh the variant 'built'/'prepared,' preferring the milder 'prepared'; Ellicott reports Ewald's inference from 'built' that Manasseh had torn down the altar of burnt offering and even destroyed the ark (Jer. 3:16)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the altar as fallen to ruin through disuse, or by the margin as one Manasseh 'built' after pulling it down."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the repaired altar, the peace and thank offerings, and the command to Judah as a repentance that labours to recover those it once misled — making the plaster as wide as the wound."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does 'built the altar' mean Manasseh had earlier demolished it?",
-    "sides": [
-     {
-      "position": "he merely repaired/'prepared' a long-neglected altar; its removal would have been noted",
-      "holders": [
-       "Keil and Delitzsch",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "he had torn down the altar of burnt offering (and even destroyed the ark), so 'built' is literal",
-      "holders": [
-       "Ewald (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Reports Ewald's conjecture that Manasseh destroyed the ark of the covenant, inferred from the silence of Jeremiah 3:16."
-   }
-  ],
-  "themes": [
-   "the altar restored",
-   "'built' or 'prepared'",
-   "peace and thank offerings",
-   "repentance that reforms others"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.43
-   }
-  }
- },
  "17": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Henry",
+   "John Gill",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke confirms from the Targum that the high-place worship was now to the Word of the LORD only; Wesley draws the lesson that Manasseh could not carry the reformation as far as he had carried the corruption."
-   },
-   {
-    "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill fixes the limit — the people sacrificed still in the high places, but to the LORD and not to idols."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil lets the half-reform stand: the high places tolerated, but the worship now rendered to the LORD alone, short of the law's central sanctuary."
+    "summary": "Wesley says the reformation could not go as far as the corruption had"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry notes Manasseh brought the people off their false gods but not their high places — the deeper the corruption, the harder to uproot."
+    "summary": "Henry says the people turned from false gods but not from the high places"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the sacrifices were to the LORD only"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown say high-place worship did not necessarily imply idolatry"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "worship on the high places",
-   "to the LORD only",
-   "reformation incomplete",
-   "corruption spread sooner than cured"
+   "the people still sacrificed in the high places",
+   "yet to the LORD their God only"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1089,15 +1030,16 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.15
+    "expansion": 0.91
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott",
    "Keil and Delitzsch",
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Matthew Henry"
   ],
@@ -1105,37 +1047,36 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott identifies the words of the seers, incorporated in the great history of the kings, as a principal source (2 Kings 21:17 pointing to the Chronicles of the Kings of Judah); Keil distinguishes the history of the kings from the sayings of the seer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley explains 'the book of the kings of Israel' as the public records of Judah (often called Israel), not the canonical book of Kings."
+    "summary": "Keil and Delitzsch say the acts and prayer were in the history of the kings and the special accounts in the sayings of Hozai; Ellicott says the seers&rsquo; words were taken into the great history of the kings"
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the notice to cover all Manasseh's acts, good and bad, before and after his conversion."
+    "summary": "Gill says the book is the lost annals, and doubts the apocryphal prayer is his"
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says Israel here means Judah and the book is the public records; Henry says his confession and prayer were left on record for returning sinners"
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Henry marks the prominence given to the prayer, twice mentioned, written for later generations to praise God's readiness to receive returning prodigals."
+    "summary": "Wesley says the same of the public records"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the sources of the reign",
-   "the words of the seers",
-   "'Israel' meaning Judah",
-   "the prayer honoured on the record"
+   "the rest of his acts, his prayer and the words of the seers",
+   "the book of the kings of Israel",
+   "a confession left on record"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1153,72 +1094,52 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.3
+    "expansion": 0.91
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Poole",
+   "John Gill",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott argues 'Hozai' is a mutilated form of ha-hozim, 'the seers,' and notes the chronicler heightens Kings' 'his sin' to 'all his sin and unfaithfulness'; Keil summarizes the recorded contents."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reports the versions' readings of the name — Chozai (Targum, Vulgate), Hunan (Syriac), Saphan (Arabic) — as a proper name."
+    "summary": "Clarke prints the Prayer of Manasseh without claiming it is the king&rsquo;s own"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott says the chronicler heightens the wording and draws on the history of Hozai"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the source as a writer named Hosai; Henry says the record of his prayer was left for later generations to praise the LORD"
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill notes the prayer was recorded in the writings of another, named afterward."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the listing of the sins 'before he was humbled' as drawn from the king's own penitent confession, taking shame to himself."
+    "summary": "Gill says God showed him favour in a temporal and spiritual way"
    }
   ],
-  "debates": [
-   {
-    "question": "Is 'Hozai' a proper name or a corruption of 'the seers'?",
-    "sides": [
-     {
-      "position": "a proper name — Chozai, or Hunan, or Saphan, as the versions render",
-      "holders": [
-       "Clarke",
-       "the Targum and versions"
-      ]
-     },
-     {
-      "position": "a mutilated form of ha-hozim, 'the seers'",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the sayings of the seers",
-   "the name Hozai disputed",
-   "the chronicler's heightened language",
-   "sins confessed for others' warning"
+   "his prayer and how God was entreated of him",
+   "all his sin and his trespass",
+   "the sayings of the seers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1236,47 +1157,46 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.82
+    "expansion": 0.72
    }
   }
  },
  "20": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil supply from Kings the fuller 'garden of his house, the garden of Uzza,' the words 'in the garden of' having dropped from the chronicler's text; the burial was not in the royal sepulchres."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill explains 'in his own house' of the garden, and notes the ancient custom of burying the dead within the dwelling, whence the household gods."
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch give the fuller statement of Kings, the garden of Uzza; Ellicott gives the burial place from Kings; Jamieson, Fausset and Brown note that he slept with his fathers and Amon began to reign"
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the private, less-honoured burial as a lesson: penitents may recover their comfort sooner than their credit."
+    "prevalence": "several",
+    "summary": "Poole reads his own house as his garden; Henry says he was buried privately, not in the kings&rsquo; sepulchres"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "buried in the garden of his house",
-   "not in the royal sepulchres",
-   "the garden of Uzza",
-   "comfort recovered sooner than credit"
+   "buried in his own house",
+   "the garden of Uzza"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill"
+  ],
+  "excluded_note": "Used in part: Gill (that the house means the garden of his house; the rest of the block is a digression on burial customs of other nations and a list of references to Kings).",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1294,47 +1214,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.57
+    "expansion": 0.5
    }
   }
  },
  "21": {
   "voices": [
+   "Matthew Henry",
    "Keil and Delitzsch",
    "Charles Ellicott",
    "Adam Clarke",
-   "Matthew Henry"
+   "John Gill"
   ],
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says little is recorded of Amon but enough"
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil finds the two records agree but for the chronicler's omission of the mother's name, the briefer account, and the added remark that Amon did not humble himself; Ellicott confirms the age against 2 Kings 21:19."
+    "summary": "Keil and Delitzsch say the Chronicle briefly adds that he did not humble himself; Ellicott gives his age as in Kings, which adds his mother&rsquo;s name"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke marks the two-year reign and refers to the fuller notes on 2 Kings 21."
+    "summary": "Clarke refers the reader to Kings for his two-year reign"
    },
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Henry sets the key: little is recorded of Amon, but enough, unless it were better."
+    "summary": "Gill refers back to his note on the burial"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Amon's accession at twenty-two",
-   "the chronicler's omissions",
-   "a brief and evil reign",
-   "an example set to be squandered"
+   "Amon two and twenty years old",
+   "two years in Jerusalem"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Matthew Henry"
+  ],
+  "excluded_note": "Used in part: Henry (his opening sentence; the rest of his block, on Amon&rsquo;s wickedness and death, is used on verses 22 to 24).",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1352,47 +1281,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.51
+    "expansion": 0.29
    }
   }
  },
  "22": {
   "voices": [
-   "Keil and Delitzsch",
+   "Adam Clarke",
    "Charles Ellicott",
-   "Matthew Henry",
-   "Adam Clarke"
+   "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke is astonished that Amon copied his father&rsquo;s vices but not his repentance"
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil summarizes the reproduced idolatry; Ellicott notes the images were cast aside rather than destroyed, but guards Manasseh's reform against Reuss — the words need not mean the very same images."
+    "prevalence": "single",
+    "summary": "Ellicott says the carven images had been cast aside, not destroyed"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry answers those who doubt Manasseh's repentance (good men have had wicked sons), but faults the reform for not burning the images as Deuteronomy 7:2 required, leaving them for Amon to find."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke voices the astonishment — with his father's example before him, Amon copied the vices but not the repentance."
+    "summary": "Henry says the images should have been burnt as the law required"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the son copies the father's sin",
-   "images cast aside, not destroyed",
-   "the law's demand to burn the images",
-   "example squandered"
+   "Amon sacrificed to the carven images",
+   "the images cast aside and not destroyed"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1410,7 +1337,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.35
+    "expansion": 1.15
    }
   }
  },
@@ -1418,39 +1345,37 @@
   "voices": [
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says Amon exceeded his father and took no warning"
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks the verse as the chronicler's own addition and renders 'for he, Amon, multiplied trespass'; Keil sets the bare contrast — Manasseh humbled himself, Amon did not but increased his guilt."
+    "prevalence": "single",
+    "summary": "Ellicott says the verse is the chronicler&rsquo;s addition"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry draws the doctrine: it is not so much sin as impenitence that ruins men — Amon fell like his father but did not get up again; and warns against presuming to repent later."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads Amon as exceeding his father and taking no warning."
+    "summary": "Henry says he outdid his father in sin and fell short of him in repentance"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "humbled not himself",
-   "impenitence the true ruin",
-   "fell but did not rise",
-   "the folly of presuming to repent later"
+   "trespassed more and more"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1468,45 +1393,44 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 8.18
+    "expansion": 3.67
    }
   }
  },
  "24": {
   "voices": [
    "Adam Clarke",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the assassination as fit retribution — 'he rebelled against God, and his own servants rebelled against him' — a young king cut off in impenitence, God righteous though the conspirators wicked."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke owns that the reason for the servants' conspiracy is unknown."
+    "summary": "Clarke says the reason for the conspiracy is not known"
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Keil sets down the bare fact of the conspiracy and the killing in the king's own house."
+    "summary": "Henry says Amon presumed on a late repentance and was cut off young"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers back to his note on the burial"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the servants' conspiracy",
-   "slain in his own house",
-   "rebellion answered by rebellion",
-   "impenitence cut short"
+   "his servants conspired against him",
+   "presuming on a late repentance"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1525,45 +1449,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 6.94
+    "expansion": 7.0
    }
   }
  },
  "25": {
   "voices": [
    "Adam Clarke",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry vindicates the execution of the conspirators as traitors, the lives of kings being under the protection of Providence and the laws of God and man."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads the mixed motives — the murder was unpopular, yet the avenging people were themselves as prone to idolatry as their king."
+    "summary": "Clarke says the people slew the regicides, who were as prone to idolatry as the king"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Keil records the conspirators slain and Josiah made king in Amon's stead."
+    "summary": "Ellicott says the verse repeats Kings and may mark a conflict of reform and reaction"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says kings&rsquo; lives are under the protection of Providence and law"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill refers back to his note on the burial"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the conspirators slain",
-   "Josiah made king",
-   "kings guarded by Providence",
-   "a reformer preserved out of apostasy"
+   "the people of the land slew the conspirators",
+   "Josiah made king in his stead"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Adam Clarke"
+  ],
+  "excluded_note": "Used in part: Clarke (that the people slew the regicides, and that they were as prone to idolatry as their king; the rest of his block is a long printed text of the Prayer of Manasses, a generalisation about licentiousness and a pointer to his note on groves, all off this verse).",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-04",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1582,7 +1515,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.28
    }
   }
  }
