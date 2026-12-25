@@ -162,6 +162,35 @@ always exists). A book is complete when `_book.json` and every chapter file exis
   text in hand. "Widely known scholarship" written from general knowledge is
   unverifiable and is cut; 959 such entries in the live books were swept for
   this reason. Leave `external` empty when no source is at hand.
+- **Doctrine rulings for the Old Testament books** (N - theology, 2026-12-24;
+  every ruling with its reasons is in `doctrine-review-log.md`):
+  - *A pointer follows a voice who argues the point.* A passing remark, a
+    devotional aside, allegory or a "perhaps" takes no pointer. "Pointer
+    discipline" is not a cut reason: an argued line stays, and only the pointer
+    is weighed.
+  - *Error and difficulty.* No line in any voice claims an error, a
+    contradiction or a failed prophecy, not even to deny it. "Hard" or
+    "difficult" never appears in our voice, but a voice's own word ("obscure",
+    "hard to reconcile") about a phrase may stay, attributed. A voice explaining
+    the prophet's own complaint (Habakkuk 1), or how God's justice and mercy
+    stand together (Nahum 1), is reading the text and stays.
+  - *History is not supersession.* AD 70, the dispersion and the end of the
+    Mosaic ordinances (Hebrews 7:12; 8:13) are history or New Testament
+    teaching. Cut only a line saying a people was cast off, replaced, or is no
+    longer God's people.
+  - *The generation test.* A rebuke of the prophet's own hearers, or of
+    Jerusalem in Christ's day, is the text's own charge and stays. A line about
+    the Jews of every age is WHOLE-PEOPLE. A named group (the Sanhedrin, priests
+    and scribes, Pharisees) or one man (the Antichrist) is not a people.
+  - *Eschatological identifications* (Gog as Russia or the Turks, the
+    Antichrist's origin) are readings and stay attributed. Slurs on a people
+    are cut.
+  - *Critics cited through a voice* (Maurer, Hitzig, Newcome, Umbreit, Mede on
+    dates) are cut, and so is any borrowing or source claim between the
+    prophets. A voice defending the book's integrity may be reported.
+  - *Seats with no Full Treatment home.* The millennium and the Antichrist have
+    no seat, so their readings stay attributed without a pointer. The merit
+    seat is Luke 3:10; Matthew 3:8 is works and eternal life.
 - **Full synthesis** — across a section and its verses, cover the perspectives the
   text warrants: original language, historical context, Christ, the Cloud of
   Witnesses, and external scholarship (only from a text in hand). Not every verse needs every lens, but the
