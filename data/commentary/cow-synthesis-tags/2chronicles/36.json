@@ -1,40 +1,51 @@
 {
  "1": {
   "voices": [
-   "Keil and Delitzsch",
-   "Adam Clarke",
    "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "Charles Ellicott"
   ],
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the gradual ruin of Judah as God giving time and inducement to repent."
+   },
+   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch frame the whole chapter as the Chronicler's swift march over the last four kings; Ellicott notes Jehoahaz (Shallum) was not the firstborn (1 Chron. 3:15) and agrees with 2 Kings 23:30."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the chapter as hurrying over the last kings to the ruin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke fixes the moment: Necho pressed on toward Carchemish, and while Josiah lay dying the people crowned his son without the conqueror's leave."
+    "summary": "Clarke reads the people as making Jehoahaz king while Necho went on to Carchemish."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry reads the ruin coming on by degrees as God's patience — no pleasure in the death of sinners — while Jehoahaz, doing evil, saw his joy but for a moment."
+    "summary": "Jamieson, Fausset and Brown read the choice of the younger son as a popular and anointed election."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott notes that Jehoahaz was not the firstborn and that the verse agrees with 2 Kings 23:30."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the Chronicler's swift record of the last kings",
-   "the people crown Jehoahaz",
-   "Necho's deposition",
-   "God's patience by degrees"
+   "the people of the land",
+   "Jehoahaz or Shallum",
+   "not the firstborn",
+   "God waits to be gracious"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -53,40 +64,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.2
    }
   }
  },
  "2": {
   "voices": [
-   "Keil and Delitzsch",
    "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott gives the age of Jehoahaz as in Kings."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch give his reign as three months before Necho deposed him."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil marks the historian's terseness — age and a brief verdict only; Ellicott notes the queen-mother Hamutal, named in 2 Kings 23:31, is dropped by the Chronicler."
+    "summary": "Jamieson, Fausset and Brown read Necho as deposing a popular king for a vassal and Jehoahaz as turning to idolatry."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry observes the evil-verdict of 2 Kings 23:32 is passed over here, the three-month reign itself standing as the sentence."
+    "summary": "Henry reads his short reign as the end of one who did evil and might otherwise have prospered."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "a three-month reign",
-   "the Chronicler's compression",
-   "the omitted verdict",
-   "brevity as judgment"
+   "Jehoahaz twenty-three",
+   "three months in Jerusalem",
+   "Necho deposes him",
+   "Jehoahaz did evil"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "excluded_note": "Jamieson, Fausset and Brown are excluded in part: the argument about the old expositors and the distance to Carchemish is left out as a digression.",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -103,10 +130,9 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Gill, Ellicott and Keil and Delitzsch on Jehoahaz's three months are reported accurately, but a majority of the entry is my own reflection on the Chronicler's compression -- that a reign tellable without a single deed of its own is one the historian hurries past -- rather than a claim any of them makes.",
-    "expansion": 1.97
+    "expansion": 1.18
    }
   }
  },
@@ -114,38 +140,50 @@
   "voices": [
    "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads the deposition as naked supremacy: Judah now tributary, Jehoahaz dethroned for being crowned without Necho's consent."
+    "summary": "Clarke reads the deposing as a show of NechoNecho s supremacyrsquo;s supremacy over a tributary land."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott renders 'removed him,' weighs the LXX/Kings reading of Riblah in Hamath against the Hebrew, and glosses the fine as 'fined the land.'"
+    "summary": "Ellicott reads put down as removed, and Riblah as the place of his binding."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry notes the fine fell on the whole land — the people paid for crowning Jehoahaz."
+    "summary": "Jamieson, Fausset and Brown give the tribute as a sum in pounds."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch give the fine of a hundred talents of silver and one of gold."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Necho's supremacy",
-   "the deposition",
-   "the fine on the land",
-   "Riblah and the versions"
+   "the king of Egypt put him down",
+   "Riblah",
+   "a hundred talents of silver",
+   "a talent of gold"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Charles Ellicott is excluded in part: his notes on the Greek and Latin readings are used only where they bear on the sense.",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -163,47 +201,46 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.07
+    "expansion": 0.88
    }
   }
  },
  "4": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sees the renaming as an act of dominion and notes Kings' addition that Jehoahaz died in Egypt (cf. Jer. 22:10-12); Keil confirms the installation of Eliakim/Jehoiakim and the exile of Jehoahaz."
+    "prevalence": "single",
+    "summary": "Ellicott agrees the verse matches 2 Kings 23:34 and notes that Jehoahaz died in Egypt."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown note that Jehoahaz died in Egypt."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: the king of Egypt gave what king and what name he pleased, marking Jehoiakim as his own by the imposed name."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke folds the episode into the chapter's survey, Jehoiakim to reign wickedly eleven years."
+    "summary": "Henry reads the new name as a sign of Pharaoh s authority over Jehoiakim."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "a puppet king installed",
-   "renaming as dominion",
-   "Jehoahaz dies in Egypt",
-   "sovereignty lost"
+   "Eliakim renamed Jehoiakim",
+   "carried to Egypt",
+   "died there"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -221,65 +258,50 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.57
+    "expansion": 1.18
    }
   }
  },
  "5": {
   "voices": [
-   "Charles Ellicott",
    "Keil and Delitzsch",
-   "Adam Clarke"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sketches Nebuchadnezzar's rise and inscriptions and rebuts Thenius on the deportation; Keil confirms the stock verdict and reads 'to carry him' as intention, not act."
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch give his age, his eleven years and his evil."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Clarke marks Jehoiakim as the king who cast off the fear of God and hastened the captivity."
-   }
-  ],
-  "debates": [
+    "summary": "Jamieson, Fausset and Brown read his reign as the return of idolatry and heavy exactions under Egypt."
+   },
    {
-    "question": "Was Jehoiakim actually carried alive to Babylon?",
-    "sides": [
-     {
-      "position": "No — Nebuchadnezzar left him to reign as a vassal after Carchemish; the text records only the intention 'to carry him'",
-      "holders": [
-       "Ellicott",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "The chronicler deliberately depicted a live deportation to leave scope for Jeremiah's prophecy",
-      "holders": [
-       "Thenius (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott gives Nebuchadnezzar s background and the vassal reading."
+   },
    {
-    "voice": "Thenius (as reported by Ellicott)",
-    "note": "Charges the chronicler with representing Jehoiakim as carried alive to Babylon; Ellicott dismisses it as subjective prejudice, not historical ground."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the abominations as idolatries."
    }
   ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Jehoiakim's accession",
-   "the rise of Nebuchadnezzar",
-   "Carchemish",
-   "the deportation question",
-   "the Daniel 1:1 date"
+   "Jehoiakim twenty-five, eleven years",
+   "he did evil",
+   "Nebuchadnezzar of Babylon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -298,185 +320,76 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.05
+    "expansion": 0.68
    }
   }
  },
  "6": {
   "voices": [
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "Matthew Henry",
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil dates the first campaign to Jehoiakim's fourth year (c. 606 B.C.), the start of the seventy years, and insists the deportation was intended, not executed — Jehoiakim left to reign as vassal."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: Nebuchadnezzar bound him meaning to carry him off, but changed his mind or death released him first."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke, citing Ussher, reckons the seventy years' captivity from this subjection, Jehoiakim tributary three years more."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Nebuchadnezzar's first campaign",
-   "the seventy years begin",
-   "vassalage not deportation",
-   "the reckoning of the captivity"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.58
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry"
+   "C.I. Scofield"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil records the vessels carried to a Babylonian temple; Ellicott (with Daniel 1:2) names it the temple of Bel-Merodach, a wonder of the world to Herodotus."
+    "summary": "Keil and Delitzsch read the verse as binding Jehoiakim but leaving him on the throne as a vassal, in his fourth year."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws the retributive symmetry: idols brought into God's house are repaid by the vessels carried to the gods of the nations, and traces them to Belshazzar's doom (Dan. 5:3)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "temple vessels to Babylon",
-   "the shrine of Bel-Merodach",
-   "retribution fitting the sin",
-   "the vessels' later profanation"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "Gill, Ellicott, Keil and Delitzsch and Henry on the removal of the vessels are reported accurately, including Henry's moral about goods stolen from God repaid into idolaters' hands. The framing of the seizure as 'the first installment of the exile' and as 'a lesson written in sacred gold' is mine.",
-    "expansion": 1.45
-   }
-  }
- },
- "8": {
-  "voices": [
-   "Charles Ellicott",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
+    "prevalence": "several",
+    "summary": "Henry holds that he was either left as a vassal or released by death before he was carried away."
+   },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott glosses the 'abominations' as idolatry and tyranny (Jer. 22:13-19) and 'that which was found in him' as general character; notes the LXX/Thenius 'garden of Uzza' burial."
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown read the verse as the first expedition, with Jehoiakim kept as a vassal."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley reads 'that which was found in him' of the secret crime of rebellion, later disclosed."
+    "summary": "Clarke follows Usher in dating the seventy years from this time."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry allows either treachery toward Babylon or, per Jewish writers, private idolatrous marks on his body (cf. Lev. 19:28)."
+    "summary": "Scofield calls it the first deportation of Judah."
    }
   ],
   "debates": [
    {
-    "question": "What is 'that which was found in him'?",
+    "question": "Was Jehoiakim carried to Babylon?",
     "sides": [
      {
-      "position": "His general character and conduct — idolatry and tyranny",
+      "position": "bound but left on the throne as a vassal",
       "holders": [
-       "Ellicott"
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "The secret crime of rebellion against Babylon, afterward disclosed",
+      "position": "left as a vassal, or released by death before he was carried away",
       "holders": [
-       "Wesley",
-       "Henry"
-      ]
-     },
-     {
-      "position": "Private idolatrous marks or cuttings found on his dead body",
-      "holders": [
-       "Henry (citing Jewish writers)"
+       "Matthew Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Thenius (as reported by Ellicott)",
-    "note": "Insists the LXX's 'buried in the garden of Uzza' stood in the original but was suppressed because it conflicts with Jeremiah's prophecy of an ass's burial (Jer. 22:18-19); Ellicott finds that very conflict the tell of his motive."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the closing formula",
-   "hidden guilt",
-   "'that which was found in him'",
-   "omitted particulars"
+   "Nebuchadnezzar comes up",
+   "bound in fetters",
+   "vassal of Babylon",
+   "seventy years begin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -495,7 +408,147 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.77
+    "expansion": 0.55
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott confirms the carrying of the vessels from Daniel 1:2 and names the temple of Bel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the loss of the vessels as the answer to the idols Judah had brought into the temple."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "vessels of the house of the Lord",
+   "temple of Bel in Babylon",
+   "profaning God s institutions"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.12
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Wesley",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads what was found in him as his hidden rebellion against Babylon, later exposed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry also reads it as treachery toward the king of Babylon."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads it as his general character and conduct."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read it as his whole moral and religious conduct."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was found in Jehoiakim?",
+    "sides": [
+     {
+      "position": "his rebellion against Babylon, first concealed and then discovered",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "his general character and conduct, including idolatry and bloodshed",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "his abominations",
+   "that which was found in him",
+   "book of the kings of Israel and Judah"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Charles Ellicott",
+   "Matthew Poole"
+  ],
+  "excluded_note": "Charles Ellicott is excluded in part: his notes on the Greek text are left out. Matthew Poole repeats John Wesley and is left out as a duplicate.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.02
    }
   }
  },
@@ -503,42 +556,48 @@
   "voices": [
    "Keil and Delitzsch",
    "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil calls 'eight' a clear orthographic error for eighteen; Ellicott clinches it by the yod dropped and by Ezekiel's charge that Jehoiachin 'devoured men' — no boy of eight."
+    "summary": "Keil and Delitzsch hold eighteen, as in Kings and as Ezekiel 19 requires."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke refers the reader to his notes on 2 Kings 24."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott holds eighteen, with the yod as the letter that makes the difference."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown hold eighteen from Kings and from his developed habits."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry takes 'eight' for a transcriber's slip for eighteen, unless the boy shared rule at eight."
+    "summary": "Henry gives the co-regency reading: his father took him at eight to join in the government."
    }
   ],
   "debates": [
    {
-    "question": "Is 'eight years old' correct, or an error for 'eighteen'?",
+    "question": "How old was Jehoiachin?",
     "sides": [
      {
-      "position": "A scribal error; eighteen is right (the dropped yod; Ezekiel's charge fits a grown man)",
+      "position": "eighteen, as in Kings and as Ezekiel 19 requires",
       "holders": [
        "Keil and Delitzsch",
-       "Ellicott",
-       "Henry"
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "'Eight' is the original reading; the eighteen of Kings is the corruption",
+      "position": "eight, with his father taking him at that age to join in the government",
       "holders": [
-       "Bertheau (as reported by Keil)"
+       "Matthew Henry"
       ]
      }
     ]
@@ -546,16 +605,16 @@
   ],
   "outliers": [],
   "themes": [
-   "the age crux",
-   "an evil grown man, not a child",
+   "eight or eighteen",
    "three months and ten days",
-   "deportation"
+   "Jehoiachin the young lion",
+   "evil in the eyes of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -573,42 +632,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.59
+    "expansion": 0.52
    }
   }
  },
  "10": {
   "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
    "John Wesley",
-   "Adam Clarke"
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the return of the year as spring and the brother as an uncle."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott glosses 'return of the year' as spring and corrects 'brother' to 'uncle/kinsman' (Zedekiah a son of Josiah); Keil carries the notice into Zedekiah's doomed reign."
+    "summary": "Keil and Delitzsch read the brother as an uncle, with brother meaning blood-relation."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads brother as kinsman."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley agrees Zedekiah was 'largely' called brother but was really the uncle; Clarke supplies the renaming of Mattaniah to Zedekiah (2 Kings 24:17)."
+    "prevalence": "single",
+    "summary": "Clarke notes the change of name from Mattaniah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
    "the return of the year",
-   "Jehoiachin deported",
-   "Zedekiah made king and renamed",
-   "'brother' means uncle/kinsman"
+   "the goodly vessels",
+   "Zedekiah his brother",
+   "Mattaniah renamed"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Matthew Poole",
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Matthew Poole repeats John Wesley and is left out as a duplicate. Charles Ellicott is excluded in part: his note on a modern view of the manuscript is left out.",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -626,41 +702,52 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.85
+    "expansion": 0.84
    }
   }
  },
  "11": {
   "voices": [
    "Matthew Henry",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry frames the exile as Abraham's seed returning to the Chaldea he was called from — the covenant forfeited — and lays Zedekiah's ruin to his refusal to humble himself before Jeremiah."
+    "summary": "Henry reads the ruin as Zedekiah s own folly towards God and towards Babylon."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott ties the data to 2 Kings 24:18 (Hamutal, mother also of Jehoahaz) and names the two sins; Keil sees Zedekiah filling up the measure of sin by defying prophet and oath."
+    "summary": "Keil and Delitzsch name two main sins: not humbling himself before Jeremiah and rebelling against Nebuchadnezzar."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott names the same two sins and places the age and mother as in Kings."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown note the change of name and the wider sense of brother."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Zedekiah's accession",
-   "Abraham's seed returns to Chaldea",
-   "the two sins",
-   "humbling before the prophet"
+   "Zedekiah twenty-one, eleven years",
+   "two main sins",
+   "Jeremiah the prophet",
+   "the siege of Jerusalem"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -684,39 +771,46 @@
  },
  "12": {
   "voices": [
-   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole",
    "Matthew Henry",
-   "Adam Clarke"
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Keil sets the refusal to humble himself before Jeremiah first among Zedekiah's sins, running on into the stiffened neck of v.13."
+    "summary": "Clarke reads the kings as warned and yet given up when their case was hopeless."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: because the king would not be a servant to God he was made a slave to his enemies — God humbles those who will not humble themselves (Jer. 1:10)."
+    "summary": "Poole reads the refusal as pride of heart."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke laments the whole line of infatuated kings, deputies to God who sinned till there was no remedy."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads it as the charge of not humbling himself before the prophet."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read it as refusing to hear Jeremiah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "humbling not before Jeremiah",
-   "pride and slavery",
-   "the word set over nations",
-   "sinned till no remedy"
+   "humbled not himself",
+   "Jeremiah from the mouth of the Lord",
+   "no remedy",
+   "pride of heart"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -735,45 +829,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.34
+    "expansion": 1.19
    }
   }
  },
  "13": {
   "voices": [
-   "Charles Ellicott",
    "John Wesley",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott grounds the oath in Ezekiel 17:11-21 ('mine oath that he hath despised'), traces the hardening idioms, and draws Zedekiah as a timorous man ruled by his pro-Egypt princes."
-   },
-   {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: the oath by the true God made Zedekiah's rebellion perjury and a horrid contempt of God."
+    "prevalence": "several",
+    "summary": "Wesley reads the oath by God as making the rebellion also perjury and contempt of God."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole agrees, and reads the hardened heart as added obstinacy."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry: an oath even to a heathen enemy is sacred; to falsify it is to meet the God to whom vengeance belongs (Ezek. 17:18)."
+    "summary": "Ellicott reads Zedekiah as a weak man driven by his princes and their Egyptian intrigues."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown read the revolt as perjury through a league with Egypt."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the oath as sacred even to a heathen, and the stiff neck as Zedekiah s own resolve."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the stiff neck as Zedekiah s own act, never ascribed to God."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "rebellion and perjury",
-   "the oath sworn by God",
-   "stiffened neck, hardened heart",
-   "a weak man who hardens himself"
+   "sworn by God",
+   "perjury",
+   "Pharaoh-hophra",
+   "stiffened his neck"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -792,12 +904,13 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 2.22
+    "expansion": 1.33
    }
   }
  },
  "14": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
    "Charles Ellicott",
    "Keil and Delitzsch",
@@ -805,54 +918,44 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders 'the princes... committed manifold unfaithfulness,' tying the temple-idolatry to Ezekiel 8; Keil confirms the reading and reports Bertheau's demur."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the whole people as corrupt, so that a general destruction was just."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the chief priests, who should have taught pure worship, were the ringleaders of idolatry, and every rank was corrupted with them."
+    "prevalence": "several",
+    "summary": "Gill reads the chief priests as ringleaders who set up idols in the temple."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: that place is not far from ruin in which religion is already ruined — the guardians of the sanctuary led the way in."
-   }
-  ],
-  "debates": [
+    "prevalence": "several",
+    "summary": "Henry reads idolatry as the great sin, led by the priests."
+   },
    {
-    "question": "Does the charge of idolatry fall on this last generation's priests and princes, or on the earlier guilt of the whole people?",
-    "sides": [
-     {
-      "position": "On the priests and people of Zedekiah's own hour, who defiled the temple",
-      "holders": [
-       "Gill",
-       "Henry",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Rather on the whole people's earlier guilt, especially in Manasseh's day",
-      "holders": [
-       "Bertheau (as reported by Keil)"
-      ]
-     }
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott takes the chiefs as princes and compares Ezekiel 8."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the verse of Zedekiah s own time, as Ezekiel 8 shows."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "priests as ringleaders",
-   "defiling the temple",
-   "the leaders' special guilt",
-   "abominations of the heathen"
+   "chief of the priests and the people",
+   "abominations of the heathen",
+   "the temple defiled",
+   "idols in the house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -870,46 +973,264 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.72
+    "expansion": 0.42
    }
   }
  },
  "15": {
   "voices": [
+   "John Wesley",
+   "Matthew Poole",
    "John Gill",
    "Charles Ellicott",
-   "John Wesley",
+   "Matthew Henry",
    "Keil and Delitzsch"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Ellicott reads 'rising up betimes and sending' as constant and earnest (Jer. 25:3-4), 'had compassion' as 'spared,' and 'dwelling place' as the temple (Mâʻôn); Keil sets it in the passage's rhetorical build."
+    "summary": "Wesley reads rising betimes as early and diligent sending, from the start of their apostasy."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill names the succession of prophets from Ahijah and Elijah to Jeremiah and Ezekiel, warning from the first step of the apostasy."
+    "prevalence": "several",
+    "summary": "Gill names prophets from each stage and reads rising betimes of the Lord or of the prophets."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley's image: God sent his prophets early and diligently, as a careful householder rises betimes to set his servants to work."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads it as constant and earnest, comparing Jeremiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads it as God s compassion, giving early notice of duty and danger."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read it as long-suffering through the prophets."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "God's patient sending of prophets",
    "rising up betimes",
-   "compassion on people and dwelling place",
-   "the succession of prophets"
+   "prophets sent",
+   "compassion on his dwelling place"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.35
+   }
+  }
+ },
+ "16": {
+  "voices": [
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads no remedy as no deliverance, and the wrath as going up like smoke."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads misusing as imprisoning, and the end as no reclaiming and no pardon."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads misusing as imprisoning and persecuting, and the end as refused repentance and withheld pardon."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the mocking as enmity to God and sinning against the remedy."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read messengers as all God s men, with Jeremiah speaking for the earlier prophets."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "mocked the messengers",
+   "despised his words",
+   "no remedy",
+   "the wrath of the Lord arose"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.73
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "John Wesley",
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the return to the land of the Chaldees as the loss of the covenant kindness shown for Abraham s sake."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads Nebuchadnezzar s coming as moved by the Lord though caused by Zedekiah s rebellion."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the slaughter in the sanctuary as answering the profaning of it."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads the scene of their sin as the scene of their destruction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the courts of the house as where they fled for refuge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the loss of sanctuary as forfeited by their own abominations."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the king of the Chaldees",
+   "slain in the sanctuary",
+   "no compassion",
+   "he gave them all into his hand"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.86
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "Keil and Delitzsch",
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch give the verse as a plain list of what was taken."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the vessels as all that were left and later restored by Cyrus."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott points to the inventory in 2 Kings 25."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the verse as the seizing of sacred and secular treasures."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "vessels great and small",
+   "treasures of the king and princes",
+   "brought to Babylon"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -932,227 +1253,54 @@
    }
   }
  },
- "16": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott marks the rare verbs 'mocked' and 'misused' (each only here), reads 'no remedy' as 'no healing,' and 'wrath arose' as 'went up' like smoke (Ps. 18:8)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the very treatment Jeremiah and Ezekiel met — messengers mocked, words despised, prophets misused."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: to abuse God's ministers is to affront God himself ('why persecutest thou me?'); this brought wrath without remedy, for it was sinning against the remedy."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "mocking the messengers",
-   "sinning against the remedy",
-   "no healing left",
-   "wrath gone up like smoke"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 3.49
-   }
-  }
- },
- "17": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott hears 'he brought up' answering the wrath that 'went up,' sets the sanctuary-slaughter beside Ezekiel 9, and dates Jerusalem's fall to 588 B.C."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the Lord himself brought the Chaldean, Zedekiah's rebellion only the occasion."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: 'Chaldees' — Abraham was called out of Ur of the Chaldees; his seed is carried back, the covenant forfeited."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: they fled to the polluted sanctuary for refuge and found no protection, having cast off the God who had compassion on them."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the Chaldean as God's instrument",
-   "slaughter in the sanctuary",
-   "judgment fitting the sin",
-   "Ur of the Chaldees and the forfeited covenant"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.99
-   }
-  }
- },
- "18": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil gathers the whole seizure of sacred and royal treasures; Ellicott points to the inventory of 2 Kings 25:13-17 and Jeremiah 27:19, reading 'great and small' as a merism for all."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: these were all that were left, earlier reigns having already carried some off."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: all the vessels and treasures, sacred and secular, seized and brought to Babylon — the glory wholly removed."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the vessels and treasures to Babylon",
-   "total plunder",
-   "sacred and secular wealth",
-   "glory departed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.37
-   }
-  }
- },
  "19": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
    "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Matthew Henry"
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil enumerates the temple burnt, walls pulled down, palaces fired, vessels devoted to destruction; Ellicott confirms from 2 Kings 25:9 / Jer. 39:8 and echoes Isaiah 64:11."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke measures the loss item by item — end of the temple, of the fortified city, of the palaces, the vessels beaten into shapeless masses."
+    "summary": "Clarke reads each loss as ending the temple, the fortress and the palaces."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Gill notes plainly that they burnt the house of the LORD."
+    "summary": "Keil and Delitzsch give the burning, the broken walls and the destroyed vessels."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott compares the destruction with Kings, Jeremiah and Isaiah."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: see what woeful havoc sin makes — keep that worm from the root of your comforts."
+    "summary": "Henry reads the havoc as what sin makes."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the temple burnt",
-   "the walls razed",
-   "destruction itemized",
-   "the havoc of sin"
+   "they burnt the house of God",
+   "the wall of Jerusalem broken",
+   "the palaces burnt",
+   "the goodly vessels destroyed"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Charles Ellicott is excluded in part: his note on servants to the king and his sons is used under verse 20.",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1170,7 +1318,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.94
+    "expansion": 1.01
    }
   }
  },
@@ -1178,38 +1326,49 @@
   "voices": [
    "John Gill",
    "Keil and Delitzsch",
+   "Charles Ellicott",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil reads the verse as the historian's interpretation of prophecy — servitude until the rise of Persia, fulfilling Jeremiah's seventy years (Jer. 27:7; 25:11; 29:10)."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the survivors carried captive, a poorer remnant left to till the land."
+    "summary": "Gill reads the servitude as lasting to the rise of Persia under Cyrus, with some poor left to till the land."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch read the servitude to the Persians as the historical form of the prophecy of Jeremiah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads it as the fulfilment of Jeremiah 27:7."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: enslaved by the rivers of Babylon (Ps. 137:1), cured of idolatry there but not of mocking the prophets."
+    "summary": "Henry reads the captivity as hard slavery in an enemy s land, curing idolatry but not scorn of the prophets."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the survivors carried captive",
-   "servitude until Persia",
-   "Jeremiah's seventy years fulfilled",
-   "a term set to the sentence"
+   "carried away to Babylon",
+   "servants to him and his sons",
+   "kingdom of Persia"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "John Gill",
+   "Keil and Delitzsch"
+  ],
+  "excluded_note": "John Gill is excluded in part: his account of the name Persia is left out as a digression. Keil and Delitzsch are excluded in part: their long argument on the sabbath years is used under verse 21.",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1227,114 +1386,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.65
+    "expansion": 0.25
    }
   }
  },
  "21": {
   "voices": [
-   "John Gill",
+   "John Wesley",
    "Keil and Delitzsch",
    "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott unfolds the seventy years (Jer. 25:11-12; 29:10), the land's rest as a debt 'discharged' (Lev. 25; 26:34-35), warning against pressing the number too literally; Keil sees God's word exactly fulfilled."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the long servitude accomplished Jeremiah's prophecy."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: God made the neglected land keep its sabbaths, yet the desolation lay waiting for the exiles, refusing other owners."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the land's sabbaths",
-   "the seventy years",
-   "rest as a debt discharged",
-   "punishment and pledge of return"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.23
-   }
-  }
- },
- "22": {
-  "voices": [
    "John Gill",
    "Adam Clarke",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil treats the edict as the Chronicler's deliberate close, showing God's word fulfilled; Ellicott notes the near-identity with Ezra 1:1 and the idioms 'stirred up the spirit' and 'made a voice pass.'"
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the verses match Ezra's opening — either Ezra wrote both, or a transcriber ran on and broke off abruptly."
-   },
-   {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: these verses were likely written by mistake from Ezra, the Chronicle properly closing at v.21."
+    "prevalence": "several",
+    "summary": "Wesley reads the lying fallow as a reason for hope of return."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads it as punishment, with God collecting the sabbaths owed, and as hope."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry: they show Jeremiah's prophecy accomplished — the set time to favour Zion come at last, God found true."
+    "summary": "Keil and Delitzsch read the seventy years as a theological, not a counted, link to the sabbath years."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the seventy years from the fourth of Jehoiakim to Cyrus."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown read the empty land as the overruling providence of God."
    }
   ],
   "debates": [
    {
-    "question": "Are vv.22-23 the Chronicler's own close, or a later addition borrowed from Ezra?",
+    "question": "How do the seventy years relate to the neglected sabbath years?",
     "sides": [
      {
-      "position": "A transcriber's/mistaken addition from Ezra; the book properly ends at v.21",
+      "position": "a theological link, not a count of seventy neglected sabbath years",
       "holders": [
-       "Gill",
-       "Clarke"
+       "Keil and Delitzsch",
+       "Charles Ellicott"
       ]
      },
      {
-      "position": "The Chronicler's deliberate, comforting close on the fulfilled word",
+      "position": "some think seventy sabbath years had been neglected, and as many were repaid",
       "holders": [
-       "Keil and Delitzsch",
-       "Henry"
+       "Matthew Henry"
       ]
      }
     ]
@@ -1342,15 +1450,81 @@
   ],
   "outliers": [],
   "themes": [
-   "the edict of Cyrus",
-   "Jeremiah's word fulfilled",
-   "God stirs Cyrus's spirit",
-   "the seam between Chronicles and Ezra"
+   "the land enjoyed her sabbaths",
+   "threescore and ten years",
+   "the word of Jeremiah",
+   "Leviticus 26:34"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.5
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Matthew Henry",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the two verses as looking back to Jeremiah and forward to Ezra, with a promise for the church."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read them as the comforting close, the full edict being left to Ezra."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the shared words as a mark of one writer, Ezra."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the book as properly closing at verse 21."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the first year of Cyrus",
+   "Jeremiah fulfilled",
+   "Ezra continues",
+   "God stirred up the spirit"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1369,53 +1543,47 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.69
+    "expansion": 0.53
    }
   }
  },
  "23": {
   "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
    "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
    "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil sees the Chronicle ending on the open door of return; Ellicott notes the broken syntax (finished in Ezra 1:3), the royal formula like Darius's, and Cyrus identifying Jehovah with Ormazd, 'the God of heaven.'"
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke closes on the Targum's 'let the Word of the LORD be his helper,' and on a people the most sinful ever, yet displaying the LORD's power, justice, mercy and long-suffering."
+    "summary": "Clarke reads the history as a display of the power, justice, mercy and long-suffering of the Lord."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the title of the God of heaven as one Cyrus could apply to the Lord."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: though the church be cast down it is not cast off — the Israel of God fetched out of Babylon, the dry bones made to live."
+    "summary": "Henry reads the close of Chronicles as a warning of what sin does, with a few gracious souls as witness."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Reads Cyrus's 'the LORD God of heaven' as a politic syncretism — the title 'God of heaven' being a name of Ormazd/Ahuramazda, with Cyrus identifying the God of Israel with his own Zoroastrian deity."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the proclamation of Cyrus",
-   "all kingdoms given by God",
-   "the open door of return",
-   "sovereignty over a pagan king",
-   "cast down but not cast off"
+   "the Lord his God be with him",
+   "let him go up",
+   "the God of heaven"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-18",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1433,7 +1601,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 3.13
+    "expansion": 2.15
    }
   }
  }
