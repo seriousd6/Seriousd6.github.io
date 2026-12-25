@@ -1,66 +1,89 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Matthew Henry"
   ],
   "range": "1-2",
   "pericope_label": "Son of man, set thy face against Gog, the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke: calls it the most difficult prophecy and sets out Cambyses and Antiochus Epiphanes as the two probable identifications. John Wesley: says all Israel's enemies, open and secret, are meant, with the Antichristian forces."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reports Ambrose and the Seleucid readings and holds the prophecy looks to latter days still to come."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Matthew Poole: says Gog is no single man and fixes its beginnings with the Seleucidae and Antiochus Epiphanes. C.I. Scofield: places the prophecy in the future day of Jehovah and Armageddon, with the final revolt at the close of the kingdom-age. Matthew Henry: reads Gog as king and Magog as kingdom, like Pharaoh and the Egyptians."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Charles Ellicott: follows early Jewish tradition for the Scythians and reads Gog as the powers hostile to the Church. Keil and Delitzsch: read Gog as invading in the last times under God's compelling hand, with Revelation 20:8 beside it. Jamieson, Fausset and Brown: list objections to a literal reading and call it a parable, with Antiochus as an earnest of the final desolation."
    }
   ],
   "debates": [
-   "Who the enemy named here is",
-   "Whether the names belong to one person or to a class of enemies",
-   "Why the defeat is announced before the invasion"
+   {
+    "question": "Who or what is Gog?",
+    "sides": [
+     {
+      "position": "Cambyses of Persia",
+      "holders": [
+       "Clarke (reporting Calmet)"
+      ]
+     },
+     {
+      "position": "Antiochus Epiphanes and the Seleucid kings, a type of antichrist",
+      "holders": [
+       "Clarke (reporting Martin)",
+       "Poole",
+       "Gill (reporting others)"
+      ]
+     },
+     {
+      "position": "The powers hostile to the Church in every age",
+      "holders": [
+       "Ellicott",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "An enemy of the last times, at Armageddon or after the kingdom-age",
+      "holders": [
+       "Keil and Delitzsch",
+       "Scofield",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley declines every single identification and takes the names for all the enemies of the people in every quarter, where Clarke narrows the field to two candidates",
-   "Ellicott grounds the name in the recent Scythian inroads the prophet would himself have remembered, rather than in any later ruler"
-  ],
+  "outliers": [],
   "themes": [
-   "A king and a kingdom named together, as a ruler and his people",
-   "Hooks put into the jaws of an enemy to bring him where he is to fall",
-   "Assurance of deliverance given before the danger is even disclosed",
-   "A name left as a terror for fierce skill in war, cruelty and rapacity"
+   "Gog and Magog",
+   "Rosh, Meshech and Tubal",
+   "Cambyses",
+   "Antiochus Epiphanes",
+   "last times",
+   "Armageddon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -78,18 +101,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "3-7",
   "pericope_label": "And I will turn thee back, and put hooks into thy jaws, and I will bring thee forth, and all thine army",
@@ -97,49 +122,57 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: says God works on Gog's heart to draw him to the land, and reads the call to prepare as irony."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Matthew Poole: says Gog is under God's control and reads Persia and Gomer by their ancient peoples. Matthew Henry: says God foretells the turning back before the coming, for Israel's assurance."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown: compare Gog to a beast bent by superior power, with Satan permitted by overruling Providence. Charles Ellicott: prefers leading astray, ascribed to Satan in Revelation 20:8 and to God as allowing it, and reads the nations as at the edges of the known world."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke: reads the turning back as failure and the allies as those of Antiochus. John Wesley: agrees on Gomer and Togarmah and reads irony in the preparation."
    }
   ],
   "debates": [
-   "Whether the turning back is a repulse or a leading out",
-   "Whether the allied nations are a literal confederacy or a symbol",
-   "Whether the command to prepare is ironic"
+   {
+    "question": "What do the hooks in Gog's jaws show?",
+    "sides": [
+     {
+      "position": "God leads and overrules the invader to his ruin",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Assurance of deliverance given before the danger",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke alone reads the turning back as the failure of the enterprise, where Gill, Ellicott and Keil and Delitzsch all make it the drawing of the enemy toward his own destruction",
-   "Ellicott holds a literal alliance of nations so far apart to be out of the question, against Gill and Clarke who identify each name with a country on the map"
-  ],
+  "outliers": [],
   "themes": [
-   "Hooks in the jaws, and fishes drawn out of the water",
-   "Nations summoned from the confines of the known world",
-   "Preparation commanded and then derided",
-   "Titles of greatness repeated to show they will not protect their bearer"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "hooks in the jaws",
+   "I am against thee",
+   "allies of Gog",
+   "irony of preparation",
+   "God's control"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -157,68 +190,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.47
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
  "8": {
   "voices": [
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry",
    "Keil and Delitzsch"
   ],
   "range": "8-13",
   "pericope_label": "After many days thou shalt be visited: in the latter years thou shalt come into the land that is brought back from the sword",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole: holds the full days still to come, in the latter days of the Messiah's kingdom, and the visitation possibly one of mercy. Matthew Henry: condemns devising evil against a neighbour who dwells securely."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley: agrees on the Messiah's latter days. Adam Clarke: reads Antiochus and the king of the north of Daniel 11."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Charles Ellicott: reads the whole career of Gog as one divine visitation, God allowing him to follow his own heart. Jamieson, Fausset and Brown: read visitation as wrath and see Antiochus, the type of Antichrist, taking Jerusalem unresisted. Keil and Delitzsch: say verse 16 resumes the design to sanctify the Lord upon Gog."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill: takes the land of Judea as the people gathered back, always waste since the Romans."
    }
   ],
   "debates": [
-   "What being visited after many days means",
-   "How long the land had lain waste, and what that dates",
-   "Whether the three named peoples are allies or onlookers"
+   {
+    "question": "When are the many days and the latter years?",
+    "sides": [
+     {
+      "position": "The days of the Maccabees",
+      "holders": [
+       "Poole (reporting others)",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The latter days of the Messiah's kingdom still to come",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Ellicott",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch reject an interpreter who took the key word to mean being missed or perishing, and hold to a penal visitation that includes the invasion itself",
-   "Ellicott argues from the word for continually that the desolation named is too long for the captivity and points to a later dispersion"
-  ],
+  "outliers": [],
   "themes": [
-   "A whole career of sin spoken of as itself a visitation on the sinner",
-   "A land of unwalled villages, without bars or gates",
-   "A people living at the navel of the earth, rich and unsuspecting",
-   "Merchants who bargain for the spoil before the attack begins"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "after many days",
+   "land of unwalled villages",
+   "evil thought",
+   "Sheba and Tarshish",
+   "latter years"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -236,19 +282,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "14": {
   "voices": [
    "Matthew Henry",
-   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Gill"
   ],
   "range": "14-17",
   "pericope_label": "Art thou he of whom I have spoken in old time by my servants the prophets of Israel",
@@ -256,57 +303,59 @@
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Matthew Henry: reads the doubled dream, God himself bringing the enemy that the heathen may know him, and a like enemy in the latter days of the church."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown: compare Pharaoh raised up to show God's power and name the earlier prophecies of Gog's enemies. Charles Ellicott: says Gog and his allies are the enemies of the Church in general, not one event. Keil and Delitzsch: say Gog is the enemy earlier prophets foretold, so the attack is no surprise."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "John Wesley: says God permits the coming that he may be confessed great. Adam Clarke: reads the defeat of Antiochus's troops under Lysias."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill: finds Gog in Leviathan and the Assyrian and rejects Eldad and Medad."
    }
   ],
   "debates": [
-   "Whether the question about knowing marks the inducement of the enemy or his disappointment",
-   "What earlier prophecies are appealed to",
-   "What the sanctifying of God in this enemy consists in"
+   {
+    "question": "Which earlier prophecies does verse 17 recall?",
+    "sides": [
+     {
+      "position": "Prophecies of the same enemy under other names",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Henry",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "No particular event: the enemies of the Church in general",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott argues that since no earlier prophecy now extant names this enemy, and none is likely to have been lost, the passage cannot relate to a particular event at all",
-   "Clarke reports two rival datings resting on identifications with a Syrian and a Persian king respectively, both of which Ellicott reasoning would exclude"
-  ],
+  "outliers": [],
   "themes": [
-   "A small and undesigned occasion from which a great enterprise takes its rise",
-   "A people dwelling safely not in their own apprehension only but in reality",
-   "Wrath ascending into the face of God",
-   "A struggle between the powers of the world and the kingdom of God, prolonged through all prophecy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Israel dwelling safely",
+   "I will bring thee",
+   "latter days",
+   "spoken in old time",
+   "sanctified in thee"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -323,68 +372,79 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "18": {
   "voices": [
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "18-23",
   "pericope_label": "Thus will I magnify myself, and sanctify myself; and I will be known in the eyes of many nations",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: read the shaking as an actual earthquake on the pattern of Sinai, falling on Gog and not on Israel. Charles Ellicott: says it is the common language of prophecy, especially of the last day. Jamieson, Fausset and Brown: read an earthquake, God acting on immutable justice, and the sword partly turned on one another."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the shaking figuratively and hyperbolically, the fury against Gog and the swords of the Jews and Christian princes against him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole: says God's fury is for his own people and glory and the sword is Israel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "John Wesley: says the sword is Israel and recalls Jehoshaphat's day. Adam Clarke: reads Judas Maccabeus and the hail as figurative of the war turned against Antiochus."
    }
   ],
   "debates": [
-   "Whether these verses quote older prophecies or are spoken now",
-   "Whose sword is called against the enemy",
-   "Whether the hail and fire are literal or figurative"
+   {
+    "question": "Is the shaking literal or figurative?",
+    "sides": [
+     {
+      "position": "An actual earthquake, on the pattern of Sinai",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Figurative or hyperbolic prophetic language",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Keil and Delitzsch reject two interpreters who took the verses for words spoken through the ancient prophets and only transferred here, arguing from the prophetic force of the perfect tense",
-   "Gill reads the particle as causal rather than as the sign of the object, making the verse give the reason for the shaking rather than name a new judgment"
-  ],
+  "outliers": [],
   "themes": [
-   "Wrath ascending into the nose, as smoke from the nostrils of an angry man",
-   "Fishes of the sea trembling at a presence, not at an army",
-   "Swords of princes held at the command of God",
-   "Every man sword against his brother throughout the holy mountains"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "great shaking",
+   "every man's sword against his brother",
+   "hailstones, fire and brimstone",
+   "sanctify myself",
+   "judgment of Gog"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -402,8 +462,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  }

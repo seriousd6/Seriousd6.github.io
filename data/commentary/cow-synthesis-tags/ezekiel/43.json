@@ -3,8 +3,8 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Adam Clarke",
    "Keil and Delitzsch"
   ],
   "range": "1-2",
@@ -13,70 +13,123 @@
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Matthew Henry: reads the glory from the east as Christ whose gospel is proclaimed to the world."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Gill: says the worship is evangelical in Old Testament language and the glory is Christ."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: say the Shekinah's absence from the second temple shows it is not that temple. Keil and Delitzsch: say the glory's entrance restores the earlier bond of grace."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Keil and Delitzsch render the clause impersonally — “its sound was like the sound of many waters, and the earth shone with His glory” — making the noise an attribute of the appearance rather than a speech."
+    "summary": "John Wesley: says the glory returns from the east by which it left."
    }
   ],
   "debates": [
-   "Whose glory returns to the house",
-   "Why the glory comes from the east",
-   "Whether the voice is thunder or speech",
    {
-    "question": "Was the sound an articulate voice or an attribute of the appearance?",
+    "question": "Whose glory comes from the east?",
     "sides": [
      {
-      "position": "An articulate voice, not thunder",
+      "position": "Christ, whose gospel shines on the world",
       "holders": [
-       "John Wesley"
+       "Matthew Henry",
+       "John Gill"
       ]
      },
      {
-      "position": "The sound of the appearance itself, rendered impersonally",
+      "position": "Jehovah restoring his presence to the temple",
       "holders": [
-       "Keil and Delitzsch"
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "John Wesley"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   "Clarke identifies the appearance with the chariot of cherubim seen at the river Chebar, where Gill identifies it with Christ and Henry with the God in covenant with Israel",
-   "Wesley grounds the eastward approach simply in the fact that the glory had departed eastward, while Clarke makes it a general law that knowledge and religion travel from east to west"
-  ],
+  "outliers": [],
   "themes": [
-   "A splendid house that is still a body without breath",
-   "Idols that owe their glory to the goldsmith",
-   "Light diffusing westward with the course of the sun",
-   "A voice like many waters that is nevertheless articulate"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "return of the glory",
+   "from the east",
+   "the voice like many waters",
+   "Shekinah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
+  ],
+  "range": "3-6",
+  "pericope_label": "And it was according to the appearance of the vision which I saw, even according to the vision that I saw when I came to destroy the city: and the glory of the Lord came into the house",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill: reads the glory as Christ taking residence in his church, the wind as the Holy Spirit and the voice as the Father."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke: turns the Spirit taking the prophet up to the sending of preachers of the gospel. John Wesley: says the sins would ruin the city and the prophet fell overwhelmed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott: says the glory seen was the same throughout and the destruction was announced. Jamieson, Fausset and Brown: say the prophets identified themselves with the God who sent them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole: says the effect is ascribed to him though he only declares it."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "glory returns by the east gate",
+   "the Spirit lifts the prophet",
+   "announcing the city's destruction"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -95,149 +148,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Prose tightened to reach grade A (649w/ttr 0.5748 -> 647w/ttr 0.5922) by removing repeated function words only; no claim or attribution altered. Keil and Delitzsch added: their block for this pericope was present in catena keys 1 and 2 but unclaimed, and their impersonal rendering of the sound bears directly on the Wesley caution the pericope already discusses. Every claim re-checked against the chapter catena.",
-    "expansion": 0.29
-   }
-  }
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "3-6",
-  "pericope_label": "And it was according to the appearance of the vision which I saw, even according to the vision that I saw when I came to destroy the city: and the glory of the Lord came into the house",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   "Why the prophet is carried into the inner court",
-   "Who speaks out of the house",
-   "Who the man standing by is"
-  ],
-  "outliers": [
-   "Wesley says flatly that the man standing by is Christ, where Ellicott notes the word lacks the article in the Hebrew and takes him for the guide who had been doing the measuring",
-   "Clarke turns the lifting by the Spirit into a survey of the whole missionary history of the church, a scale of application the others do not attempt here"
-  ],
-  "themes": [
-   "A house measured and fitted before its owner moves in",
-   "Glory that went out with the sin and returns with the repentance",
-   "A man lying on his face until a wind lifts him",
-   "A word to be heard as more than the word of man"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.87
+    "expansion": 0.3
    }
   }
  },
  "7": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "7-9",
   "pericope_label": "And he said unto me, Son of man, the place of my throne, and the place of the soles of my feet, where I will dwell in the midst of the children of Israel for ever",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke: reads the temple as a type of the incarnation of Christ and the spiritual Israel. John Wesley: reads the throne as grace in the church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole: reads the throne as grace in the church and offers three readings of the carcases. Matthew Henry: reads the carcases as idols and the promise as the grace of the gospel."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Charles Ellicott: says God dwells here for ever and reads the vision as ideal. Jamieson, Fausset and Brown: refer it to Messiah's reign at Jerusalem. Keil and Delitzsch: say the profanation will not recur and Jehovah dwells in Israel for ever."
    }
   ],
   "debates": [
-   "What the carcases of their kings are",
-   "What setting a threshold by God threshold means",
-   "Whether the verbs are commands or predictions"
+   {
+    "question": "Where does God dwell for ever?",
+    "sides": [
+     {
+      "position": "In Christ and his church, the spiritual Israel",
+      "holders": [
+       "Adam Clarke",
+       "Matthew Poole",
+       "John Wesley",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "In Messiah's reign at Jerusalem, in the midst of Israel",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke takes the carcases literally of royal burials near the temple and Wesley of burials in idol temples, while Henry and Ellicott make them the idols themselves, Ellicott arguing that no king is known to have been buried in the Temple area",
-   "Ellicott insists that both clauses others read as commands are simple futures, in keeping with the ideal character of the vision, so that the passage predicts the cleansing rather than demanding it"
-  ],
+  "outliers": [],
   "themes": [
-   "Images called kings and lords that were really dead carcases",
-   "Only a wall standing between God and the idols",
-   "A door into the church that God never appointed",
-   "A dwelling promised for ever where earlier ones passed away"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "place of my throne",
+   "dwell for ever",
+   "the carcases of their kings",
+   "Messiah's reign"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -254,17 +232,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.27
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "10": {
   "voices": [
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "10-12",
   "pericope_label": "Thou son of man, shew the house to the house of Israel, that they may be ashamed of their iniquities: and let them measure the pattern",
@@ -272,45 +253,58 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the house as the Gospel church in its perfection and requires its members be regenerate."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: say the Holy Ghost's showing of the Christian scheme shames men of their sins. Charles Ellicott: says the pattern is the provisions for worship that they are to consider. Keil and Delitzsch: say the house shows the greatness of God's grace so that Israel repents."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole: says the pattern had to be followed as Moses and Solomon did."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "John Wesley: says the vision is described to the rulers, prophets and priests. Adam Clarke: says all within and without should have been holiness to the Lord."
    }
   ],
   "debates": [
-   "Who the house is to be shown to",
-   "Whether the shame comes before or after the showing",
-   "How far the holiness of the mountain extends"
+   {
+    "question": "What house is to be shown?",
+    "sides": [
+     {
+      "position": "The Gospel church in its latter-day glory",
+      "holders": [
+       "John Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The new temple as a pattern for worship and repentance",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke makes the whole mountain from top to bottom most holy, with no spot appropriated to common use, while Wesley keeps a degree of difference, the circuit holy and the top most holy",
-   "Ellicott reads the conditional clause as grammar rather than as a term, holding that the sanctification of the people and the dwelling of God are correlative facts neither of which could stand without the other"
-  ],
+  "outliers": [],
   "themes": [
-   "A pattern given so that people may measure themselves by it",
-   "A congregation blushing at the glory their sins had ruined",
-   "More light given to those already made penitent",
-   "A mountain with no spot left for common use"
+   "show the house",
+   "ashamed of their iniquities",
+   "measure the pattern",
+   "law of the house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -328,8 +322,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.75
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  },
@@ -337,66 +331,72 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "13-17",
   "pericope_label": "And these are the measures of the altar after the cubits: The cubit is a cubit and an hand breadth; even the bottom shall be a cubit, and the breadth a cubit",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Henry: says Christ is our altar and the blood of Christ sanctifies altar and offerer. Matthew Poole: says this is the brazen altar and the great cubit."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the altar, its Ariel, and its foursquare form as types of Christ and his sacrifice."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott: sets out the parts of the altar with Harel and Ariel. Keil and Delitzsch: give the technical description of the base. Jamieson, Fausset and Brown: say the altar was the appointed means of access to God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "John Wesley: says this is the brazen altar and the great cubit. Adam Clarke: compares the cubit with the Babylonian."
    }
   ],
   "debates": [
-   "How long the cubit is and how high the altar",
-   "What the names Harel and the lion of God mean",
-   "Whether the priests went up by steps or a ramp"
+   {
+    "question": "What does the altar represent?",
+    "sides": [
+     {
+      "position": "Christ, his deity and his sacrifice",
+      "holders": [
+       "Matthew Henry",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The brazen altar of the court, measured as such",
+      "holders": [
+       "Charles Ellicott",
+       "Matthew Poole",
+       "John Wesley",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Clarke makes the cubit a handbreadth or four inches longer than the Babylonian cubit, while Wesley makes the excess three inches and the whole cubit twenty-one inches",
-   "Wesley has the priests climb by steps of about a quarter of a cubit each, where Clarke says the ascent was an inclined plane; Gill and Clarke also differ on whether the fourteen-cubit settle is the top of the altar or the ledge the priests walked on"
-  ],
+  "outliers": [],
   "themes": [
-   "An altar that looked like a mountain standing in a court",
-   "A hearth named for a lion because it devours what is laid on it",
-   "Priests on two levels handing the offering upward",
-   "An altar built to stay where it was put"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "measures of the altar",
+   "Christ our altar",
+   "Harel and Ariel",
+   "foursquare"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -413,66 +413,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "18": {
   "voices": [
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke"
   ],
   "range": "18-21",
   "pericope_label": "And he said unto me, Son of man, thus saith the Lord God; These are the ordinances of the altar in the day when they shall make it, to offer burnt offerings thereon, and to sprinkle blood thereon",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: say the sacrifices are propitiatory and would oppose Hebrews 10 if literal, unless memorial. Charles Ellicott: says the consecration of the altar is required before use. Keil and Delitzsch: compare the consecration with Moses's and say the priests complete it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "C.I. Scofield: says the offerings will be memorial, looking back to the cross. Matthew Henry: says in all services we are to look to Christ the sin offering. Matthew Poole: says it is the great brazen altar."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the rites visionarily as types of Christ and the Gospel ministry."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke: identifies Zadok and his line."
    }
   ],
   "debates": [
-   "Who the seed of Zadok are",
-   "Whether the prophet himself performs the consecration",
-   "Where the bullock of the sin offering is burnt"
+   {
+    "question": "What are the sacrifices of the new altar?",
+    "sides": [
+     {
+      "position": "Memorials looking back to the cross",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "C.I. Scofield"
+      ]
+     },
+     {
+      "position": "Visionary types of Christ and the Gospel ministry",
+      "holders": [
+       "John Gill",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley has the bullock burnt in the court of the house and on the altar appointed, while Ellicott argues it must be outside the sanctuary building altogether, in the separate structure described earlier",
-   "Ellicott observes that the anointing with oil which opened the consecration of the older altar is here wholly omitted, and explains the silence by the prophet assuming a known ritual"
-  ],
+  "outliers": [],
   "themes": [
-   "An altar that must be consecrated before it is used",
-   "A prophet told to do what he only foretells",
-   "A consecration that begins with a confession of sin",
-   "A victim carried outside the sanctuary to be burnt"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "consecration of the altar",
+   "propitiatory or memorial sacrifices",
+   "Christ the sin offering",
+   "Zadok"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -490,17 +502,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.4
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "22": {
   "voices": [
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "22-27",
   "pericope_label": "And on the second day thou shalt offer a kid of the goats without blemish for a sin offering; and they shall cleanse the altar, as they did cleanse it with the bullock",
@@ -508,48 +522,54 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the ceremonial law as changeable and now abolished and the sacrifices as pointing to Christ's one sacrifice."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: say the sacrifices are propitiatory unless memorials of Christ's sufferings. Charles Ellicott: identifies the buck as the ruler's sin offering and reads filling the hand figuratively."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley: says the salt alludes to the perpetuity of the covenant. Adam Clarke: says these are general ordinances of the Law to be followed in the land."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Matthew Poole: describes the blemish inspection and salting."
    }
   ],
   "debates": [
-   "Why the ritual differs from the older law",
-   "Why the burnt offering is not named on the first day",
-   "Whether the hand filled is the priests or the altars"
+   {
+    "question": "How are the sacrifices read?",
+    "sides": [
+     {
+      "position": "Types pointing to Christ's one sacrifice, now abolished as ceremony",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Memorials of Christ's sufferings",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Gill takes the departures from the older ritual as proof that the ceremonial law is changeable and now abolished, while Clarke calls these in general ordinances of the Law and explains the detail by supposing the prophet wrote as if the book of the law had perished",
-   "Ellicott declines the emended reading the version follows and keeps the literal text, which fills the hand of the altar rather than of the worshippers"
-  ],
+  "outliers": [],
   "themes": [
-   "A ceremony that does not match the book it appeals to",
-   "Salt thrown rather than sprinkled",
-   "A hand filled with the gifts it is to offer",
-   "Persons accepted first and then their performances"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "second and later days",
+   "one sacrifice of Christ",
+   "the ceremonial law changeable",
+   "salt"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -567,8 +587,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.35
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  }

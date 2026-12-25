@@ -2,10 +2,12 @@
  "1": {
   "voices": [
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
    "Charles Ellicott",
+   "John Wesley",
    "Keil and Delitzsch"
   ],
   "range": "1-5",
@@ -13,59 +15,60 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Matthew Henry: says the waters signify the gospel of Christ and the gifts of the Spirit, flowing from his pierced side. Matthew Poole: calls the waters emblematical of the growth of spiritual things."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown: say the blessing is diffused through the world by the waters of the Gospel and Messiah is the temple. Charles Ellicott: says the vision is ideal and history since Christ has fulfilled it. Keil and Delitzsch: argue against a literal spring as irreconcilable with the fishermen and the sacrifices."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke: reads the waters as the outpouring of the Spirit under the Gospel. John Wesley: describes the conduit and the south side."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "John Gill: says the waters cannot be literal and the depths are the knowledge of the Gospel."
    }
   ],
   "debates": [
-   "Whether the waters are literal or ideal",
-   "What the four measurings mark",
-   "Why the stream is deflected southward at the start"
+   {
+    "question": "Is the temple river literal or spiritual?",
+    "sides": [
+     {
+      "position": "Spiritual: the gospel and the Holy Spirit",
+      "holders": [
+       "Matthew Henry",
+       "Adam Clarke",
+       "John Gill",
+       "Matthew Poole",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A literal river in a restored temple (considered and rejected)",
+      "holders": [
+       "Keil and Delitzsch (reporting)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Henry argues that the waters cannot be the pipes that washed the sacrifices, since that would turn a pleasant river into a common sewer, and infers a spiritual meaning for the rest of the vision",
-   "Clarke states flatly that no such waters were ever in the temple and that a fountain of such abundance could not be on the top of such a hill",
-   "Wesley alone reads the passage as plumbing, a fountain to the west and conduit pipes bringing water under the east gate",
-   "Ellicott holds the whole is ideal, the river swelling without any tributary in direct opposition to the ordinary course of nature"
-  ],
+  "outliers": [],
   "themes": [
-   "A pleasant river turned into a common sewer",
-   "Grace said to come drop by drop and be given as it can be used",
-   "A river impassable within a mile and a half of its source",
-   "A truth made known by degrees to one who had walked past it repeatedly"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the river from the temple",
+   "the gospel waters",
+   "literal or spiritual",
+   "Christ the temple and door"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -83,8 +86,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
@@ -92,6 +95,8 @@
   "voices": [
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -101,50 +106,57 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the waters as the Gospel and its latter-day spread with the conversion of the Jews and fulness of the Gentiles."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley: says the grace from the temple heals corrupt nature. Adam Clarke: reads the fish as converts and the gospel as for all nations."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole: reads the fruitfulness as the grace of God in the church and the fishers as Christ's ministers."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: read the trees as God's people, the fishers as apostles and the unhealed as those given over. Charles Ellicott: reads it as ideal detail and objects to the glorification-of-nature view."
    }
   ],
   "debates": [
-   "Whether the dual form means two rivers or one",
-   "Where the second fountain named lay",
-   "Why the marshes are left unhealed"
+   {
+    "question": "What are the fish and fishers?",
+    "sides": [
+     {
+      "position": "Converts and ministers of the Gospel",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "A glorification of nature in the future Palestine (an objection, reported)",
+      "holders": [
+       "Charles Ellicott (reporting)"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott holds only one river is meant and offers three accounts of the dual form, an allusion to the Jordan, an expression of greatness, or a redivision of the word giving river of the sea",
-   "Ellicott prefers to place the second fountain on the eastern side of the sea, so that the phrase means its whole breadth, against an older writer who set it at the mouth of the Jordan",
-   "Ellicott takes the unhealed marshes to show that the effect of the waters ceases where the waters cease, and that a perfect and universal obedience is not to be expected as the effect of the gospel",
-   "Ellicott answers the objection that nothing can be made of the fishermen by noting that a figure must contain details with nothing answering to them in the thing signified"
-  ],
+  "outliers": [],
   "themes": [
-   "A prophet told to walk along a bank he had never left",
-   "Salt crust left bare as a flood subsides",
-   "Fishermen who would have no place at all on a literal reading",
-   "A river that displaces the Jordan without mentioning it"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "healing the Dead Sea",
+   "fishermen and fish",
+   "trees of life",
+   "marshes not healed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -162,73 +174,78 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "13": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "13-14",
   "pericope_label": "And ye shall inherit it, one as well as another: concerning the which I lifted up mine hand to give it unto your fathers: and this land shall fall unto you for inheritance",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the borders as the church of Christ or the land when the Jews are converted, and the tribes as spiritual Israel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Henry: reads the land as the heavenly Canaan and the equal tribes as the gospel church. Matthew Poole: says the borders are the utmost bounds with equal right of inheritance."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott: reads the land as the ideal land of the restoration of all twelve tribes. Jamieson, Fausset and Brown: say the boundaries match Numbers 34. Keil and Delitzsch: describe the boundaries after Hitzig."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "John Wesley: says the same. Adam Clarke: explains Joseph's double portion."
    }
   ],
   "debates": [
-   "What land the borders describe",
-   "What the equality of the portions consists in",
-   "Why Joseph receives two portions"
+   {
+    "question": "What is the land and its twelve tribes?",
+    "sides": [
+     {
+      "position": "The church of Christ, the heavenly Canaan, spiritual Israel",
+      "holders": [
+       "John Gill",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "The ideal land of the restoration of all the tribes",
+      "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Gill argues from the size, the border being larger than the land under Moses or Joshua or after the captivity, that either a converted Israel or the church is meant",
-   "Ellicott takes the equality to be of the width of the strips, and observes that this makes the actual areas very unequal, the land being nearly three times as broad at the south as at the north",
-   "Ellicott traces out what the map would look like were the portions made actually equal, moving the oblation south and setting the temple near Hebron",
-   "Ellicott notes the Hebrew says only Joseph portions in the plural, since that they should be two and no more needed no specifying"
-  ],
+  "outliers": [],
   "themes": [
-   "A promise long contradicted by providence and kept at last",
-   "A map redrawn on a suggestion never adopted",
-   "Boundaries fixed to keep neighbours out and the people in",
-   "An earlier survey that began where this one ends"
+   "borders of the land",
+   "twelve tribes equal",
+   "Joseph's two portions",
+   "heavenly Canaan"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -246,18 +263,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "15": {
   "voices": [
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
   ],
   "range": "15-23",
   "pericope_label": "And it shall come to pass, that ye shall divide it by lot for an inheritance unto you, and to the strangers that sojourn among you",
@@ -265,51 +283,57 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill: reads the inheritance as the Gospel dispensation with Gentiles admitted into the church."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke: says the division refers only to the Gospel and the calling of the Gentiles. John Wesley: says the partition wall was taken down."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole: says the incorporation signifies inheriting with Israel in both Canaans."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown: say the literal sense must be modified so Gentiles' privileges equal Israel's. Charles Ellicott: compares the boundaries with Numbers 34."
    }
   ],
   "debates": [
-   "Where the northern line began",
-   "Which Tamar is meant on the southern border",
-   "Whether the tribes east of the Jordan are provided for"
+   {
+    "question": "Why do strangers receive an inheritance?",
+    "sides": [
+     {
+      "position": "The calling of the Gentiles into the church of Christ",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "Matthew Poole",
+       "John Wesley"
+      ]
+     },
+     {
+      "position": "Gentiles settling among the covenant people, with spiritual privileges equal to Israel's",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott holds the starting point on the Mediterranean cannot be determined, since it is unclear whether the tribal lines ran perpendicular to the Jordan or to the sea",
-   "Ellicott observes that the eastern boundary is the Jordan in both surveys, so that the two and a half tribes who had always lived east of it receive portions on the west",
-   "Gill rejects the identification of Tamar with Jericho given by three authorities and with a northern city given by a fourth, preferring a place by the Dead Sea",
-   "Clarke holds the division can have no reference but to the gospel, since no such division ever literally took place"
-  ],
+  "outliers": [],
   "themes": [
-   "Portions west of the river for tribes who had always lived east of it",
-   "A place located only by reference to another place",
-   "Children invested with a right of inheriting from their birth",
-   "A defile whose entrance the authorities cannot agree on"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "northern border",
+   "strangers inherit",
+   "the Gentiles called",
+   "partition wall taken down"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -327,8 +351,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  }
