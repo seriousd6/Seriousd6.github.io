@@ -29,8 +29,8 @@
 
 | # | Book | T | Ch | Full Treatment |
 |---:|------|:--:|--:|:--------------:|
-| 1 | Genesis | OT | 50 | 🟨 1-25 of 50, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-25 |
-| 2 | Exodus | OT | 40 | ⬜ |
+| 1 | Genesis | OT | 50 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 50 chapters |
+| 2 | Exodus | OT | 40 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 40 chapters |
 | 3 | Leviticus | OT | 27 | ⬜ |
 | 4 | Numbers | OT | 36 | ⬜ |
 | 5 | Deuteronomy | OT | 34 | ⬜ |
@@ -49,9 +49,9 @@
 | 18 | Job | OT | 42 | ⬜ |
 | 19 | Psalms | OT | 150 | ✅ |
 | 20 | Proverbs | OT | 31 | ⬜ |
-| 21 | Ecclesiastes | OT | 12 | ⬜ |
+| 21 | Ecclesiastes | OT | 12 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 12 chapters |
 | 22 | Song of Solomon | OT | 8 | ⬜ |
-| 23 | Isaiah | OT | 66 | 🟨 1-27 of 66, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-27 |
+| 23 | Isaiah | OT | 66 | 🟨 1-47 of 66, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-47 |
 | 24 | Jeremiah | OT | 52 | ⬜ |
 | 25 | Lamentations | OT | 5 | ⬜ |
 | 26 | Ezekiel | OT | 48 | ⬜ |
@@ -60,8 +60,8 @@
 | 29 | Joel | OT | 3 | ⬜ |
 | 30 | Amos | OT | 9 | ⬜ |
 | 31 | Obadiah | OT | 1 | ⬜ |
-| 32 | Jonah | OT | 4 | ⬜ |
-| 33 | Micah | OT | 7 | ⬜ |
+| 32 | Jonah | OT | 4 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 4 chapters |
+| 33 | Micah | OT | 7 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 7 chapters |
 | 34 | Nahum | OT | 3 | ⬜ |
 | 35 | Habakkuk | OT | 3 | ⬜ |
 | 36 | Zephaniah | OT | 3 | ⬜ |
