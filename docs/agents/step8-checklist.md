@@ -56,9 +56,9 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 32 | luke 21 (7); luke 22 (12); luke 23 (9); luke 24 (3) | 31 | live | 71530c3b2 |
 | 33 | acts 1 (4); acts 2 (5); acts 3 (14) | 23 | live | 5fdd103d9 |
 | 34 | acts 4 (19); acts 5 (9); acts 6 (5) | 33 | live | 0cc649b8d |
-| 35 | acts 7 (13); acts 8 (9); acts 9 (16) | 38 | live | 42de6789c |
-| 36 | acts 10 (8); acts 11 (8); acts 12 (6); acts 13 (12) | 34 | live | 8b4d1a658 |
-| 37 | acts 14 (14); acts 15 (9); acts 16 (10) | 33 | live | d3063489b |
+| 35 | acts 7 (13); acts 8 (9); acts 9 (16) | 38 | live | 42de6789c, 7dc01ca01 |
+| 36 | acts 10 (8); acts 11 (8); acts 12 (6); acts 13 (12) | 34 | live | 7dc01ca01, 8b4d1a658 |
+| 37 | acts 14 (14); acts 15 (9); acts 16 (10) | 33 | live | 7dc01ca01, d3063489b |
 | 38 | acts 17 (10); acts 18 (12) | 22 | live | f16b17037 |
 | 39 | acts 19 (36) | 36 | live | f609dcc5b |
 | 40 | acts 19 (5); acts 20 (12); acts 21 (10); acts 22 (10) | 37 | live | f609dcc5b |
