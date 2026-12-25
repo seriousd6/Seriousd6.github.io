@@ -1,10 +1,8 @@
 {
  "1": {
   "voices": [
-   "Charles Ellicott",
    "John Calvin",
    "John Gill",
-   "Keil and Delitzsch",
    "Matthew Henry"
   ],
   "excluded_voices": [
@@ -16,50 +14,22 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill treats the words as a continuation, the same law of the trespass offering being still in hand and only the persons concerned changing. Calvin marks what is new here, that Moses has left the expiation of oversights and now prescribes reconciliation for sin committed wilfully and by design. That must not be turned into licence, since it is a blasphemous insult to God to take occasion for sin from his readiness to pardon; but neither may we make him inexorable to voluntary sin, which would overthrow the hope of salvation in the holiest men. Novatus troubled the ancient Church with that severity, and its rigid censors, Calvin thinks, are the grossest hypocrites — which of them on honest examination would find himself free of concupiscence? God is not changed, nor is our condition worse than the fathers', who had sacrifices appointed for voluntary offences."
+    "summary": "Calvin reads the law of wilful trespass as showing that God is placable towards voluntary sinners who trust Christ's sacrifice, without license for sin; Gill reads the chapter as treating sins committed knowingly."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry notices first what the offences have in common. Every instance concerns a neighbour, yet the whole is called a trespass against the Lord, because an injury done to a man is an affront offered to his Maker — he that speaks evil of his brother speaks evil of the law, and so of the Law-maker; and however mean the person wronged, the wrong reflects upon the God who made the command of loving our neighbour second only to that of loving himself. He counts five kinds: denying a trust, when a man claims as his own what was only lent him or left in his keeping; defrauding a partner, by claiming sole interest where the interest is joint; disowning a manifest wrong, when a man has the front to lie about a thing taken by violence; deceiving in commerce, by withholding what is due or extorting what is not; and detaining what is found, when a man must not call it his own at once but seek out the owner, and if he backs his denial with a false oath affronts the God who witnesses all speech and in an oath is himself appealed to. On the remedy he puts the order plainly: satisfaction to the brother comes first, and till restitution is made to the utmost of our power we cannot have the comfort of forgiveness, for keeping what was unjustly got avows the taking, and the two together make one continued act of unrighteousness — to repent is to undo what we have done amiss, which we cannot be said to do till we restore, as Zaccheus did. The offering itself could make no satisfaction, but signified the atonement Christ was to make when he made his soul a trespass offering."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott uses the opening to correct a claim repeated in good commentaries, that these verses belong to the previous chapter in the Hebrew and that the English translators unfortunately took the division from the Septuagint. Nothing, he says, could be more erroneous. The Hebrew manuscripts have no division into chapters at all; the text is cut instead into sections, of which the Pentateuch has six hundred and sixty-nine and Leviticus alone ninety-eight against the twenty-seven chapters of our version. The chapter divisions now printed in Hebrew Bibles were taken from the Christians in the fourteenth century for controversial purposes, and the verse figures are later still. Keil looks ahead: what follows was addressed to Aaron and his sons, the priests, and sets out the duties that fell to them and the rights that pertained to them in the sacrifices, much of it repeated from the general regulations, but most of it new and of real importance to the institution of sacrifice."
+    "summary": "Henry reads a wrong to a neighbour as an affront to the Maker and Master."
    }
   ],
   "debates": [
    {
-    "question": "Do these verses belong to the previous chapter, as the Hebrew is said to divide them?",
+    "question": "May those who sin knowingly hope for pardon?",
     "sides": [
      {
-      "position": "the question is misconceived: Hebrew manuscripts have no chapters at all, only sections, and the chapter divisions in printed Hebrew Bibles were borrowed from Christians in the fourteenth century",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "the claim as repeated in good commentaries, that the English translators wrongly followed the Septuagint division",
-      "holders": [
-       "commentators cited and rejected by Ellicott"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "May a wilful sin be expiated at all?",
-    "sides": [
-     {
-      "position": "yes, and the passage proves it; to deny pardon to voluntary sin, as Novatus did, would overthrow the hope of salvation in the holiest men",
+      "position": "Yes, through the one sacrifice of Christ, without presuming on mercy",
       "holders": [
        "Calvin"
-      ]
-     },
-     {
-      "position": "yes, but only where restitution accompanies repentance, since keeping what was unjustly got avows the taking",
-      "holders": [
-       "Henry"
       ]
      }
     ]
@@ -67,15 +37,15 @@
   ],
   "outliers": [],
   "themes": [
-   "if a soul sin, and commit a trespass against the LORD",
-   "and lie unto his neighbour in that which was delivered him to keep",
-   "he shall restore it in the principal, and shall add the fifth part more thereto",
-   "the priest shall make an atonement for him before the LORD"
+   "wilful trespass",
+   "sin against God and neighbour",
+   "pardon for voluntary sin",
+   "trespasses in common things"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -94,17 +64,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.13
    }
   }
  },
  "2": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
-   "John Gill",
-   "John Wesley"
+   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
   "range": "2-7",
   "pericope_label": "The five frauds, the false oath, and the restitution required",
@@ -112,141 +84,33 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill grants that all sin is against the Lord, but marks these as more apparently so, being contrary not only to his will but to the good of society — and worst where he is sworn by and appealed to as a witness in a case at once injurious and false. On the lost property he has the finder call it his own at once and never inquire after the owner, and reports the reason Maimonides gives for restoring it, that besides being a virtue in itself the practice has a reciprocal usefulness, since a man who will not restore another's losings will not have his own restored. Calvin takes the priest's part for the whole point: the victim was never itself the price of redemption, expiation being founded on the priesthood, so the offering is passive rather than active as regards the man, who brings nothing of his own but receives."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke draws his conclusion from the state of the evidence: property was often delivered without witnesses, so the holder might deny receiving it and the depositor prove nothing, while a man might equally accuse his neighbour of keeping what was never entrusted — and because the truth was often past finding out without a revelation, the penalties are kept moderate. On the lost property he is harder, and cites the Roman lawyers, who counted a finder who converted goods to his own use a thief whether he knew the owner or not, ignorance doing nothing to lessen the theft; he adds that the Dyrbaeans between Bactria and India would not touch lost property even on the public road, that in Alfred's England golden bracelets hung untouched on the highways, and that one of Solon's laws was, take not up what you laid not down — though when due inquiry has been made and no owner appears, the finder may keep it. Wesley gives three reasons why the offence is reckoned against the Lord: it violates a society of which God is author, president and defender; it is a secret sin, of which he alone is witness and judge; and his name is abused in it by perjury. He reads the second clause as trade rather than trust, one man putting something into another's hand not to keep but to improve for the common benefit, and thinks the phrase comes from the joining of hands that confirmed such bargains; the violence of the third clause he takes as done secretly, since the whole passage concerns sins that no witness could prove."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott puts it that the trespass against God is strictly a violation of a neighbour's property, and that since fraud and plunder are the most subversive of social life, such a crime is described as an insult to the founder and sovereign ruler of the people. He explains the custom the first case rests on: to leave valuables with a neighbour was, and still is, common in the East, where there are no establishments for keeping private treasure; a man going a journey would otherwise hide his things underground and risk forgetting the spot — which is why the Hebrew word for treasure means what is hidden, and why Scripture speaks of hidden riches of secret places and of searching as for hid treasure. From that practice, he adds, the apostle takes his confidence that God is able to keep what has been committed to him. He refers the false swearing to all five cases, and explains why the fine is lighter here than the fourfold restitution of Exodus: that law deals with a man convicted in court by witnesses, this with one whom nothing could have convicted, confessing of his own compunction — which is what makes it a case for a trespass offering."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why is the penalty here lighter than the fourfold restitution of Exodus?",
-    "sides": [
-     {
-      "position": "because that law deals with a man convicted in court by witnesses, and this with one whom nothing could have convicted, who confesses of his own compunction",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "because in many of these cases the truth could not be reached without a direct revelation, so the penalties are kept moderate",
-      "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "because the guilt is manifested by voluntary confession, whereby the offender reaps this benefit",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How should a man treat property he has found?",
-    "sides": [
-     {
-      "position": "restore it — a virtue in itself, and of reciprocal use, since a man who will not restore another’s losings will not have his own restored",
-      "holders": [
-       "Maimonides, as reported by Gill"
-      ]
-     },
-     {
-      "position": "a finder who converts goods to his own use is a thief whether he knew the owner or not, though after due inquiry with no owner found he may keep them",
-      "holders": [
-       "the Roman lawyers, as reported by Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "in that which was delivered him to keep, or in fellowship, or in a thing taken away by violence",
-   "or have found that which was lost, and lieth concerning it, and sweareth falsely",
-   "he shall restore it in the principal, and shall add the fifth part more thereto",
-   "he shall bring his trespass offering unto the LORD, a ram without blemish"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.24
-   }
-  }
- },
- "8": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "range": "8-9",
-  "pericope_label": "The law of the burnt offering, the ashes, and the fire that never goes out",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill supposes a pause here, and notes that a new section begins at this point in the Hebrew copies. Calvin explains why the details are pressed so far: God prefers obedience to sacrifice and would leave nothing doubtful in the rites, the purity of holy things being corrupted by the smallest human invention. The perpetuity had the same end, that the offerings should always burn with heavenly fire, God having kindled it miraculously at Aaron's consecration, at Solomon's temple and at Elijah's sacrifice, and thereafter using men's hands while the origin remained his. He knows that Persia had a perpetual fire and Rome its Vestal guardians, and suspects a foolish mimicry — the devil imitating God as an ape imitates a man — but holds the ban on strange fire to be simply a ban on men adding anything of their own to the doctrine of the Law."
+    "summary": "Calvin reads expiation as founded on the priesthood, reconciliation as by the one Mediator alone, and restitution as required alongside the offering; Gill reads the atonement as typical, leading to Christ."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws a lesson from the turn to the priests: they were rulers in the house of God, but these rulers must themselves be ruled, and those who had the command of others must themselves be commanded — let ministers remember that not commissions only but commands were given to Aaron and his sons. On the ashes he has the priest clear the altar each morning in his linen, lay them on the east side furthest from the sanctuary, then change and carry them outside the camp to a clean place. God would have even the ashes preserved for the honour of the altar, and some think the care of them typified the burial of our Saviour, whose body was laid in a garden in a new sepulchre; God would also have the priests do it themselves, to teach that his servants must think nothing beneath them but sin. Of the fire he says that those who keep good houses never let the kitchen fire go out, and that the first came down from heaven, so that while it was kept up every later sacrifice might be reckoned consumed by that fire in token of acceptance — let it once go out and they could not expect it kindled so again, and the Jews say it never did until the captivity."
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke holds that the Jews open the twenty-fifth section of the law here and that the sixth chapter undoubtedly should commence with it, what precedes belonging to the fifth — the best Hebrew Bibles, he says, begin the chapter here. On the night burning he argues from the practical difficulty: if the whole offering were laid on at once it could not burn all night, so the priests must have sat up by turns and fed the fire until morning, the morning offering being likewise consumed piecemeal through the day; and he thinks the fat was burnt chiefly at night for the light and the convenience of tending the fire. Wesley explains why only the night needed a law: the daytime had such a succession of sacrifices that the fire could not fail."
+    "summary": "Henry reads restitution as required for forgiveness and the offering as signifying Christ's atonement; Poole joins Wesley on restitution accompanying repentance."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott counts it the fourth use of the formula and marks the turn: hitherto the law had told the people how to bring their oblations, and now the priests are told how to conduct the service. He would render the clause that the burnt offering shall lie upon the fire and the fire be fed by it, and notes that in the second Temple the fat began to burn at midnight, keeping the fire alive till day. Keil observes that the verb is wanting in the first clause and supplied only in the second though it governs both, and that the opening pronoun cannot stand for an imperative, the passages Knobel cites being of a wholly different kind; the instructions apply first to the evening burnt offering, the basis of all the rest."
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the offering as reducing the penalty for the offender who confesses and as a token of penitence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the sin as against God in a special sense because it violates society and abuses his name."
    }
   ],
   "debates": [
    {
-    "question": "Where does the sixth chapter properly begin?",
+    "question": "How does the sinner find reconciliation with God?",
     "sides": [
      {
-      "position": "here, where the Jews open the twenty-fifth section of the law and the writer takes up a new subject; the best Hebrew Bibles begin it at this verse",
+      "position": "Only through sacrifice and the one Mediator, with restitution to men also required",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "a new section does begin here in the Hebrew copies, and some accordingly begin a chapter",
-      "holders": [
+       "Calvin",
+       "Henry",
        "Gill"
       ]
      }
@@ -255,15 +119,16 @@
   ],
   "outliers": [],
   "themes": [
-   "this is the law of the burnt offering: it shall be burning upon the altar all night unto the morning",
-   "the priest shall put on his linen garment, and take up the ashes",
-   "the fire of the altar shall be burning in it",
-   "the fire shall ever be burning upon the altar; it shall never go out"
+   "a trespass against the Lord",
+   "that which was delivered him to keep",
+   "restitution with a fifth part",
+   "a ram without blemish",
+   "the priest shall make an atonement"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -282,68 +147,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.11
    }
   }
  },
- "10": {
+ "8": {
   "voices": [
-   "Adam Clarke",
+   "Matthew Henry",
    "Charles Ellicott",
-   "John Gill",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill"
   ],
-  "range": "10-13",
-  "pericope_label": "The linen garment, the carrying out of the ashes, and the three fires",
+  "range": "8-9",
+  "pericope_label": "The law of the burnt offering, the ashes, and the fire that never goes out",
   "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the law as the priests' own command, those who rule being ruled; Poole joins Wesley on the evening offering feeding the fire all night."
+   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill explains the name of the linen garment, that the word means his measure, a robe cut exactly to the body and reaching to the feet — an emblem, he adds, of the purity of Christ our high priest, who being without sin could take away the sin of others by offering himself without spot. He sets out three fires kept on the altar: a large pile for the daily sacrifice, a smaller called the pile of the incense, from which fire was carried in a censer for the morning and evening incense, and a third kept only to preserve the flame, which on Maimonides' judgment is the one meant here; R. Joses places the great pile eastward, the second south-west nearer the ascent, and the third wherever seemed fit."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke has the priests approach the altar in their holiest garments and put on others to carry out the ashes, the holy dress serving only in the holy place, and defines the clean place as one where no carcass or filth was laid, the ashes being holy as remains of offerings made by fire. He instances the Persian Magi and the Parsees after them, who keep a perpetual fire still by command of the Zend Avesta, and the Sagnika Brahmin, who preserves the fire kindled at his investiture, uses it at his wedding and every burnt offering, and is burnt with it at the last. Wesley puts the change of dress simply, that the second garments served because this was no sacred but a common work, and gives the reason from the Israelite side: a fire once come down from heaven was preserved partly to leave no temptation to offer strange fire, partly to teach them whence the acceptance of every sacrifice came."
+    "summary": "Calvin reads the detail of the rites as teaching exact obedience and forbidding human invention."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott counts the sacerdotal dress at four pieces: the tunic, a close robe of fine linen reaching to the feet; the drawers, which in the second Temple reached the knee; a girdle three fingers wide and thirty-two cubits long; and a turban fastened with ribbons. Only two are named here, but he thinks all four meant, the rest passed over for brevity or covered by the first word, which is why some versions put it in the plural. He guards the second set of garments as well: though less holy they were not common either, since removing the ashes was still a priestly act, the sacred robes being laid up meanwhile in cells within the precincts; and he adds what care was taken at the far end — the place sheltered against the wind, the ashes laid down gently rather than flung, and no stranger allowed to gather them or make profit of them. Of the three piles he traces the history: the fire burned unquenched until Nebuchadnezzar destroyed the house, and the priests carried captive into Persia are said to have hid it in a pit, whence it was restored in Nehemiah's time — though the authorities of our Lord's day reckon it among the five things wanting in the second Temple. Keil states the purpose exactly: the fire was kept up not to preserve the heavenly flame but so that the burnt offering itself should never cease, being the appointed sign of an uninterrupted worship the covenant nation could not suspend without unfaithfulness — and for the same reason, he notes, other nations kept fire always burning on the altars of their chief gods."
+    "summary": "Ellicott and Keil and Delitzsch read the verse as the continued evening burnt offering feeding the altar fire until morning."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the priests as sitting up by turns to feed the fire from the offering."
    }
   ],
   "debates": [
    {
-    "question": "What was the perpetual fire for?",
+    "question": "How did the fire burn all night?",
     "sides": [
      {
-      "position": "not to keep the heavenly flame itself alive, but so that the burnt offering should never cease, being the sign of an uninterrupted worship",
+      "position": "The evening burnt offering laid on piece by piece",
       "holders": [
-       "Keil"
+       "Wesley",
+       "Poole",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "to leave no temptation to offer strange fire, and to teach them whence the acceptance of every sacrifice came",
+      "position": "The offering remaining upon the altar from evening until morning",
       "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Did the perpetual fire survive?",
-    "sides": [
-     {
-      "position": "it burned unquenched till Nebuchadnezzar, was hidden in a pit by the captive priests and restored under Nehemiah — though later authorities count it among the five things wanting in the second Temple",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "it never went out until the captivity in Babylon",
-      "holders": [
-       "the Jews, as reported by Henry"
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -351,15 +212,106 @@
   ],
   "outliers": [],
   "themes": [
-   "he shall put off his garments, and put on other garments",
-   "and carry forth the ashes without the camp unto a clean place",
-   "the priest shall burn wood on it every morning",
-   "the fire shall ever be burning upon the altar"
+   "Command Aaron and his sons",
+   "the law of the burnt offering",
+   "all night unto the morning",
+   "the daily sacrifice"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "John Wesley",
+   "Matthew Henry",
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Poole",
+   "C.I. Scofield"
+  ],
+  "range": "10-13",
+  "pericope_label": "The linen garment, the carrying out of the ashes, and the three fires",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the priest's carrying out the ashes as showing that God's servants must think nothing below them but sin."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the ashes and the perpetual fire as a call to stoop to the meanest service and keep the fire of holy love burning; Poole joins Wesley on the fire teaching acceptance by divine mercy."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the perpetual heavenly fire as forbidding human additions; Gill reads the burnt offering as Christ enduring divine wrath in the room of his people."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch read the priest's dress and the perpetual fire as the marks of an uninterrupted worship."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why was the fire never to go out?",
+    "sides": [
+     {
+      "position": "To keep the fire from heaven, a pledge of God's acceptance and a bar to strange fire",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "To keep the burnt offering, the symbol of uninterrupted worship, from ever ceasing",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the linen garment",
+   "the ashes beside the altar",
+   "other garments",
+   "a clean place",
+   "the fire shall ever be burning"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -378,19 +330,19 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.14
    }
   }
  },
  "14": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
+   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Matthew Poole",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "John Wesley"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -401,45 +353,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill notes that the rules were given before and are repeated with additions, observes that no quantity of fine flour is prescribed, which he takes as leaving it to the offerer since the gift was freewill, and reads the ban on leaven typically, of Christ's sincerity and the uprightness required in the offerer. Calvin adds that to leaven meal already dedicated would turn it into common food, a profanation, and that God admits the priests to his own table in a way that raises their office while his presence restrains intemperance and teaches the sobriety due from his servants. On the closing clause he prefers the personal reading: elsewhere the altar and its vessels sanctify what is laid on them, but here laymen are forbidden to touch what is sacred, and the future stands for an imperative."
+    "summary": "Calvin reads the handful as the sure propitiation, the priests' table as heightening and restraining their office and their own offering as wholly burnt against ostentation; Gill reads the unleavened offering as typical of Christ's sincerity."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry weighs their portion against their labour. The burnt offerings laid much work on them for little profit, the flesh being wholly burnt and only the skin left; here they are made amends, a handful going to the altar and the rest being their own. It is God's will that his ministers be provided for, and what is given them he accepts as offered to himself; and since all Christians are spiritual priests, they too share in the sacrifices they offer, for it is not God who gains by them. Let God have the frankincense, he says, and the priests the flour and oil: what we give him the glory of we may take to ourselves the comfort of. Three conditions govern the eating. It must be unleavened — thus must we keep the feast with the unleavened bread of sincerity and truth; it must be eaten in the court, and he counts it a crime to carry any out, the eating being itself a sacred rite to be done with reverence; and the males only must eat it, since of the less holy things, the firstfruits and tithes and the breast and shoulder of the peace offerings, the daughters might eat, those being carriageable out of the court, but this was of the most holy. On the closing clause he reports two readings: that every one who touches them shall be holy — holy things for holy persons — or that every thing touching them becomes holy, so that the vessels used must never afterwards serve common uses."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supplies the measures — an omer of flour, a tenth of an ephah, was the least even the poorest might bring, commonly with a log of oil, something over half a pint; more might be offered, but no less. Wesley distinguishes the case in hand from the priest's own offering, this being brought alone and by any of the people, since a priest's must have been wholly burnt."
+    "summary": "Henry reads the priests' portion as the due provision of ministers and all Christians as spiritual priests sharing in the sacrifices they offer."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott adds two points: the sons of Aaron, though the words are literal, take in the lineal descendants who succeeded to the office, they and no layman being allowed to offer; and before the altar means its fore part, the south-easterly corner. He states the principle behind the priests' portion, that those who minister at the altar should live of the altar, which is why they had no inheritance in the land; and he corrects the rendering: it should be unleavened shall it be eaten, the remainder being made into cakes, whereas the inserted with of our version makes the priests eat the offering alongside unleavened bread. Keil says which is which: the first two verses repeat the earlier chapter, the new matter beginning with what was left unburnt — the priests were to bake it without leaven and eat it in the court of the tabernacle, as their share of the firings of Jehovah, most holy like the sin and trespass offerings, and eaten only by the males of their families, a statute for ever."
+    "summary": "Ellicott, Poole and Keil and Delitzsch read the unleavened portion as eaten by male priests alone, with the touch making holy."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley reads the restriction to holy persons in a holy place as due to the offering being most holy."
    }
   ],
   "debates": [
    {
-    "question": "Does the closing clause speak of persons or of things?",
+    "question": "What is the sense of 'every one that toucheth them shall be holy'?",
     "sides": [
      {
-      "position": "of persons — every one that toucheth them shall be holy, holy things being for holy persons",
-      "holders": [
-       "Henry",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "it may be read in the neuter, so that whatever touches them becomes holy and the vessels can never afterwards serve common uses",
-      "holders": [
-       "a reading reported by Henry"
-      ]
-     },
-     {
-      "position": "the personal reading is right, and the clause forbids laymen to touch what is sacred, the future standing for an imperative",
+      "position": "None but the priests should touch the meat offering",
       "holders": [
        "Calvin"
+      ]
+     },
+     {
+      "position": "Whatever touches it becomes holy",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott (second view)"
+      ]
+     },
+     {
+      "position": "The toucher must be a consecrated person who has sanctified himself",
+      "holders": [
+       "Ellicott (first view)"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is 'with unleavened bread' right?",
+    "sides": [
+     {
+      "position": "No, it should read 'unleavened shall it be eaten'",
+      "holders": [
+       "Ellicott",
+       "Poole"
       ]
      }
     ]
@@ -447,16 +411,120 @@
   ],
   "outliers": [],
   "themes": [
-   "the sons of Aaron shall offer it before the LORD, before the altar",
-   "he shall take of it his handful of the flour of the meat offering",
-   "with unleavened bread shall it be eaten in the holy place",
-   "every one that toucheth them shall be holy"
+   "the law of the meat offering",
+   "his handful",
+   "unleavened in the holy place",
+   "the males among the children of Aaron",
+   "whatsoever toucheth them shall be holy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
+  ],
+  "range": "19-23",
+  "pericope_label": "The high priest's daily meat offering, wholly burnt",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the burnt meat offering as teaching the priest to expect salvation by Christ, not his legal works; Wesley reads it as showing the Levitical priest's imperfection and the minister's duty of singleness of heart."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the priests' not eating their own offerings as showing the insufficiency of the legal sacrifices and the need of a priest of another order."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the sins of the priests as transferred to the altar and so to Christ as priest and altar; Poole joins Wesley on the priest's imperfection."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott reads the oblation as the initiation offering, daily for the high priest, and wholly burnt because he presented it himself."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why was the priest's meat offering wholly burnt?",
+    "sides": [
+     {
+      "position": "Because a priest, being a sinner, could not make atonement for himself and must look to Christ",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Because it is unseemly to offer it to God and eat it himself",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Because the priest wholly belongs to the Lord and could take no recompense for serving himself",
+      "holders": [
+       "Clarke",
+       "Henry",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the day when he is anointed",
+   "a meat offering perpetual",
+   "in a pan with oil",
+   "wholly burnt",
+   "it shall not be eaten"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -478,126 +546,16 @@
    }
   }
  },
- "19": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Gill",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown",
-   "Keil and Delitzsch"
-  ],
-  "range": "19-23",
-  "pericope_label": "The high priest's daily meat offering, wholly burnt",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill refers the words to such of Aaron's sons as succeeded him, citing Aben Ezra for him or one of his sons in his room, but reports that some make the common priests bring it too at their initiation, though neither anointed nor bound to continue it daily. He describes the vessel, a plane and extended plate without covering or hollow or lip, the dough on it made stiff enough not to run off, and mentions the temple chamber where these cakes were prepared; and he draws the consequence for whoever assisted: he got nothing by it and served the high priest gratis."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the day of anointing as a beginning, the statute running from it for ever. On the burning he states the principle broadly, that whatever a priest gave was wholly the Lord's and so entirely consumed, since the people's sacrifices fed those who ministered at the altar, whereas had they lived on their own it would have been as if they gave nothing, taking back what they seemed to render. He reports Theodoret's reason, that the rule marked the perfection God required in the ministers of his sanctuary; but prefers Ainsworth's, that the people's gift was eaten by those who made atonement for them, and since no priest, being himself a sinner, could atone for himself, his own might not be eaten but must be wholly burnt — to teach him to look for salvation not by legal service but by Christ, the eating of a sin offering figuring the bearing of the sinner's iniquity. Wesley narrows the offering to the high priest, the only one anointed in later ages, and notes that the law of his consecration was given before and is repeated for the additions made to it; he adds that the second person addresses the man so anointed and consecrated."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott takes the new formula as introducing the oblation of initiation, and holds that both orders brought it, on the practice of the second Temple: an ordinary priest brought it once, at his consecration, while the pontiff repeated it daily after the regular holocaust and before the drink offering — and it is to that daily burden, he says, that the apostle alludes in describing a high priest who need not offer first for his own sins. He glosses the day of anointing as when the ceremony was complete and he entered on his charge, which was the eighth day, and corrects three renderings: the measure is a tenth of an ephah, an omer, halved between morning and evening; the pan is better a flat plate; and bringing it baken is rather bringing it well soaked, saturated with oil. The baken pieces mean small roasted cakes, the flour soaked in the pan then divided and baked, apparently to answer the limbs into which a burnt sacrifice was parted. He describes the later practice: the pontiff brought the whole tenth of flour each morning, sanctified it, halved it by the measure kept in the sanctuary, mingled three logs of oil with it, kneaded six cakes from each half, baked them a little and fried them with some of the oil, taking care they stood between baked and raw; then he parted the six into twelve, the number of the shewbread, and brought six at dawn and six at dusk. On the burning he makes it decency: unlike the laity's mincha, of which all but a handful fell to the minister, this the pontiff presented himself, and it would be unseemly to give a thing to God and eat it too — nor might a lesser priest touch it, being of lower rank than the man who offered; and the rule was not peculiar to the high priest but covered every meat offering a priest brought."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who brought this offering?",
-    "sides": [
-     {
-      "position": "the high priest and every common priest, but differently — the one daily, the other once at his consecration",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "the high priest only, since he alone of all the priests was anointed in later ages",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "those of Aaron’s sons who succeeded him, though some make the common priests offer it at their initiation too",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why might none of it be eaten?",
-    "sides": [
-     {
-      "position": "because it would be unseemly for the same man to present a thing to God and eat it, and no lesser priest could eat what a superior offered",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "because the rule marked the high perfection God required in the ministers of his sanctuary",
-      "holders": [
-       "Theodoret, as reported by Clarke"
-      ]
-     },
-     {
-      "position": "because no priest, being himself a sinner, could make atonement for himself, so his offering must teach him to look for salvation by Christ and not by his own service",
-      "holders": [
-       "Ainsworth, as preferred by Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "this is the offering of Aaron and of his sons, in the day when he is anointed",
-   "a meat offering perpetual, half of it in the morning, and half thereof at night",
-   "in a pan it shall be made with oil",
-   "every meat offering for the priest shall be wholly burnt: it shall not be eaten"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.38
-   }
-  }
- },
  "24": {
   "voices": [
+   "John Calvin",
+   "Matthew Henry",
+   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Keil and Delitzsch"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -608,38 +566,34 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill says rules are added to what went before, allows none but sacred persons to touch or eat the flesh, and holds the very dishes and knives reserved from common service, to keep up veneration for the sacrifice and for the one it typified; he reads the priest's eating as the sign that he bore the sin of the man who brought the offering, a type of Christ bearing his people's sins on the tree. Calvin is struck that the two offerings share a place at all. God took care that his people be left in no doubt, true religion being marked off from human imagining by this, that he himself prescribes what is to be done; and since the two differ, it would have been natural to kill them apart, had the mistake not been forestalled by assigning both one place — from which we learn that a single law suffices for worship, if men will not be wise in their own conceits. Yet he will not pretend to more than he has: Moses begins here to distinguish two Hebrew words he had used indifferently, and what the difference was Calvin says plainly he does not know, having seen the guesses of others and nothing certain."
+    "summary": "Calvin reads the fixed place and rule of the sin offering as showing that certainty in religion comes from God's mouth; Gill reads the priest's eating as typical of Christ bearing his people's sins."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry sees a figure in the ground itself, some thinking the north side typified the crucifying of Christ on Calvary, north of Jerusalem. He has the priest eat with his sons or other priests, after blood and fat had gone to God, and so bear the iniquity of the congregation. The rule about the blood he reads devotionally: such care teaches the regard we owe the blood of Christ, not to be counted common, and to be sprinkled on the conscience rather than the raiment. The broken vessel he takes for an admission of weakness — an earthen pot must be shattered and a brazen one scoured, the defilement clinging to the offering rather than being carried off, whereas the blood of Christ cleanses thoroughly, and after it no cleansing is needed."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke agrees on the north side of the altar, and notes how the priests' provision was abused, improper persons pressing into the office to secure a secular living, which he calls a horrible profanity. He ends with Ainsworth: since the offering figured him made sin for us, the washing and breaking teach a holy use of that mystery. Wesley draws the boundary: the rule covers offerings for the sins of rulers or people but not of priests, whose blood went into the tabernacle and whose flesh therefore might not be eaten."
+    "summary": "Henry reads the washing and the vessels as teaching reverence for Christ's blood, which thoroughly cleanses from all sin."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott marks the formula as opening not a new law so much as a fuller one, giving closer directions about the laity's sin offering, and adds that most holy assigns it to a class of sacrifices. He would render the clause the priest that expiateth sin by it, and explains that the flesh was food and part of their livelihood, the officiating priest being free to invite other priests and their sons as well as his household, though covetous priests are reproached for abusing the gift. He prefers the personal rendering, every one that toucheth the flesh, as earlier in the chapter, and describes what followed a splash of blood: a stain on the garment of priest or offerer was washed in the room appointed within the court, where a well supplied the sanctuary, so the blood should not be profaned outside the holy place — and the washing was the priest's office, not the layman's. Keil, whose note on the vessels stands here rather than at the verse prescribing them, gives the reason for both breaking and scouring: no part of the most holy flesh must be left clinging to a pot and desecrated when it is next used."
+    "summary": "Ellicott and Keil and Delitzsch read the eating and washing as keeping the most holy blood and flesh from profanation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the priest's eating as bearing the people's sin, and Ainsworth's reading of the washing as a call to holiness; Wesley and Poole read the sin offering as for rulers and people, not priests."
    }
   ],
   "debates": [
    {
-    "question": "What did the eating of the sin offering signify?",
+    "question": "What did the priest's eating signify?",
     "sides": [
      {
-      "position": "that the priest bore the sin of the man who brought it, a type of Christ bearing his people’s sins on the tree",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "that the priests bore the iniquity of the congregation, the flesh being given them as food for that end and as part of their livelihood",
+      "position": "His typically bearing the sin of the offerer",
       "holders": [
        "Henry",
+       "Gill",
+       "Clarke",
        "Ellicott"
       ]
      }
@@ -648,16 +602,17 @@
   ],
   "outliers": [],
   "themes": [
-   "in the place where the burnt offering is killed shall the sin offering be killed",
-   "the priest that offereth it for sin shall eat it",
-   "whatsoever shall touch the flesh thereof shall be holy",
-   "thou shalt wash that whereon it was sprinkled in the holy place"
+   "the law of the sin offering",
+   "where the burnt offering is killed",
+   "it is most holy",
+   "the priest shall eat it",
+   "garments sprinkled with blood"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -675,18 +630,21 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.22
    }
   }
  },
  "28": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
+   "Matthew Henry",
    "John Gill",
+   "Charles Ellicott",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "28-30",
   "pericope_label": "The broken vessel, who might eat, and the offering that must be burnt",
@@ -694,56 +652,38 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill has the earthen pot porous, so the liquor in which the offering was boiled might soak in and the smell be retained; and since such vessels cost little they were ordered broken. Where the pieces went the Jewish writers could not settle, thinking it indecent that vessels once put to holy uses should lie exposed, and unseemly that heaps of them should gather in the sanctuary — so, Gill says, they framed a miracle, and supposed the ground swallowed them. He says the meal was shared not by the single priest who offered but by his male children and those of other priests then on duty; and he traces where the excepted flesh was burnt, Ben Gersom putting it in a prepared place east of the court, though a later chapter makes clear it was carried out without the camp. Calvin sets the exception in its reason: private men atoned at less expense, only the greater altar in the court being sprinkled, but when the priest reconciled God to the whole people or to himself, that the intercession might be more effectual, he carried blood within the veil — from which the apostle infers, in an apt allusion, that the distinction of meats is abolished, the lesser altar hidden under the Law being now laid open, so that we eat no longer of the legal sacrifices, and since our one Priest has borne his blood into the sanctuary it remains only to go forth with him without the camp."
+    "summary": "Calvin and Gill read the burnt sin offerings as applied by the apostle to Christ, whose blood is in the sanctuary and whom we follow without the camp."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the three perpetuals of the chapter together — the meat offering, the fire and the burnt offering — and finds them reflected in the promise that Christ is able to save to the uttermost those who come to God by him, seeing he ever liveth to make intercession. As the meat offering was perpetual, our gratitude for innumerable mercies should be; as the burnt offering was perpetual, the sacrifice of our Lord is to be reckoned a perpetual offering, that men of every age may come to God through one ever living in his sacrificial character, shown even in heaven as the Lamb just slain before the throne; and as the altar fire was never to go out, so the influences of the Spirit in every member of the Church, and the flame of pure devotion in believing hearts, should be permanent and never slack. He also passes on Calmet's restriction, that the rule about vessels concerns those brought to the court by private men rather than those the priests kept for ordinary service. Wesley reasons from value as well as substance, that the metal pot was rinsed and not broken because God would not have a thing of worth needlessly wasted, and because a solid substance was less apt to drink in the moisture."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry reads the gospel as giving the right to eat of the altar that the law denied, and the comfort of the great propitiation."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott confirms the physical reason: Hebrew earthenware was unglazed, as common ware in the East still is, and would drink up the fat juices, which could not afterwards be washed out; in the second Temple the fragments were buried when they grew many. Brass took no juices, being solid, and adhering flesh came off by washing, the scouring with hot water and the rinsing with cold. He adds that the officiating priest could invite any other priests and their sons to the meal, and takes this for the practice behind the apostle's saying that we have an altar whereof they have no right to eat which serve the tabernacle; and he would render the last verse but rather than and, and corrects reconciling to making atonement for. Keil marks the limit: the flesh was boiled and eaten by the males among the priests alone, and only in the laity's offerings, since those for the high priest and the whole congregation, whose blood went into the tabernacle to complete the expiation, were not eaten but burnt."
-   }
-  ],
-  "debates": [
+    "summary": "Ellicott, Wesley, Poole and Keil and Delitzsch read the vessels broken or scoured to keep the most holy flesh from profanation, and the burnt sin offerings as those whose blood entered the sanctuary."
+   },
    {
-    "question": "Why must the earthen vessel be broken and the brazen only scoured?",
-    "sides": [
-     {
-      "position": "earthenware is porous and absorbs the juices, which cannot be washed out, while solid metal absorbs nothing and can be cleansed",
-      "holders": [
-       "Gill",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "the metal was spared because God would not have a thing of value needlessly wasted",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads the perpetual offerings as illuminating Christ's perpetual intercession and the believer's perpetual devotion."
    }
   ],
-  "outliers": [
-   {
-    "voice": "Clarke",
-    "claim": "gathers the chapter’s three perpetuals — the perpetual meat offering, the perpetual fire and the perpetual burnt offering — into a single reading of the promise that Christ saves to the uttermost, seeing he ever liveth to make intercession"
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the earthen vessel wherein it is sodden shall be broken",
-   "if it be sodden in a brasen pot, it shall be both scoured, and rinsed in water",
-   "all the males among the priests shall eat thereof: it is most holy",
-   "no sin offering, whereof any of the blood is brought into the tabernacle, shall be eaten"
+   "the earthen vessel shall be broken",
+   "scoured and rinsed",
+   "all the males among the priests",
+   "blood brought into the tabernacle",
+   "burnt in the fire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-19",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -761,7 +701,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.23
+    "expansion": 0.28
    }
   }
  }

@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 173 batches live, 0 written and awaiting review, 4 assigned, 33 open; 4743 of 6003 keys live.**
+**136 of 172 batches live, 0 written and awaiting review, 3 assigned, 33 open; 4743 of 5972 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,7 +158,6 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 241 | leviticus 1 (5); leviticus 2 (4); leviticus 3 (3); leviticus 4 (6); leviticus 5 (5); leviticus 6 (8) | 31 | assigned | B - Reader helper, 2026-12-24 |
 | 242 | leviticus 7 (11); leviticus 8 (10); leviticus 9 (5); leviticus 10 (7) | 33 | assigned | B - Reader helper, 2026-12-24 |
 | 243 | leviticus 11 (15); leviticus 12 (2); leviticus 13 (10); leviticus 14 (12) | 39 | assigned | B - Reader helper, 2026-12-24 |
 | 244 | leviticus 15 (5); leviticus 16 (5); leviticus 17 (3); leviticus 18 (9); leviticus 19 (11); leviticus 20 (6) | 39 | assigned | B - Reader helper, 2026-12-24 |
