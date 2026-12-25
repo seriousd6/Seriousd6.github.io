@@ -1,7 +1,792 @@
 {
  "1": {
   "voices": [
+   "Matthew Henry",
    "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: Jehoiada a man of prudence and secrecy; the dark night and the brighter day; God’s oath to David"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: the Kings and Chronicles accounts are extracts from a fuller narrative, one stressing the guard and one the Levites Charles Ellicott: Jehoiada showed himself bold; the names of the five captains are added Jamieson, Fausset and Brown: the five officers of the guard were disaffected to Athaliah"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: only the captains he most trusted; the chapter is taken from Kings"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Jehoiada in the seventh year",
+   "the five captains of hundreds",
+   "the covenant",
+   "after six years of usurpation"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.25
+   }
+  }
+ },
+ "2": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown: a secret oath of the leading men; Israel means Judah and Benjamin; a festival as the cover Keil and Delitzsch: the centurions summoned the Levites and the heads of houses to Jerusalem Charles Ellicott: the Chronicler supplemented Kings from other sources, perhaps Levitical traditions"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: Levites gathered on pretence of a feast; Israel includes men of the other tribes"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: the Levites and chiefs came at his call; the command of wisdom and virtue"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "gathering the Levites out of Judah",
+   "the chiefs of the fathers",
+   "a festival as cover",
+   "the Chronicler’s further sources"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.79
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott: the congregation, the compact and the Nathan oracle behind as the Lord hath said Keil and Delitzsch: the covenant made in the house of God, with Jehoiada’s declaration"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: Jehoiada acted from the word of God and the divine entail of the crown"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the covenant with the king",
+   "the king’s son shall reign",
+   "the promise to David"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.17
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Charles Ellicott: priests and Levites served in weekly courses; the king’s house is the temporary dwelling in the Temple; the part of the priests and Levites Keil and Delitzsch: the two accounts supplement each other; Levites in their courses under the centurions of the royal guard Jamieson, Fausset and Brown: the people in three bodies, guards for the king and the doors"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: the doors of Sur and those adjoining"
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who were the guards posted by Jehoiada?",
+    "positions": [
+     {
+      "view": "Levites in their weekly courses, with the centurions of the royal guard commanding and some royal satellites among them",
+      "held_by": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "view": "Priests and Levites in a movement their own head began, the account stressing their part",
+      "held_by": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the courses of priests and Levites",
+   "the three divisions",
+   "the doors of the Temple",
+   "the king’s house"
+  ],
+  "excluded_note": "Keil and Delitzsch’s block (about 2,700 words) is mostly a point-by-point answer to critics on where the guards stood; only his reading that the two accounts supplement each other and that Levites and the royal guard served together under the centurions is used.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.14
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott: the gate of the foundation is the Sur of Kings; the courts written from a strict legalist’s view Keil and Delitzsch: all the people in the courts generalises the relieved guards in Kings"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "John Wesley: the foundation gate is the east gate, lower than the others"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: two readings of the courts"
+   }
+  ],
+  "debates": [
+   {
+    "question": "What are the courts of verse 5?",
+    "positions": [
+     {
+      "view": "The two courts, priests’ and people’s",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "The court of the people, the plural for its amplitude",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the gate of the foundation",
+   "all the people in the courts",
+   "the king’s house"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Matthew Poole"
+  ],
+  "excluded_note": "Poole’s note on the east gate repeats Wesley’s; only his two readings of the courts are used.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.85
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott: an emphatic repetition of the order that the people stay in the courts; Kings has a different clause Keil and Delitzsch: the house of the LORD is the holy place and most holy, the people keep to the courts"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: the watch of the Lord guards against a violent entry to seize the king"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: Jehoiada a man of religion who kept sacred things unprofaned"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "none but priests and Levites enter",
+   "the watch of the Lord",
+   "holy things not profaned"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.58
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "unanimous",
+    "summary": "Charles Ellicott: the Levites and the royal guard acted together under the five centurions Keil and Delitzsch: the Levites are the guards of verses 4 and 5; compass means posting guards at gate and courts"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Levites compass the king",
+   "death to whoever enters",
+   "be with the king"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Ellicott’s lexical remark on the rare Hebrew word and his list of manuscript readings are not used; his reading of the Levites and the royal guard is used.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.58
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch: the Levites and all Judah in its chiefs; the courses had not been dismissed Charles Ellicott: the courses whose week was over were kept as auxiliaries Jamieson, Fausset and Brown: Jehoiada needed the largest disposable force"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: all the trusted kept the secret till it was done"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the Levites and all Judah",
+   "the courses not dismissed",
+   "a kept secret"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Keil and Delitzsch"
+  ],
+  "excluded_note": "Keil and Delitzsch’s note on the Levites, all Judah and the courses is used; his remarks on the Hebrew forms are not.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.77
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "unanimous",
+    "summary": "Charles Ellicott: the verse is nearly the same as Kings, with spears for spear and the bucklers added Jamieson, Fausset and Brown: the unarmed captains were armed from David’s armory Keil and Delitzsch: David’s offerings given to the captains who came without weapons"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "David’s spears and shields",
+   "the temple armory"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.93
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Charles Ellicott: the people are the armed body round the king; weapon read as missiles or arms"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the armed ring round the king",
+   "from the right side to the left"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.47
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown: the testimony as regalia, or a roll of the law as sceptre, or laid on the head; Long live the king Charles Ellicott: the crown and the law; the priests anointed him Keil and Delitzsch: Jehoiada and his sons named as those who made him king"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "John Wesley: Zechariah among the sons who anointed him and was later slain"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: Zechariah among the sons"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: Jehoiada’s resolution; the ingratitude toward Zechariah"
+   }
+  ],
+  "debates": [
+   {
+    "question": "What was the testimony given to the king?",
+    "positions": [
+     {
+      "view": "The regalia, especially the bracelet",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "view": "A roll containing a copy of the law held as a sceptre",
+      "held_by": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "view": "The book of the law laid on his head",
+      "held_by": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the crown and the testimony",
+   "the anointing by Jehoiada and his sons",
+   "Zechariah among the sons",
+   "God save the king"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.91
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown: the noise drew her; her jealous suspicion since one prince had escaped Charles Ellicott: the people, the Couriers and those acclaiming the king Keil and Delitzsch: the slaughter of Athaliah follows Kings; the Chronicle adds the singing"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: she ventured into the house of the Lord imagining her interest better than it was"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Athaliah hears the noise",
+   "the usurper in the temple court"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Matthew Henry",
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Henry’s single block comments on verses 12 to 21; each part is used on the key it comments on, and here only his remark on Athaliah’s venturing into the house is used. Ellicott’s note is mostly a comparison of the Hebrew with Kings; only his rendering of the noise is used.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "13": {
+  "voices": [
+   "Matthew Henry",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: the people’s joy at a rod from the stem of Jesse; nobody sided with Athaliah"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "John Wesley: the people rejoiced to see a king of David’s house"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown: the king stood in the people’s court, perhaps on Solomon’s brazen scaffold Charles Ellicott: the singers and the men who led the chanting"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the king at his pillar",
+   "the people rejoicing",
+   "Treason, Treason"
+  ],
+  "thin": true,
+  "excluded_voices": [
+   "Charles Ellicott"
+  ],
+  "excluded_note": "Ellicott’s comparisons of the Hebrew, the Septuagint and Vulgate readings with Kings are not used; his rendering of the singers is used.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.98
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott"
@@ -10,232 +795,86 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil sets the scene after six years of hiding and reads the account beside the fuller Kings narrative; Ellicott parses 'strengthened himself' and the Chronicler's added captain-names as his characteristic style."
+    "summary": "Jamieson, Fausset and Brown: she was taken out of the temple grounds and put to death Charles Ellicott: brought out for commanded; make her go out between the ranks"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Matthew Henry turns the notice into a hymn of restored providence and draws Jehoiada in five strokes — prudence, interest, faith, religion, resolution."
+    "summary": "Matthew Henry: Jehoiada ordered it as protector; the temple not disgraced by her blood"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke lays out the chapter's course and refers the reader to the parallel at 2 Kings 11:4."
+    "summary": "Adam Clarke: whoever takes her part is to be slain"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the end of Athaliah's usurpation",
-   "Jehoiada the high priest",
-   "the Davidic throne preserved",
-   "the Chronicler beside Kings"
+   "have her forth of the ranges",
+   "slay her not in the house of the Lord"
   ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "John Gill is absent from voices for this pericope and rightly so: his block in catena key 1 is pure cross-reference boilerplate — “The contents of this chapter are the same with and need no other explanation than what may be found in the notes there” — followed by seventeen empty “See Gill on .” stubs whose targets did not survive the scrape. Nothing of his can be carried here. Not declared as excluded_voices: the block is genuine Gill, merely emptied of its content upstream.",
-    "expansion": 0.42
-   }
-  }
- },
- "2": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks vv.2-3 as the Chronicler's own addition, the Levites' role absent from Kings, defending the fuller record as supplement not invention; Keil reads the gathering as the first stage of a carefully laid plan."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "gathering the Levites and clan-heads",
-   "the Chronicler's sources",
-   "a national covenant act",
-   "the breadth of the restoration"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.03
-   }
-  }
- },
- "3": {
-  "voices": [
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott identifies the covenanting parties, renders the priest's words as an acclamation, and grounds 'as the LORD hath said' in Nathan's oracle (2 Samuel 7)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the divine entail of the crown the spring of Jehoiada's faith — 'the king's son must reign, as the Lord hath said.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the covenant in the house of God",
-   "the Davidic promise",
-   "Nathan's oracle",
-   "the king's son must reign"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 4.53
-   }
-  }
- },
- "4": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott weighs the Chronicler's added 'priests and Levites' against the guardsmen of Kings, defending him from the charge of arbitrary alteration; Keil follows Bertheau's reconstruction of the three bands of the guard."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Jehoiada's battle-order",
-   "priests and Levites",
-   "the Chronicler and Kings",
-   "the sabbath changeover"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "Misfiled JFB residue declared (2 Kings 7: Jehoram's suspicions and the scouts).",
-    "expansion": 0.99
-   }
-  },
+  "thin": true,
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
-  ]
+  ],
+  "excluded_note": "Jamieson, Fausset and Brown’s note covers verses 14 and 15; its first sentence is used here and the rest on the key for verse 15.",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.51
+   }
+  }
  },
- "5": {
+ "15": {
   "voices": [
-   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "John Wesley"
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott fixes the gate of the foundation (the Sur of Kings) and reads 'all the people in the courts' as the strict legalist's reserve of the holy house to the priests; Keil identifies the Levite-guards and equates the death-penalty clause with Kings."
+    "summary": "Jamieson, Fausset and Brown: the horse gate led to the king’s horse house or hippodrome southeast of the temple, near the valley of Kedron Charles Ellicott: they made way for her on both sides; the entry of the horses"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley locates the gate of the foundation as the lower east gate at the foot of the steps from palace to temple."
+    "summary": "Adam Clarke: refers the horse-gate to his note on Kings"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the disposition of the guard",
-   "the gate of the foundation",
-   "the sanctity of the temple",
-   "court and sanctuary"
+   "the horse gate",
+   "Athaliah slain outside the temple"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -253,95 +892,60 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.22
+    "expansion": 1.86
    }
   }
  },
- "6": {
+ "16": {
   "voices": [
-   "Charles Ellicott",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
    "Keil and Delitzsch",
+   "Charles Ellicott",
    "Matthew Henry"
   ],
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke: the high priest represented God in the covenant John Wesley: him is the Lord, as Kings says"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: between him the Lord, or between himself; the people to root out false worship"
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott notes the verse has no counterpart in Kings and reads the 'watch of the LORD' as a watch of reverence against entering the sanctuary; Keil grounds the whole arrangement in consecration, not rank."
+    "summary": "Keil and Delitzsch: between himself the high priest as representative of Jehovah Charles Ellicott: the Kings wording and the clause on limits to the royal prerogative"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry makes it the crown of his praise of Jehoiada: 'Never let sacred things be profaned, no, not for the support of civil rights.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "holiness of the house",
-   "none but the consecrated",
-   "reverence over expedience",
-   "keeping the watch of the LORD"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 3.37
-   }
-  }
- },
- "7": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott rebuts Thenius's charge that the Chronicler turned guardsmen into Levites, proposing a combination of guard and temple-warders; Keil simply equates the Levites with the stationed guards."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry presses the reverence that keeps the king safe within a wall of consecrated men and the sanctuary unprofaned."
+    "summary": "Matthew Henry: the tripartite covenant, with Jehoiada as a sort of mediator as Moses was"
    }
   ],
   "debates": [
    {
-    "question": "Did the Chronicler turn the royal guardsmen into Levites to glorify the priesthood?",
-    "sides": [
+    "question": "Who is meant by the \"him\" of the covenant?",
+    "positions": [
      {
-      "position": "Yes — a pious substitution diverting to the priesthood the honour that belonged to the Praetorians",
-      "holders": [
-       "Thenius (as reported by Ellicott)"
+      "view": "The Lord, with the high priest as his representative",
+      "held_by": [
+       "Adam Clarke",
+       "John Wesley",
+       "Matthew Poole",
+       "Keil and Delitzsch",
+       "Charles Ellicott",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "No — Jehoiada combined the royal guard with the Levitical warders, and both really shared the day",
-      "holders": [
-       "Ellicott",
-       "Keil and Delitzsch"
+      "view": "Jehoiada himself, taking the bond upon himself so the people could see it",
+      "held_by": [
+       "Matthew Poole"
       ]
      }
     ]
@@ -349,16 +953,203 @@
   ],
   "outliers": [],
   "themes": [
-   "the guard around the king",
-   "Levites and guardsmen combined",
-   "defence of the Chronicler",
-   "reverence in the tumult"
+   "the covenant that they should be the Lord’s people",
+   "the high priest as representative",
+   "limits on the king"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.82
+   }
+  }
+ },
+ "17": {
+  "voices": [
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Adam Clarke"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: destroying Baal’s worship was the other half of the work; God’s command against seducers to idolatry"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Charles Ellicott: pulled down; altars and images broken in pieces"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Adam Clarke: the Targum calls Mattan priestling"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the house of Baal broken down",
+   "Mattan slain before the altars"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 2.57
+   }
+  }
+ },
+ "18": {
+  "voices": [
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott: the high priest restored the temple services as David arranged them Keil and Delitzsch: the old arrangement of worship as David settled it was brought back"
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "John Wesley: he restored the priests and Levites to their offices"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: restored to their places or to the exercise of their offices"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: the neglected temple service revived; rejoicing in the atonement"
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does putting the offices into the hand of the priests mean?",
+    "positions": [
+     {
+      "view": "Restoring them to places and offices given to others",
+      "held_by": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "view": "Restoring them to the exercise of offices they had been hindered from",
+      "held_by": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the offices of the house of the Lord",
+   "David’s courses",
+   "burnt offerings with rejoicing and singing"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.35
+   }
+  }
+ },
+ "19": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Charles Ellicott: the porters stationed at the gates; the rule against the unclean"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Henry: the porters kept the ceremonially unclean from the courts, as David ordered"
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "porters at the gates",
+   "none unclean to enter"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -380,723 +1171,42 @@
    }
   }
  },
- "8": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Ellicott explain the retained courses — the outgoing week's Levites detained to double the guard at the sabbath changeover — a shrewd, lawful muster."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marvels that so many kept the secret till it was executed, fulfilling Eccl. 9:17, 'the words of the wise are heard in quiet.'"
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "obedience to Jehoiada",
-   "the courses not dismissed",
-   "secrecy kept",
-   "the words of the wise heard in quiet"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.31
-   }
-  }
- },
- "9": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Adam Clarke"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes the Chronicler's added bucklers and plural 'spears,' the arms marked by the article as David's own; Keil observes Jehoiada armed the guard from David's offerings laid up in the temple."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke refers the reader to the parallel notice of the spears and bucklers at 2 Kings 11:10."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "David's weapons",
-   "the temple's dedicated arms",
-   "arming the guard",
-   "the Chronicler's additions"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.38
-   }
-  }
- },
- "10": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott insists 'the people' here are the armed guard, not the congregation, ranged from the right of the house to the left by the altar; Keil takes them as the Levite-guards closed into a protecting ring for the king's appearing."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the armed ring around the king",
-   "the people as the guard",
-   "the boy-king in the open",
-   "the altar at his side"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 5.05
-   }
-  }
- },
- "11": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Wesley",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott parses the crown (nezer) and the testimony (eduth, the law), leaving open whether the testimony was a scroll about the diadem or a law-book put in the king's hand; Keil marks the priests named as the anointers."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke glosses 'God save the king' as 'May the king live!'; Wesley names Zechariah among the anointing sons whom Joash would later slay."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sharpens the irony that Zechariah helped crown the man who would one day have him stoned in the temple court."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the crown and the testimony",
-   "anointing by the priests",
-   "the law given to the king",
-   "the tragic irony of Zechariah"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 2.63
-   }
-  }
- },
- "12": {
-  "voices": [
-   "Matthew Henry",
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sets the people's joy — a rod from the stem of Jesse — against Athaliah running upon the point of the sword of justice, deceived by the pride of her heart."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil frames the slaughter as in Kings and notes the Chronicler's added singers; Ellicott renders the 'noise' the queen heard as people, couriers, and acclaimers."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the people's joy",
-   "the rod from the stem of Jesse",
-   "Athaliah drawn to her ruin",
-   "the arch-traitor cries treason"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.42
-   }
-  }
- },
- "13": {
-  "voices": [
-   "Charles Ellicott",
-   "John Wesley",
-   "Matthew Henry",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the king upon his 'stand' and marks the Chronicler's characteristic addition of the Levitical musicians and 'those who taught to praise'; Keil gathers the verses under Athaliah's slaughter."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley echoes the wonder of a king of David's house, a rod from the stem of Jesse long despaired of."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts the national gladness with the solitary fury of Athaliah, who rent her clothes while none stood with her."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the king on his pillar",
-   "the Chronicler's Levitical music",
-   "Athaliah rends her clothes",
-   "the promise she could not kill"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.15
-   }
-  }
- },
- "14": {
-  "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott follows Kings closely, rendering 'have her forth of the ranges' as leading her out between the ranks and 'slay her not' as an emphatic prohibition; Keil keeps the verse in the course of the slaughter."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads the order against her partisans as a plain measure of security for the revolution."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the care not to slay her in the house the heart of the verse: the sacred place must not be so disgraced, nor the wicked woman so honoured."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Jehoiada's order",
-   "led out through the ranks",
-   "the sanctuary not defiled",
-   "justice fenced by reverence"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 3.3
-   }
-  }
- },
- "15": {
-  "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott corrects 'laid hands on her' to 'made way for her on both sides,' the guards parting to hurry her out to the horse gate by the king's house; Keil keeps the notice as the close of the slaughter."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke glosses the horse gate and refers to the parallel at 2 Kings 11:16."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks only that the sentence, once given, was done immediately."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the horse gate by the king's house",
-   "made way for her on both sides",
-   "measured justice",
-   "dying where she usurped"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 5.13
-   }
-  }
- },
- "16": {
-  "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Henry",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes the 'him' as the high priest representing Jehovah, avoiding the irreverence of making God a direct co-partner, and notes the omitted king-people clause on royal prerogative; Keil groups the covenant with the reforms that follow."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the priest as God's representative; Wesley glosses 'him' directly as the LORD, per the parallel."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry expounds a tripartite indenture with one intent — that they should be the LORD's people — with Jehoiada as mediator like Moses."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who is the 'him' of the covenant 'between him and the people and the king'?",
-    "sides": [
-     {
-      "position": "the high priest Jehoiada, standing as God's representative in the compact",
-      "holders": [
-       "Ellicott",
-       "Clarke",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "the LORD himself, named by the pronoun, as the parallel in Kings expressly puts it",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the covenant renewed",
-   "the priest as mediator",
-   "a people for the LORD",
-   "limits on royal power"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "note": "Grade B -> A (ttr 0.5544 -> 0.5850) by tightening repeated vocabulary only — “people” ran to thirteen occurrences, and Henry's threefold indenture restated it four times in one sentence. All three parties of his covenant and every attribution stand. Misfiled JFB residue declared (2 Kings 8: the Shunammite's land).",
-    "expansion": 1.97
-   }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "17": {
-  "voices": [
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the razing of Baal's house the truer half of the work — the usurper of God's right cast down as well as the usurper of the king's — grounding Mattan's death in Deut. 13."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke notes the Targum's refusal to call Mattan a 'priest,' naming him only a cumera, a priestling."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott attends to the verbs of demolition and the 'thoroughly' of Kings; Keil sets the destruction as the middle term of the reformation."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Baal's house pulled down",
-   "Mattan the priest slain",
-   "throne and altar",
-   "reformation not merely political"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.76
-   }
-  }
- },
- "18": {
-  "voices": [
-   "Charles Ellicott",
-   "John Wesley",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads vv.18-19 as the Chronicler's characteristic expansion, Jehoiada restoring the Davidic courses and services neglected under Athaliah; Keil groups it with the acts of restoration."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley glosses the Hebrew idiom: Jehoiada 'put the offices into the hand' of the priests and Levites, restoring them to their office."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the two authorities — Moses for the sacrifice, David for the song — and the joy of restored worship (Rom. 5:11)."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "temple service restored",
-   "Moses for sacrifice, David for song",
-   "the joy of worship",
-   "the Chronicler's Levitical interest"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.93
-   }
-  }
- },
- "19": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott ties the porters to David's appointment and the exclusion of the unclean to the Mosaic purity laws; Keil keeps the notice in the run of restorations."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the porters as ministers of holiness, set to keep the ceremonially unclean from the temple courts, by David's own order."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the porters at the gates",
-   "the unclean excluded",
-   "holiness guarded daily",
-   "reform by return to David's pattern"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 8.74
-   }
-  }
- },
  "20": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sorts the escort — nobles and governors for the obscure Carians and couriers of Kings — and identifies the high gate with the couriers' gate; Keil keeps the enthronement in the sequence of the parallel."
+    "prevalence": "single",
+    "summary": "Charles Ellicott: the nobles and governors; the High Gate as the grand entrance to the palace"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Matthew Poole: the high gate of the court leading to the king’s palace"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the procession as the re-establishment of civil government, the king set on the throne to rule through Jehoiada his guardian while yet a child."
+    "summary": "Matthew Henry: the king seated in state, the revolution perfected"
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the king brought to the throne",
-   "from temple to palace",
-   "the civil government re-established",
-   "the breadth of consent"
+   "the king brought down to the palace",
+   "the high gate",
+   "the throne of the kingdom"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1114,7 +1224,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.4
+    "expansion": 1.06
    }
   }
  },
@@ -1122,44 +1232,37 @@
   "voices": [
    "Adam Clarke",
    "John Wesley",
-   "Matthew Henry",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke notes the quiet city with no counter-revolution and relays the Targum's legend of the miraculous Davidic crown; Wesley reads the general joy and the quiet of the rest."
+    "summary": "Adam Clarke: the city was quiet because there was no counter-revolution John Wesley: the generality rejoiced and the rest made no opposition"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry (with Wesley) lifts the close into a figure of the soul: when the Son of David is enthroned, all within is quiet and springs of joy are opened."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil lets the notice stand as the settled end of the account, the rest that follows Athaliah's removal."
+    "summary": "Matthew Henry: the revolution was perfected and the people rejoiced"
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Relays the Targum's legend of the miraculous Davidic crown — taken from the Ammonite king, set with a loadstone engraven with the divine Name and weighing a talent of gold, which none but David's seed could bear — reported, not adopted, as a witness to the conviction that the throne belonged to David's line alone."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the city quiet, no counter-revolution",
-   "the Targum's legendary crown",
-   "the Son of David enthroned",
-   "joy and rest after tyranny"
+   "the people rejoice",
+   "the city quiet",
+   "the Son of David enthroned in the soul"
   ],
+  "thin": true,
+  "excluded_voices": [
+   "Adam Clarke"
+  ],
+  "excluded_note": "Clarke’s note is mostly the Targum’s story of the crown of Joash, cut for length; only his opening line is used.",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1177,8 +1280,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Corrected a name substitution: Clarke's block credits the legend to “Jarchi” and the prose had “Rashi”. They are the same commentator and Rashi is the standard modern name, but Clarke did not write it, so the prose was putting a word in his mouth. Same class as the Blair and England cases — correct in fact, absent from the source.",
-    "expansion": 1.71
+    "expansion": 0.46
    }
   }
  }
