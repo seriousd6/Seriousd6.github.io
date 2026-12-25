@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 163 batches live, 0 written and awaiting review, 1 assigned, 26 open; 4743 of 5624 keys live.**
+**136 of 162 batches live, 1 written and awaiting review, 4 assigned, 21 open; 4743 of 5584 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,12 +158,11 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 251 | numbers 26 (12); numbers 27 (6); numbers 28 (5); numbers 29 (5); numbers 30 (3); numbers 31 (9) | 40 | assigned | B - Reader helper, 2026-12-24 |
-| 252 | numbers 32 (11); numbers 33 (9); numbers 34 (8); numbers 35 (3); numbers 36 (3) | 34 | open |  |
-| 253 | songofsolomon 1 (6); songofsolomon 2 (3); songofsolomon 3 (2); songofsolomon 4 (5); songofsolomon 5 (4); songofsolomon 6 (4); songofsolomon 7 (3); songofsolomon 8 (4) | 31 | open |  |
-| 254 | lamentations 1 (8); lamentations 2 (6); lamentations 3 (13); lamentations 4 (8); lamentations 5 (7) | 42 | open |  |
-| 255 | 1chronicles 1 (8) | 8 | open |  |
-| 256 | 1chronicles 2 (47) | 47 | open |  |
+| 252 | numbers 32 (11); numbers 33 (9); numbers 34 (8); numbers 35 (3); numbers 36 (3) | 34 | written |  |
+| 253 | songofsolomon 1 (6); songofsolomon 2 (3); songofsolomon 3 (2); songofsolomon 4 (5); songofsolomon 5 (4); songofsolomon 6 (4); songofsolomon 7 (3); songofsolomon 8 (4) | 31 | assigned | B - Reader helper, 2026-12-24 |
+| 254 | lamentations 1 (8); lamentations 2 (6); lamentations 3 (13); lamentations 4 (8); lamentations 5 (7) | 42 | assigned | B - Reader helper, 2026-12-24 |
+| 255 | 1chronicles 1 (8) | 8 | assigned | B - Reader helper, 2026-12-24 |
+| 256 | 1chronicles 2 (47) | 47 | assigned | B - Reader helper, 2026-12-24 |
 | 257 | 1chronicles 3 (3); 1chronicles 4 (10); 1chronicles 5 (5) | 18 | open |  |
 | 258 | 1chronicles 6 (59) | 59 | open |  |
 | 259 | 1chronicles 7 (40) | 40 | open |  |

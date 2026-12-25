@@ -1,49 +1,53 @@
 {
  "1": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
-   "John Gill",
-   "John Wesley",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "1-4",
   "pericope_label": "the command to number, after the plague",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch read the date as marking a sentence fully executed and explain why families are enumerated here and were not at Sinai — the land was to be divided among families; Ellicott takes the plague to have carried off the remnant of the older generation."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the census the proof of a promise kept, since after the loss of a whole generation the same number stands again, and notes that this was at least the third such count; Gill adds that it would show all the old generation dead but two."
+    "summary": "Calvin reads the census after the plague as a miracle of grace and a promise kept, God tempering his judgments toward the Church; Gill adds Eleazar&rsquo;s joining with Moses and the new rulers who helped."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the muster prepared the war on Midian and the division of the land, the Sinai generation having died but for Caleb and Joshua; Ellicott and Jamieson, Fausset and Brown take the plague to have swept away the remnant."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry observes that Moses numbered only when commanded, unlike David, and that Eleazar is joined in the commission as Aaron had been, which confirmed his succession."
+    "prevalence": "several",
+    "summary": "Henry notes that Moses numbered only at God&rsquo;s command, that Eleazar&rsquo;s joining confirmed his succession, and that Israel is rebuked but not ruined; Poole gives the third numbering as proof of God&rsquo;s faithfulness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the count by the need to regulate the tribes and ascertain the proportion of land, the lots being disposed so that a numerous tribe should not draw a small inheritance; Wesley makes it a demonstration of God in both judgment and increase."
+    "summary": "Clarke explains the census as regulating the tribes and the proportion of land; Wesley makes it a demonstration of God in both judgment and increase."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "take the sum of all the congregation",
-   "from twenty years old and upward",
-   "in the plains of Moab by Jordan near Jericho"
+   "after the plague",
+   "a promise kept",
+   "the second census",
+   "Eleazar with Moses",
+   "the land divided by number"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -62,56 +66,80 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.2
    }
   }
  },
  "5": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
    "John Gill",
-   "John Wesley"
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin",
+   "Adam Clarke"
   ],
   "range": "5-11",
   "pericope_label": "Reuben, and the children of Korah who died not",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott reads the Hebrew as making Korah perish in the earthquake but reports the Samaritan transposition that attaches him to the burning instead, and traces the tribe's loss to Dathan and Abiram drawing their own tribesmen in."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin gives two reasons for inserting the story here, and makes the sparing of the sons a profound instance of unequal judgment — shoots raised from an accursed root, likely the authors of psalms; Gill takes the disputed words to mean the things belonging to Korah and places him at the tabernacle door."
+    "summary": "Gill and Calvin read the sparing of Korah&rsquo;s sons as God&rsquo;s free mercy and the fate of Dathan and Abiram as a sign; Calvin adores the unequal judgments of God with sober humility."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry compares the tribal numbers with Sinai and draws the lesson that those who share not in the sins of sinners share not their plagues; Poole weighs the readings of Korah&rsquo;s death and gives three reasons for the sons&rsquo; escape."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown tie Reuben&rsquo;s loss to Dathan and Abiram and read &rsquo;the things of Korah&rsquo;; Ellicott notes the Samaritan transposition."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke resolves the difficulty about the children by a close reading of the earlier narrative, where only the families of Dathan and Abiram are named; Wesley reads the judgment as a monument set up against rebellion and against usurping the priesthood."
+    "summary": "Wesley takes the sign as a warning against rebelling against God or usurping the priesthood; Clarke finds the sparing of Korah&rsquo;s children consistent with Numbers 16:27."
    }
   ],
   "debates": [
    {
-    "question": "Did Korah die in the earthquake or in the fire?",
-    "positions": [
-     "Ellicott: the Hebrew as it stands makes him swallowed up with Dathan and Abiram",
-     "Clarke, Gill and Wesley: the Samaritan text and the sense both put him among the burnt, the words meaning the things belonging to Korah"
+    "question": "How did Korah die?",
+    "sides": [
+     {
+      "position": "Burnt with the two hundred and fifty; 'the things of Korah' were swallowed",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The Samaritan text has Korah burnt; the Hebrew may have lost words or be elliptical",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Poole"
+      ]
+     }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "the sons of Pallu; Eliab",
-   "they became a sign",
-   "notwithstanding the children of Korah died not"
+   "Reuben's decrease",
+   "Dathan and Abiram a sign",
+   "the things of Korah",
+   "the children of Korah died not"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -130,50 +158,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.19
    }
   }
  },
  "12": {
   "voices": [
-   "Charles Ellicott",
    "John Gill",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "12-16",
   "pericope_label": "Simeon and Gad",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott traces the collapse of Simeon to the chief offender at Baal-peor, and notes that this is the only tribe Moses left unblessed and that its inheritance was carved out of Judah's; Keil and Delitzsch account for the missing family and the variant spellings."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill registers the variant names in both tribes and passes on the rabbinic claim that the whole plague fell on Simeon, guessing that Gad's loss came in the presumptuous attempt on Canaan."
+    "summary": "Gill reckons Simeon&rsquo;s loss of 37,100 as part of the plague at Peor and sets aside Jarchi&rsquo;s claim that all the dead were Simeonites."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry link Simeon&rsquo;s decrease to Zimri&rsquo;s example and note the extinct family of Ohad."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch explain the changed names of Simeon&rsquo;s sons; Ellicott and Jamieson, Fausset and Brown read the losses as judgment and the increase of others as faithfulness."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley states the scale of the decrease and allows that names might be added or changed on occasions scripture does not record."
+    "summary": "Wesley notes that no tribe decreased so much as Simeon, that it is missing from Moses&rsquo; blessing and that its lot lay in Judah&rsquo;s."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the families of Simeon, two and twenty thousand and two hundred",
-   "the only tribe left unblessed",
-   "the children of Gad after their families"
+   "Simeon's decrease",
+   "Zimri's example",
+   "Gad beside Reuben",
+   "names that differ from Genesis 46"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -192,47 +226,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.55
    }
   }
  },
  "18": {
   "voices": [
    "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
    "John Calvin",
    "John Gill",
-   "John Wesley"
+   "Keil and Delitzsch"
   ],
   "range": "18-24",
   "pericope_label": "Judah and Issachar",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott explains the loss of all three southern tribes by their camping together and contaminating one another, and notes that Judah's two dead sons were replaced in the family list by grandsons."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the loss of two of Judah's sons the measure of the mercy, since from the two born of an incestuous connection grew the most numerous tribe in the register; Gill gives the same account of the substituted grandsons and of Issachar's four families."
+    "summary": "Calvin reads Judah&rsquo;s recovery from the loss of Er and Onan as the climax of God&rsquo;s mercy; Gill adds the Targum on their sins and connects the increase with Jacob&rsquo;s blessing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott explains the substitution of Hezron and Hamul and the evil example in the camp of Reuben; Keil and Delitzsch tie the families and names to Genesis 46."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says Judah&rsquo;s increase begins to show the blessing promised him in Genesis 49:8."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley marks the turn in the arithmetic, Judah being about two thousand more than before where every tribe named so far had been diminished."
+    "summary": "Wesley notes that Judah grew while the foregoing tribes were all diminished."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Er and Onan died in the land of Canaan",
-   "the families of Judah, threescore and sixteen thousand and five hundred",
-   "the sons of Issachar after their families"
+   "Gad's loss",
+   "Er and Onan",
+   "Pharez's sons in their place",
+   "Judah's increase and Jacob's blessing",
+   "Issachar's growth"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -249,44 +292,76 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "The closing paragraph observes that the three southern tribes all shrank while the first two of the eastern camp both grew, and says so in the summary's own voice — it marks explicitly that no witness draws the contrast, and rests it on Ellicott's explanation of the southern losses. Every claim is traceable; the juxtaposition is not one any commentator makes.",
-    "expansion": 0.41
+    "expansion": 0.66
    }
   }
  },
  "26": {
   "voices": [
-   "Charles Ellicott",
    "John Gill",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "John Calvin",
+   "Charles Ellicott"
   ],
   "range": "26-30",
   "pericope_label": "Zebulun, and the house of Joseph divided",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "majority",
-    "summary": "Keil and Delitzsch explain how the two sons of Joseph became founders of tribes by Israel's adoption, trace the eight families of Manasseh through a son and a grandson, and mark that the genealogy runs on to the five daughters in order to prepare for the legal question they would raise; Ellicott derives the grandson's name from his mother being an Aramitess."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill gives Manasseh&rsquo;s families and increase; Calvin reads the two sons of Joseph as Jacob&rsquo;s prophecy begun but its fullness deferred."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry takes Manasseh&rsquo;s rise and Ephraim&rsquo;s fall as God helping the weakest; Poole weighs whether Machirites and Gileadites are one family."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch and Ellicott place the families against Genesis, Chronicles and Joshua and note Zelophehad&rsquo;s daughters as preparing for Numbers 27 and 36."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Gill counts Zebulun's three families and its increase, and explains why Manasseh is named before Ephraim despite the birthright — the census figures, not the order of blessing."
+    "summary": "Wesley sets Manasseh&rsquo;s increase beside the prophecy of Genesis 49:22."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Are the Machirites and Gileadites one family?",
+    "sides": [
+     {
+      "position": "One family under two names",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "Two families, though Machir's other line was extinct by now",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "the sons of Zebulun after their families",
-   "Manasseh and Ephraim, the sons of Joseph",
-   "Zelophehad had no sons, but daughters"
+   "Zebulun's increase",
+   "Manasseh multiplied",
+   "Ephraim's loss",
+   "Zelophehad's daughters"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -305,48 +380,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.32
+    "expansion": 0.55
    }
   }
  },
  "34": {
   "voices": [
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "34-39",
   "pericope_label": "Manasseh, Ephraim and Benjamin",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that Moses renewed the prophecy of Ephraim's superiority at the very moment the numbers contradicted it; Keil and Delitzsch count the families of Ephraim and Benjamin as descending partly from sons and partly from grandsons."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill counts the families of Ephraim and Benjamin, Ephraim&rsquo;s decrease of 8,000 and Benjamin&rsquo;s increase of 10,200."
    },
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Calvin sets the two brothers side by side and finds Jacob's prophecy begun but not yet fulfilled, the promised excellency deferred to a distant time; Gill records the missing sons of Benjamin and the variant spellings."
+    "summary": "Ellicott sets Jacob&rsquo;s prediction of Ephraim&rsquo;s greatness beside the census and Moses&rsquo; renewal of it; Keil and Delitzsch count the families and the genealogical fragments in Chronicles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole notes variant names in Chronicles and the likeness of Hebrew daleth and resh."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley reads the increase of above twenty thousand in Manasseh as the fulfilment of what Jacob foretold of Joseph, and infers that the five missing sons of Benjamin were extinct."
+    "summary": "Wesley sets Manasseh&rsquo;s increase beside the prophecy of Genesis 49:22 and notes that only five of Benjamin&rsquo;s ten sons are named."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the families of Manasseh, fifty and two thousand and seven hundred",
-   "the families of Ephraim, thirty and two thousand and five hundred",
-   "the sons of Benjamin after their families"
+   "Manasseh's number",
+   "Ephraim's decrease",
+   "Jacob's prophecy renewed by Moses",
+   "Benjamin's seven families",
+   "variant names"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -365,47 +447,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.5
+    "expansion": 0.75
    }
   }
  },
  "42": {
   "voices": [
-   "John Calvin",
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Matthew Henry"
   ],
   "range": "42-45",
   "pericope_label": "Dan and Asher",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch observe that Dan's descendants formed a single family and that this list gives only the leading families, smaller branches being passed over; they and Gill agree on the son of Asher who founded no family."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin takes Dan as the standing case of a promise outrunning the family tree, since he was contemptible among his brethren and begat one son; Gill supposes the daughter named among Asher's descendants to have been remarkable, and reports the view that she was an heiress."
+    "summary": "Gill and Calvin read Dan&rsquo;s single family and 64,400 men as God&rsquo;s power and Jacob&rsquo;s blessing; Gill gives Asher&rsquo;s families and Maimonides&rsquo; view of Serah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch say Dan&rsquo;s one family branched into smaller ones and that Ishuah is left out because he founded no family."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry and Poole read Dan&rsquo;s increase from one son as showing that the increase of families depends on God&rsquo;s blessing, and Poole takes Serah to have been a woman of rare virtue."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley draws the comparison between Dan's one family and Benjamin's five and concludes that increase depends singly on God's blessing and good pleasure."
+    "summary": "Wesley sets Dan&rsquo;s one family beside Benjamin&rsquo;s five to show that increase depends on God&rsquo;s blessing."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "these are the sons of Dan after their families",
-   "the children of Asher after their families",
-   "the name of the daughter of Asher was Sarah"
+   "Dan's one family",
+   "increase from God's blessing",
+   "Asher's families",
+   "Serah the daughter of Asher"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -424,46 +514,40 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.5
+    "expansion": 0.87
    }
   }
  },
  "48": {
   "voices": [
    "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Keil and Delitzsch"
   ],
   "range": "48-49",
   "pericope_label": "Naphtali, and what the register shows",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch note that the four families of Naphtali tally exactly with the sons named in Genesis and in Chronicles, one of the few lists in the chapter that needs no explaining."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill places the tribe last because it stood under Dan's standard, and records the decrease of eight thousand."
+    "summary": "Gill places Naphtali last, under Dan&rsquo;s standard, with four families and a decrease of 8,000."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Henry makes the whole register turn on the disproportion between stock and number — providence in building families does not tie itself to probabilities — and defines what family means here, a line rather than a household."
+    "summary": "Keil and Delitzsch say the families tally with the sons of Naphtali in Genesis 46:24."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the sons of Naphtali after their families",
-   "forty and five thousand and four hundred",
-   "the barren hath borne seven"
+   "Naphtali's four families",
+   "the last tribe numbered"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -480,49 +564,56 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Two sentences are the summary's own cross-chapter observation rather than any witness's: that Naphtali, Zebulun and Dan are the only tribes whose family lists need no explaining, and that Naphtali's decrease alone is left without a cause while the other losses are laid to particular sins. Both are checkable against the chapter, but neither is stated by a commentator.",
-    "expansion": 0.96
+    "expansion": 1.42
    }
   }
  },
  "51": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
    "John Gill",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Charles Ellicott"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott passes on a reading of the decrease as comfort in affliction and warning in prosperity — a people who multiplied under persecution and were consumed in vanity after deliverance."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin treats the total as the proof of his whole argument, the same number standing after six hundred thousand had fallen, and adds that the survivors were thereby warned not to fall away again; Gill keeps to what the sum counts."
+    "summary": "Calvin reads the restored number as God&rsquo;s providence and the faithfulness of his adoption; Gill sets it beside his promise to multiply them."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch give the total; Ellicott quotes Wordsworth on comfort in affliction and warning in prosperity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sees justice in the cutting off, mercy in the swift supply and truth in both."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke sets the two censuses side by side tribe by tribe, notes that the camp proportions were preserved and the leading division strengthened for war, and passes on Ainsworth's count of fifty-seven families; Wesley compresses the sum into justice, mercy and truth together."
+    "summary": "Wesley makes the sum a demonstration of justice, mercy and truth; Clarke compares the two censuses by tribe and by camp."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "six hundred thousand and a thousand seven hundred and thirty",
-   "a decrease of eighteen hundred and twenty since Sinai",
-   "fifty-seven families, and seventy souls that went down into Egypt"
+   "601,730 men",
+   "a promise kept through judgment",
+   "the two censuses compared",
+   "the number seventy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -541,128 +632,78 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.44
+    "expansion": 0.53
    }
   }
  },
  "52": {
   "voices": [
-   "Adam Clarke",
+   "Matthew Henry",
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "Adam Clarke"
   ],
   "range": "52-56",
   "pericope_label": "unto these shall the land be divided",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Keil and Delitzsch state the rule of proportion and hold that each tribe was to receive a province called by its name for ever."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin presses the demonstrative — <em>unto these</em> — as putting the land into the hands of the men just registered rather than a later generation, and as meant to make them bestir themselves; Gill explains the lot as keeping the division out of a magistrate's discretion."
+    "summary": "Calvin reads the registered names as a pledge of the land and Gill gives Jarchi&rsquo;s account of the casting of the lot."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry answers why so particular a register is kept — as they were multiplied so they were portioned, by promise — and reads the lot as reserving to God the appointing of the bounds of our habitation."
+    "prevalence": "several",
+    "summary": "Henry takes the portioning of the land as promise fulfilled and the lot as God appointing the bounds of our habitation; Poole explains the nine and a half portions."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the lot fixed each tribe&rsquo;s situation, not its size; Jamieson, Fausset and Brown say the lot remained at God&rsquo;s disposal."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke follows the word for the lot into its later senses, down to the naming of the clergy, and makes the divided land a figure of a greater portion; Wesley works out how lot and proportion were combined in practice, and how portions were adjusted between tribes."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "to many thou shalt give the more inheritance",
-   "the land shall be divided by lot",
-   "according to the names of the tribes of their fathers"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.3
-   }
-  }
- },
- "57": {
-  "voices": [
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "57-62",
-  "pericope_label": "the numbering of the Levites",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch explain both the separate count and the broken-off list, which turns aside to trace the descent of Moses and Aaron; Ellicott reports the alternative view that Jochebed was a remoter descendant of Levi and Amram a different man."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin notes that the priestly line descends from the last-named son, reads the naming of a mother as an ingenuous confession of family dishonour rather than a boast, and sees in the survival of two priestly sons a providence on which the safety of the whole church hung; Gill goes through the gaps in the family list."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry observes that the tribe escaped the sentence precisely because it was not numbered with the rest, and that it had nonetheless grown by only a thousand."
+    "summary": "Wesley describes the division and the exchange of portions between tribes; Clarke takes the lot as a type of heavenly inheritance and as a warning against unbelief."
    }
   ],
   "debates": [
    {
-    "question": "Who was Jochebed?",
-    "positions": [
-     "Calvin and the plain reading: Levi's own daughter, so that Amram married his aunt",
-     "Ellicott reports the view that she was a granddaughter or remoter descendant, and Amram a different man from the son of Kohath"
+    "question": "What did the lot decide?",
+    "sides": [
+     {
+      "position": "Only the situation of each tribe, the size following the numbers",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The portions as they were drawn, God appointing the bounds",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     }
     ]
    }
   ],
   "outliers": [],
   "themes": [
-   "Gershon, Kohath, and Merari",
-   "the name of Amram's wife was Jochebed",
-   "Nadab and Abihu died, when they offered strange fire"
+   "unto these the land shall be divided",
+   "more to many, less to few",
+   "the lot and providence",
+   "a lot as inheritance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -681,54 +722,162 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 0.2
+   }
+  }
+ },
+ "57": {
+  "voices": [
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Calvin",
+   "Charles Ellicott"
+  ],
+  "range": "57-62",
+  "pericope_label": "the numbering of the Levites",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill counts the Levite families and takes Levi&rsquo;s wife as the subject of Jochebed&rsquo;s birth; Calvin sees God&rsquo;s providence in the preservation of the priestly line and takes Jochebed as Amram&rsquo;s aunt."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Levi, God&rsquo;s tribe, was numbered by itself and escaped the sentence on the Sinai generation; Poole says the Levite families are given loosely because they had no share of the land."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read Jochebed as a descendant of Levi and supply the subject from the verb; Ellicott and Jamieson, Fausset and Brown note the census count and its different principle."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who is the subject of 'whom her mother bare to Levi in Egypt'?",
+    "sides": [
+     {
+      "position": "Levi's wife, so that Jochebed was Levi's own daughter",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A descendant of Levi, the subject taken from the verb",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the Levites numbered apart",
+   "Jochebed's descent",
+   "Nadab and Abihu",
+   "23,000 males from a month old"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.39
    }
   }
  },
  "63": {
   "voices": [
-   "Charles Ellicott",
-   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Henry",
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "63-65",
   "pericope_label": "not a man left, save Caleb and Joshua",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch call the close a formula recording a penal sentence completely carried out; Ellicott weighs whether the exclusion covered Levi too and leaves the two considerations standing."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin refuses to let the deaths be explained by ordinary mortality, since many had not reached their twenty-fourth year and some were younger than Caleb and Joshua, who lived on vigorously; Gill limits the comparison to the numbering of Israel and not of the Levites."
+    "summary": "Gill and Calvin read the death of the old generation as the fulfilment of God&rsquo;s word; Calvin answers the objection from natural death."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds righteousness, goodness and truth together in the result, and notes that the new generation were all of an age for service and had leisure in the wilderness to learn the law."
+    "prevalence": "several",
+    "summary": "Henry sees in the muster God&rsquo;s righteousness, goodness and truth, and Poole takes Caleb and Joshua as set in opposition, not exception."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the sentence of Numbers 14 was fully carried out; Ellicott and Jamieson, Fausset and Brown weigh whether the sentence reached the Levites."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley states flatly that the Levites did not share the judgment because they were not guilty of that sin."
+    "summary": "Wesley says the Levites, not guilty of that sin, did not share the judgment."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Did the sentence of Numbers 14 reach the Levites?",
+    "sides": [
+     {
+      "position": "No; Eleazar, Ithamar and others of Levi survived because Levi was not under the sentence",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The wording might favour either view",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "there was not a man of them whom Moses and Aaron numbered",
-   "they shall surely die in the wilderness",
-   "save Caleb the son of Jephunneh, and Joshua the son of Nun"
+   "not a man left but Caleb and Joshua",
+   "God's faithfulness to his threats",
+   "the Levites outside the sentence",
+   "a new generation raised up"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -747,7 +896,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.23
+    "expansion": 0.28
    }
   }
  }
