@@ -1,68 +1,110 @@
 {
  "1": {
   "voices": [
+   "Charles Ellicott",
+   "Adam Clarke",
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Origen"
   ],
   "range": "1-3",
   "pericope_label": "Son of man, say unto the prince of Tyrus, Thus saith the Lord GOD; Because thine heart is lifted up, and thou hast said, I am a God, I sit in the seat of God, in the midst of the seas",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the charge as the insanity of prosperity; Keil and Delitzsch read the Daniel comparison literally as the prince's own conviction, Ellicott, Jamieson, Fausset and Brown as irony."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke takes the king as Ithobalus with divine pretensions and lists the guesses about who the prince is; Wesley glosses the seat of God and the man."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Henry sets the king beside our first parents and draws that knowledge puffs up; Poole reads the Daniel comparison as irony."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill names Ethbaal and reads wiser than Daniel as in his own opinion or ironically."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen, as reported by Clarke, thought the guardian angel of the city was intended."
    }
   ],
   "debates": [
-   "Who the prince of Tyre was",
-   "Whether he literally claimed divine honours",
-   "How the comparison with Daniel should be rendered"
+   {
+    "question": "Is the comparison with Daniel ironical?",
+    "sides": [
+     {
+      "position": "Irony",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Literal: the prince took himself to be wiser than Daniel",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "In his own thoughts",
+      "holders": [
+       "Wesley",
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who is the prince of Tyre?",
+    "sides": [
+     {
+      "position": "The king Ithobaal",
+      "holders": [
+       "Clarke",
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The guardian angel of the city",
+      "holders": [
+       "Origen (as reported by Clarke)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke lists Hiram, the devil, Ithobaal and, from Origen, the guardian angel of the city, and prefers Ithobaal on chronological grounds; Gill names Ethbaal after Josephus, rejects the Hiram identification as a rabbinic fable, and takes the prince as an emblem of antichrist rather than of the devil",
-   "Henry holds he had the impudence to speak the claim out; Ellicott denies he actually claimed religious homage and reads the words as a proud sense of self-sufficiency only translated into speech by the text; Wesley puts the saying in the heart",
-   "Gill reports that the Septuagint, Syriac and Arabic versions render the clause interrogatively, asking whether he is not wiser than Daniel",
-   "Ellicott takes the seat of God locally, of Tyre as the holy island and the central sanctuary of its colonies, where Wesley reads it simply as impregnable as heaven"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Take wiser than Daniel as meant literally, not as irony."
+   }
   ],
   "themes": [
-   "A dirge said to allude frequently to the fall of Lucifer",
-   "A condition named the insanity of prosperity, with a list of kings who suffered it",
-   "A temple called the oldest sanctuary in the annals of mankind",
-   "Men eminently successful in other walks of life who have sacrificed to their own net"
+   "pride of the prince of Tyre",
+   "I am a god",
+   "wiser than Daniel",
+   "the insanity of prosperity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -80,69 +122,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Wesley",
+   "John Gill"
   ],
   "range": "4-10",
   "pericope_label": "Behold, therefore I will bring strangers upon thee, the terrible of the nations: and they shall draw their swords against the beauty of thy wisdom, and they shall defile thy brightness",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke says the prince attributed everything to himself and read the deaths as temporal and eternal; Wesley glosses the deaths as temporal and eternal."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sets the prince's three follies and reads the death as ignominious and miserable; Poole reads the taunt of verse 9 as sarcasm."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read by thy traffic in apposition to wisdom and the plural deaths as exaggerative; Ellicott reads the future of verse 9 as added; Jamieson, Fausset and Brown read the pit as the bottom of the sea."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Gill reads the deaths of the uncircumcised as the first and second death."
    }
   ],
   "debates": [
-   "Whether the terrible of the nations must mean the Chaldeans",
-   "How the clause about being a man should be rendered",
-   "What the deaths of the uncircumcised are"
+   {
+    "question": "What are the deaths of the uncircumcised?",
+    "sides": [
+     {
+      "position": "Temporal and eternal death",
+      "holders": [
+       "Wesley",
+       "Clarke",
+       "Poole",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A violent, ignominious death by cruel heathen",
+      "holders": [
+       "Poole (alternatively)",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Clarke name the Chaldean army outright; Ellicott notes the phrase is used of them elsewhere but is by no means necessarily confined to them",
-   "Ellicott would drop the future supplied in italics, since the form matches the earlier verse exactly and should be translated the same way, bringing out the contrast between the weakness of man and the power of God",
-   "Gill, Clarke and Wesley read the deaths as two, temporal and eternal; Ellicott reads the term for its force rather than its number, as carrying the opprobrium a Jew attached to the uncircumcised and amounting to profane and impious",
-   "Ellicott holds the plural reproduces a rare form of the original and emphatically indicates a violent death"
+   {
+    "voice": "Matthew Poole",
+    "note": "Reads 'and by thy traffic' as no part of the Hebrew and the text as 'by thy great wisdom in thy traffic'."
+   }
   ],
   "themes": [
-   "A king who got all by himself and believed he could keep all by himself",
-   "Swords drawn against the beauty of wisdom, explained as a way of naming the city",
-   "A bitter sarcasm asking whether a man will assert his deity to the face of his killer",
-   "The prince to be figured as the first man, perfect in Eden until driven out"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "wisdom and traffic",
+   "riches as power",
+   "strangers from the nations",
+   "deaths of the uncircumcised",
+   "a man and not God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -159,76 +221,105 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.55
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  },
  "11": {
   "voices": [
+   "Keil and Delitzsch",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Origen",
+   "C.I. Scofield",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "11-13",
   "pericope_label": "Son of man, take up a lamentation upon the king of Tyrus, and say unto him, Thus saith the Lord GOD; Thou sealest up the sum, full of wisdom, and perfect in beauty",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch compare the prince of Tyre with Adam in Paradise and read the stones as an oriental ruler's dress; Ellicott reads the passage as strongly ironical; Jamieson, Fausset and Brown draw the images from the primeval man."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the lament of the reigning prince, allows an allegory of the angels' fall and prefers a reference to Adam; Poole reads Eden as delights built by art on a barren rock; Scofield takes the language beyond the king to Satan."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Origen reads the ruler of Tyre as a fallen angelic being, not a human one."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke calls the Eden clause a strong irony yet allows allusions to the fall of Lucifer; Wesley reads Eden as delight."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Gill reports that some read the fall of the angels or of Adam and reads the king's seat as Eden in his own imagination."
    }
   ],
   "debates": [
-   "Whether the lamentation has a sense beyond the literal",
-   "How thou sealest up the sum should be rendered",
-   "What the word rendered pipes means"
+   {
+    "question": "Who is addressed in the king of Tyre lament?",
+    "sides": [
+     {
+      "position": "The king of Tyre himself, compared to Adam",
+      "holders": [
+       "Keil and Delitzsch",
+       "Henry",
+       "Gill",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A fallen angelic ruler, not a human being",
+      "holders": [
+       "Origen"
+      ]
+     },
+     {
+      "position": "Satan, speaking through an earthly king",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The king in irony, with allusion to the fall of Lucifer",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry reports an allegory of the fall of the angels but prefers to refer any mystical sense to the fall of Adam; Gill reports both readings without deciding and notes that passages are interpreted of Adam in the Talmud; Clarke takes the Eden comparison as strong irony",
-   "Henry reports a view that the king of Tyre means the whole royal family, reaching back to Hiram, and notes that the earlier title is prince while this one is king",
-   "Clarke endorses a rendering that makes it thou drawest thy own likeness; Ellicott takes it as marking something complete or perfect; Wesley reads it as the king fancying such fulness in himself",
-   "Ellicott holds the word rendered pipes occurs only here and probably means females who played upon tambourines, where Wesley hears the lute and tabret of a coronation"
+   {
+    "voice": "Origen",
+    "note": "Reads the ruler of Tyre as a fallen spiritual ruler of the nation, and the stones as virtues."
+   }
   ],
   "themes": [
-   "A word for sum used elsewhere only of a well measured building",
-   "Stones matching the breastplate of the high priest with one row omitted, which the Greek supplies",
-   "A king whose ornaments stood ready at his accession as everything was made ready for Adam",
-   "A situation as pleasant as the garden, at least in his own imagination"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "king of Tyre in Eden",
+   "Adam and the king",
+   "the fall of the angels",
+   "the stones of the breastplate",
+   "irony"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -246,17 +337,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "14": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Matthew Henry"
   ],
   "range": "14-17",
   "pericope_label": "Thou art the anointed cherub that covereth; and I have set thee so: thou wast upon the holy mountain of God; thou hast walked up and down in the midst of the stones of fire",
@@ -264,50 +360,77 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the cherub as the king's wisdom, anointed dignity and office of protecting his people."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read an anointed cherub overshadowing the Tyrian state as the cherubim overshadow the ark; Ellicott reads the temple imagery as ironical; Jamieson, Fausset and Brown read the cherub as a type of ideal humanity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the cherub as an image of wisdom and power in irony; Clarke notes that some refer the whole to the fall of Satan."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads irony and a god found full of iniquity, adding the aspiring angels; Henry allows an allusion to the fall of the angels and of our first parents; Scofield takes verses 12-15 beyond the king to Satan."
    }
   ],
   "debates": [
-   "What the stones of fire are",
-   "Which cherub is alluded to",
-   "Whether the tense should be present or past"
+   {
+    "question": "Is the anointed cherub the king alone or also Satan?",
+    "sides": [
+     {
+      "position": "The king alone, in irony or in figure",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Beyond the king, Satan",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The whole referred to Satan by some (reported)",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The king, with a possible allusion to the angels and Adam",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke takes the stones of fire for floors paved with sparkling stones and Wesley for stones sparkling about the king; Ellicott rejects that as making the expression strange and prefers the paved work of sapphire beneath the feet of God; Clarke reports a further view that they are the stars, on which the passage would refer to the fall of Satan",
-   "Gill and Ellicott refer the cherub to the pair over the mercy seat, Ellicott tracing the whole imagery to the temple on Mount Zion; Clarke offers as well the cherub that guarded the gate of Paradise",
-   "Ellicott corrects the tense, since the Hebrew does not express it and the simple past used throughout the passage should be supplied",
-   "Ellicott notices the language passing from the king to the state he presided over and identified himself with, then returning to him personally"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Note that a cherub is a creature, so the phrase cannot describe the prince as divine."
+   }
   ],
   "themes": [
-   "A Latin poet quoted for apartments of marble, onyx and ebony brought from Meroe",
-   "A king told that the God he forgets is the one who made him so",
-   "A man said to have been like the angels, like Moses, like Adam, like God, until his iniquity was found",
-   "A holy mountain read ironically of a city rising out of the sea"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "anointed cherub",
+   "holy mountain",
+   "stones of fire",
+   "perfect until iniquity was found",
+   "iniquity of traffic"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -325,75 +448,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "18": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "Origen"
   ],
   "range": "18-21",
   "pericope_label": "Son of man, set thy face against Zidon, and prophesy against it, And say, Thus saith the Lord GOD; Behold, I am against thee, O Zidon; and I will be glorified in the midst of thee",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the sanctuaries as the ideal holy mountain and the Tyrians' own idolatrous worship; Keil and Delitzsch read the temples that made Tyre a holy island; Jamieson, Fausset and Brown read the holy places of the king's ideal position."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke continues his irony and records the burnings by Nebuchadnezzar and Alexander; Wesley reads the king burnt to ashes."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole reads the fire as civil dissension and the sanctuaries as polluted by perjuries; Henry reads God's judgments as a fire of the sinner's own kindling."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen reads the Sidonians as hunters of beginners and the threat as made for the hearer's sake."
    }
   ],
   "debates": [
-   "What the defiled sanctuaries are",
-   "Why Zidon needed a separate word of prophecy",
-   "How the glorifying and the sanctifying are related"
+   {
+    "question": "What are the sanctuaries the king defiled?",
+    "sides": [
+     {
+      "position": "The ideal holy mountain, with the Tyrian worship",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The temples that made Tyre a holy island",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Palaces and sacred places polluted by trade and perjury",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill offers the palaces of the king and nobles, following Kimchi, or the temples of their gods; Ellicott holds they are not so much the actual temples as the ideal holy mountain in which the prince was figured as a covering cherub, and reports that many Hebrew manuscripts have the singular",
-   "Ellicott says there are several obvious reasons besides making up the number of the nations to seven; Henry finds the reason in Zidon being more addicted to idolatry than Tyre, whose men of business were less under the power of superstition",
-   "Henry treats the two as one, since when God is sanctified he is glorified, his holiness being his glory; Keil and Delitzsch read the glorifying historically, as upon Pharaoh, and effected by the judgments themselves",
-   "Ellicott draws from the iniquity of the traffic the rule that sin consists in the abuse of the very blessings God had given and leads directly to its own punishment"
+   {
+    "voice": "Origen",
+    "note": "Reads the threat against the Sidonians as made for the hearer's sake."
+   }
   ],
   "themes": [
-   "A king who must have had sanctuaries as God, as the angels, as the cherubim, and defiled them",
-   "An object of adoration becoming a subject of horror",
-   "A city burnt entirely by one conqueror as it had been before by another",
-   "Borderers who might have learned to glorify God and seduced his people instead"
+   "defiled sanctuaries",
+   "fire from within",
+   "the fall of the king",
+   "Zidon's judgment",
+   "number seven"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -411,67 +548,96 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
    "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "22-26",
   "pericope_label": "And say, Thus saith the Lord GOD; Behold, I am against thee, O Zidon; and I will be glorified in the midst of thee: and they shall know that I am the LORD, when I shall have executed judgments in her",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the return to the land with a looking forward to the final victory over evil; Keil and Delitzsch read the gathering from dispersion and the healing of Israel; Jamieson, Fausset and Brown read a part fulfilment at Babylon and a full one yet future."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the gathering of verse 25 as the latter day, when all Israel shall be saved and return to Canaan."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley holds the promise has never yet been fully accomplished but will be; Clarke places the fulfilment in the return from Babylon and reads the brier as Jezebel's idolatry."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the gathering as the return after seventy years; Henry holds the full accomplishment is reserved for the heavenly Canaan."
    }
   ],
   "debates": [
-   "When the gathering of Israel takes place",
-   "Whether the overthrow of Zidon is as complete as that of Tyre",
-   "What the brier and the thorn stand for"
+   {
+    "question": "When is the gathering of Israel in verse 25 fulfilled?",
+    "sides": [
+     {
+      "position": "In the return from Babylon",
+      "holders": [
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "In part then, fully in a future restoration under Christ",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "In the latter day, when all Israel shall be saved and return to Canaan",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "In the heavenly Canaan",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill denies the gathering is the return from Babylon, since the ten tribes did not then return, and places it in the latter day; Clarke keeps it historical, as the return prepared for by the judgments on the surrounding nations; Ellicott takes the immediate point to be the return but holds the promise of rest looks forward in some sense to a final victory over all evil",
-   "Ellicott notes that no such utter desolation is foretold of Zidon as of Tyre, and that nothing is said of her special sins and very little of her overthrow, these being already known or covered by what was said of Tyre",
-   "Clarke suspects an allusion to a particular marriage that brought idolatry into Israel; Wesley makes the metaphors stand for the troublesome neighbours generally, Moab, Ammon, Edom, Tyre and Zidon, and holds the promise not yet fully accomplished"
+   {
+    "voice": "Matthew Henry",
+    "note": "Holds the full accomplishment is reserved for the heavenly Canaan, not for the land of Israel."
+   }
   ],
   "themes": [
-   "A mother city outgrown by its own colony",
-   "Judgment beginning at the house of God and proceeding to the nations",
-   "A land prepared during the captivity so that the return should be safe",
-   "Ways of God called all equal, partialities and caprices belonging not to him"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "I will be sanctified",
+   "pestilence and blood",
+   "pricking brier",
+   "gathering of Israel",
+   "dwelling safely"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -489,8 +655,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.3
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  }

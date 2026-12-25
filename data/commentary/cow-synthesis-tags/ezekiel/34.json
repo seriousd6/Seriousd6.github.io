@@ -1,72 +1,99 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry"
   ],
   "range": "1-6",
   "pericope_label": "Woe be to the shepherds of Israel that do feed themselves! should not the shepherds feed the flocks?",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read the shepherds as rulers distinguished from prophets and priests; Ellicott says the rulers' evil example led the people into sin."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the shepherds as princes, priests and Sanhedrim, charged with self-enrichment and neglect of the flock; Poole takes both political and ecclesiastical rulers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes rulers and also priests and prophets; Clarke puts priests and Levites first and asks if any is fit to shepherd souls who does not know the disease of sin."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill takes civil and ecclesiastical governors, with fat read as milk."
    }
   ],
   "debates": [
-   "Whether the word means the fat or the milk",
-   "Whether the shepherds are the civil rulers or the priests",
-   "Where the blame for the scattering falls"
+   {
+    "question": "Who are the shepherds of Israel?",
+    "sides": [
+     {
+      "position": "Rulers only, distinct from prophets and priests",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Rulers and also priests and prophets",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Priests and Levites first, then kings and magistrates",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the fat they eat?",
+    "sides": [
+     {
+      "position": "Rather the milk, as the Septuagint",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill and Clarke report that fat and milk differ only in the pointing and that several ancient versions read milk, which Clarke prefers",
-   "Gill and Clarke both take the shepherds to include civil and ecclesiastical rulers alike, while Ellicott holds the term is used of rulers and distinguished elsewhere from prophets and priests",
-   "Ellicott lays the calamities at the door of the rulers, not because the people were sinless but because their sins were largely due to the example of those over them",
-   "Keil and Delitzsch head the chapter as the opening of the promise of salvation that runs through the following chapters"
+   {
+    "voice": "Adam Clarke",
+    "note": "Asks if any is fit to shepherd souls who is not acquainted with the disease of sin and its remedy."
+   }
   ],
   "themes": [
-   "One Greek word serving both for feeding sheep and for governing people",
-   "A broken bone splinted until it knits",
-   "A shepherd who counts his flock often enough that no stray gets far",
-   "Dignity and power that do not exempt from reproof"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "shepherds who feed themselves",
+   "the fat and the wool",
+   "the diseased not strengthened",
+   "scattered for want of a shepherd",
+   "the rulers' evil example"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -83,15 +110,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "7": {
   "voices": [
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke"
   ],
   "range": "7-10",
@@ -99,47 +128,56 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "majority",
+    "summary": "Henry reads God as against the shepherds, who will account and be deprived of office and wages, while the chief Shepherd will not fail the flock; Poole reads the careless rulers as God's own shepherds by appointment."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the shepherds as called twice to hear that they might be inexcusable and notes that none ever hardened themselves against God and prospered."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Jamieson, Fausset and Brown read the requiring of the flock as already begun in the punishment of Zedekiah and the princes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the bad shepherd as the good shepherd reversed."
    }
   ],
   "debates": [
-   "Why the summons is repeated",
-   "What the penalty on the shepherds consists of",
-   "Whether the sentence has been enacted since"
+   {
+    "question": "Who are the shepherds whom God is against?",
+    "sides": [
+     {
+      "position": "Zedekiah, his princes, the priests and prophets, the whole ruling part in Jerusalem",
+      "holders": [
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill takes the repeated summons as confirmation and as leaving the shepherds inexcusable",
-   "Henry holds that the name and authority of a shepherd will not engage God for one who does not do the work enjoined him",
-   "Henry distinguishes two penalties, an accounting for the missing flock and deprivation of both the work and the wages",
-   "Clarke reads the sentence as already enacted in his own country, where a hierarchy was unpriested and a better qualified set raised up"
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws that the name and authority of shepherds will not engage God for us if we do not the work enjoined us."
+   }
   ],
   "themes": [
-   "A flock lost twice over, to deceivers and then to destroyers",
-   "A doom read to those who would not hear a direction",
-   "A warning to the successors of deposed shepherds",
-   "The character of a bad shepherd left to be inferred by reversal"
+   "hear the word of the Lord",
+   "I am against the shepherds",
+   "I will require my flock",
+   "ceasing from feeding the flock",
+   "the chief Shepherd neither slumbers nor sleeps"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -157,68 +195,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.22
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill"
   ],
   "range": "11-16",
   "pericope_label": "For thus saith the Lord God, Behold, I, even I, will both search my sheep, and seek them out",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads Jehovah as the Shepherd, the promises fulfilled partly in the return and the Maccabees but typical of the Messianic deliverance; Keil and Delitzsch read the antithesis to the none that sought; Jamieson, Fausset and Brown read the rightful owner."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads that the eye of God will find every one of the fold, and not one shall be lost; Poole reads the I, even I, as the Owner and Lover of the flock and the feeding with judgment as an irony."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the return as partly fulfilled in Cyrus and fully in the latter day when they embrace the Messiah, and the sheep as the elect known and sought."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley reads feed them with judgment as judge and punish them; Clarke reads some promises as belonging to the Christian Church."
    }
   ],
   "debates": [
-   "Whether the promises are earthly or spiritual",
-   "When the gathering is fulfilled",
-   "What feeding with judgment means"
+   {
+    "question": "Is the return only the return from Babylon?",
+    "sides": [
+     {
+      "position": "In part, with a fuller accomplishment in the latter day",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Literally in Cyrus's time, spiritually in the Church",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the day that he is among his scattered sheep?",
+    "sides": [
+     {
+      "position": "Messiah's second advent",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The time of captivity, a dark day of affliction",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that the whole chain of promises is contained in the assurance that the Lord himself will be the shepherd, and must be understood spiritually",
-   "Ellicott assigns a layered fulfilment, partly in the return from exile and partly under the Maccabees, both types of a greater deliverance",
-   "Gill likewise stages the fulfilment, in the end of the captivity and then in a later gathering from all countries",
-   "Ellicott denies that feeding with judgment means with wisdom, and reads it as with righteousness and authority"
+   {
+    "voice": "John Gill",
+    "note": "Reads the sheep sought as his elect whom he knows in all places."
+   }
   ],
   "themes": [
-   "Earthly language said to be the only vehicle for a promise otherwise inconceivable",
-   "Fatness read as the prosperity that begets hardness of heart",
-   "Milk for babes and meat for strong men",
-   "A flock counted over after the scattering"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "I myself will search my sheep",
+   "gathered from the countries",
+   "the good pasture",
+   "not one shall be lost",
+   "the fat and the strong destroyed"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -236,77 +310,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "17": {
   "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
+   "Adam Clarke",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole"
   ],
   "range": "17-22",
   "pericope_label": "And as for you, O my flock, thus saith the Lord God; Behold, I judge between cattle and cattle, between the rams and the he goats",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch read the judgment as between sheep and sheep, the evil of every class rejected; Jamieson, Fausset and Brown read the rams as the rich and ungodly who oppressed the poor."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the rich oppressing their poor neighbours and the judgment as made at the Messiah's coming, partly at first and completely at the second; Poole reads the Lord as judge by office."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the Lord as judging between the rich and the poor; Clarke reads false and true professors."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Gill reads two sorts in the Lord's flock, sheep and goats, and the saved flock as never to perish."
    }
   ],
   "debates": [
-   "Whether the judgment is between classes of the flock or within each class",
-   "Who the rams and he-goats are",
-   "What the trampling and fouling stand for"
+   {
+    "question": "What is the judgment between cattle and cattle?",
+    "sides": [
+     {
+      "position": "Between the penitent and the evil within the flock, sheep from sheep",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Between rich oppressors and the poor",
+      "holders": [
+       "Wesley",
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds the judgment is not between the cattle and the rams but within each class, so that all the evil of whatever rank are rejected",
-   "Wesley takes the rams for rulers, Clarke for false professors, Henry for the rich who bear hard on their poor neighbours",
-   "Ellicott sums the charge as supplying themselves first and then with careless insolence destroying what should have been left for others",
-   "Henry suspects the rams and he-goats also stand for a later party of teachers who devoured the houses of widows"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says the rams and he-goats may be designed to represent the scribes and Pharisees."
+   }
   ],
   "themes": [
-   "Sheep observed to shelter a sick one from the heat of the sun",
-   "Sporting dogs fed before the poor at the door",
-   "The weakest going to the wall",
-   "Water muddied so that what is left is embittered"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "judge between cattle and cattle",
+   "the good pasture trodden",
+   "the lean and the fat",
+   "thrusting with side and shoulder",
+   "I will save my flock"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -323,68 +408,109 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "23": {
   "voices": [
+   "Charles Ellicott",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "range": "23-31",
   "pericope_label": "And I will set up one shepherd over them, and he shall feed them, even my servant David; he shall feed them, and he shall be their shepherd",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the one shepherd as the Messiah uniting the two kingdoms in the one Church; Keil and Delitzsch read the sprout of David with the full realisation at the conversion of Israel; Jamieson, Fausset and Brown read the covenant of peace as first fully realised under Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the Messiah's commission, the covenant of peace and the privileges of his subjects; Poole reads Zerubbabel somewhat and Christ principally."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the one shepherd as Christ appointed by the Father and the covenant of peace as made with Christ from everlasting."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley reads Christ typified by David and the covenant as promises that bring all good; Clarke reads the typical David as Jesus and the plant of renown as Christ or the Christian Church."
    }
   ],
   "debates": [
-   "Whether David here is the person or a type",
-   "Whether the promises of this section are literal or spiritual",
-   "What the plant of renown is"
+   {
+    "question": "Who is my servant David?",
+    "sides": [
+     {
+      "position": "The Messiah, the sprout of David",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Clarke",
+       "Keil and Delitzsch",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Zerubbabel somewhat, but principally Christ",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the plant of renown?",
+    "sides": [
+     {
+      "position": "The Messiah, the righteous Branch",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A plantation for renown, a fair and fruitful land, not the Messiah",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott argues that a literal reading of the restoration would require the governor to be David himself, and takes the absurdity of that as evidence the whole is spiritual",
-   "Ellicott holds the shepherd is one against the many evil rulers before him and against the two kingdoms to be united, so that no merely human ruler can fulfil it",
-   "Clarke allows the plant of renown might be a community of believers but thinks it more probably one person, elsewhere called a branch and a rod",
-   "Gill rejects the reading of one authority who made the plant the Jewish nation itself"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the plant of renown as a plantation, a fruitful land, not the Messiah."
+   }
   ],
   "themes": [
-   "A covenant cut, with the halves laid opposite and the parties meeting between them",
-   "A consistency test applied to literal reading",
-   "A last verse used by the rabbis to argue who may be called men",
-   "The centre of the old order made the centre from which the new goes out"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "one shepherd, my servant David",
+   "the covenant of peace",
+   "showers of blessing",
+   "a plant of renown",
+   "you are men, I am your God"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -402,8 +528,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  }

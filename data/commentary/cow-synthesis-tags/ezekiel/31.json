@@ -1,71 +1,79 @@
 {
  "1": {
   "voices": [
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley"
   ],
   "range": "1-9",
   "pericope_label": "Behold, the Assyrian was a cedar in Lebanon with fair branches, and with a shadowing shroud, and of an high stature",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the cedar as Asshur confirming Egypt's coming fall; Ellicott reads the cedar's Lebanon as the home of the finest cedars; Jamieson, Fausset and Brown read the top as the king and the boughs as his resources."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the date as a month before Jerusalem fell and a comfort to God's people; Poole reads the cedar's growth as the greatest kingdom's and asks on what surer foundation Pharaoh stands."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke takes the cedar as Egypt, citing Lowth, beside the common view of Assyria; Wesley reads the waters and the fowls as the provinces and kinds of men."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads Pharaoh's greatness set beside the Assyrian monarchy, whose power and wealth were all from the Lord."
    }
   ],
   "debates": [
-   "Whether the cedar is Assyria or Egypt itself",
-   "What the waters that made him great stand for",
-   "Whether the tree is a cedar or a cypress"
+   {
+    "question": "Is the cedar Assyria or Egypt?",
+    "sides": [
+     {
+      "position": "Assyria, as a parable for Pharaoh",
+      "holders": [
+       "Keil and Delitzsch",
+       "Gill",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Egypt itself, reading the Hebrew as the tall cedar",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke follows an authority who would render the phrase the tall cedar, so that the whole description belongs to Egypt and Assyria is not in view at all",
-   "Gill keeps the Assyrian and rejects the cypress of two ancient versions, since the cypress did not grow in Lebanon",
-   "Ellicott holds that Lebanon is named only for its cedars and that Assyria never made it a seat of empire",
-   "Keil and Delitzsch explain the comparison as chosen to overthrow all reliance on the might of Egypt"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the Hebrew as the tall cedar so that the whole description belongs to Egypt."
+   }
   ],
   "themes": [
-   "Fruit-bearing trees refusing promotion over the rest",
-   "A dominion kept in shape like a tree ordered by a gardener",
-   "The utmost security called only the shadow of a tree",
-   "Those who excel made the objects of envy"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Assyria as a cedar",
+   "whom art thou like",
+   "Eden's garden",
+   "the waters that made him great",
+   "all from the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -83,76 +91,93 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "10": {
   "voices": [
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley"
   ],
   "range": "10-14",
   "pericope_label": "I have therefore delivered him into the hand of the mighty one of the heathen; he shall surely deal with him: I have driven him out for his wickedness",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the sentence as against Asshur and the mighty one as Nebuchadnezzar; Ellicott reads the father Nabupolassar and the future as poetic; Jamieson, Fausset and Brown read the mighty one as God's instrument."
+   },
+   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads Egypt as like Assyria in pride and says God orders the ruin, the sin procures it and a wicked man is the instrument; Poole reads the warning as to mortals."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the fall as by God's appointment and providence and the warning as to kings."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley and Clarke read the warning as to mortals; Clarke says pride made devils of angels."
    }
   ],
   "debates": [
-   "Who the mighty one of the heathen is",
-   "Why a fall already past is spoken of in the future",
-   "Whether the birds returning to the fallen trunk are literal or figurative"
+   {
+    "question": "Who is the mighty one of the heathen?",
+    "sides": [
+     {
+      "position": "Nebuchadnezzar",
+      "holders": [
+       "Keil and Delitzsch",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Nabupolassar his father, with Cyaxares",
+      "holders": [
+       "Ellicott",
+       "Gill",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Arbaces the Mede",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill canvasses Arbaces, Merodachbaladan and Nebuchadnezzar and prefers the last; Clarke names Nebuchadnezzar, Ellicott his father Nabopolassar, and Wesley Arbaces",
-   "Ellicott suggests the future tense is used because the object of the parable is not Assyria but Egypt, whose fall was still to come",
-   "Ellicott denies any inconsistency between the nations fleeing at the fall and gathering on the trunk afterwards to fatten on the ruin",
-   "Ellicott prefers the marginal stand upon themselves for their height, of princes relying on their own strength"
+   {
+    "voice": "Matthew Henry",
+    "note": "Reads the ruin as having three points: God orders it, the king's sin procures it, a wicked man is the instrument."
+   }
   ],
   "themes": [
-   "Borrowed feathers fetched back until the tree stood naked",
-   "The fallen comforted to see the proud brought as low as themselves",
-   "Pride said to have made devils of angels",
-   "A covert allusion to the Nile in the constant mention of water"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "pride of Assyria",
+   "the mighty one of the heathen",
+   "the felling of the cedar",
+   "a warning to kings",
+   "God sets up and puts down"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -170,66 +195,94 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "15": {
   "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "range": "15-18",
   "pericope_label": "Thus saith the Lord God, in the day when he went down to the grave I caused a mourning",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the mourning as the nations' and the hell as Sheol; Jamieson, Fausset and Brown read the comfort as a level with the dead and the lesson as God's unchanging principles."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads companions in woe as a solace and the standing trees as mourning because they see their own destiny; Poole reads the pit as where all know themselves dust and ashes."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads hell as the grave with other men and the arm as dependents, ministers or allies."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley reads the dead comforted as an allusion to the manner of the living; Clarke reads the whole of Pharaoh and remediless destruction."
    }
   ],
   "debates": [
-   "Whether the chapter is about Assyria with Egypt shadowed under it, or about Egypt throughout",
-   "What the deep and the floods and the great waters stand for",
-   "Who went down to the grave with the fallen king"
+   {
+    "question": "What is the hell into which the cedar is cast?",
+    "sides": [
+     {
+      "position": "Sheol, Hades, the world of the departed or the unseen world",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Scofield"
+      ]
+     },
+     {
+      "position": "The grave, with those already dead and buried",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Remediless destruction",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott identifies the deep, the floods and the great waters with the same terms used of the cedar earlier, so that the sources of prosperity are stopped in mourning",
-   "Ellicott notes that the word rendered mourn means literally to be black, which suits the figure of Lebanon better than the English",
-   "Clarke records an authority who read the whole chapter of the king of Assyria with Egypt only shadowed under it, against his own reading of it as Pharaoh throughout",
-   "Wesley reads the comforting of the trees as speech to the dead in the manner of the living, who rejoice to see the proud brought low"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the verse of Pharaoh's confederates mourning, and adds the Latin tag from Calmet that the name changed, the tale is told of thee."
+   }
   ],
   "themes": [
-   "A crash heard at a distance across Lebanon",
-   "Mourning expressed as blackening",
-   "An old tag that the name need only be changed",
-   "Subordinate potentates fainting at the fall"
+   "mourning for the fallen cedar",
+   "comfort among the dead",
+   "Sheol",
+   "those who were his arm",
+   "a kind of consolation in misery"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -246,8 +299,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.22
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  }

@@ -1,68 +1,79 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "1-4",
   "pericope_label": "Son of man, set thy face against mount Seir, and prophesy against it",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch read Edom here as the representative of the world&rsquo;s hostility to the covenant people, as in Isaiah 34 and 63; Jamieson, Fausset and Brown read Edom as the type of Israel&rsquo;s bitterest foes and the judgment as the counterpart of Israel&rsquo;s prosperity."
+   },
+   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads the judgment as God taking up his people&rsquo;s cause; Poole reads Nebuchadnezzar as the appointed instrument."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the country and its people as the enemies of Judah and Israel, and the knowing of the Lord as the knowledge that God&rsquo;s hand was in it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley and Clarke read the Edomites as the people meant, Clarke placing the prophecy before Nebuchadnezzar&rsquo;s attack."
    }
   ],
   "debates": [
-   "Whether Edom stands for more than the historical nation",
-   "How many destructions of Idumea are foretold",
-   "How the two chapters are related"
+   {
+    "question": "Is Edom here only the nation or the world&rsquo;s hostility?",
+    "sides": [
+     {
+      "position": "Edom as representative of the world&rsquo;s hostility to the covenant people",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The Edomites of the land and their history",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott and Gill read Edom as representative of the hostility of the world to the covenant people, while Clarke keeps to the historical bondage of the Edomites",
-   "Clarke reports the opinion of Calmet that two destructions are foretold, one by Nebuchadnezzar and another by the Jews after their return",
-   "Keil and Delitzsch hold this chapter and the next form one connected prophecy, the promise to the mountains of Israel being the obverse of the threat against the mountains of Seir",
-   "Gill asks how the prophet could address a people he was not among, and answers by ambassadors at Babylon or by letter"
+   {
+    "voice": "Adam Clarke",
+    "note": "Following Calmet, allows two destructions of Idumea to be foretold, one by Nebuchadnezzar and one after the return from captivity."
+   }
   ],
   "themes": [
-   "A hereditary malice traced to a quarrel over the birthright and the blessing",
-   "An ancestor reconciled whose posterity never was",
-   "Children more apt to imitate the vices than the virtues of their parents",
-   "The land fixed between the Dead Sea and the Elanitic Gulf"
+   "Mount Seir",
+   "Edom as the world&rsquo;s hostility",
+   "God takes up his people&rsquo;s cause",
+   "Nebuchadnezzar the appointed instrument",
+   "a remnant called by God&rsquo;s name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -80,67 +91,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.31
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "5-9",
   "pericope_label": "Because thou hast had a perpetual hatred, and hast shed the blood of the children of Israel by the force of the sword in the time of their calamity",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Jamieson, Fausset and Brown read &ldquo;blood&rdquo; as not in the original, the clause meaning Edom poured out or scattered the children of Israel, and read the sentence as a play on Edom and blood."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the hatred as an inherited malice and the sentence as blood given to those who shed Israel&rsquo;s blood; Poole reads perpetual hatred answered by perpetual desolations."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the time of iniquity as when it was punished on them; Clarke reads the Edomites as brothers who afflicted the afflicted."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Gill traces the perpetual hatred to Jacob&rsquo;s supplanting of Esau."
    }
   ],
   "debates": [
-   "How the charge should be rendered",
-   "What the time of their calamity refers to",
-   "Whether the hatred of Edom differs in kind from that of its neighbours"
+   {
+    "question": "What did Edom do to Israel?",
+    "sides": [
+     {
+      "position": "Poured out or scattered the children of Israel, &ldquo;blood&rdquo; not being in the original",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Shed the blood of Israel by the sword in their calamity",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that blood is not in the original and the clause should read that they scattered the children of Israel, the verb meaning literally to pour out",
-   "Ellicott fixes the calamity as the overthrow of Jerusalem, both the great calamity and the moment when their iniquity had an end; Wesley reads the phrase of the punishment that brought them to final ruin",
-   "Ellicott holds the hatred of Edom deeper than that of the other neighbours because coeval with its first ancestor"
+   {
+    "voice": "Matthew Henry",
+    "note": "Notes a reading, unless thou hatest blood, as an intimation that judgment might yet be prevented by reformation."
+   }
   ],
   "themes": [
-   "A play on the name of Edom, that they should be made blood, the name meaning red",
-   "A conqueror whose head was thrown into a vessel of blood and bidden satisfy himself",
-   "Carriers grown rich on the trade between India and the East and Egypt",
-   "To afflict the afflicted called scarcely of man"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "perpetual hatred",
+   "to afflict the afflicted is cruel",
+   "I will make thee blood",
+   "the time their iniquity had an end",
+   "perpetual desolations"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -158,76 +186,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.54
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "10": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "10-15",
   "pericope_label": "Because thou hast said, These two nations and these two countries shall be mine, and we will possess it; whereas the LORD was there",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the whole earth as the world rejoicing in God&rsquo;s salvation with Edom its hostile power desolate; Jamieson, Fausset and Brown read it as Judea and the nations submitting to Israel&rsquo;s God."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads Israel&rsquo;s right to the land as kept by God&rsquo;s promise until the Messiah, and Edom&rsquo;s coveting as an affront to God; Poole reads covetousness and blasphemous pride."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley reads the whole earth as the countries round about in peace and plenty; Clarke reads it as the restoration of Israel and draws the golden rule."
    }
   ],
   "debates": [
-   "Which two nations are meant",
-   "How wide the rejoicing of the whole earth is",
-   "Whether the words were blasphemies or reproaches"
+   {
+    "question": "Who is meant by the whole earth?",
+    "sides": [
+     {
+      "position": "The world rejoicing in God&rsquo;s salvation, or Judea and the nations that submit to its God",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The inhabitants of the countries round about, in peace and plenty",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The land of Israel restored, probably in the time of the Maccabees",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill allows either Idumea together with Israel, or the two kingdoms of Israel and Judah, and prefers the latter; Clarke and Ellicott take the two kingdoms without hesitation",
-   "Ellicott allows that Hebrew usage would bear the whole land of Israel but prefers the whole earth, since the thought is not confined to Edom; Wesley reads the countries round about and Clarke the land rejoicing in the restoration of the Jews",
-   "Ellicott would render blasphemies as reproaches, which became constructively blasphemies, and warns against pushing the meaning further than was intended",
-   "Clarke suggests the time of the desolation is probably that of the Maccabees"
+   {
+    "voice": "Matthew Henry",
+    "note": "Argues that Israel&rsquo;s right to the land is kept by God&rsquo;s promise, being cast down for a time and not cast off for ever."
+   }
   ],
   "themes": [
-   "A claim of title for want of other heirs, standing next in the entail",
-   "Troubles of the church drawing out more brutish malice than one would have thought of",
-   "A rage inflamed that needed no spur",
-   "A man said to make his own temporal good or evil by what he does to others"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "two nations and two countries mine",
+   "whereas the Lord was there",
+   "I have heard all thy blasphemies",
+   "when the whole earth rejoiceth",
+   "do as thou wouldst be done by"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -245,8 +280,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

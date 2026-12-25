@@ -3,69 +3,70 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "1-9",
   "pericope_label": "So thou, O son of man, I have set thee a watchman unto the house of Israel; therefore thou shalt hear the word at my mouth, and warn them from me",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "majority",
+    "summary": "Henry reads the sword as of God's bringing, the watchman's duty as faithful warning, and warning as implying a possibility of prevention; Poole reads the warning as by word as well as trumpet."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the passage as retrospective, explaining his earlier judgments; Keil and Delitzsch read the fall of the city as the turning point from judgment to consolation; Jamieson, Fausset and Brown read the appointment as derived from God."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads every public calamity as by the order, direction or permission of the Lord and the watchman as a type of the minister of the Gospel."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Wesley says the one taken away is punished by the Lord for his sin; Clarke says when God chooses the watchman the people should approve."
    }
   ],
   "debates": [
-   "Whether the watchman is chosen by the people or appointed by God",
-   "Why the watchman charge is restated here after the earlier commission",
-   "Where the blame falls when the warned are taken"
+   {
+    "question": "Who chooses the watchman?",
+    "sides": [
+     {
+      "position": "The people choose him in the illustration, but God appoints the prophet",
+      "holders": [
+       "Clarke",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch head the whole second half of the book as the announcement of salvation, against the judgments of the first half",
-   "Clarke marks the asymmetry that here the people choose the watchman while in the earlier commission the Lord appoints him",
-   "Henry holds that Israel did not set its own watchman, being less wise for their souls than for their temporal interests, so God appointed one for them",
-   "Ellicott gives the section a retrospective purpose, explaining why the prophet had until then spoken so much of judgment"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Reads the appeal as passing from the nation's corporate responsibility to individual loyalty."
+   }
   ],
   "themes": [
-   "A sentinel giving the alarm by discharging a gun",
-   "A man who ignores the trumpet called his own murderer",
-   "Princes and statesmen named the watchmen of a kingdom",
-   "A passage said to be too clear to need comment"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the sword God brings",
+   "the watchman's duty",
+   "blood on his own head",
+   "the prophet's commission renewed",
+   "warning implies a possibility of prevention"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -83,77 +84,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "10": {
   "voices": [
+   "Matthew Poole",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "John Gill"
   ],
   "range": "10-20",
   "pericope_label": "As I live, saith the Lord God, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "majority",
+    "summary": "Poole and Henry read God's no pleasure in the death of the wicked as sincere, with the sinner's own will the cause of death, and read the apostasy of the professedly righteous as a real falling and perishing."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the righteous who falls as not truly righteous, trusting in his own righteousness, and the one who repents and looks to Christ as persevering to the end."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads the righteous man who trusts in his obedience and commits iniquity as dying for it; Wesley reads the people's despair as too late to hope."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads God as the Creator and Father with no pleasure in the death of any; Keil and Delitzsch read the despair answered by the call to turn; Jamieson, Fausset and Brown read it as God's yearning tenderness with holiness."
    }
   ],
   "debates": [
-   "Whether the word about pining away was spoken absolutely or conditionally",
-   "Who the speakers of the complaint are",
-   "Why the teaching of an earlier chapter is repeated here"
+   {
+    "question": "Who is the righteous man who turns to iniquity?",
+    "sides": [
+     {
+      "position": "A professor of righteousness who falls into real apostasy and perishes",
+      "holders": [
+       "Henry",
+       "Poole",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "One not truly righteous, trusting in his own righteousness, not the Christ-righteous who persevere",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is God's no pleasure in death sincere?",
+    "sides": [
+     {
+      "position": "Yes, so that death is the sinner's own choice and will",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Henry holds the saying was spoken conditionally to bring them to repentance and is thrown back as though it had been absolute",
-   "Ellicott marks the reversal, that the same people who refused to believe the warning now despair once it is fulfilled",
-   "Gill notes the speakers are called the children of the prophet people rather than the people of God, since the children of God could not say such a thing",
-   "Ellicott explains the repetition as guarding against misunderstanding about the basis of acceptance with God"
+   {
+    "voice": "Adam Clarke",
+    "note": "Sets beside the people's burden of sin the Saviour's call to the heavy laden."
+   }
   ],
   "themes": [
-   "A word and an oath called two immutable things",
-   "Long prayers and fasting twice in the week set against devouring widows houses",
-   "Threatenings becoming a savour of life and promises a savour of death",
-   "A pledge restored before sunset as evidence of repentance"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "I have no pleasure in the death of the wicked",
+   "turn ye",
+   "the righteous who falls",
+   "the equity of God's way",
+   "life through Christ's obedience"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -170,78 +193,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "21": {
   "voices": [
+   "Charles Ellicott",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "21-22",
   "pericope_label": "And it came to pass in the twelfth year of our captivity, in the tenth month, in the fifth day of the month, that one that had escaped out of Jerusalem came unto me, saying, The city is smitten",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott accounts for the delay by the slow journey of the captives and spoil; Keil and Delitzsch defend the twelfth year and read the verb as a pluperfect describing an ecstatic state; Jamieson, Fausset and Brown read the escaped as a remnant."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the fugitive as bringing the first circumstantial account and the prophet as having written to the nations; Poole reads the escape as God's wonderful providence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the prophet as not utterly dumb but forbidden to speak of his own people; Clarke reads the opening of the mouth as the people having the fullest evidence that he spoke from the Lord."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill finds the delay strange and reads a divine impulse in the evening telling him his message."
    }
   ],
   "debates": [
-   "Whether the date is the eleventh year or the twelfth",
-   "Why the news took a year and five months to arrive",
-   "Whether the prophet had been wholly dumb until now"
+   {
+    "question": "Why did the news take a year and five months?",
+    "sides": [
+     {
+      "position": "The slow march of the captives with the spoil, and the settling of the land",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Fear of entering the enemy's country, or waiting for the escaped remnant to be complete",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The distance and the confusion following the catastrophe",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports seven manuscripts collated by Kennicott, one of De Rossi and the Syriac reading the eleventh year, and thinks the shorter interval probably genuine",
-   "Ellicott defends the twelfth year by the logistics of the deportation, the halt at Riblah and the slow journey of captives carrying spoil",
-   "Wesley insists the prophet was not wholly dumb before, having prophesied against many nations, but was forbidden to speak of the Jews",
-   "Keil and Delitzsch take the date as marking the exact point at which the earlier promise was fulfilled and the restraint removed"
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws that silenced ministers may do much good by letters and visits."
+   }
   ],
   "themes": [
-   "A fugitive who could say he had seen those scenes himself",
-   "Returning captives timed at exactly four months on the same road",
-   "A first word after the news that rebukes rather than consoles",
-   "A prophet vindicated by the event against those who contradicted him"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a fugitive from Jerusalem",
+   "the city is smitten",
+   "the prophet's mouth opened",
+   "the hand of the Lord the evening before",
+   "the twelfth year"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -259,68 +293,84 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.18
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "23": {
   "voices": [
-   "John Gill",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "23-29",
   "pericope_label": "Son of man, they that inhabit those wastes of the land of Israel speak, saying, Abraham was one, and he inherited the land: but we are many; the land is given us for inheritance",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the speakers as the poor left in the land trusting Abraham's promise; Jamieson, Fausset and Brown read their confidence as blind without repentance and the sword as their own instrument of destruction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads them as proud of a poor inheritance, conceited of merits beyond Abraham's; Poole reads God's question as a peremptory denial."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads Abraham's one against their many as an argument from the lesser to the greater, and God's judgments as not arbitrary but for sin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley reads the speakers as emerging from their hiding places; Clarke reads eating blood as for ever forbidden."
    }
   ],
   "debates": [
-   "Who the inhabitants of the wastes are",
-   "What standing upon the sword means",
-   "Why the land was to be left wholly uninhabited"
+   {
+    "question": "What does eating with the blood refer to?",
+    "sides": [
+     {
+      "position": "An idolatrous rite round the blood of sacrifices",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The ancient prohibition of blood, absolutely and for ever forbidden",
+      "holders": [
+       "Clarke",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott identifies the speakers as the poor left as vine-dressers together with Jews returning from Moab and Ammon, and dates the oracle before the murder of the governor",
-   "Ellicott denies that standing upon the sword can mean war here and takes it of individual crimes of violence",
-   "Ellicott contrasts Judah with the northern kingdom, whose land was repopulated by colonies because the ten tribes were not to return",
-   "Ellicott notes that from here to the closing vision none of the prophecies are dated, and they must span more than twelve years"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says they thought the land theirs by survivorship, a poor inheritance to be proud of."
+   }
   ],
   "themes": [
-   "A claim that the promise is held better by the many than by the one",
-   "A retreat from one shelter to the next as each is taken away",
-   "Abraham said not to have owned one foot of the land",
-   "Natural fastnesses read for the forts of the English"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Abraham was one",
+   "we are many",
+   "eating with the blood",
+   "shall ye possess the land",
+   "the land most desolate"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -338,78 +388,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.34
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "30": {
   "voices": [
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "30-33",
   "pericope_label": "And, lo, thou art unto them as a very lovely song of one that hath a pleasant voice, and can play well on an instrument: for they hear thy words, but they do them not",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads against thee as of thee and the outward bearing as showing the people's inward disposition; Keil and Delitzsch read the word as keeping the prophet free from the pleasure or displeasure of men; Jamieson, Fausset and Brown read the motive as curiosity and the covetous heart as idolatry."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads two ways of mocking, ill-natured reflections privately and dissembling attendance; Poole reads the love as only from teeth outward."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke reads against thee as concerning thee and the respect as not followed by obedience; Wesley reads them as coming as if the people of God."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the lovely song as the manner of delivery pleasing and not the matter."
    }
   ],
   "debates": [
-   "Whether the people talk against the prophet or merely about him",
-   "Who the hearers in this closing section are",
-   "What the recognition at the end amounts to"
+   {
+    "question": "Were they opposing Ezekiel?",
+    "sides": [
+     {
+      "position": "No, they enjoyed his eloquence and merely did not obey; concerning thee, not against thee",
+      "holders": [
+       "Ellicott",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "They mocked him privately in jocose talk against the walls",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke follows two ancient versions in rendering the preposition concerning rather than against, since the following verses show the prophet was much respected",
-   "Ellicott agrees and reads the people as enjoying the eloquence of the prophet rather than opposing him, much as a popular preacher is treated now",
-   "Henry reads the same talk as invidious reflection behind the back of one they flattered to his face",
-   "Ellicott suggests the hearers are fresh captives of a worse moral character rather than those long with the prophet"
+   {
+    "voice": "Matthew Poole",
+    "note": "Reads their covetousness as thriving bargains and excessive usury."
+   }
   ],
   "themes": [
-   "Talking at doorways called the custom of idle people in every country",
-   "A sermon heard as one hears a concert",
-   "Love shown only from the teeth outward",
-   "A recognition that arrives too late to profit by"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "by the walls and in the doors",
+   "as my people",
+   "a lovely song",
+   "hearing and not doing",
+   "a prophet has been among them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -427,8 +484,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  }

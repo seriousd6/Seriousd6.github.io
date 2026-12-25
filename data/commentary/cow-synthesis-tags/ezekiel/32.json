@@ -1,71 +1,90 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill"
   ],
   "range": "1-6",
   "pericope_label": "Son of man, take up a lamentation for Pharaoh king of Egypt, and say unto him, Thou art like a young lion of the nations, and thou art as a whale in the seas",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the lion and crocodile contrast and dates the oracle after Jerusalem's fall; Keil and Delitzsch read the sea-monster drawn out with God's net; Jamieson, Fausset and Brown read the Chaldeans as the net, God's instrument."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry draws that ministers should weep for sinners' fall; Poole says the net is spread by God whose hand never erreth."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the lion as spoiling abroad and the crocodile as armies led against neighbours; Clarke says the land of his swimming is Egypt intersected with canals."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the net as the Chaldean army brought by God's providence and the lamentation as given to assure Pharaoh of ruin."
    }
   ],
   "debates": [
-   "Whether the second beast is a crocodile or a hippopotamus",
-   "What the land wherein thou swimmest is",
-   "Which year the oracle belongs to"
+   {
+    "question": "What creature is Pharaoh?",
+    "sides": [
+     {
+      "position": "A lion on land and a crocodile in the waters",
+      "holders": [
+       "Ellicott",
+       "Wesley",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the net?",
+    "sides": [
+     {
+      "position": "The Chaldean army brought by God",
+      "holders": [
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A net spread by God who never errs",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke suggests the hippopotamus rather than the crocodile, since the reference seems to be to its way of feeding, walking into the water and fouling it with its feet",
-   "Ellicott recovers a contrast lost in the English, that Pharaoh was called a young lion but was really a crocodile fouling the rivers",
-   "Ellicott takes the land of thine outflow as most probably the land of the inundations of the Nile, now to be watered with blood",
-   "Gill notes a variant in which one ancient version reads the eleventh year for the twelfth"
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws that ministers must weep and tremble for those who will not weep and tremble for themselves."
+   }
   ],
   "themes": [
-   "Ministers told to weep for those who will not weep for themselves",
-   "A worm-reading offered for filling the valleys with thy height",
-   "Two lamentations composed at different times and set together",
-   "Slain left in the deserts of Libya"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a lamentation for Pharaoh",
+   "lion and crocodile",
+   "God's net",
+   "left upon the land",
+   "the land of thy swimming"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -83,70 +102,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "7": {
   "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole"
   ],
   "range": "7-16",
   "pericope_label": "Then will I make their waters deep, and cause their rivers to run like oil, saith the Lord God",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the cattle at the water as Egypt's restless disturbance of its neighbours and calls the Messianic reading possible; Jamieson, Fausset and Brown read the picture as ideally true, the ascendancy ceasing with the Chaldean conquest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the like oil as universal sadness and Nebuchadnezzar as God's sword; Clarke reads the heavens as the empire and the sun as the king."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the darkening as the empire's ruin, sorrow or vapours from the slain and the lamentation as the kingdom's funeral speech."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the sword as the Lord's by appointment and permission."
    }
   ],
   "debates": [
-   "Whether the quieting of the waters is a promise or part of the devastation",
-   "What the darkened lights of heaven stand for",
-   "What the beasts beside the great waters represent"
+   {
+    "question": "What is the darkening of the sun, moon and stars?",
+    "sides": [
+     {
+      "position": "The ruin of the empire, with sun king, moon queen, stars princes",
+      "holders": [
+       "Clarke",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A prophetic figure of changes in the heavenly bodies or supernatural darkness",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch name two scholars who take the sinking of the waters as a diminution of the Nile continuing the devastation, and reject it on the force of the introductory word, holding the verse a promise",
-   "Ellicott renders deep as quiet and allows that many see a glance forward at a blessing still future, though he thinks it need not look so far",
-   "Wesley reads the same verse the opposite way, as universal sadness making the brisk rivers grow slow and heavy",
-   "Clarke reads the darkened heaven as the empire, the stars as dependent states, the sun as the king and the moon as the queen"
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that many take the quiet waters as a glance forward at the Messianic blessing, though it need not look so far."
+   }
   ],
   "themes": [
-   "A political hippopotamus fouling the waters",
-   "Formal mourning said to be performed always by women",
-   "The other five planets offered for the bright lights of heaven",
-   "Water left untroubled because too few remain to swim or row"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the extinguished light",
+   "darkness over Egypt",
+   "the terror of the nations",
+   "waters deep and like oil",
+   "the lamentation of the daughters of the nations"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -164,78 +195,103 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "17": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "C.I. Scofield"
   ],
   "range": "17-21",
   "pericope_label": "Whom dost thou pass in beauty? go down, and be thou laid with the uncircumcised",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott dates the dirge fourteen days later and reads the prophet as told to do what he prophesies; Keil and Delitzsch read six strophes expanding the closing thought of chapter 31; Jamieson, Fausset and Brown read Egypt as undergoing death in imagination."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the sword as the sword of justice in God's hand and says Judah was spared the going down to the pit as the heathen; Poole reads the dead personated as rejoicing at the fall of tyrants."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the pit as a grave among common people and the dead helpers as lying without strength though once like gods; Clarke reads the mummy's beauty as no better than another corpse."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the strong among the mighty as generals who could not withstand death and the sword as delivered by God's just appointment."
    }
   ],
   "debates": [
-   "Which year the second dirge belongs to",
-   "Whether the practice of circumcision in Egypt is at issue",
-   "Why the prophet is told to do what he only foretells"
+   {
+    "question": "What is the uncircumcised?",
+    "sides": [
+     {
+      "position": "The ordinary phrase for the heathen, no question of Egyptian circumcision",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Profane and loathed carcasses in the opinion of the circumcised",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Who speaks out of the midst of hell?",
+    "sides": [
+     {
+      "position": "The fallen heroes, by a poetical figure, welcoming Pharaoh",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     },
+     {
+      "position": "His helpers dead before him, lying without strength",
+      "holders": [
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports several manuscripts and one ancient version reading the eleventh year against the twelfth of the text",
-   "Ellicott holds that all question about whether the Egyptians practised circumcision is out of place, the word being the ordinary phrase for the heathen",
-   "Ellicott takes the command to cast them down as a forcible way of stating that what is declared will certainly happen; Keil and Delitzsch add that the lamentation is the word of God and has power to accomplish it",
-   "Ellicott explains the pronoun oscillating between masculine and feminine by the thought moving between the king and the kingdom"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says Judah and Jerusalem are not named because God's mercy reserved for them altered the nature of their affliction."
+   }
   ],
   "themes": [
-   "A mummy richly painted and no better than another carcass",
-   "A grave among common people instead of a pyramid",
-   "Burial with the famous called a poor allay to the reproach of death",
-   "Helpers who bore themselves as gods lying neglected"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a funeral dirge for Egypt",
+   "cast them down",
+   "whom dost thou pass in beauty",
+   "the uncircumcised",
+   "Sheol"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -253,70 +309,104 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Gill"
   ],
   "range": "22-32",
   "pericope_label": "There is Elam and all her multitude round about her grave, all of them slain, fallen by the sword, which are gone down uncircumcised into the nether parts of the earth",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads the enumeration as the ultimate condition of the nations that oppose God; Keil and Delitzsch read the names as world-powers in Sheol and the prophecy as completely fulfilled; Jamieson, Fausset and Brown read Asshur as first in punishment because first in guilt."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the comfort after death as imaginary and the passage as a plain allusion to the final ruin of impenitent sinners; Poole reads the vault of Asshur with captains about the king."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads Pharaoh's comfort as poor comfort and Edom's circumcision as standing it in no stead; Clarke reads a consciousness after death."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads God as causing or suffering Pharaoh to be a terror and now terrifying him who terrified others."
    }
   ],
   "debates": [
-   "Whether Elam is Persia or an earlier power out of whose ruin Persia arose",
-   "Whether the twenty-seventh verse denies these nations the honours of the rest",
-   "Who the princes of the north are"
+   {
+    "question": "How is verse 27 to be read?",
+    "sides": [
+     {
+      "position": "As a question, should they not lie with the fallen heroes",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "As a contrast, they do not lie with the fallen heroes",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "Wesley",
+       "Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Pharaoh find at the end?",
+    "sides": [
+     {
+      "position": "Poor, imaginary comfort in his fellow-sufferers",
+      "holders": [
+       "Wesley",
+       "Henry",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Comfort that he could expect no better than others",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott prefers to identify Elam with Persia and holds the prophet anticipates the future, his thought looking to the ultimate result without weighing comparative dates",
-   "Ellicott would read the twenty-seventh as a question, which the Hebrew fully admits, rather than as a statement of a more disgraceful end",
-   "Wesley takes the same verse the other way, the leaders surprised and tumbled into pits with the rabble rather than buried with the pomp of the others",
-   "Ellicott distinguishes the word for princes here from the one used of Edom, taking it to imply vassal princes of Syria and Damascus rather than the far north"
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws a plain allusion to the final and everlasting ruin of impenitent sinners."
+   }
   ],
   "themes": [
-   "Warriors buried with their weapons laid beside them",
-   "A great captain and a beggar knowing no more than each other",
-   "Circumcision retained by Edom and availing nothing",
-   "Nations placed in the pit before they had fallen"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the fallen nations in Sheol",
+   "Asshur and Elam",
+   "Meshech and Tubal",
+   "Edom the circumcised",
+   "Pharaoh comforted"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -334,8 +424,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  }

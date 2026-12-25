@@ -1,69 +1,79 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Gill"
   ],
   "range": "1-2",
   "pericope_label": "In the tenth year, in the tenth month, in the twelfth day of the month, the word of the Lord came unto me, saying, Son of man, set thy face against Pharaoh king of Egypt",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read Egypt as the embodiment of the imperial power that deifies itself and seduces God's people; Ellicott dates the oracle to the Egyptian relief of Jerusalem; Jamieson, Fausset and Brown tell Hophra's prosperous reign."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry draws that it is good to foresee the failing of creature-confidences; Poole names Hophra as Necho's grandson."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke date the oracle and Clarke charges Hophra with the same pride as the prince of Tyre."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill notes that Pharaoh is a common name and that Hophra is Herodotus's Apries."
    }
   ],
   "debates": [
-   "What the date of the oracle is and how it is reckoned",
-   "Why the oracle stands after the prophecy against Tyre",
-   "What the charge against the king of Egypt is"
+   {
+    "question": "What does the tenth year and tenth month mark?",
+    "sides": [
+     {
+      "position": "A date a year after the siege of Jerusalem began, as the Egyptian relief raised hopes",
+      "holders": [
+       "Ellicott",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Tenth year of Jeconiah's captivity, tenth month December or January",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott dates the word by the progress of the siege of Jerusalem and places it at a moment of fresh hope among the exiles, where Gill and Wesley reckon only from the year of the captivity and Gill lists four competing readings of the date",
-   "Clarke rests the charge of profanity on a report from an ancient historian that the king declared God himself could not dispossess him, a claim the others do not use"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Tell the prosperous early reign of Hophra and say Egypt's influence on Israel was greater than Tyre's."
+   }
   ],
   "themes": [
-   "A month answering to part of December and part of January",
-   "A relieving army that did not answer what was expected of it",
-   "A crocodile lying in the midst of its own rivers",
-   "A fisherman dragging out what he has hooked"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "judgment on Egypt",
+   "Pharaoh-hophra",
+   "the Egyptian relief of Jerusalem",
+   "creature-confidences",
+   "date of the oracle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,63 +91,108 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "3-7",
   "pericope_label": "Behold, I am against thee, Pharaoh king of Egypt, the great dragon that lieth in the midst of his rivers, which hath said, My river is mine own",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the dragon as the crocodile and my river as the kingdom; Clarke takes the crocodile as the emblem of Egypt."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch read the crocodile caught with hooks and the fish as the people; Jamieson, Fausset and Brown read Amasis as the hook and the wilderness as captivity beyond the kingdom."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads Pharaoh as usurping two divine prerogatives and draws that self is the great idol; Poole reads the hooks as Amasis and Babylon."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Gill reads the hooks as Amasis and Nebuchadnezzar."
    }
   ],
   "debates": [
-   "Whether the creature is a dragon or a crocodile",
-   "What the fish sticking to the scales figures",
-   "Where the wilderness of the threat lies"
+   {
+    "question": "What is the wilderness into which Pharaoh is cast?",
+    "sides": [
+     {
+      "position": "The deserts of Libya and Cyrene",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Captivity beyond his kingdom, retribution in kind",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Simply the dry land where the creature perishes, not the Arabian desert",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the hook in Pharaoh's jaws?",
+    "sides": [
+     {
+      "position": "Amasis and then Nebuchadnezzar",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Amasis",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke makes the fish the common people in insurrection against their king, where Wesley and Ellicott make them the people adhering to him and dragged down with him",
-   "Gill places the wilderness in the deserts of Lybia and Cyrene where Hophra fought Amasis, while Wesley names the deserts of Libya and Syene"
+   {
+    "voice": "Adam Clarke",
+    "note": "Holds that the dragon is fabulous and the Hebrew word should be rendered crocodile."
+   }
   ],
   "themes": [
-   "A crocodile basking on the sand-banks of its own river",
-   "A king who said not even a god could dispossess him",
-   "Insects burrowing under the scales of a fish",
-   "A reed that pierces the shoulder of the man leaning on it"
+   "the crocodile",
+   "my river is mine",
+   "hooks in the jaws",
+   "the reed staff",
+   "Pharaoh's pride"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -155,74 +210,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.52
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "8": {
   "voices": [
+   "Charles Ellicott",
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Adam Clarke"
   ],
   "range": "8-12",
   "pericope_label": "Therefore thus saith the Lord God; Behold, I will bring a sword upon thee, and cut off man and beast out of thee. And the land of Egypt shall be desolate and waste",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads Migdol to Syene and the forty years as the wilderness condition in concrete terms; Keil and Delitzsch read the forty as a symbolical period of punishment and penitence; Jamieson, Fausset and Brown read the forty as Israel's wilderness years."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry takes the sin of pride as enough to ruin a nation and the sword as civil war and Babylon; Poole calls no foot of man a Scripture hyperbole."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley dates the forty years from about the thirtieth to the seventieth year of Jeconiah's captivity; Clarke reads them as Amasis's reign."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Gill reads the sword as civil war and Nebuchadnezzar's army and the forty years as devastation to Cyrus."
    }
   ],
   "debates": [
-   "What sin the judgment answers",
-   "How far the desolation reaches",
-   "What the forty years are"
+   {
+    "question": "What are the forty years?",
+    "sides": [
+     {
+      "position": "A symbolical period of punishment and penitence, or the wilderness condition in concrete terms",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A period of years counted from Nebuchadnezzar to Cyrus",
+      "holders": [
+       "Gill",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "The reign of Amasis",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that no period of forty years can be made out from history and that the literal fulfilment of the desolation was neither intended nor expected, against Clarke who identifies it with the reign of Amasis and Wesley who counts it from the thirtieth to the seventieth year of the captivity",
-   "Ellicott argues that the verse division is wrong, since the formula that they shall know that I am the Lord always closes a train of thought rather than opening one"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says the depopulation was the effect not so much of the wars among themselves as of Babylon's war."
+   }
   ],
   "themes": [
-   "A river a king claimed to have made for himself",
-   "A land waste from one border to the other",
-   "A well the noon sun shone straight down into",
-   "A people passing into the condition of the wilderness"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "I will bring a sword",
+   "Migdol to Syene",
+   "no foot of man",
+   "forty years",
+   "scattering of the Egyptians"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -240,68 +313,86 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "13": {
   "voices": [
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
   ],
   "range": "13-16",
   "pericope_label": "Yet thus saith the Lord God; At the end of forty years will I gather the Egyptians from the people whither they were scattered",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch read the lowly kingdom as removing Israel's ground of confidence; Ellicott reads Pathros as Upper Egypt and the base kingdom as never regaining power; Jamieson, Fausset and Brown trace the dependence under Babylon, Cambyses and the Ptolemies."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads two reasons for the lowliness, that Egypt may not domineer and may not deceive God's people; Poole reads the lowest place as kept by its masters."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley glosses the base kingdom as low, tributary and dependent; Clarke takes the gathering as Cyrus's leave to the Egyptians in Babylon."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the basest of the kingdoms as the lowest of the Persian and Macedonian realm and Pathros as Thebais."
    }
   ],
   "debates": [
-   "How the forty years are counted",
-   "Where the land of Pathros lies",
-   "What the baseness of the restored kingdom means"
+   {
+    "question": "What is Pathros?",
+    "sides": [
+     {
+      "position": "Upper Egypt, the Thebaid",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch",
+       "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "The Delta, or more likely the Pathrusim near the Thebaid",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports the view that Pathros is the Delta before setting it aside for Upper Egypt near the Thebaid, where Ellicott and Wesley take the southern reading without hesitation",
-   "Gill and Wesley both allow that Egypt was considerable under the Ptolemies, a qualification Clarke leaves out of his unbroken list of foreign masters"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Observe that Ezekiel leaves out the Messianic future of the heathen nations that Isaiah 19 holds out for Egypt."
+   }
   ],
   "themes": [
-   "A country named after the shape of a Greek letter",
-   "A city famous for its hundred gates",
-   "A kingdom kept low lest it recover its strength",
-   "A trust in Egypt that kept bringing old sins to mind"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "restoration after forty years",
+   "Pathros",
+   "a base kingdom",
+   "no more the confidence of Israel",
+   "creature-stays broken"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -319,71 +410,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.5
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "17": {
   "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "17-18",
   "pericope_label": "And it came to pass in the seven and twentieth year, in the first month, in the first day of the month, the word of the Lord came unto me, saying, Son of man, Nebuchadrezzar king of Babylon caused his army to serve a great service against Tyrus",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott dates the oracle as Ezekiel's latest and reads no wages as the reward not yet given; Keil and Delitzsch read the burdens as filling the strait; Jamieson, Fausset and Brown cite Jerome that he succeeded."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sets Tyre beside divided Egypt and laments the lives lost to points of honour; Poole reads the siege as service to the justice of God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke gives the hardships of the soldiers and the Tyrians' escape by sea; Wesley says the king's resolution held the weary army."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Gill dates the oracle by the Jewish reckoning of the twenty-seventh year."
    }
   ],
   "debates": [
-   "What the twenty-seventh year is reckoned from",
-   "Why the latest oracle stands in the middle of the book",
-   "Whether Tyre was actually taken, and what became of its wealth"
+   {
+    "question": "Did Nebuchadnezzar take Tyre?",
+    "sides": [
+     {
+      "position": "Yes, but found little plunder",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch",
+       "Clarke",
+       "Henry"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill reports interpreters who take the twenty-seventh year to be of Nebuchadnezzar reign rather than of the captivity, where Clarke, Wesley, Ellicott and Henry all reckon from the captivity",
-   "Clarke has the Tyrians escape by sea with their wealth before the city fell, while Wesley has what was left preserved by articles of surrender, and Ellicott argues at length against the inference that the city was never taken"
+   {
+    "voice": "Matthew Henry",
+    "note": "Draws a general lesson on lives sacrificed to points of honour."
+   }
   ],
   "themes": [
-   "A prophecy dated last and placed in the middle",
-   "Heads made bald by the constant wearing of helmets",
-   "A besieged city whose wealth sailed out of the harbour",
-   "A mole built from the mainland to an island"
+   "last dated oracle",
+   "thirteen years' siege of Tyre",
+   "bald heads and peeled shoulders",
+   "no wages",
+   "a God in history"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -401,66 +501,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "19-21",
   "pericope_label": "Therefore thus saith the Lord God; Behold, I will give the land of Egypt unto Nebuchadrezzar king of Babylon; and he shall take her multitude, and take her spoil, and it shall be the wages for his army",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads I am giving as the immediate future and the horn as Israel's reviving prosperity; Keil and Delitzsch read the horn as the Messianic salvation; Jamieson, Fausset and Brown read an earnest of Israel's full glory under Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the Chaldeans as tools God uses and works for him, and the horn as the honour done to Daniel and Jehoiachin; Poole reads God's giving and men's giving as first and second causes."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads God ordering Egypt's divisions as righteous punishment and the horn as the Messiah, the Branch of David."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke names Zerubbabel, Daniel, Mordecai or Jeconiah as the horn; Wesley says God will be behind-hand with none who serve him."
    }
   ],
   "debates": [
-   "Who is paid with the spoil of Egypt",
-   "Whether Nebuchadnezzar conquered Egypt at all",
-   "Who the budding horn is"
+   {
+    "question": "What is the horn that buds for the house of Israel?",
+    "sides": [
+     {
+      "position": "The Messiah or the Messianic salvation",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Zerubbabel, Daniel, Jeconiah or the princes honoured in exile",
+      "holders": [
+       "Clarke",
+       "Henry",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Israel's reviving prosperity from the end of trust in earthly aid",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott argues at length against the account the Egyptian priests gave to Herodotus, which makes the fall of Hophra a purely internal revolt with no foreign interference",
-   "Clarke, Wesley and Gill each name a different man for the budding horn, while Ellicott declines to name anyone and reads it of Israel reviving prosperity"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Say the horn is neither Zerubbabel nor the Messiah but the Messianic salvation."
+   }
   ],
   "themes": [
-   "A king who spent blood and treasure and got nothing",
-   "Priests covering up what told against their country",
-   "A word spoken while the campaign was still under way",
-   "A horn spoken of as only in germ"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Egypt as wages",
+   "God uses and rewards the Chaldeans",
+   "a horn for Israel",
+   "the opening of the mouth",
+   "first and second causes"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -478,8 +604,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.23
    }
   }
  }
