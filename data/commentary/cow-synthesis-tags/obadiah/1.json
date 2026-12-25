@@ -2,12 +2,15 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "Adam Clarke"
   ],
   "range": "1-2",
   "pericope_label": "The vision of Obadiah. Thus saith the Lord GOD concerning Edom; We have heard a rumour from the LORD, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle",
@@ -15,55 +18,87 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Calvin says Obadiah brings no human word but a vision, so that God alone is heard; Gill weighs the Jewish traditions of who he was and places him after Jerusalem's fall."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says the rumour is from God and was carried out by Nebuchadnezzar; Clarke dates the book between 588 and 575 BC and compares Jeremiah 49."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the word is God's order of war against Edom, whose fall is typical; Poole thinks the Edomite-proselyte tradition unproved; Scofield dates Obadiah in the reign of Athaliah."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott explains \"vision\" and the double heading; Keil and Delitzsch call the traditions worthless and hold that Jeremiah used Obadiah; Jamieson, Fausset and Brown date it after 588 BC and weigh Calvin's reading of verse 2."
    }
   ],
   "debates": [
-   "Whether the smallness is a reproof already true or a punishment still coming",
-   "Why the heading announces a message instead of giving one",
-   "What the rumour is and who set it going"
+   {
+    "question": "When did Obadiah prophesy?",
+    "sides": [
+     {
+      "position": "After Jerusalem's fall to Nebuchadnezzar, in step with Jeremiah and Ezekiel.",
+      "holders": [
+       "John Gill",
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Earlier than Jeremiah, since Jeremiah used Obadiah; some place him with Hosea, Joel and Amos.",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "In the reign of Athaliah, the first of the writing prophets.",
+      "holders": [
+       "C.I. Scofield"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does \"I have made thee small\" mean?",
+    "sides": [
+     {
+      "position": "A decree as sure as if done: Edom will be reduced.",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Edom, already small and confined to narrow mountain passes, is proud nonetheless.",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott allows that the second half of the heading may come from a later hand",
-   "Calvin takes the minority reading and says so, against the consent of nearly all",
-   "Clarke reports that no question about the prophet has ever received an answer worth recording"
+   {
+    "voice": "John Gill",
+    "note": "Reports the Jewish tradition that Obadiah was an Edomite proselyte and that his widow was the woman whose oil Elisha multiplied, and records Aben Ezra's objection to the first identification."
+   }
   ],
   "themes": [
-   "A prophet known by nothing but his name",
-   "A rumour that turns out to be a command",
-   "A country no larger than an English county",
-   "Pride kept up in a narrow pass between mountains"
+   "the vision of Obadiah",
+   "a rumour from the Lord",
+   "arise, let us rise against her in battle",
+   "I have made thee small"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,18 +116,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  },
  "3": {
   "voices": [
    "John Calvin",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole"
   ],
   "range": "3-4",
   "pericope_label": "The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation is high; that saith in his heart, Who shall bring me down to the ground?",
@@ -100,50 +137,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the prophet laughs to scorn Edom's trust in its fortresses; Gill places the dwelling in Arabia Petraea and answers the boast of verse 3 with God's answer in verse 4."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch explain \"rocky castles\" as places of refuge and the eagle's nest as a hyperbole from Numbers 24:21; Jamieson, Fausset and Brown name Petra and call Edom a type of Antichrist."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke cites Jerome on the caves and says deepest caves and highest rocks are alike useless; Wesley says stars would fight in their courses against Edom."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole says the pride magnified Edom's strength and that neither the height of the nest nor of the flight would save."
    }
   ],
   "debates": [
-   "What the word for their rock-dwellings means, and whether it names a city",
-   "Whether the boast rests on the caves or on the height",
-   "How much of their confidence was actually well founded"
+   {
+    "question": "What is \"the clefts of the rock\"?",
+    "sides": [
+     {
+      "position": "Mount Seir and its rock-hewn dwellings, with Petra the capital.",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Mount Seir itself, not a city called Sela.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Rocky towers of refuge, from the Hebrew root for refuge.",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin objects that clefts do not suit a city standing on a plain",
-   "Keil and Delitzsch traces the disputed word to a sense of refuge or asylum",
-   "Wesley has the stars fight in their courses when armies cannot be raised"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Call Edom a type of Antichrist."
+   }
   ],
   "themes": [
-   "Subterranean dwellings hewn like ovens",
-   "A people who thought themselves beyond the reach of darts",
-   "A nest built among the stars",
-   "Defences God does not trouble to count"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the pride of thine heart",
+   "clefts of the rock",
+   "who shall bring me down",
+   "the eagle and the stars",
+   "thence will I bring thee down"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -161,19 +216,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.43
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "5": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "5-7",
   "pericope_label": "If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? All the men of thy confederacy have brought thee even to the border",
@@ -181,48 +238,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Gill reads the plunder of Edom as far worse than any thieves' and takes the confederates as treacherous allies; Calvin says God can turn the hearts of friends to enmity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch say Edom is sent back to its frontier by every ally; Ellicott sees the loss of allies as retribution for treachery to Jacob; Jamieson, Fausset and Brown contrast no gleanings for Edom with a gleaning left for Israel."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke names the Chaldeans as the confederacy that had used Edom; Wesley says thieves and robbers would have left something behind."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the verses as wonder at a havoc beyond any thief's."
    }
   ],
   "debates": [
-   "Whether it is fugitives or ambassadors who are sent back to the border",
-   "Whether the hidden things are treasures or hiding-places",
-   "Whether the last clause means a wound, an ambush, or a net"
+   {
+    "question": "What does \"brought thee even to the border\" mean?",
+    "sides": [
+     {
+      "position": "Allies sent Edom's ambassadors back to its frontier without help.",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The allies drove Edom to its border on the way to captivity.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The Chaldeans, Edom's confederates, hemmed it in on every side.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Keil and Delitzsch rejects the fugitive reading on the ground of a single suffix",
-   "Calvin says the alliance itself, not the mountains, was what ruined Edom",
-   "Ellicott makes the betrayal by allies the exact repayment of Edom’s own treachery"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Read \"they that eat thy bread\" as the poorer tribes of the desert who lived on Edom's bounty."
+   }
   ],
   "themes": [
-   "Thieves who would at least have left something",
-   "Gleanings a grape-gatherer never troubles to take",
-   "Narrow passes conquerors usually avoid",
-   "Ambassadors escorted politely back to the frontier"
+   "thieves and robbers by night",
+   "grape-gatherers leave gleanings",
+   "the things of Esau searched out",
+   "the men of thy confederacy",
+   "no understanding in him"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -240,18 +317,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "8-9",
   "pericope_label": "Shall I not in that day, saith the LORD, even destroy the wise men out of Edom, and understanding out of the mount of Esau? And thy mighty men, O Teman, shall be dismayed",
@@ -259,47 +338,78 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads the loss of counsel and courage as the Lord's doing; Calvin says God breaks both the understanding and the strength of men."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the wise are destroyed as wise men by the withdrawal of their wisdom; Jamieson, Fausset and Brown explain Edom's fame for knowledge and read the Septuagint's connexion of verse 9 with verse 10."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke cites Jeremiah 49:7 for Edom's wisdom; Wesley names Teman as a principal city."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Poole gives three ways the wise men may be removed and calls the condition of the surrounded deplorable."
    }
   ],
   "debates": [
-   "Whether the wise men are killed or merely stripped of their wisdom",
-   "Whether Teman is a district, a city, or the point of the compass",
-   "Where the word for slaughter belongs in the sentence"
+   {
+    "question": "How are the wise men of Edom destroyed?",
+    "sides": [
+     {
+      "position": "By the withdrawal or destruction of their wisdom, not necessarily by death.",
+      "holders": [
+       "Keil and Delitzsch",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "By war or sickness, by loss of office, or by turning wisdom to folly.",
+      "holders": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does \"cut off by slaughter\" end verse 9 or begin verse 10?",
+    "sides": [
+     {
+      "position": "It ends verse 9: an utter cutting off.",
+      "holders": [
+       "Keil and Delitzsch",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "It opens verse 10: \"for the slaughter\", as the Septuagint, Syriac and Vulgate read.",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin names the Venetians of his own day as the standing example of self-admiring cunning",
-   "Keil and Delitzsch argues the point from the second clause naming only discernment",
-   "Calvin calls what looks like understanding and strength in men empty smoke"
+   {
+    "voice": "John Calvin",
+    "note": "Applies the teaching to those in his own day who ascribe their safety to their own cunning."
+   }
   ],
   "themes": [
-   "Counsellors left with nothing to advise",
-   "A wisdom that is really insanity",
-   "Soldiers throwing away their arms",
-   "Gifts held in place only by the giver"
+   "wise men and understanding destroyed",
+   "Teman",
+   "the mighty dismayed",
+   "cut off by slaughter"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -317,79 +427,110 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.24
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
+   "Matthew Poole",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Calvin",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "10-11",
   "pericope_label": "For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever. In the day that thou stoodest on the other side... even thou wast as one of them",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry name violence against a brother as the one crying charge, and Henry draws the lesson that injuries to men are affronts to God."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin says God's vengeance on Edom is the comfort that Israel's wrongs are his own concern; Gill reads the violence as shown on every occasion and Edom's joining the Chaldeans."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch find the cause of ruin in the wickedness toward a brother nation; Ellicott reads the name Jacob as bringing out the guilt; Jamieson, Fausset and Brown read the standing aside as hostility and find Messiah in the lots cast."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says Edom not only stood aside but helped the foe and shared the booty; Wesley says Edom stood in battle array against his brother."
    }
   ],
   "debates": [
-   "Whether Edom fought against Judah or merely stood by",
-   "Why one crime out of many is made to carry the whole sentence",
-   "Whether the plundered thing is forces or substance"
+   {
+    "question": "What does \"stoodest on the other side\" mean?",
+    "sides": [
+     {
+      "position": "Stood aloof as a delighted spectator, or went over to the enemy.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Set himself in battle array against his brother.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Not only did not help but assisted his foes.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose cast lots, and for what?",
+    "sides": [
+     {
+      "position": "Soldiers cast lots to divide the plunder.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Generals cast lots upon the captives to divide them.",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says being cut off for ever proves Edom was never within the covenant it claimed",
-   "Ellicott reads Edom as a neutral waiting to join the winning side",
-   "Ellicott notes that Esau himself was generous where his descendants were not"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Reads Messiah as the antitype of Jerusalem, abandoned by His kinsmen and with lots cast for His possessions."
+   }
   ],
   "themes": [
-   "A redeemer who becomes the assailant",
-   "Circumcision claimed and profaned at once",
-   "Spectators taking pleasure in a mournful sight",
-   "Lots cast in the streets of a captured capital"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "violence against thy brother Jacob",
+   "shame shall cover thee",
+   "cut off for ever",
+   "the day thou stoodest on the other side",
+   "as one of them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -407,17 +548,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "12": {
   "voices": [
    "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
    "Keil and Delitzsch"
   ],
   "range": "12-14",
@@ -426,48 +569,84 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the prophet teaches by prohibition the duties of kindness Edom forgot; Gill says Edom's gloating was cruel and brutal and that Edom shared in the plunder and blocked the escape routes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke says rejoicing at a wrongdoer's fall makes his crime our own; Wesley glosses looking, strangers and proud speech; both name the day as Jerusalem's fall."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the look should have been one of tears, and reads the gate, the substance and the crossway of the plunder and pursuit."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the verses as jussive warnings; Jamieson, Fausset and Brown see malignant pleasure and contrast David and the Son of David."
    }
   ],
   "debates": [
-   "Whether the clauses are prohibitions or reproaches for what was already done",
-   "Whether the waiting place is a fork in the road or a breach in the wall",
-   "What it means that the brother became a stranger"
+   {
+    "question": "Are the verbs of verses 12-14 warnings or reproaches for what was done?",
+    "sides": [
+     {
+      "position": "Warnings in the jussive, not past-tense reproaches.",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Reproaches: thou shouldest not have looked, as English Version reads it.",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the crossway\"?",
+    "sides": [
+     {
+      "position": "A place where roads meet, or a pass or defile.",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The breaches in the walls by which some might have escaped.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin dismisses one proposed sense of the crossway as too frigid",
-   "Calvin notes that only Edom knew the roads well enough to block every one",
-   "Clarke says rejoicing at a punishment makes the other man’s crime our own"
+   {
+    "voice": "John Calvin",
+    "note": "Says \"to look on\" is used of men who lie in wait or rejoice at what they see, and that the Idumeans, knowing the roads, intercepted the exiles."
+   }
   ],
   "themes": [
-   "Eyes closed because they cannot help",
-   "Neighbours who came in with the besiegers",
-   "A nation whose very look had changed",
-   "Every road out watched by someone who knew it"
+   "thou shouldest not have looked",
+   "the day of thy brother",
+   "rejoiced over the children of Judah",
+   "the gate of my people",
+   "the crossway"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -484,69 +663,103 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "15": {
   "voices": [
+   "Adam Clarke",
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "15-16",
   "pericope_label": "For the day of the LORD is near upon all the heathen: as thou hast done, it shall be done unto thee: thy reward shall return upon thine own head",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke says Edom shares the judgment of the other sinful nations; Wesley says the day is the time the Lord appointed for punishing Edom and others and the cup is the one Judah drank first."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin argues from the greater to the less, that if God spares no nation Edom cannot escape; Gill reads the heathen round about, Edom among them, and the cup of verse 16 as Jeremiah 25 describes."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole fixes the near day at Nebuchadnezzar's lifetime and takes verse 16 either as to Edom or to the people of Judah."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch explain the day of the Lord as Jehovah's revealing his majesty to overthrow ungodly powers; Jamieson, Fausset and Brown see more than the Babylonian judgment in the word all, and take the drinkers in verse 16 as Judah."
    }
   ],
   "debates": [
-   "Who drank on the holy mountain, the Jews in affliction or the Edomites in triumph",
-   "Whether the argument runs from the greater nations to the lesser or takes in all alike",
-   "How near the day actually was"
+   {
+    "question": "Who are \"ye\" who drank upon my holy mountain?",
+    "sides": [
+     {
+      "position": "The Edomites, who feasted and gloated over Zion's fall.",
+      "holders": [
+       "John Gill",
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The Jews, who drank the cup of wrath first.",
+      "holders": [
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How near and how wide is the day of the Lord?",
+    "sides": [
+     {
+      "position": "Near, in Nebuchadnezzar's time, within about five years of Jerusalem's fall.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Wider than the Babylonian judgment, reaching to the last judgment on the nations.",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke says God will not let Edom stand beside him as an executioner of judgment",
-   "Calvin makes the second drinking a different act from the first",
-   "Gill dates the ruin of Edom about five years after the fall of Jerusalem"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Say the phrase \"day of Jehovah\" was first formed by Obadiah and taken up by Joel and Isaiah."
+   }
   ],
   "themes": [
-   "A cup passed round the whole world",
-   "Punishment mistaken for proof of one’s own innocence",
-   "Feasting on a mountain that was not theirs",
-   "Plunderers who become the plunder"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the day of the Lord is near",
+   "as thou hast done it shall be done unto thee",
+   "drunk upon my holy mountain",
+   "as though they had not been"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -564,20 +777,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.39
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "17": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "17-18",
   "pericope_label": "But upon mount Zion shall be deliverance, and there shall be holiness; and the house of Jacob shall possess their possessions",
@@ -585,56 +800,93 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the promise meets the objection that Edom's fall profits the exiles nothing, and that God's chastisement of the Church is for a time; Gill reads the deliverance as Christ's and the fire as the church's strength over her enemies."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the promise literally of the return from Babylon and typically of the gospel church and of Christ's salvation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says Zion is literally the people of Judah and typically the gospel church; Clarke takes the return from Babylon as primary, with a Gospel reading."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch say Zion is an asylum for the escaped while judgment falls; Ellicott reads the fugitives who survived the calamity; Jamieson, Fausset and Brown read literal and spiritual senses."
    }
   ],
   "debates": [
-   "Whether the possessions are Israel’s own or the lands of the nations",
-   "Whether the house of Jacob here means all Israel or Judah alone",
-   "Whether the first word names an act of rescue or the people rescued"
+   {
+    "question": "What is the deliverance on Mount Zion?",
+    "sides": [
+     {
+      "position": "Literally the return from Babylon and the Maccabean deliverances, with the gospel church and Christ's salvation as the full sense.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Matthew Henry",
+       "John Wesley",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "A remnant of Israel, the fugitives who survived the calamity.",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Deliverance from Sennacherib, as Grotius thinks.",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whose \"possessions\" shall Jacob possess?",
+    "sides": [
+     {
+      "position": "Their own ancient possessions.",
+      "holders": [
+       "Charles Ellicott",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The possessions of the heathen, as the Vulgate and Septuagint read.",
+      "holders": [
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin notes the escape is promised in the mountain, not from it",
-   "Ellicott sets the parallelism against the reading of the old versions",
-   "Calvin observes that Edom fell while the exiles were slaves who could not lift a finger"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Reports Grotius's view that verse 17 refers to the deliverance from Sennacherib."
+   }
   ],
   "themes": [
-   "A mountain turned from drinking-hall back into sanctuary",
-   "A remedy prepared at the same time as the wound",
-   "Old inheritances handed back to those who lost them",
-   "Stubble set alight by a house that looked dead"
+   "upon Mount Zion shall be deliverance",
+   "there shall be holiness",
+   "the house of Jacob shall possess their possessions",
+   "a fire and a flame",
+   "the house of Esau for stubble"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -651,66 +903,111 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "19": {
   "voices": [
+   "John Wesley",
    "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "19-21",
   "pericope_label": "And they of the south shall possess the mount of Esau... And saviours shall come up on mount Zion to judge the mount of Esau; and the kingdom shall be the LORD’S",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says the enlargement points to the church in the gospel age and takes the saviours literally as Zerubbabel, Ezra and Nehemiah, mystically Christ and the apostles; Clarke gives districts and a literal Maccabean fulfilment."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the full land promised to Abraham comes with Christ and that God will send saviours as he sent the judges; Gill takes the saviours as the apostles and preachers of the gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole matches each district to its neighbour and takes saviours literally as the returned leaders, mystically Christ and the preachers."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown assign each region to its neighbour and read the saviours as judges and Maccabees, types of a future kingdom."
    }
   ],
   "debates": [
-   "Where Sepharad was, if it can be placed at all",
-   "Whether the saviours are the returning leaders, the Maccabees, or the apostles",
-   "Whether the promised borders were ever actually held"
+   {
+    "question": "Who are the \"saviours\" on Mount Zion?",
+    "sides": [
+     {
+      "position": "Zerubbabel, Ezra, Nehemiah, and later the Maccabees.",
+      "holders": [
+       "Adam Clarke",
+       "Matthew Poole",
+       "John Wesley",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The apostles and preachers of the gospel.",
+      "holders": [
+       "John Gill",
+       "Adam Clarke",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Judges like those of old, types of a coming peaceful period.",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Where is Sepharad?",
+    "sides": [
+     {
+      "position": "Probably a region of Chaldea.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Unclear: Bosphorus, Spain, France, the Euphrates, or part of Edom.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says the grant to Abraham was never fulfilled because the people themselves obstructed it",
-   "Clarke reports manuscripts reading the preserved instead of saviours",
-   "Calvin argues from the plural that the Messiah stands alone above his own ministers"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the land as the whole promised to Abraham, which comes into possession when the Lord sends his Christ."
+   }
   ],
   "themes": [
-   "A boundary line pushed out in all four directions",
-   "A town remembered for melting glass",
-   "A place-name nobody has been able to find",
-   "Deliverers who are never the deliverer"
+   "they of the south shall possess Mount Esau",
+   "Benjamin shall possess Gilead",
+   "Zarephath and Sepharad",
+   "saviours shall come up on Mount Zion",
+   "the kingdom shall be the Lord's"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -728,8 +1025,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.02
    }
   }
  }

@@ -1,150 +1,77 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "1-3",
   "pericope_label": "Who is left among you that saw this house in her first glory? and how do ye see it now? is it not in your eyes in comparison of it as nothing?",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry says God gives fresh encouragement to those hearty in his service and that the old can discourage the young by crying up the past; Poole puts the old men's weeping beside the young men's joy; Scofield dates the month."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
-   }
-  ],
-  "debates": [
-   "Under which Darius the prophecy was spoken",
-   "How a comparison could be made a week into the work",
-   "Why the twenty-first day of the month was chosen"
-  ],
-  "outliers": [
-   "Ellicott ties the message to the last day of the Feast of Tabernacles",
-   "Henry warns that praising the former age can expose the present one to contempt",
-   "Calvin says the earlier prophecies of a greater temple were themselves the temptation"
-  ],
-  "themes": [
-   "A harvest festival kept after a scanty harvest",
-   "Old men recalling gold and carved pillars",
-   "Foundations laid years before and left standing",
-   "A house its builders were calling a shed"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "4-5",
-  "pericope_label": "Yet now be strong, O Zerubbabel, saith the LORD; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the LORD, and work: for I am with you",
-  "schools": [
+    "summary": "Ellicott and Keil and Delitzsch tie the date to the last day of the Feast of Tabernacles and its poor harvest; Jamieson, Fausset and Brown and Keil and Delitzsch say the elders who remembered the first temple wept."
+   },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "prevalence": "several",
+    "summary": "Calvin says Satan found a reason to check the work in the old men's comparison and the prophets' high words; Gill uses the old men to show the king was Darius Hystaspes."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke counts the years since the first temple fell and says some old men were dispirited; Wesley says near fourscore years."
    }
   ],
   "debates": [
-   "Whether the word covenanted is the old promise or the personal Word",
-   "Whether the spirit meant is the Holy Spirit or the gift of prophecy",
-   "What the encouragement actually rests on",
-   "How the clause beginning 'according to the word' is construed: Ellicott renders it 'with the word' and joins it to the close of the preceding verse, and Keil and Delitzsch reach the same construction independently, making the promise and the Spirit the compound subject that stands in the midst of the people; Gill takes the preposition in quite another direction, reading 'with the Word in whom I covenanted' and understanding Christ, the essential Word"
+   {
+    "question": "Why were the builders despondent so soon after beginning?",
+    "sides": [
+     {
+      "position": "The Feast of Tabernacles, after a miserable harvest, called up the contrast with former times.",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Satan used the old men's comparison and the prophets' high words about the new temple to check the work.",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill identifies the word of the covenant with the Angel who went before them in the pillar",
-   "Ellicott records that the later Jews dated the departure of the Spirit to the last prophets",
-   "Clarke asks what the most splendid cathedral is worth without a messenger in it"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says it is sometimes the fault of old people to discourage the present age by crying up the former one."
+   }
   ],
   "themes": [
-   "A day of small things nobody should despise",
-   "Presence counted as the real glory of a building",
-   "A promise older than the ruins being rebuilt",
-   "A pillar of cloud recalled at a building site"
+   "the twenty-first day of the seventh month",
+   "Feast of Tabernacles",
+   "the old men who remembered Solomon's temple",
+   "as nothing in your eyes"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -163,8 +90,126 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "note": "Repaired 2026-10-25. The entry had credited Keil and Delitzsch with 'setting the promises out in order', which was a summary of the verse text their block merely prints: every K&D block in this chapter is truncated at the 200-word cap, and the one filed at this key spends all of it on the Authorised text of vv.4-9 before any comment. Their actual exposition of these verses sits at key 2 and is distinctive - 'be comforted' for 'be strong', and v.5 rendered with the promise and the Spirit as a compound subject, which independently supports Ellicott's construction against Gill's. That is now what they are credited with. Also added: Gill's Johannine tail, cut off mid-sentence by the same truncation, and Ellicott's reference to the older pledges of favour. 546w/ttr 0.5371 to 588w/0.5913, compress 0.4386 to 0.4540.",
-    "expansion": 0.77
+    "expansion": 0.05
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Wesley"
+  ],
+  "range": "4-5",
+  "pericope_label": "Yet now be strong, O Zerubbabel, saith the LORD; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the LORD, and work: for I am with you",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads \"the Word\" as Christ and the Spirit as the third Person, with Joshua as a type of the one who would enter this house."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the temple's chief glory is God's presence, not its building; Wesley glosses the Spirit as strength, courage and wisdom."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown say the greatest strength is Jehovah with us, in the Sinai covenant renewed; Ellicott reads the Spirit as the spirit of prophecy in Haggai and Zechariah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the word as the promise and also as the Son; Henry says that those who work for God must exert themselves and then hope."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is \"the word that I covenanted with you\"?",
+    "sides": [
+     {
+      "position": "Christ, the essential Word, promised at the Exodus and in whom the covenant of grace stands.",
+      "holders": [
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The promise of God's presence, made by solemn covenant when they came out of Egypt.",
+      "holders": [
+       "Matthew Poole",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"my Spirit\"?",
+    "sides": [
+     {
+      "position": "The Holy Spirit, the third Person of the Trinity, with the builders and with the churches.",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The spirit of prophecy shown in the mission of Haggai and Zechariah.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "A spirit of strength, courage, wisdom and understanding.",
+      "holders": [
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Asks what the most splendid cathedral is if God be not in it, and says he will not be there unless a messenger of the Lord delivers the Lord's message."
+   }
+  ],
+  "themes": [
+   "be strong",
+   "I am with you",
+   "the word covenanted at the Exodus",
+   "my Spirit remaineth",
+   "fear ye not"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.27
    }
   }
  },
@@ -172,10 +217,14 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "C.I. Scofield",
+   "Matthew Henry"
   ],
   "range": "6-7",
   "pericope_label": "Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land; And I will shake all nations, and the desire of all nations shall come",
@@ -183,49 +232,99 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin sets the shaking against Sinai and reads the nations coming to bring their treasures, or as Christ; Gill reads the whole of the Messiah and rejects \"desirable things\"."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott and Keil and Delitzsch take the Hebrew as precious things brought as offerings; Jamieson, Fausset and Brown defend the Messianic reading against four objections."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the desire as Christ; Clarke argues from the Hebrew that desirable things are brought, and thinks the passage describes the Church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read the desire of all nations as Christ; Scofield applies the shaking to the great tribulation and the desire to Christ."
    }
   ],
   "debates": [
-   "Whether the desire of all nations is a person or the treasures of the nations",
-   "Whether the shaking is physical, political, or moral",
-   "How long a little while is allowed to be"
+   {
+    "question": "Who or what is \"the desire of all nations\"?",
+    "sides": [
+     {
+      "position": "The Messiah, Christ.",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole",
+       "Matthew Henry",
+       "Jamieson, Fausset and Brown",
+       "C.I. Scofield"
+      ]
+     },
+     {
+      "position": "The precious things of the nations, brought as offerings to the temple.",
+      "holders": [
+       "Charles Ellicott",
+       "Keil and Delitzsch",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Either sense; Calvin prefers the nations bringing their riches.",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the shaking?",
+    "sides": [
+     {
+      "position": "Political convulsions, and also real shaking of heaven and earth, to be completed at the Lord's coming.",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "God's supernatural impulse moving the elect to Christ.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Wonders at Christ's birth, life and death, or the fall of the Persian monarchy.",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott names unwillingness to lose a Messianic proof as the motive for the received rendering",
-   "Ellicott says the original must be read without deference to its use in a later argument",
-   "Clarke reports that no manuscript supports the emendation that would rescue the singular"
+   {
+    "voice": "Adam Clarke",
+    "note": "Says he cannot see how Jesus could be called the Desire of all nations, and takes the whole as a figure of the Church filled with the Gentile world's excellences."
+   }
   ],
   "themes": [
-   "One epoch counted as a single short season",
-   "Earthquakes read as changes in the human heart",
-   "Gentile treasure carried into a poor building",
-   "A verse about silver left meaningless by the other reading"
+   "yet once, a little while",
+   "I will shake the heavens",
+   "the desire of all nations",
+   "Hebrews 12:26"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -242,70 +341,99 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "8": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "8-9",
   "pericope_label": "The silver is mine, and the gold is mine, saith the LORD of hosts. The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say God is owner of all treasure and that Christ's presence, the gospel and a house kept from idols are the greater glory; Scofield counts the temples one house and looks to Ezekiel's kingdom temple."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the greater glory lay in the Messiah's personal presence, doctrine and miracles, and that the peace is spiritual peace through Christ's blood."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read the later glory of the same house and a peace that is external and includes spiritual; Jamieson, Fausset and Brown read veiled glory now and revealed glory at the second coming; Ellicott says God will incite the Gentiles to offer silver and gold."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the greater glory is that the redemption price was paid under this roof and that the text applies to the Church; Wesley glosses the peace as spiritual, internal and heavenly."
    }
   ],
   "debates": [
-   "Whether the silver and gold are disclaimed or promised",
-   "What the greater glory of the second house consists in",
-   "Whether the peace is a peace-offering or peace itself"
+   {
+    "question": "What makes the latter glory greater?",
+    "sides": [
+     {
+      "position": "The Messiah's personal presence, teaching and miracles in the temple.",
+      "holders": [
+       "John Gill",
+       "John Wesley",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The offerings of the nations and the later glory of the same house, with an external peace that includes spiritual peace.",
+      "holders": [
+       "Keil and Delitzsch",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The salvation wrought and the Christian Church.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "The future kingdom temple of Ezekiel.",
+      "holders": [
+       "C.I. Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott calls the reading that God needs no silver unnatural here",
-   "Clarke refuses to ground the greater glory in the presence of Christ, since Christ is equal to God and not greater",
-   "Gill lists the five things the second house was owned to lack"
+   {
+    "voice": "C.I. Scofield",
+    "note": "Treats the successive temples as one \"house of the Lord\" and reads the greater glory of the future kingdom temple of Ezekiel."
+   }
   ],
   "themes": [
-   "A gift that only returns what was lent",
-   "A model drawn by the owner of the house",
-   "An ark and a fire that never came back",
-   "Peace first proclaimed in a poor building"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the silver is mine, the gold is mine",
+   "the glory of the latter house",
+   "in this place will I give peace",
+   "the presence of the Messiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -322,76 +450,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.61
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
+   "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "10-12",
   "pericope_label": "Thus saith the LORD of hosts; Ask now the priests concerning the law, saying, If one bear holy flesh in the skirt of his garment, and with his skirt do touch bread... shall it be holy?",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Haggai must ask the priests and that pollution is more easily spread than sanctity; Poole says the priests are to say what the law says, not what the church says."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin reads the lesson as spiritual worship, argues the priests were only interpreters of the law, and says sacrifice has no power to sanctify by touch; Gill says the priests were questioned to convict them from their own mouths."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and Jamieson, Fausset and Brown read the two rules of Leviticus 6:27 and Numbers 19; Jamieson, Fausset and Brown say sacrifice cannot by its own efficacy make an unobedient man holy."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke sets out the two questions and their answers; Wesley glosses holy flesh and the skirt."
    }
   ],
   "debates": [
-   "What the two ritual questions are actually being used to prove",
-   "Why a prophet is sent to ask the priests for a ruling",
-   "Whether the point is the acceptability of sacrifice or the motive of the builders"
+   {
+    "question": "What is the point of asking the priests about the law?",
+    "sides": [
+     {
+      "position": "So the priests and people are convicted out of the priests' own mouths, of worse than ceremonial pollution.",
+      "holders": [
+       "John Gill",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "To show that worship must be spiritual and pure, since sacrifice sanctifies nothing by mere touch.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "To show that offerings cannot make holy a man whose disobedience has made him unholy.",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin says no interpreter has clearly expressed the passage and calls their accounts jejune and frigid",
-   "Ellicott notes the sharpest half of the argument is left for the hearers to supply",
-   "Henry has the prophet decline to take the ordinary minister’s work out of his hands"
+   {
+    "voice": "John Calvin",
+    "note": "Reads the priests' answer as a limit on church authority: the priest was only an interpreter of the law."
+   }
   ],
   "themes": [
-   "Holiness that stops at the first touch",
-   "Uncleanness that travels as far as the sanctuary",
-   "A fine building mistaken for a finished duty",
-   "Industry that turns into superstition"
+   "ask the priests concerning the law",
+   "holy flesh in the skirt of a garment",
+   "holiness is not passed on by touch",
+   "the ninth month"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -409,71 +551,85 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin"
   ],
   "range": "13-17",
   "pericope_label": "Then said Haggai, If one that is unclean by a dead body touch any of these, shall it be unclean? And the priests answered and said, It shall be unclean",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Henry says pollution spreads more easily than holiness and that plausible devotions with a wicked life are made unclean; Poole says the soul must be purified first."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read \"this people\" as like both the carrier of holy flesh and the man defiled by a corpse; Jamieson, Fausset and Brown read the two cases against Titus 1:15 and Hebrews 9; Ellicott says Haggai echoes Amos 4:9."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill says outward devotion left impure hearts as unclean as before; Calvin says the Lord set clear marks of his wrath in their food and wages."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley say uncleanness spread to everything they did, and measure the failed harvest at half their hope."
    }
   ],
   "debates": [
-   "Whether the reckoning runs backward over past years or forward from that day",
-   "What the vessel in the winepress clause actually is",
-   "Why the argument is pitched at food and drink"
+   {
+    "question": "What does \"so is this people\" apply to?",
+    "sides": [
+     {
+      "position": "To both cases at once: holy offerings did not sanctify them, and their uncleanness polluted all they offered.",
+      "holders": [
+       "Keil and Delitzsch",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "To their neglect of the temple, which polluted the work of their hands as a corpse pollutes a man.",
+      "holders": [
+       "Adam Clarke",
+       "John Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin takes the disputed word as forward and rebuilds the whole passage as one long sentence",
-   "Calvin finds an indirect reproach in the prophet declining to announce deep mysteries",
-   "Ellicott traces the plagues to an older list and notes which one Haggai has added"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Cite Grotius that the paths to sin are manifold but the path to holiness one, and that of difficult access, and add that one drop of filth will defile a vase of water."
+   }
   ],
   "themes": [
-   "Holiness that will not travel, uncleanness that will",
-   "Ordinances polluted by the hands that bring them",
-   "A heap that yields half what it promised",
-   "Hail added to an old catalogue of curses"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "uncleanness by a dead body",
+   "so is this people",
+   "every work of their hands",
+   "consider from this day upward",
+   "blasting, mildew and hail"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -491,66 +647,107 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "18": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Keil and Delitzsch",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley"
   ],
   "range": "18-19",
   "pericope_label": "Consider now from this day and upward, from the four and twentieth day of the ninth month, even from the day that the foundation of the LORD’S temple was laid, consider it",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott renders \"even to the day\" and takes the seed as grain for provision; Keil and Delitzsch read the time as going forward from the twenty-fourth day; Jamieson, Fausset and Brown say the blessing is due to God and not to nature."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the seed as sown and the trees as yet unfruitful; Calvin reads the seed as that in the ground and answers the objection that God sometimes withholds blessing from the faithful."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole says the prophet speaks not on conjecture but in the Lord's name."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Clarke says God will change his conduct from the day they began heartily; Wesley says the fruit trees show no sign yet."
    }
   ],
   "debates": [
-   "Whether the seed is still in the barn, already sown, or simply not there",
-   "Whether the clause reads from the day or to the day of the founding",
-   "What change the day itself marks"
+   {
+    "question": "Does \"from this day and upward\" look back or forward?",
+    "sides": [
+     {
+      "position": "Forward, from the twenty-fourth day, as a new era.",
+      "holders": [
+       "Keil and Delitzsch",
+       "John Gill",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "\"Even to the day\", taking in the whole period back to the first foundation.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is \"the seed in the barn\"?",
+    "sides": [
+     {
+      "position": "Seed already sown, so none remains and no prospect can yet be judged.",
+      "holders": [
+       "John Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Grain for provision; none is in the barn after the blighted harvest.",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The seed hidden in the ground, not yet gathered.",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott calls the received rendering of the verse quite unintelligible",
-   "Gill argues the promise is the more remarkable for coming before any sign of the crop",
-   "Ellicott says the word for seed means grain for eating, not grain for sowing"
+   {
+    "voice": "John Calvin",
+    "note": "Answers the objection that God sometimes withholds earthly blessing from those who serve him faithfully, to lift their minds to the hope of eternal reward."
+   }
   ],
   "themes": [
-   "A promise made before any shoot is visible",
-   "Fifteen years of spasmodic and feeble effort",
-   "Empty barns at the end of a blighted season",
-   "A blessing dated from a particular morning"
+   "from this day and upward",
+   "the foundation of the Lord's temple",
+   "is the seed yet in the barn",
+   "from this day will I bless you"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -568,8 +765,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.74
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
@@ -577,7 +774,10 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott"
@@ -588,57 +788,96 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says the promise belongs to Christ, shown in Zerubbabel, and rests on God's choice; Gill says the words cannot be literally of Zerubbabel, who lived not to see these things."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry says Zerubbabel, anxious about the nations, is told he will be safe, and that Christ is the signet on God's right hand; Poole reads the promise personally, politically and typically."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read the signet as the Davidic monarchy preserved in Zerubbabel and fulfilled in Jesus Christ; Jamieson, Fausset and Brown read Messiah as the antitypical Zerubbabel; Ellicott notes the figure in the Song and Jeremiah."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Wesley says the antitypical Zerubbabel is the Messiah; Clarke says the signet marks exalted dignity and trust and notes proposed historical shakings."
    }
   ],
   "debates": [
-   "Which upheaval among the nations the shaking refers to",
-   "Whether the signet promise can be meant of the governor himself",
-   "Whether the shaking is God’s ordinary providence or one particular work"
+   {
+    "question": "Whom does the promise to Zerubbabel concern?",
+    "sides": [
+     {
+      "position": "Zerubbabel's office, the Davidic monarchy, fulfilled in Jesus Christ, the descendant of Zerubbabel.",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Christ shown in the person of Zerubbabel; the promise was never fulfilled in Zerubbabel himself.",
+      "holders": [
+       "John Calvin",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Zerubbabel personally, his house politically, and Christ typically.",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "High dignity, power and trust given to Zerubbabel.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the shaking of heaven and earth here?",
+    "sides": [
+     {
+      "position": "The overthrow of thrones, the Persian by the Greek, the Greek by the Roman.",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The Christ-event and the spiritual renewal of the world.",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Babylon's fall in Darius's reign, the Macedonian conquests and Alexander's successors' wars.",
+      "holders": [
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin calls the reading that makes the shaking a continued act very frigid",
-   "Gill argues from the words in that day that the promise outruns the man addressed",
-   "Henry sets the ruler’s anxieties against the farmers’ as needing a separate sermon"
+   {
+    "voice": "Matthew Henry",
+    "note": "Says Zerubbabel, unlike the common people, was concerned about the nations and what would become of the few and feeble people amid their convulsions."
+   }
   ],
   "themes": [
-   "Two sermons on one day for two kinds of hearer",
-   "A world always moving and sometimes turbulent",
-   "Armies destroyed by each other’s swords",
-   "A ring kept carefully and never lent out"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "I shake the heavens and the earth",
+   "overthrow the throne of kingdoms",
+   "Zerubbabel my servant",
+   "a signet",
+   "I have chosen thee"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-25",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -656,8 +895,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.06
+    "checked_by": "self",
+    "expansion": 0.04
    }
   }
  }

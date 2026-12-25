@@ -11,6 +11,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Haggai and Obadiah live (batches 231-232, 23 passages); Haggai and Obadiah complete. N - theology's changes are in.)
+
 > 2026-12-24 (Step 8 second synthesis refresh: Zechariah live (batches 229-230, 59 passages); Zechariah complete. N - theology's changes are in.)
 
 > 2026-12-24 (Step 8 second synthesis refresh: Joel live (batch 228, 28 passages); Joel complete. N - theology's changes are in.)
