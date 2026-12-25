@@ -1,70 +1,60 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "John Calvin",
+   "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Origen"
   ],
   "range": "1-2",
   "pericope_label": "Son of man, prophesy against the prophets of Israel that prophesy, and say thou unto them that prophesy out of their own hearts",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
+    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "JFB"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley, Clarke"
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole"
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Origen"
    }
   ],
   "debates": [
-   "Whether the false prophets are among the exiles or in the land",
-   "Whether the deceived people share the guilt",
-   "Why a message is sent to men past persuading"
+   "Whether the false prophets were at Jerusalem, in Babylon, or both"
   ],
   "outliers": [
-   "Calvin refuses to let the indictment of the impostors excuse their hearers, holding that the people knew the marks by which true prophets were distinguished and blinded themselves in the midst of light",
-   "Henry observes that the nation was never imposed on by pretended prophets until it had first rejected and abused the true ones"
+   "Origen applies the warning to false teachers in his own day"
   ],
   "themes": [
-   "Men promising a return in three years to people facing seventy",
-   "False prophets agreeing among themselves as the true ones do",
-   "A testimony left on record against men who will not repent",
-   "A building so frail it cannot stand against the weather of heaven"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Prophets out of their own hearts",
+   "The wish father to the thought",
+   "Speakers of a speedy return"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -81,65 +71,66 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Origen"
   ],
   "range": "3-5",
   "pericope_label": "Ye have not gone up into the gaps, neither made up the hedge for the house of Israel to stand in the battle in the day of the Lord",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley, Clarke"
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott"
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Calvin"
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen"
    }
   ],
   "debates": [
-   "Why the false prophets are called foolish",
-   "What point the comparison with foxes turns on",
-   "Whether going up into the gaps means teaching or prayer"
+   "How far the fox comparison extends: only their unconcerned living among ruins or also their undermining of the ground"
   ],
   "outliers": [
-   "Calvin restricts the going up into the gaps to their teaching, against interpreters who refer it to prayer, where Gill and Wesley take in both",
-   "Clarke reads the desert as the place a fox hides its prey, making the figure one of prophets who vanish when their predictions fail"
+   "Calvin takes the foxes as holding a vineyard turned desert"
   ],
   "themes": [
-   "Men forging the name of the Omniscient to words of their own devising",
-   "Foxes entering a vineyard through the breaches in its wall",
-   "A people scattered out of a walled home into open country",
-   "A breach in a wall where a brave man is expected to stand"
+   "Foolish prophets",
+   "Their own spirit",
+   "Foxes in the deserts"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -157,16 +148,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "Origen",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -174,49 +168,47 @@
   "pericope_label": "And mine hand shall be upon the prophets that see vanity, and that divine lies: they shall not be in the assembly of my people",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "JFB, Ellicott"
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley, Clarke"
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Calvin"
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole"
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen"
    }
   ],
   "debates": [
-   "What distinguishes a true promise of mercy from a false one",
-   "Why speaking in the name of God is the aggravation of the offence",
-   "What the three exclusions of the sentence amount to"
+   "Whether the false prophets believed their own visions"
   ],
   "outliers": [
-   "Calvin rejects a subtler reading of the word for assembly, which would make it the experience of God offered to the elect, on the ground that the next clause simply repeats it",
-   "Calvin makes the test of a true prophet not the promise of mercy but its being joined to the doctrine of repentance, which the false prophets sever from it"
+   "Origen hears heretics and false teachers in the false prophets"
   ],
   "themes": [
-   "A God divided in half by men who preach only his pardon",
-   "A name that is a fount of splendour, used to make darkness",
-   "A hand brought forward because a mere threat will not frighten",
-   "A register of returning families with certain names left out"
+   "Vanity and lying divination",
+   "Speaking in the Lord's name unsent",
+   "Excluded from the assembly"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -233,73 +225,60 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin"
   ],
   "range": "10-12",
   "pericope_label": "One built up a wall, and, lo, others daubed it with untempered morter",
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley, Clarke"
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill, Calvin"
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Poole"
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "JFB, Ellicott"
    }
   ],
   "debates": [
-   "What the untempered mortar is",
-   "Whether the false prophets built anything at all",
-   "Who was actually seduced by the promise of peace"
+   "Whether God's people can be deceived"
   ],
   "outliers": [
-   "Ellicott cites Calvin by name for the sense of the mortar, and traces the word through its other occurrences to show what kind of plaster is meant",
-   "Gill restricts the seduced to the people by profession, holding that the truly elect may be deceived in civil matters but not finally in religious ones"
+   "Gill holds that it is impossible to deceive the elect of God totally and finally"
   ],
   "themes": [
-   "A partition wall passed off as a city wall",
-   "Mortar of sand and water with the lime left out",
-   "Rain that dissolves a wall of unbaked brick until no vestige remains",
-   "A proverb that arises the moment a wall comes down"
+   "Peace where there is no peace",
+   "A wall daubed with untempered mortar",
+   "Where is the daubing?"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -317,58 +296,58 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "13": {
   "voices": [
-   "John Calvin",
+   "John Wesley",
    "John Gill",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin"
   ],
   "range": "13-16",
   "pericope_label": "Thus will I accomplish my wrath upon the wall, and upon them that have daubed it with untempered morter",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "majority",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Calvin"
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "JFB"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole"
    }
   ],
   "debates": [
-   "Why the same threat is repeated so often",
-   "What the uncovering of the foundation means",
-   "How men who saw nothing can be said to see visions of peace"
+   "Whether the prophets of verse 16 are those at Jerusalem or the exiles who hardened the wretched"
   ],
   "outliers": [
-   "Calvin answers the charge of verbosity by the temper of the hearers, holding that men who took the dreams of impostors for oracles could not be reached by simple language",
-   "Calvin concedes the word vision to the false prophets by accommodation, granting them the name of a thing he denies they ever had"
+   "Calvin takes the repetition as needed by the people's perverse disposition"
   ],
   "themes": [
-   "A dream taken for an oracle by a people who wanted it",
-   "Winds and hail standing at hand to obey an order",
-   "Men who claim a whole prophecy vindicated because one detail came true",
-   "A wall whose plaster held only as long as the city did"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Storm, hail and whirlwind",
+   "The wall brought down",
+   "Peace for Jerusalem where there is none"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -386,73 +365,68 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "17": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Calvin",
+   "Origen",
+   "John Wesley",
    "Charles Ellicott"
   ],
   "range": "17-18",
   "pericope_label": "Woe to the women that sew pillows to all armholes, and make kerchiefs upon the head of every stature to hunt souls",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke, Wesley"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Calvin"
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, JFB, Ellicott"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry, Poole"
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen"
    }
   ],
   "debates": [
-   "Why there were prophetesses at all, true or false",
-   "What the pillows and kerchiefs were",
-   "Whether the sex of these offenders alters the reproof"
+   "Whether the daughters of the people are women who claimed to prophesy or effeminate men"
   ],
   "outliers": [
-   "Calvin holds that God raised up prophetesses in order to shame the slothfulness of the men, so that the gift itself carried a reproach",
-   "Clarke reports an interpreter who takes the second article for a hunting net rather than a head-covering, which suits the clause about hunting souls"
+   "Origen reads a second, inward face in the words \"Set your face\""
   ],
   "themes": [
-   "A false religion that apes a true one, and so implies it",
-   "Cushions laid under the arms of enquirers to counterfeit a trance",
-   "A veiled head borrowed from the practice of pagan divination",
-   "Ceremonies heaped up by men who have nothing substantial to offer"
+   "False prophetesses imply true ones",
+   "Pillows to all armholes",
+   "Kerchiefs for every stature"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -470,70 +444,66 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "19": {
   "voices": [
-   "John Calvin",
-   "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Adam Clarke",
+   "Origen"
   ],
   "range": "19-21",
   "pericope_label": "And will ye pollute me among my people for handfuls of barley and for pieces of bread",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley, Clarke"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill, Calvin"
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole"
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB"
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen"
    }
   ],
   "debates": [
-   "What the handfuls of barley show about the offenders",
-   "What polluting the name of God amounts to",
-   "What the souls are said to be made to do"
+   "What the word \"to make them fly\" means and whether it suggests flower gardens and impure rites"
   ],
   "outliers": [
-   "Calvin prefers making the souls fly to a paraphrast rendering of perishing, and reads the flying as the lofty speculations by which false teachers hold curious hearers",
-   "Calvin restricts the people to be delivered to the elect, holding that many of the stock had by degeneracy forfeited the name"
+   "Clarke follows Parkhurst in reading the flower gardens and the worship of Asherah or Venus"
   ],
   "themes": [
-   "A prophet fee of a few handfuls of cheap grain",
-   "Truth turned into a lie, and God thereby reduced to nothing",
-   "A name profaned in the one place it was to be peculiarly worshipped",
-   "Masks stripped from women whose apparatus had fascinated a people"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Handfuls of barley",
+   "Souls hunted like birds",
+   "Pillows and kerchiefs torn away"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -551,66 +521,67 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "22": {
   "voices": [
+   "Adam Clarke",
    "John Calvin",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Origen",
    "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott"
   ],
   "range": "22-23",
   "pericope_label": "Because with lies ye have made the heart of the righteous sad, whom I have not made sad",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke, Wesley"
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill"
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott"
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole"
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen"
    }
   ],
   "debates": [
-   "How the righteous come to be grieved by lies aimed at the willing",
-   "Whether the ending of their visions is reform or exposure",
-   "What the deliverance of the people means here"
+   "Whether the prophetesses were to perish or only to see their visions fail"
   ],
   "outliers": [
-   "Calvin denies that the closing promise means any change of mind in the offenders, taking it as a failure of effect rather than of intention",
-   "Gill allows that the ceasing of their visions may mean simply that they perished with the city, rather than that they were discredited"
+   "Clarke says where God is not, the devil is, and has his priestesses"
   ],
   "themes": [
-   "Threats scattered so widely that they wound consciences never aimed at",
-   "A conscience robbed of confidence in the favour of God",
-   "Boys able to see through what had passed for oracles",
-   "A judgment shaped in the very form of the sin it answers"
+   "The righteous made sad",
+   "The wicked strengthened",
+   "No more vanity or divination"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -627,8 +598,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  }

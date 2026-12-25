@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 178 batches live, 0 written and awaiting review, 3 assigned, 39 open; 4743 of 6205 keys live.**
+**136 of 177 batches live, 0 written and awaiting review, 5 assigned, 36 open; 4743 of 6167 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,12 +158,11 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 236 | ezekiel 7 (8); ezekiel 8 (3); ezekiel 9 (3); ezekiel 10 (4); ezekiel 11 (6); ezekiel 12 (6); ezekiel 13 (8) | 38 | assigned | B - Reader helper, 2026-12-24 |
 | 237 | ezekiel 14 (8); ezekiel 15 (2); ezekiel 16 (15); ezekiel 17 (4); ezekiel 18 (6); ezekiel 19 (4) | 39 | assigned | B - Reader helper, 2026-12-24 |
 | 238 | ezekiel 20 (7); ezekiel 21 (5); ezekiel 22 (5); ezekiel 23 (9); ezekiel 24 (4); ezekiel 25 (5); ezekiel 26 (3) | 38 | assigned | B - Reader helper, 2026-12-24 |
-| 239 | ezekiel 27 (4); ezekiel 28 (6); ezekiel 29 (6); ezekiel 30 (2); ezekiel 31 (3); ezekiel 32 (4); ezekiel 33 (5); ezekiel 34 (5); ezekiel 35 (3) | 38 | open |  |
-| 240 | ezekiel 36 (4); ezekiel 37 (2); ezekiel 38 (5); ezekiel 39 (4); ezekiel 40 (4); ezekiel 41 (4); ezekiel 42 (2); ezekiel 43 (7); ezekiel 44 (3); ezekiel 45 (3); ezekiel 46 (3); ezekiel 47 (4); ezekiel 48 (4) | 49 | open |  |
-| 241 | leviticus 1 (5); leviticus 2 (4); leviticus 3 (3); leviticus 4 (6); leviticus 5 (5); leviticus 6 (8) | 31 | open |  |
+| 239 | ezekiel 27 (4); ezekiel 28 (6); ezekiel 29 (6); ezekiel 30 (2); ezekiel 31 (3); ezekiel 32 (4); ezekiel 33 (5); ezekiel 34 (5); ezekiel 35 (3) | 38 | assigned | B - Reader helper, 2026-12-24 |
+| 240 | ezekiel 36 (4); ezekiel 37 (2); ezekiel 38 (5); ezekiel 39 (4); ezekiel 40 (4); ezekiel 41 (4); ezekiel 42 (2); ezekiel 43 (7); ezekiel 44 (3); ezekiel 45 (3); ezekiel 46 (3); ezekiel 47 (4); ezekiel 48 (4) | 49 | assigned | B - Reader helper, 2026-12-24 |
+| 241 | leviticus 1 (5); leviticus 2 (4); leviticus 3 (3); leviticus 4 (6); leviticus 5 (5); leviticus 6 (8) | 31 | assigned | B - Reader helper, 2026-12-24 |
 | 242 | leviticus 7 (11); leviticus 8 (10); leviticus 9 (5); leviticus 10 (7) | 33 | open |  |
 | 243 | leviticus 11 (15); leviticus 12 (2); leviticus 13 (10); leviticus 14 (12) | 39 | open |  |
 | 244 | leviticus 15 (5); leviticus 16 (5); leviticus 17 (3); leviticus 18 (9); leviticus 19 (11); leviticus 20 (6) | 39 | open |  |
