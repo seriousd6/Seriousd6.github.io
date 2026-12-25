@@ -149,7 +149,9 @@ FRAMING = re.compile(r'\b(?:[Tt]he|[Mm]ost(?: of the)?|[Aa]ll(?: the)?|[Ss]evera
                      r'\bEvery voice\b|(?:^|[.;:] )(?:All|Most) (?:take|read|hear|see)\b|\b(?:Two|Three|Four|Several) readings are given\b|'
                      r'\bdraws? (?:careful |much |close |word )?(?:comment|studies|discussion)\b|\b[Ww]hatever the reading\b|'
                      r'\b(?:is |are )?read (?:in )?(?:two|three|four|several|different|many) ways\b|\b[Oo]thers locate\b|'
-                     r'\balive or dead\?')
+                     r'\balive or dead\?|\bAll agree\b|\bEveryone agrees\b|\bThe teachers (?:agree|differ)\b|\bThe commentators\b|'
+                     r'\b(?:readings|interpreters|voices|teachers) (?:divide|differ)\b|\b[Tt]he churches read\b|\bread in the church as\b|'
+                     r'\b[Tt]he [Cc]hurch has (?:long )?(?:read|seen|heard)\b|\b[Ww]hatever (?:your|one|we) (?:decide|conclude|hold|think)')
 HARD = re.compile(r'\b[Tt]he (?:hard|harder|hardest|difficult) (?:verse|saying|sayings|phrase|clause|part|word|question|sentence)\b|'
                   r'\b(?:verse|saying|sentence|phrase|clause) (?:is|are) (?:hard|difficult)\b')
 MSS = re.compile(r'\bmanuscripts?\b', re.I)
