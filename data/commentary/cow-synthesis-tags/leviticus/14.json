@@ -1,50 +1,407 @@
 {
  "1": {
   "voices": [
-   "Charles Ellicott",
-   "John Gill",
-   "Matthew Henry",
-   "Keil and Delitzsch",
-   "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "John Gill",
+   "C.I. Scofield",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "range": "1-3",
   "pericope_label": "the law of the leper, and the priest who goes out to him",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that this law goes to Moses alone where the law of detection went to Moses and Aaron, and has the man conducted to an appointed place on the border; Keil and Delitzsch read the first act as restoring a man reckoned dead to the living members of the covenant nation."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds that God keeps the honour of the cure to himself while giving the priest a real office — the minister proclaims a sentence already passed, yet the man who testifies that we are reconciled truly takes away our pollution; Gill has the law given to Moses for delivery to Aaron's house."
+    "summary": "Says only God forgives sins, the priest only declares God's sentence, and the two birds are a resurrection. Reads the priest's going forth as Christ going out to seek sinners, drawn willingly."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry infers from the existence of a cleansing law that the disease was not incurable, and finds the mercy in priests being sent to a man who could not come to them."
+    "prevalence": "several",
+    "summary": "Says God alone really healed, the priest ministerially, as ministers are said to remit sins. Says ministers have the declarative power of loosing and binding and reads the two birds as Christ dead and risen. Gives four points of the type of gospel salvation, the leper doing nothing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley distinguishes the real healing, which is God's, from the declarative cleansing, which is the priest's; Clarke notes that without the priest's word there was no readmission to civil or religious society."
+    "summary": "Says God alone really cleansed the leper, the priest declaratively. Says the priest alone could declare clean, so Christ sent lepers to him."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Says the purification rules went to Moses alone as teacher of priests and laity. Read leprosy as an image of death and the two acts as restoration to the nation then to the sanctuary."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What is the priest's part in cleansing?",
+    "sides": [
+     {
+      "position": "Only to declare or proclaim God's sentence, God alone cleansing",
+      "holders": [
+       "Calvin",
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "A ministerial power of loosing and binding entrusted by Christ",
+      "holders": [
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone ties the leper's restoration to receiving back a repentant excommunicated person (2 Corinthians 2:7-8)."
+   }
+  ],
   "themes": [
-   "the priest goes forth out of the camp",
-   "healed by God, pronounced clean by the priest",
-   "restoration to the congregation"
+   "purification of the leper",
+   "two birds",
+   "priest goes forth",
+   "declarative absolution"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "4-7",
+  "pericope_label": "two birds, cedar, scarlet and hyssop",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Reads the two birds as Christ dying and rising, the cedar as freedom from corruption and the scarlet as sin and Christ's blood. Describes the aspergillum and compares the freed bird to the scapegoat."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Says the same and that the priest did not kill the bird because it was not a sacrifice. Reads the two birds as delivered for our offences and raised for our justification, the vessel as Christ's humanity."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Reads the earthen vessel, water and blood, and the dipping of the living bird as Christ's humanity, obedience and two natures."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Says the second Temple required sparrows because leprosy was a punishment for calumny. Take the birds generically and the cedar to be juniper."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Which birds were meant?",
+    "sides": [
+     {
+      "position": "Sparrows, as the second Temple required",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Any clean small bird, probably pigeons or turtledoves",
+      "holders": [
+       "Clarke",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone reads the dipping of the living bird as the union of Christ's two natures remaining at his death."
+   }
+  ],
+  "themes": [
+   "two birds",
+   "cedar, scarlet and hyssop",
+   "earthen vessel and running water",
+   "bird let loose"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "range": "8-9",
+  "pericope_label": "washing, shaving, and the seven days",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Reads the shaving as mortifying sin and self-righteousness and the washing as the blood of Christ, with the camp as readmission to the church."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Gives three reasons for shaving, including putting off old lusts to become a new man."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Says the shaving shows soundness and prevents relapse. Says the whole body was shaved so the water reached every part."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Says the washing was purification, not disinfection, and the first stage restored social but not sanctuary privileges. Call the seventh day the second act, restoring him to fellowship with Jehovah."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone reads each rite as the mortification of sin and self-righteousness and readmission to the church."
+   }
+  ],
+  "themes": [
+   "shave all the hair",
+   "wash clothes and bathe",
+   "tarry out of his tent",
+   "second shaving"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.32
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "John Calvin",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch"
+  ],
+  "range": "10-13",
+  "pericope_label": "the eighth day, and the offerings brought to the door",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Says the sin offering was for his impurity, the trespass offering for transgression and the gratitude offering for cleansing. Says healing is God's and the trespass offering teaches that sin causes disease."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Says the leper could not enter the sanctuary until expiation, and the whole victim was waved. Say a restored sick man should go first to church to offer thanksgiving. Say the waving dedicated the man to the Lord's service again."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Reads the lambs, flour and oil as types of Christ and the Spirit. Says the eighth day renews the circumcision of those as it were born again, and God spares the poor."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Says we must present ourselves and our offerings by Christ the priest. Says the same and that both offerings were most holy."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone reads the eighth day as a renewal of circumcision for those as it were born again."
+   }
+  ],
+  "themes": [
+   "eighth day",
+   "three lambs",
+   "trespass offering waved",
+   "presented before the Lord"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.15
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "range": "14-18",
+  "pericope_label": "blood and oil on the ear, the thumb and the toe",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Says the blood signified that the man was free to hear, touch and go, and the oil the graces of the Spirit."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Says the same and that before the Lord means the veil of the holy of holies. Says blood is forgiveness and oil healing, justification and sanctification inseparable."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Reads the blood and oil on ear, hand and foot as Christ's blood and Spirit sanctifying hearing, acts and walk, the oil on the head as pure principles."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Describes the second-Temple ritual and says the atonement was made for the sins which brought leprosy. Say the sprinkled oil was consecrated to God and the rest made atonement."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the atonement cover?",
+    "sides": [
+     {
+      "position": "The putting of oil on the head, which effected it",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "All the priest did, offering and applying blood and oil",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone reads the oil on the head as pure principles and sanctified head knowledge against those with the form of godliness."
+   }
+  ],
+  "themes": [
+   "blood on ear, thumb and toe",
+   "oil upon the blood",
+   "seven times before the Lord",
+   "atonement before the Lord"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -66,52 +423,151 @@
    }
   }
  },
- "4": {
+ "19": {
   "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "John Gill",
-   "Matthew Henry",
-   "John Wesley"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
-  "range": "4-7",
-  "pericope_label": "two birds, cedar, scarlet and hyssop",
+  "range": "19-20",
+  "pericope_label": "the sin offering and the burnt offering",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott supplies the second-Temple specifications for each of the four materials, the construction of the sprinkler, and the rule of a new vessel and living water; he makes the release of the bird a picture of the man's restored liberty."
+    "prevalence": "several",
+    "summary": "Say the sin offering was for the sin adhering to the whole nation, and the burnt and meat offerings for sanctification and good works. Says the sin offering expiated sins committed during the illness, and that the burnt offering ended the second stage."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports three opinions about where the sprinkling fell — the veil over the face, the back of the hand, the forehead."
+    "summary": "Reads the sin and burnt offerings as types of Christ and the burnt offering as thankfulness."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the slain and living birds as Christ dying for our sins and rising for our justification, and the upward flight as a charge not to spend the restored life on earthly things."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke describes the aspergillum made of the four materials and warns that running analogies between type and antitype is precarious; Wesley matches cedar, scarlet and hyssop to soundness, colour and the removal of the smell."
+    "summary": "Says atonement removed moral guilt and ceremonial pollution and the burnt offering was thanksgiving."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is the sin offering for?",
+    "sides": [
+     {
+      "position": "The sin adhering to the whole nation and brought to light in leprosy",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Sins committed during the illness, such as impatient words",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Both the moral uncleanness behind the leprosy and the ceremonial uncleanness",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Ellicott passes on an older tradition inverting the usual symbolism: the cedar, as the loftiest tree, stands for the haughtiness that called the affliction down, and the hyssop for the humility without which it cannot be cured."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone says the sin offering expiated impatient and unbecoming words during the illness."
+   }
   ],
   "themes": [
-   "the bird killed over running water in an earthen vessel",
-   "sprinkled seven times and pronounced clean",
-   "the living bird let loose into the open field"
+   "sin offering",
+   "burnt offering",
+   "atonement and clean",
+   "thankful acknowledgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.88
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "Adam Clarke",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Wesley"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "21-32",
+  "pericope_label": "the provision for the poor man",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Says even the poor man must bring one lamb, as there is no remission without blood and no redemption but in the Lamb of God. Reads blood as forgiveness and oil as healing, both owing to Christ's death."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Says the abatement was God's goodness to the poor and the oil, the Spirit's grace, was not abated."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Say only the burnt and sin offerings were reduced, not the trespass offering. Says the doves and pigeons were cheap and the poor went through the same first stage. Call it a considerate provision, the poor as completely cleansed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Says God demands what the poorest can give and accepts according to ability, with the same ceremony for rich and poor."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone argues from the poor man's required lamb that every soul must bring the Lamb of God."
+   }
+  ],
+  "themes": [
+   "if he be poor",
+   "one lamb and doves",
+   "same ceremony for rich and poor",
+   "no remission without blood"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -133,395 +589,153 @@
    }
   }
  },
- "8": {
-  "voices": [
-   "Matthew Henry",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "John Wesley",
-   "John Gill"
-  ],
-  "range": "8-9",
-  "pericope_label": "washing, shaving, and the seven days",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch divide the ritual at the seventh day, the second act restoring fellowship with God and access to the sanctuary; Ellicott would render the last clause as bathing, objects that one ritual phrase is translated three ways, and denies that the washing disinfects anything."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill has the clothes washed so that no remains of the infection and no ill scent should be carried to others."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry marks the gap between being pronounced clean and making oneself clean, and applies it to those who have the comfort of remission."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke's reason for the shaving is that the water might reach every part; Wesley's is that the soundness could be seen and nothing left in which the disease might lurk."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was the seclusion hygienic or ceremonial?",
-    "positions": [
-     "Ellicott: the disease was not contagious, and the washing is an act of purification",
-     "Wesley: he stays out of his tent lest leprosy still lurking in him infect his family"
-    ]
-   }
-  ],
-  "outliers": [
-   "Ellicott passes on the second-Temple reading of the week outside the tent as a euphemism for abstinence, the Chaldee paraphrase making it explicit."
-  ],
-  "themes": [
-   "shave off all his hair and wash in water",
-   "seven days outside his own tent",
-   "the second washing on the seventh day"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.61
-   }
-  }
- },
- "10": {
-  "voices": [
-   "John Calvin",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Wesley",
-   "John Gill",
-   "Matthew Henry",
-   "Keil and Delitzsch"
-  ],
-  "range": "10-13",
-  "pericope_label": "the eighth day, and the offerings brought to the door",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott explains the unusual triple meat offering as standing in for the drink offering the expiatory sacrifices would have carried, notes that the log occurs nowhere else in the Hebrew scriptures, and places the man at the gate of Nicanor; Keil and Delitzsch note that the trespass offering was most holy and the priest's."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin makes the eighth day a second birth, the sacrifice renewing a circumcision in some measure effaced, and then refuses to explain the details he cannot account for; Gill describes the hands laid on the victim through the gate."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the presentation as an obligation of gratitude and urges taking the first opportunity to use restored access to the ordinances."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke assigns each offering its function — impurity, transgression, thanksgiving; Wesley ascribes the healing to God and the cleansing to the priest, and finds in the trespass offering the teaching that sin caused the disease."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "two he lambs, one ewe lamb, flour and a log of oil",
-   "presented before the LORD at the door",
-   "the trespass offering waved"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
- "14": {
-  "voices": [
-   "Charles Ellicott",
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "range": "14-18",
-  "pericope_label": "blood and oil on the ear, the thumb and the toe",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reconstructs the whole procedure from second-Temple practice — two priests, two portions of blood, the man reaching through the gate — and reports that the oil on the head was held to effect the atonement; Keil and Delitzsch explain the first sevenfold sprinkling as consecrating the oil."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill gives the same account of the two priests and the two portions of the blood."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry, quoting Bishop Patrick, makes the blood a token of forgiveness and the oil of healing, and observes that the oil lies on the blood as the water had blood in it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley reads the three points as the restoration of ordinary use — to hear, to touch, to go where one pleases — and pairs blood with remission and oil with renewal."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the tip of the right ear, the thumb, the great toe",
-   "oil sprinkled seven times before the LORD",
-   "the remnant of the oil upon his head"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.41
-   }
-  }
- },
- "19": {
-  "voices": [
-   "Keil and Delitzsch",
-   "John Gill",
-   "Charles Ellicott",
-   "Matthew Henry"
-  ],
-  "range": "19-20",
-  "pericope_label": "the sin offering and the burnt offering",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott confines the sin offering to the sins committed during the illness — probably impatient words — rather than to the state of uncleanness itself, and marks the burnt offering as the terminus of the second stage; Keil and Delitzsch note that expiation could not begin until everything else had been done."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill identifies the ewe lamb by the ordinary rite of the sin offering and raises the question of which offering the three tenth deals accompanied."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds two things in the repeated formula of atonement — moral guilt pardoned and ceremonial pollution removed — and reads the burnt offering as thanksgiving."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "atonement for him that is to be cleansed",
-   "the burnt offering and the meat offering",
-   "and he shall be clean"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.89
-   }
-  }
- },
- "21": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "John Gill",
-   "Adam Clarke",
-   "John Calvin",
-   "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "21-32",
-  "pericope_label": "the provision for the poor man",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch note that the burnt and sin offerings are reduced but the trespass offering is not, being the condition of reinstatement in full covenant rights; Ellicott lists what remains and points out that the first stage is not reduced at all."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin infers that sacrifices are valued not at their intrinsic worth but by the disposition that offers in proportion to what a man has; Gill records the further indulgence that the best bird a man could get was accepted."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry insists that poverty excuses no one from bringing anything, and that the identical ceremony was performed over the meaner sacrifice because the souls are as precious."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke holds that there could be no cleansing without a sacrifice, so even the poor man must find his lamb."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "if he be poor, and cannot get so much",
-   "two turtledoves or two young pigeons",
-   "the same ceremony over a meaner sacrifice"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.38
-   }
-  }
- },
  "33": {
   "voices": [
-   "Charles Ellicott",
-   "John Gill",
    "Matthew Henry",
+   "John Gill",
+   "Charles Ellicott",
    "Adam Clarke",
+   "Keil and Delitzsch",
    "John Calvin"
   ],
   "range": "33-35",
   "pericope_label": "the plague in a house, and who sends it",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott counts this the first of four laws in the book given prospectively, reports the second-Temple ruling that the plague was peculiar to Palestine and unknown in Jerusalem, and explains the tentative formula the owner had to use."
+    "summary": "Says house leprosy is from the power of the God of nature and reads it as sin reigning in a family, to be watched from its first appearance."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin takes the house-plague as a severer penalty fitting a people honoured with greater privileges, and reads the required confession as a training in purity; Gill notes that Israel was in tents and the law could not yet take effect."
+    "summary": "Says the leprosy was supernatural and from God's immediate hand and the owner must say it seems as it were a plague. Says God commands them to confess their guilt at the first suspicion."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry warns that a place in the visible church secures nobody, and that masters of families should fear the first appearance of sin at home."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Says the plague was supernatural, peculiar to Palestine and sent for building with unlawfully acquired materials. Say God's putting the plague reminded Israel to sanctify their dwellings and it was symbolic not physical."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke resists the inference that the disease was inflicted directly, scripture often representing God as doing what he only permits, and suspects animalcula."
+    "summary": "Says God only permitted it and animalcula caused it."
    }
   ],
   "debates": [
    {
-    "question": "Was house-leprosy supernatural or natural?",
-    "positions": [
-     "Ellicott: supernatural, proceeding from the immediate hand of God",
-     "Clarke: naturally caused and only permitted, the infection probably from animalcula"
+    "question": "Was house leprosy a direct act of God or a natural disease?",
+    "sides": [
+     {
+      "position": "Supernatural, from the immediate hand of God",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A natural disease God permitted, probably from animalcula",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "A symbolic defilement, not physical infection",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
     ]
    }
   ],
   "outliers": [
-   "The Chaldee paraphrase, reported by Ellicott, makes the plague the specific punishment of a man who built his house with stolen materials."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone reports that house leprosy was sent if the house was built with unlawfully acquired materials."
+   }
   ],
   "themes": [
-   "I put the plague of leprosy in a house",
-   "it seemeth to me there is as it were a plague",
-   "a law given before the land was entered"
+   "leprosy in a house",
+   "I put the plague",
+   "it seemeth to me",
+   "sin in a family"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "36": {
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "range": "36-38",
+  "pericope_label": "the house emptied, examined and shut up",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Says neither people nor goods were polluted till the priest declared it, showing the difference between sins of ignorance and against knowledge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Says the same, and calls the plague a special help to repentance or a token of sin's destructive nature."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Says emptying the house was a kindness to the owner and the signs match those in men and garments."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Says emptying shows leprosy was not regarded as infectious, and lists the three symptoms in the walls. Say the defilement was symbolic, not physical, and give the later repair."
+   }
+  ],
+  "debates": [],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Alone reads the pollution after the priest's declaration as showing God's difference between sins of ignorance and sins against knowledge."
+   }
+  ],
+  "themes": [
+   "empty the house",
+   "hollow strakes",
+   "greenish or reddish",
+   "shut up seven days"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -540,76 +754,16 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
-   }
-  }
- },
- "36": {
-  "voices": [
-   "Charles Ellicott",
-   "John Gill",
-   "Keil and Delitzsch",
-   "John Wesley"
-  ],
-  "range": "36-38",
-  "pericope_label": "the house emptied, examined and shut up",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott calls the clearing a benign provision to save the household goods and argues from it that the law did not treat the disease as infectious; Keil and Delitzsch reason from the same detail that the defilement was symbolic, nothing becoming unclean until the priest had spoken."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill describes the scope of the clearing and reads the shutting of the door as a declaration that the house is unfit to live in."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley infers from the timing of the defilement how great a difference God makes between sins of ignorance and sins against knowledge, and offers three accounts of the institution itself."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "empty the house before the priest goes in",
-   "hollow strakes, greenish or reddish",
-   "shut up seven days"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "One clause extends Ellicott's argument rather than reporting it: he says the clearing shows the law did not regard leprosy as infectious, and the summary adds that a real infection would hardly have been let out of the door ahead of the inspection. The inference is his; the sharpening of it is the summary's.",
-    "expansion": 0.38
+    "expansion": 0.45
    }
   }
  },
  "39": {
   "voices": [
-   "John Gill",
    "Keil and Delitzsch",
-   "Matthew Henry",
+   "John Gill",
    "Adam Clarke",
+   "Matthew Henry",
    "Charles Ellicott"
   ],
   "range": "39-47",
@@ -618,35 +772,41 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch describe the disposal of stones and scraped dust outside the town and call the returning plague a malicious leprosy; Ellicott grades the defilement contracted by entering, sleeping or eating in a house under quarantine."
+    "summary": "Say a breakout after repair was malicious leprosy and the house was pulled down. Says entry, sleeping or eating in the house brought defilement."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill has the stones drawn rather than knocked out so as not to bring the building down, never fewer than two, and reports the opinion that the owner pulled the house down himself."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry likens the removal to cutting off a gangrened limb, and reads the demolition as the end of an obstinate leprosy of sin in families and churches — and of the corruption that outlasts all our scraping until the earthly house is taken down."
+    "summary": "Gives the removal of stones, scraping and replastering, and reads the house as the visible church purged of immoral and heretical members."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke sets out the whole timetable of the three weeks and applies the demolition to a man who wastes the means of his own conversion."
+    "summary": "Says God will pull down the obstinate sinner's house, body and soul."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Reads the cutting out and pulling down as purging corruption in time and sin that lasts till death."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone reads the house as the visible church, with tainted stones as members removed from communion."
+   }
+  ],
   "themes": [
-   "take away the stones in which the plague is",
-   "he shall break down the house",
-   "he that lieth or eateth in the house shall wash his clothes"
+   "stones taken out",
+   "scrape and plaster",
+   "break down the house",
+   "church house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -665,16 +825,16 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.52
+    "expansion": 0.28
    }
   }
  },
  "48": {
   "voices": [
-   "Charles Ellicott",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Matthew Henry",
+   "Charles Ellicott",
    "Adam Clarke"
   ],
   "range": "48-53",
@@ -682,38 +842,55 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott gives the criterion for pronouncing the house clean, the same used for men and garments; Keil and Delitzsch explain why a building needs expiation at all — sin spreads from a man to the things he handles and inhabits."
+    "prevalence": "majority",
+    "summary": "Say sin spreads from man to what he touches without being a physical contagion, so the house was atoned for like the man. Say the house's atonement refers to its occupants' sins or the ceremonial process, and the declaration relieved the owner. Says the criterion of clean is the same as for men and garments."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill refers the whole rite back to the cleansing of a leprous man and records the uncertainty about who performed it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry, following Bishop Patrick, holds that the house was smitten for the owner's sake, and that Israelite houses were to be kept fit for the service of God."
+    "summary": "Says the house was cleansed like the leper but without sacrifices."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke calls the released bird a scape-bird on the model of the scapegoat, and argues that the rite never healed the leper but declared him healed."
+    "summary": "Calls the freed bird the scape-bird and draws four lessons from leprosy as an emblem of sin, with an appeal to sinners and backsliders."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does atonement for a house mean?",
+    "sides": [
+     {
+      "position": "Purifying it from the uncleanness of sin, which spreads to what man touches",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "It refers to the sins of its occupants or to the ceremonial process",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [
-   "Henry passes on a reading of the whole institution as typical of the idolatry that clung to the Jewish church, scraped at by the reforming kings and cured only by the captivity."
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone draws four lessons and ends with an appeal to the reader and to backsliders from the leper's cleansing."
+   }
   ],
   "themes": [
-   "two birds, cedar wood, scarlet and hyssop, for the house",
-   "the living bird let go out of the city",
-   "make an atonement for the house"
+   "house pronounced clean",
+   "atonement for the house",
+   "scape-bird",
+   "leprosy an emblem of sin"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -732,62 +909,87 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.55
+    "expansion": 0.39
    }
   }
  },
  "54": {
   "voices": [
-   "Keil and Delitzsch",
-   "John Gill",
-   "Charles Ellicott",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "Matthew Henry"
   ],
   "range": "54-57",
   "pericope_label": "this is the law of leprosy",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Says the law directed the priest when to pronounce clean or unclean by plain rules the people might also discern."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch treat the four verses as a single formula closing both chapters; Ellicott takes the last clause as instruction against the time when the people would have to administer these cases in the land."
+    "summary": "Says the same, the priest tied to rules not his will. Says the law was God's gracious care for Israel only and teaches us to keep from sinful affections and bad company."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill runs through the recapitulated list — the body, the scall, the garment, the house, and the three signs in the skin."
+    "summary": "Says the priests taught by these rules and that verse 54 recapitulates the leprosies of men, garments and houses."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notes that the law pertained to Israel alone, Naaman never having been sent to a priest, and makes that a lesson about the limits of church discipline."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley reads the closing clause as tying the priest to plain rules the people could discern as well as he could."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Call verses 54-57 the concluding formula directing the people for the time of clean and unclean. Gives the prospective sense and the second-Temple literal rendering of the days of examination."
    }
   ],
   "debates": [
    {
-    "question": "What does \"to teach\" govern?",
-    "positions": [
-     "Ellicott: instruction for the time when the cases would have to be judged in the land",
-     "the ancient authorities and the Chaldee: instruction about which days a plague may be inspected on"
+    "question": "What is meant by to teach when it is unclean and clean?",
+    "sides": [
+     {
+      "position": "Instruction for when the people would deal with clean and unclean in the land",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Rules for the priest, binding him, which people could discern",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "On which days the distemper may be examined",
+      "holders": [
+       "Ellicott (the ancient authorities)"
+      ]
+     }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone reads the law as God's care for Israel only and ties it to the church judging only those within."
+   }
+  ],
   "themes": [
-   "this is the law for all manner of plague of leprosy",
-   "to teach when it is unclean, and when it is clean",
-   "those that are without God judgeth"
+   "law of leprosy concluded",
+   "to teach clean and unclean",
+   "rules not the priest's will",
+   "avoid bad company"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -805,7 +1007,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.77
    }
   }
  }

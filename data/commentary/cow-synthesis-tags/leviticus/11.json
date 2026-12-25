@@ -2,69 +2,85 @@
  "1": {
   "voices": [
    "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
    "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Adam Clarke",
    "John Calvin",
-   "John Wesley"
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Charles Ellicott"
   ],
   "range": "1-2",
   "pericope_label": "the law given to Moses and Aaron together, and why it exists",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott sees the LORD honouring Aaron, lately rebuked, by addressing both conjointly; Keil and Delitzsch set the chapter among the instructions about what hinders fellowship with God, sin having spread from man to the whole creation."
+    "summary": "Gives God's will as reason enough, then health, separation from the nations and a typical meaning. Gives the same five reasons and cites Scripture for the goodness of every creature. Reads the regulations as primarily sanitary and warns against forcing a typical meaning on every word."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Gives five reasons: sovereignty, the wall of partition, self-denial, health and moral signification."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill divides the office between chief magistrate and high priest and includes health among the reasons; Calvin flatly refuses the medical reading, insisting the law was elementary instruction whose body is Christ."
+    "summary": "Says the laws were for Israel and are abolished, yet direct us to wholesome food, with several further ends. Holds the distinction known to the patriarchs, for purity and separation not health, and abolished in Christ as elementary instruction."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry gives four reasons — God's bare will, the unwholesomeness of the meats, separation from idolatrous neighbours, and the loathing of creatures the heathen venerated."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Clarke links the chapter back to the priests' prohibition of wine and quotes Bishop Wilson that no art of man could have held a nation to such precepts; Wesley divides the duty between priest and magistrate and includes health."
+    "summary": "Gives separation of Israel as the first reason, with dietetic reasons also. Trace the contrast of clean and unclean to sin's effect on creation, and see the chapter as introducing the purification laws. Says Aaron is honoured by the joint address after the rebuke of the priests."
    }
   ],
   "debates": [
    {
-    "question": "Did God have the people's health in view in these laws?",
+    "question": "Why were these meats forbidden to Israel?",
     "sides": [
      {
-      "position": "yes, among other reasons — most of the forbidden meats were really unwholesome",
+      "position": "Chiefly separation and obedience, not health",
       "holders": [
+       "Calvin",
        "Henry",
-       "Gill",
-       "Wesley"
+       "JFB"
       ]
      },
      {
-      "position": "no — to make God a physician here perverts the whole force of the law, whose object was holiness",
+      "position": "Primarily sanitary",
       "holders": [
-       "Calvin"
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Several ends together, health among them",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill",
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone argues that the patriarchs knew the distinction before the Law, and rejects health as the object."
+   }
+  ],
   "themes": [
    "clean and unclean",
-   "why the law exists",
-   "separation from the nations",
-   "holiness not hygiene"
+   "the reasons for the law",
+   "the ceremonial law abolished",
+   "Moses and Aaron addressed together"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -83,68 +99,90 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.09
    }
   }
  },
  "3": {
   "voices": [
-   "John Gill",
    "Charles Ellicott",
-   "Adam Clarke",
+   "John Gill",
+   "John Wesley",
+   "Matthew Poole",
    "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Calvin"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott requires the hoof divided below as much as above, excluding the dog and the cat; Keil and Delitzsch derive the word for rumination and note the two clauses are joined so that both marks must hold."
+    "summary": "Gives the rendering of the two marks, the animals excluded, and the second-Temple rule for rumination. Give the Hebrew terms and say both marks must hold. Gives health reasons for the two marks."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill insists the hoof must be cloven quite through; Calvin reports the old allegory of discernment and meditation, refuses the mystical subtlety added to it, and then admits he does not know why these two marks were chosen."
+    "summary": "Says the hoof must be cloven quite through; reads the signs of ministers and private Christians. Doubts allegories, takes the simpler reading of discernment and meditation, and says no animal was unclean in itself."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke describes the four stomachs of the ox and the purpose of rumination; Wesley says both properties are necessary and the reason must be resolved into the lawgiver's will."
+    "summary": "Says the cloven-footed clause limits the first and the reason is the lawgiver's will, though duties are guessed. Describes the ruminant stomach and the purpose of rumination."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gives the same limit and the duties of dividing the word and meditating on it. Reads meditation in the cud and justice and charity in the hoof, both needed."
    }
   ],
   "debates": [
    {
-    "question": "Do the two marks signify anything beyond themselves?",
+    "question": "What do the cloven hoof and the cud signify?",
     "sides": [
      {
-      "position": "yes — discernment and meditation, or good works and good affections, and neither will do alone",
+      "position": "Discerning good from evil and meditating on God's word",
       "holders": [
-       "Henry (at v.1)",
-       "Calvin",
-       "Wesley"
+       "Wesley",
+       "Poole",
+       "Gill",
+       "Calvin"
       ]
      },
      {
-      "position": "the ground of the choice is finally unknown, and the mystical readings have licensed every imagination",
+      "position": "Justice and charity, and meditation, both required",
       "holders": [
-       "Calvin"
+       "Henry"
+      ]
+     },
+     {
+      "position": "The reason is the lawgiver's will; health also served",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "JFB"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone doubts the allegories, and argues that no animal was unclean in itself but only as to its use."
+   }
+  ],
   "themes": [
-   "the two marks",
-   "parting the hoof",
+   "cloven hoof",
    "chewing the cud",
-   "the limits of allegory"
+   "allegory of the marks",
+   "unclean as to use, not nature"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -163,18 +201,22 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.21
    }
   }
  },
  "4": {
   "voices": [
-   "Charles Ellicott",
-   "John Gill",
    "John Calvin",
+   "John Gill",
+   "Charles Ellicott",
    "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "John Wesley"
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -183,69 +225,70 @@
   "pericope_label": "the four exceptions, and the ban on touching the carcase",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott corrects the concessive construction in each case, describes the camel's elastic pad, defends the rabbit against the hyrax, and gathers the evidence for the horror of swine; Keil and Delitzsch concede that the hare and hyrax are not true ruminants and conclude that Moses followed the popular opinion."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill states the principle that one mark without the other will not serve; Calvin makes it a rule that partial purity must not be obtruded on God, and explains why the swine bit hardest."
+    "summary": "Reads the two marks together as God demanding perfect purity, and notes the swine ban as the heaviest. Reports the camel, coney, hare and swine in detail, with health reasons and emblems, and reads the touch as touching in order to eat."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Explains the camel's foot, the identification of the coney and appearances of rumination, and the swine as symbol of defilement. Name the camel's pad, the hyrax, and extend the touch rule to clean animals dying of themselves. Describe the camel and hyrax, and give health and idolatry reasons for the swine ban."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies the coney with the daman and lists the swine's vices; Wesley calls camel usual food in Arabia and denies that the ban on touching is absolute."
+    "summary": "Says the camel gives bad nourishment and reads touching as in order to eating. Describes the coney, hare and the swine as filthy and sacred to Venus."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Says names are uncertain, notes the swine was not named, and reads touching as in order to eating or unnecessarily. Draws moral lessons from swine, hare and rabbit, and thanks for gospel liberty. Calls the hare an unidentified animal."
    }
   ],
   "debates": [
    {
-    "question": "Do the coney and the hare really chew the cud?",
+    "question": "Which animal does the Hebrew shaphan name?",
     "sides": [
      {
-      "position": "not truly — they lack the ruminant stomach, but appear to masticate, and Moses used the marks in common vogue",
+      "position": "The rabbit, as the administrators of the law in Christ's time took it",
       "holders": [
-       "Keil and Delitzsch",
-       "Ellicott"
+       "Ellicott (reporting)"
       ]
-     }
-    ]
-   },
-   {
-    "question": "What is the coney?",
-    "sides": [
+     },
      {
-      "position": "not the rabbit but the daman of Judea and Arabia",
+      "position": "The hyrax, or rock-badger",
       "holders": [
+       "Ellicott (modern expositors)",
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A mountain mouse or a creature resembling the rabbit",
+      "holders": [
+       "Gill (reporting Bochart and Shaw)",
        "Clarke"
-      ]
-     },
-     {
-      "position": "the rabbit, as the men who administered the law in Palestine understood it",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "the Syrian hyrax or rock-badger",
-      "holders": [
-       "modern expositors (as reported by Ellicott)"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone argues that the two marks together teach that God demands perfect purity, with no admixture."
+   }
+  ],
   "themes": [
-   "the camel, coney, hare and swine",
-   "one mark without the other",
-   "the horror of swine",
+   "camel, coney, hare and swine",
+   "partial purity not enough",
+   "the swine as defilement",
    "touching the carcase"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -264,19 +307,21 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.11
    }
   }
  },
  "9": {
   "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Gill",
    "Charles Ellicott",
    "Keil and Delitzsch",
-   "Matthew Henry",
-   "John Calvin",
-   "John Gill",
    "Adam Clarke",
-   "John Wesley"
+   "Jamieson, Fausset and Brown",
+   "John Calvin"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -285,62 +330,64 @@
   "pericope_label": "the creatures of the waters",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Ellicott notes that no fish is named and the rule left generic for the administrators, and gives their four criteria; Keil and Delitzsch exclude crabs and scaleless fish and cite Numa's parallel law."
+    "summary": "Reads &ldquo;unto you&rdquo; as showing the distinction was for Israel and ceased when the partition wall fell; gives health and names reasons. Says finned and scaled fish are most nourishing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gives the same reading with a reference to Acts 10, and the same health and naming reasons. Says the abomination was for Israel only and not for Christians, with a lesson on self-denial."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reports the Egyptian priests' abstinence and Julian's reasons; Calvin again refuses the medical reading and explains the absence of names by the poverty of Jewish rivers."
+    "summary": "Gives the marks, Egyptian and other abstinence, a spiritual reading of fins and scales, and the force of the repeated abomination. Argues against reading the law as medicine, and refutes the allegory that the Church is signified by fish."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the permission as generous, God allowing his servants not only for necessity but for delight, and limits the abomination to Jews."
-   },
-   {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Clarke blames the glutinous flesh of scaleless fish; Wesley adds that the fish were never brought to Adam to be named, and that \"unto you\" marks a distinction meant to cease."
+    "summary": "Gives the two conditions, the second-Temple definitions and the forbidden classes. Count crabs, salamanders and unscaled fishes forbidden. Quotes Whitlaw on the health reasons for fins and scales."
    }
   ],
   "debates": [
    {
-    "question": "Why does the law name no fish at all?",
+    "question": "Is the law of fish a health regulation?",
     "sides": [
      {
-      "position": "most were unknown to a people with almost no rivers",
+      "position": "It served health, and was also a boundary for Israel",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "JFB",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "The purpose was other than to provide for health",
       "holders": [
        "Calvin"
-      ]
-     },
-     {
-      "position": "they had no names, never having been brought to Adam",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "the rule was deliberately generic, to be defined by those who administered it",
-      "holders": [
-       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Alone refutes the allegory that the Church is signified by the fish because they are not named."
+   }
+  ],
   "themes": [
    "fins and scales",
-   "why no fish is named",
-   "an abomination unto you",
-   "privilege and restraint"
+   "abomination",
+   "the partition wall",
+   "health or holiness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -359,18 +406,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.2
    }
   }
  },
  "13": {
   "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Keil and Delitzsch",
    "John Gill",
-   "Matthew Henry",
-   "John Wesley"
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
+   "Adam Clarke"
   ],
   "range": "13-16",
   "pericope_label": "the birds: the first part of the register",
@@ -378,74 +427,60 @@
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott gives the four second-Temple marks of an unclean bird, identifies the ossifrage as the lammergeier, corrects the claim that the eagle disdains carrion, and gives up on the night hawk; Keil and Delitzsch count twenty varieties and pass on Knobel's judgement that the list is not exhaustive."
+    "summary": "Says birds of prey are unclean, twenty species named, and gives the hawk as sacred among the Egyptians. Give twenty varieties without a common mark, mostly flesh and carrion eaters, and the eagle and carrion. Notes the list without signs, the second-Temple rules, the eagle and carrion, and the raven's greed."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reports Maimonides' count of twenty-four and reads the fourth name as ostrich on the authority of the versions."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry sorts the forbidden birds into predators, solitaries, feeders on impurity, and birds used in divination."
+    "prevalence": "several",
+    "summary": "Reports Maimonides on twenty-four birds and says Christians are not bound; reads kite and vulture, raven and owl. Reads the list as an indulgent restraint of greed, lest they join the heathen in intemperance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke works from the roots of the names and reports the rival identifications; Wesley reaches nearly the same heads as Henry and takes the loss of the vocabulary as a sign that the law has ceased."
+    "summary": "Says the names are lost, which may intimate the law's cessation, and gives the moral reasons for the forbidden birds. Gives the Hebrew names and identifications and the ostrich's habits."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Gives the same reading as Wesley, with the daughter of the owl as the best of the kind."
    }
   ],
   "debates": [
    {
-    "question": "What is the fourth bird, which the English calls an owl?",
+    "question": "Why does the loss of the names matter?",
     "sides": [
      {
-      "position": "the ostrich, with the Septuagint, the Vulgate and the Targums",
+      "position": "It may intimate the cessation of the law, whose exact observation has become impossible",
       "holders": [
-       "Gill",
-       "Keil and Delitzsch",
-       "Ellicott",
-       "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is the night hawk?",
-    "sides": [
-     {
-      "position": "the male ostrich",
-      "holders": [
-       "Bochart (as reported by Clarke)"
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "the Oriental owl",
+      "position": "It does not much concern Christians, who are not bound by these laws",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "undeterminable — leave the Authorised Version alone",
-      "holders": [
-       "Ellicott"
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone gives the second-Temple rules for telling an unclean bird, and says the raven fed Elijah because of its greed."
+   }
+  ],
   "themes": [
-   "no criteria, only names",
-   "the eagle and the ossifrage",
-   "the ostrich or the owl",
-   "a lost vocabulary"
+   "birds of prey",
+   "a list without signs",
+   "the names now lost",
+   "the ostrich, raven and eagle"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -464,15 +499,16 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.07
    }
   }
  },
  "17": {
   "voices": [
    "Charles Ellicott",
+   "John Gill",
    "Adam Clarke",
-   "John Gill"
+   "Jamieson, Fausset and Brown"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -482,26 +518,33 @@
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott argues from the parallel list in Deuteronomy that this verse has been disturbed, explains why two owls are named separately, denies the swan outright, and reads the last three birds by their names — the merciful, the pious, and the angry."
+    "prevalence": "several",
+    "summary": "Ends the list with the bat as hybrid and type of darkness, and describes the cormorant, pelican, stork, heron and hoopoe. Identifies the birds and gives idolatry and diet reasons for the swan and stork."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill reports Ainsworth's reversal of the first and last names, describes the great horned owl, and tells the story of the storks in the fire at Delft."
+    "summary": "Reports names, the stork's kindness, the bat, and a typology of the unclean birds."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke derives each name from its root, prefers the diver for the cormorant, and supplies the heron's temper from his own knowledge of one that nearly killed a man."
+    "summary": "Gives Hebrew names, the pelican fable, and the stork and heron."
    }
   ],
   "debates": [
    {
-    "question": "Has the order of this verse been disturbed?",
+    "question": "Why was the stork unclean, being kind?",
     "sides": [
      {
-      "position": "yes — Deuteronomy places the cormorant sixth, which leaves the two owls together",
+      "position": "Because it feeds on serpents and rears its young on them",
+      "holders": [
+       "JFB",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Because it feeds on fish, reptiles and offal",
       "holders": [
        "Ellicott"
       ]
@@ -509,17 +552,663 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Alone reads the unclean birds as emblems of persecutors, the lustful and the earthly-minded."
+   }
+  ],
   "themes": [
-   "a disturbed verse",
-   "birds named for their tempers",
-   "the stork and the serpent",
-   "the bat placed last"
+   "owls, cormorant, swan and pelican",
+   "the stork and heron",
+   "the hybrid bat",
+   "typology of the unclean birds"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.11
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Henry",
+   "Keil and Delitzsch"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "20-23",
+  "pericope_label": "the winged creeping things, and the locusts excepted",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Reads the mongrel winged creepers as a sign of apostates, and supplies \"other\" in the last verse. Takes the phrase as walking like quadrupeds and describes the locust's legs and names."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gives the mongrel reading, the reading of the legs clause both ways, and the eating of locusts by other peoples. Says locusts were good meat and John the Baptist lived on them."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Says flies, fleas, bees, wasps and locusts are meant, and that both readings of the legs clause are true."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Takes insects, reptiles and worms, and describes the locust as food. Renders the phrases, takes up honey, and gives the second-Temple marks of a clean locust. Describe the locust species and their eating in Arabia."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Does the clause read \"which have legs\" or \"which have not legs\"?",
+    "sides": [
+     {
+      "position": "Which have legs above their feet to leap",
+      "holders": [
+       "Poole",
+       "Clarke",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Which have not legs, so young locusts may be eaten",
+      "holders": [
+       "Poole (reporting)",
+       "Gill (both held true)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone takes up whether the honey of bees was permitted, and answers that it was as a preparation from clean herbs."
+   }
+  ],
+  "themes": [
+   "winged creeping things",
+   "the locust excepted",
+   "honey of bees",
+   "locusts as food"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "24": {
+  "voices": [
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "range": "24-28",
+  "pericope_label": "defilement by touching or carrying a carcase",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Reads the washing and the evening as typical of Christ's blood and of the evening of the world; says dead animals defile, not living ones."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Reads \"until the even\" as the death of Christ at the end of the age, and \"beareth\" as taking away. Gives the evening as the end of ceremonial pollution and the nightly repentance, with the ceremonial uncleanness explained."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Explains the exclusion, the bearing, and bathing included, with the allusion to the Lamb's blood. Divide the passage by animal class and say carrying defiles more deeply. Says single-hoofed beasts and lions and tigers are included."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Says such persons were excluded from God's court and free conversation. Takes paws as palms, animals like apes."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does \"until the even\" signify?",
+    "sides": [
+     {
+      "position": "That cleansing from sin comes only at the evening of the world, by Christ's death",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone says touching was no sin unless done in contempt of the law, and draws a lesson of nightly repentance."
+   }
+  ],
+  "themes": [
+   "uncleanness until the even",
+   "washing the clothes",
+   "bearing the carcase",
+   "beasts with paws"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.32
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Adam Clarke"
+  ],
+  "excluded_voices": [
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "29-31",
+  "pericope_label": "the eight creeping things that defile",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Gives the health reason for the touch laws in a land of venomous reptiles; takes the weasel as the mole and the lizard, snail and mole as lizards. Renders \"most unclean\", gives the hedgehog and chameleon identifications, and the second-Temple canon on living creatures. Say the eight defiled men, utensils and food, and give uncertain identifications."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Reports the identifications, says only dead ones defile, and gives Jewish rules on blood and beating."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Takes the mole, the hamster, and a frog or crocodile, and lizards for the rest."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the Hebrew choled?",
+    "sides": [
+     {
+      "position": "The weasel",
+      "holders": [
+       "Gill (the generality)",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The mole",
+      "holders": [
+       "Clarke",
+       "JFB",
+       "Gill (Bochart)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Alone gives the sanitary reason that touch laws guard against venom in houses."
+   }
+  ],
+  "themes": [
+   "creeping things that defile",
+   "the eight unclean",
+   "touch only when dead",
+   "uncertain identifications"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "32": {
+  "voices": [
+   "Charles Ellicott",
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
+  ],
+  "range": "32-35",
+  "pericope_label": "what a carcase defiles: vessels, clothing, food and ovens",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Says earthen vessels were destroyed, defines the portion that defiled, and lists the seven liquids and the oven."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gives the articles, the dipping, the earthen vessel and its emblem, and the aim to create abhorrence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Describes Arab vessels and hearths as illustrations. Says food dressed in water in the polluted vessel is unclean, not dry food."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gives the same, with the reason that the water receives the pollution first. Says the laws were to exercise care and teach us to be circumspect in weightier matters."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does the water of verse 34 do?",
+    "sides": [
+     {
+      "position": "Water in the polluted vessel defiles food dressed in it, not dry food",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Water in general makes food ready to receive defilement",
+      "holders": [
+       "Gill (reporting Jarchi)",
+       "Ellicott (second Temple)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Matthew Henry",
+    "note": "Alone draws from these laws a lesson to guard the soul as carefully as they guarded household goods."
+   }
+  ],
+  "themes": [
+   "vessels defiled",
+   "the earthen vessel broken",
+   "food and drink",
+   "oven and ranges"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "36": {
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Gill",
+   "Adam Clarke"
+  ],
+  "range": "36-38",
+  "pericope_label": "the exemptions: springs, cisterns, and seed for sowing",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Rests the exemption on the lawgiver's mercy and water's scarcity, and gives reasons for the dry and wet seed. Explains the fountain as running water or large reservoirs, and the seed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Gives the same and says the ceremonial law yields to the law of mercy; cites John 12:24 for seed."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Gives the living-water principle, the second-Temple canons, and the wet corn as like porous clay."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gives two reasons for the fountain and says seed is clean because it dies and quickens in the earth."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why is a fountain or pit exempt?",
+    "sides": [
+     {
+      "position": "The lawgiver's mercy, water being scarce",
+      "holders": [
+       "Wesley",
+       "Poole",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "The abundance of water, and the value of pools for bathing",
+      "holders": [
+       "Gill",
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone reads the seed verses as meaning the seed is unclean only if the water on it is touched by the carcase."
+   }
+  ],
+  "themes": [
+   "fountain and pit clean",
+   "sowing seed",
+   "wet seed unclean",
+   "the law of mercy"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "39": {
+  "voices": [
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Keil and Delitzsch"
+  ],
+  "range": "39-40",
+  "pericope_label": "the clean beast that dies of itself",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Takes a clean beast that died of itself, the touch of the flesh, and the bearer's greater uncleanness."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Says the clean animal not properly slaughtered defiles by contact, though skin and bones are clean, and the eater who is ignorant. Say the carrion of edible animals defiles as the earlier rules, and so does eating swarming creatures."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Reads \"die\" as of itself or killed by a wild beast, and the eater as unwitting."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Gives the same reading, citing Deuteronomy and Numbers for presumptuous eating."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the beast that dies in verse 39?",
+    "sides": [
+     {
+      "position": "A clean animal not properly slaughtered, dead of itself or torn by wild beasts",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Wesley",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Alone adds that the skin and bones are clean and the Scriptures were written on prepared skins."
+   }
+  ],
+  "themes": [
+   "a clean beast dead of itself",
+   "eating and bearing the carcase",
+   "uncleanness until the evening",
+   "unwitting and presumptuous eating"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.65
+   }
+  }
+ },
+ "41": {
+  "voices": [
+   "John Calvin",
+   "Matthew Henry",
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Adam Clarke"
+  ],
+  "range": "41-43",
+  "pericope_label": "the creeping things forbidden as food",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Says the law bids them beware of defilement, not of disease, and that holiness is only instrumentally tied to the meats. Takes the creeping things as the eight, with exceptions for worms within food, and reads the warning of eating and touching."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Says it was no bill of fare but to teach them to sanctify themselves. Same as Wesley, adding caterpillars."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Gives the second-Temple rules on worms and the three classes of verse 42."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Reads the classes as worms and snakes, toads and serpents. Notes the Masoretic mark on the middle letter of the law."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the object of the law of creeping things?",
+    "sides": [
+     {
+      "position": "Holiness and obedience, not health",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Abhorrence of creatures unfit for nourishment",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone notes the Masoretic remark that verse 42 holds the middle letter of the Pentateuch."
+   }
+  ],
+  "themes": [
+   "every creeping thing",
+   "the three classes",
+   "abominable and unclean",
+   "holiness not health"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -542,610 +1231,79 @@
    }
   }
  },
- "20": {
-  "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "20-23",
-  "pericope_label": "the winged creeping things, and the locusts excepted",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott denies that \"upon all four\" counts feet, follows the inclusion of the bee into the question whether its honey is clean, and gives the four marks of an edible locust; Keil and Delitzsch identify the exception as locusts while admitting the species cannot be fixed."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill lists the creatures meant — flies, fleas, bees, wasps, hornets, locusts."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry notes that several sorts of locust were good meat and much used, and that John the Baptist lived on them."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke denies the third name can be a beetle, since no beetle was ever eaten anywhere, and reports Shaw eating locusts fried and salted; Wesley finds a moral in a flying thing that crawls, and lists the nations that ate them."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the honey of bees unclean, the bee being among the creeping things?",
-    "sides": [
-     {
-      "position": "no — it is not the direct produce of the insect but a preparation from the juices of clean herbs, and was expressly permitted",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "the honey of the promised land must therefore have been grape-honey or a vegetable exudation",
-      "holders": [
-       "some (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "winged creeping things",
-   "the locusts excepted",
-   "is bee-honey clean?",
-   "a mongrel kind"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.19
-   }
-  }
- },
- "24": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Matthew Henry",
-   "John Gill",
-   "Adam Clarke",
-   "John Wesley"
-  ],
-  "range": "24-28",
-  "pericope_label": "defilement by touching or carrying a carcase",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch grade the defilement, touching from carrying; Ellicott fixes the day at sunset, reports the rule that washing clothes always included bathing, and sets out the Pharisee and Sadducee reading of the pronoun."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill glosses the defilement as incurred by eating or removing them."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry denies that these carcases defiled the conscience, notes that somebody must touch them to remove them, and finds in the evening limit a sign that ceremonial pollution would end with the death of Christ."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke identifies the beasts that go on their paws; Wesley states the exclusion from the court of God's house and from free conversation."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Does a living unclean animal defile, or only its carcase?",
-    "sides": [
-     {
-      "position": "only the carcase — which is why camels, asses and horses were freely used",
-      "holders": [
-       "the Pharisees (as reported by Ellicott)",
-       "Henry"
-      ]
-     },
-     {
-      "position": "the living animal too, so that touching any beast in this list defiled",
-      "holders": [
-       "the Sadducees (as reported by Ellicott)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "unclean until the even",
-   "touching and carrying",
-   "ceremonial, not moral",
-   "Pharisee and Sadducee"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.45
-   }
-  }
- },
- "29": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Gill"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "29-31",
-  "pericope_label": "the eight creeping things that defile",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott identifies each from the second-Temple descriptions, rules out the tortoise in favour of the toad, and reads the opening phrase as \"the most unclean\"; Keil and Delitzsch admit the names are still undecided, and deny the phrase means these were more unclean — only that they were likelier to fall dead into a pot."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill records the later rule that with such a creature the blood defiles as the flesh does."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke prefers the mole to the weasel and reads most of the rest as lizards."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why are these eight singled out?",
-    "sides": [
-     {
-      "position": "they are pre-eminently unclean among creeping things",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "they are no more unclean than the rest, but live in houses and so are far likelier to fall dead on utensils and food",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is the third creature, rendered tortoise?",
-    "sides": [
-     {
-      "position": "the toad — the tortoise is expressly not defiling, and it is the toad that can be mistaken for a frog",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "a crocodile, frog or toad; certainly not the tortoise",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "eight creeping things",
-   "names still undecided",
-   "the toad, not the tortoise",
-   "why these eight"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
- "32": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "John Gill",
-   "John Wesley"
-  ],
-  "range": "32-35",
-  "pericope_label": "what a carcase defiles: vessels, clothing, food and ovens",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Keil and Delitzsch distinguish the vessel that can be washed from the earthen one that must be broken, and reject the traditional rendering of the clause about water on grammatical grounds; Ellicott defines each material narrowly and reports the rule that only a portion with flesh on it defiles."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill notes that dry bones, nails and skin separated from the creature do not defile."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke furnishes the furniture of an Arab tent and describes the ranges for pots as a hole dug in the floor; Wesley distinguishes food dressed in water from food eaten dry."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the clause about water mean?",
-    "sides": [
-     {
-      "position": "food prepared with water — the Hebrew cannot mean \"such water\", i.e. water out of the defiled vessel",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "food on which any of seven liquids has been poured, which stays liable even after drying",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "food dressed in water in a polluted vessel, but not food eaten dry",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the broken earthen vessel",
-   "what counts as a vessel",
-   "food prepared with water",
-   "the oven and the ranges"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.29
-   }
-  }
- },
- "36": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "John Wesley",
-   "John Gill"
-  ],
-  "range": "36-38",
-  "pericope_label": "the exemptions: springs, cisterns, and seed for sowing",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott grounds both exemptions on constant change — the fresh supply in a cistern and the new moisture a growing plant draws — and states the mercy of the provision where water is scarce; Keil and Delitzsch say the uncleanness on dry seed would simply be absorbed by the earth, while softened grain would carry it into the fruit."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the fountain and pit as one large continence of water."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley grounds the exemption on the lawgiver's merciful condescension to men's necessities, and draws from it that God would have the ceremonial law give place to the law of mercy; Clarke explains it by running water and large reservoirs purifying themselves."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "a fountain or pit",
-   "seed for sowing",
-   "wet seed excepted",
-   "mercy inside a ceremonial law"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.33
-   }
-  }
- },
- "39": {
-  "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Gill",
-   "John Wesley"
-  ],
-  "range": "39-40",
-  "pericope_label": "the clean beast that dies of itself",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott defines the case as a clean animal not properly slaughtered, limits the defilement to the flesh so that skins and horns remained usable for scrolls and trumpets, and reads the eating as done ignorantly; Keil and Delitzsch set the grading beside the earlier rule."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill names the animals concerned and marks that what would have been lawful is not lawful now."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley adds the beast killed by a wild beast and puts his finger on what is common to both, that the blood was not poured forth; and reserves wilful eating for excision."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "dying of itself",
-   "the blood not poured forth",
-   "flesh defiles, skins do not",
-   "ignorance and presumption"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "B",
-    "checked_by": "self",
-    "note": "the closing paragraph, setting the whole chapter's remediable ceremonial defilement against the excision reserved for deliberate contempt, is the summary's own framing; the excision itself is Ellicott's and Wesley's point on this verse",
-    "expansion": 0.73
-   }
-  }
- },
- "41": {
-  "voices": [
-   "Charles Ellicott",
-   "John Gill",
-   "Adam Clarke",
-   "Keil and Delitzsch",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "41-43",
-  "pericope_label": "the creeping things forbidden as food",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sorts the creeping things into three classes and reports the exemption of worms bred inside food; Keil and Delitzsch note the enlarged letter marking the middle of the Pentateuch."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill supplies the definition of a creeping thing and records that serpents have all the same been eaten; Calvin denies the chapter has health in view at all, grounds holiness in the nature of God, and compares a religion of bare observances to learning the alphabet and never joining the letters to read."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports the Masoretic note on the middle letter of the law; Wesley matches the three classes to worms, snakes and toads."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "upon the belly",
-   "the middle letter of the law",
-   "worms bred inside food",
-   "the alphabet never joined into words"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  }
- },
  "44": {
   "voices": [
    "Charles Ellicott",
    "Matthew Henry",
-   "Adam Clarke",
+   "John Gill",
    "John Wesley",
-   "John Gill"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Keil and Delitzsch"
   ],
   "range": "44-45",
   "pericope_label": "be ye holy, for I am holy",
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott grounds the whole law in the holiness of the God who gave it, notes the apostolic reuse of the very words, and gathers the scriptural appeals to the deliverance from Egypt."
+    "prevalence": "several",
+    "summary": "Says communion with the holy God requires holiness and cites 1 Peter 1:15-16; says the redeemed owe obedience. Say the law is enforced by the calling of Israel as a holy nation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Gives God's sovereignty, holiness and deliverance as the three reasons, and calls the precept a gospel one. Gives the same reading as Wesley."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the double title, Lord and God, as at once a right to command and a pledge to consult their good."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry rules out both the bill of fare and the physician's prescription, names the three things the law was to teach, and reads the deliverance from Egypt as an argument from gratitude."
+    "summary": "Reads sanctifying as separation by diet, keeping from idolatry, and holiness in a moral sense."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke insists the forbidden meats really were injurious and God a tender father in banning them, yet ends on holiness as the grand design, and argues from the lost vocabulary that the law must be considered abrogated; Wesley denies there was any real uncleanness in the creatures at all."
+    "summary": "Reads holiness as moral purity learned through the rules, and the deliverance as a ground of cheerful submission. Says the external sanctifications were emblems of inward purity, and that God as tender Father forbade what harms body and mind."
    }
   ],
   "debates": [
    {
-    "question": "Was there any real uncleanness in the forbidden creatures?",
+    "question": "What does the call to holiness teach about the food laws?",
     "sides": [
      {
-      "position": "none whatever — the rules were to train them away from moral pollution",
+      "position": "They taught moral purity and separation, not any real uncleanness in the creatures",
       "holders": [
        "Wesley",
-       "Henry"
+       "Poole",
+       "Gill",
+       "Clarke"
       ]
      },
      {
-      "position": "yes — they were genuinely injurious to body and mind, and God banned them as a father does what will make his children sick",
+      "position": "The precept is a gospel precept standing amid abrogated laws",
       "holders": [
-       "Clarke"
+       "Henry",
+       "Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone ties the food laws to the health of body and mind as a Father's care, with holiness as the grand scope."
+   }
+  ],
   "themes": [
-   "sanctify yourselves",
-   "for I am holy",
-   "brought you up out of Egypt",
-   "the law abrogated"
+   "I am the LORD your God",
+   "be holy for I am holy",
+   "the deliverance from Egypt",
+   "external signs of inward purity"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1164,54 +1322,85 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.44
+    "expansion": 0.28
    }
   }
  },
  "46": {
   "voices": [
-   "Charles Ellicott",
+   "John Wesley",
    "Matthew Henry",
    "Keil and Delitzsch",
-   "John Wesley",
-   "John Gill"
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Charles Ellicott"
   ],
   "range": "46-47",
   "pericope_label": "the colophon: that ye may put difference",
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Ellicott notes that the summary reorders the four classes, as the sacrificial colophon also does, renders the purpose \"that ye may put difference\", and reports the ruling drawn from the unqualified word for beast; Keil and Delitzsch carry the closing formula."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill sums up the chapter as equipping Israel to tell the one from the other."
+    "summary": "Says the law lasted as long as the Mosaic dispensation and was repealed under the gospel, and blesses God that every creature is good. Reads the law as a Father's care for health and morals, and the law as abrogated."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry calls it a statute for ever only as long as that economy lasted, points to the voice from heaven that repealed it, and closes with three applications — thanksgiving, standing fast in liberty, and a self-imposed temperance."
+    "summary": "Says the statute ended with that economy and draws duties of thanks, liberty and temperance."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Read the unclean animals as bearing the darker type of sin, death and corruption, on an ethical ground alone. Says the laws sanctioned ancient usages, on physiological or idolatry grounds. Notes the differing order of the summary and the aim that all may put difference."
+   },
+   {
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Wesley says the same of its repeal and bids us bless God that every creature is now good."
+    "summary": "Takes verse 46 as a recapitulation and 47 as giving the means of distinguishing."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What is the ground of the distinction of clean and unclean?",
+    "sides": [
+     {
+      "position": "An ethical ground alone, the darker type of sin, death and corruption",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Health and morals, a Father's care",
+      "holders": [
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Ancient usage, physiological reasons and contemporary idolatry",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Alone reject sanitary and political reasons and trace the distinction to a primeval tradition."
+   }
+  ],
   "themes": [
-   "a reordered summary",
-   "that ye may put difference",
-   "repealed by a voice from heaven",
-   "liberty and temperance"
+   "recapitulation of the law",
+   "repealed under the gospel",
+   "the ground of the distinction",
+   "that ye may put difference"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1230,7 +1419,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.34
+    "expansion": 0.25
    }
   }
  }
