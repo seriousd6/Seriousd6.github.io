@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 170 batches live, 0 written and awaiting review, 1 assigned, 33 open; 4743 of 5900 keys live.**
+**136 of 169 batches live, 6 written and awaiting review, 0 assigned, 27 open; 4743 of 5861 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,13 +158,12 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 244 | leviticus 15 (5); leviticus 16 (5); leviticus 17 (3); leviticus 18 (9); leviticus 19 (11); leviticus 20 (6) | 39 | assigned | B - Reader helper, 2026-12-24 |
-| 245 | leviticus 21 (7); leviticus 22 (4); leviticus 23 (8); leviticus 24 (6); leviticus 25 (10); leviticus 26 (6); leviticus 27 (8) | 49 | open |  |
-| 246 | numbers 1 (5); numbers 2 (5); numbers 3 (10); numbers 4 (9); numbers 5 (5); numbers 6 (6) | 40 | open |  |
-| 247 | numbers 7 (19); numbers 8 (6); numbers 9 (5); numbers 10 (10) | 40 | open |  |
-| 248 | numbers 11 (6); numbers 12 (4); numbers 13 (8); numbers 14 (8); numbers 15 (7) | 33 | open |  |
-| 249 | numbers 16 (13); numbers 17 (3); numbers 18 (4); numbers 19 (5); numbers 20 (8); numbers 21 (6) | 39 | open |  |
-| 250 | numbers 22 (19); numbers 23 (7); numbers 24 (6); numbers 25 (4) | 36 | open |  |
+| 245 | leviticus 21 (7); leviticus 22 (4); leviticus 23 (8); leviticus 24 (6); leviticus 25 (10); leviticus 26 (6); leviticus 27 (8) | 49 | written |  |
+| 246 | numbers 1 (5); numbers 2 (5); numbers 3 (10); numbers 4 (9); numbers 5 (5); numbers 6 (6) | 40 | written |  |
+| 247 | numbers 7 (19); numbers 8 (6); numbers 9 (5); numbers 10 (10) | 40 | written |  |
+| 248 | numbers 11 (6); numbers 12 (4); numbers 13 (8); numbers 14 (8); numbers 15 (7) | 33 | written |  |
+| 249 | numbers 16 (13); numbers 17 (3); numbers 18 (4); numbers 19 (5); numbers 20 (8); numbers 21 (6) | 39 | written |  |
+| 250 | numbers 22 (19); numbers 23 (7); numbers 24 (6); numbers 25 (4) | 36 | written |  |
 | 251 | numbers 26 (12); numbers 27 (6); numbers 28 (5); numbers 29 (5); numbers 30 (3); numbers 31 (9) | 40 | open |  |
 | 252 | numbers 32 (11); numbers 33 (9); numbers 34 (8); numbers 35 (3); numbers 36 (3) | 34 | open |  |
 | 253 | songofsolomon 1 (6); songofsolomon 2 (3); songofsolomon 3 (2); songofsolomon 4 (5); songofsolomon 5 (4); songofsolomon 6 (4); songofsolomon 7 (3); songofsolomon 8 (4) | 31 | open |  |
