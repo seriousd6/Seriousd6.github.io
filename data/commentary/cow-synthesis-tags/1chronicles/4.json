@@ -1,49 +1,673 @@
 {
   "1": {
+    "voices": [
+      "Keil and Delitzsch",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "John Wesley",
+      "John Gill",
+      "Charles Ellicott",
+      "Adam Clarke",
+      "Matthew Henry"
+    ],
     "range": "1-8",
     "pericope_label": "The second register of Judah: Pharez to Aharhel",
-    "voices": [
-      "Adam Clarke",
-      "Matthew Henry",
-      "Charles Ellicott",
-      "John Gill",
-      "John Wesley",
-      "Keil and Delitzsch"
-    ],
     "schools": [
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke treats it as a second genealogy, reintroduced with variations, and accounts for the duplication: probably different copies lay in the public registers, and the writer…; Wesley and Gill reach the same place more briefly, taking the sons for the posterity, since Pharez alone was Judah's…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry supplies a motive of another order. Ezra is most particular with Judah's register because that tribe, with Simeon, Benjamin and Levi appended, made up the…"
-      },
       {
         "school": "grammatical-historical",
         "prevalence": "several",
-        "summary": "Ellicott observes that of the five named only Pharez was literally a son of Judah ( 1 Chronicles 2:3 ), the rest standing for great tribal…; Keil and Delitzsch trace Jahath as a name frequent in Levite families and make his sons Ahumai and Lahad the founders of the Zorathite families, the…"
+        "summary": "Keil and Delitzsch read verse 1 as a heading for fragments and explain the clans of Zorah, Etam and Gedor; Ellicott connects Jabez and the Hurites; Jamieson, Fausset and Brown say Shobal's line is the aim."
       },
       {
         "school": "reformed",
         "prevalence": "single",
-        "summary": "Wesley and Gill reach the same place more briefly, taking the sons for the posterity, since Pharez alone was Judah's immediate son, and noting that the…"
+        "summary": "Gill identifies Carmi, Reaiah and Penuel with names in chapter 2 and sets out the wives and sons of Ashur."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole gives the ellipsis of Coz and the varied names of Hur's sons; Henry says Judah is traced because that tribe returned from captivity."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke says a second register of Judah was inserted; Wesley gives sons as posterity."
       }
     ],
     "debates": [],
     "outliers": [],
     "themes": [
-      "a second genealogy of Judah",
-      "clans called sons of Judah",
-      "the Zorathite families",
-      "the crux of Abi-Etam"
+      "the second register of Judah",
+      "Shobal and the Zorathites",
+      "the father of Etam",
+      "Ashur and his two wives",
+      "Coz and the families of Aharhel"
     ],
     "qa": {
       "v": 1,
       "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
+      "generated": "2026-12-25",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.12
+      }
+    }
+  },
+  "9": {
+    "voices": [
+      "John Gill",
+      "Matthew Henry",
+      "John Wesley",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "Keil and Delitzsch",
+      "Adam Clarke"
+    ],
+    "pericope_label": "Jabez, more honourable than his brethren",
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill gives the possible grounds of Jabez's honour, his probable family, and the reason for his name."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry reads the name as a memorandum to mother and son and the honour as learning and piety; Poole says courage and piety."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley says honoured for courage and piety; Clarke sets the old versions side by side and gives the Chaldee."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Jamieson, Fausset and Brown eulogize his piety; Ellicott compares Genesis and the naming; Keil and Delitzsch quote Bertheau on the primeval tradition."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "Jabez more honourable than his brethren",
+      "because I bare him with sorrow",
+      "the Chaldee Jabez",
+      "a praying man"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.47
+      }
+    }
+  },
+  "10": {
+    "voices": [
+      "John Gill",
+      "Matthew Henry",
+      "John Wesley",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Charles Ellicott",
+      "Keil and Delitzsch"
+    ],
+    "pericope_label": "The prayer of Jabez and its answer",
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill reads each petition of the prayer as spiritual, covenant blessing and the grief as the evil of sin."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Henry takes the four requests as a vow or ardent desire; Poole gives each petition and the allusion to the name."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Wesley says the prayer was offered at a great and dangerous service."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Jamieson, Fausset and Brown, Ellicott and Keil and Delitzsch read it as a vow in the pattern of Jacob's, with the conclusion left unsaid."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "Jabez called on the God of Israel",
+      "bless me indeed",
+      "enlarge my coast",
+      "thine hand with me",
+      "that it may not grieve me"
+    ],
+    "excluded_voices": [
+      "Jamieson, Fausset and Brown"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.55
+      }
+    }
+  },
+  "11": {
+    "voices": [
+      "Keil and Delitzsch",
+      "John Gill",
+      "John Wesley",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Matthew Henry",
+      "Adam Clarke",
+      "Charles Ellicott"
+    ],
+    "range": "11-15",
+    "pericope_label": "Chelub to Caleb son of Jephunneh, and the valley of craftsmen",
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch explain Chelub, Rechah and the line of Kenaz; Jamieson, Fausset and Brown give the Eastern custom of craft quarters; Ellicott says Caleb was received into Judah for following the Lord wholly."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill identifies Chelub, Eshton, Othniel, Joab and Caleb and names Meonothai."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole gives Kenaz's place in Caleb's line and the ellipsis of Meonothai; Henry honours the craftsmen of the valley."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley says Rechah's inhabitants sprang from these men; Clarke praises Caleb's courageous piety."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "the men of Rechah",
+      "Kenaz and Othniel",
+      "the valley of craftsmen",
+      "Caleb son of Jephunneh"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.29
+      }
+    }
+  },
+  "16": {
+    "voices": [
+      "John Gill",
+      "Keil and Delitzsch",
+      "Charles Ellicott",
+      "Matthew Poole",
+      "Matthew Henry",
+      "Jamieson, Fausset and Brown"
+    ],
+    "range": "16-20",
+    "pericope_label": "Jehaleleel to Ben-zoheth: a section out of order",
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill identifies the families, reads Jehudijah as the Jewess and Bithiah as an Israelite's daughter."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch place Eshtemoa and the towns and date Mered before the Exodus; Ellicott and Jamieson, Fausset and Brown read Bithiah as a convert."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole gives three ways to read the daughter of Pharaoh; Henry says an Israelite in Egypt might marry into the court."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "the sons of Jehaleleel and Ezra",
+      "Mered's two wives",
+      "Bithiah daughter of Pharaoh",
+      "Keilah the Garmite",
+      "Shimon and Ishi"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.23
+      }
+    }
+  },
+  "21": {
+    "voices": [
+      "John Gill",
+      "Keil and Delitzsch",
+      "John Wesley",
+      "Matthew Poole",
+      "Jamieson, Fausset and Brown",
+      "Matthew Henry",
+      "Charles Ellicott",
+      "Adam Clarke"
+    ],
+    "range": "21-23",
+    "pericope_label": "The sons of Shelah: linen-workers and potters",
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill gives Shelah's line, the linen-workers, the rulers of Moab and the potters, and says the account comes by tradition or inspiration."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch read the line as co-ordinate with Judah's others and the king as any of Judah's kings; Ellicott reads a royal pottery at Netaim and Gederah; Jamieson, Fausset and Brown note hereditary trades."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole and Henry read the past rule in Moab against the later servitude; Henry honours the weavers."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley sets the former glory against the later servitude; Clarke thinks of brickmakers and potters."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "the sons of Shelah",
+      "those who wrought fine linen",
+      "dominion in Moab",
+      "these are ancient things",
+      "the potters with the king"
+    ],
+    "excluded_voices": [
+      "Jamieson, Fausset and Brown"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.24
+      }
+    }
+  },
+  "24": {
+    "voices": [
+      "John Gill",
+      "Keil and Delitzsch",
+      "Jamieson, Fausset and Brown",
+      "Matthew Poole",
+      "Adam Clarke",
+      "Charles Ellicott",
+      "John Wesley",
+      "Matthew Henry"
+    ],
+    "range": "24-27",
+    "pericope_label": "Simeon’s line, and why it did not multiply",
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill places Simeon within Judah, sets out the sons and Shaul's line and Judah's fruitfulness."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch give the five clans, the line to Shimei and the numbers; Ellicott notes Shaul's clan and Simeon's absorption into Judah; Jamieson, Fausset and Brown say several names are one person's."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole says two or three names were customary and that Simeon's small increase came from the curse; Henry says to be thankful for increase."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Clarke gives the census numbers; Wesley ascribes Simeon's small increase to Jacob's words."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "the sons of Simeon",
+      "Shaul's line to Shimei",
+      "Shimei's sixteen sons",
+      "Simeon smaller than Judah"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.34
+      }
+    }
+  },
+  "28": {
+    "voices": [
+      "John Gill",
+      "Matthew Poole",
+      "Keil and Delitzsch",
+      "Charles Ellicott",
+      "John Wesley",
+      "Jamieson, Fausset and Brown",
+      "Matthew Henry"
+    ],
+    "range": "28-33",
+    "pericope_label": "Simeon’s cities and habitations",
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch set Simeon's cities beside Joshua's and read 'unto David' as a rightful possession later trenched upon; Ellicott identifies sites and the two Etams; Jamieson, Fausset and Brown say some cities were held by the Philistines until David."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill says the order matches Joshua and reports Kimchi on David's reign."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole takes 'unto the reign of David' of David himself; Henry says many Simeonites left when the ten tribes revolted."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "single",
+        "summary": "Wesley says some of the cities were taken from the Philistines only in David's time."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "Simeon's thirteen cities",
+      "Beersheba, Ziklag and Hormah",
+      "unto the reign of David",
+      "the five villages and the two Etams",
+      "their own genealogy"
+    ],
+    "excluded_voices": [
+      "Jamieson, Fausset and Brown"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "B",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.22
+      }
+    }
+  },
+  "34": {
+    "voices": [
+      "Keil and Delitzsch",
+      "John Gill",
+      "Matthew Poole",
+      "Charles Ellicott"
+    ],
+    "range": "34-36",
+    "pericope_label": "The princes of Simeon named one by one",
+    "schools": [
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch read the list as the leaders of an expedition under Hezekiah; Ellicott glosses Jaakobah."
+      },
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill says they were famous men of rank, eminent for courage."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "single",
+        "summary": "Poole says they are named for their valiant and successful achievements."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "the princes of Simeon",
+      "thirteen leaders",
+      "an expedition in Hezekiah's time"
+    ],
+    "excluded_voices": [
+      "John Gill"
+    ],
+    "thin": true,
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
+      "grade": "A",
+      "checks": [
+        "length",
+        "refs-linked",
+        "tags-match",
+        "schools-valid",
+        "voices-sourced",
+        "no-meta",
+        "no-noise",
+        "no-slot",
+        "no-carriers",
+        "quotes-capped",
+        "fidelity-self-graded"
+      ],
+      "lint": "audit-synthesis-quality/1",
+      "fidelity": {
+        "grade": "A",
+        "checked_by": "self",
+        "expansion": 0.75
+      }
+    }
+  },
+  "38": {
+    "voices": [
+      "John Gill",
+      "Matthew Poole",
+      "Keil and Delitzsch",
+      "Jamieson, Fausset and Brown",
+      "Adam Clarke",
+      "John Wesley",
+      "Charles Ellicott",
+      "Matthew Henry"
+    ],
+    "range": "38-43",
+    "pericope_label": "The house that increased, and the expeditions to Gedor and Mount Seir",
+    "schools": [
+      {
+        "school": "reformed",
+        "prevalence": "single",
+        "summary": "Gill places Gedor, the Hamites, Lightfoot's dating and the five hundred at Mount Seir."
+      },
+      {
+        "school": "grammatical-historical",
+        "prevalence": "several",
+        "summary": "Keil and Delitzsch read Gedor's west and the Meunites and the sense of the ban; Ellicott gives the Maonites and the Hamites as shepherds; Jamieson, Fausset and Brown say Simeon sought room because its share was small."
+      },
+      {
+        "school": "puritan-evangelical",
+        "prevalence": "several",
+        "summary": "Poole gives the Hamites, the dating before the captivity and the remnant at Seir; Henry says the curse on Simeon became a blessing."
+      },
+      {
+        "school": "wesleyan-arminian",
+        "prevalence": "several",
+        "summary": "Wesley gives the Hamites as the people the Simeonites had authority to expel; Clarke says Philistines or Egyptians."
+      }
+    ],
+    "debates": [],
+    "outliers": [],
+    "themes": [
+      "the house that increased",
+      "the entrance of Gedor",
+      "pasture wide and quiet",
+      "the Meunim",
+      "five hundred to Mount Seir"
+    ],
+    "excluded_voices": [
+      "Jamieson, Fausset and Brown"
+    ],
+    "qa": {
+      "v": 1,
+      "standard": "cow-prose-rules-2026-08-09",
+      "generated": "2026-12-25",
       "grade": "A",
       "checks": [
         "length",
@@ -63,610 +687,6 @@
         "grade": "A",
         "checked_by": "self",
         "expansion": 0.16
-      }
-    }
-  },
-  "9": {
-    "pericope_label": "Jabez, more honourable than his brethren",
-    "voices": [
-      "John Gill",
-      "Charles Ellicott",
-      "Adam Clarke",
-      "Matthew Henry",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill reports the Targum's addition that he was wiser in the law than his brethren, allows that the honour might lie in wealth, in strength and…"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott keeps to the grammar: the Hebrew verb form implies a connection with the preceding verse, so the brethren are perhaps the sons of Coz"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke sets the ancient versions side by side, and they do not agree on what kind of sentence this is; Wesley reads the honour as courage and fervent piety and the record as serving both those ends at once"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry gives the record two purposes, one looking back and one forward"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "a name given for sorrow",
-      "more honourable than his brethren",
-      "the versions divide on the verse",
-      "Jabez and the school of the scribes"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.63
-      }
-    }
-  },
-  "10": {
-    "pericope_label": "The prayer of Jabez and its answer",
-    "voices": [
-      "John Gill",
-      "Charles Ellicott",
-      "Matthew Henry",
-      "John Wesley"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill takes the opening to mean simply that he prayed, as the Targum has it, while noting that some understand a vow — a promise of…"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "single",
-        "summary": "Ellicott makes the conditional form explicit: the clause is literally \"if indeed thou wilt bless me,\" and the prayer is expressed as a condition whose consequence…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry takes both readings in turn rather than choosing between them"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Wesley hears the same allusion, reading the closing verb as a plea that the evil may not oppress and overcome him, with more understood than is…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "vow or ardent desire",
-      "bless me indeed",
-      "enlarge my coast",
-      "that thine hand might be with me",
-      "keep me from evil"
-    ],
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.89
-      }
-    }
-  },
-  "11": {
-    "range": "11-15",
-    "pericope_label": "Chelub to Caleb son of Jephunneh, and the valley of craftsmen",
-    "voices": [
-      "Keil and Delitzsch",
-      "John Gill",
-      "John Wesley",
-      "Adam Clarke",
-      "Charles Ellicott",
-      "Matthew Henry"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch say as much of the men of Rechah: nothing has been handed down about their connection with the larger families of Judah; Ellicott works the same material as tribal history rather than textual criticism"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill makes the same connection tentatively from the other direction, that if Shuah is the Hushah named earlier then Chelub was a son of Ezer, and…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley takes them for the forebears of the inhabitants of a town not mentioned anywhere else; Clarke records the Targum's gloss on the men of Rechah, that they were the men of the great Sanhedrin, and Wesley takes them for the forebears…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry fastens on it. Here is a whole family of craftsmen and handicraft tradesmen who applied themselves to all sorts of manufactures, in which they were…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "the men of Rechah",
-      "what the word son can bear",
-      "Caleb the Kenizzite received into Judah",
-      "the valley of craftsmen"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.48
-      }
-    }
-  },
-  "16": {
-    "range": "16-20",
-    "pericope_label": "Jehaleleel to Ben-zoheth: a section out of order",
-    "voices": [
-      "Keil and Delitzsch",
-      "Charles Ellicott",
-      "John Gill",
-      "Matthew Henry",
-      "Adam Clarke"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch introduce it as descendants of various men whose genealogical connection with the sons and grandsons of Judah is simply not given in the…; Ellicott takes the opposite tack and reads the names as geography and etymology"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill reads the name as meaning a Jewess, rendered so in order to distinguish her from the Egyptian wife named at the end of the verse…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry accepts the Egyptian marriage at face value and finds it unsurprising: Pharaoh was the common name of the kings of Egypt, and if an Israelite…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "single",
-        "summary": "Clarke records a reading that dissolves the genealogy into allegory: the Targum takes this verse's names as epithets of Moses"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "names met with only here",
-      "a displaced sentence",
-      "the Jewish wife and the Egyptian",
-      "the daughter of Pharaoh"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.39
-      }
-    }
-  },
-  "21": {
-    "range": "21-23",
-    "pericope_label": "The sons of Shelah: linen-workers and potters",
-    "voices": [
-      "John Gill",
-      "John Wesley",
-      "Keil and Delitzsch",
-      "Matthew Henry",
-      "Adam Clarke",
-      "Charles Ellicott"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill notes that the lines of Pharez and Zerah came first, the former at length, because the honour of David and his kingdom sprang from it…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley states the same transition in a line; Clarke reports the Targum to the same effect, that these worked in fine flax to make garments for kings and priests"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch add a grammatical note on how the chapter is bound together: the families enumerated above are linked by a conjunction and so grouped…; Ellicott would render the phrase about plants and hedges as the inhabitants of Netaim and Gederah, Netaim meaning plantations and Gederah…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry reads the clause as inserted for their honour: they were the best weavers in the kingdom and brought up their children to the same business…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "a genealogy of trades",
-      "father of the house of fine linen",
-      "dominion in Moab among ancient things",
-      "potters dwelling with the king"
-    ],
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.48
-      }
-    }
-  },
-  "24": {
-    "range": "24-27",
-    "pericope_label": "Simeon’s line, and why it did not multiply",
-    "voices": [
-      "John Gill",
-      "Charles Ellicott",
-      "Keil and Delitzsch",
-      "Adam Clarke",
-      "John Wesley",
-      "Matthew Henry"
-    ],
-    "schools": [
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill explains the order: his account comes before Reuben's because his inheritance lay within the tribe of Judah"
-      },
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Ellicott sets out the three earlier lists — Genesis and Exodus name six sons, while Numbers agrees with Chronicles in naming five, Ohad being dropped;; Keil and Delitzsch explain the shorter list rather than merely recording it: only the five who actually founded families are named, and Ohad is…"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke supplies the figures, and they are blunt; Wesley ascribes the failure to increase directly to that curse, and adds a second sign of the same disfavour, that Moses passed Simeon over when he…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry takes the comparison in the opposite direction and makes it a lesson for the reader rather than a verdict on the tribe: it is said…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "five sons or six",
-      "the son of a Canaanitess",
-      "his brethren had not many children",
-      "the curse on Simeon"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.39
-      }
-    }
-  },
-  "28": {
-    "range": "28-33",
-    "pericope_label": "Simeon’s cities and habitations",
-    "voices": [
-      "Keil and Delitzsch",
-      "Charles Ellicott",
-      "John Gill",
-      "Adam Clarke",
-      "John Wesley",
-      "Matthew Henry"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch set out the structure: these were the ancient dwelling-places received within Judah's domain at the division of the land ( Joshua 19:1 )…; Ellicott accounts for the discrepancy: Joshua adds Sheba after Beer-sheba, an obviously mistaken repetition which makes fourteen where the…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill follows Kimchi and draws the consequence: these were all that remained for them, so they had to seek new settlements for themselves and their flocks"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Clarke holds that David took some of the Simeonite cities and added them to Judah, and that because the tribe had withdrawn its allegiance, the kings…; Wesley blames the tribe rather than the crown: several of these cities, though assigned to Simeon by Joshua, were through that tribe's sloth…"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry reads the clause as marking a voluntary departure instead: when the ten tribes revolted from the house of David, many of the Simeonites quitted these…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "eighteen cities in two groups",
-      "thirteen and five",
-      "their cities unto the reign of David",
-      "their own genealogy within Judah"
-    ],
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.4
-      }
-    }
-  },
-  "34": {
-    "range": "34-36",
-    "pericope_label": "The princes of Simeon named one by one",
-    "voices": [
-      "Keil and Delitzsch",
-      "John Gill",
-      "Charles Ellicott",
-      "Matthew Henry"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch read it that way explicitly: the verses record the emigrations of Simeonite families into other districts, and the names belong to an expedition…; Ellicott glosses another of the names in the same register: Jaakobah is literally \"to Jacob,\" a patronymic formed from Jacob much…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill supplies what the names themselves will not"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry sets the increase against the tribe's history and finds a providence in it"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "thirteen princes named",
-      "men nowhere else noticed",
-      "no link to the earlier Simeonite families"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.61
-      }
-    }
-  },
-  "38": {
-    "range": "38-43",
-    "pericope_label": "The house that increased, and the expeditions to Gedor and Mount Seir",
-    "voices": [
-      "Keil and Delitzsch",
-      "John Gill",
-      "Charles Ellicott",
-      "John Wesley",
-      "Matthew Henry",
-      "Adam Clarke"
-    ],
-    "schools": [
-      {
-        "school": "grammatical-historical",
-        "prevalence": "several",
-        "summary": "Keil and Delitzsch render it as that these men, named one by one, were princes in their families, whose fathers' houses had increased to a multitude…; Ellicott renders the phrase about the land literally as broad of both hands, an open plain, and compares the quiet of Laish, which the Danites took…"
-      },
-      {
-        "school": "reformed",
-        "prevalence": "single",
-        "summary": "Gill takes the title plainly: the principal men among them, heads of their fathers' houses"
-      },
-      {
-        "school": "wesleyan-arminian",
-        "prevalence": "several",
-        "summary": "Wesley draws a practical consequence: the clause gives the reason they went and possessed the place, since it lay not in the hands of their brethren…; Gill and Clarke identify those survivors as escapees from the wars of Saul and David"
-      },
-      {
-        "school": "puritan-evangelical",
-        "prevalence": "single",
-        "summary": "Henry turns the description into a thanksgiving: those who dwell in a country wide and quiet and peaceable have reason to own themselves indebted to the…"
-      }
-    ],
-    "debates": [],
-    "outliers": [],
-    "themes": [
-      "princes in their families",
-      "the house of their fathers increased",
-      "seeking pasture for their flocks",
-      "the land wide, quiet and peaceable",
-      "they of Ham dwelt there of old",
-      "five hundred men to mount Seir"
-    ],
-    "excluded_voices": [
-      "Jamieson, Fausset and Brown"
-    ],
-    "qa": {
-      "v": 1,
-      "standard": "cow-prose-rules-2026-08-09",
-      "generated": "2026-11-02",
-      "grade": "A",
-      "checks": [
-        "length",
-        "refs-linked",
-        "tags-match",
-        "schools-valid",
-        "voices-sourced",
-        "no-meta",
-        "no-noise",
-        "no-slot",
-        "no-carriers",
-        "quotes-capped",
-        "fidelity-self-graded"
-      ],
-      "lint": "audit-synthesis-quality/1",
-      "fidelity": {
-        "grade": "A",
-        "checked_by": "self",
-        "expansion": 0.18
       }
     }
   }
