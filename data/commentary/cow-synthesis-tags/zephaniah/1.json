@@ -3,11 +3,13 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "C.I. Scofield",
+   "Charles Ellicott"
   ],
   "range": "1-3",
   "pericope_label": "The word of the Lord which came unto Zephaniah",
@@ -15,55 +17,57 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the pedigree matters little beside God as author, and that the prophet speaks against a ripe iniquity. John Gill gives Jerome's derivations of the name and reads the sentence as by the Chaldeans."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Matthew Henry reads the title as heavenly authority and Hizkiah as the king, and links the date to Josiah's reformation. Matthew Poole thinks Hizkiah may be the king and royal descent a fair conjecture. C.I. Scofield says the revival did not stop the captivity."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch infer that Hezekiah was a celebrated man, probably the king, and explain the name. Jamieson, Fausset and Brown allows the generations but says the missing title is fatal, and dates the prophecy between the twelfth and eighteenth years. Charles Ellicott renders the stumblingblocks as enticements to sin."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Adam Clarke dates it before the eighteenth year reformation."
    }
   ],
   "debates": [
-   "Whether the Hizkiah of the pedigree is king Hezekiah",
-   "Whether the prophecy falls before or after the reformation of Josiah",
-   "Why innocent creatures are swept away with guilty men",
-   "What the stumblingblocks are"
+   {
+    "question": "Is Hizkiah the king Hezekiah?",
+    "sides": [
+     {
+      "position": "Probably the king",
+      "holders": [
+       "Henry",
+       "Poole",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "No: the title king of Judah is missing",
+      "holders": [
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Calvin denies the rule that a prophet who names his father must himself be son of a prophet, and reads the name of Amon as reproach rather than honour",
-   "Ellicott refuses for this word the sense of a ruin that it bears elsewhere, and takes it for the enticements to sin"
-  ],
+  "outliers": [],
   "themes": [
-   "A pedigree carried back to a king",
-   "A sentence pronounced without preamble",
-   "The gathering that empties a land",
-   "Fowl and fish drawn into a human quarrel"
+   "the word of the LORD",
+   "the pedigree of Zephaniah",
+   "Josiah's reformation",
+   "I will utterly consume",
+   "the stumblingblocks with the wicked"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,18 +85,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.09
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "4-6",
   "pericope_label": "I will also stretch out mine hand upon Judah, and upon all the inhabitants of Jerusalem",
@@ -100,50 +108,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill reads the hand as upon Judah and Benjamin, the roof worship as open and the turned back as apostates. John Calvin reads the beasts as a picture, star worship as invention and the mixed oath as God joined with idols."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown reads an unusual vengeance falling first on Jerusalem and the sanctuary, and swearing to Jehovah and by Malcham as inconsistency. Keil and Delitzsch say the judgment on the earth falls on Judah and Jerusalem. Charles Ellicott reads remnant as complete abolition, divided allegiance and Schmieder's six degrees of apostasy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole says the prophets speak of the sure as done and reads apostates as those following fashion. C.I. Scofield glosses Chemarims."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke reads the remnant of Baal as pointing to Josiah's reformation and star worship as the most ancient idolatry. John Wesley glosses the remnant, the Chemarims and Malchim."
    }
   ],
-  "debates": [
-   "What the remnant of Baal implies about Josiah reformation",
-   "Whether the priests named with the Chemarims are idol priests or lawful priests who connived",
-   "Where the name Chemarim comes from",
-   "Whether the idolaters could plead ignorance"
-  ],
-  "outliers": [
-   "Ellicott takes the name Malcham for a blend of their king with Moloch and reports a guess that identifies the deity with the planet Saturn",
-   "Calvin explains a remnant surviving a thorough purge by private worship kept up at home under fear of men"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A hand stretched out rather than merely moved",
-   "A holy city certain it is the exception",
-   "Black-robed priests whose very name is to go",
-   "Roofs climbed to be nearer the stars"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "stretch out mine hand",
+   "the remnant of Baal",
+   "the Chemarims",
+   "the host of heaven on the housetops",
+   "swear by Malcham"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -161,19 +156,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "7": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "C.I. Scofield"
   ],
   "range": "7",
   "pericope_label": "Hold thy peace at the presence of the Lord God: for the day of the Lord is at hand",
@@ -181,53 +180,59 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin reads silence as submission and the guests as the Chaldeans. John Gill bids the hearer be still, reads the sacrifice as the people and dates the day from Josiah's death."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Matthew Poole addresses the murmurer and reads the guests as beasts and birds. Matthew Henry reads the sacrifice as reparation to injured honour. C.I. Scofield reads the invasion as an adumbration of the day of the Lord followed by Israel's restoration."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley addresses the murmurer and reads the guests as beasts and birds. Adam Clarke says remonstrance is useless and reads the guests as the Babylonians."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Charles Ellicott notes the feast that follows the sacrifice and the guests as foreign nations. Keil and Delitzsch trace the sacrifice to Isaiah and the guests to the nations consecrated to war. Jamieson, Fausset and Brown cites Calvin on the Chaldeans as consecrated guests."
    }
   ],
   "debates": [
-   "Who the bidden guests are",
-   "What the commanded silence means",
-   "In what sense a judgment is a sacrifice"
+   {
+    "question": "Who are the guests?",
+    "sides": [
+     {
+      "position": "The nations, Chaldeans and Babylonians",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Clarke",
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "The beasts and birds",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Wesley makes the guests the beasts of the field and the fowls of the air rather than the invading nations",
-   "Calvin turns the silence into a general disposition, submission set against a contumacy that is always clamorous"
-  ],
+  "outliers": [],
   "themes": [
-   "A word that is only a hush",
-   "A Father present as a Judge",
-   "Men slain as fast as lambs for the altar",
-   "Invited ones consecrated to a banquet"
+   "hold thy peace",
+   "the day of the LORD is at hand",
+   "a sacrifice prepared",
+   "his guests bidden"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -245,15 +250,17 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "8": {
   "voices": [
+   "Matthew Poole",
    "John Gill",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
    "Keil and Delitzsch"
@@ -262,49 +269,61 @@
   "pericope_label": "I will punish the princes, and the king’s children, and all such as are clothed with strange apparel",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole reads the sacrifice as a strange sacrifice to match strange gods and the threshold leaping as the servants of judges breaking in."
+   },
+   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "John Gill reads Josiah's children as the children and weighs three readings of the threshold."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads the fates of the great and of Josiah's sons, and the servants as spoiling the poor. Adam Clarke reads strange apparel as idolatrous customs and the threshold as the Philistine custom."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown reads the foreign garments as luxury and ingratiation and the leaping as servants exulting over prey. Charles Ellicott takes the king's children as the king's kin and the threshold as an idol's temple. Keil and Delitzsch read the princes as the royal family and servants who copy foreign customs."
    }
   ],
   "debates": [
-   "Who the king children are",
-   "Whether strange apparel means foreign dress or foreign customs",
-   "What leaping on the threshold describes",
-   "Whose house is filled with violence and deceit"
+   {
+    "question": "What is leaping on the threshold?",
+    "sides": [
+     {
+      "position": "A Philistine idol custom",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Servants breaking into houses for prey",
+      "holders": [
+       "JFB",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott rejects the sons of Josiah on chronological grounds and reads the king brothers or uncles instead",
-   "Clarke reports a reading drawn from riders who forced their way into houses to plunder, which he says is why doors in parts of the East are made low"
-  ],
+  "outliers": [],
   "themes": [
-   "Three ranks named so that none may plead exemption",
-   "A fringe meant to be looked at and remembered",
-   "A threshold too holy to be trodden on",
-   "A temple filled with what fraud brought in"
+   "the day of the LORD's sacrifice",
+   "the princes and the king's children",
+   "strange apparel",
+   "leaping on the threshold",
+   "violence and deceit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -322,18 +341,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "10": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "10-11",
   "pericope_label": "there shall be the noise of a cry from the fish gate, and an howling from the second",
@@ -341,51 +364,38 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin reads a lively description of the city and the merchants as blinded by security in the hollow. John Gill gives the fish gate and the mortar as a street."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley says the fish gate was the Babylonians' entry and the crashing was of broken furniture. Adam Clarke gives the fish gate and the mortar, with merchants as usurers."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole says the Babylonians first entered at the fish gate and trade is cut off. C.I. Scofield says the mortar was where the bazaars were."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown describes the fish gate and gives readings of the mortar. Charles Ellicott takes the second as the lower city, the hills as Zion and Moriah and the mortar as the Tyropoeon valley. Keil and Delitzsch say the cry from every part shows no class is spared."
    }
   ],
-  "debates": [
-   "What the second names",
-   "Whether Maktesh is a proper name or a description of a hollow quarter",
-   "What the hills are",
-   "Why the traders are called the people of Canaan"
-  ],
-  "outliers": [
-   "Calvin denies that Maktesh is a proper name and derives the sense of pounding from the shape of the hollow rather than the reverse",
-   "Wesley alone hears in the crashing the noise of doors and chests broken open"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A ruin set before the eyes as a scene",
-   "Three quarters chosen so no corner stays quiet",
-   "A hollow named for a mortar",
-   "Men laden with the silver they came to spend"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the fish gate",
+   "a howling from the second",
+   "a great crashing from the hills",
+   "the inhabitants of Maktesh",
+   "they that bear silver"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -402,18 +412,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  },
  "12": {
   "voices": [
    "John Calvin",
-   "John Gill",
    "John Wesley",
+   "Matthew Poole",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "range": "12-13",
   "pericope_label": "I will search Jerusalem with candles, and punish the men that are settled on their lees",
@@ -421,46 +434,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin reads the candle as a plunderer's search and the loss as God handing over his obstinate people. John Gill reads the search as consistent with omniscience, bringing hidden sin to light by the Chaldeans."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads the candle after the manner of men and the lees as liquor not refined. Adam Clarke reads the lees as comfortable irreligion that thinks God above concern for mortals."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole reads the search as thorough and possibly literal and the loss as the punishment of denying providence."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown reads the lees as the hardening of ease and the saying as denial of God's government. Charles Ellicott reads the lees as stagnation in prosperity and the loss as the curse of Deuteronomy. Keil and Delitzsch say the debauchees are brought out of their houses by the conquerors."
    }
   ],
-  "debates": [
-   "How a searching with candles agrees with omniscience",
-   "Whether the men on their lees are merely the secure rich or open despisers of God",
-   "What settling on the lees pictures"
-  ],
-  "outliers": [
-   "Clarke gives the practical atheism of these men a philosophical pedigree, comparing it to the Aristotelians who thought God too happy in himself to attend to mortals",
-   "Calvin declines to choose between the two charges and joins them, making prosperity itself the cause of the hardening"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A candle carried into the secret cells",
-   "Wine left standing until it turns harsh",
-   "A God supposed too happy to look down",
-   "Houses built for someone else to live in"
+   "search Jerusalem with candles",
+   "settled on their lees",
+   "the LORD will not do good, neither evil",
+   "goods a booty",
+   "build houses and not inhabit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -478,73 +482,75 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Calvin",
+   "John Wesley"
   ],
   "range": "14-15",
   "pericope_label": "The great day of the Lord is near, it is near, and hasteth greatly",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Matthew Henry reads the day as a specimen of the day of judgment, like the Roman destruction of Jerusalem. Matthew Poole says it is not the general judgment but the day of great armies, hastened by sin."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Gill says it is the Chaldean day, resembling the Roman destruction and the day of judgment. John Calvin says God is the author of the evils and that hypocrites make light of his vengeance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke dates the day from Josiah's death at Megiddo to Nebuchadnezzar and admires the amplification. John Wesley calls it a day of unparalleled calamities."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the day is not delayed and terrifies the self-secure. Jamieson, Fausset and Brown reads the voice as Jehovah's roar of vengeance and notes the sounds of the Hebrew. Charles Ellicott renders 'Hark to the day' and recalls Sinai's clouds."
    }
   ],
   "debates": [
-   "Whether the day meant is the coming invasion or the last judgment",
-   "Why the nearness is repeated",
-   "Whose voice is heard in the day of the Lord"
+   {
+    "question": "Is the day of the LORD here the last judgment?",
+    "sides": [
+     {
+      "position": "No: the Chaldean day, resembling the day of judgment",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry",
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott identifies the voice as the cry of a baffled warrior who can neither fight nor flee",
-   "Clarke fixes the day between the death of Josiah at Megiddo and the fall of the city"
-  ],
+  "outliers": [],
   "themes": [
-   "A cry of fire raised at the next door",
-   "A day flying faster than time itself",
-   "Strong men crying for fear as children do",
-   "Darkness borrowed from a mountain of revelation"
+   "the great day of the LORD",
+   "near and hasteth greatly",
+   "the mighty man cries bitterly",
+   "a day of wrath",
+   "clouds and thick darkness"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -562,18 +568,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "16": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "16-18",
   "pericope_label": "A day of the trumpet and alarm against the fenced cities, and against the high towers",
@@ -581,49 +590,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill reads the trumpet as the enemy's and the men as those in the fenced cities, and the gold as the lees. John Calvin says God leads the war and gold cannot buy off his judgment."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown reads the angles of the walls, the blind, the sudden consummation and the jealousy of God. Charles Ellicott renders war cry and the blindness from Deuteronomy, and the terrible destruction. Keil and Delitzsch say the sinners perish without counsel or help."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole reads God's trumpet and the Chaldeans' and the chief men in distress."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Adam Clarke reads perplexity and the gold as the object of trust. John Wesley warns against being lulled by God's patience."
    }
   ],
-  "debates": [
-   "Who is the real commander of the invading army",
-   "What the blindness of the men describes",
-   "Whether the closing word means speed or thoroughness"
-  ],
-  "outliers": [
-   "Calvin objects to the received rendering of the last noun and reads a full end rather than a riddance",
-   "Gill identifies the hoarded silver as the very lees the secure men were settled on"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A trumpet blown at last in triumph",
-   "Wise men given blindness to match their wisdom",
-   "Blood spilt as carelessly as dust in a road",
-   "Gold heaped into mountains that turn nothing aside"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the trumpet and alarm",
+   "the high towers",
+   "walk like blind men",
+   "blood poured out as dust",
+   "neither silver nor gold"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-01",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -641,8 +638,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  }

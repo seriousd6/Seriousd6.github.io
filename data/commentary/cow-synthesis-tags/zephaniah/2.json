@@ -1,69 +1,75 @@
 {
  "1": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
-   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "C.I. Scofield",
+   "John Gill"
   ],
   "range": "1-2",
   "pericope_label": "Gather yourselves together, yea, gather together, O nation not desired; before the decree bring forth, before the day pass as the chaff",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Matthew Henry reads the terror as meant to drive the people to God and a national repentance. Matthew Poole reads a solemn assembly and fast, and the decree as a woman near her time. C.I. Scofield gives the margin 'that hath not shame'."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Calvin reads God's threats as calling men back from ruin and gathering as repentance. John Gill reads the decree as ready to be delivered, those who repent saved from the calamity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads a solemn assembly and fast, and the day as carrying them away as chaff. Adam Clarke gives 'sift yourselves' and 'unloved'."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown gives gathering to prayer or against dissipation, and the decree as an embryo in the womb. Charles Ellicott prefers 'bend yourselves' and 'not abashed'. Keil and Delitzsch derive the verb from gathering stubble and render the nation as not growing pale."
    }
   ],
   "debates": [
-   "Whether the verb means to gather, to sift, to bend, or to search",
-   "Whether the nation is undesiring, undesirable, or unashamed",
-   "What the decree is that is about to be delivered"
+   {
+    "question": "What is the nation not desired?",
+    "sides": [
+     {
+      "position": "Not desirous or desirable",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "Not abashed, shameless",
+      "holders": [
+       "Ellicott",
+       "Scofield",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott says the familiar rendering has little to recommend it and prefers bend yourselves",
-   "Calvin rejects the reading that turns the call into ridicule of the people",
-   "Henry contrasts this summons with the later counsel to flee to the mountains"
-  ],
+  "outliers": [],
   "themes": [
-   "A people told to gather rather than scatter",
-   "Chaff waiting for the first breath of wind",
-   "Consciences searched for the provoking sin",
-   "A decree carried to full term"
+   "gather yourselves together",
+   "nation not desired",
+   "before the decree bring forth",
+   "the day pass as the chaff"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,8 +87,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
@@ -90,8 +96,10 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "Charles Ellicott"
   ],
   "range": "3",
@@ -100,50 +108,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet addresses a few, as ministers must not give up when singing to the deaf. John Gill reads the meek as the remnant according to the election of grace."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole reads the meek as those who trembled at the word and the hiding as the wing of providence."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke reads the meek as the oppressed and humbled. John Wesley glosses wrought his judgment as obeyed his precepts."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown reads the meek as bowing to chastisement and the hope as difficult, not doubtful. Charles Ellicott reads wrought his judgment as refraining from the sins above."
    }
   ],
-  "debates": [
-   "Whether the meek are the godly remnant or simply the afflicted",
-   "Why a people already doing his judgment are told to seek him",
-   "What it means to have wrought his judgment"
-  ],
-  "outliers": [
-   "Calvin says the faithful are tamed by chastisement while the wicked keep a brazen front",
-   "Gill makes the whole call to repentance issued for the sake of a remnant",
-   "Ellicott renders the clause as executed his sentence rather than did what was right"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A heifer that had to be broken to the yoke",
-   "Preaching that goes on though it sings to the deaf",
-   "Good and wicked struck alike in the first confusion",
-   "Ceremonies heaped up in place of a life"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "seek ye the LORD",
+   "all ye meek of the earth",
+   "seek righteousness, seek meekness",
+   "it may be ye shall be hid"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -161,8 +155,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
@@ -170,9 +164,11 @@
   "voices": [
    "John Calvin",
    "Matthew Henry",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Wesley",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
@@ -182,55 +178,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the prophet consoles the elect with a change that transfers vengeance to other nations. John Gill gives three connections for the verse and the Cherethites as Philistines or a tribe."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Matthew Henry says the nations' share awakens Judah and comforts it. Matthew Poole says it is time to seek God since the neighbours fall too and all the Philistines are threatened."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Jamieson, Fausset and Brown says the neighbours' fall is an argument for repentance and notes the noon attack and the Cretans. Charles Ellicott notes the play on sound and the four cities of Amos and Jeremiah. Keil and Delitzsch render Gaza forgotten and Ashdod driven out in broad day."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Adam Clarke says Nebuchadnezzar ruined the Philistines and takes the Cherethites as Cretans. John Wesley says the Babylonians take them captive at noon."
    }
   ],
-  "debates": [
-   "Why the doom of the neighbours follows the call to repentance",
-   "Whether the Cherethites are Cretans, or Crete a Philistine colony",
-   "Why only four of the five cities are named"
-  ],
-  "outliers": [
-   "Henry says the wrongful holding of land granted to Israel is now remembered against them",
-   "Gill reverses the usual descent and makes Crete the colony rather than the parent",
-   "Calvin reads the whole oracle as consolation addressed to the remnant"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A city taken at noon because it is not worth surprising by night",
-   "Names that turn into their own sentence",
-   "A royal bodyguard drawn from a doomed people",
-   "Comfort found in having companions in woe"
+   "Gaza forsaken",
+   "Ashkelon a desolation",
+   "Ashdod at noon day",
+   "the Cherethites",
+   "O Canaan, land of the Philistines"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -248,19 +226,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "6": {
   "voices": [
-   "John Calvin",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Poole",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "C.I. Scofield"
   ],
   "range": "6-7",
   "pericope_label": "And the sea coast shall be dwellings and cottages for shepherds, and folds for flocks. And the coast shall be for the remnant of the house of Judah",
@@ -268,48 +249,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Gill reads the coast as left to shepherds and then inhabited by the returned remnant, with a further accomplishment in the latter day. John Calvin says an uninhabited land becomes grass for shepherds."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley reads cottages for shepherds and the visit as in mercy. Adam Clarke takes the word as a proper name for Crete and the remnant's coast as won by the Maccabees."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole reads cottages for shepherds and the visit as covenant mercy through Cyrus's command. C.I. Scofield refers to his note on the remnant."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch render pastures where shepherds dig themselves huts. Jamieson, Fausset and Brown reads dwellings with cisterns and the remnant returning from exile. Charles Ellicott renders places for shepherds' pastures and the visit as for relief."
    }
   ],
-  "debates": [
-   "Whether the disputed word means cisterns, dug caves, pastures, or a place-name",
-   "When the coast came into the hands of the remnant",
-   "Whether the visiting is for relief or for punishment"
-  ],
-  "outliers": [
-   "Clarke reports a proposal to read the word as the name of a country rather than a shelter",
-   "Ellicott finds the same term meaning both sea coast and apportioned inheritance",
-   "Calvin uses the remnant to keep a small congregation from despising itself"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Warehouses replaced by a few huts",
-   "Shepherds sleeping in caves cut into the hills",
-   "Grass growing where no one sows",
-   "A ruined coast handed over as an inheritance"
+   "dwellings and cottages for shepherds",
+   "the coast for the remnant of Judah",
+   "the houses of Ashkelon",
+   "the LORD shall visit them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -327,77 +296,60 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.37
+    "checked_by": "self",
+    "expansion": 0.21
    }
   }
  },
  "8": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch"
   ],
   "range": "8-9",
   "pericope_label": "I have heard the reproach of Moab, and the revilings of the children of Ammon, whereby they have reproached my people, and magnified themselves against their border",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Matthew Henry reads reproach of God's people as a common lot and the crime of Moab and Ammon alike. Matthew Poole reads God's assurance that he heard and a most solemn oath."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Gill reads the reproach as for Judah's religion, heard by God, and God's oath as sure. John Calvin says kinship should have turned them to mercy and God is no idle spectator."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Adam Clarke says God punished them for taking part in the persecutions. John Wesley reads the residue as those returning from Babylon."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Charles Ellicott reads reproach as abusive speech and the Sodom comparison through Lot. Jamieson, Fausset and Brown reads 'I have heard' as consolation and the salt pits as the Dead Sea's. Keil and Delitzsch say the threat turns from the Philistines to the east."
    }
   ],
-  "debates": [
-   "Whether the opening words are spoken by God or by the faithful",
-   "How far the likeness to Sodom is meant to extend",
-   "Which devastation of Moab the threat points to"
-  ],
-  "outliers": [
-   "Calvin says one reproach carries more bitterness than a hundred deaths",
-   "Henry turns the hearing of God into a reason for the injured to stay silent",
-   "Ellicott dates the ruin later than the devastation the histories record"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Kinsmen who turned out the cruellest neighbours",
-   "Insults kept in a book of remembrance",
-   "An oath sworn by the life of the one swearing",
-   "Brambles and salt-pits where towns had stood"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the reproach of Moab",
+   "the revilings of Ammon",
+   "as I live",
+   "as Sodom and as Gomorrah",
+   "the residue of my people shall possess them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -415,76 +367,60 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
  "10": {
   "voices": [
-   "John Calvin",
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "10-12",
   "pericope_label": "This shall they have for their pride, because they have reproached and magnified themselves against the people of the LORD of hosts. Ye Ethiopians also, ye shall be slain by my sword",
   "schools": [
    {
-    "school": "reformed",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Adam Clarke reads the famishing of the gods through the belief that idols fed on offerings. John Wesley reads the famishing as taking away sacrifices and worship everywhere."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Matthew Poole reads retaliation for pride and the Chaldeans as God's sword. Matthew Henry says the cup goes round to the remote."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Charles Ellicott renders make lean and finds worship outside the Holy Land. Jamieson, Fausset and Brown reads the gods brought low and worship in each home. Keil and Delitzsch link verse 11 to the judgment on the other nations."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "John Gill reads pride as the cause and the Ethiopians as the Arabian Cushites. John Calvin says God is called terrible because he was despised, and the ungodly submit only when forced."
    }
   ],
-  "debates": [
-   "Whether the Lord is terrible to Moab or to be feared by his own people",
-   "Whether the nations worship at Jerusalem or each in his own place",
-   "Which Ethiopians are meant, and by whose sword"
-  ],
-  "outliers": [
-   "Ellicott finds here one of the very few promises of worship offered outside the Holy Land",
-   "Clarke explains the famishing of the gods from the belief that they fed on the smoke of sacrifice",
-   "Calvin argues from the punishment of the remote nation to the certainty of the near one"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Pride named as the first sin of all",
-   "Idols starved of the smoke they lived on",
-   "Distance no hindrance to a name being celebrated",
-   "A conqueror serving as a sword he does not own"
+   "their pride",
+   "the LORD terrible unto them",
+   "famishing the gods of the earth",
+   "every one from his place",
+   "the Ethiopians slain by my sword"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -502,8 +438,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
@@ -511,9 +447,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "C.I. Scofield"
   ],
   "range": "13-14",
   "pericope_label": "And he will stretch out his hand against the north, and destroy Assyria; and will make Nineveh a desolation, and dry like a wilderness",
@@ -521,47 +460,37 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says no enemy of the Church goes unpunished and flocks fill a once populous city. John Gill reads the northward stroke at Assyria and flocks and beasts in the streets of Nineveh."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Matthew Poole reads the Lord or the Chaldean stretching out his hand to the north. C.I. Scofield refers to his note on Nineveh."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "John Wesley identifies the north as Assyria, due north from Babylon. Adam Clarke says the empire and metropolis are overthrown and the windows demolished."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown dates the fall of Nineveh to 625 BC and reads pelican and capitals. Charles Ellicott renders pelican and hedgehog on the capitals and quotes Pusey on the song bird."
    }
   ],
-  "debates": [
-   "Whose hand is stretched out against the north",
-   "Whether Nineveh fell at a stroke or decayed by degrees",
-   "Which birds and beasts the two Hebrew words name"
-  ],
-  "outliers": [
-   "Calvin makes Moab and Ammon mere fans who stirred up stronger nations",
-   "Ellicott quotes a song bird singing in the windows of a city whose name once made the world pale",
-   "Clarke sets a Persian couplet on ruined palaces beside the prophecy"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A city whose very site is now unknown",
-   "Cedar ceilings left open to the rain",
-   "Wild beasts arriving from remote places",
-   "Sheep lying down where crowds once walked"
+   "the LORD stretches out his hand against the north",
+   "Assyria destroyed",
+   "Nineveh a desolation",
+   "flocks and the beasts of the nations",
+   "the pelican and the bittern"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -579,18 +508,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.43
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "15": {
   "voices": [
    "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Adam Clarke"
   ],
   "range": "15",
   "pericope_label": "This is the rejoicing city that dwelt carelessly, that said in her heart, I am, and there is none beside me: how is she become a desolation, a place for beasts to lie down in!",
@@ -598,50 +529,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "John Calvin says the verse anticipates Judah's fear and that Nineveh's pride brings its own ruin. John Gill reads careless confidence as a city taking itself for impregnable and incomparable."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Charles Ellicott traces the verse to Isaiah 47:8 and its parallels. Jamieson, Fausset and Brown sets the vast city against its vanished site and reads the hiss as astonishment and derision."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Matthew Poole compares the claim to Tyre and reads the hiss as derision with some pity."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "John Wesley says the prophet triumphs over her. Adam Clarke says the passers-by point her out as a monument of divine displeasure."
    }
   ],
-  "debates": [
-   "Whether the closing words are the prophet’s or those of passers-by",
-   "What made the city secure enough to speak so",
-   "Whether the language is borrowed from an earlier prophecy"
-  ],
-  "outliers": [
-   "Calvin says the greatness the city boasted of was itself the cause of its fall",
-   "Ellicott derives the boast from words spoken earlier against another city",
-   "Calvin has the swollen wall fall without anyone pushing it"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A city that thought itself built in the clouds",
-   "Mirth that went on without interruption",
-   "A passer-by waving a hand at a ruin",
-   "A condition assumed to be permanent"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the rejoicing city that dwelt carelessly",
+   "I am, and there is none beside me",
+   "a place for beasts to lie down in",
+   "hiss and wag his hand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-09-02",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -659,8 +576,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.28
    }
   }
  }
