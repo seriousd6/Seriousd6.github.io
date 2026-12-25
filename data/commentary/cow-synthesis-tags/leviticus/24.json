@@ -1,74 +1,190 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Charles Ellicott",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Adam Clarke",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
   ],
   "range": "1-4",
   "pericope_label": "Oil for the lamps, and the tending of them",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill places the passage by what precedes it, since after the laws touching the purity of the priests, the perfection of their sacrifices and the feasts the people were to keep, God now speaks of some other things concerning priests and people together; and he notes that Moses, as chief magistrate under God and clothed with authority from him, had power to command what was required. Of the place he explains that without the vail means on the outside of the vail dividing the holy from the holy of holies, before the ark in which the testimony lay; and why the candlestick is called pure he answers out of Jarchi with two reasons, partly that it was made of pure gold and partly that the priest was to keep it pure and clean and free from ashes."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says the daily service of the lamps follows the festivals and that the pure candlestick was cleaned of cinders before the lamps were set. Keil and Delitzsch say the oil and bread were the congregation's daily offering by which Israel let its light shine and offered its labour. JFB say the pure candlestick symbolized the light ministers diffuse through the Church."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry supposes the older law is repeated here because it was now beginning to be put in execution, once other things were settled. On the oil he insists on quality, since the people were to provide it and, like everything else used in God's service, it must be of the best — pure olive oil, beaten, and probably double-strained — from which he takes his own turn: ministers are as burning and shining lights in Christ's church, but it is the duty of the people to provide comfortably for them, as Israel did for the lamps, since scandalous maintenance makes a scandalous ministry. He observes that the English copies read lamps throughout whereas the Hebrew has the singular in the second verse and the plural in the fourth,, the seven lamps making all one lamp, in allusion to which the blessed Spirit of grace is represented by seven lamps of fire before the throne, for there are diversities of gifts but one Spirit. Of the tending he describes the work — the priests must snuff the lamps, clean the candlestick and supply them with oil morning and evening — and reads it as a figure of the gospel ministry, whose business is to hold forth the word of life, not to set up new lights but by expounding and preaching to make the light of it more clear and extensive. He adds a comfort against the failure of that ministry: this was the ordinary way of keeping the lamps burning, but when the church was poor and in distress we find its lamps fed constantly with oil from the good olives immediately, without the service of priest or people, for though God has tied us to means he has not tied himself to them, and will take effectual care that his lamp never go out in the world for want of oil."
+    "summary": "Henry says the seven lamps made one lamp, as the Spirit is shown by seven lamps, and that ministers are lights the people must provide for."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley repeats Henry's point about the one lamp and the seven almost word for word, and notes besides that Aaron did the work either by himself or by his sons; of the candlestick he gives the same two reasons as Gill for its being called pure, partly that it was made of pure gold and partly that it was always to be kept clean."
+    "prevalence": "several",
+    "summary": "Wesley says the lamp and the lamps are one, since the seven made all one lamp. Clarke refers the reader to his notes on Exodus 27."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott makes the transition in fewer words, that the regulations about the annual festivals and their ritual are now followed by directions for the daily service, and he marks something singular in the wording: this is the only other place in Leviticus where God orders Moses to command rather than to impart or communicate his will, though the command itself occurs almost literally in Exodus. He confirms that the vail meant is the second, correcting two phrases besides — better the tent of meeting, and better a statute for ever throughout your generations. On the pure candlestick he grants that Exodus suggests it was so called for its gold, but reports that the authorities of the second Temple read the verse as an order of procedure, that Aaron shall arrange the lamps after having purified and cleaned the candlestick and removed all the cinders."
+    "summary": "Gill says the oil was the purest olive oil, at public expense, and the lamps stood in the first tabernacle."
    }
   ],
-  "debates": [
-   {
-    "question": "Why is the candlestick called pure?",
-    "positions": [
-     {
-      "position": "for two reasons — it was made of pure gold, and the priest was to keep it clean and free from ashes",
-      "holders": [
-       "John Gill",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "the second-Temple authorities read it as an order of procedure: arrange the lamps after purifying the candlestick and removing the cinders",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Matthew Henry",
-    "note": "turns the people's duty of providing oil into a rule about maintaining a ministry, since scandalous maintenance makes a scandalous ministry — while insisting that God is not bound to the means, and will keep his lamp burning without priest or people if he must"
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "oil of the best, provided by the people",
-   "one lamp or seven",
-   "why the candlestick is called pure"
+   "the lamps always burning",
+   "pure olive oil beaten",
+   "the seven lamps made one lamp",
+   "ministers as lights"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.23
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "John Calvin",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Charles Ellicott",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "range": "5-9",
+  "pericope_label": "The twelve loaves, the frankincense, and the weekly change",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the bread of faces showed God coming to banquet with his people, and the twelve cakes stood for the twelve tribes. Gill says the twelve cakes answer to the tribes and are typical of the spiritual Israel and that they were set six upon one another."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch say the loaves, with the incense, were a bloodless sacrifice in which the congregation presented its labour and itself. Ellicott says the cakes were set in two piles on the northern side of the holy place and describes how the flour was prepared. JFB say the Levites baked the cakes from the people's flour and the burnt incense gives the bread its name of an offering by fire."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the two rows stood side by side and that the cakes came from the people's contributions. Clarke refers the reader to his notes on Exodus 25."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the two rows stood side by side and that the cakes were bought with the people's money."
+   }
+  ],
+  "debates": [
+   "The cakes were set in two piles of six, one upon another (Gill, Ellicott), or in two rows side by side (Wesley, Poole)."
+  ],
+  "outliers": [],
+  "themes": [
+   "twelve cakes for twelve tribes",
+   "bread of the presence",
+   "frankincense for a memorial",
+   "rows or piles"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.1
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "John Calvin",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Adam Clarke"
+  ],
+  "range": "10",
+  "pericope_label": "The blasphemer: his parentage and his quarrel",
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the parentage shows the ill effect of mixed marriages and the strife of the mixed multitude, and warns against the beginnings of quarrels. Poole says the father's nationality warns of marriages with those of wicked principles and shows God would not let the sin go unpunished."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the same and thinks he came out of Egypt with the mixed multitude near Sinai. Clarke calls the account obscure and notes two difficulties."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the first such severity fell on the son of an Egyptian, so impiety in Israelites was far less excusable. Gill thinks the man went out of his tent to claim a place in the tribe of Dan."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says the mother was Shelomith, the father stayed in Egypt, and the incident pictures camp-life in the wilderness. Keil and Delitzsch say the event took place when the laws on sanctification were given and warned the whole nation."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "evil manners beget good laws",
+   "the danger of mixed marriages",
+   "the mixed multitude",
+   "the stranger who blasphemed"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -87,75 +203,126 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.35
+    "expansion": 0.11
    }
   }
  },
- "5": {
+ "11": {
   "voices": [
-   "John Gill",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "John Calvin",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Gill"
   ],
-  "excluded_voices": [
-   "Adam Clarke",
-   "Jamieson, Fausset and Brown"
-  ],
-  "range": "5-9",
-  "pericope_label": "The twelve loaves, the frankincense, and the weekly change",
+  "range": "11-14",
+  "pericope_label": "The Name cursed, the ward, and the sentence",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Gill says only that the flour was of wheat, and the finest of it, and, following Jarchi, describes two cups of frankincense with a handful in each. Of the weekly change he gives the rabbinic account in full, four priests going in with the new bread and the incense while four had gone before them to lift away the old, the one party standing on the north with faces southward and the other on the south with faces northward, so that as the old was raised the new was set down, their hands exactly over against each other, because it is written before me continually. He says the loaves were then divided between the courses that carried in and brought out, the high priest taking half from each. Calvin gives the loaves the first place among the sacred oblations, since although they are mentioned elsewhere they were offered separately and set before the Ark as in God's sight; he can hardly doubt they were twelve with reference to the tribes, as if God would admit to his board the food offered by each. He refers the memorial to the frankincense rather than to the bread, as if the loaves, seasoned by the smell of it, renewed the memory of the children of Israel so that they should be of sweet savour before God; and he puts the whole institution in a sentence, that this was no ordinary symbol of God's favour, since the loaves were called the bread of faces because set before his eyes, who by them made known his special kindness, descending familiarly to his people as if he came to banquet with them."
+    "summary": "JFB say the Egyptian practice of cursing idols explains the youth's insult to the God of the Hebrews. Ellicott says the man cursed God and reviled the judges after sentence, and renders the verse cursed the Name and reviled."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley says the baking fell to the priests or Levites, and takes a position on the arrangement, that the two rows were not one loaf above another but one beside another, arguing it from the incense set upon each. He draws doctrine out of the manner of the change, the covenant being called everlasting not only because it was to last as long as the Jewish polity but because the thing itself was continual."
+    "summary": "Wesley says the words of the Lord are supplied from verse 16 and that God had not declared how men were to punish."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reports the whole process as the second Temple remembered it: twenty-four seahs of wheat, brought as a meat offering, were beaten and ground and passed through twelve sieves each finer than the last; the dough was kneaded outside the court and shaped in golden moulds, so that each loaf came out ten handbreadths long, five broad, one finger thick and square at each end. Each was made of two omers, the quantity appointed to supply one person for a day, so that he takes every loaf to stand for the food of a man and his neighbour while the twelve answer to the tribes — a reading the ancient Chaldee makes explicit. He would render the word piles rather than rows, describing them as placed one upon another in two stacks laid lengthwise across the board, so that being ten handbreadths long they overhung its six-handbreadth width at either side; and he adds that the second-Temple authorities took upon the pure table strictly, the loaves resting on the board itself and not upon the hollow golden rods set between them to let air pass and keep them from going mouldy through the week. The frankincense he would likewise set by each stack rather than upon it, the two bowls standing in the handbreadths of board left spare. He gives the same account of the weekly change as Gill, notes that the loaves were bought with the people's half-shekels, and gives the division as six for the high priest and six among the officiating priests, observing that of all the perquisites falling to them only eight had to be eaten inside the sanctuary, this being one. Keil notes that the shewbread and its use are described here for the first time, though it had already been offered at the consecration of the tabernacle and set out by Moses."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says the name was above every name and that God had only said in general that he would not hold such guiltless."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the lower court sent the case to Moses and that blasphemy of God is meant by whatever name."
    }
   ],
   "debates": [
-   {
-    "question": "How were the twelve loaves arranged on the table?",
-    "positions": [
-     {
-      "position": "side by side in two rows, as the incense set upon each shows",
-      "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "stacked one upon another in two piles, overhanging the table at either side",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     }
-    ]
-   }
+   "Whether the man pronounced the name Jehovah (second Temple reading and Gill's report of Jewish teachers) or blasphemed God by whatever name (Gill, Poole, Wesley)."
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "reads the loaves as an invitation rather than a tribute, since they were called the bread of faces for being set before God's eyes, who by them descended familiarly to his people as if he came to banquet with them"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "how the loaves were made",
-   "rows or piles",
-   "the change made without a gap"
+   "cursing the Name",
+   "put in ward",
+   "the mind of the Lord to be shown",
+   "the third commandment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.2
+   }
+  }
+ },
+ "15": {
+  "voices": [
+   "John Wesley",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke"
+  ],
+  "range": "15-18",
+  "pericope_label": "The law of blasphemy, and of murder",
+  "schools": [
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the law on murder is repeated to prevent the effects of strife and reads cursing God as speaking reproachfully of him. Clarke says to curse God is to make light of him, and blasphemy and murder both merit death."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole rejects the reading that verse 15 protects the heathen gods and says Moses gives laws to Israelites."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott says verse 15 treats of Gentile sojourners cursing their own gods and that the laws apply to Gentile and Jew alike. JFB say strangers joining the camp came under the blasphemy law."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the Third Commandment is confirmed by capital punishment and the murder law confirms the Sixth. Gill rejects the reading that the law protects false gods and says blasphemy is contemptuous speech of God by any name."
+   }
+  ],
+  "debates": [
+   "Whether verse 15 forbids cursing the heathen gods of a sojourner (Ellicott) or concerns only the God of Israel (Poole, Gill)."
+  ],
+  "outliers": [],
+  "themes": [
+   "cursing his God shall bear his sin",
+   "the stranger and the native alike",
+   "murder punished by death",
+   "the third and sixth commandments"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -178,287 +345,16 @@
    }
   }
  },
- "10": {
-  "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "10",
-  "pericope_label": "The blasphemer: his parentage and his quarrel",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill notes only that the man's name and his mother's are given a little later. Calvin sees providence in the offender's descent: it was ordered that the first example of this severity should fall on the son of an Egyptian, for if God so avenged the insult of his name upon a foreigner's offspring, impiety was far less excusable in Israelites, whom he had taken up from their mothers' womb. He takes the going out to mean in public rather than outside the camp, since had the crime been secret he could never have been convicted by witnesses; and he refuses the excuse the quarrel offers, for though the blasphemy escaped the man in anger, punishment followed all the same, since nothing is more intolerable than that our wrath should vent itself upon God because we are angry with a fellow-creature. On the verb he takes it not as expressing but as transfixing, thinking the metaphor apt, God's name being pierced through when it is insultingly abused."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry begins from the proverb that evil manners beget good laws. Neither the offender nor his father is named, only his mother, who was an Israelite, and he takes the notice of it two ways: it may hint at the occasion of the quarrel, or it may show the common ill effect of mixed marriages — when a daughter of Israel would marry an idolatrous Egyptian, what could be the fruit of such a match but a blasphemer? for children are apt to take after the worse side, and will sooner learn of an Egyptian father to blaspheme than of an Israelitish mother to pray. Of the strife he observes that the mixed multitude were often the authors of it, and that the way to preserve the peace of the church is to preserve the purity of it; when quarrels begin we know not what mischief they will make before they end, and when men's passion is up they forget both their reason and their religion. On the offence itself he assumes the plainer sense, that the man blasphemed God, who is known by his name only, but he rejects as a fond conceit the notion of the superstitious Jews that the offence lay in pronouncing the name of Jehovah, since he who made himself known by that name never forbade men to call him by it. Wesley makes the parentage a warning of the danger of marriage with persons of wicked principles, adding that such severity against a man who was a stranger by his father and an Israelite by his mother shows God would not have this sin go unpunished among his people, whoever committed it."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke argues at length that the name blasphemed was not the name we assume. The text does not say Jehovah; it says he pierced, or distinguished, or expressed the name — and though the later Jews, holding it impious to pronounce the sacred name, put hashshem in its place, that word was never so used before rabbinical superstition. Houbigant therefore supposed the man had sworn by one of his own country's gods, and Clarke thinks hashshem may well be the name of an Egyptian deity — a reading countenanced by the distinction drawn later between the man who curses his god and the man who blasphemes the name of the Lord."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott supplies the woman's name, Shelomith, and notes that since the father never appears he evidently stayed behind in Egypt. He reports that the man of Israel was a Danite, and that this half-Egyptian contended he had a right from his mother's side to encamp among the children of Dan, while the Danite maintained that a son might pitch only by the standard of his father's house; and he corrects the phrase describing his coming, since he went out into the midst of the children of Israel, which shows he lived outside the camp and came where he had no right to be."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Whose name did the man blaspheme?",
-    "positions": [
-     {
-      "position": "not necessarily Jehovah; the text says only the Name, and hashshem may well have been an Egyptian deity",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "God himself, who is known by his name only — though the offence did not lie in pronouncing Jehovah, as the superstitious Jews conceit",
-      "holders": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "refuses the plea that the words escaped him in a quarrel, since nothing is more intolerable than that our wrath should vent itself upon God because we are angry with a fellow-creature"
-   }
-  ],
-  "themes": [
-   "a mixed marriage and its fruit",
-   "the quarrel over where he might pitch",
-   "what name was blasphemed"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.16
-   }
-  }
- },
- "11": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Charles Ellicott",
-   "John Wesley",
-   "John Calvin",
-   "Adam Clarke"
-  ],
-  "range": "11-14",
-  "pericope_label": "The Name cursed, the ward, and the sentence",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reports the Jewish understanding and then declines it. By the name blasphemed the Jews generally mean Jehovah, which they hold ineffable and say ought not to be pronounced except by the high priest in the sanctuary, whereas this man expressed it in its proper sound and used it to curse the man who strove with him — the Mishnah ruling that a blasphemer is not guilty until he expresses the name. But it undoubtedly means, Gill says, blaspheming God himself, by whatsoever name. He adds that the prison was a known place in the camp, as Aben Ezra observes, and takes the place of execution to be significant as well as customary, since being led without the camp showed the man had no part nor lot in Israel and was unworthy of their church state, though the place of stoning was in any case outside. Calvin fastens on the source of the sentence: this punishment was not inflicted by man's caprice or the headstrong zeal of the people, but Moses was instructed by divine revelation what sentence to pronounce; and of the laying on of hands he says they did it as if to throw the whole blame upon him."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley takes the omission of the divine name as an aggravation rather than a reverence — the words of the Lord are supplied here from a later verse, and their absence lets the offence fall on the Name simply, so called by way of eminency, that name which is above every name and which a man should in some sort tremble to mention. Of the imprisonment he says shortly that God had declared he would not hold such guiltless, but not how he would have them punished by men. Clarke explains the imposition of hands as testimony: it was by this ceremony that those who heard the man curse bore their public witness, without which his punishment would not have been lawful, and by it they said in effect, Thy blood be upon thy own head."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott explains how the text came to read as it does: the word Name was substituted for the Tetragrammaton by a copyist who out of reverence would not set cursing beside it, the same shyness having introduced Lord and God for Jehovah in sundry other places; and he notes that during the second Temple the clause was read he pronounced the Name and cursed. On the ward he observes that confinement as a punishment is nowhere enacted in the Mosaic legislation, so this was custody and not sentence: though cursing an earthly parent was already capital, no law had fixed the punishment for cursing the heavenly Father, nor was it known whether such an offender should be left to God himself to deal with. He supposes with Gill that the answer came from the sanctuary, where God had promised to commune with Moses from the mercy-seat, though he is careful that the text nowhere says how the appeal was made. Of the sentence he adds that the place outside the camp was where unclean persons had to abide and where malefactors were executed, that both the witnesses who heard and the judges who condemned laid on their hands, that the rite was peculiar to a blasphemer under sentence of death, and that by it they declared testimony and sentence alike to be faithful and righteous, saying, Let thy blood be upon thine own head; the witnesses, as representatives of the people, then cast the first stone. Keil reads the same ceremony quite differently, as a transfer: by resting their hands on the blasphemer's head the hearers were to throw off from themselves the blasphemy they had heard and return it upon his head for him to expiate."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What did the witnesses signify by laying hands on the blasphemer's head?",
-    "positions": [
-     {
-      "position": "a transfer — they threw off the blasphemy they had heard and returned it upon his head for him to expiate",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "testimony — public witness without which the punishment would not have been lawful, saying in effect, Thy blood be upon thy own head",
-      "holders": [
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "a throwing of the whole blame upon him",
-      "holders": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "accounts for the reading historically, since a copyist unwilling to set cursing beside the Tetragrammaton wrote Name in its place — the same shyness that put Lord and God for Jehovah elsewhere"
-   }
-  ],
-  "themes": [
-   "why the text reads the Name",
-   "a prison used for custody, not punishment",
-   "what the laying on of hands meant"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.34
-   }
-  }
- },
- "15": {
-  "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "excluded_voices": [
-   "Keil and Delitzsch"
-  ],
-  "range": "15-18",
-  "pericope_label": "The law of blasphemy, and of murder",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill records that from the wording the Jews gather that the name Jehovah must be expressed or there is no blasphemy, and answers that the offence is not the bare using of the word but speaking ill and contemptuously of God with respect to any of his names or any of his perfections, ways and works. Calvin makes the verse the guard of the third commandment, whose object was that God's holy name should be honoured with the veneration it deserves, seeing that the insult which violates it is here made capital; and by cursing he understands all profane words that brand it with dishonour — whether a man accuse God of injustice or designedly detract from his glory, since many when exasperated launch out into blasphemies while others parade their audacity by scoffing at him. He canvasses the verb and decides against one option: it means to hollow out or perforate, and by metaphor to unfold, but the rendering he who shall have expressed is lame, and transfix seems to him the suitable word. On the manner of death he sees two purposes: the offender is stoned by the whole people, that all may learn such a monster should be annihilated as contaminating the earth, and that God may prove the zeal of his people. He observes too that God subjected to this punishment not only the Jews but the strangers dwelling among them in the way of business, and did so precisely that the crime might be punished the more severely in his own servants, who were less excusable; and of the beast he draws a wider principle, that a man must make satisfaction for a loss even where he turned none of it to his own profit, whoever will not care for a neighbour's advantage as much as his own being accounted guilty of theft before God."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads curseth as makes light of, of one who does not treat God and sacred things with due reverence, and gives the range of the verb, that it means to pierce or transfix though some render it to expound. He sets the two capital crimes side by side: he who blasphemes God is a curse in society, and he who wilfully takes away the life of any man should certainly be put to death, God having absolutely required that life shall go for life. Wesley says shortly that to curse is to speak of God reproachfully and to bear one's sin is to bear the punishment of it; he reads the stoning by the whole congregation as done to show their zeal and to beget in themselves a greater dread of the crime, and finds a nearer reason for the repetition of the law of murder, that it is set here to prevent the mischief of men's striving together, which here produced blasphemy and elsewhere might lead to murder."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott takes the first clause of the heathen's own god: since the criminal who occasioned the law was an Egyptian, directions are given first about Gentiles sojourning among the Hebrews who have not renounced faith in their own deity, so that if such a man curses the god he still professes to believe in, he shall bear his sin, suffering at the hands of his own co-religionists, while the Israelites are not to interfere to save him, since a heathen who reviles the god he believes in is not to be trusted in anything else. He makes the same connection for what follows, since the enactments about murder and personal injury had been given before and are repeated to show that, like blasphemy, they apply to Gentile and Jew alike."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Whose god is meant by whosoever curseth his God?",
-    "positions": [
-     {
-      "position": "the heathen's own, whom he still professes to believe in; he is to be left to his own co-religionists, and Israel is not to interfere",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "the true God, cursed by one who makes light of him and does not treat sacred things with reverence",
-      "holders": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "the true God, the clause guarding the third commandment against every profane word that brands his name with dishonour",
-      "holders": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "explains why the stranger is bound by the same law — not to level the nations, but so that the crime might be punished the more severely in God's own servants, who were less excusable"
-   }
-  ],
-  "themes": [
-   "whose god the first clause means",
-   "to pierce, to expound, or to transfix",
-   "one rule for stranger and native"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.34
-   }
-  }
- },
  "19": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "John Gill",
    "Keil and Delitzsch",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "19-23",
   "pericope_label": "Like for like, one law for all, and the sentence carried out",
@@ -466,76 +362,38 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill will not have the words of retaliation taken strictly at all, understanding by breach for breach and eye for eye the price or value of them, to be rendered in a pecuniary way. Of the execution he records that the people led the man out of the camp, laid their hands upon him and stoned him until he died. Calvin defends the rule as it stands and thinks it necessary, since without it any accomplished villain might break his brother's leg and then laugh not only at the poor man but at God and his Law. He answers the objection that it is unjust, since God does not command an eye for an eye until he has laid down that the rule holds only where a man has knowingly and wilfully inflicted the injury, so that accidental blows are not brought to justice but a premeditated crime only; and it is why the distinction between beast and man is drawn where it is, the loss of an animal being repayable whereas if a man is killed no money can make just compensation. On the equality of the law he opens it widest of all the voices: lest the people of Israel should suppose with their usual arrogance that the race of Abraham alone was privileged, the law is extended to foreigners, and God shows the whole body of the human race to be under his care, so that he would not have even those farthest off exposed to the licentious violence of the ungodly — for though in other points he provided special privileges for his elect people, here, because he created all men without exception after his own image, he takes them under his protection that none might injure them with impunity."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke turns the equality of the law into a political maxim. Equal laws, where each individual receives the same protection and the same privileges, are the boast only of a sound constitution; he who obeys the laws has a right to protection, and his person and property are as sacred in the sight of justice as the prince's, while he who does not obey forfeits all title to it. Of the execution he is anxious that the manner should not be mistaken for a lynching: we are not to suppose the culprit was exposed to the unbridled fury of the thousands of Israel, which would be brutality and not justice. He gives the Jewish account of the procedure instead — the condemned man brought outside the camp because his crime had made him unclean, stripped within four cubits of the place of execution, the witnesses going up with him to lay their hands on him, and then one of them striking him with a stone upon the loins, after which, if he still lived, they took up a stone as great as two men could lift and threw it upon his breast; whereas where a man was stoned by a mob, brutal rage armed every man, justice was set aside, and the will and fury of the people were law, judge, jury and executioner at once. Wesley limits the equality of the law differently, to matters of common right and not to church privileges, and ends the chapter on a comparison: this blasphemer was the first that died by the law of Moses, as Stephen was the first that died for the gospel and died by the abuse of that same law — the martyr and the malefactor suffering the same death, and yet how vast the difference between them."
+    "summary": "Calvin says retaliation is for wilful injury only and was meant to deter, and that the law extends to foreigners because all men bear God's image. Gill says the eye-for-eye law was satisfied in money, not in literal mutilation."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott confines the equality to the cases just adduced rather than to blasphemy, which had been dealt with already, so that the same penal statutes bind non-Israelite and stranger in these matters. Keil records the end in a line, that after these laws had been issued the punishment was inflicted."
+    "summary": "Keil and Delitzsch say the injuries named were punished by the jus talionis. Ellicott says one law applies to all except in the case of blasphemy. JFB say the stoning of Stephen illustrates the established penalty for blasphemy."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says the law repeats the lex talionis and praises equal laws for all. Wesley says one law means common right and not church privileges, and contrasts the blasphemer with Stephen."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole says one law means common right but not church privileges."
    }
   ],
   "debates": [
-   {
-    "question": "Is breach for breach, eye for eye to be taken literally?",
-    "positions": [
-     {
-      "position": "no; it means the price or value of them, rendered in a pecuniary way",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "yes, and it is necessary, since otherwise a skilled villain could maim his brother and laugh at God's law — though only where the injury was knowing and wilful",
-      "holders": [
-       "John Calvin"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How far does one manner of law extend?",
-    "positions": [
-     {
-      "position": "to the cases just adduced, blasphemy having been settled already",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "to matters of common right, but not to church privileges",
-      "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "to the whole human race, since God created all men after his own image and takes them under his protection",
-      "holders": [
-       "John Calvin"
-      ]
-     }
-    ]
-   }
+   "Whether eye for eye was carried out literally (Calvin, Keil) or satisfied by a payment (Gill)."
   ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "reads the stoning as a judicial procedure with a fixed form — witnesses, a raised place, one stone to the loins and a second too heavy for one man — precisely in order to distinguish it from the mob violence it resembles"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "whether like for like is literal or pecuniary",
-   "how far one law for all extends",
-   "an execution that was not a lynching"
+   "an eye for an eye",
+   "one manner of law for stranger and native",
+   "stoned outside the camp",
+   "the blasphemer and Stephen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",

@@ -1,59 +1,53 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
    "Adam Clarke",
+   "Keil and Delitzsch",
+   "C.I. Scofield",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "1-3",
   "pericope_label": "The appointed feasts and the sabbath at their head",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill places the chapter after the laws of holiness for people, priests and sacrifices, and reads the six days as days on which lawful work may be done."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry argues that only divine appointment can make time holy, prefers the rendering \"solemnities\" because the day of atonement was a fast, and reads the public convocation as serving both the honour of God and the edification of the people."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the word for feast as any solemn anniversary and makes the sabbath the threshold of all religion; Wesley independently presses the same distinction between all work and servile work, and notes that the sabbath alone was kept in every dwelling rather than at Jerusalem."
+    "summary": "Clarke says the Sabbath comes first as the greatest solemnity and the threshold of religion. Wesley says the Sabbath alone bars all work and was kept everywhere."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott gives a closer rendering of the opening formula, calls the sabbath the oldest festival, cites a rabbinic saying that it equals the whole law, and distinguishes the total prohibition of work on it from the ban on servile work at the other feasts, tracing the later rules and their relaxation for sickness; Keil and Delitzsch set the sabbath at the head of the seasons because God sanctified it at creation, which marks it off from feasts commemorating Israel’s history."
+    "summary": "Keil and Delitzsch say the chapter lists the festal days and that the Sabbath rests on God's creation rest. Ellicott sets out the Sabbath's primacy and notes Christ's similar word. JFB render feasts as solemnities and say the Sabbath was kept in the dwellings."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Scofield separates the Sabbath from the seven yearly feasts. Poole says the Sabbath excludes all work, profit or pleasure, unlike other feasts. Henry says only God's appointment makes time holy, and sets the Sabbath's rest, worship and family keeping."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the Sabbath as typical of rest in Christ."
    }
   ],
-  "debates": [
-   "Whether \"these are my feasts\" should be rendered feasts, assemblies or solemnities, Henry preferring the last because one of them is a fast."
-  ],
-  "outliers": [
-   "Ellicott and Wesley arrive independently at the same argument from the difference between \"no work\" and \"no servile work\".",
-   "Ellicott records the second-Temple ruling that danger to life suspends the sabbath prohibition, and compares it with Christ’s saying."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "sabbath",
-   "holy convocations",
-   "sacred time",
-   "creation ordinance",
-   "festival law"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the Sabbath at the head of the feasts",
+   "no work at all",
+   "a holy convocation",
+   "the Sabbath in every dwelling"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -70,65 +64,59 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.32
+    "checked_by": "self",
+    "expansion": 0.2
    }
   }
  },
  "4": {
   "voices": [
-   "John Gill",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
+   "John Gill",
    "Charles Ellicott",
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Wesley",
-   "Keil and Delitzsch"
+   "John Calvin"
   ],
   "range": "4-8",
   "pericope_label": "The passover and the seven days of unleavened bread",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill dates the passover by the month of the exodus and explains the unleavened bread from the haste of the departure; Calvin assigns the institution of the passover to the first commandment and its annual recurrence to the fourth."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry traces the feasts to divine appointment against Jeroboam’s invention, explains the choice of months by the convenience of travel and harvest, and counts six days of holy joy against one of mourning."
+    "prevalence": "several",
+    "summary": "Scofield reads the Passover as memorial of redemption and Christ our passover, and the Unleavened Bread as communion and a holy walk. Henry says God appointed the seasons for the people's comfort, the feasts guard against heathen superstition, and most were joyful. Poole reads the seasons as the appointed times."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott repeats the heading as marking off the festivals proper from the sabbath and supplies the later practice in detail — the hours of stopping work, the signal for burning leaven, the pilgrimage obligation and its radius, the scale of the crowds, the private offerings and the permitted work of the intervening days; Keil and Delitzsch ground the distinction between total and servile prohibition in two different Hebrew expressions."
+    "summary": "JFB say the Passover memorialised the redemption and typified a greater one, and that the seasons were chosen for the people's convenience. Ellicott gives the month names and the second-Temple definition of servile work. Keil and Delitzsch say the directions are repeated from Exodus 12."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill gives the day of the exodus and the daily burnt offerings. Calvin says the other festivals have an affinity to the Sabbath, with the Passover first."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley again prefers \"solemnities\" to \"feasts\" because one of them is a fast."
+    "summary": "Wesley says feasts should be solemnities, as the day of atonement was a fast."
    }
   ],
-  "debates": [
-   "Under which commandment the passover belongs, Calvin distinguishing the rite, which he treats under the first, from the yearly festival, which he places under the fourth."
-  ],
-  "outliers": [
-   "Ellicott reports an eye-witness estimate of some two and a half million at a single passover, and compares the encampment outside the walls with the modern pilgrimage to Mecca.",
-   "Ellicott notes that breaking the festival rest was punished with stripes rather than with the stoning prescribed for sabbath-breaking."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "passover",
+   "Christ our passover",
    "unleavened bread",
-   "pilgrimage",
-   "festival law",
-   "the decalogue"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the seasons of the feasts",
+   "joy and mourning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -146,18 +134,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "C.I. Scofield",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "John Gill"
   ],
   "range": "9-14",
   "pericope_label": "The sheaf of firstfruits waved before the Lord",
@@ -165,41 +155,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin argues that a handful rather than a measure is meant, distinguishes the waving from the heave motion, and makes the rite a guard against the heathen deification of the earth, since the whole harvest was consecrated in one handful without any of the people’s food being diminished; Gill describes the motion of the waving and rejects the Jewish account of the doubled meat offering in favour of thankfulness proportioned to mercies."
+    "summary": "Calvin says the handful consecrated the whole harvest, that God's claim did not diminish the people's food, and that the ceremony's substance remains in faith and thanksgiving. Gill reads the lamb without blemish as a type of Christ."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Wesley denies that the offering was made in the ear or by handful at all, has the priest wave it in the name of the whole congregation, and adopts the twofold explanation of the doubled measure that Gill rejects; Clarke has the sheaf waved before the people to stir their gratitude, and notes that parched and green ears are still eaten in the country."
+    "summary": "Scofield reads Firstfruits as a type of resurrection, Christ first, then those who are his. Poole says the law did not oblige in the desert and that God is to be served first as supreme Landlord."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott treats the omer ritual as a prospective law added to the passover, describes how the corn was selected and tied the day before, details the priest’s handling of it, and reports the second-Temple extension of the prohibition to five kinds of new grain and its parallels among other nations."
+    "summary": "Ellicott says the rite was prospective."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says the waving sanctified the harvest and that we should begin all things with God. Clarke says the waving taught gratitude for providence and the firstfruits are due to God."
    }
   ],
-  "debates": [
-   "What was actually brought and offered: a handful (Calvin), a measured omer of meal (Ellicott, Gill), or grain cleaned of chaff, dried and beaten out (Wesley).",
-   "Before whom the sheaf was waved, Gill and Wesley saying before the Lord and for the congregation, Clarke saying before the people to call their attention to providence.",
-   "Why the meat offering was of double the usual measure: because the harvest was plentiful (Gill, Ellicott) or because one part belonged to the lamb and one to the corn (Wesley, and the Jewish authorities Gill cites)."
-  ],
-  "outliers": [
-   "Calvin treats the rite as a deliberate barrier against making the earth herself the mother of gods and men."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "firstfruits",
-   "harvest",
-   "thanksgiving",
-   "providence",
-   "ritual detail"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the sheaf of firstfruits",
+   "type of resurrection",
+   "the handful and the whole harvest",
+   "the ceremony and its substance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -217,64 +202,52 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
    "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "C.I. Scofield",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Charles Ellicott"
   ],
   "range": "15-22",
   "pericope_label": "Pentecost, the two wave loaves, and the gleanings for the poor",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill defends the sixteenth of Nisan as the starting point, reports the rabbinic dispute over the manner of waving, and prefers charity to the poor over the rabbinic praise of gleaning as equivalent to building the sanctuary."
-   },
-   {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry contrasts this feast with the firstfruits at every point — a handful against two loaves, unleavened against leavened, one lamb against many — and reads the sin offering as a confession of unworthiness."
+    "prevalence": "several",
+    "summary": "Henry says Pentecost finished the harvest, with leavened loaves, and that its perfection was the pouring out of the Spirit. Scofield reads the wave-loaves as the church formed at Pentecost, with leaven as the church's remaining evil. Poole explains seven sabbaths as weeks."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke gives the reckoning in dates from the sixteenth of the first month; Wesley resolves the discrepancy with Numbers by liberty of choice or a division of function, presses the singular in the gleaning law on every individual, and makes the outpouring of the Spirit the perfection of the feast."
+    "summary": "Wesley and Poole give the feast's reason, harmonize the offerings and read the gleaning law as pressed on every person. Clarke says the seven weeks were complete and the fiftieth day is Pentecost."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott renders the interval as seven weeks and supports it from Hebrew and Greek usage, records the modern counting of the omer, describes the baking and waving of the two loaves in detail, harmonises this list of victims with the one in Numbers by referring them to the wilderness and the land respectively, and traces the feast’s later transformation into the commemoration of the giving of the Law; Keil and Delitzsch explain the larger offerings from the character of the feast as a thanksgiving for the whole harvest and read the gleaning law as placed here on purpose."
+    "prevalence": "single",
+    "summary": "Ellicott gives the New Testament name and the duty to the poor."
    }
   ],
-  "debates": [
-   "How the victims listed here are to be reconciled with the different list in Numbers: two distinct sets of sacrifices for wilderness and land (Ellicott), or a liberty of choice, or a division between the feast day and the loaves (Wesley).",
-   "Whether the sabbath from which the fifty days are counted is the weekly one or the opening day of the feast, which Gill argues for expressly."
-  ],
-  "outliers": [
-   "Wesley and Ellicott independently connect the feast with the giving of the Law, Wesley adding Pentecost in Acts as its perfection.",
-   "Keil and Delitzsch read the law of the corners and gleanings as deliberately placed inside the harvest feast."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "pentecost",
-   "harvest",
-   "firstfruits",
-   "care for the poor",
-   "the giving of the law"
+   "fifty days",
+   "the two loaves",
+   "Pentecost and the Spirit",
+   "leave the gleanings"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -291,63 +264,56 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "23": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
-   "John Wesley"
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Wesley",
+   "Charles Ellicott",
+   "C.I. Scofield"
   ],
   "range": "23-25",
   "pericope_label": "The feast of trumpets on the first of the seventh month",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill details who was bound to hear the trumpets and how many soundings were required; Calvin denounces the Jewish account that the day commemorates the deliverance of Isaac, allows that others rightly make it a preparation for the atonement, and prefers to see in it a yearly reminder that all sacred assemblies are called by the voice of God."
+    "prevalence": "single",
+    "summary": "Calvin says the trumpets renewed God's voice each year and prepared for the atonement, with the month's old dignity preserved."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry treats the day as the old new year, describes the sounding from sunrise to sunset, and canvasses the trumpet at Sinai and the creation of the world as what is remembered, noting the Aramaic rendering \"a memorial of shouting\"."
+    "prevalence": "several",
+    "summary": "Henry gives the new year's day, a memorial of Sinai or creation, a call to repentance, and a type of the gospel trumpet. Poole gives two ends: the new year and honouring the seventh month as sabbatical. Scofield reads Trumpets as the regathering of dispersed Israel, after the church age."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the feast simply as the opening of the civil year and passes on the suggestion about creation; Wesley makes the seventh month a sabbatical month whose opening trumpets prepare the people for the fast and the feasts within it."
+    "prevalence": "single",
+    "summary": "Wesley says the trumpets sounded in an extraordinary way throughout Israel."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott renders the phrase \"remembrance blowing\", takes it of Israel being remembered before God, reports the synagogue’s contrary sense of reminding God of the patriarchs and the lessons appointed accordingly, and describes the threefold sacrifice and the order of the day’s service."
+    "summary": "Ellicott says the day was called New Year and prepared for the atonement."
    }
   ],
-  "debates": [
-   "What the trumpets commemorate: Sinai or the creation (Henry, Clarke), Israel’s remembrance before God (Ellicott), the deliverance of Isaac (the synagogue tradition Ellicott reports and Calvin denounces as baseless), or nothing beyond the summons of God’s own voice (Calvin).",
-   "Whether the day has an independent character or exists as a preparation for the day of atonement, which Calvin allows and Ellicott assumes."
-  ],
-  "outliers": [
-   "Calvin rejects the Isaac tradition in unusually sharp terms, while Ellicott records without comment that the lessons for the day are the birth and binding of Isaac.",
-   "Wesley makes the seventh month a sabbatical month on the analogy of the seventh day and the seventh year."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "feast of trumpets",
-   "new year",
-   "memorial",
-   "sacred assembly",
-   "liturgical practice"
+   "the feast of trumpets",
+   "the new year",
+   "call to repentance",
+   "regathering of Israel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -365,60 +331,59 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.11
    }
   }
  },
  "26": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "John Calvin",
    "John Wesley",
-   "Keil and Delitzsch"
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "C.I. Scofield"
   ],
   "range": "26-32",
   "pericope_label": "The day of atonement: affliction of soul and total rest",
   "schools": [
    {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says the fast shows every man's need of repentance and reads the ninth and tenth as one day."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill explains the introductory formula and its omission before pentecost, records the exemption of the sick and the young from the fast, and reads the repeated prohibition as a measure of God’s strictness; Calvin derives the plural \"atonements\" from the manifold guilt requiring reconciliation, describes the day as a citation before God’s tribunal, and argues from the severity of the penalty that a humbled heart is what pleases God, with the man who has shaken off fear and shame beyond hope."
+    "summary": "Calvin says God prized the humbled heart and explains the Hebrew word for atonement. Gill says Christ's atonement is for the sins of the whole world, all his people in it, and gives the Jewish exemptions."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the fast especially recalls the golden calf. Scofield reads the day as the repentance of Israel after regathering, before the kingdom."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott marks this as the only day besides the sabbath forbidding all work, notes that the threat uses \"destroy\" rather than \"cut off\" while carrying a lighter penalty than sabbath-breaking, explains the repetitions as emphasis, and faults the translators for varying a formula the Hebrew keeps constant; Keil and Delitzsch set out the fast from evening to evening and the rest on pain of death."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley adds repentance for national sins and particularly the golden calf, reads the threat as showing every man’s need of forgiveness, and contrasts the Jewish reckoning of the day from evening in memory of creation with the Christian reckoning from morning in memory of the resurrection."
+    "summary": "Keil and Delitzsch give the day's rest, fast and sacrifices. JFB say the sins of the whole year were expiated. Ellicott says afflicting is fasting, with the old and sick exempt and the penalty a stronger word."
    }
   ],
-  "debates": [
-   "Whether the stronger word \"destroy\" implies a heavier penalty, Ellicott noting that sabbath-breaking was punished by stoning while this offence was punished only by excision."
-  ],
-  "outliers": [
-   "Calvin makes the fast a formal appearance before God’s tribunal in which the worshipper concedes the sentence and pleads against its execution.",
-   "Wesley suggests the golden calf as the national sin chiefly to be remembered on the day."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
    "day of atonement",
-   "fasting",
-   "repentance",
-   "sabbath rest",
-   "excision"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "afflict your souls",
+   "the extent of the atonement",
+   "Israel's repentance"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -435,66 +400,55 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  },
  "33": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
+   "Matthew Henry",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Charles Ellicott"
   ],
   "range": "33-38",
   "pericope_label": "The feast of tabernacles and its eighth day",
   "schools": [
    {
     "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin contrasts the passover’s memory of a single rescue with this feast’s memory of forty years of continuing grace, explains why Zechariah requires the nations to keep this feast in particular, leaves the etymology of the closing day open, and reads the caution about the ordinary sacrifices as a guard against transferring what was already owed; Gill describes the present-day observance with the palm bundle and citron."
+    "prevalence": "single",
+    "summary": "Calvin says tabernacles recalls the daily course of God's grace over forty years, with its use remaining in spirit and truth."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry makes the fast a preparation for the joy of this feast and the feast a recompense for the fast."
+    "prevalence": "several",
+    "summary": "Henry says the feast was one of the three great ones and that sorrow for sin prepares for its joy. Poole says the sin-offering is called a sacrifice for the expiation of sin."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke collects pagan festivals of tents, including a writer who inferred from this feast that the Jews worshipped Bacchus; Wesley makes the eighth day the great day of the feast and reads the move from booths into houses as figuring the settlement in Canaan."
+    "prevalence": "single",
+    "summary": "Wesley says the feast reminded Israel of the wilderness and the eighth day is the great day of John 7."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott notes that the law leaves the construction of the booths undefined and supplies the later rules, and alone records the drawing of water at Siloam, the willow canopy and the nightly illumination, supposing Christ spoke of himself when it was about to be extinguished; Keil and Delitzsch derive the name of the closing day from shutting in and reject the two alternative derivations; Ellicott explains \"sabbaths\" as standing by metonymy for the sabbath sacrifices."
+    "prevalence": "single",
+    "summary": "Ellicott describes the water-drawing from Siloam."
    }
   ],
-  "debates": [
-   "What the name of the closing day means, where Calvin allows both \"restraint\" and \"solemn assembly\" and leaves the choice to the reader, while Keil and Delitzsch rule out both in favour of the sense of closing a festival."
-  ],
-  "outliers": [
-   "Clarke reports an ancient inference that the Jews worshipped Bacchus because his vintage festival was also called the feast of tabernacles.",
-   "Wesley and Ellicott both connect the eighth day with the Gospel scene at the feast, Wesley through the invitation to the thirsty and Ellicott through the extinguishing of the great illumination."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "feast of tabernacles",
-   "booths",
-   "the wilderness",
-   "temple ceremonial",
-   "sabbath sacrifices"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the feast of tabernacles",
+   "booths in the wilderness",
+   "joy after atonement",
+   "the great day of the feast"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -512,56 +466,57 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "39": {
   "voices": [
+   "John Wesley",
+   "Matthew Poole",
    "John Gill",
+   "John Calvin",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
+   "C.I. Scofield"
   ],
   "range": "39-44",
   "pericope_label": "Booths, branches, and the reason for the feast",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reports the citron identification and the rules about ownership, and records the parting prayer to dwell next year in the booth of Leviathan; Calvin refuses to take the word for a proper name and keeps its ordinary sense of comeliness, and makes the branches a signal of gladness and a foretaste of heaven for men still sojourning."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke accepts the citron and myrtle and finds in the feast a double object of memory and gratitude, calling an ungrateful heart unfeeling and disobedient; Wesley denies that this is a new law, defines the ingathering as the fruit of the trees rather than the corn, identifies the trees from the account of the post-exilic celebration, and ends by contrasting the burden of these feasts with the lighter Christian ones."
+    "summary": "Wesley says verse 39 repeats and explains the feast, names the boughs, and is thankful the feasts are now fewer and more spiritual. Clarke gives the two objects of the feast: providence remembered and gratitude kept."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the fruit was of trees and the feast a thanksgiving for it. Scofield reads Tabernacles as memorial like the Lord's Supper and prophetic of Israel's kingdom-rest."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill reads the statute as lasting until the Messiah came to tabernacle among men. Calvin says the boughs signified joy for God's favour to the fathers in the desert."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott treats these verses as a supplementary enactment, explains how the second-Temple authorities identified the goodly fruit as the citron and defined the palm shoot, and reads the yearly week under branches as a reminder to a settled people of how their fathers were sheltered."
+    "summary": "Ellicott describes the four species and the seven days against the eighth."
    }
   ],
-  "debates": [
-   "What the \"boughs of goodly trees\" are: the citron, on the second-Temple definition (Gill, Clarke, Ellicott); any attractive and comely tree, the word being no proper name (Calvin); or the olive, myrtle and pine named at the post-exilic celebration (Wesley)."
-  ],
-  "outliers": [
-   "Gill records that those leaving the booths prayed to be found worthy next year of the booth of Leviathan, meaning the messianic feast, and that a ninth day was later added for the completion of the reading of the law.",
-   "Calvin makes the booths a foretaste of the life of heaven on the ground that those who kept the feast were themselves only sojourners on earth."
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "feast of tabernacles",
-   "booths",
-   "the four species",
-   "gratitude",
-   "the messianic feast"
+   "boughs of goodly trees",
+   "a statute for ever",
+   "dwelling in booths",
+   "the feast fulfilled"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-26",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -579,8 +534,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.16
    }
   }
  }
