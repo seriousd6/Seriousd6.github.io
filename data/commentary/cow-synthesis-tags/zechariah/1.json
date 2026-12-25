@@ -2,12 +2,13 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "1-3",
   "pericope_label": "In the eighth month, in the second year of Darius, came the word of the LORD unto Zechariah, the son of Berechiah, the son of Iddo the prophet",
@@ -15,58 +16,117 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says God joined the two prophets to confirm each other and reads the turning as prosperity, not as grace helping a will that moves first; Gill denies that this is the Zechariah of Matthew 23:35 and reads the three-fold &ldquo;Lord of hosts&rdquo; of the three Persons."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Henry grounds the ministry in the word that came to the prophet as a real thing and not a fancy."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes this to be the Zechariah of Matthew 23:35; Clarke says no man is lost for want of power to return."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch explain the name, the priestly line and the omission of the father; Ellicott refers the prophet of the verse to Zechariah; Scofield divides the book into three parts."
    }
   ],
   "debates": [
    "Whether this is the Zechariah slain between the temple and the altar",
-   "Why the prophet is called son of Iddo in one place and son of Berechiah in another",
-   "Whether the call to turn implies a fresh backsliding"
+   "Whether the call to turn presupposes power to turn or grace that moves the will",
+   "Why the prophet is called son of Iddo in one place and son of Berechiah in another"
   ],
   "outliers": [
-   "Henry reads the dating by a foreign reign as itself a confession of what sin had cost them",
-   "Clarke argues from the summons that no man is lost for want of power to return",
-   "Keil and Delitzsch settles the prophet name against two older renderings, as he whom God remembers"
+   "Calvin reads God&rsquo;s returning as the prosperity promised, not as grace helping free will",
+   "Gill reads the threefold &ldquo;Lord of hosts&rdquo; of the three Persons"
   ],
   "themes": [
    "Two prophets set to confirm each other",
-   "A grandson stepping into an office his father did not live to hold",
-   "A tomb pointed out and a claim nobody can check",
-   "Privileges that aggravate guilt where there is no holiness"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The word that came",
+   "Turn and I will turn",
+   "Anger against the fathers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Calvin",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "4-6",
+  "pericope_label": "Be ye not as your fathers, unto whom the former prophets have cried, saying, Thus saith the LORD of hosts; Turn ye now from your evil ways",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says custom hardens and the examples set up as a shield only increase guilt, and joins verse 5 as a concession that fathers and prophets died while God&rsquo;s word does not; Gill lists the sins and reads the returning as an acknowledgment that God had done as he purposed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the prophets of verse 5 as the true prophets and the statutes as decreed judgments that overtook the fathers."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the prophets as dying like others; Clarke says every event followed the predictions and the fathers still would not turn."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads verse 5 as meeting an objection that the prophets too had died; Jamieson, Fausset and Brown say that ancient example and long usage will not justify disobedience."
+   }
+  ],
+  "debates": [
+   "Who speaks the second clause of verse 5, and whether it means the true or the false prophets",
+   "What &ldquo;they returned&rdquo; means: repentance, or a confession wrung out by punishment"
+  ],
+  "outliers": [
+   "Calvin reports Jerome&rsquo;s view of false prophets, and joins the clauses as a concession that the prophets die while their doctrine does not",
+   "Wesley thinks the prophet gave the people time to consider their answer"
+  ],
+  "themes": [
+   "Be not as your fathers",
+   "Custom hardens",
+   "The prophets die, the word does not",
+   "They turned and said"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -89,148 +149,63 @@
    }
   }
  },
- "4": {
-  "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
-  ],
-  "range": "4-6",
-  "pericope_label": "Be ye not as your fathers, unto whom the former prophets have cried, saying, Thus saith the LORD of hosts; Turn ye now from your evil ways",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
-   }
-  ],
-  "debates": [
-   "Whether both questions are the prophet or the second is the people answer",
-   "Whether the passage means prophecy is ending or that prophecy came true",
-   "Whether the word means take hold of or overtake"
-  ],
-  "outliers": [
-   "Ellicott turns the second question into an objection from the audience, which changes the whole argument",
-   "Ellicott reports an early rabbinic reading and rejects a rival that would make the passage about prophecy dying out",
-   "Wesley infers from the narrative that the prophet paused and let them frame their own answer"
-  ],
-  "themes": [
-   "Ancestors quoted as a warning rather than a precedent",
-   "Prophets who did not sin and died all the same",
-   "Words that overtake a man like a pursuer",
-   "A confession put into the mouths of the dead"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.68
-   }
-  }
- },
  "7": {
   "voices": [
    "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "John Calvin",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Wesley",
+   "John Gill",
+   "C.I. Scofield"
   ],
   "range": "7-8",
   "pericope_label": "Upon the four and twentieth day of the eleventh month, which is the month Sebat, in the second year of Darius, came the word of the LORD unto Zechariah",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin calls the vision a seal added to the word and sees a troop of riders returned from reviewing the earth; Gill argues the man is a divine Person and no earthly man such as Alexander."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the myrtle grove as the hidden church with Christ present in it; Poole reads the man as Christ in human shape, ready to help his people."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the man as Christ and the myrtles as the saints or an emblem of peace."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch distinguish the rider from the angel of Jehovah; Ellicott identifies them from the Hebrew construction; Jamieson, Fausset and Brown name the second Person of the Trinity; Scofield makes the man, the interpreting angel and the angel of the Lord one figure."
    }
   ],
   "debates": [
-   "Whether the night is a symbol or only a date",
-   "Whether the rider is the angel of the Lord or Christ before his incarnation",
-   "Whether the myrtles and the colours carry particular meanings at all"
+   "Whether the man on the red horse is Christ before the incarnation or an angel",
+   "Whether the rider is the angel of Jehovah of verse 11",
+   "Whether the myrtles are the lowly church, the saints or an emblem of peace"
   ],
   "outliers": [
-   "Ellicott denies that the night is symbolic and says the vision was seen awake, not in a dream",
-   "Ellicott argues from the Hebrew construction that the man among the myrtles and the angel of the Lord are one",
-   "Ellicott catalogues the symbolic readings of others as specimens rather than adopting any"
+   "Keil and Delitzsch deny that the rider is the angel of Jehovah",
+   "Clarke reads the myrtle as an emblem of peace and the horses behind as orders of angels"
   ],
   "themes": [
-   "A shady hollow that hides what is in it",
-   "A sermon answered three months later by a vision",
-   "Horses ranked behind their captain",
-   "A colour that is neither all dark nor all light"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Visions as a seal on the word",
+   "The man among the myrtles",
+   "The hidden church",
+   "Red, speckled and white horses"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -248,64 +223,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.13
+    "expansion": 0.04
    }
   }
  },
  "9": {
   "voices": [
+   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole"
   ],
   "range": "9-11",
   "pericope_label": "Then said I, O my lord, what are these? And the angel that talked with me said unto me, I will shew thee what these be",
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads the report of a quiet earth as the setting for the angel&rsquo;s complaint and the promise that the Jews&rsquo; distress would not last; Gill says the angel who talked is distinct from the Angel of the Lord."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole reads the prophet&rsquo;s &ldquo;my Lord&rdquo; and the angel as Christ, the Angel of the covenant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads &ldquo;my Lord&rdquo; and the angel as Christ; Clarke makes the interpreting angel distinct from the man among the myrtles."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown take the interpreting angel as distinct from the man on the red horse; Ellicott reads the quiet as self-confident security; Scofield refers the angel to his note at Hebrews 1:4."
    }
   ],
   "debates": [
-   "Whether the interpreting angel is distinct from the rider or is Christ himself",
-   "Whether the rest of the earth is good news or the problem",
-   "Whether the word answered implies a question at all"
+   "Whether the angel that talked with the prophet is distinct from the man among the myrtles or is Christ himself",
+   "Whether the quiet of the earth is peace in Darius&rsquo;s reign or self-confident security"
   ],
   "outliers": [
-   "Ellicott reads the world at rest as self-confident security, set against a promise of shaking made two months earlier",
-   "Gill notes that the rider takes the answer out of the interpreting angel mouth, and calls it an honour done to the prophet",
-   "Ellicott insists the word means the whole earth, not the land, as the same word often does elsewhere"
+   "Calvin hears in the angel&rsquo;s prayer a complaint that heathens are favoured while the church is distressed"
   ],
   "themes": [
-   "A guide assigned to explain what is seen",
-   "Scouts sent out and reporting back",
-   "Nations quiet while one people is not",
-   "A calm that makes the question urgent rather than answering it"
+   "The interpreting angel",
+   "Horsemen sent to walk to and fro",
+   "All the earth sits still",
+   "The distress will not be perpetual"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -323,15 +296,17 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.61
+    "expansion": 0.19
    }
   }
  },
  "12": {
   "voices": [
+   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott"
   ],
   "range": "12-17",
@@ -339,50 +314,44 @@
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin holds it probable that the interceding angel is Christ the Mediator, or else any of the angels; Gill reads the Angel as Christ interceding and counts the seventy years from Zedekiah&rsquo;s fall."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole reads the Angel as the Lord Christ praying for his afflicted church, and the answer as the Father&rsquo;s."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke says the Angel is the Lord Jesus, the sole Mediator, and counts the seventy years from the temple&rsquo;s destruction."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott takes the seventy years as sixty-eight from the second taking of Jerusalem; Jamieson, Fausset and Brown say Messiah intercedes effectively and that the heathen&rsquo;s ease is accursed."
    }
   ],
   "debates": [
-   "From what point the seventy years are counted",
-   "Whether God was little displeased in degree or only for a little while",
-   "Whether the verb rendered spread abroad carries its usual bad sense"
+   "Whether the intercessor is Christ before the incarnation or a created angel",
+   "How the seventy years are counted",
+   "Whether the &ldquo;cities spread abroad&rdquo; was fulfilled in Nehemiah&rsquo;s day, the Maccabees or the Messiah&rsquo;s"
   ],
   "outliers": [
-   "Clarke and Ellicott both reject the obvious reckoning of the seventy years and then disagree on the replacement",
-   "Ellicott presses the perfect tense of the verb, making the jealousy already shewn rather than newly begun",
-   "Ellicott prefers helped for evil, so that the nations wished not to chastise but to annihilate"
+   "Calvin allows that any one of the angels may be meant but holds Christ the Mediator probable",
+   "Ellicott takes the seventy years as the sixty-eight years from 588 BC"
   ],
   "themes": [
-   "A plea that asks only how long",
-   "An answer given to the interpreter rather than the asker",
-   "Instruments who exceeded their commission",
-   "A measuring line stretched over a ruin"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The Angel&rsquo;s intercession",
+   "How long, O Lord of hosts",
+   "Good and comfortable words",
+   "The measuring line over Jerusalem"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -401,74 +370,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.54
+    "expansion": 0.07
    }
   }
  },
  "18": {
   "voices": [
+   "John Calvin",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "C.I. Scofield"
   ],
   "range": "18-21",
   "pericope_label": "Then lifted I up mine eyes, and saw, and behold four horns. And I said unto the angel that talked with me, What be these?",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says God sets the smiths among the horns and bids them strike their associates; Gill reads the workmen as the angels over kingdoms and applies them to the preachers of the gospel."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the vision as God&rsquo;s Spirit lifting a standard against the church&rsquo;s enemies; Poole gives the four quarters and rests in what the workmen do."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes Judah as the two tribes and Israel the ten; Clarke gives the four quarters and Calmet&rsquo;s four powers that overturned the horns."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott rejects the Greek and Roman monarchies since Greece had not yet risen; Jamieson, Fausset and Brown and Scofield read the four world empires; Jamieson, Fausset and Brown hold the full return of Israel is still future."
    }
   ],
   "debates": [
-   "Whether the four horns are the four great empires",
-   "Whether the workmen are carpenters, smiths, or watchers",
-   "Who the four workmen stand for"
+   "Whether the four horns are the four quarters or four world empires, and whether Greece and Rome are included",
+   "Whether the four workmen are named powers, angels or the destruction of the nations without definition",
+   "Whether the ten tribes&rsquo; full return is still future"
   ],
   "outliers": [
-   "Ellicott dates the vision by a tense, arguing that a perfect in the dependent clause forbids reading the scattering as future",
-   "Clarke reports a correspondent who traces the word for workman back to silent attention and would render it watchers",
-   "Gill prefers blacksmiths to carpenters, on the ground that the horns to be cut off were iron"
+   "Gill applies the workmen to the preachers of the gospel",
+   "Scofield reads the workmen as the four sore judgments of Ezekiel 14:21"
   ],
   "themes": [
-   "Bulls tossing what they are enraged at",
-   "Four points of the compass, each with an enemy on it",
-   "A ploughman heed that keeps a furrow straight",
-   "Instruments raised against instruments"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Four horns and four workmen",
+   "God sets the nations to break each other",
+   "The scattered Judah and Israel",
+   "The fifth kingdom of Messiah"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-11",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -487,7 +447,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.07
    }
   }
  }

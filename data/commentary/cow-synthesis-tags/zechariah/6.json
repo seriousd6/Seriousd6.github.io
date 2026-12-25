@@ -2,10 +2,13 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
    "John Wesley",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "John Gill",
    "Charles Ellicott",
    "Keil and Delitzsch"
   ],
@@ -15,56 +18,44 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin says all events are God&rsquo;s chariots and fortune does not rule; Gill sets out the apostles, the angels or the monarchies."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry reads the vision generally of providence over nations and churches; Poole lists the readings and determines none."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the chariots as angels acting in the revolutions of things; Clarke reads four monarchies."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read the winds of heaven as the Spirit&rsquo;s judicial working from Zion and the Mount of Olives; Scofield reads four angels of judgment and not the empires of Daniel; Jamieson, Fausset and Brown read dispensations of Providence toward the Gentiles."
    }
   ],
   "debates": [
-   "Whether the four chariots are four empires or providence in general",
-   "What the mountains of brass stand for",
-   "Whether the fourth chariot has one colour of horses or two"
+   "Whether the chariots are angels, events of providence or four monarchies",
+   "What the mountains of brass are: God&rsquo;s decrees, or Zion and the Mount of Olives",
+   "What the colours signify"
   ],
   "outliers": [
-   "Calvin calls the reading that finds the four Gospels here a very frigid view",
-   "Ellicott would emend the fourth colour by conjecture from the Syriac",
-   "Henry confesses himself very much in the dark about the whole vision"
+   "Scofield insists the four chariots are not the four world empires of Daniel",
+   "Poole offers the four Gospels with the apostles as one reading and determines none"
   ],
   "themes": [
-   "Chariots driving out from a pass between two hills",
-   "Mountains of brass that cannot be moved",
-   "Horses clothed in red like flaming torches",
-   "A white horse led in a triumph"
+   "Four chariots from between two mountains of brass",
+   "Events as God&rsquo;s chariots",
+   "Red, black, white and grisled horses",
+   "The four spirits of heaven"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -81,15 +72,18 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "4": {
   "voices": [
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott"
   ],
@@ -98,50 +92,44 @@
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the four spirits are the secret impulses of God, the wicked cannot go one inch except as he permits, and the tumults in Chaldea were ruled by his hidden counsel; Gill takes the spirits as the ministers of the Gospel or angels and the horses as Medes and Persians, Greeks and Romans."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole takes the spirits as angels or the impulses of God&rsquo;s Spirit, and says Christ called aloud."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley takes the spirits as angels of heaven standing as servants; Clarke names Cyrus, Alexander and the Ptolemies and Seleucidae."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott takes the winds as symbols of God&rsquo;s working and spirit as wrath; Jamieson, Fausset and Brown report both the heavenly spirits and Calvin&rsquo;s impulses and read the red as the last foe&rsquo;s punisher."
    }
   ],
   "debates": [
-   "Whether the four are spirits, winds or angels",
-   "Which empire each colour of horse stands for",
-   "Whether the colours carry a fixed meaning at all"
+   "Whether the four spirits are angels, winds, ministers of the Gospel or the impulses of God",
+   "Which empires the black, white, grisled and bay horses are",
+   "Whether the bay or powerful horses are the Romans, the Seleucidae or a final punishment still to come"
   ],
   "outliers": [
-   "Ellicott denies that the colours may be read out of the Book of Revelation",
-   "Ellicott finds the interpreting angel giving way to the prophet in mid-sentence",
-   "Gill offers the Huns, Goths and Vandals for the horses that seek leave to go"
+   "Calvin says Satan and the wicked can go not one inch except as God permits",
+   "Jamieson, Fausset and Brown read the red as the final punishers of the fourth kingdom"
   ],
   "themes": [
-   "Chariots sent out to the four quarters",
-   "A country always spoken of as the north",
-   "Horses asking leave before they run",
-   "Wrath quieted rather than a spirit put to rest"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The four spirits of the heavens",
+   "Black horses to the north country",
+   "The strong ones sought to go through the earth",
+   "My spirit quieted in the north"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -159,75 +147,67 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.45
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "9": {
   "voices": [
+   "John Calvin",
+   "Keil and Delitzsch",
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "9-11",
   "pericope_label": "And the word of the Lord came unto me, saying, Take of them of the captivity, even of Heldai, of Tobijah, and of Jedaiah, which are come from Babylon, and come thou the same day, and go into the house of Josiah the son of Zephaniah; Then take silver and gold, and make crowns, and set them upon the head of Joshua the son of Josedech, the high priest",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the two crowns on Joshua signify the union of king and priest in Christ, citing Psalm 110, with the type awaiting the Messiah; Gill says the crowns may meet in Christ, who has many crowns."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the sign as an illustrious prediction of the Messiah as priest and king, with two Joshuas as types of Jesus; Poole says Joshua stands a type of Christ, King and Priest."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke thinks one crown only is intended."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch read the crowned high priest as the priestly king who builds God&rsquo;s kingdom; Jamieson, Fausset and Brown say the twofold dignity is unknown in the Levitical priesthood and the crowns are a memorial; Ellicott reads a composite crown; Scofield says the BRANCH will transcend the symbol."
    }
   ],
   "debates": [
-   "Whether the visitors had returned for good or were only visiting",
-   "Whether one crown was made or two",
-   "Why the crown goes to the priest and not to the governor"
+   "Whether one crown or many were made",
+   "Who the men from Babylon and Josiah were",
+   "Whether the crowning signifies the union of king and priest in the Messiah"
   ],
   "outliers": [
-   "Ellicott explains the changed names by the common use of several names for one person",
-   "Clarke counts the manuscripts that read a single crown",
-   "Henry faults the visitors for not having settled in their own land"
+   "Ellicott says the men from Babylon were probably Jews who meant to stay in exile",
+   "Clarke prefers one crown on manuscript evidence"
   ],
   "themes": [
-   "A sign done in the open where a vision was private",
-   "Silver and gold carried up from Babylon",
-   "A crown that is not a mitre",
-   "A throne left empty on purpose"
+   "The word of the Lord to Zechariah",
+   "Silver and gold from the captivity",
+   "Crowns for Joshua the high priest",
+   "King and priest in one person"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -244,67 +224,64 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "12": {
   "voices": [
+   "John Calvin",
    "John Gill",
-   "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "C.I. Scofield"
   ],
   "range": "12-13",
   "pericope_label": "And speak unto him, saying, Thus speaketh the Lord of hosts, saying, Behold the man whose name is The BRANCH; and he shall grow up out of his place, and he shall build the temple of the Lord: Even he shall build the temple of the Lord; and he shall bear the glory, and shall sit and rule upon his throne; and he shall be a priest upon his throne: and the counsel of peace shall be between them both",
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says Joshua bore the crowns for a time that the Jews might look for one who would be both king and priest, the Branch from a small beginning; Gill says the Branch cannot be Zerubbabel and is the Messiah, to bear the glory alone."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole says Joshua is the portrait and the Messiah is the Branch, crowned in effigy as King and Priest."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says Joshua is the portrait and Christ the Branch who builds the spiritual temple; Clarke reads the counsel of peace as between the Father and the Son."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott says the temple spoken of is of a higher nature than the material building; Jamieson, Fausset and Brown read Joshua as a representative type, and the peace as the union of the two offices; Scofield refers the BRANCH to Isaiah 4:2."
    }
   ],
   "debates": [
-   "Whether the Branch is the governor or the Messiah",
-   "Whether priest here may be softened to prince and throne to seat",
-   "Who the two are between whom the counsel of peace stands"
+   "Whether the Branch is Zerubbabel or the Messiah",
+   "Whether the counsel of peace is between the Father and the Son or between the two offices",
+   "What &ldquo;from his place&rdquo; means"
   ],
   "outliers": [
-   "Ellicott argues from the silence about the governor that the hearers must have looked higher",
-   "Ellicott rejects four readings of the counsel of peace before offering his own",
-   "Clarke reports that the Chaldee renders the name outright as my Messiah"
+   "Clarke reads the counsel of peace as between the Father and the Son"
   ],
   "themes": [
-   "A branch growing out of its own place",
-   "A crown worn where a mitre belongs",
-   "A priest seated instead of standing",
-   "A council held between two who are one"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "The man whose name is the Branch",
+   "He shall build the temple and bear the glory",
+   "A priest upon his throne",
+   "The counsel of peace between them both"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -323,64 +300,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
+    "expansion": 0.08
    }
   }
  },
  "14": {
   "voices": [
-   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill"
   ],
   "range": "14-15",
   "pericope_label": "And the crowns shall be to Helem, and to Tobijah, and to Jedaiah, and to Hen the son of Zephaniah, for a memorial in the temple of the Lord. And they that are far off shall come and build in the temple of the Lord, and ye shall know that the Lord of hosts hath sent me unto you",
   "schools": [
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the crowns were a memorial rebuking the men&rsquo;s want of faith, and the far-off builders are the Gentiles of the gospel; Gill says they were a memorial of liberality or of something future, and the far-off are the Gentiles called into the church."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Poole says the crowns were memorials of the Messiah&rsquo;s coming and the verse has a literal and a mystical sense."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley says the verse has a double reference, to the material and the spiritual temple; Clarke says the Gentiles shall come as living stones."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott says the far-off include non-Jews and that the passage may be incomplete; Jamieson, Fausset and Brown read the return of dispersed Israelites first, and then the conversion of the Gentiles."
    }
   ],
   "debates": [
-   "Whether one crown was laid up or two",
-   "What the crowns are a memorial of",
-   "Whether the closing sentence is complete as it stands"
+   "Whether the memorial is of the men&rsquo;s piety, their unbelief or the Messiah&rsquo;s coming",
+   "Whether those afar off are the dispersed Jews or the Gentiles"
   ],
   "outliers": [
-   "Ellicott concludes that the end of the passage has simply been lost",
-   "Clarke reports a reading in which the crowns become praise",
-   "Gill lists nine respects in which the Gentiles were afar off"
+   "Calvin reads the memorial as a rebuke of the men&rsquo;s want of faith"
   ],
   "themes": [
-   "A crown hung up where it can be seen",
-   "Men remembered only by their names",
-   "Living stones carried in from a distance",
-   "A sentence that stops before its end"
+   "Crowns as a memorial in the temple",
+   "Those far off shall build",
+   "The Gentiles brought in",
+   "If ye will obey the voice of the Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-12",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -398,7 +373,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.32
+    "expansion": 0.22
    }
   }
  }

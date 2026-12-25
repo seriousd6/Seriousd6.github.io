@@ -18,7 +18,7 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 
 ## Batches
 
-**136 of 185 batches live, 0 written and awaiting review, 7 assigned, 42 open; 4743 of 6366 keys live.**
+**136 of 183 batches live, 0 written and awaiting review, 6 assigned, 41 open; 4743 of 6307 keys live.**
 
 | Batch | Chapters (keys) | Keys | Status | Commit or note |
 |---|---|---|---|---|
@@ -158,14 +158,12 @@ Doctrine reads for every lane are logged in [doctrine-review-log.md](doctrine-re
 | 134 | daniel 9 (14); daniel 10 (7); daniel 11 (16); daniel 12 (6) | 43 | live | 6402602da |
 | 135 | jeremiah 1 (6); jeremiah 2 (10); jeremiah 3 (5); jeremiah 4 (13) | 34 | live | 38f7c562b |
 | 136 | jeremiah 5 (13); jeremiah 6 (11); jeremiah 7 (7); jeremiah 8 (8) | 39 | live | 0a2d78713 |
-| 229 | zechariah 1 (6); zechariah 2 (3); zechariah 3 (3); zechariah 4 (3); zechariah 5 (2); zechariah 6 (5); zechariah 7 (3); zechariah 8 (5); zechariah 9 (7) | 37 | assigned | B - Reader helper, 2026-12-24 |
-| 230 | zechariah 10 (4); zechariah 11 (5); zechariah 12 (3); zechariah 13 (4); zechariah 14 (6) | 22 | assigned | B - Reader helper, 2026-12-24 |
 | 231 | haggai 1 (6); haggai 2 (8) | 14 | assigned | B - Reader helper, 2026-12-24 |
 | 232 | obadiah 1 (9) | 9 | assigned | B - Reader helper, 2026-12-24 |
 | 233 | nahum 1 (6); nahum 2 (4); nahum 3 (6) | 16 | assigned | B - Reader helper, 2026-12-24 |
 | 234 | zephaniah 1 (8); zephaniah 2 (8); zephaniah 3 (10) | 26 | assigned | B - Reader helper, 2026-12-24 |
 | 235 | ezekiel 1 (12); ezekiel 2 (4); ezekiel 3 (9); ezekiel 4 (3); ezekiel 5 (4); ezekiel 6 (5) | 37 | assigned | B - Reader helper, 2026-12-24 |
-| 236 | ezekiel 7 (8); ezekiel 8 (3); ezekiel 9 (3); ezekiel 10 (4); ezekiel 11 (6); ezekiel 12 (6); ezekiel 13 (8) | 38 | open |  |
+| 236 | ezekiel 7 (8); ezekiel 8 (3); ezekiel 9 (3); ezekiel 10 (4); ezekiel 11 (6); ezekiel 12 (6); ezekiel 13 (8) | 38 | assigned | B - Reader helper, 2026-12-24 |
 | 237 | ezekiel 14 (8); ezekiel 15 (2); ezekiel 16 (15); ezekiel 17 (4); ezekiel 18 (6); ezekiel 19 (4) | 39 | open |  |
 | 238 | ezekiel 20 (7); ezekiel 21 (5); ezekiel 22 (5); ezekiel 23 (9); ezekiel 24 (4); ezekiel 25 (5); ezekiel 26 (3) | 38 | open |  |
 | 239 | ezekiel 27 (4); ezekiel 28 (6); ezekiel 29 (6); ezekiel 30 (2); ezekiel 31 (3); ezekiel 32 (4); ezekiel 33 (5); ezekiel 34 (5); ezekiel 35 (3) | 38 | open |  |
