@@ -11,6 +11,8 @@
 > longer fetches echo and cross-reference files nobody sees (266 KB gz a John chapter); the daily page fetches one
 > day's devotional and a year of verses (326 -> 9 KB gz); Library works carry their catalog entry; Desk accessibility
 > fixed; fonts preloaded; map code on demand; 24 dead Wikisource links removed, validator rule R5b.)
+> 2026-12-24 (Step 8 second synthesis refresh: Leviticus 7-10 live (batch 242, 33 passages). N - theology's changes are in.)
+
 > 2026-12-24 (Step 8 second synthesis refresh: Leviticus 1-6 live (batch 241, 31 passages). N - theology's changes are in.)
 
 > 2026-12-24 (Step 8 second synthesis refresh: Ezekiel 36-48 live (batch 240, 49 passages); Ezekiel complete. N - theology's changes are in.)

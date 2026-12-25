@@ -1,40 +1,58 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "range": "1-4",
   "pericope_label": "The law of the trespass offering",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill reads the section as supplying the place, the parts and their disposal, the persons liable having been described in the two preceding chapters, and notes that the fat was claimed by God as in the peace and sin offerings."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown: the trespass offering supplemented for the priest, killed on the north side, its blood thrown on the altar walls, only fat burnt, one law with the sin offering."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry has the same scarlet-line tradition by way of bishop Patrick, and draws the consequence of the sin offering's rules applying here: the offerer got no share at all, and where a peace offering suited feasting, a trespass offering brought in sorrow for sin suited fasting."
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole: the persons were set out earlier and here the place, parts and disposal; Poole takes the flanks as another fat; Gill puts the trespass blood on the upper part of the altar."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke places the killing on the north side of the altar and refers the rump and the rest back to the earlier chapter, the principal subjects being nearly the same in both."
+    "summary": "Clarke: the killing on the north side and the detached fat of the inwards."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott would render the opening simply 'and this is the law', takes the section as giving the priest fuller instructions than the earlier law did, has the offerers themselves slaughter the victim, prefers 'throw' to 'sprinkle' for the blood, and reports the scarlet thread of the second Temple; Keil and Delitzsch make the parallel with the sin offering exact, one law for both since every trespass is a sin, and note that the verses on the burnt and meat offerings are an appendix belonging to the previous chapter."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: same rules as the sin offering; the offerer had no share, because sorrow for sin suits fasting rather than feasting."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Where on the altar was the trespass offering's blood put?",
+    "sides": [
+     {
+      "position": "Below the scarlet line, as with the peace offerings",
+      "holders": [
+       "Ellicott",
+       "Henry"
+      ]
+     },
+     {
+      "position": "On the upper part of the altar",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "one law for sin and trespass",
@@ -45,8 +63,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -64,16 +82,18 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.3
    }
   }
  },
  "5": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "John Wesley",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "John Wesley"
   ],
   "range": "5-7",
   "pericope_label": "The burning, and the priest's own portion",
@@ -81,36 +101,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill restricts the flesh to the priests and their sons, not their wives and daughters; Calvin sees the passage confirming the priests' rights and adding a rule against rivalry among them, reserving certain portions to the priest who actually made the atonement — a reward for diligence he calls fatherly indulgence rather than the higher motive, and he cites the prophet's charge that they would not kindle fire for nothing."
+    "summary": "Calvin: Moses stripped his own sons of dignity and gain, and God gave the priests a wage as a spur; Gill: the portion for the male priests only, in the holy place, and a spiritual eating of Christ by believers; Poole: the male priest free of uncleanness."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: he that did the work must have the wages; the more diligent, the more they reap; fellowship among the priests."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley limits the one law to the matter immediately following, the two offerings differing in other things, and identifies the priest's share as the part God allowed him."
+    "summary": "Wesley: the likeness of sin and trespass offering holds only in the matter that follows."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott passes over the burning as already described and draws the working consequence of one law for both offerings: what is omitted from the regulations of the one must be supplied from the directions given for the other."
+    "summary": "Ellicott: the fat burnt as in the sin and peace offerings; the same rule applies to both, so what is omitted in one is supplied from the other."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Calvin",
-    "claim": "the reserved portions were a concession to human weakness — many were drawn to the work by gain who would otherwise have neglected it, and God consulted their infirmity"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the priests and no one else",
-   "Moses depriving his own sons",
-   "hire as a spur to diligence",
-   "one law, supplied both ways"
+   "the priests' wage",
+   "Moses and his sons",
+   "males only, in the holy place",
+   "one law"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -129,52 +149,58 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.64
+    "expansion": 0.52
    }
   }
  },
  "8": {
   "voices": [
+   "Charles Ellicott",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
-   "Charles Ellicott"
-  ],
-  "excluded_voices": [
    "Keil and Delitzsch"
   ],
   "range": "8-10",
   "pericope_label": "The skin of the burnt offering, and the meat offerings",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch: the skin as the priest's wage, the second-Temple rule for skins, the possible patriarchal origin, and the reasons for the two ways of dividing the meat offerings."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill gives the plain reason for the grant: in the burnt offering the flesh was wholly consumed, so nothing was left to requite the priest for his trouble."
+    "prevalence": "several",
+    "summary": "Gill and Poole: the emphasis of \"to himself\", the three ways of dressing; Poole: dressed offerings went to the offering priest, raw ones were divided among all."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke traces the right to the skin back through bishop Patrick to Adam's sacrifice and God's clothing of him, then to the Gentile custom of giving skins to priests and the superstitious use of sleeping on them for dreams, citing Virgil and the Highland togharm at length; Wesley supplies the reason for the two rules, that the dressed offering went to the priest who laboured about it while the raw was easier to keep and share out."
+    "summary": "Clarke and Wesley: Adam's skins as the origin of the priest's right; the dressed and raw offerings."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott explains the skin as the only part the fire left, reports the second-Temple rule dividing the skins among the serving course each Sabbath evening, would read the clause about raw flour as 'or dry', and draws from the Hebrew phrase 'a man as his brother' the later rule excluding children and women of priestly descent while admitting a blemished priest."
+    "summary": "Henry: the skin as a fee to turn into money, Adam's coats of skins, Jewish teachers on the congregation's skins."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the only part the fire left",
-   "skins, dreams and the togharm",
-   "dressed against raw",
-   "a man as his brother"
+   "the priest's skin",
+   "Adam's coats of skins",
+   "dressed and raw meat offerings",
+   "equal shares"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -192,16 +218,18 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.24
    }
   }
  },
  "11": {
   "voices": [
-   "John Gill",
    "John Calvin",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill",
    "Matthew Henry",
-   "Charles Ellicott"
+   "C.I. Scofield"
   ],
   "range": "11",
   "pericope_label": "The law of the peace offerings",
@@ -209,31 +237,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill treats the heading as announcing what is still outstanding; Calvin names the whole class the sacrifices of prosperities, since in every case — thanks for a blessing, deliverance sought, piety professed, a vow paid — the offerer was owning God as the author of all good, and marks off the thanksgiving offering as the one kind not always brought."
+    "summary": "Calvin: the name \"prosperities\" and the three kinds, thanksgiving alone not always brought, and no inquiry into causes God has not told; Gill: the sorts and what goes with them."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry gives each of the three classes its occasion and observes that none of them was commanded: in the expression of their sense of mercy God left them freer than in the expression of their sense of sin, to try the generosity of their devotion, while the required sacrifices of atonement showed the necessity of the great propitiation."
+    "summary": "Henry: thanksgiving, vow and supplication, left to men's liberty so that the sacrifices of atonement show the need of the great propitiation."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch: fuller priestly directions after the people's, three classes, and the outline of the section."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Ellicott sets the section in the pattern he has traced twice already, fuller priestly directions following the people's instructions, and flags the subjectless Hebrew verb as better carried in English by an impersonal or a passive."
+    "summary": "Scofield, reading the order of the offerings: the peace offering set alone after the non-sweet-savour offerings, because the sinner's first need is peace."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
+   "sacrifices of prosperities",
    "thanks, vow, freewill",
    "left to their liberty",
-   "the sacrifices of prosperities",
-   "a subjectless verb"
+   "the gospel order"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -258,66 +291,56 @@
  },
  "12": {
   "voices": [
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "C.I. Scofield",
+   "John Wesley",
+   "Adam Clarke"
   ],
   "range": "12-15",
   "pericope_label": "The thanksgiving offering and its four kinds of bread",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch: the thanksgiving for mercies of Psalm 107, the second-Temple count of cakes, the leavened bread as bread for the meal, the midnight limit."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole: the occasions of thanksgiving, the leavened bread given to the priest, and leaven forbidden only on the altar."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill reports Jarchi and Aben Ezra confining the thanksgiving to deliverance out of distress and declines to narrow it that far, allowing it for the common mercies of life; on the heave offering he takes one from each sort, with Aben Ezra and Maimonides."
+    "summary": "Henry: leavened bread so that the feast should be complete and pleasant."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley confines the ban on leaven to what went on the altar and finds the reason for this bread in the occasion itself; Clarke offers two accounts of the same-day rule, the heat of the country and Harmer's suggestion that the law was aimed at the drying of devoted flesh."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott reads the silence about quantities as leaving them to those who administered the law, reports the second-Temple reckoning of forty cakes with four to the priest, notes Pentecost as the only other leavened offering, and takes the eating-limit as encouraging liberality to the poor while keeping the meal a sacred feast; Keil and Delitzsch supply the memorial portion the text leaves unmentioned and name the priest who took the heave offering."
+    "summary": "Wesley and Clarke: leaven forbidden only on the altar; the flesh would putrefy in a hot country, with Harmer on drying flesh."
    }
   ],
-  "debates": [
+  "debates": [],
+  "outliers": [
    {
-    "question": "How far does the occasion for a thanksgiving offering extend?",
-    "sides": [
-     {
-      "position": "to notable deliverances only — from the sea, from travel, from prison, from violent disease",
-      "holders": [
-       "Jarchi",
-       "Aben Ezra",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "to the common mercies of life, or any particular instance of goodness a man was sensible of",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
+    "voice": "C.I. Scofield",
+    "note": "Alone reads the leaven as a sign: excluded where Christ is presented, present where the offerer gives thanks, showing evil still in him."
    }
   ],
-  "outliers": [],
   "themes": [
-   "how wide the thanksgiving ran",
-   "forty cakes and four",
-   "leaven off the altar",
-   "finished before morning"
+   "sacrifice of praise",
+   "forty cakes",
+   "leaven allowed",
+   "eaten before morning"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -336,67 +359,51 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 0.22
    }
   }
  },
  "16": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "16-18",
   "pericope_label": "The vow and the freewill offering",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch: vow and freewill offering, the owner's responsibility, the third-day flesh an abomination, and burning to guard against desecration."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the third-day remainder as what was left uneaten on the second; Calvin argues that the vow meant here is a simple and not a conditional one, since a conditional vow paid would be thanksgiving and fall under the first head, and gives two reasons for the time limit — that the meats should not turn and bring religion into contempt, and that a man free to salt and keep them might make an ostentatious offering at no real cost."
+    "summary": "Gill, Poole and Calvin: vow and voluntary offering, God's pleasure as the only reason, and the burning against corruption, superstition and niggardliness; Calvin: duly offered sacrifices count with God without being merits."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Wesley marks the extra day as the permission the thank offering did not have, and reads the clause about imputing as meaning the offering will not stand as acceptable service."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott draws the canon-law distinction between a vow that binds the man until he fulfils it and a freewill offering that binds only the animal devoted, explains the extra day by these offerings being supplication for favours still to come, makes the owner responsible for the rule being kept, and reads 'abomination' from the climate; Keil and Delitzsch note that the word is used of sacrificial flesh alone and properly means a stench."
+    "summary": "Henry: no middle between acceptance and abhorrence; the third day as the resurrection of Christ and feeding on him today."
    }
   ],
-  "debates": [
-   {
-    "question": "What distinguishes this second class of peace offering?",
-    "sides": [
-     {
-      "position": "the vow binds the person until fulfilled, the freewill offering only the animal devoted",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "the vow meant here is a simple one, since a conditional vow paid is thanksgiving and belongs to the first class",
-      "holders": [
-       "Calvin"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "vow against freewill",
-   "a second day, not a third",
-   "against ostentation at no cost",
-   "what is not imputed"
+   "vow and freewill",
+   "the third day",
+   "not imputed",
+   "feed on Christ today"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -415,21 +422,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.58
+    "expansion": 0.3
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "19-21",
   "pericope_label": "Unclean flesh and unclean eaters",
@@ -437,31 +443,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists the defilements that might reach the flesh in transit and those that disqualified a man — a dead body, a bone of one, the grave it lay in; Calvin meets the charge of severity directly, refusing the softening of 'cut off' into expulsion from the camp, since a man who sinned in error escaped the sentence and it fell only on open contempt of holy things."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke glosses having one's uncleanness upon him as not having washed and bathed since the defilement, and adds the cutaneous disorders the law covers; Wesley limits the general word to the holy offering, separates the two verses by whether the uncleanness arose within a man or without, and confines the penalty to eating knowingly."
+    "summary": "Calvin: uncleanness meant sacrilege, and the cut-off fell on knowing contempt; Gill: clean in an evangelic sense eat Christ by faith, the unworthy at the Lord's supper; Poole: the clean, priests, offerers or guests."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott would render the permission as every clean person may eat, so that anyone the offerer invited might share; Keil and Delitzsch enumerate the sources of defilement and take 'abomination' to include the unclean fishes, birds and smaller creatures."
+    "summary": "Ellicott and Jamieson, Fausset and Brown: defilement on the way from the altar, and the invited clean eaters; excision as excommunication."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the knowing eater, uncleanness from within and from without, and the legal washing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: holy things for holy persons; the infection of sin passes more easily than the savour of grace."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "defiled in transit",
-   "uncleanness within and without",
-   "knowingly or in error",
-   "why the sentence is not excessive"
+   "touched by the unclean",
+   "cut off from his people",
+   "clean guests",
+   "holy things for holy persons"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -480,18 +491,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.49
+    "expansion": 0.47
    }
   }
  },
  "22": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "22-27",
   "pericope_label": "Fat and blood forbidden",
@@ -499,31 +512,55 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes the blood prohibition to cover clean creatures as much as unclean and reports the Jewish reading of it as aimed at the limb torn from a living beast; Calvin looks past the boundary to the purpose, that forbidding fat at ordinary meals kept piety alive at the daily table far from the temple, and declines the allegories other interpreters indulge in here."
+    "summary": "Calvin: piety at the daily table; Gill: fat of fallen beasts for other uses."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley confines the general rule to the sacrificial kinds and heads off the objection that the clause about fallen beasts is superfluous; Clarke gives the reason for the three kinds, notes that fat in general was among the blessings God gave the people, and reads being cut off as excommunication from their inheritance."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the fat kept for the altar and blood forbidden more widely as the atonement's figure; the concise Henry says the law is not now in force on believers."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott extends the fat ban to the three kinds even when killed for private eating, reports the three fats the second Temple held a man liable for and the finer distinctions built on them, binds the blood law on Israelites wherever they dwell, and notes that excision was inflicted only for the life-blood; Keil and Delitzsch allow the fat of fallen or torn cattle to any common use though never to be eaten."
+    "summary": "Ellicott and Keil and Delitzsch: which fat, the blood law for all ages as the soul given as atonement, and the lapse of the fat law with slaughter as sacrifice."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke, Poole and Wesley: inward fat of the sacrificial kinds only, fat a blessing, and the fat of carrion barred from eating."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Did the fat law reach the animals killed for ordinary food?",
+    "sides": [
+     {
+      "position": "Yes, the three kinds even when killed for private eating",
+      "holders": [
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Only while every slaughter was a sacrifice",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "which fat, and whose",
    "piety at the daily table",
    "candles from a fallen beast",
-   "the life-blood and the rest"
+   "the life-blood",
+   "the figure ended in Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -542,59 +579,57 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.37
+    "expansion": 0.23
    }
   }
  },
  "28": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "John Wesley",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown",
-   "Adam Clarke"
+   "John Gill",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry"
   ],
   "range": "28-34",
   "pericope_label": "The wave breast and the heave shoulder",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Keil and Delitzsch and Ellicott: the Lord's share, the rite of waving as it stood in Christ's day, and the movement forwards and backwards."
+   },
+   {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill itemises the fat that went to the fire and identifies the priest with the claim on the shoulder as the one who had sprinkled the blood and burnt the fat."
+    "prevalence": "several",
+    "summary": "Gill and Poole: the portions as wisdom and strength in Christ, a maintenance for ministers, and the statute lasting until the Messiah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley and Clarke: the waving carried by the priest's hands under the offerer's, and the breast and shoulder as wisdom and power in Christ."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the lifting up and the waving as two distinct confessions, of God as the God of heaven and as Lord of the whole earth, and takes the breast and shoulder for the affections and the actions which God's people owe to his honour and his priests to the church."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley describes the priest putting the parts into the offerer's hands and supporting them through the waving, explains why offerings only partly burnt are still called offerings made by fire, extends the grant to every succeeding high priest, and takes the breast for wisdom and the shoulder for strength in action."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sets out the whole rite as performed in the time of Christ, down to the order in which the parts were stacked on the owner's hands and the rules for partners and for women; Keil and Delitzsch read the two portions as a tribute imposed on Israel and given to the priests as a right claimable for all ages."
+    "summary": "Henry: the offerer lifts and waves God's part himself; Christ our peace offering feasts his priests; and the Lord's supper was instituted to signify feasting on the sacrifice."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the offerer waves it himself",
-   "heaven and earth in two motions",
-   "what the parts signify",
-   "a right for all ages"
+   "the wave breast and heave shoulder",
+   "the offerer's own hands",
+   "wisdom and strength",
+   "feasting on the peace offering"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -612,55 +647,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.18
    }
   }
  },
  "35": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Henry"
   ],
   "range": "35-36",
   "pericope_label": "The portion of the anointing",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Jamieson, Fausset and Brown: the share of Aaron and his sons, the anointing as office, and the provision for the order."
+   },
+   {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Poole: the reward of a faithful ministry, the portion fixed on the day of anointing, and lasting until the Messiah."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Gill takes the anointing to stand for the office and reports Aben Ezra's stronger reading, that the portion is the reward of faithful performance, and lists what it came to."
+    "summary": "Wesley: the sign put for the thing signified, so the portion of the anointing is the priests' part."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry reads the grant's timing as the point — provision made on the very day of ordination — and generalises it: God will see that those employed for him are well provided for, since his work is its own wages and there is a present reward of obedience in obedience; and he turns the second verse into a statute binding the people to give the priests their share cheerfully."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley doubles the figure, the anointing put for the priesthood and then for the share belonging to the priest by virtue of it; Clarke refers the day of the anointing back to the consecration itself."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott cuts through the figure and would render it simply the share of Aaron and the share of his sons, and makes the command binding on every offerer since the portion is the priests' by right of office; Keil and Delitzsch treat the two verses as the hinge into the closing summary."
+    "summary": "Henry: a grant to the priests and a statute to the people; worship is commanded, not left to choice."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "anointing put for office",
-   "provision on the day of ordination",
-   "a right, not a gratuity"
+   "the portion of the anointing",
+   "a worthy maintenance",
+   "statute for ever",
+   "worship commanded"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -678,36 +714,36 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.53
+    "expansion": 0.52
    }
   }
  },
  "37": {
   "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "Charles Ellicott",
+   "Matthew Poole",
+   "John Calvin",
+   "John Gill",
+   "Adam Clarke",
    "Keil and Delitzsch"
   ],
   "range": "37-38",
   "pericope_label": "The summary of the sacrificial law",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Keil and Delitzsch: the summary of the sacrificial law and where each is described, and what the five sacrifices showed and could not do."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill argues that 'in mount Sinai' should be by or near the mount, since these laws were given after the tabernacle was erected and out of it, and enters the further qualification that the verse speaks of the command to sacrifice given in the wilderness, not of sacrifices actually offered there; Calvin finds the point of the summary in what it forecloses, full provision having been made against any human invention insinuating itself, from which he infers how earnestly all temerity in invention is to be avoided."
+    "summary": "Calvin: Moses fenced the sacrifices against men's inventions; Gill: the laws given from the tabernacle; Poole: the consecrations as the priests' sacrifice."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley takes the consecrations for the sacrifice offered at the consecration of the priests; Clarke holds that the laws were probably given while Moses was on the mount, the eighty days being ample, and uses the summary as the occasion for a glossary in which the derivations carry his reading of each rite."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott indexes every offering to its own chapter and supplement and would render the consecrations as the offering of consecration, the high priest's meat offering on entering office; Keil and Delitzsch note that the fill-offering appears here though instituted earlier, and explain its name from the phrase about filling the hand."
+    "prevalence": "single",
+    "summary": "Clarke: the terms of sacrifice set out once for all and their reference to Christ's sacrifice."
    }
   ],
   "debates": [
@@ -715,32 +751,15 @@
     "question": "Where were these laws given?",
     "sides": [
      {
-      "position": "by or near the mount, out of the tabernacle after it was erected",
+      "position": "From the tabernacle, after it was erected",
       "holders": [
        "Gill"
       ]
      },
      {
-      "position": "probably on the mount itself, during the eighty days Moses spent there",
+      "position": "Probably on the mount",
       "holders": [
        "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What is \"the law of the consecrations\"?",
-    "sides": [
-     {
-      "position": "the high priest's meat offering on entering the pontifical office",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "the sacrifice offered at the consecration of the priests",
-      "holders": [
-       "Wesley"
       ]
      }
     ]
@@ -748,16 +767,16 @@
   ],
   "outliers": [],
   "themes": [
-   "the whole law gathered up",
-   "on the mount or by it",
-   "against invention in worship",
-   "the names of the offerings"
+   "no additions from men",
+   "the terms of sacrifice",
+   "what the sacrifices could not do",
+   "the sacrificial law summed up"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-16",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -775,7 +794,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.15
    }
   }
  }

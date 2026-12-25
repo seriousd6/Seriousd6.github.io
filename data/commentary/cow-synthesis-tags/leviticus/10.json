@@ -1,60 +1,72 @@
 {
  "1": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
    "Adam Clarke",
-   "John Wesley",
+   "C.I. Scofield",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley"
   ],
   "range": "1-2",
   "pericope_label": "And Nadab and Abihu, the sons of Aaron, took either of them his censer, and put fire therein, and put incense thereon, and offered strange fire before the Lord, which he commanded them not. And there went out fire from the Lord, and devoured them, and they died before the Lord.",
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Itemise the offence into four transgressions &mdash; a private censer, two men where one was appointed, an encroachment on the high priest's sole right to burn incense in a censer, and an unauthorised hour &mdash; and read the reversal in the fire itself, since what came out to consume the sacrifices as a token of acceptance now comes out to consume the sacrificers; then infer from the bodies being carried out in their coats that the fire slew without burning."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Defend the severity without pretending the offence looks grave: their thoughtlessness would seem excusable, since they set about a novelty too eagerly and were led into error by their own precipitancy, and the punishment will not please those who superciliously criticise God's judgments &mdash; but religion had to be sanctioned at its very commencement, since impunity for Aaron's own sons would have taught the whole Law to be neglected."
+    "summary": "Calvin and Gill: God abominates sins corrupting the purity of religion; no strange inventions in his worship."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Supply what the text assumes, the whole procedure of burning incense as the Jewish sources describe it, down to the weight burnt morning and evening and the people withdrawing from between the porch and the altar; then join it to the priest in the gospel whose incense burnt while the multitude prayed outside, and draw the lesson that a High Priest adds incense to his people's prayers."
+    "prevalence": "single",
+    "summary": "Clarke: God alone knew what the rites prefigured, so to add or omit was to take his prerogative."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Jamieson, Fausset and Brown: the incense offered unbidden and with fire not from the altar, and the fire from the Lord slaying them in their sin."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ask the prior question, whether they had any business burning incense at all that day, since the whole service of the inauguration was Aaron's and his sons were only to attend him &mdash; so that pride in a new honour and ambition for its most honourable part drove them to act without orders and with common incense."
+    "summary": "Henry, citing Bishop Hall: it is dangerous in God's service to decline from his institutions."
    }
   ],
   "debates": [
    {
-    "question": "What exactly was the sin?",
+    "question": "What was the strange fire?",
     "sides": [
      {
-      "position": "Four transgressions in one act: a private censer, two men where one was appointed, encroachment on the high priest's sole right, and an unauthorised hour",
+      "position": "Common fire, not taken from the altar",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Burning incense at all that day without orders, the whole service belonging to Aaron, and so with common incense from a strange fire",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "Simply using fire not taken from the altar, which the law implicitly forbade",
-      "holders": [
+       "Calvin",
+       "Ellicott",
+       "Poole",
        "Wesley",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Any incense-offering not offered in the manner prescribed",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Were Nadab and Abihu drunk?",
+    "sides": [
+     {
+      "position": "Probably, from the law that follows",
+      "holders": [
+       "Henry",
        "Gill",
-       "Calvin"
+       "Ellicott"
       ]
      }
     ]
@@ -62,19 +74,254 @@
   ],
   "outliers": [
    {
-    "voice": "Adam Clarke",
-    "note": "Alone reproduces the whole Jewish procedure for burning incense, down to the hundred denaries burnt daily and the people withdrawing from between the porch and the altar, and joins it to Zacharias in the gospel."
+    "voice": "C.I. Scofield",
+    "note": "Alone names the sin as will worship, a show of wisdom and humility."
    }
   ],
   "themes": [
    "strange fire",
-   "fire from the Lord",
-   "slain but not burnt"
+   "the pattern of worship from God alone",
+   "fire from the Lord slaying them",
+   "will worship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.09
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "John Calvin",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke"
+  ],
+  "range": "3",
+  "pericope_label": "Then Moses said unto Aaron, This is it that the Lord spake, saying, I will be sanctified in them that come nigh me, and before all the people I will be glorified. And Aaron held his peace.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the great are made examples; God is glorified in the punishment when not honoured in duty."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Jamieson, Fausset and Brown: God sanctifies himself in those who come near, and Aaron submits in silence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke, Poole and Wesley: the grief that has no voice; Wesley and Poole give two senses of I will be sanctified."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "I will be sanctified in them that come nigh me",
+   "a sentence not previously recorded",
+   "Aaron held his peace",
+   "innovation in religion"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.13
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "John Calvin",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
+  ],
+  "range": "4-7",
+  "pericope_label": "And Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said unto them, Come near, carry your brethren from before the sanctuary out of the camp. So they went near, and carried them in their coats out of the camp; as Moses had said. And Moses said unto Aaron, and unto Eleazar and unto Ithamar, his sons, Uncover not your heads, neither rend your clothes; lest ye die, and lest wrath come upon all the people: but let your brethren, the whole house of Israel, bewail the burning which the Lord hath kindled. And ye shall not go out from the door of the tabernacle of the congregation, lest ye die: for the anointing oil of the Lord is upon you. And they did according to the word of Moses.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin: the mourning forbidden lest the lesson be obscured, the people free to weep."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Jamieson, Fausset and Brown: cousins carry the bodies out in their tunics, not consumed, and priests may not mourn."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Poole and Wesley: the garments as respect or as polluted."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why were they buried in their priestly tunics?",
+    "sides": [
+     {
+      "position": "As a mark of respect, God having spared their souls",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Polluted by their sin and the touch of the dead",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Poole",
+       "Wesley"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "cousins carry the bodies",
+   "buried in their tunics",
+   "no mourning for the priests",
+   "the anointing oil, the Spirit of life"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.12
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Calvin",
+   "Matthew Poole",
+   "John Wesley",
+   "Charles Ellicott",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Adam Clarke"
+  ],
+  "range": "8-11",
+  "pericope_label": "And the Lord spake unto Aaron, saying, Do not drink wine nor strong drink, thou, nor thy sons with thee, when ye go into the tabernacle of the congregation, lest ye die: it shall be a statute for ever throughout your generations: And that ye may put difference between holy and unholy, and between unclean and clean; And that ye may teach the children of Israel all the statutes which the Lord hath spoken unto them by the hand of Moses.",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: abstinence in the sanctuary, drink being the root of intemperance, and probably the sons' sin."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Jamieson, Fausset and Brown: the prohibition on entering the tent of meeting, with duty to distinguish holy from common and to teach."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke, Poole and Wesley: a clear mind to discern and judge; Wesley finds the drink not improbably the cause."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Were Nadab and Abihu drunk when they offered strange fire?",
+    "sides": [
+     {
+      "position": "Probably or possibly, from the law that follows",
+      "holders": [
+       "Gill",
+       "Ellicott",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Conjecture, not to be inferred",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "no wine or strong drink in the sanctuary",
+   "to distinguish holy and common",
+   "to teach the statutes",
+   "the Lord speaks to Aaron"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -95,383 +342,18 @@
     "checked_by": "self",
     "expansion": 0.15
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
- },
- "3": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott"
-  ],
-  "range": "3",
-  "pericope_label": "Then Moses said unto Aaron, This is it that the Lord spake, saying, I will be sanctified in them that come nigh me, and before all the people I will be glorified. And Aaron held his peace.",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Say flatly that we seek in vain for the words referred to, canvass the passages proposed and report the objection that men who call it spoken-but-unwritten do so to gain some show for their own unwritten traditions; paraphrase the saying as a chain, that when God is sanctified by the priests of highest dignity his glory shines before the whole people; and note that punishing obscure persons teaches little where punishing the illustrious draws all eyes."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Render the silence literally &mdash; and Aaron was dumb &mdash; and ask how elegantly expressive it is of parental affection, of his sense of his sons' presumption and of his submission to God's justice, with Seneca's line for it, that slight sorrows are loquacious while deep anguish has no voice; and lay out both senses of the saying, the duty of sanctifying God and God's purpose of sanctifying himself."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Call the quoted saying a reference to a divine communication not previously written down, and make both verbs reflexive: God sanctified Aaron's sons by the holy unction that they might sanctify him by strict performance, and having failed, he sanctified himself in them by the punishment; then hear the psalmist behind the silence, I was dumb, I opened not my mouth, because thou didst it."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Admire the composure of Moses rather than the silence of Aaron, a brother born for adversity who kept decorum in the sanctuary when every face gathered blackness; and turn the priesthood on the reader, since in worship we all come nigh to God as spiritual priests."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Where had God spoken the words Moses quotes?",
-    "sides": [
-     {
-      "position": "Nowhere on record: it is a divine communication not previously written down in the Pentateuch",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Not in these words, but in substance at the charge to the priests who come near to sanctify themselves, and in the whole tenour of the law",
-      "holders": [
-       "Henry"
-      ]
-     },
-     {
-      "position": "At the consecration charge, keep ye the Lord's charge that ye die not",
-      "holders": [
-       "Willet (as reported by Calvin)"
-      ]
-     },
-     {
-      "position": "At one or another passage in Exodus",
-      "holders": [
-       "De Lyra (as reported by Calvin)"
-      ]
-     },
-     {
-      "position": "Spoken but not written, as many things beside &mdash; an answer suspected of serving a case for unwritten traditions",
-      "holders": [
-       "unnamed interpreters (as reported by Calvin)"
-      ]
-     },
-     {
-      "position": "Probably uttered by Moses in God's name though unrecorded, since Scripture gives only the heads of discourses",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Does “I will be sanctified” state a duty or a purpose?",
-    "sides": [
-     {
-      "position": "Either: their duty to sanctify God, or God's purpose to sanctify himself by impartial punishment",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "God's purpose, both verbs being reflexive: having failed to sanctify him, they were made the means of his sanctifying himself",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone explains the silence physiologically, that excessive grief stupefies the mind so that amazement prevents both tears and complaints, and quotes Seneca &mdash; slight sorrows are loquacious, deep anguish has no voice."
-   },
-   {
-    "voice": "John Calvin",
-    "note": "Alone reports the suspicion that those who call the saying spoken-but-unwritten do so in order to gain some show for their own unwritten traditions."
-   }
-  ],
-  "themes": [
-   "an unrecorded saying",
-   "sanctified in them that come nigh",
-   "Aaron held his peace"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.17
-   }
-  }
- },
- "4": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "4-7",
-  "pericope_label": "And Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said unto them, Come near, carry your brethren from before the sanctuary out of the camp. So they went near, and carried them in their coats out of the camp; as Moses had said. And Moses said unto Aaron, and unto Eleazar and unto Ithamar, his sons, Uncover not your heads, neither rend your clothes; lest ye die, and lest wrath come upon all the people: but let your brethren, the whole house of Israel, bewail the burning which the Lord hath kindled. And ye shall not go out from the door of the tabernacle of the congregation, lest ye die: for the anointing oil of the Lord is upon you. And they did according to the word of Moses.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ask why these particular cousins were summoned and answer from what came later, since the children of the elder uncles had already begun the discontent that broke out in Korah's rebellion, and men who suffered for transgressing a divine institution had to be buried by men of unimpeachable allegiance; render the coats tunics and explain that priestly cast-offs ordinarily became lamp-wick; and insist the head was not uncovered but dishevelled, its growth uncut."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Give the plain motive, that Eleazar and Ithamar were not to pollute themselves by carrying the bodies, and allow that all present may simply have been stupefied by terror."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Offer two readings of the burial in the holy garments without choosing &mdash; a testimony of respect still due, God remembering mercy in judgment; or garments polluted by the sin and by the touch of the dead and so never to be used again &mdash; and give sanitary and ceremonial reasons together for burial outside the camp; then turn the whole into an attack on burying the dead within towns, and within places dedicated to worship, as an abomination at which piety and common sense shudder."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why were Mishael and Elzaphan chosen rather than nearer kin?",
-    "sides": [
-     {
-      "position": "Because the elder uncles' children had already begun the discontent that became Korah's rebellion, and the buriers had to be of unimpeachable allegiance",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Because Eleazar and Ithamar would have polluted themselves by carrying the bodies",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "Because Aaron and his sons were engaged in ministrations from which they were not called away for funerals",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Why were the bodies buried in the priestly garments?",
-    "sides": [
-     {
-      "position": "As a testimony of the respect still due the men, God remembering mercy in judgment",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Because the garments were polluted by the sin and by the touch of the dead, and were never to be used again",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Because nobody would have used garments worn at so awful a visitation, though they were ordinarily made into lamp-wick",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone connects the choice of buriers with the later rebellion of Korah, arguing that the discontent of the elder uncles’ children had already begun to show itself."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone turns the burial outside the camp into an attack on burying the dead within towns and within places dedicated to worship."
-   }
-  ],
-  "themes": [
-   "carried out in their coats",
-   "no mourning permitted",
-   "the anointing oil upon you"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.29
-   }
-  }
- },
- "8": {
-  "voices": [
-   "John Gill",
-   "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
-  ],
-  "range": "8-11",
-  "pericope_label": "And the Lord spake unto Aaron, saying, Do not drink wine nor strong drink, thou, nor thy sons with thee, when ye go into the tabernacle of the congregation, lest ye die: it shall be a statute for ever throughout your generations: And that ye may put difference between holy and unholy, and between unclean and clean; And that ye may teach the children of Israel all the statutes which the Lord hath spoken unto them by the hand of Moses.",
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Read the direct address to Aaron as consolation and repair, half the priesthood struck down and the people needing the office's prestige restored; date the drunkenness theory to at least the time of Christ and cite the Chaldee's outright gloss; and enter the distinction the law requires, that common is a wider notion than unclean, everything counting as common that is not fitted for the sanctuary."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Report the Jewish explanations of why God addressed Aaron and prefer the plain one, that he was now high priest in the execution of his office; reconstruct the feast on the peace offerings that may lie behind the prohibition; and correct Jerome's definition of strong drink, restricting it to liquors expressed from fruits, in whose sweetness there is nearly as much to tempt men as in wine."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Trace the second term to a root meaning to inebriate, cover any fermented liquor by it, and follow it through Jerome and a Mohammedan Indian drink to our own word cider; call the drunkenness theory not improbable while resting nothing on it; and note that the devil, being God's ape, required the same abstinence of his own priests."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Find a delicate reason for the direct address, that the caution might have been taken amiss from Moses as though he suspected his brother of being a wine-bibber, since we are so apt to resent cautions as accusations; and limit the ban to the time of ministration, drunkenness being bad in any man but especially scandalous in ministers, who ought of all men to have the clearest heads."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Were Nadab and Abihu drunk?",
-    "sides": [
-     {
-      "position": "The placing of the law gives the suspicion real force, and they had feasted that day on the peace offerings",
-      "holders": [
-       "Gill"
-      ]
-     },
-     {
-      "position": "So the cabalistical commentators held, and the opinion was current at least as early as the time of Christ",
-      "holders": [
-       "Baal Hatturim (as reported by Clarke)",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Not improbable, but nothing rests on it, since drunkenness in a minister is reason enough for the law",
-      "holders": [
-       "Wesley"
-      ]
-     },
-     {
-      "position": "The occasion of the law lies in the event, but the further inference is not to be drawn",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "Against it: Scripture nowhere states it, and the offenders had been ministering since early morning",
-      "holders": [
-       "unnamed authorities (as reported by Calvin)"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "note": "Alone observes that the devil, being God’s ape, required the same abstinence of his own priests in their idolatrous service."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone traces the word for strong drink through Jerome and a prohibited Mohammedan drink in India, and suggests that our own word cider descends from it."
-   }
-  ],
-  "themes": [
-   "wine and strong drink",
-   "holy and common",
-   "the teaching office"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.21
-   }
   }
  },
  "12": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Matthew Henry",
-   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
-   "Charles Ellicott"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "John Gill"
   ],
   "range": "12-15",
   "pericope_label": "And Moses spake unto Aaron, and unto Eleazar and unto Ithamar, his sons that were left, Take the meat offering that remaineth of the offerings of the Lord made by fire, and eat it without leaven beside the altar: for it is most holy: And ye shall eat it in the holy place, because it is thy due, and thy sons’ due, of the sacrifices of the Lord made by fire: for so I am commanded. And the wave breast and heave shoulder shall ye eat in a clean place; thou, and thy sons, and thy daughters with thee: for they be thy due, and thy sons’ due, which are given out of the sacrifices of peace offerings of the children of Israel. The heave shoulder and the wave breast shall they bring with the offerings made by fire of the fat, to wave it for a wave offering before the Lord; and it shall be thine, and thy sons’ with thee, by a statute for ever; as the Lord hath commanded.",
@@ -479,59 +361,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Give the psychological reason for the repetition, that men little practised in the rites and confounded by consternation could not apply themselves with composure, so the offering would have been improperly made; and notice what the reason given does, setting before them the authority of God, on which the priesthood is founded and to which it ought to be subject."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Add the second motive, that grief-driven abstinence would have been at once a signification of the forbidden sorrow and a fresh transgression; locate the eating exactly, in the court near the altar of burnt offerings; and draw out the consequence of the lower grade, that these portions might be eaten where the women came as well as the men, a priest's daughters eating them as well as his sons."
+    "summary": "Calvin and Gill: Moses admonished the priests lest grief confound them."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Explain the anxiety behind the repetition, that a house which had just lost two sons for violating the sacrificial rules must be guarded against transgressing any other part of them; set out what most holy entailed, eating beside the altar within the court and by the male members of the priestly families only; and render the phrase a holy place rather than the holy place."
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown, Keil and Delitzsch: the law of the priests' portions rehearsed in the day of the calamity."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Draw the principle from the resumption itself, that afflictions should quicken us to duty rather than take us off from it, and read the phrase about the sons that were left both ways &mdash; comfort to the father who was spared two, and an engagement on the two spared to fill the places of the gone by double diligence; then make the passage a second lesson in discrimination, between the most holy and the merely holy."
-   }
-  ],
-  "debates": [
+    "summary": "Henry: the survivors are an engagement to cheerful service."
+   },
    {
-    "question": "Where was the meat offering to be eaten?",
-    "sides": [
-     {
-      "position": "In a holy place, meaning any part of the sacred court, not the holy place properly so called",
-      "holders": [
-       "Ellicott",
-       "Gill"
-      ]
-     },
-     {
-      "position": "In the court, near the altar of burnt offerings",
-      "holders": [
-       "Wesley"
-      ]
-     }
-    ]
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Poole and Wesley: not to omit their meat, nor be dejected as if God would not accept them."
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Wesley",
-    "note": "Alone draws out that the lighter holy things could be eaten wherever the women came as well as the men, a priest’s daughters eating them as well as his sons, whether maids, widows or divorced."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the service resumed",
-   "most holy and holy",
-   "the wave breast and heave shoulder"
+   "eat the meat offering",
+   "the sons that were left",
+   "the holy place",
+   "so I am commanded"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -550,20 +409,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.15
    }
-  },
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
-  ]
+  }
  },
  "16": {
   "voices": [
-   "John Gill",
    "John Calvin",
-   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
-   "Charles Ellicott"
+   "John Gill",
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "16-18",
   "pericope_label": "And Moses diligently sought the goat of the sin offering, and, behold, it was burnt: and he was angry with Eleazar and Ithamar, the sons of Aaron which were left alive, saying, Wherefore have ye not eaten the sin offering in the holy place, seeing it is most holy, and God hath given it you to bear the iniquity of the congregation, to make atonement for them before the Lord? Behold, the blood of it was not brought in within the holy place: ye should indeed have eaten it in the holy place, as I commanded.",
@@ -571,80 +430,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Turn the incident into a lesson about teaching, since Moses had told them what to do and his own sacrifice was a visible instruction enough even for children, yet they perverted it as if they had neither heard nor seen anything &mdash; whence the ablest teacher's work is fruitless without obedient scholars of retentive memory; and survey the rabbinic accounts of how many goats were offered that day before choosing among them."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "State plainly what happened, that the confusion following the death of Nadab and Abihu led to the goat being burnt instead of eaten; catch the edge in the phrase about the sons left alive, who of all men ought to have taken warning; and give the milder account of the priest's portion, a reward of service by which the people's sins are taken away in the sacrifices through which God is reconciled to penitent offerers."
+    "summary": "Calvin: the labour of teachers fruitless without retentive scholars; Gill: the priests as types of Christ who bore sin."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Poole: Moses sought the goat, the blood not having been carried in, so the flesh should have been eaten."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Identify the goat as the people's sin offering of the eighth day and supply the motive for burning it, that men overwhelmed with grief could not eat while none but priests might partake; explain why the anger spared the father, whose duty it equally was; and weigh the rendering of bearing the iniquity against removing it, reporting the versions on one side and the Vulgate and the Reformers on the other."
+    "summary": "Wesley: Moses spares Aaron; the sons left alive ought to have taken warning; the priests bear away iniquity by offering."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the priests as types of him made sin for us."
    }
   ],
   "debates": [
    {
-    "question": "Which goat was Moses seeking?",
+    "question": "What does to bear the iniquity of the congregation mean?",
     "sides": [
      {
-      "position": "The people's sin offering of that day, the only one certainly offered",
+      "position": "To bear away, remove, forgive it",
+      "holders": [
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "To take the sins upon themselves in type, as Christ did",
       "holders": [
        "Gill",
-       "Clarke",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "The goat of the new moon, the only one of the three that was burnt",
-      "holders": [
-       "Jarchi (as reported by Gill)"
-      ]
-     },
-     {
-      "position": "The one always to be offered, not a temporary affair like the others",
-      "holders": [
-       "Ben Gersom (as reported by Gill)"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Does “bear the iniquity of the congregation” mean bear or remove?",
-    "sides": [
-     {
-      "position": "Remove or bear away, as the Septuagint, Chaldee and Syriac render it",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Bear, with the Vulgate and the Reformers: the priest by eating the victim actually took the sin away",
-      "holders": [
-       "the Vulgate (as reported by Ellicott)",
-       "Wesley"
+       "Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "Alone turns the incident into a lesson about teaching, that the ablest master’s labour is fruitless without obedient scholars of retentive memory, and that God’s repetitions are not superfluous since we do not understand what we seem to understand."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the goat that was burnt",
-   "anger at the survivors",
-   "bearing the iniquity"
+   "the goat of the sin offering burnt",
+   "Moses angry",
+   "blood not brought into the sanctuary",
+   "to bear the iniquity of the congregation"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -662,16 +497,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.12
    }
   }
  },
  "19": {
   "voices": [
-   "John Gill",
    "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
-   "Charles Ellicott"
+   "John Gill"
   ],
   "range": "19-20",
   "pericope_label": "And Aaron said unto Moses, Behold, this day have they offered their sin offering and their burnt offering before the Lord; and such things have befallen me: and if I had eaten the sin offering to day, should it have been accepted in the sight of the Lord? And when Moses heard that, he was content.",
@@ -679,64 +518,53 @@
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Put the excuse into direct speech and call it appropriate and dignified, then turn from the case to the principle, that God has given human nature the privilege of weeping and ordained that tears should be the outlets of our sorrows; and close on the warning that he will not suffer human institutions to take the place of his own prescribed worship, while allowing that Aaron sincerely aimed at pleasing God, who is not extreme to mark what is done amiss."
+    "summary": "Clarke, Poole and Wesley: a dignified, fatherly reply; the substance done, a circumstance mistaken."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Trace the shape of Aaron's excuse and find it carefully built &mdash; first that everything else that day was done in strict accordance with the ritual, then the calamity that unfitted the survivors, then the submission that eating would not have been acceptable; and read the contentment of Moses as a remarkable instance of humility and of the human side of his nature, noting the tradition that ascribes the mistake to him rather than to Aaron."
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch, Jamieson, Fausset and Brown: Aaron answered for his sons, and Moses rested content."
    },
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Explain why Aaron answers a charge laid against his sons, being sensible that he was pointed at and that the blame lay as much on him; and observe that the case had a real difficulty in it, the flesh of a sin offering being sometimes to be eaten and sometimes burnt, so that a first offering made the mistake easy &mdash; which may be why the goat was sought so diligently."
+    "summary": "Henry: affliction does not remove natural affection; acceptance with God is the aim."
    }
   ],
   "debates": [
    {
-    "question": "Whose was the mistake?",
+    "question": "Why did Aaron not eat the sin offering?",
     "sides": [
      {
-      "position": "Aaron's, excusable through grief and through the genuine difficulty of a first sin offering",
+      "position": "His grief, which rendered a meal unacceptable",
       "holders": [
+       "Clarke",
+       "Poole",
+       "Wesley",
        "Gill",
-       "Wesley"
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Moses', who spoke hastily and acknowledged it &mdash; as Jewish tradition has held from time immemorial",
+      "position": "The solemn warning against their remaining sin, not the grief",
       "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "An irregularity justified in a measure by necessity, which God did not punish and Moses did not press",
-      "holders": [
-       "Clarke"
+       "Keil and Delitzsch"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Alone reports the Palestinian Chaldee paraphrase in which Moses sends a herald through the camp to announce that it was he from whom the law had been hid, and his brother Aaron who brought it to his remembrance."
-   },
-   {
-    "voice": "Adam Clarke",
-    "note": "Alone turns from the case to a theology of tears, that God has given human nature the privilege of weeping and ordained that tears should be the outlets of our sorrows and tend to exhaust the cause from which they flow."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Aaron’s answer",
-   "a father’s grief",
-   "and Moses was content"
+   "such things have befallen me",
+   "Moses content",
+   "grief and a holy meal",
+   "who made the mistake"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-22",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -755,7 +583,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.25
+    "expansion": 0.28
    }
   }
  }

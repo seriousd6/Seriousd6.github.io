@@ -1,16 +1,15 @@
 {
  "1": {
   "voices": [
-   "John Gill",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Matthew Poole",
    "John Wesley",
-   "Keil and Delitzsch"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Matthew Henry"
   ],
   "range": "1-6",
   "pericope_label": "The eighth day: the offerings appointed and the glory promised",
@@ -18,59 +17,56 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill weighs the Jewish datings of the eighth day and settles with Aben Ezra for the eighth of Nisan, the day after the anointing of Aaron and his sons. Calvin sets out the architecture of the whole chapter before entering it: the earlier part shows how Aaron, after seven days' initiation, began the work entrusted to him, the second how the sacrifices were approved by a divine miracle that ratified the priesthood God had instituted. He also stops on something easy to pass over, that Moses, never appointed priest by any solemn rite, was the one who sanctified the others, so that the authority and efficacy of the outward sign should be seen to rest in God alone. On the promise of the appearing he holds that though Moses seems to address the whole people he speaks especially to Aaron's sons, for whom it was no common aid to faith that their office should be sealed by God himself."
+    "summary": "Calvin and Gill: the office is begun on the eighth day under God's command; Gill weighs the datings of the day."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry finds the timing instructive. The priests had not one day's respite to receive the compliments of their friends but were employed the very next day, a sign they were not ordained to be idle; he that desires the office of a bishop desires a good work, which must be looked at more than the honour and the benefit, and God's spiritual priests have constant work cut out for them. On the calf he reports the Jewish writers' suggestion that it was chosen to remind Aaron of his sin in making the golden calf, by which he had rendered himself for ever unworthy of the priesthood and on which he had reason to reflect with sorrow in all his atonements. And he presses the pastoral consequence of Aaron sacrificing for himself first: those who have care of other souls must look to their own first, since we cannot expect acceptance in prayer for others while unreconciled ourselves, a charity that must begin at home though it must not end there."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Jamieson, Fausset and Brown and Keil and Delitzsch: the elders as witnesses, the calf for the priest's own sin, the offerings unable to ensure perfection."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke supports the symbolism of the eighth day from Ainsworth with a run of parallels, circumcision, young beasts, those unclean by leprosy, all imperfect for seven days and perfected on the eighth. On the calf he observes that no formal atonement for the golden calf had yet been made, which is what makes the traditional explanation probable. He also notices a difficulty in the animal named for the people, since the law elsewhere requires a young bullock for the sin of the congregation and a kid for a ruler's, and suspects this offering may have been meant for the elders themselves, though he allows the commoner solution that the earlier law was for a particular sin and this for sin in general. Wesley repeats the golden-calf explanation almost word for word, gives the same solution to Clarke's difficulty, and notes that the Hebrew of the promise says the Lord hath appeared, speaking of a thing to come as though it were past, which is frequent in scripture and gives the more assurance."
+    "summary": "Clarke and Wesley: the eighth day as the day of perfecting, the kid and the calf, and the glory to appear."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott puts the eighth day most neatly: as newly-born children remain seven days unclean and enter the covenant privileges of the congregation on the eighth, so the newly-created priests, after a purging of seven days, began their sacred duties on that symbolical day. He identifies the company exactly, the elders summoned here being the same representatives who attested the consecration, now called to witness the priests entering on their active duties, and later called the children of Israel because they act for the people, which is why the Greek version renders the phrase elders in that place too. On the calf he makes the traditional reading evidential rather than merely edifying: this is the only instance in which a calf is appointed for a sin offering, the offerer commanded to bring it is Aaron, and the reading is so old that the ancient Chaldee version already expresses it. He suggests that Aaron sacrificed for himself first to expiate whatever pride he might have fostered at being so distinguished."
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the priests set to work at once; our best services need washing in Christ's blood."
    }
   ],
   "debates": [
    {
-    "question": "Why does the people's sin offering here differ from the animal the law requires elsewhere?",
-    "positions": [
+    "question": "Was the calf of verse 2 meant to recall the golden calf?",
+    "sides": [
      {
-      "position": "the offering may have been intended for the elders themselves rather than the congregation",
+      "position": "Yes, as Jewish tradition and the Chaldee version hold",
       "holders": [
-       "Adam Clarke"
+       "Ellicott",
+       "Clarke",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "the earlier law was for a particular sin, this for sin in general",
+      "position": "It was for all his sins, not that sin only",
       "holders": [
-       "Adam Clarke",
-       "John Wesley"
+       "Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Calvin",
-    "note": "observes that Moses, who was never appointed priest by any solemn rite, is the one who consecrates the priests, so that the efficacy of the outward sign rests in God alone"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "why the priests began on the eighth day",
-   "the calf that recalled the golden calf",
-   "the priest atoned for before he atones for others"
+   "the eighth day",
+   "the calf for the priest himself",
+   "the kid for the people",
+   "the glory to appear"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -89,22 +85,20 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.11
    }
   }
  },
  "7": {
   "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Calvin",
+   "Adam Clarke",
+   "Matthew Poole",
    "John Wesley",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "John Gill",
    "Matthew Henry"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
   ],
   "range": "7-13",
   "pericope_label": "Aaron's own sin offering and burnt offering",
@@ -112,224 +106,36 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill, like Ellicott, stops on Aaron's waiting to be told, not approaching the altar until Moses called him. Calvin takes the deeper argument furthest. The apostle justly infers from a high priest who must atone for himself that the legal priesthood was weak and merely typical, for none can be a true peace-maker but one who, relying on his own perfect innocence, presents himself before God to obtain pardon for others, and who, being pure from every blemish, requires no expiation for himself. The rite that qualified Aaron is thus the same rite that exposed the limits of his office."
+    "summary": "Calvin and Gill: the priest must first plead for himself, which marks the legal priesthood as typical and weak."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Keil and Delitzsch: called by Moses, the order of the offerings, the blood on the altar horns only."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke, Poole and Wesley: the order shows the imperfection of the Levitical law and the need of favoured ministers."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry watches what Aaron actually did and finds two things in it. He slew the victim with his own hands, doing the work of the inferior priests, since great as he was he must think nothing below him that he could do for God's honour; and as Moses had shown him how to do it, so he showed his sons, that being the best way of teaching and the way parents should instruct their children. Henry also notes that all this was done besides the burnt sacrifice of the morning, and draws from it that our accustomed devotions, morning and evening, alone and in our families, must not be omitted on any pretence: whatever is added, these must not be diminished. On what fire consumed Aaron's offerings he canvasses three views and then proposes a fourth of his own, that the fire from the Lord fastened on what was already there and put out the fire Aaron had kindled, as a greater fire puts out a less, consuming suddenly what the lesser would have consumed slowly."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke states the inference briefly, that the high priest's needing to atone for himself first showed the imperfection of the Levitical law. Wesley gives it a pastoral edge: first for thyself, otherwise thou art unfit to do it for the people, God teaching us both the deficiency of that priesthood and how needful it is that ministers stand in his favour themselves if their ministrations are to be acceptable and profitable. On the blood Wesley draws the sharpest distinction of the three who explain it, that in the earlier law the priest is supposed complete in his office whereas here he is but entering it, and must sanctify himself at the brazen altar before he can be admitted where the altar of incense stands. He holds the fire used to have been ordinary fire, adds that it was lawful because done at the command of Moses, and observes that nothing is expressly said to be consumed by the heavenly fire except the burnt offering with its fat."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott draws the conclusion from Aaron's waiting: though now the installed high priest, he did not approach the altar till Moses called him, showing the representatives of the people that he had not taken the honour to himself but held it by the call of God through Moses, which is the apostle's own point. He explains, with Wesley, why the blood never entered the holy place, Aaron simply putting some on the horns of the brazen altar as Moses had at the consecration, because though high priest he had no access to the sanctuary until this sacrifice qualified him; and he takes the fire to have been ordinary, the miraculous fire not issuing until the people's burnt offering was made. Keil supplies the order of the three offerings and the reason for it, an explanation that governs the rest of the chapter: the sin offering first, removing the estrangement from a holy God which sin had caused and clearing the hindrances to approach; the burnt offering next, as the expression of the expiated person's complete surrender; the peace offering last, at once thanksgiving for mercy received and a seal of covenant fellowship in the sacrificial meal."
+    "summary": "Henry: Aaron did the work with his own hands; accustomed devotions must not be omitted."
    }
   ],
   "debates": [
    {
-    "question": "What fire consumed Aaron's own sin offering and burnt offering?",
-    "positions": [
+    "question": "For what sin did the high priest's atonement make atonement for the people?",
+    "sides": [
      {
-      "position": "ordinary fire, the miraculous fire not issuing until the people's burnt offering was made",
+      "position": "The golden calf, committed by Aaron and the people together",
       "holders": [
-       "Charles Ellicott",
-       "John Wesley"
+       "Ellicott"
       ]
      },
      {
-      "position": "the fire from the Lord fastened on what was there and put out the fire Aaron had kindled, as a greater fire puts out a less",
-      "holders": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Keil",
-    "note": "reads the fixed sequence of sin, burnt and peace offering as a single argument about approach, surrender and fellowship, and it governs the remainder of the chapter"
-   }
-  ],
-  "themes": [
-   "no man taketh this honour unto himself",
-   "the priest who must first be atoned for",
-   "what fire consumed the offerings"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.23
-   }
-  }
- },
- "14": {
-  "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Wesley",
-   "Adam Clarke",
-   "John Calvin"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown",
-   "Matthew Henry"
-  ],
-  "range": "14-22",
-  "pericope_label": "The people's offerings, the daily sacrifice, and the priestly blessing",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill explains what the peace offerings were for, that the people might feast and be glad that atonement had been made for their sins and their gifts accepted of God, and he sets down the rabbinic prescriptions for the posture of blessing in some detail, the hands raised to the shoulders in the provinces and above the head in the sanctuary, the fingers parted so as to leave five spaces, the palms turned toward the earth. Calvin states most fully what the gesture meant. It was a kind of application of the sacrifice, so that the people might know God was reconciled to them through the priest as their mediator and surety, and when by lifting up their hands the priests testified of God's fatherly favour their commission was ratified and made efficacious. He finds a memorable instance in the chronicler, where the priests and Levites blessed the people and their prayer came up to God's holy dwelling place, and sees the fulfilment of the type in Christ, who is not only the source and cause of blessing but publishes it by the gospel with effect."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley states in a line the principle behind the morning sacrifice being offered first: God will not have his ordinary and stated service swallowed up by the extraordinary. He reads the posture of blessing as signifying both whence Aaron expected the blessing and his hearty desire of it for the people, and insists that blessing was an act of his priestly office no less than sacrificing. Clarke supplies the form of words from Numbers and then states the purpose of the whole day's work: the sacrifices were made not to confer any obligation on God, but to make atonement for sin and to engage him to dwell among his worshippers and influence them."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott follows the ritual detail by detail. On the washing and burning he observes that no special fire was to be kindled for the burnt offering, which was laid on top of the sin offering already burning; at the turn to the people's sacrifices he marks the transition exactly, that being reconciled to God by the atoning sacrifice offered for his own share in the sin, Aaron was now qualified to offer the sin offering of the people and conducted its ritual just as he had conducted his own. He gives the practical shape of the daily offering too, that Aaron began his priestly functions with the daily morning sacrifice, which took precedence of all others and was never superseded by additional ones. On the blessing he reports the ancient practice as a living one, the descendants of Aaron pronouncing this benediction upon the congregation in the synagogue to this day, obliged in accordance with the words here to turn their faces to the people, and joining thumbs and forefingers so as to produce a triple division of the hand. Keil summarises the remaining stages, the burnt offering presented in the prescribed manner, the meat offering, the peace offerings of bullock and ram with the blood sprinkled round about, and the breasts and right shoulder waved before the Lord."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What did the lifting up of the priest's hands signify?",
-    "positions": [
-     {
-      "position": "an application of the sacrifice, by which the priests' commission to declare God reconciled was ratified and made efficacious",
-      "holders": [
-       "John Calvin"
-      ]
-     },
-     {
-      "position": "whence Aaron expected the blessing, and his hearty desire of it for the people",
-      "holders": [
-       "John Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Ellicott",
-    "note": "reports the Aaronic benediction not as an antiquity but as a rite still performed in the synagogue, down to the position of the hands and the turning of the face toward the people"
-   }
-  ],
-  "themes": [
-   "the daily sacrifice not swallowed up by the extraordinary",
-   "the lifting up of the priest’s hands",
-   "blessing as an act of the priestly office"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.32
-   }
-  }
- },
- "23": {
-  "voices": [
-   "John Gill",
-   "Keil and Delitzsch",
-   "Matthew Henry",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Wesley"
-  ],
-  "range": "23",
-  "pericope_label": "Moses and Aaron go in, and the glory appears",
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill offers the reasons tradition gives for the entry, Jarchi's that Moses went in to teach Aaron the business of the incense, and the Targum's that he went in to pray for the people and for the appearance that had been promised them, with Aben Ezra's addition that fire might descend on the sacrifices as a token of acceptance. Calvin notices the change of subject in the verse, that what was said of Aaron alone in the previous verse is now ascribed to Moses also, and for a different reason, since though Moses was God's prophet, Aaron in right of his office was the only mediator. He also allows the clause about the glory to be read either as a statement complete in itself or as running straight on into what follows, in which case the account of the consuming of the sacrifice is its exposition, and God appeared precisely when he sent forth the fire."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry draws the inference the whole day has been building toward. The glory appeared not while the sacrifices were in offering but when the priests prayed, and it was when Moses and Aaron concurred in praying that the people had what they had been waiting for; God's manifestations of himself, of his glory and grace, are commonly given in answer to prayer, as when Christ was praying and the heavens were opened. What the appearance was he will not say, only that it carried its own evidence along with it. His figure for it is the one that stays: the glory which had filled the tabernacle now showed itself at the door to those who attended there, as a prince shows himself to the expecting crowd, to gratify them; and those who diligently attend upon God in the way he has appointed shall have such a sight of his glory as shall be abundantly to their satisfaction."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke supposes that Moses accompanied Aaron into the tabernacle to show him how to offer the incense, prepare the lamps and the perfume, and adjust the shewbread. Wesley says the same and then defines the verb that follows: to bless is to pray to God for his blessing upon them, and here particularly for his gracious acceptance of these and all succeeding sacrifices and for his signification of it by some extraordinary token, which is exactly what followed. He takes the glory to have been either a miraculous brightness shining from the cloudy pillar or else a glorious and visible discovery of God's gracious presence and acceptance of the present service."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott gives the fullest account of the errand. The sacrifices being ended, there still remained the burning of the incense on the golden altar within, so Aaron, conducted by Moses, left the court where the altar of burnt offering stood and went into the holy place; and Moses, having already delivered to him the charge of everything connected with the sacrifices in the court, now committed to him the care of the things within the sanctuary as well, showing him how to offer the incense, how to arrange the shewbread, how to light and trim the lamps. He preserves the words tradition gives the blessing, from the Chaldee version of the Pentateuch, that the word of the Lord accept your sacrifice with favour and remit and pardon your sins, and takes the glory for the cloudy pillar in a more luminous appearance, visible in greater effulgence to all the people who witnessed the installation. Keil dissents from both halves of the usual account: not to offer incense, which would undoubtedly have been mentioned, nor yet for the special purpose of praying for the manifestation of the glory, but to introduce Aaron into the sanctuary in which he was henceforth to serve the Lord and to present him to the Lord, though there can be no doubt that they prayed there for the right discharge of the office entrusted to them."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did Moses go into the tent with Aaron?",
-    "positions": [
-     {
-      "position": "to instruct him in the service of the sanctuary — the incense, the shewbread, the lamps",
-      "holders": [
-       "John Gill",
-       "Adam Clarke",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "to pray for the promised manifestation of the divine presence",
-      "holders": [
-       "John Gill",
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "to introduce Aaron into the sanctuary and present him to the Lord; not to offer incense, which would have been mentioned",
+      "position": "The guilt the high priest brought on the nation as its head",
       "holders": [
        "Keil and Delitzsch"
       ]
@@ -337,21 +143,144 @@
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Calvin",
-    "note": "notes that the blessing is here ascribed to Moses as well as Aaron, though Aaron alone was mediator by right of office, and reads the appearing of the glory as continuous with the fire of the next verse"
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the glory given in answer to prayer",
-   "what was done inside the tent",
-   "the blessing pronounced on coming out"
+   "first for himself",
+   "called, not self-appointed",
+   "the order of the offerings",
+   "the morning sacrifice not omitted"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.16
+   }
+  }
+ },
+ "14": {
+  "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "John Calvin",
+   "Adam Clarke"
+  ],
+  "range": "14-22",
+  "pericope_label": "The people's offerings, the daily sacrifice, and the priestly blessing",
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott and Jamieson, Fausset and Brown: Aaron reconciled first, then offered the people's sacrifices in the same manner and preceded by the daily offering."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin, Gill and Poole: the lifted hand as the application of the sacrifice, a type fulfilled in Christ."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley: the sacrifices that God's glory might appear; Aaron a type of the blessing Christ."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the people's offering after his own",
+   "the daily offering first",
+   "the peace offering feast",
+   "the blessing from the altar"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "23": {
+  "voices": [
+   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Gill"
+  ],
+  "range": "23",
+  "pericope_label": "Moses and Aaron go in, and the glory appears",
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill: the miracle as God's seal on the legal priesthood; Christ and the law agree in the blessing."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown: Moses introduced Aaron into the sanctuary, prayer there, and the glory as a flash of light from the cloud."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: God's manifestations are commonly given in answer to prayer."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Moses and Aaron in the tabernacle",
+   "the seal on the priesthood",
+   "glory in answer to prayer",
+   "the appearing of the glory"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -370,52 +299,71 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.22
+    "expansion": 0.13
    }
   }
  },
  "24": {
   "voices": [
-   "John Gill",
    "Adam Clarke",
    "Charles Ellicott",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry"
   ],
   "range": "24",
   "pericope_label": "Fire from before the Lord",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill canvasses both of the open questions. On whence the fire came he allows either heaven or the holy of holies, where the symbol of the divine presence was and Jehovah had now taken up his residence. On what it consumed he sets two incompatible accounts side by side: Aben Ezra's, that the burnt offering means Aaron's and the people's and the daily sacrifice together, since the text has said the morning burnt offering was besides these, with the fat of the calf and ram of Aaron and of the goat and ox and ram of the people, which though laid on the altar as each was offered were on this view not burnt until now; and Bishop Patrick's, that the offering of all these sacrifices had taken up the whole day from the morning sacrifice until the evening, that what was consumed here was the evening burnt offering, and that all the rest had been burnt with common fire and this alone with fire from the Lord."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Keil and Delitzsch and Jamieson, Fausset and Brown: the fire from before the Lord as a sign of acceptance and God's residence, consuming sacrifices already on the altar."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke breaks the people's response into three: the miracle was done in such a way as gave them the fullest conviction of its reality; they exulted in the thought that the God of almighty power had taken up his abode among them; and they prostrated themselves, intimating the deep sense they had of his goodness, of their own unworthiness, and of the obligation they were under to live in obedience to his will. He follows the fire down the history, carefully preserved among the Israelites till the time of Solomon, when it was renewed, and continued among them until the Babylonish captivity, and reads it as the emblem of the Holy Spirit: as no sacrifice was acceptable that had not been seasoned by this fire, so no soul can offer acceptably but through the influences of the Divine Spirit; and if we hope to see him as he is, we must resemble him. Wesley locates the fire as from the place where God was in a special manner present, either from heaven or from the holy of holies, notes that it was to be carefully kept and never suffered to lapse and was therefore carried in a peculiar vessel on their journeys, and reads it forward in a sentence: thus the Spirit descended in fire upon the apostles, so ratifying their commission as this ratified that of the priests, and the descent of this holy fire into our souls, to kindle in them devout affections and such a holy zeal as burns up all unholiness, is a certain token of God's gracious acceptance."
+    "summary": "Clarke and Wesley: the fire as the emblem of the Spirit, a figure of good things to come."
    },
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Ellicott catches what made the sight unmistakable: the victims that ordinarily continued smouldering on the altar all the day and all the night were consumed suddenly, in the people's sight, by flashes of fire sent out from the luminous cloud. He lists the later occasions on which God testified his acceptance by the same token, the offering of Gideon, Elijah's on Carmel, and Solomon's at the dedication of the Temple, and reports the tradition that the fire which thus issued from the immediate presence of God continued to be nourished on the altar with fuel especially provided by the congregation, and so constituted the perpetual fire. In the people's shout he hears the words the chronicler records at the dedication, when the sons of Israel saw how the fire came down and the glory of the Lord shone upon the house, and bowed themselves with their faces to the ground and praised the Lord, for he is good, for his mercy endureth for ever."
+    "summary": "Henry: fire as acceptance of the atonement and the descent of grace in the soul."
    }
   ],
-  "debates": [],
-  "outliers": [
+  "debates": [
    {
-    "voice": "Gill",
-    "note": "reports two irreconcilable accounts of what the fire consumed without choosing between them — Aben Ezra's, that it took all the day's burnt offerings and fat at once, and Bishop Patrick's, that it took only the evening sacrifice, the rest having been burnt with common fire"
+    "question": "What did the fire consume?",
+    "sides": [
+     {
+      "position": "The burnt offering of Aaron, of the people and of the daily sacrifice",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "The evening burnt offering, the other sacrifices being burnt with common fire",
+      "holders": [
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
    }
   ],
+  "outliers": [],
   "themes": [
    "fire from before the Lord",
-   "the perpetual fire and its later history",
-   "the shout and the falling on their faces"
+   "the emblem of the Spirit",
+   "the shout and the fall on faces",
+   "the perpetual fire"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-20",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -434,7 +382,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.3
    }
   }
  }
