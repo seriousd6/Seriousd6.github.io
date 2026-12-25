@@ -1,72 +1,52 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "C.I. Scofield"
   ],
   "range": "1-2",
   "pericope_label": "Son of man, write thee the name of the day, even of this same day: the king of Babylon set himself against Jerusalem this same day",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the day of the week and of the month."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads notice given at the very time of the siege. Poole reads a date set down so that it may be proved."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the ninth year of Zedekiah and the prophet in Babylon. Clarke reads the very day announced to the captives."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "prevalence": "majority",
+    "summary": "Ellicott reads the day the investment was completed and kept afterwards as a fast. Jamieson, Fausset and Brown read the exact day as proof of the prophet's mission. Keil and Delitzsch read the siege revealed on the Chaboras. Scofield glosses the tenth month as January."
    }
   ],
-  "debates": [
-   "Whose ninth year is meant",
-   "How the news reached the prophet",
-   "Why the date was to be written down"
-  ],
-  "outliers": [
-   "Gill and Wesley reckon the year from the captivity of Jehoiachin, which coincided with the reign of Zedekiah, so that it may be named either way",
-   "Ellicott rejects outright the supposition that tidings reached the prophet in the ordinary way, since the verse insists he knew on the day it happened",
-   "Henry takes the memorandum as a means of confirming the commission of the prophet, since one right in his news may be inferred right in his predictions",
-   "Keil and Delitzsch say the exiles and the besieged alike were to learn from the time and the result that the destruction was not to be ascribed to chance"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A day afterwards kept as a fast",
-   "Days named only by their numbers",
-   "A campaign expected against one city and opened against another",
-   "Private sorrow said to be absorbed in public calamity"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "write the name of the day",
+   "the king of Babylon set himself against Jerusalem",
+   "the ninth year, tenth month"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -83,17 +63,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "3-14",
   "pericope_label": "Woe to the bloody city, to the pot whose scum is therein, and whose scum is not gone out of it! bring it out piece by piece; let no lot fall upon it",
@@ -101,51 +83,37 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the bloody city and the Chaldean army as the great pile."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the wealthy and warlike gathered in the city, and a verse that ratifies all."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the chief inhabitants fled into Jerusalem and the bones of the murdered innocents. Clarke reads the pot as Jerusalem, the good pieces as the king and his family, and the divided counsels as fuel."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads a spoken parable, rust on the city itself, and God making the open blood conspicuous. Jamieson, Fausset and Brown read the people's proverb turned back on them, poisonous scum and a leprous house to be destroyed."
    }
   ],
-  "debates": [
-   "Whether the parable was acted or only spoken",
-   "What the bones under the cauldron are",
-   "What the word rendered scum means"
-  ],
-  "outliers": [
-   "Ellicott holds the passage was not a symbolical action but a parable spoken, and that the cauldron carries the article because the people had themselves called their city one",
-   "Ellicott refuses to force the sense of the bones and translates literally, leaving the ambiguity of the original as to whether they are burned on the fuel or used as it",
-   "Wesley takes the bones as those of innocents murdered in the city rather than as refuse of the cauldron",
-   "Ellicott reports that the word for scum occurs five times here and nowhere else, and follows the old Greek version in giving rust"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A city that had boasted of being a cauldron taken at its word",
-   "Blood laid on bare rock and left uncovered",
-   "Judgments that were partial before and complete now",
-   "A purification of metal vessels read as the destruction of a city"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the boiling pot",
+   "the bloody city",
+   "scum in the pot",
+   "the blood on the rock"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -162,73 +130,57 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "15": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "15-18",
   "pericope_label": "Son of man, behold, I take away from thee the desire of thine eyes with a stroke: yet neither shalt thou mourn nor weep, neither shall thy tears run down",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads a wife of amiable disposition and mourning customs for the dead."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the last of the prophecies against Jerusalem before the news of its fall. Poole reads the loss as the Lord taking her to himself."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads a sudden stroke by God's hand. Clarke reads a grief too great for tears and the wife as a type of the city."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads a sudden death on the same day, the tire as an ordinary head covering, and the morning and evening sequence. Jamieson, Fausset and Brown read the wife as the sanctuary and the forbidding of loud mourning as typical of universal ruin."
    }
   ],
-  "debates": [
-   "Whether the tire of the head is priestly or ordinary dress",
-   "Why a priest allowed to mourn his nearest is forbidden here",
-   "Whether the tearless grief is a sign or a description"
-  ],
-  "outliers": [
-   "Ellicott doubts the priestly dress was used in captivity, since the peculiar garments were worn only on duty, and stresses that priests were expressly allowed to mourn their nearest, so that the prophet is made an exception",
-   "Clarke reads the prohibition as describing a grief too deep for tears rather than only as a sign",
-   "Ellicott reconstructs the sequence of a single day, the parable in the morning, the warning after it, the death at evening and the questions the next morning",
-   "Clarke takes the wife as a type of the city, her death representing its destruction"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Light cares said to speak while heavy ones are silent",
-   "Bread sent by neighbours to a house of mourning",
-   "A married state defended as agreeing with the prophetic office",
-   "A companion who shared griefs called a happiness in captivity"
+   "the desire of thine eyes",
+   "the death of Ezekiel's wife",
+   "make no mourning",
+   "the wife as a sign"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -246,18 +198,19 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "19": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown"
   ],
   "range": "19-27",
   "pericope_label": "In that day shall thy mouth be opened to him which is escaped, and thou shalt speak, and be no more dumb: and thou shalt be a sign unto them",
@@ -265,52 +218,37 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads the people asking seriously or in derision."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads an answer sent by word and by letter, and secret sorrow before tyrannical masters."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the temple as the excellency of their strength, cast off to the heathen. Clarke reads the fugitive of Ezekiel 33:21."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott reads the object of love, a sanctuary profaned by Gentiles, inward pining, and the prophet's long silence ended by a fugitive. Jamieson, Fausset and Brown read the temple as their pride and ordinary mourning suspended by the general calamity."
    }
   ],
-  "debates": [
-   "Whether the people asked seriously or in derision",
-   "How long the silence of the prophet lasted",
-   "What profaning the sanctuary means"
-  ],
-  "outliers": [
-   "Gill allows both a serious question and a mocking one, since the people had reason to think the conduct of the prophet was not want of affection",
-   "Ellicott makes the silence almost two years, from the investment of the city to the news of its fall; Wesley counts eighteen months",
-   "Ellicott holds the profaning lies not merely in the destruction but in the manner of it, the Gentiles entering the most sacred precincts and carrying off the vessels",
-   "Ellicott marks a structural break here, the following collection being arranged by nation rather than chronologically, with a markedly more consolatory tone after the fall"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A prophet who was himself the sign as well as its speaker",
-   "The same preposition traced through two threatenings",
-   "A last hope resting on the safety of a building",
-   "Travelling dress worn instead of mourning"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "what these things are to us",
+   "the sanctuary profaned",
+   "ye shall not mourn nor weep",
+   "a fugitive shall come"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -327,8 +265,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }

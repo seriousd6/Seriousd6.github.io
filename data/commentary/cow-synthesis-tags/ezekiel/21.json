@@ -1,69 +1,50 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "1-7",
   "pericope_label": "Behold, I am against thee, and will draw forth my sword out of his sheath, and will cut off from thee the righteous and the wicked",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads an explanation of the forest fire and a woman in travail."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads a key to the figures and a call to study plainness. Poole reads the people's self-confidence rebuked and tidings of the Chaldean march."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the righteous involved in public calamities. Clarke reads the chapter as the prophecy explained in the plainest language, and the prophet as a sign."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads the plain naming of Jerusalem, a sword not sheathed till its work is done, and the breaking of the loins as prostration. Jamieson, Fausset and Brown read the holy places as parts of the temple, and the righteous cut off outwardly but blessed in discipline."
    }
   ],
-  "debates": [
-   "Whether the righteous suffer with the wicked in kind or only in appearance",
-   "What it means that the sword shall not return any more",
-   "Why the parable of the preceding chapter is restated plainly"
-  ],
-  "outliers": [
-   "Henry insists the graces and comforts of God make a great distinction where his providence seems to make none",
-   "Clarke argues that had none but the wicked been carried away their case would have been hopeless, with none left to preach repentance or reprove sin",
-   "Ellicott sets this sword against earlier judgments arrested in mercy, the scabbard taken back while the work was incomplete",
-   "Wesley states plainly that the righteous are commonly involved with others in public calamities"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Zion battered with her own artillery",
-   "No man ever complaining of getting to heaven too soon",
-   "A sigh held until the girdle of the loins breaks",
-   "A prophet ridiculed for grieving in public"
-  ],
-  "excluded_voices": [
-   "John Calvin"
+   "set thy face toward Jerusalem",
+   "I am against thee",
+   "cut off the righteous and the wicked",
+   "sigh with the breaking of thy loins"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -81,77 +62,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.01
    }
   }
  },
  "8": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "8-13",
   "pericope_label": "A sword, a sword is sharpened, and also furbished: it is sharpened to make a sore slaughter; it is furbished that it may glitter",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads a sword prepared by God and the sceptre ceasing until the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads another prophecy of the sword, affecting and intricate. Poole reads a nearer, plainer sword for slaying and a sacrifice to justice."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the son and rod of iron of Psalm 2. Clarke reads the rod of my son as Israel."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads the rod of my son from Genesis 49:9-10 and a hearer's objection that the promise to Judah is sure. Jamieson, Fausset and Brown read God's sword wielded by the Chaldeans, with no more regard for the sceptre of Judah."
    }
   ],
   "debates": [
-   "Whether the rod of my son is the object or the subject of the clause",
-   "Whether the sword in view is the Chaldean or the Roman",
-   "What the trial of the thirteenth verse means"
+   {
+    "question": "What is \"the rod of my son\"?",
+    "positions": [
+     {
+      "position": "Israel, called out of Egypt as God's son.",
+      "held_by": [
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Judah's sceptre promised in Genesis 49:9-10.",
+      "held_by": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The rod of iron given to the Son, the sword itself.",
+      "held_by": [
+       "John Wesley"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott makes the clause an objection put into the mouth of the hearer, that the promise to Judah is sure whatever power rises against it",
-   "Clarke reads the same clause the other way, as the sword despising the power of the people God called his son",
-   "Ellicott admits the original is obscure in its extreme brevity and that the versions have changed the text without improvement",
-   "Henry answers the fear that the sword will exceed its commission by insisting it is a trial and no more than a trial"
-  ],
+  "outliers": [],
   "themes": [
-   "A sword rubbed bright after rusting in the scabbard",
-   "A passage of Homer on a god smiting his thighs",
-   "An axe boasting itself against the one who hews with it",
-   "Princes whose dignity is no security"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "a sword, a sword is sharpened",
+   "should we then make mirth",
+   "the rod of my son",
+   "smite upon thy thigh"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -168,76 +155,57 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "14": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "14-20",
   "pericope_label": "Also, thou son of man, appoint thee two ways, that the sword of the king of Babylon may come: both twain shall come forth out of one land",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill gives three readings of the third doubling and reads God's hands smiting for his justice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads two roads drawn on a paper and the king pausing at the fork. Poole will not search out the three, and reads the sword searching privy chambers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads the sword kept sharp in the scabbard. Clarke reads three invasions and the sword prospering on every side."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads an intensified sword, the sword addressed as a host, and the king's choice overruled by the Lord. Jamieson, Fausset and Brown read a threefold calamity, the sword's whirling glance, and God smiting his hands."
    }
   ],
-  "debates": [
-   "What the word rendered the point of the sword means",
-   "Whether the word rendered slain means killed or overthrown",
-   "What the doubling of the sword the third time counts"
-  ],
-  "outliers": [
-   "Ellicott renders the rare word as the glance or the whirl of the sword and the multiplied ruins as multiplied stumbling blocks",
-   "Clarke counts three campaigns of the king of Babylon, against Jehoiakim, Jeconiah and Zedekiah, and takes the word for slain as meaning soldier",
-   "Ellicott insists the two ways are seen in vision, since the roads from Babylon would run together for many hundred miles",
-   "Ellicott corrects choose thou a place to make a hand, a finger-post set up to direct the king on his march"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A sword addressed as a host and told to close ranks right and set itself left",
-   "A sword kept wrapped so that it might not be blunted",
-   "Politics that leave a conqueror at a loss",
-   "Gates of cities, palaces and private houses alike"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the sword doubled the third time",
+   "the point of the sword against all their gates",
+   "go thee one way or other",
+   "two ways for the sword of Babylon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -255,17 +223,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "21": {
   "voices": [
    "John Gill",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch"
   ],
   "range": "21-27",
   "pericope_label": "For the king of Babylon stood at the parting of the way, at the head of the two ways, to use divination",
@@ -273,52 +244,37 @@
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads divination overruled by providence and no king of David's line until Shiloh."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads an idolatrous king guided by the overruling providence of God."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads arrows drawn from a quiver and the Messiah's incontestable right. Clarke reads divination by arrows, images and entrails and the Son of David as he whose right it is."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads divination overruled by a higher power, the mitre as high priest's, and the Messiah as the end of the overturning. Jamieson, Fausset and Brown read the unfaithful oath as a type, and mitre and crown to be united in the Messiah. Keil and Delitzsch read the abolition of priesthood and monarchy, and the Messiah as him to whom the right belongs."
    }
   ],
-  "debates": [
-   "Whether the diadem is the royal crown or the priestly mitre",
-   "Who calls the iniquity to remembrance, God or the king of Babylon",
-   "What the threefold overturning counts",
-   "Whether the liver was read for omens or inspected for soundness"
-  ],
-  "outliers": [
-   "Ellicott holds that the word rendered diadem is everywhere else the mitre of the high priest, so that the priestly office fell with the royal",
-   "Ellicott prefers shook his arrows to made his arrows bright, and calls the rite simply one form of casting lots",
-   "Clarke thinks the liver was inspected only to show whether the victim was sound, a diseased animal being a bad omen",
-   "Gill takes the threefold overturning for the utter abolition of the kingly power rather than for three generations"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "Three headless arrows drawn from a bag",
-   "A rite of divination outlawed by the Koran",
-   "This not this, read as an utter change of the whole existing state",
-   "A prophet permitted to call a king wicked"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "divination at the parting of the way",
+   "profane wicked prince",
+   "remove the diadem",
+   "until he come whose right it is"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -335,73 +291,57 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "28": {
   "voices": [
-   "Matthew Henry",
    "John Gill",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "28-32",
   "pericope_label": "And thou, son of man, prophesy and say, Thus saith the Lord God concerning the Ammonites, and concerning their reproach",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Gill"
-    ]
+    "summary": "Gill reads Ammon's insult after the Chaldean army passed it by, false seers and the sword never sheathed."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads Ammon's insolence and a reprieve that is no acquittance. Poole reads a proud and insulting people deceived by astrologers."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley reads their reproach of Israel. Clarke reads Ammon's reproach and fulfilment five years after."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "Ellicott reads the added prophecy as guarding God's majesty, a final ruin without Israel's promise, and a sheathing urged in vain. Jamieson, Fausset and Brown read judgment without a promised restoration and the Ammonites falling on Judah's slain."
    }
   ],
-  "debates": [
-   "Whether the clause about the sheath is a question or a command",
-   "Whom the judging in the land of nativity falls upon",
-   "How the iniquity of the Ammonites comes to an end"
-  ],
-  "outliers": [
-   "Ellicott finds nothing in the original to mark a question or the first person, and reads a command to the Ammonites to return the sword into its sheath",
-   "Ellicott holds the iniquity ends not through repentance but because it ceases of necessity with the death of the sinner",
-   "Clarke refers the judging to the madness that came upon the king of Babylon after his return",
-   "Ellicott explains that this prophecy is added lest the heathen infer that the enemies of Israel escape"
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A nation falling upon the necks of the already slain",
-   "Fire turned by the wind upon a forest",
-   "Men with the wit of men to do the work of wild beasts",
-   "A name blotted out for wishing another name lost"
+   "concerning the Ammonites",
+   "they divine a lie",
+   "shall I cause it to return into his sheath",
+   "thou shalt be no more remembered"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -419,8 +359,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  }
