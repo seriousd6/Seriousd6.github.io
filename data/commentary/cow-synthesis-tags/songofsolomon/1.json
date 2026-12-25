@@ -1,61 +1,99 @@
 {
  "1": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Hippolytus of Rome",
+   "Matthew Henry",
+   "John Wesley",
+   "Matthew Poole",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield"
   ],
   "range": "1",
   "pericope_label": "The song of songs, which is Solomon&rsquo;s",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry divides the title into the nature, dignity and penman of the book, holding that a song is the fit form because the design is to stir and heat the affections, that this one excels the other scripture songs as having more of Christ in it, and that it is not the song of fools, as many songs of love are, but the song of the wisest of men."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the title as a Hebrew superlative on the pattern of the Holy of holies, gives the book to Solomon as amanuensis of the Holy Ghost against the Jewish tradition that assigns it to a later king and his men, and reports a saying that wherever the name of Solomon occurs in this song the Holy One is meant."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read Shulamith as a historic country maiden and the Song as a type of Christ and the church; Ellicott settles the title by the article; Jamieson, Fausset and Brown read it as allegory."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke defines ode, idyl, pastoral and marriage-song and finds the book falls under none of them but is most like a mask written for a wedding, lists six opinions held about its meaning, argues from the absence of the name of God and the silence of the New Testament that it is not an allegory of Christ and the church, names the interpreters he refuses among them Gill, and reports that after nearly fifty years of reading he sees nothing of Christ in it; Wesley takes the superlative of author, subject and matter, and says the subject is not Solomon but a greater than Solomon."
+    "summary": "Clarke lists six opinions and sees nothing of Christ and the church in the book; Wesley takes the Song as a greater than Solomon speaking."
    },
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Hippolytus reads the title as the gathering of the five thousand songs."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch call the Song the most obscure book of the Old Testament, since inexplicable passages remain on any principle of interpretation, and report that its canonicity was doubted in the Jewish schools of the first century until the love-poem was taken as spiritual and read allegorically, as the Targum read it of the history of a nation from the Exodus to the coming of Messiah; Ellicott settles the title by grammar, since the article on the second word makes it the surpassing song rather than one song out of a thousand and five, and refers the authorship elsewhere."
+    "summary": "Henry, Poole and Scofield read the book as the love of Christ and his church; Scofield reads it first of marital love."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill holds Solomon the amanuensis of the Holy Ghost and the whole book figurative of Christ and the church."
    }
   ],
   "debates": [
-   "Is the Song an allegory at all? Keil and Delitzsch report the allegorical reading as the answer that saved the book for the canon, and the Targum as its earliest example. Gill, Henry and Wesley write throughout as though the question were settled, the bridegroom being Christ and the bride the church. Clarke refuses the whole scheme: he lists six opinions, denies that antiquity or great names settle anything, argues from the absence of the name of God in the book and from its never being quoted in the New Testament, names the interpreters he is opposing, and says that after nearly fifty years of reading he sees in it nothing of Christ and his church."
+   {
+    "question": "Is the Song an allegory of Christ and the church?",
+    "sides": [
+     {
+      "position": "Yes, throughout",
+      "holders": [
+       "Henry",
+       "Poole",
+       "Gill",
+       "Wesley",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A type, not an allegory, resting on a historic love",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Marital love first, Christ and the church second",
+      "holders": [
+       "Scofield"
+      ]
+     },
+     {
+      "position": "Nothing of Christ and the church in it",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke names Gill among the interpreters he is refusing, so that two of the voices in this set are in direct and open disagreement with each other.",
-   "Clarke dates the book from the numbers in it, arguing that it cannot be the work of old age since the writer then had seven hundred wives and three hundred concubines while the Song names sixty and eighty.",
-   "Keil and Delitzsch admit at the outset that interpreting the book is an ungrateful task, since an interpreter is thanked for the separate parts only if his conception of the whole is approved.",
-   "Clarke suggests that an English poet took the idea of his mask from this book, having decided that the Song is neither ode nor idyl nor pastoral but a wedding entertainment of its own kind."
+   {
+    "voice": "Adam Clarke",
+    "note": "Alone in the set in refusing the allegory, while holding the book&rsquo;s place in the canon."
+   }
   ],
   "themes": [
-   "a title that is a superlative",
-   "the most obscure book of the canon",
-   "six opinions and no revelation to decide them",
-   "a commentator who names his opponents",
-   "fifty years of reading and no allegory found"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the song of songs",
+   "allegory or marriage song",
+   "Shulamith",
+   "Solomon as type",
+   "the six opinions"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -72,8 +110,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.08
+    "checked_by": "self",
+    "expansion": 0.03
    }
   }
  },
@@ -81,55 +119,74 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown"
   ],
   "range": "2-4",
   "pericope_label": "Let him kiss me with the kisses of his mouth: thy name is as ointment poured forth: draw me, we will run after thee",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry compares the unnamed him to the woman at the sepulchre who said, if thou have borne him hence, and observes that those full of Christ think others must be so too; he reads the drawing of the fourth verse as doctrine, that we are naturally backward and must pray for the grace by which the unwilling are made willing, yet are not driven to Christ but drawn in a way agreeable to rational creatures."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the kisses, ointments and drawing of the bride as Christ&rsquo;s grace and her prayer for it, Henry arguing effectual grace against natural aversion."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill calls the opening a relative without an antecedent, the antecedent being only in the speaker&rsquo;s mind, keeps the ointments to the custom by which lovers anointed themselves and commended each other&rsquo;s perfumes, and reports an interpreter who gives the words of the fourth verse to the virgins rather than to the bride."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke explains the third person as modesty and takes the virgins of the third verse to mean the speaker herself, reports that the versions generally read thy breasts and that the two are said to stand for the Old and New Testaments, and reads the fourth verse plainly, that her spouse is a potentate and no ordinary person; Wesley defends the abrupt opening as proper to writing of this kind, citing Homer and Virgil, and draws from the change of number the lesson that the spouse is one body of many members."
+    "summary": "Gill reads the kisses as fresh manifestations of Christ&rsquo;s love, rare as at betrothal."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch trace the reading thy breasts to a defectively written word, refuse the proposed let him give me to drink since to give to drink with kisses is unsupported, take the opening word as partitive so that the speaker is one among many, dispute with three interpreters over whether the word in the third verse means smell given off or the sense of smell, and hold that the accents require draw me, so will we run after thee; Ellicott condemns the breasts reading because the words are spoken by a woman and not to one, quotes an English lyric for the variant about drinking, divides the third verse into three clauses, and reads the king of the fourth verse as a supposition."
+    "summary": "Keil and Delitzsch hear a table-song and defend \"thy love\" against \"thy breasts\"; Ellicott takes verse 4 as a supposition; Jamieson, Fausset and Brown cite the Father and the Son drawing."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reports the versions&rsquo; \"breasts\"; Wesley reads the ointments as Spirit-given graces."
    }
   ],
   "debates": [
-   "What stands in the text of the second verse? Keil and Delitzsch and Clarke both report that the Greek and the versions generally read thy breasts where the English has thy love, the difference being one defectively written word; Clarke adds that the two are taken to represent the Old and New Testaments, and Ellicott calls that the origin of many fanciful interpretations before condemning the reading outright, since the words are spoken by a woman and not to one. A second proposal, let him give me to drink for let him kiss me, is granted by Ellicott to preserve the metaphor of the wine and refused by Keil and Delitzsch as an unsupported expression."
+   {
+    "question": "What do the bride&rsquo;s words \"thy love\" and the kisses mean?",
+    "sides": [
+     {
+      "position": "Love, as the parallelism and the Hebrew show",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "Breasts, read as the two Testaments",
+      "holders": [
+       "Clarke (reporting the versions)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott answers a Hebrew variant with an English lyric, quoting the lines about leaving a kiss in the cup and asking for no wine.",
-   "Keil and Delitzsch take the first word as a partitive, so that the speaker of the opening line is only one of the many among whom the kisses are distributed.",
-   "Ellicott reports without softening it that those who take the king for the object of these verses understand the virgins of the third verse as the ladies of his harem.",
-   "Wesley defends the abrupt opening by the practice of the epic poets, where what happened first is brought in as though accidentally after much else."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Takes verse 4 as a supposition: even should the king have brought her into his chambers, her joys are for the beloved alone."
+   }
   ],
   "themes": [
-   "a pronoun with no antecedent",
-   "thy love or thy breasts",
-   "a kiss left in the cup",
-   "oil and name at play in one sound",
-   "drawn, not driven"
+   "kisses of his mouth",
+   "better than wine",
+   "ointments",
+   "draw me",
+   "the king's chambers"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -147,67 +204,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.1
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "5": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "John Wesley"
   ],
   "range": "5-8",
   "pericope_label": "I am black, but comely, O ye daughters of Jerusalem: look not upon me, because I am black: tell me, O thou whom my soul loveth, where thou feedest",
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry takes the title of the seventh verse, the one whom my soul loveth, for the undoubted character of every true believer, marking both the sincerity and the strength of their love, and finds in the verse that Christ provides both repast and repose for his sheep, who are not scattered on the mountains but fed together."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill divides black and comely between two views of the speaker, black in herself and in the eyes of the world, comely in the eyes of Christ, reads the warning not to look on her as a caution against being stumbled by her sufferings, and cites a father for the claim that the maxim about knowing oneself was not first the oracle&rsquo;s, since Solomon had it before and had it from Moses."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch read humility without abjectness and an ironic answer from the ladies; Ellicott reads playful raillery; Jamieson, Fausset and Brown read \"I am\", still black in herself and comely through Christ."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke explains the blackness by climate and by the tanned cloth of the tents, reports that the women of the city are said to stand for the synagogue and the bride for the church before remarking that it is easy to find spiritual meanings since every creed will furnish them, sets the jealousy of the sixth verse in the politics of a foreign marriage, and suggests that the festival included something like our masks, citing an English poem of that kind and a Latin eclogue on shepherds singing at noon; Wesley refers the blackness to the complexion of the foreign princess, allegorises the mother&rsquo;s children into false brethren and false teachers, and reads the noon as the time of persecution."
+    "summary": "Clarke reads Asiatic complexion and a foreign bride&rsquo;s rivals; Wesley follows Poole on mother&rsquo;s children and the true church."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads black through original sin and comely through imputed righteousness, and verse 8 as Christ&rsquo;s own words."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch infer from the address that the speaker came from another district and note, in the interest of the mystical interpretation, that the first congregations of the church were from the same one; they make the colour word a diminutive meaning blackish, and add that a face judged not beautiful is judged otherwise as soon as its owner speaks; Ellicott calls the comparison playful raillery redeemed by a compliment, argues that the accidental sunburn cannot prove the speaker a foreign princess, rejects three proposed senses of the veiled of the seventh verse in favour of a wandering got by transposing two letters, and quotes a rabbinic exposition as an instance of the fanciful treatment the book has received."
+    "summary": "Henry and Poole read the blackness as guilt and sorrow, comely in Christ, with the mother&rsquo;s children as false brethren."
    }
   ],
   "debates": [
-   "Was the bride a foreign princess? Clarke assumes it and explains the jealousy of the sixth verse as the resentment of the women of the country at a king who went abroad for a wife; Wesley refers the blackness to that princess&rsquo;s complexion. Ellicott turns the same verse the other way, since a darkness got by working in the sun is accidental and therefore proves nothing about her birth, and he reports that many who hold the dramatic theory read the eighth verse as the court ladies mocking her low birth. Keil and Delitzsch place her in another district altogether."
+   {
+    "question": "Who speaks verse 8?",
+    "sides": [
+     {
+      "position": "Christ himself",
+      "holders": [
+       "Gill",
+       "Henry",
+       "Poole",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The virgins or the ladies of the court",
+      "holders": [
+       "Clarke",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "The poet, playfully",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports the allegorical reading of the fifth verse and dismisses it in a sentence, that it is easy to find spiritual meanings since every creed will furnish them.",
-   "Ellicott quotes a rabbinic exposition of the seventh verse at length as a specimen of the fanciful treatment this book has received.",
-   "Keil and Delitzsch note, while identifying the speaker&rsquo;s home district, that the first congregations of the church came from the same district, a remark they say they make in the interest of the mystical interpretation.",
-   "Wesley alone allegorises the angry brothers of the sixth verse, making them false brethren and false teachers who leave the church no time for her own vineyard."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Argues that her complexion is accidental and cannot prove her an Egyptian princess."
+   }
   ],
   "themes": [
-   "black by the sun, comely by grace",
-   "a spiritual meaning for every creed",
-   "a complexion that proves nothing",
-   "shepherds sheltering at midday",
-   "veiled, wandering, or blindfold"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "black but comely",
+   "the sun hath looked upon me",
+   "mother's children",
+   "keeper of the vineyards",
+   "the footsteps of the flock"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -225,64 +307,92 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "9": {
   "voices": [
-   "Matthew Henry",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Charles Ellicott"
   ],
   "range": "9-11",
   "pericope_label": "I have compared thee, O my love, to a company of horses in Pharaoh&rsquo;s chariots: thy cheeks are comely with rows of jewels: we will make thee borders of gold",
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry keeps the ornaments as figures of grace, holding that the gifts Christ bestows are many and depend on each other and that he who is the Author of the work will be its Finisher, and adds the caution that it is Christ himself and not his gifts who is precious to believers."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill glosses the address as the names used between lovers and notes that the Greek has my neighbour, takes the ornaments of the tenth verse as turtledoves after the Greek and reconstructs them as an earring hung from a plate across the forehead down both cheeks with a jewel falling to the nose, identifying it with what was put on the patriarch&rsquo;s bride at the well, and hears in the plural of the eleventh verse Christ speaking in his own name and in the name of the other two divine Persons."
+    "prevalence": "several",
+    "summary": "Poole and Henry read the horses as strength and courage against all enemies; Poole cautions against fitting every ornament to a particular thing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke renders the ninth verse to my mare and explains that mares were preferred in the East as swifter and hardier, defends the comparison with a Greek idyl in which the most beautiful woman of antiquity is likened to a horse in a chariot, and quotes a traveller on the pearls, gold chains and strung coins worn by Arabian women, adding that one of their ornamented scent bottles lies before him as he writes; Wesley makes the likeness one of strength and courage, since the church is terrible to her enemies, and takes the plural of the eleventh verse for the Son and the Father."
+    "summary": "Wesley follows Poole on strength; Clarke translates my mare and cites Theocritus on Helen."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch use the ninth verse to stage the scene, bringing Solomon on for the first time and noting that the woman has been alone with the ladies of the palace, who remain but out of hearing, and that his word for her is one of friendship since she is not yet his bride; Ellicott defends the equine comparison from three poets and from the taste of an Arab chief, rules out the supposition of a gift between monarchs, derives the words for the ornaments from roots meaning to go round and to perforate, quotes travellers on the coins and pearls worn about the face, and answers the dramatic reading of the eleventh verse by observing that no theory is needed to explain a lover wishing to adorn his beloved."
+    "summary": "Keil and Delitzsch read Solomon as hippologue and the offer of ornaments as enticement; Ellicott reads a fond lover&rsquo;s wish; Jamieson, Fausset and Brown read the Red Sea deliverance."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the church as a company of goodly horses coupled in gospel bonds, and the borders as ordinances, righteousness and sanctification, or the New Jerusalem."
    }
   ],
   "debates": [
-   "Can a woman be compared to a horse? Clarke and Ellicott both treat the comparison as needing defence, Clarke answering with a Greek idyl that likens the most beautiful woman of antiquity to a horse in a chariot, Ellicott with three poets who did the same and with the observation that an Arab chief would prefer the points of his horse to the charms of his mistress; Ellicott also reports those who, being offended, suppose that only the trappings of the royal equipage are meant. Wesley avoids the question by making the likeness one of strength and courage, and Gill by passing to the address."
+   {
+    "question": "What is the point of the horse of Pharaoh&rsquo;s chariots?",
+    "sides": [
+     {
+      "position": "Strength and courage against enemies",
+      "holders": [
+       "Poole",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Beauty, swiftness and ardour at the Red Sea",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "A comparison of female beauty to equine beauty, as the poets made",
+      "holders": [
+       "Clarke",
+       "Ellicott",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke reports that he has seen the ornamented scent bottles he is describing and that one of them lies before him as he writes.",
-   "Ellicott gathers three travellers on the ornaments of the tenth verse, including an English lady&rsquo;s description of a sultana wearing four strings of great pearls.",
-   "Ellicott states the dramatic reading of the eleventh verse, in which the offer of richer ornaments is a bid to dazzle a rustic girl, and answers that no theory is needed to explain a lover wishing to adorn his beloved.",
-   "Keil and Delitzsch treat the ninth verse as a stage direction, bringing the king on for the first time and leaving the ladies of the palace present but out of hearing."
+   {
+    "voice": "Matthew Poole",
+    "note": "Cautions that to fit every ornament and part named in the book to some particular thing in the church has more curiosity and artifice than solidity and use."
+   }
   ],
   "themes": [
-   "a mare in the chariots",
-   "poets who praised women as horses",
-   "coins strung across the forehead",
-   "ornaments read as ordinances",
-   "the giver above the gift"
+   "horses in Pharaoh's chariots",
+   "rows of jewels",
+   "chains of gold",
+   "borders of gold",
+   "We"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -300,8 +410,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.29
+    "checked_by": "self",
+    "expansion": 0.12
    }
   }
  },
@@ -309,6 +419,8 @@
   "voices": [
    "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Wesley",
    "Adam Clarke",
    "Charles Ellicott",
@@ -319,48 +431,70 @@
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry spreads the royal table in the gospel, where the king sits to see his guests, to bid them welcome and to carve for them, and takes the whole passage as the mutual endearments of Christ and his church."
+    "prevalence": "several",
+    "summary": "Henry and Poole read the table as the gospel and ordinances, with Henry naming the Lord&rsquo;s supper and the camphire as atonement."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill takes the table for the round table of the ancients, describes the myrrh as the liquid sort carried in a bottle in the bosom as people carry smelling bottles, reports that some take the plant for sweet marjoram, and argues from a Roman naturalist and a historian that the place named was famous for palms and balsam, so that the clusters are dates and not what we call camphire, which does not grow in clusters and was unknown to the ancients."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke renders the phrase of the twelfth verse in his circle, meaning the circle of friends at the festival or a round table, passes on another writer&rsquo;s point that it is the bundle of myrrh and not the beloved that lies all night between the breasts, and offers his own guess at the cluster, that the poet means the dark hair which the Greeks compared to bunches of grapes; Wesley keeps to the custom of pouring ointments on the heads of guests and declines to settle what the plant of the fourteenth verse was."
+    "summary": "Gill reads the table as the supper and the spikenard as the Spirit&rsquo;s grace or Christ himself; the breasts as her heart."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch object that most interpreters ignore the lessons of botany in explaining the thirteenth verse of a little bunch of myrrh, since the plant is an exotic there, its aromatic part is resin, and resin cannot be tied in a bunch; Ellicott refuses the scene in which the monarch retires to his banquet after failing to allure the shepherdess, traces the spikenard to an Indian plant of the valerian order, cites an early rabbinic code by way of a scholar for the wearing of myrrh bottles at the neck, quotes an English song about the necklace on the beloved&rsquo;s breast, and identifies the cluster of the fourteenth verse with the henna of the Arabs on a traveller&rsquo;s report from the one place where it grows."
+    "summary": "Keil and Delitzsch read nard as a figure of longing love and the myrrh as a bag in her bosom; Ellicott identifies the camphire as henna; Jamieson, Fausset and Brown read the table as the Supper."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the table as a round table and cites Harmer on the myrrh; Wesley follows Poole."
    }
   ],
   "debates": [
-   "What is the cluster of the fourteenth verse? Ellicott identifies it confidently with the henna of the Arabs, on the report of a traveller who found it growing in abundance at that place, and rejects a writer who prefers a favourite kind of grape as giving no sufficient reason. Gill argues that the place was famous for palms and balsam and that Jewish writers therefore took the clusters for dates, and denies that what we call camphire can be meant at all, since it neither grows in clusters nor was known to the ancients. Clarke reports a proposal of a grape from a certain island and then guesses at dark clustering hair; Wesley declines the question as one we are not concerned to settle."
+   {
+    "question": "What is the King&rsquo;s table?",
+    "sides": [
+     {
+      "position": "The ordinance of the Lord&rsquo;s supper",
+      "holders": [
+       "Henry",
+       "Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The gospel and ordinances; or heavenly glory",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "A round table of the king&rsquo;s friends",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott sets beside the thirteenth verse an English song about wishing to be the necklace that rises and falls on the beloved and is scarcely unclasped at night.",
-   "Keil and Delitzsch charge most interpreters of the thirteenth verse with ignoring the lessons of botany, since the aromatic part of myrrh is a resin that cannot be tied in a bunch.",
-   "Ellicott reports that the leaves of the plant he identifies are dried and pounded into a paste with which women of all ranks dye the palms of their hands and the soles of their feet.",
-   "Clarke passes on the observation that it is the bundle of myrrh, not the beloved, which is said to lie all night between the breasts."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Denies any scene of the king retiring from a failed enticement; the poet has her prefer the thought of union with him to the royal table."
+   }
   ],
   "themes": [
-   "a king in his circle",
-   "myrrh that cannot be tied in a bunch",
-   "a necklace envied in an English song",
-   "henna, dates, or clustering hair",
-   "a question one voice declines"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "the king at his table",
+   "spikenard",
+   "bundle of myrrh",
+   "between my breasts",
+   "camphire of En-gedi"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -378,58 +512,88 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "15": {
   "voices": [
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Adam Clarke"
   ],
   "range": "15-17",
   "pericope_label": "Behold, thou art fair, my love: thou hast doves&rsquo; eyes: also our bed is green: the beams of our house are cedar",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill takes the opening word of the fifteenth verse as a note of attention, of admiration and of asseveration, calling her to consider her comeliness in Christ rather than her own blackness; reads the answering verse as her giving the commendation back, his fairness being essential and hers derived; and turns the house of the last verse into the congregation, its beams the ministers and members who support it."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read Christ&rsquo;s praise as assurance to weak believers, and the bed and house as the ordinances."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke identifies the dove as the large and beautiful bird of the country, takes the bed for a green bank on which they sat while out on a walk, supposes the beams to be a cedar interwoven with a tree of the cypress kind making a natural bower, and closes the chapter with the note that the first day of the marriage ceremonies is supposed to end here; Wesley makes the doves mild and faithful, sharpens the answering verse into thou and thou only art fair, and observes that cedar and cypress are alike strong and fragrant."
+    "summary": "Wesley follows Poole; Clarke reads a bower of cedar and cypress where the marriage festival&rsquo;s first day ends."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill reads the doves&rsquo; eyes as ministers or the eye of faith, and the house and rafters as churches, saints and ordinances."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil and Delitzsch argue that the sixteenth verse must be her echo to the king, since otherwise the poet would have used a different demonstrative, and answer the scholar who reads the words as politeness distinguishing her true beloved from a king she cannot bear, replying that when a man and a woman address each other so it is as certainly an interchange as that one and one are two and not three; Ellicott notes that the fifteenth verse transfers the song to a male speaker whom the dramatic theory cannot identify since the poem gives no indication, counts seven of about fifty scriptural mentions of the dove within this short book, quotes two English poets on doves&rsquo; eyes, and derives the word for rafters from a root meaning to run."
+    "summary": "Keil and Delitzsch read the dove as a figure of womanly purity and her answer as rural happiness; Ellicott notes the speaker changes; Jamieson, Fausset and Brown read the Spirit&rsquo;s gentleness and the temple&rsquo;s carved ceiling."
    }
   ],
   "debates": [
-   "Who speaks the fifteenth verse, and to whom is the sixteenth addressed? Ellicott observes that the advocates of the dramatic theory cannot agree whether the male speaker is the king or the shepherd, and says the poem gives no indication and that the terms of endearment will not bear the weight of any theory. Keil and Delitzsch take the opposite view of the next verse and argue it from grammar, since a different demonstrative would have been required if she were answering another man; they reject outright the reading in which her words are politeness to a king she finds insufferable."
+   {
+    "question": "What are the doves&rsquo; eyes?",
+    "sides": [
+     {
+      "position": "Her chaste, mild inward disposition and outward behaviour",
+      "holders": [
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Ministers, or the eye of faith",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Purity, gentleness, longing and simplicity",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott counts the doves, finding seven of about fifty scriptural mentions of the bird within this one short book, and quotes two English poets on doves&rsquo; eyes.",
-   "Keil and Delitzsch settle the question of who is addressed with an arithmetical retort, that an exchange of such words between a man and a woman is as certainly an interchange of address as that one and one are two and not three.",
-   "Clarke ends his comment with a stage direction, that the first day of the marriage ceremonies is supposed to end with this chapter.",
-   "Ellicott derives the word rendered rafters from a root meaning to run or flow, which yields a gutter and a curl before it yields the beams that spread overhead."
+   {
+    "voice": "Charles Ellicott",
+    "note": "Notes that supporters of the dramatic theory cannot agree whether Solomon or the shepherd speaks, since the poem gives no indication."
+   }
   ],
   "themes": [
-   "a speaker the theory cannot name",
-   "a bird counted through the book",
-   "one and one are two, not three",
-   "a bed of grass and a bower of cedar",
-   "the first day of the feast ended"
+   "doves' eyes",
+   "our bed is green",
+   "cedar and fir",
+   "our house"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-28",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -447,8 +611,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.14
    }
   }
  }
