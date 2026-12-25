@@ -2,12 +2,15 @@
  "1": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Origen",
+   "John Wesley"
   ],
   "range": "1-3",
   "pericope_label": "Then came certain of the elders of Israel unto me, and sat before me",
@@ -15,51 +18,68 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the sitting as anxiety and the idols as thrones set up in the heart."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry take the elders for grandees of Jerusalem come out of curiosity or to ensnare."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke thinks they came to tempt the prophet; Wesley says they came from Jerusalem."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB argue who the elders were and what had brought them."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen applies the passage to presbyters of the Church."
    }
   ],
   "debates": [
-   "Whether the elders were exiles or a deputation from Jerusalem",
-   "What they came to the prophet for",
-   "Whether they were idolaters outright or only in disposition"
+   {
+    "question": "Who were the elders?",
+    "sides": [
+     {
+      "position": "Elders of the exiles",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Kimchi (as reported by Gill)",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Men sent from Jerusalem",
+      "holders": [
+       "Poole",
+       "Henry",
+       "Wesley",
+       "Grotius (as reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that no distinction is intended between the elders of Israel and the elders of Judah, so that no deputation need be supposed",
-   "Calvin reads the sitting as a posture of anxiety and despair, and takes the warning as a caution not to give way too easily when old men come to be disciples",
-   "Calvin finds an implied comparison, since God has set the seat of his empire in the heart and an idol there attempts to overthrow that throne",
-   "Keil and Delitzsch argue from the phrase itself that the elders were mentally busy with idols rather than given over to gross idolatry"
+   {
+    "voice": "Origen",
+    "note": "Reads the elders as presbyters of the Church and the heart as the place where worldly thoughts are gathered."
+   },
+   {
+    "voice": "Charles Ellicott",
+    "note": "Reads the elders as hoping the city would be spared for the sake of its holy men."
+   }
   ],
   "themes": [
-   "Idols carried where no image could be carried",
-   "A hope that a city would be spared for the sake of its few",
-   "The heart made an altar and a throne",
-   "Longing for what one dares not do"
+   "Idols set up in the heart",
+   "The elders who sat before the prophet",
+   "Punishment prepared by our own thoughts"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -67,7 +87,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -85,8 +105,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
@@ -94,9 +114,14 @@
   "voices": [
    "John Calvin",
    "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Origen",
+   "Adam Clarke"
   ],
   "range": "4-6",
   "pericope_label": "Therefore speak unto them, and say unto them, Thus saith the Lord GOD; Every man of the house of Israel that setteth up his idols in his heart",
@@ -104,48 +129,92 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the answer as a judge's answer, in judgment and not in grace."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry say God answers according to the multitude of their idols."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley says the answer is given according to desert, in just judgment."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch treat the Hebrew wording and the call to repent."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen reads the answer as a physician fitting the medicine to each illness."
    }
   ],
   "debates": [
-   "How an answer from God can itself be a judgment",
-   "What being taken in their own heart means",
-   "What the second verb of the call to repent governs"
+   {
+    "question": "What kind of answer does God give to the idolatrous inquirer?",
+    "sides": [
+     {
+      "position": "An answer in judgment, by punishment",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A deception by the illusions of his own heart",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     },
+     {
+      "position": "A remedy fitted to the disease",
+      "holders": [
+       "Origen"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does \"turn yourselves\" call them to convert others?",
+    "sides": [
+     {
+      "position": "Turn yourselves, in heart and face",
+      "holders": [
+       "JFB",
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Turn others",
+      "holders": [
+       "Calvin (as reported by JFB)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott states the principle that a man who persists against a known will is allowed to misunderstand it, instancing Balaam and Micaiah",
-   "Calvin distinguishes prophecy as an image of paternal care from an answer given as a judge, where no taste of favour can be perceived",
-   "Calvin rejects the readings that make the second verb mean wives or make yourselves return, and takes it of bringing others back with oneself",
-   "Calvin holds that where others wandered through our fault the injury must be made up by at least equal diligence"
+   {
+    "voice": "Origen",
+    "note": "Reads the verses as guidance for how a teacher answers different kinds of listeners."
+   }
   ],
   "themes": [
-   "An answer that seals a sentence already written",
-   "Flattery abandoned and the roaring that follows",
-   "A sword that makes some wise and stings others",
-   "Repentance proved by the hand stretched out to a brother"
+   "An answer in judgment",
+   "Answered according to the multitude of idols",
+   "The double call to turn"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -163,62 +232,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.36
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "7": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Origen"
   ],
   "range": "7-8",
   "pericope_label": "For every one of the house of Israel, or of the stranger that sojourneth in Israel, which separateth himself from me, and setteth up his idols in his heart",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Poole and Henry say God answers by judgments, and that a dissembled conversion is no conversion."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley gives the answer as God's own; Clarke reads the prophet as a false one and cites Ahab."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the answer as wrath carried out, and the stranger as bound by the same law."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, JFB and Ellicott trace the phrasing to Leviticus 17 and the stranger's duty."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen says even a righteous man may become estranged."
    }
   ],
   "debates": [
-   "Why the stranger is included in the threat",
-   "Whether the prophet consulted is a true or a false one",
-   "Whether the text or its margin should be followed in the last clause"
+   {
+    "question": "Who is the \"stranger that sojourneth in Israel\"?",
+    "sides": [
+     {
+      "position": "A proselyte bound by the law against idols",
+      "holders": [
+       "Gill",
+       "JFB",
+       "Ellicott",
+       "Calvin",
+       "Keil and Delitzsch"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that the offence charged is not the idolatry itself but the attempt to join secret idolatry with inquiring of the Lord",
-   "Calvin turns the inclusion of the stranger into an aggravation, since a settler embracing the law did so accidentally while these were heirs by birth",
-   "Calvin observes that God never answers in himself without joining the effect to the prophecy, against men who call a threat thunder without lightning",
-   "Ellicott prefers the Hebrew text to the margin followed by the translators and the ancient versions, and would render it desolate for a sign"
+   {
+    "voice": "Adam Clarke",
+    "note": "Reads the prophet of verse 7 as a false prophet and cites Ahab and Micaiah."
+   }
   ],
   "themes": [
-   "A law that is one for the stranger and the home born",
-   "False prophets promising peace and believed for it",
-   "Setting the face as men do who engage hand to hand",
-   "A punishment that stands like a portent"
+   "God answers by himself",
+   "A sign and a proverb",
+   "The stranger bound by the same law"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -226,7 +313,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -244,19 +331,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.28
+    "checked_by": "self",
+    "expansion": 0.15
    }
   }
  },
  "9": {
   "voices": [
-   "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Calvin"
   ],
   "range": "9-11",
   "pericope_label": "And if the prophet be deceived when he hath spoken a thing, I the LORD have deceived that prophet",
@@ -264,49 +354,69 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill says more than a bare permission is meant; Calvin says God deceives because their impiety deserves it."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry read it as permitting, overruling and disappointing."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley read it as permission and just leaving in blindness."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Keil and Delitzsch and JFB deny the merely permissive reading; Ellicott compares Pharaoh."
    }
   ],
   "debates": [
-   "In what sense God deceives a prophet",
-   "Whether the title prophet is granted to the deceiver",
-   "How destroying both parties can leave the covenant standing"
+   {
+    "question": "How does the Lord deceive the prophet?",
+    "sides": [
+     {
+      "position": "More than a bare permission: a lying spirit sent in judgment",
+      "holders": [
+       "Gill",
+       "Keil and Delitzsch",
+       "JFB (through Satan, overruling evil)"
+      ]
+     },
+     {
+      "position": "Permission, a just leaving in blindness",
+      "holders": [
+       "Clarke",
+       "Wesley",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "A natural result of the moral law, as with Pharaoh",
+      "holders": [
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke states the rule that Hebrew says a thing is done by the Lord which he only permits, the government of God being so absolute that nothing occurs without his permission",
-   "Ellicott explains the deceiving as the working of ordained moral law, the same sense in which the heart of Pharaoh was hardened, and adds that the man who refuses the medicine must sink under the disease",
-   "Calvin takes the title prophet as a concession of speech rather than a description, and admits the stumbling block it creates for the weak",
-   "Calvin answers the objection about the covenant by holding that the rigour itself is useful to the church, the obstinacy being otherwise incurable"
+   {
+    "voice": "John Calvin",
+    "note": "Turns the verse against those who plead the divisions in religion as an excuse."
+   }
   ],
   "themes": [
-   "A shield made of more numerous flatterers",
-   "Bearing ones own sins with no surety to undertake",
-   "Sons made worse by indulgence",
-   "Righteous men present and a city not spared"
+   "Deceived prophets and deceived people",
+   "Permission and judgment",
+   "The same punishment for both"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -324,68 +434,89 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "12": {
   "voices": [
-   "John Calvin",
    "Matthew Henry",
    "John Gill",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Origen"
   ],
   "range": "12-13",
   "pericope_label": "The word of the LORD came again to me, saying, Son of man, when the land sinneth against me by trespassing grievously",
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Henry and Poole read national sin and the four judgments, with God commanding each."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "summary": "Gill takes the land as its inhabitants, in grievous sin, and God as longsuffering until then."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke says they were warned and filled up the measure of their iniquity."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott and JFB set the verses beside Leviticus 26 and Jeremiah 15:1."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen reads the land itself as the sinner."
    }
   ],
   "debates": [
-   "Whether a new prophecy begins here",
-   "What makes a land, rather than a man, a sinner",
-   "Where the sentence of the threat ends"
+   {
+    "question": "Is \"the land\" the inhabitants or the land itself?",
+    "sides": [
+     {
+      "position": "The inhabitants of the land",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "The land itself, as sinner and sufferer",
+      "holders": [
+       "Origen"
+      ]
+     },
+     {
+      "position": "Left general on purpose",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Gill denies that a new prophecy begins here, taking it as the same word continued at the same time",
-   "Ellicott removes the definite article and turns the futures into presents, so that the verse reads as a standing rule rather than a description of one land",
-   "Henry explains the variety of judgments as a display of universal dominion, so that we may see our dependence in all our concerns",
-   "Calvin rejects the reading that ends the sentence at the stretching out of the hand, since the clause runs on into what follows"
+   {
+    "voice": "Origen",
+    "note": "Argues that the land, and not only its people, is the sinner of the text."
+   }
   ],
   "themes": [
-   "Grievous sins bringing grievous plagues",
-   "A rod chosen by the one who wields it",
-   "No need of oppression where the staff of bread will do",
-   "Judgment that righteous men within will not turn aside"
+   "National sin and national judgment",
+   "The staff of bread",
+   "The four judgments from Leviticus 26"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -393,7 +524,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -411,67 +542,87 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "14": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "John Calvin",
+   "Matthew Henry",
+   "Origen"
   ],
   "range": "14",
   "pericope_label": "Though these three men, Noah, Daniel, and Job, were in it, they should deliver but their own souls by their righteousness, saith the Lord GOD",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Keil and Delitzsch and JFB defend the Daniel of the verse as the contemporary prophet and read Job as the climax."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill reads the deliverance as temporal; Calvin reads it against hope for the abandoned people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole, Henry and Scofield: the three as intercessors; Daniel as living and well known."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Clarke and Wesley: none of the three could save others; Job a real person."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen takes the three as types of all who imitate them."
    }
   ],
   "debates": [
-   "Why these three names were chosen",
-   "Whether the Daniel meant is the contemporary or an older figure",
-   "How long the contemporary had been in exile"
+   {
+    "question": "Which Daniel is meant?",
+    "sides": [
+     {
+      "position": "Ezekiel's living contemporary, the prophet",
+      "holders": [
+       "Ellicott",
+       "Keil and Delitzsch",
+       "JFB",
+       "Clarke",
+       "Gill",
+       "Scofield"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds the three were chosen as men allowed to be the means of saving others, and that Moses and Samuel were passed over because Jeremiah had used them",
-   "Ellicott finds the decisive propriety in Daniel being the trusted counsellor of the king by whom the city was to be destroyed",
-   "Clarke infers from the company that Job was as real a person as the other two, and reckons the exile at fourteen years against the twelve of Ellicott",
-   "Calvin denies that the parallel passage shows the dead interceding, since the construction is hypothetical throughout"
+   {
+    "voice": "Origen",
+    "note": "Reads Noah, Daniel and Job as every imitator of them, and the Church as many Noahs, Daniels and Jobs."
+   }
   ],
   "themes": [
-   "Men who had been the means of saving others",
-   "Righteousness that could not save a childs house",
-   "A captive among captives and a counsellor at court",
-   "Holiness that avails only for the man who has it"
+   "Noah, Daniel and Job",
+   "Intercession that cannot avert judgment",
+   "Righteousness saves only the righteous"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -489,62 +640,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.19
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  },
  "15": {
   "voices": [
+   "Matthew Poole",
+   "Matthew Henry",
    "John Calvin",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Origen"
   ],
   "range": "15-21",
   "pericope_label": "If I cause noisome beasts to pass through the land, and they spoil it, so that it be desolate, that no man may pass through because of the beasts",
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry take the four judgments as God's own armies and commissions."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the beasts as sent by God and not by chance."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke gloss blood, the four judgments and their sum."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Keil and Delitzsch and Ellicott read the four as cumulative, from Leviticus 26."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen says higher rank brings heavier punishment."
    }
   ],
   "debates": [
-   "Whether wild beasts act by chance or by command",
-   "How far the government of God reaches into a battle",
-   "Whether the rule laid down here always holds"
+   {
+    "question": "What does the difference between the first case and the other three mean?",
+    "sides": [
+     {
+      "position": "A difference in thought: the righteous save their lives, but cannot save idolaters",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "A cumulative argument rising to pestilence",
+      "holders": [
+       "JFB",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin argues that beasts would tear in pieces everyone they met unless held back by a secret instinct, so that letting them loose is as much an act as restraining them",
-   "Calvin claims that not only are the hands of men directed but their swords listen to a secret command, striking nothing except so far as God pleases",
-   "Calvin limits the doctrine, since God has manifold methods and no law can be imposed on him never to deliver anyone",
-   "Clarke explains the noisome beasts as multiplying in consequence of the general destruction of the inhabitants"
+   {
+    "voice": "Origen",
+    "note": "Ties the heavier punishment to rank, priests and Levites, and applies Jerusalem to those who have tasted the word."
+   }
   ],
   "themes": [
-   "A scourge that Scripture names least often",
-   "An oath sworn by a life because there is no greater",
-   "Not one son or daughter saved by intercession",
-   "Four armies drawn up instead of one"
+   "Four sore judgments",
+   "Beasts sent by God",
+   "The climax against Jerusalem"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -552,7 +724,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -570,18 +742,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.26
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "22": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
    "John Gill",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Matthew Poole"
   ],
   "range": "22-23",
   "pericope_label": "Yet, behold, therein shall be left a remnant that shall be brought forth, both sons and daughters",
@@ -589,48 +765,63 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the remnant as proof of the justice of the judgment."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch read the escapees as wicked, and the comfort as a recognition of God's justice."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke: the comfort is in the justice and goodness of God."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry reads the remnant as penitent monuments of mercy; Poole as a vindication of those who yielded."
    }
   ],
   "debates": [
-   "Whether the remnant is a mitigation of the judgment",
-   "In what sense the exiles are comforted",
-   "Whether the survivors bring repentance or only evidence"
+   {
+    "question": "Who are the remnant that come to Babylon?",
+    "sides": [
+     {
+      "position": "Wicked survivors, whose sight shows God just",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Ellicott",
+       "Keil and Delitzsch",
+       "Gill (one reading)"
+      ]
+     },
+     {
+      "position": "Penitent young ones, monuments of mercy",
+      "holders": [
+       "Henry",
+       "Gill (one reading)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin rejects the reading almost all give the verse, that God engages here to act more mercifully, and takes it instead as confirming the justice of the severity",
-   "Calvin argues that exile was worse than a single death, so that being brought out alive is no mitigation and those who died quickly were the less to be deplored",
-   "Ellicott holds that the phrase means the survivors will be a cause of comfort rather than administer it, and that by showing their exceeding wickedness",
-   "Calvin sets consolation against turbulent thoughts, holding that the mind is never tranquil until the equity of a judgment is present to it"
+   {
+    "voice": "Keil and Delitzsch",
+    "note": "Reject Hävernick (a new judgment), Hitzig (blameless young) and Kliefoth (the less criminal)."
+   }
   ],
   "themes": [
-   "A remnant introduced with a note of admiration",
-   "Men dying daily rather than once",
-   "Comfort taken from the sight of wickedness",
-   "Justice without severity and mercy without caprice"
+   "A remnant brought to Babylon",
+   "Comfort from seeing God just",
+   "Mercy and judgment"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -648,8 +839,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.24
+    "checked_by": "self",
+    "expansion": 0.18
    }
   }
  }

@@ -1,65 +1,59 @@
 {
  "1": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Calvin",
    "Matthew Henry",
-   "John Gill",
+   "Matthew Poole",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Keil and Delitzsch"
+   "Origen"
   ],
   "range": "1-2",
   "pericope_label": "Again the word of the Lord came unto me, saying, Son of man, cause Jerusalem to know her abominations",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "JFB and Keil and Delitzsch read the chapter as an answer to false confidence, and Jerusalem as the whole kingdom."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Calvin says men are blinded by their vices and need their sins set before them."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Henry and Poole read the command as the ministry of making sinners know their abominations."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Clarke"
-    ]
+    "summary": "Clarke reads the adultery of the chapter as the figure of idolatry."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Keil and Delitzsch"
-    ]
+    "summary": "Origen reads the prophet's speaking as a free act, with Jonah as the example."
    }
   ],
-  "debates": [
-   "Why this chapter follows the parable of the vine",
-   "Why a people of great knowledge must be told its own sins",
-   "How far the chapter is to be read as figure"
-  ],
+  "debates": [],
   "outliers": [
-   "Keil and Delitzsch explain the chapter as removing a false confidence, since a nation figured as a useless vine could still plead its election, and this shows Israel by nature no better than the nations around it",
-   "Henry observes that one prophet wrote from exile for the city and another from the city for the exiles, each sending what the other audience needed, consolation for the captives and conviction for those still at home",
-   "Clarke warns against taking the whole as figure, since there are many metaphors here and yet not everything is metaphorical, and where there was so much idolatry the vices that go with it must have been real"
+   {
+    "voice": "Origen",
+    "note": "Stresses that the prophet's speaking was within his own will, not forced inspiration, and sets Jonah beside him."
+   }
   ],
   "themes": [
-   "A vine that pleads the vineyard it was planted in",
-   "Knowledge everywhere except about oneself",
-   "The glass of the law held up to a face that will not look",
-   "A cold self-knowledge wrapped in darkness"
+   "Cause Jerusalem to know her abominations",
+   "Blindness to one's own guilt",
+   "Idolatry as adultery"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -77,63 +71,82 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "3": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Calvin"
   ],
   "range": "3-5",
   "pericope_label": "And say, Thus saith the Lord God unto Jerusalem; Thy birth and thy nativity is of the land of Canaan; thy father was an Amorite, and thy mother an Hittite",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read the Canaanite origin as spiritual and the infant as Israel in Egypt."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the parentage as the ancestors dwelling among Canaanites and the covenant as unbroken."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Wesley reads the father as Abraham before his call and the infant as the natural state of all."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole sets out several readings of the father."
    }
   ],
   "debates": [
-   "Why the covenant with Abraham is left out of account",
-   "When the birth of the nation is dated",
-   "What the word rendered to supple means"
+   {
+    "question": "Who is \"thy father an Amorite\"?",
+    "sides": [
+     {
+      "position": "Abraham before God called him",
+      "holders": [
+       "Wesley",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Those who imitated the Canaanites; successors in their land",
+      "holders": [
+       "Gill",
+       "Poole"
+      ]
+     },
+     {
+      "position": "Spiritual origin, in innate character",
+      "holders": [
+       "Ellicott",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers that the sentence describes only what the people were in themselves, since though God stood firm in his covenant they had by faithlessness cut themselves off, so that as far as they were concerned the promise was extinct and their adoption dead and buried",
-   "Gill dates the birth at the coming out of Egypt, Wesley at the call of Abraham from his idolatry, and Ellicott at the passage from the family of the patriarchs into bondage, adding that no other people ever became a nation despised and enslaved as this one was",
-   "Clarke sets beside the reproach a pagan parallel, the taunt that Aeneas was not born of a goddess but hewn from the entrails of a rock and suckled by tigers, and judges that the invective of the prophet exceeds it far"
+   {
+    "voice": "John Wesley",
+    "note": "Reads the exposed infant as an illustration of the natural state of all the children of men."
+   }
   ],
   "themes": [
-   "A promise extinct on one side and firm on the other",
-   "A nation whose monuments were only then being read",
-   "A cord left uncut and a child left to perish",
-   "Swaddling that hinders the lungs it was meant to help"
+   "Born of Canaan in spirit",
+   "An infant cast out",
+   "Israel in Egypt"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -141,7 +154,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -159,20 +172,23 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.25
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "6": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
-   "John Gill",
+   "Matthew Poole",
    "John Wesley",
-   "Adam Clarke",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Origen"
   ],
   "range": "6-8",
   "pericope_label": "And when I passed by thee, and saw thee polluted in thine own blood, I said unto thee when thou wast in thy blood, Live",
@@ -180,56 +196,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read God as a traveller who watched over his people in Egypt and saved them."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read Live as a word with power, and the passing by as love."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke read the espousal as covenant at Sinai."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "JFB, Ellicott and Keil and Delitzsch discuss the phrase in thy blood and the covenant as marriage."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen defends an allegorical reading."
    }
   ],
   "debates": [
-   "Where the phrase about the blood belongs in the sentence",
-   "Whether one passing by is described or two",
-   "Why the figure of courtship is used at all"
+   {
+    "question": "How is \"in thy blood\" to be taken?",
+    "sides": [
+     {
+      "position": "With \"I said\": a word spoken to the foul infant",
+      "holders": [
+       "JFB (Grotius)",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "\"Live, but live exposed to many deaths\"",
+      "holders": [
+       "Calvin (as reported by JFB)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that the phrase about the blood belongs with the speaking rather than the command, so that the word live was spoken while the child lay unclean, and notes that the Chaldee paraphrast took the other connection and drew a double reading from it, of the blood of circumcision and the blood of the passover",
-   "Calvin allows that the phrase might be read contemptuously, as if God grudged moving a hand where none of us willingly touches putrid gore, but takes it instead for the secret power by which the people were kept alive against nature",
-   "Calvin is uneasy with the courtship figure and explains it as accommodation, since God is not affected as men are and it is not according to his nature to love as young men do"
+   {
+    "voice": "Origen",
+    "note": "Defends an allegorical reading against those who say not to allegorize."
+   }
   ],
   "themes": [
-   "A word of life spoken over a child still in its blood",
-   "Love that can be accounted for by nothing in its object",
-   "A garment lappet that served as a counterpane",
-   "Increase that happened while they were still slaves"
+   "God as traveller passing by",
+   "Live, a word with power",
+   "The time of love"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
-   "grade": "A",
+   "generated": "2026-12-24",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -246,18 +271,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "9": {
   "voices": [
    "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Gill",
    "John Wesley",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Origen"
   ],
   "range": "9-13",
   "pericope_label": "Then washed I thee with water; yea, I throughly washed away thy blood from thee, and I anointed thee with oil",
@@ -265,42 +294,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the washing and clothing as God's liberality in freeing and adorning his people."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the washing as the custom for betrothed virgins and, spiritually, Christ's blood and Spirit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke gloss the garments and the nose ring."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB, Keil and Delitzsch and Ellicott give the washing, oil, garments and crown as covenant gifts."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen reads each ornament as a gift to the soul."
    }
   ],
   "debates": [
-   "Whether the ornaments are to be read allegorically",
-   "What the jewel of the fourth verse was",
-   "How the language of the chapter is to be taken"
+   {
+    "question": "What is the washing and the anointing?",
+    "sides": [
+     {
+      "position": "Redemption from Egypt, with the ablutions before Sinai",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Purification from the pollution of sin, and the Spirit of the covenant",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB"
+      ]
+     },
+     {
+      "position": "Christ's blood and sanctifying Spirit",
+      "holders": [
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin refuses to allegorise the ornaments, saying such readers fruitlessly conjecture trifles that contradict one another, while Gill and Clarke both report the Targum reading that takes them of the law, the tabernacle service and the priestly vestments",
-   "Clarke supplies a key to the whole chapter, matching the infant to the low estate of the nation, the ornaments to its ordinances, the marriage to the covenant and the lovers who strip her to the nations she allied with, and advises the reader to forget the figures and look at the facts",
-   "Ellicott insists the sin was extraordinary and not called worse than others by mere hyperbole, since grace which does not elevate always reacts by directing to a lower depth"
+   {
+    "voice": "Origen",
+    "note": "Reads each ornament as a spiritual gift: truth, good works, understanding, the mysteries, the crown."
+   }
   ],
   "themes": [
-   "Interpreters who contradict each other about the same jewel",
-   "A ring moved from the nose to the forehead by translators",
-   "Custom that sanctions the mode and prevents the abuse",
-   "Food given as though placed in the mouth by hand"
+   "Washed, anointed and clothed",
+   "The wedding gifts",
+   "A kingdom prospered"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -308,7 +360,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -326,19 +378,22 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.2
+    "checked_by": "self",
+    "expansion": 0.09
    }
   }
  },
  "14": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "John Gill",
    "John Wesley",
+   "Keil and Delitzsch",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "range": "14-15",
   "pericope_label": "But thou didst trust in thine own beauty, and playedst the harlot because of thy renown, and pouredst out thy fornications on every one that passed by",
@@ -346,54 +401,64 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill say the renown and comeliness were God's gift, not their own."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the comeliness and the idolatry that followed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Wesley and Clarke say the comeliness was the beauty of holiness, and all came from God."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "prevalence": "several",
+    "summary": "JFB, Ellicott and Keil and Delitzsch read the renown under David and Solomon and the trust in it."
    }
   ],
   "debates": [
-   "What the renown consisted in",
-   "How the kingdom came to trust in itself",
-   "Why idolatry is figured as harlotry"
+   {
+    "question": "What was the comeliness God put on her?",
+    "sides": [
+     {
+      "position": "The civil government, laws and true religion",
+      "holders": [
+       "Poole"
+      ]
+     },
+     {
+      "position": "The beauty of holiness",
+      "holders": [
+       "Wesley"
+      ]
+     },
+     {
+      "position": "The righteousness of Christ imputed",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott explains the collapse as one of the most striking instances of providence in history, since the very means taken to make the kingdom a great empire became the instruments of its fall, the harem bringing in idolatry and the taxation supplying a pretext for revolt",
-   "Ellicott holds that the figure is not merely harlotry but indiscriminate harlotry, since the people never adopted one false god but worshipped the abominations of every nation that prevailed over them",
-   "Calvin traces pride to immodesty, since a modest man would be restrained from all insolence, and observes that whatever a man excels in he arrogates more to himself than he ought, riches turning to pomp and ability to cunning"
+   {
+    "voice": "John Gill",
+    "note": "Reads the beauty as the church's, in the righteousness of Christ imputed to her."
+   }
   ],
   "themes": [
-   "Fame held by gift and mistaken for merit",
-   "Means of greatness that became instruments of ruin",
-   "An empire that fell apart like a rope of sand",
-   "A snare men seldom recover themselves out of"
+   "Renown among the nations",
+   "Comeliness as gift",
+   "Trust in her own beauty"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -411,19 +476,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.13
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "16": {
   "voices": [
    "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Origen"
   ],
   "range": "16-19",
   "pericope_label": "And of thy garments thou didst take, and deckedst thy high places with divers colours, and playedst the harlot thereupon",
@@ -431,43 +498,65 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read high places as tents and decked images, God's gifts turned to idols."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "JFB, Keil and Delitzsch and Ellicott give the tent-temples, male images and gifts perverted."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads the gifts as God's, treated as her own."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke explains the male images and the use of the holy vestments."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen reads the garments and vessels as Scripture twisted into false teaching."
    }
   ],
   "debates": [
-   "What the images of men were",
-   "What the closing clause of the first verse means",
-   "Why the misuse of the gifts is worse than the idolatry itself"
+   {
+    "question": "What are the \"high places of divers colours\"?",
+    "sides": [
+     {
+      "position": "Tent-temples spread with patched carpets",
+      "holders": [
+       "Keil and Delitzsch"
+      ]
+     },
+     {
+      "position": "Altars covered with garments, or high places spotted",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Like the tents of a harlot to draw all eyes",
+      "holders": [
+       "Calvin",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke identifies the images with the emblems carried in certain ancient fertility processions, citing Herodotus, and Wesley allows the same cautiously; Keil and Delitzsch reject that reading outright, saying it is impossible to find the slightest trace of such worship among the Israelites and that the arguments for it had already been answered",
-   "Ellicott notes that coloured tapestry adorned places of worship universally in antiquity and was a feature of the tabernacle itself, so that what is censured is the perversion of a thing meant for the glory of God",
-   "Ellicott draws the principle that the heart of the charge is that the gifts came from God and were given to another, which must for ever remain true of any talent turned to a use other than his service"
+   {
+    "voice": "Origen",
+    "note": "Reads the garments, vessels and bread as Scripture, set before the idols of false doctrine."
+   }
   ],
   "themes": [
-   "A high place pitched where it will be seen",
-   "A passion fed on the picture of its object",
-   "Incense of his own herbs burnt to another",
-   "Luxuries consumed badly by those who did not grow them"
+   "God's gifts turned to idols",
+   "Tent-temples on the high places",
+   "Male images"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -475,7 +564,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -493,8 +582,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.23
+    "checked_by": "self",
+    "expansion": 0.1
    }
   }
  },
@@ -502,10 +591,12 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Origen"
   ],
   "range": "20-23",
   "pericope_label": "Moreover thou hast taken thy sons and thy daughters, whom thou hast borne unto me, and these hast thou sacrificed unto them to be devoured",
@@ -513,43 +604,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill condemn the sacrifice of children born to God."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Ellicott",
-     "Keil and Delitzsch"
-    ]
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the Molech sacrifice as actual burning, and the pronoun change as aggravation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads passing through the fire as a rite of consecration."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole lists three senses and says superstition called it sacrifice."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen reads the children as those beguiled by heresy."
    }
   ],
   "debates": [
-   "Whether passing through the fire always means death",
-   "In what sense the children were the children of God",
-   "Where the first clause of the later verse belongs"
+   {
+    "question": "Did the children actually burn?",
+    "sides": [
+     {
+      "position": "An actual burning, a sacrifice to Molech",
+      "holders": [
+       "Keil and Delitzsch",
+       "JFB",
+       "Ellicott (later development)"
+      ]
+     },
+     {
+      "position": "A rite of consecration or purifying",
+      "holders": [
+       "Clarke",
+       "Calvin (one kind)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Clarke and Calvin both cite the same classical account of people leaping over fires for purification, Clarke inferring that the phrase does not always mean the child was consumed, and Calvin that there were two kinds of offering",
-   "Calvin distinguishes a general election of the whole family of Abraham, sealed by circumcision, from a secret election of those taken out of that multitude, so that the men spoken of here were strangers in the one sense and his people in the other",
-   "Calvin rejects the reading that takes the first clause separately as a threat that their nakedness would be laid bare again, calling it forced, and joins it to what follows"
+   {
+    "voice": "Origen",
+    "note": "Reads the children as those in the Church beguiled by heretical teaching."
+   }
   ],
   "themes": [
-   "A father affection extinguished and a man made a monster",
-   "Obedience with a command and madness without one",
-   "A high place at every corner as an open boast",
-   "Neighbours who hated her and were ashamed of her"
+   "Children given to Molech",
+   "My children",
+   "Forgotten youth"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -557,7 +666,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -575,63 +684,81 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.17
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "24": {
   "voices": [
-   "John Calvin",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Calvin",
+   "Origen"
   ],
   "range": "24-29",
   "pericope_label": "That thou hast also built unto thee an eminent place, and hast made thee an high place in every street",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch, Ellicott and JFB read the eminent place as a fornication-chamber and the nations as Israel's alliances."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Gill and Calvin read the harlotry as idolatry and alliances; Calvin distinguishes two kinds."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Poole says the high places were built in every street and at every head of the way."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Origen reads Egypt as the fleshly intellect and heresy as corruption of the soul."
    }
   ],
   "debates": [
-   "What the eminent place was",
-   "Whether the Assyrian verse charges idolatry or treaty",
-   "What the land of Canaan unto Chaldea means",
-   "Where the diminished ordinary points"
+   {
+    "question": "Is the harlotry with Egypt, Assyria and Chaldaea religious or political?",
+    "sides": [
+     {
+      "position": "Both, under one figure",
+      "holders": [
+       "Keil and Delitzsch",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "A different kind from idolatry: unlawful covenants and distrust",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "Political apostasy, distinct from religious",
+      "holders": [
+       "Hitzig (as reported by Keil and Delitzsch)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin claims the chapter charges two different kinds of fornication, idolatry and forbidden treaties, and says the interpreters do not observe this",
-   "Clarke traces the word through the Latin, an old manuscript Bible, Coverdale and Diodati, deriving the modern brothel from an Italian word",
-   "Ellicott prefers the sense of traffic for Canaan, so that the idolatries travelled outward along her commerce",
-   "Calvin sets aside the rendering of Jerome, who took the word for a statute and explained it of the law"
+   {
+    "voice": "John Calvin",
+    "note": "Argues that the prophet blames Israel for two different kinds of fornication."
+   }
   ],
   "themes": [
-   "A brothel, an altar, a pit and arches for one word",
-   "Fools grow wise only by the rod",
-   "The heathen repelled by the unworthiness of professed followers",
-   "Two powers in deadly hostility courted at once"
+   "Eminent places at every street corner",
+   "Harlotry with the nations",
+   "Chastisement that did not reform"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -639,7 +766,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -657,18 +784,21 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.08
    }
   }
  },
  "30": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Origen"
   ],
   "range": "30-35",
   "pericope_label": "How weak is thine heart, saith the Lord GOD, seeing thou doest all these things, the work of an imperious whorish woman",
@@ -676,49 +806,54 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the weak heart as sin and unstable, and the harlot who pays her lovers."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read the gifts to enemies and the sentence of the judge."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the Hebrew words and the alliances bought with the Temple silver."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen says milk and solid food, and draws the lesson for the Church."
    }
   ],
   "debates": [
-   "Whether a dissolute heart and an imperious woman can be charged together",
-   "How the word rendered weak should be taken",
-   "Whether she is an adulteress at home or one who deserts her house"
+   {
+    "question": "Why does she scorn hire?",
+    "sides": [
+     {
+      "position": "She gives herself for nothing, for lust alone",
+      "holders": [
+       "JFB",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "She scorns a small hire to get a larger (Jerome)",
+      "holders": [
+       "Jerome (as reported by JFB)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers the apparent contradiction by holding both faults at once, that despisers of God flow away like water and yet are hard as rocks",
-   "Calvin draws from the high places a rule that worship is not to be estimated by our own perception, since obedience is preferred to all sacrifices",
-   "Ellicott reads the verse politically, both kingdoms buying foreign interference at a heavy price when their position should have made their friendship worth courting",
-   "Gill distinguishes idolatry in a people married to the Lord as adultery from the same sin among the Gentiles as simple fornication"
+   {
+    "voice": "Origen",
+    "note": "Urges rising above the literal wording and distinguishes milk from solid food."
+   }
   ],
   "themes": [
-   "A heart that flows like water and stands like rock",
-   "The harlot who pays instead of being paid",
-   "A farthing grudged and guineas thrown away",
-   "A mouth stopped before the equity of the sentence"
+   "A heart weak as water",
+   "The harlot who pays",
+   "Treaties bought with temple silver"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -726,7 +861,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -744,63 +879,83 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.05
    }
   }
  },
  "36": {
   "voices": [
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
+   "Keil and Delitzsch",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Poole",
+   "John Gill",
+   "Matthew Henry",
+   "John Calvin"
   ],
   "range": "36-43",
   "pericope_label": "Thus saith the Lord GOD; Because thy filthiness was poured out, and thy nakedness discovered through thy whoredoms with thy lovers",
   "schools": [
    {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Keil and Delitzsch, Ellicott and JFB read brass as money and the punishment as the law's penalties for adultery and murder."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke gives money or verdigris, and reads the rest of fury as abandonment."
    },
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry list the charge and read the sentence as justice and jealousy."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill and Calvin read the lovers as the nations and the rest of fury as complete destruction."
    }
   ],
   "debates": [
-   "Whether the opening word means money or filth",
-   "Whether the fury resting means mitigation or satiety",
-   "Whether the stones are thrown by engines of war",
-   "Whether the last clause should be read in the first person"
+   {
+    "question": "What does \"I will make my fury towards thee to rest\" mean?",
+    "sides": [
+     {
+      "position": "Utter destruction, with nothing left to punish",
+      "holders": [
+       "Calvin",
+       "JFB",
+       "Gill (one sense)"
+      ]
+     },
+     {
+      "position": "Fury ceases when idolatry ceases",
+      "holders": [
+       "Gill (one sense)"
+      ]
+     },
+     {
+      "position": "Complete abandonment",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott explains the two modes of execution from the law, stoning for an individual and the sword for an apostate city, and grants that pairing them strains the consistency of the allegory",
-   "Calvin turns the doubled charge against the plea of good intention, since they pleaded zeal and God branded wickedness upon them",
-   "Clarke reads the quiet as complete abandonment, and calls the ceasing of reproof the severest judgment of all",
-   "Ellicott prefers the first person against the Masoretic pointing, so that the clause says it would be wrong to leave such sin unpunished"
+   {
+    "voice": "Adam Clarke",
+    "note": "Notes verdigris as an alternative sense of the word for brass."
+   }
   ],
   "themes": [
-   "Brass named contemptuously where gold or silver was usual",
-   "Blood given to idols and blood given back to drink",
-   "Houses burnt so that no successors could come",
-   "A husband whose anger ends in the public punishment"
+   "Brass poured out",
+   "Lovers gathered against her",
+   "Judged as adulteresses and murderesses"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -808,7 +963,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -826,19 +981,20 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.16
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "44": {
   "voices": [
    "John Calvin",
-   "Matthew Henry",
    "John Gill",
-   "John Wesley",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry"
   ],
   "range": "44-47",
   "pericope_label": "Behold, every one that useth proverbs shall use this proverb against thee, saying, As is the mother, so is her daughter",
@@ -846,51 +1002,61 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "summary": "Calvin and Gill read the proverb as infamy and the sisters as Samaria and Sodom."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and JFB read greater and smaller and the primeval knowledge of God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole and Henry compare Jerusalem with her mother and sisters."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke gives the proverb and an alternative Sodom."
    }
   ],
   "debates": [
-   "Whether elder and younger mean age or size",
-   "What Sodom stands for here",
-   "How the sisters can be said to have loathed husbands",
-   "Whether the denial of walking in their ways exempts or compares"
+   {
+    "question": "Why is Samaria the elder and Sodom the younger?",
+    "sides": [
+     {
+      "position": "Greater and smaller in power and population",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Nearer in moral kinship",
+      "holders": [
+       "Fairbairn (as reported by JFB)"
+      ]
+     },
+     {
+      "position": "Nearer by kindred",
+      "holders": [
+       "Grotius (as reported by JFB)"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin explains the resemblance of daughters to mothers by education rather than nature, since a woman of perverse inclination thinks a stigma attaches to her if her daughter is better",
-   "Clarke doubts the plain identification and supposes Sodom here means those who dwelt beyond Jordan, since the city existed before Jerusalem had a name",
-   "Ellicott answers the difficulty about husbands by holding that the heathen sisters had gone astray from a primeval revelation",
-   "Calvin finds a method in the order of the charges, the incredible comparison proposed first so that the greater one would be heard"
+   {
+    "voice": "Adam Clarke",
+    "note": "Takes Sodom perhaps of the Israelites beyond Jordan or of Moab and Ammon."
+   }
   ],
   "themes": [
-   "Judging ourselves good enough by comparison with the passable",
-   "Few sober daughters brought up by drunkards",
-   "Facing the east, so that the north is the left hand",
-   "Not walking in their ways because they were left behind"
+   "As the mother, so the daughter",
+   "Samaria and Sodom as sisters",
+   "Worse than her sisters"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -898,7 +1064,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -916,8 +1082,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.12
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
@@ -925,9 +1091,11 @@
   "voices": [
    "John Calvin",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Origen"
   ],
   "range": "48-52",
   "pericope_label": "As I live, saith the Lord GOD, Sodom thy sister hath not done, she nor her daughters, as thou hast done, thou and thy daughters",
@@ -935,44 +1103,55 @@
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin and Gill read the oath and the pride of Sodom as the root."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads Sodom's sins and the comparative sense of justified."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
+    "prevalence": "single",
+    "summary": "Clarke reads more righteous as less guilty, with Luke 18:14."
    },
    {
     "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "JFB and Ellicott read relative guilt, the causes of sin, and justified as comparative."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen reads pride as the devil's sin and the lesson as shame after sin."
    }
   ],
   "debates": [
-   "How a people with true worship could be worse than one without",
-   "Whether the sin listed here is the one the city is remembered for",
-   "How justifying the sisters can stand with judging them",
-   "Whether the later promise contradicts the doom just pronounced"
+   {
+    "question": "In what sense are Sodom and Samaria \"justified\"?",
+    "sides": [
+     {
+      "position": "Comparatively: less guilty than Jerusalem",
+      "holders": [
+       "Poole",
+       "Ellicott",
+       "Clarke",
+       "JFB"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin divides pride into two horns, claiming what belongs to God and refusing to acknowledge ones own vices",
-   "Ellicott notes that the crimes always associated with that name are not mentioned, the sin specified being the failure to strengthen the hand of the poor and needy",
-   "Clarke connects the comparative justified with the man who went down to his house justified rather than the other",
-   "Ellicott rejects the attempts of commentators to read the declaration of impossibility as a covert promise"
+   {
+    "voice": "Origen",
+    "note": "Reads pride as the first sin of the devil, and the verse as a call to blush after sin."
+   }
   ],
   "themes": [
-   "An oath sworn by his own life because there is no greater",
-   "Fulness of bread and abundance of idleness",
-   "The flower of the people kept safe and sound",
-   "Growing hot against others as if that covered ones own crimes"
+   "The iniquity of Sodom",
+   "Relative guilt",
+   "Pride, fullness of bread and idleness"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -980,7 +1159,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -998,66 +1177,90 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.14
+    "checked_by": "self",
+    "expansion": 0.06
    }
   }
  },
  "53": {
   "voices": [
-   "John Calvin",
-   "John Gill",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Wesley",
-   "Charles Ellicott"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Keil and Delitzsch",
+   "John Gill",
+   "Origen"
   ],
   "range": "53-57",
   "pericope_label": "When I shall bring again their captivity, the captivity of Sodom and her daughters, and the captivity of Samaria and her daughters",
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott reads a threat of hopelessness, JFB and K&D a promise of restoration."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads a threat that does not preclude a full restitution."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": [
-     "Wesley"
-    ]
+    "summary": "Wesley reads a threat, then not before."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin reads an impossibility and Gill the calling of the Gentiles and Israel."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Origen reads restoration after the iniquities have been borne."
    }
   ],
   "debates": [
-   "Whether the turn of captivity is a promise or a denial",
-   "Whether the restoration is to be taken literally",
-   "Why the destruction of Sodom was never spoken of",
-   "Whose reproach the last verse means"
+   {
+    "question": "Is the restoration of Sodom and Samaria a promise or a threat?",
+    "sides": [
+     {
+      "position": "A threat: restoration is as impossible as theirs",
+      "holders": [
+       "Ellicott",
+       "Poole",
+       "Wesley",
+       "Calvin"
+      ]
+     },
+     {
+      "position": "A promise of grace, that excludes boasting",
+      "holders": [
+       "JFB",
+       "K&D",
+       "Gill"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Ellicott holds that conditioning restoration on an impossible thing is the strongest possible way of denying it",
-   "Calvin answers the promises of return elsewhere by distinguishing the whole body of the nation from the remnant, a hidden seed preserved as in a sepulchre",
-   "Calvin rejects the reading that makes the Sodomites here mean the Moabites and Ammonites, the descendants of Lot",
-   "Ellicott doubts the view that refers the reproach to her own exultation at the fall of her neighbours"
+   {
+    "voice": "Gill",
+    "note": "Reads Sodom and Samaria as the Gentiles and the ten tribes, and looks for the conversion of the Jews after the fulness of the Gentiles."
+   }
   ],
   "themes": [
-   "A city with no descendants left to restore",
-   "Consolation in perishing among a great multitude",
-   "A lake of sulphur set in the paradise of God",
-   "Sin known only by being discovered in its punishment"
+   "Restoration of Sodom and Samaria",
+   "Promise or threat",
+   "Shame as comfort"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1075,71 +1278,80 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.21
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "58": {
   "voices": [
+   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "Matthew Henry",
+   "Matthew Poole",
+   "Charles Ellicott",
    "John Gill",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "Adam Clarke"
   ],
   "range": "58-61",
   "pericope_label": "Thou hast borne thy lewdness and thine abominations, saith the LORD",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "JFB, Ellicott and Keil and Delitzsch read mercy from the covenant, new as the perfecting of the old."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the promise as for the elect, and Gill as the covenant of grace."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": [
-     "Henry"
-    ]
+    "prevalence": "several",
+    "summary": "Poole and Henry read a remnant remembered, filled in gospel times."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads the covenant renewed to the Gentiles."
    }
   ],
   "debates": [
-   "Whether God is freed from the covenant by their breach of it",
-   "When the days of youth were",
-   "Whether the covenant promised is new or the old renewed",
-   "Whether the earlier words about the sisters returning are a promise"
+   {
+    "question": "To whom is the promise of the everlasting covenant made?",
+    "sides": [
+     {
+      "position": "To the elect remnant of Israel",
+      "holders": [
+       "Calvin",
+       "Poole",
+       "Gill"
+      ]
+     },
+     {
+      "position": "To Israel, with her converted as a nation and the Gentiles joined",
+      "holders": [
+       "JFB",
+       "K&D",
+       "Ellicott"
+      ]
+     }
+    ]
+   }
   ],
   "outliers": [
-   "Calvin answers the appeal to the covenant by the rule that a man deceived is no longer bound to a perfidious breaker, since there is no covenant when either party declines it",
-   "Gill dates the covenant remembered to Sinai and Clarke to Abraham, while Wesley holds both together",
-   "Ellicott points to the contrast between the covenant God calls his own and the one he calls theirs in the next verse",
-   "Calvin makes shame the condition of receiving grace, since if we wish our sins buried before God we must remember them ourselves"
+   {
+    "voice": "Jamieson, Fausset and Brown",
+    "note": "Expects Judah to be the first nation converted to Christ, with the nations attached to her."
+   }
   ],
   "themes": [
-   "Enormities weighed and found heavier than the punishment",
-   "No covenant where either party declines it",
-   "Mercy remembered after the denunciation",
-   "Sure mercies because they are covenant mercies"
+   "Mutual covenant broken",
+   "Everlasting covenant",
+   "Grace to a remnant",
+   "The sisters received as daughters"
   ],
   "excluded_voices": [
    "Jamieson, Fausset and Brown"
@@ -1147,7 +1359,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1165,67 +1377,77 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.11
+    "checked_by": "self",
+    "expansion": 0.07
    }
   }
  },
  "62": {
   "voices": [
-   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "John Wesley",
+   "Matthew Poole",
+   "John Calvin",
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch"
   ],
   "range": "62-63",
   "pericope_label": "And I will establish my covenant with thee; and thou shalt know that I am the LORD",
   "schools": [
    {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, JFB and Keil and Delitzsch read the new covenant of forgiveness, shame and silence."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": [
-     "Calvin",
-     "Gill"
-    ]
+    "summary": "Calvin reads the elect and the substance of the gospel, Gill the latter-day conversion."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole reads saving knowledge and a silent penitence."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": [
-     "Wesley",
-     "Clarke"
-    ]
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": [
-     "Ellicott"
-    ]
+    "summary": "Clarke reads Israel sharing the Gospel covenant."
    }
   ],
   "debates": [
-   "How far the new covenant continues the old",
-   "What the word rendered pacified means",
-   "Whether the promise is made to the nation or to a remnant"
+   {
+    "question": "Does the closing promise look for a future conversion of Israel?",
+    "sides": [
+     {
+      "position": "Yes, in the latter day",
+      "holders": [
+       "Gill",
+       "Clarke",
+       "K&D"
+      ]
+     },
+     {
+      "position": "It reads as the grace of the gospel for the elect",
+      "holders": [
+       "Calvin",
+       "Poole"
+      ]
+     }
+    ]
+   }
   ],
-  "outliers": [
-   "Ellicott makes the old covenant merge in the new, the less perfect having necessarily prepared the way for the perfect",
-   "Calvin holds that the new covenant takes its origin from the old, so that those reconciled are grafted into the ancient body and made sons of Abraham",
-   "Ellicott corrects pacified to pardoned, the original being the technical word in the law for covering up sins",
-   "Clarke directs the reader back to his note on the thirteenth verse as the key to the metaphors of the whole chapter"
-  ],
+  "outliers": [],
   "themes": [
-   "A covenant that survives the perfidy of the people",
-   "A people created in order to praise",
-   "Sins put out of sight because looking at them wounds",
-   "Shame and comfort increasing together"
+   "Knowing the Lord",
+   "Pardon and atonement",
+   "Silence before pardoning grace"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-08-31",
+   "generated": "2026-12-24",
    "grade": "A",
    "checks": [
     "length",
@@ -1243,8 +1465,8 @@
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
     "grade": "A",
-    "checked_by": "cow-synthesis-loop",
-    "expansion": 0.15
+    "checked_by": "self",
+    "expansion": 0.13
    }
   }
  }
